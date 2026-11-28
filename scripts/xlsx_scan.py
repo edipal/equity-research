@@ -12,9 +12,11 @@ from __future__ import annotations
 
 import io
 import itertools
+import os
 import posixpath
 import re
 import zipfile
+import zlib
 from collections.abc import Iterable
 from pathlib import Path
 from typing import Any
@@ -426,7 +428,15 @@ def inspect_workbook_xml(xlsx_path: Path) -> dict[str, Any]:
             },
             "lossy_features_inspected": True,
         }
-    except (zipfile.BadZipFile, ET.ParseError, KeyError, OSError) as exc:
+    except (
+        zipfile.BadZipFile,
+        ET.ParseError,
+        KeyError,
+        OSError,
+        zlib.error,
+        EOFError,
+        RuntimeError,
+    ) as exc:
         raise WorkbookLoadError(
             f"Failed to inspect workbook '{xlsx_path}' XML (What-If data tables / uncached formulas): {exc}"
         ) from exc
@@ -434,6 +444,7 @@ def inspect_workbook_xml(xlsx_path: Path) -> dict[str, Any]:
 
 _CELL_COORD_RE = re.compile(r"^\$?([A-Za-z]{1,3})\$?([1-9][0-9]*)$")
 _MC_IGNORABLE_ATTR = "{http://schemas.openxmlformats.org/markup-compatibility/2006}Ignorable"
+_RESERVED_NS_PREFIX_RE = re.compile(r"^ns\d+$")
 
 
 def _parse_a1_coord(coord: str) -> tuple[int, int] | None:
@@ -495,9 +506,20 @@ def _used_xml_namespace_uris(root: ET.Element) -> set[str]:
 
 def _serialize_xml_preserving_namespaces(root: ET.Element, raw_bytes: bytes) -> bytes:
     """Serialize *root* to UTF-8 XML preserving original namespace prefixes without global leaks."""
-    ns_pairs = _collect_xml_namespaces(raw_bytes)
+    registered_pairs: list[tuple[str, str]] = []
+    seen_prefixes: set[str] = set()
+    seen_uris: set[str] = set()
+    for prefix, uri in _collect_xml_namespaces(raw_bytes):
+        if _RESERVED_NS_PREFIX_RE.match(prefix):
+            continue
+        if prefix in seen_prefixes or uri in seen_uris:
+            continue
+        seen_prefixes.add(prefix)
+        seen_uris.add(uri)
+        registered_pairs.append((prefix, uri))
+
     if _MC_IGNORABLE_ATTR in root.attrib:
-        prefix_to_uri = {prefix: uri for prefix, uri in ns_pairs if prefix}
+        prefix_to_uri = {prefix: uri for prefix, uri in registered_pairs if prefix}
         used_uris = _used_xml_namespace_uris(root)
         kept = [
             tok
@@ -512,13 +534,27 @@ def _serialize_xml_preserving_namespaces(root: ET.Element, raw_bytes: bytes) -> 
     ns_map = getattr(ET, "_namespace_map", None)
     saved_ns_map = dict(ns_map) if isinstance(ns_map, dict) else None
     try:
-        for prefix, uri in ns_pairs:
+        for prefix, uri in registered_pairs:
             ET.register_namespace(prefix, uri)
         return ET.tostring(root, encoding="utf-8", xml_declaration=True)
     finally:
         if isinstance(ns_map, dict) and saved_ns_map is not None:
             ns_map.clear()
             ns_map.update(saved_ns_map)
+
+
+def _paths_refer_to_same_file(a: Path, b: Path) -> bool:
+    """Return True if *a* and *b* resolve to the same file (symlinks, hardlinks, case-insensitive FS)."""
+    try:
+        if a.resolve() == b.resolve():
+            return True
+    except OSError:
+        if a == b:
+            return True
+    try:
+        return a.exists() and b.exists() and os.path.samefile(a, b)
+    except OSError:
+        return False
 
 
 def strip_workbook_data_tables(src_path: Path, dst_path: Path) -> list[str]:
@@ -531,8 +567,13 @@ def strip_workbook_data_tables(src_path: Path, dst_path: Path) -> list[str]:
 
     Returns the ordered list of stripped data-table locations (``Sheet!ref``), matching
     ``inspect_workbook_xml(src_path)["data_tables"]``. Raises ``WorkbookLoadError`` on non-OOXML
-    inputs, corrupt archives, or malformed XML without leaving a partial ``dst_path``.
+    inputs, same-file destinations, corrupt archives, or malformed XML without leaving a partial
+    ``dst_path``.
     """
+    if _paths_refer_to_same_file(src_path, dst_path):
+        raise WorkbookLoadError(
+            "Refusing to strip data tables in place: destination resolves to the source workbook."
+        )
     if src_path.suffix.lower() not in OOXML_ZIP_SUFFIXES:
         raise WorkbookLoadError(
             f"strip_workbook_data_tables only supports OOXML workbooks "
@@ -540,6 +581,7 @@ def strip_workbook_data_tables(src_path: Path, dst_path: Path) -> list[str]:
         )
 
     stripped_by_entry: dict[str, list[str]] = {}
+    dst_write_started = False
     try:
         with zipfile.ZipFile(src_path, "r") as src_zf:
             infos = src_zf.infolist()
@@ -550,6 +592,7 @@ def strip_workbook_data_tables(src_path: Path, dst_path: Path) -> list[str]:
             )
 
             with zipfile.ZipFile(dst_path, "w", compression=zipfile.ZIP_DEFLATED) as dst_zf:
+                dst_write_started = True
                 for info in infos:
                     name = info.filename
                     low = name.replace("\\", "/").lstrip("/").lower()
@@ -637,12 +680,28 @@ def strip_workbook_data_tables(src_path: Path, dst_path: Path) -> list[str]:
                             out_bytes = _serialize_xml_preserving_namespaces(root, raw_bytes)
 
                     dst_zf.writestr(name, out_bytes, compress_type=info.compress_type)
-    except (zipfile.BadZipFile, ET.ParseError, KeyError, OSError) as exc:
-        if dst_path.exists():
+    except WorkbookLoadError:
+        if dst_write_started:
+            dst_path.unlink(missing_ok=True)
+        raise
+    except (
+        zipfile.BadZipFile,
+        ET.ParseError,
+        KeyError,
+        OSError,
+        zlib.error,
+        EOFError,
+        RuntimeError,
+    ) as exc:
+        if dst_write_started:
             dst_path.unlink(missing_ok=True)
         raise WorkbookLoadError(
             f"Failed to strip What-If data tables from workbook '{src_path}': {exc}"
         ) from exc
+    except BaseException:
+        if dst_write_started:
+            dst_path.unlink(missing_ok=True)
+        raise
 
     stripped_locations: list[str] = []
     for entry in sorted(stripped_by_entry):
@@ -697,6 +756,9 @@ def scan_workbook_formulas(
         ValueError,
         AttributeError,
         TypeError,
+        zlib.error,
+        EOFError,
+        RuntimeError,
     ) as exc:
         if wb_formulas is not None:
             wb_formulas.close()
@@ -882,6 +944,9 @@ def scan_workbook_formulas(
         ValueError,
         AttributeError,
         TypeError,
+        zlib.error,
+        EOFError,
+        RuntimeError,
     ) as exc:
         raise WorkbookLoadError(f"Failed to scan workbook '{xlsx_path}': {exc}") from exc
     finally:

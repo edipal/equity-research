@@ -2316,6 +2316,255 @@ class TestRecalcXlsx(unittest.TestCase):
                 ["WhatIfSens!C3:D4"],
             )
 
+    def test_strip_workbook_data_tables_reserved_ns0_and_nested_extlst_xmlns(self) -> None:
+        from openpyxl.worksheet.formula import DataTableFormula
+        from xml.etree import ElementTree as ET
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            base_path = tmp_p / "base_dt.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Model"
+            ws["A1"] = 10
+            ws["B1"] = "=A1*5"
+            ws["C3"] = DataTableFormula(ref="C3:D4", dt2D=True, r1="A1", r2="A2")
+            ws["D3"] = 999
+            wb.save(base_path)
+            wb.close()
+
+            # Case 1: reserved xmlns:ns0 prefix + mc:Ignorable="ns0" on worksheet root
+            ns0_src = tmp_p / "with_ns0.xlsx"
+            ns0_dst = tmp_p / "with_ns0_stripped.xlsx"
+            with zipfile.ZipFile(base_path, "r") as zin, zipfile.ZipFile(ns0_src, "w") as zout:
+                for item in zin.infolist():
+                    data = zin.read(item.filename)
+                    if item.filename == "xl/worksheets/sheet1.xml":
+                        text = data.decode("utf-8").replace(
+                            "<worksheet ",
+                            '<worksheet xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" '
+                            'xmlns:ns0="http://schemas.example.com/custom" '
+                            'mc:Ignorable="ns0" ',
+                            1,
+                        ).replace(
+                            "</worksheet>",
+                            '<ns0:customTag/></worksheet>',
+                        )
+                        data = text.encode("utf-8")
+                    zout.writestr(item.filename, data, compress_type=item.compress_type)
+
+            stripped_ns0 = xlsx_scan_mod.strip_workbook_data_tables(ns0_src, ns0_dst)
+            self.assertEqual(stripped_ns0, ["Model!C3:D4"])
+            self.assertTrue(ns0_dst.exists())
+            with zipfile.ZipFile(ns0_dst, "r") as zdst:
+                s1_xml = zdst.read("xl/worksheets/sheet1.xml")
+            s1_text = s1_xml.decode("utf-8")
+            self.assertIn('<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"', s1_text)
+            self.assertNotIn("<ns0:worksheet", s1_text)
+            s1_root = ET.fromstring(s1_xml)
+            # Reserved ns0 prefix was skipped before registration, so mc:Ignorable must not retain it
+            self.assertNotIn(
+                "{http://schemas.openxmlformats.org/markup-compatibility/2006}Ignorable",
+                s1_root.attrib,
+            )
+            self.assertEqual(xlsx_scan_mod.inspect_workbook_xml(ns0_dst)["data_tables"], [])
+
+            # Case 2: nested <extLst> child declaring its own default xmlns="..."
+            ext_src = tmp_p / "with_extlst_default_xmlns.xlsx"
+            ext_dst = tmp_p / "with_extlst_default_xmlns_stripped.xlsx"
+            with zipfile.ZipFile(base_path, "r") as zin, zipfile.ZipFile(ext_src, "w") as zout:
+                for item in zin.infolist():
+                    data = zin.read(item.filename)
+                    if item.filename == "xl/worksheets/sheet1.xml":
+                        text = data.decode("utf-8").replace(
+                            "</worksheet>",
+                            '<extLst><ext uri="{05C60535-1F16-4FD2-B633-F4F36F0B64E0}">'
+                            '<sparklineGroups xmlns="http://schemas.microsoft.com/office/spreadsheetml/2009/9/main"/>'
+                            "</ext></extLst></worksheet>",
+                        )
+                        data = text.encode("utf-8")
+                    zout.writestr(item.filename, data, compress_type=item.compress_type)
+
+            stripped_ext = xlsx_scan_mod.strip_workbook_data_tables(ext_src, ext_dst)
+            self.assertEqual(stripped_ext, ["Model!C3:D4"])
+            with zipfile.ZipFile(ext_dst, "r") as zdst:
+                ext_s1_xml = zdst.read("xl/worksheets/sheet1.xml")
+            ext_s1_text = ext_s1_xml.decode("utf-8")
+            self.assertIn(
+                '<worksheet xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main"',
+                ext_s1_text,
+            )
+            self.assertNotIn("<ns0:worksheet", ext_s1_text)
+            ext_root = ET.fromstring(ext_s1_xml)
+            self.assertEqual(
+                ext_root.tag,
+                "{http://schemas.openxmlformats.org/spreadsheetml/2006/main}worksheet",
+            )
+            self.assertTrue(
+                any(
+                    elem.tag == "{http://schemas.microsoft.com/office/spreadsheetml/2009/9/main}sparklineGroups"
+                    for elem in ext_root.iter()
+                )
+            )
+            self.assertEqual(xlsx_scan_mod.inspect_workbook_xml(ext_dst)["data_tables"], [])
+
+    @_skip_unless_required(
+        recalc_xlsx_mod.find_soffice() is None,
+        "LibreOffice (soffice) is required for namespace preservation + --strip-data-tables integration test",
+    )
+    def test_real_libreoffice_strip_data_tables_reserved_ns0_and_nested_extlst_xmlns(self) -> None:
+        from openpyxl.worksheet.formula import DataTableFormula
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            base_path = tmp_p / "base_dt.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Model"
+            ws["A1"] = 12
+            ws["B1"] = "=A1*5"
+            ws["C3"] = DataTableFormula(ref="C3:D4", dt2D=True, r1="A1", r2="A2")
+            ws["D3"] = 999
+            wb.save(base_path)
+            wb.close()
+
+            cases = [
+                (
+                    "reserved_ns0",
+                    lambda txt: txt.replace(
+                        "<worksheet ",
+                        '<worksheet xmlns:ns0="http://schemas.example.com/custom" ',
+                        1,
+                    ),
+                ),
+                (
+                    "nested_extlst_default_xmlns",
+                    lambda txt: txt.replace(
+                        "</worksheet>",
+                        '<extLst><ext uri="{05C60535-1F16-4FD2-B633-F4F36F0B64E0}">'
+                        '<sparklineGroups xmlns="http://schemas.microsoft.com/office/spreadsheetml/2009/9/main"/>'
+                        "</ext></extLst></worksheet>",
+                    ),
+                ),
+            ]
+
+            for label, transform in cases:
+                with self.subTest(case=label):
+                    src_path = tmp_p / f"{label}.xlsx"
+                    out_path = tmp_p / f"{label}_out.xlsx"
+                    with zipfile.ZipFile(base_path, "r") as zin, zipfile.ZipFile(src_path, "w") as zout:
+                        for item in zin.infolist():
+                            data = zin.read(item.filename)
+                            if item.filename == "xl/worksheets/sheet1.xml":
+                                data = transform(data.decode("utf-8")).encode("utf-8")
+                            zout.writestr(item.filename, data, compress_type=item.compress_type)
+                    orig_bytes = src_path.read_bytes()
+
+                    rc, payload = self._run_main(
+                        [str(src_path), "30", "--strip-data-tables", "--output", str(out_path)]
+                    )
+                    self.assertEqual(rc, 0, payload)
+                    self.assertEqual(payload["status"], "success")
+                    self.assertEqual(payload["total_errors"], 0)
+                    self.assertEqual(payload["uncached_formulas"], 0)
+                    self.assertIs(payload["data_tables_stripped"], True)
+                    self.assertEqual(payload["stripped_data_tables"], ["Model!C3:D4"])
+                    self.assertTrue(out_path.exists())
+                    self.assertEqual(src_path.read_bytes(), orig_bytes)
+
+                    wb_v = openpyxl.load_workbook(out_path, data_only=True)
+                    try:
+                        self.assertEqual(wb_v["Model"]["B1"].value, 60)
+                        for coord in ("C3", "D3", "C4", "D4"):
+                            self.assertIsNone(wb_v["Model"][coord].value)
+                    finally:
+                        wb_v.close()
+
+    def test_corrupt_deflate_stream_and_samefile_guard_in_xlsx_scan(self) -> None:
+        import struct
+        import zlib
+        from openpyxl.worksheet.formula import DataTableFormula
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            valid_path = tmp_p / "valid_dt.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Model"
+            ws["A1"] = 10
+            ws["B1"] = "=A1*2"
+            ws["C3"] = DataTableFormula(ref="C3:D4", dt2D=True, r1="A1", r2="A2")
+            wb.save(valid_path)
+            wb.close()
+            orig_valid_bytes = valid_path.read_bytes()
+
+            # 1. Corrupt the compressed deflate payload of xl/worksheets/sheet1.xml while keeping valid zip EOCD
+            corrupt_path = tmp_p / "corrupt_deflate.xlsx"
+            raw = bytearray(orig_valid_bytes)
+            with zipfile.ZipFile(valid_path, "r") as zf:
+                info = zf.getinfo("xl/worksheets/sheet1.xml")
+                self.assertEqual(info.compress_type, zipfile.ZIP_DEFLATED)
+                lfh_fname_len, lfh_extra_len = struct.unpack_from("<HH", raw, info.header_offset + 26)
+                payload_start = info.header_offset + 30 + lfh_fname_len + lfh_extra_len
+                self.assertGreater(info.compress_size, 0)
+            # RFC 1951: byte 0x07 has BFINAL=1, BTYPE=11 (reserved/invalid) -> guaranteed zlib.error
+            raw[payload_start : payload_start + min(info.compress_size, 8)] = b"\x07" * min(
+                info.compress_size, 8
+            )
+            corrupt_path.write_bytes(bytes(raw))
+
+            # Confirm raw zipfile read genuinely raises zlib.error (not BadZipFile)
+            with zipfile.ZipFile(corrupt_path, "r") as zf_check:
+                with self.assertRaises(zlib.error):
+                    zf_check.read("xl/worksheets/sheet1.xml")
+
+            with self.assertRaises(xlsx_scan_mod.WorkbookLoadError):
+                xlsx_scan_mod.inspect_workbook_xml(corrupt_path)
+
+            dst_path = tmp_p / "must_not_remain.xlsx"
+            with self.assertRaises(xlsx_scan_mod.WorkbookLoadError):
+                xlsx_scan_mod.strip_workbook_data_tables(corrupt_path, dst_path)
+            self.assertFalse(dst_path.exists(), "Partial dst_path must be unlinked on zlib.error")
+
+            with self.assertRaises(xlsx_scan_mod.WorkbookLoadError):
+                xlsx_scan_mod.scan_workbook_formulas(corrupt_path)
+
+            # 2. Unexpected mid-write exception still unlinks partial dst_path before propagating
+            unexpected_dst = tmp_p / "unexpected_err.xlsx"
+            with mock.patch.object(
+                xlsx_scan_mod,
+                "_serialize_xml_preserving_namespaces",
+                side_effect=ValueError("simulated serialization error"),
+            ):
+                with self.assertRaises(ValueError):
+                    xlsx_scan_mod.strip_workbook_data_tables(valid_path, unexpected_dst)
+            self.assertFalse(
+                unexpected_dst.exists(),
+                "Partial dst_path must be unlinked on unexpected exceptions during write",
+            )
+
+            # 3. Direct same-file refusal preserves src_path byte-for-byte without unlinking
+            same_targets = [valid_path, valid_path.parent / "." / valid_path.name]
+            sym_path = tmp_p / "valid_dt_symlink.xlsx"
+            try:
+                sym_path.symlink_to(valid_path)
+                same_targets.append(sym_path)
+            except OSError:
+                pass
+            hard_path = tmp_p / "valid_dt_hardlink.xlsx"
+            try:
+                os.link(valid_path, hard_path)
+                same_targets.append(hard_path)
+            except OSError:
+                pass
+            for same_dst in same_targets:
+                with self.subTest(same_dst=str(same_dst)):
+                    with self.assertRaises(xlsx_scan_mod.WorkbookLoadError) as ctx:
+                        xlsx_scan_mod.strip_workbook_data_tables(valid_path, same_dst)
+                    self.assertIn("Refusing to strip data tables in place", str(ctx.exception))
+                    self.assertTrue(valid_path.exists())
+                    self.assertEqual(valid_path.read_bytes(), orig_valid_bytes)
+
     def test_plain_text_na_cell_not_flagged_while_error_cell_and_formula_na_fail(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
             # 1. Plain non-formula text cells ("#N/A", "#DIV/0!") with data_type="s" MUST pass with 0 errors
