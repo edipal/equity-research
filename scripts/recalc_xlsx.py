@@ -5,6 +5,7 @@
 Usage:
     python3 scripts/recalc_xlsx.py <path-to-workbook.xlsx> [timeout_seconds]
         [--allow-unrecalculated] [--check-only | --in-place | --output PATH]
+        [--strip-data-tables]
 
 By default (and with --check-only), recalculates in an isolated temporary directory
 and scans for formula errors without modifying the input file on disk (reporting
@@ -14,6 +15,10 @@ copy (refuses non-.xlsx files, What-If data tables, and LibreOffice-lossy Excel 
 or --output PATH to write the recalculated .xlsx to a separate path (refuses What-If data
 tables, which LibreOffice converts to Excel-incompatible TABLE(...) formulas and
 miscalculates on indirect chains; allows other lossy features with warnings).
+Pass --strip-data-tables together with a separate --output PATH on an OOXML workbook to
+blank What-If data-table cells in a temporary copy before LibreOffice recalculation so all
+other formulas evaluate cleanly into the throwaway copy while keeping the source workbook
+untouched (refused with --check-only, --in-place, same-file --output, or non-OOXML files).
 
 Outputs a JSON report to stdout and exits:
     0 - status "success" (zero errors, all formula cells verified or --allow-unrecalculated)
@@ -43,6 +48,7 @@ from xlsx_scan import (  # noqa: E402
     WorkbookLoadError,
     inspect_workbook_xml,
     scan_workbook_formulas,
+    strip_workbook_data_tables,
 )
 
 REGISTRY_MODIFICATIONS_XCU = """<?xml version="1.0" encoding="UTF-8"?>
@@ -116,9 +122,19 @@ def build_parser() -> argparse.ArgumentParser:
         metavar="PATH",
         help=(
             "Write the recalculated .xlsx workbook to PATH without modifying the input file "
-            "(refuses Excel What-If data tables, which LibreOffice converts to incompatible "
-            "TABLE(...) formulas and miscalculates on indirect chains; allows other lossy "
-            "features with warnings)."
+            "(refuses Excel What-If data tables unless --strip-data-tables is also passed; "
+            "allows other lossy features with warnings)."
+        ),
+    )
+    parser.add_argument(
+        "--strip-data-tables",
+        action="store_true",
+        help=(
+            "Strip Excel What-If data-table cells (<f t=\"dataTable\"> ranges) in a temporary "
+            "copy before LibreOffice recalculation so all other formulas can be evaluated "
+            "cleanly into a throwaway --output copy while keeping the source workbook untouched. "
+            "Requires a separate --output <throwaway.xlsx> path on an OOXML workbook; refused "
+            "with --check-only, --in-place, or same-file --output."
         ),
     )
     return parser
@@ -383,6 +399,17 @@ def main(argv: list[str] | None = None) -> int:
         mode = "check_only"
     is_check_only = mode == "check_only"
 
+    # Validate --strip-data-tables before touching files or invoking LibreOffice
+    if args.strip_data_tables and not args.output:
+        return _fail(
+            xlsx_path,
+            (
+                "--strip-data-tables requires a separate --output <throwaway.xlsx> path "
+                "and cannot be used with --check-only, --in-place, or an --output path "
+                "resolving to the source workbook."
+            ),
+        )
+
     # Validate --in-place extension before invoking LibreOffice
     if args.in_place and xlsx_path.suffix.lower() != ".xlsx":
         return _fail(
@@ -417,6 +444,40 @@ def main(argv: list[str] | None = None) -> int:
                 source_file=xlsx_path,
             )
 
+    dest_path: Path | None
+    if is_check_only:
+        dest_path = None
+    elif output_path is not None:
+        dest_path = output_path
+    else:
+        dest_path = xlsx_path
+
+    is_in_place = dest_path is not None and _is_same_file(dest_path, xlsx_path)
+    err_source_file = xlsx_path if args.output else None
+
+    if args.strip_data_tables:
+        assert dest_path is not None
+        if is_in_place:
+            return _fail(
+                dest_path,
+                (
+                    "--strip-data-tables requires a separate --output <throwaway.xlsx> path "
+                    "and cannot be used with --check-only, --in-place, or an --output path "
+                    "resolving to the source workbook."
+                ),
+                source_file=err_source_file,
+            )
+        if xlsx_path.suffix.lower() not in OOXML_ZIP_SUFFIXES:
+            return _fail(
+                dest_path,
+                (
+                    f"--strip-data-tables is only supported for OOXML workbooks "
+                    f"({', '.join(OOXML_ZIP_SUFFIXES)}), not '{xlsx_path.suffix or '(none)'}'."
+                ),
+                source_file=err_source_file,
+                extra={"lossy_features_inspected": False},
+            )
+
     # Detect LibreOffice and enforce its presence for write modes (--in-place / --output)
     soffice = find_soffice()
     if soffice is None and args.in_place:
@@ -437,17 +498,6 @@ def main(argv: list[str] | None = None) -> int:
             ),
             source_file=xlsx_path,
         )
-
-    dest_path: Path | None
-    if is_check_only:
-        dest_path = None
-    elif output_path is not None:
-        dest_path = output_path
-    else:
-        dest_path = xlsx_path
-
-    is_in_place = dest_path is not None and _is_same_file(dest_path, xlsx_path)
-    err_source_file = xlsx_path if args.output else None
 
     # Single streaming OOXML pass to (1) detect Excel What-If data tables (<f t="dataTable">)
     # before any write (--in-place or --output) and LibreOffice-lossy Excel features before any
@@ -496,7 +546,7 @@ def main(argv: list[str] | None = None) -> int:
         locs_preview = ", ".join(data_table_locs[:5])
         if len(data_table_locs) > 5:
             locs_preview += f" (+{len(data_table_locs) - 5} more)"
-        if dest_path is not None:
+        if dest_path is not None and not args.strip_data_tables:
             extra_dt: dict = {
                 "data_tables": data_table_locs,
                 "lossy_features_inspected": lossy_features_inspected,
@@ -519,12 +569,24 @@ def main(argv: list[str] | None = None) -> int:
                     "TABLE(...) formulas that Microsoft Excel cannot evaluate AND miscalculates "
                     "indirect formula chains to flat base values. Replace the What-If data "
                     "table(s) with explicit live formulas (e.g., SUMPRODUCT sensitivity formulas) "
-                    "before recalculating with LibreOffice, recalculate in native Microsoft Excel, "
-                    "or use the default non-destructive check (--check-only) for read-only "
-                    "auditing (noting that data-table cells remain unverified by LibreOffice)."
+                    "before recalculating with LibreOffice, pass --strip-data-tables --output "
+                    "<throwaway.xlsx> to evaluate all non-data-table formulas into a throwaway "
+                    "copy while keeping the native-table source file untouched for Excel, "
+                    "recalculate in native Microsoft Excel, or use the default non-destructive "
+                    "check (--check-only) for read-only auditing (noting that data-table cells "
+                    "remain unverified by LibreOffice)."
                 ),
                 source_file=err_source_file,
                 extra=extra_dt,
+            )
+        elif dest_path is not None and args.strip_data_tables:
+            warnings.append(
+                f"Blanked Excel What-If data table(s) ({locs_preview}) in a temporary copy before "
+                "LibreOffice recalculation so all other formulas could be evaluated cleanly into "
+                "the throwaway --output copy. What-If data-table sensitivity cells are blank and "
+                "UNVERIFIED in this throwaway output; keep the untouched source workbook as the "
+                "canonical Excel file (to open/save in Microsoft Excel) or rebuild the sensitivity "
+                "grid with explicit live formulas (e.g., SUMPRODUCT)."
             )
         elif soffice is not None and is_check_only:
             warnings.append(
@@ -577,6 +639,8 @@ def main(argv: list[str] | None = None) -> int:
 
     recalculated = False
     modified_file = False
+    data_tables_stripped = False
+    stripped_data_tables: list[str] = []
 
     with tempfile.TemporaryDirectory(prefix="xlsx_recalc_") as tmpdir:
         tmp_path = Path(tmpdir)
@@ -584,9 +648,28 @@ def main(argv: list[str] | None = None) -> int:
             os.chmod(tmp_path, 0o700)
 
         if soffice is not None:
+            libreoffice_input = xlsx_path
+            if args.strip_data_tables and data_table_locs:
+                strip_dir = tmp_path / "stripped_in"
+                strip_dir.mkdir(parents=True, exist_ok=True)
+                if os.name != "nt":
+                    os.chmod(strip_dir, 0o700)
+                stripped_input = strip_dir / xlsx_path.name
+                try:
+                    stripped_data_tables = strip_workbook_data_tables(xlsx_path, stripped_input)
+                except WorkbookLoadError as exc:
+                    return _fail(
+                        dest_path or xlsx_path,
+                        str(exc),
+                        source_file=err_source_file,
+                        extra={"lossy_features_inspected": lossy_features_inspected},
+                    )
+                libreoffice_input = stripped_input
+                data_tables_stripped = bool(stripped_data_tables)
+
             ok, lo_output, lo_err = run_libreoffice_convert(
                 soffice=soffice,
-                xlsx_path=xlsx_path,
+                xlsx_path=libreoffice_input,
                 outdir=tmp_path,
                 profile_dir=tmp_path / "lo_profile",
                 timeout=args.timeout,
@@ -648,9 +731,12 @@ def main(argv: list[str] | None = None) -> int:
         if data_table_locs:
             warnings.append(
                 f"Input file on disk still has {on_disk_uncached} uncached formula(s) "
-                "(audited in temporary copy only); replace What-If data table(s) with explicit "
-                "live formulas before running --in-place or --output, or recalculate in native "
-                "Microsoft Excel before reading with openpyxl(data_only=True) or validate_dcf.py."
+                "(audited in temporary copy only); pass --strip-data-tables --output "
+                "<throwaway.xlsx> to evaluate all non-data-table formulas into a throwaway copy "
+                "(keeping the native-table file untouched for Excel), replace What-If data "
+                "table(s) with explicit live formulas before running --in-place or --output, "
+                "or recalculate in native Microsoft Excel before reading with "
+                "openpyxl(data_only=True) or validate_dcf.py."
             )
         else:
             warnings.append(
@@ -683,9 +769,13 @@ def main(argv: list[str] | None = None) -> int:
         "lossy_features_inspected": lossy_features_inspected,
         "error_summary": scan["error_summary"],
     }
+    if args.strip_data_tables:
+        result["data_tables_stripped"] = data_tables_stripped
+        if data_tables_stripped:
+            result["stripped_data_tables"] = stripped_data_tables
     if data_table_locs:
         result["data_tables"] = data_table_locs
-    if data_table_locs or scan["data_table_formulas"] > 0:
+    if data_table_locs or scan["data_table_formulas"] > 0 or data_tables_stripped:
         result["data_table_values_unverified"] = True
     if lossy_features:
         result["lossy_features"] = lossy_features

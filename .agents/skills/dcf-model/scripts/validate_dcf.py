@@ -774,6 +774,7 @@ class DCFModelValidator:
         total_errors = scan['total_errors']
         total_formulas = scan['total_formulas']
         uncached_formulas = scan['uncached_formulas']
+        data_table_formulas = int(scan.get('data_table_formulas', 0))
         self.uncached_formulas = int(uncached_formulas)
 
         for err_tok, bucket in scan['error_summary'].items():
@@ -782,11 +783,23 @@ class DCFModelValidator:
                 self.errors.append(f"{err_tok} at {location}")
 
         if uncached_formulas > 0:
-            self.errors.append(
-                f"Uncached formula values detected ({uncached_formulas} of {total_formulas} formula "
-                "cell(s) have no cached value). Recalculate workbook via "
-                "scripts/recalc_xlsx.py <file.xlsx> --in-place (or --output <recalc.xlsx>) first."
-            )
+            if data_table_formulas > 0:
+                self.errors.append(
+                    f"Uncached formula values detected ({uncached_formulas} of {total_formulas} formula "
+                    f"cell(s) have no cached value, including {data_table_formulas} Excel What-If data "
+                    "table formula(s)). Plain --in-place and --output refuse What-If data tables; "
+                    "run scripts/recalc_xlsx.py <file.xlsx> 30 --strip-data-tables --output "
+                    "/tmp/<name>_audit.xlsx and validate the throwaway copy (preserving the "
+                    "native-table workbook untouched for Excel), OR replace the What-If data "
+                    "table(s) with explicit live formulas (e.g., SUMPRODUCT) before recalculating."
+                )
+            else:
+                self.errors.append(
+                    f"Uncached formula values detected ({uncached_formulas} of {total_formulas} formula "
+                    "cell(s) have no cached value). Recalculate workbook via "
+                    "scripts/recalc_xlsx.py <file.xlsx> 30 --in-place (or stage to /tmp and run "
+                    "--output <canonical.xlsx> for non-data-table lossy features) first."
+                )
 
         # Record summary metrics in self.info so self.errors holds only distinct errors
         self.info.append(f"Total formulas: {total_formulas}")

@@ -1241,7 +1241,8 @@ class TestRecalcXlsx(unittest.TestCase):
             self.assertIn("SUMPRODUCT", payload_inplace["message"])
             self.assertIn("Microsoft Excel", payload_inplace["message"])
             self.assertIn("--check-only", payload_inplace["message"])
-            self.assertNotIn("--output", payload_inplace["message"])
+            self.assertIn("--strip-data-tables --output", payload_inplace["message"])
+            self.assertNotIn("--output <new.xlsx>", payload_inplace["message"])
             self.assertEqual(path.read_bytes(), orig_bytes)
 
             # 4. Separate --output with soffice: MUST ALSO REFUSE without invoking LibreOffice or creating out_path
@@ -1871,6 +1872,449 @@ class TestRecalcXlsx(unittest.TestCase):
             self.assertIn("flat base values", payload_chk.get("warning", ""))
             self.assertIn("replace What-If data table(s)", payload_chk.get("warning", ""))
             self.assertEqual(path.read_bytes(), orig_bytes)
+
+    def test_strip_workbook_data_tables_blanks_rectangle_preserves_style_and_drops_calcchain(self) -> None:
+        from openpyxl.styles import Font
+        from openpyxl.worksheet.formula import DataTableFormula
+        from xml.etree import ElementTree as ET
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            raw_path = tmp_p / "with_dt_and_cc.xlsx"
+            src_path = tmp_p / "src_with_calcchain.xlsx"
+            dst_path = tmp_p / "stripped.xlsx"
+
+            wb = openpyxl.Workbook()
+            ws1 = wb.active
+            ws1.title = "KeepVerbatim"
+            ws1["A1"] = 42
+            ws1["B1"] = "=A1*2"
+
+            ws2 = wb.create_sheet("Sens")
+            ws2["A1"] = 10
+            ws2["B1"] = "=A1+5"
+            ws2["C3"] = DataTableFormula(ref="C3:D4", dt2D=True, r1="A1", r2="A2")
+            ws2["C3"].font = Font(bold=True)
+            ws2["D3"] = "stale_text_slave"
+            ws2["D3"].font = Font(italic=True)
+            ws2["C4"] = 999
+            ws2["D4"] = 888
+            wb.save(raw_path)
+            wb.close()
+
+            # Inject xl/calcChain.xml + [Content_Types].xml override + workbook.xml.rels relationship
+            # + mc:Ignorable with an unused prefix on sheet2.xml to verify clean namespace preservation.
+            with zipfile.ZipFile(raw_path, "r") as zin, zipfile.ZipFile(src_path, "w") as zout:
+                for item in zin.infolist():
+                    data = zin.read(item.filename)
+                    if item.filename == "[Content_Types].xml":
+                        text = data.decode("utf-8").replace(
+                            "</Types>",
+                            '<Override PartName="/xl/calcChain.xml" '
+                            'ContentType="application/vnd.openxmlformats-officedocument.spreadsheetml.calcChain+xml"/>'
+                            "</Types>",
+                        )
+                        data = text.encode("utf-8")
+                    elif item.filename == "xl/_rels/workbook.xml.rels":
+                        text = data.decode("utf-8").replace(
+                            "</Relationships>",
+                            '<Relationship Id="rId999" '
+                            'Type="http://schemas.openxmlformats.org/officeDocument/2006/relationships/calcChain" '
+                            'Target="calcChain.xml"/>'
+                            "</Relationships>",
+                        )
+                        data = text.encode("utf-8")
+                    elif item.filename == "xl/worksheets/sheet2.xml":
+                        text = data.decode("utf-8").replace(
+                            "<worksheet ",
+                            '<worksheet xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" '
+                            'xmlns:xr="http://schemas.microsoft.com/office/spreadsheetml/2014/revision" '
+                            'mc:Ignorable="xr" ',
+                            1,
+                        )
+                        data = text.encode("utf-8")
+                    zout.writestr(item.filename, data, compress_type=item.compress_type)
+                zout.writestr(
+                    "xl/calcChain.xml",
+                    '<?xml version="1.0" encoding="UTF-8"?>'
+                    '<calcChain xmlns="http://schemas.openxmlformats.org/spreadsheetml/2006/main">'
+                    '<c r="C3" i="2"/></calcChain>',
+                )
+
+            orig_bytes = src_path.read_bytes()
+            stripped = xlsx_scan_mod.strip_workbook_data_tables(src_path, dst_path)
+            self.assertEqual(stripped, ["Sens!C3:D4"])
+            self.assertEqual(src_path.read_bytes(), orig_bytes)
+
+            with zipfile.ZipFile(src_path, "r") as zsrc, zipfile.ZipFile(dst_path, "r") as zdst:
+                # calcChain.xml dropped along with its content-type Override & workbook Relationship
+                self.assertNotIn("xl/calcChain.xml", zdst.namelist())
+                self.assertNotIn("calcChain.xml", zdst.read("[Content_Types].xml").decode("utf-8"))
+                self.assertNotIn("calcChain.xml", zdst.read("xl/_rels/workbook.xml.rels").decode("utf-8"))
+                # Non-data-table sheet copied verbatim byte-for-byte
+                self.assertEqual(zdst.read("xl/worksheets/sheet1.xml"), zsrc.read("xl/worksheets/sheet1.xml"))
+                # Stripped sheet parses cleanly, preserves s= style on blanked cells, and removes t/f/v
+                s2_root = ET.fromstring(zdst.read("xl/worksheets/sheet2.xml"))
+                self.assertNotIn(
+                    "{http://schemas.openxmlformats.org/markup-compatibility/2006}Ignorable",
+                    s2_root.attrib,
+                )
+                cells_by_r = {
+                    elem.attrib.get("r"): elem
+                    for elem in s2_root.iter()
+                    if xlsx_scan_mod._local_tag(elem.tag) == "c"
+                }
+                for coord in ("C3", "D3", "C4", "D4"):
+                    c_el = cells_by_r[coord]
+                    self.assertEqual(list(c_el), [], f"{coord} should have no child elements")
+                    self.assertNotIn("t", c_el.attrib, f"{coord} should have no type attr")
+                self.assertIn("s", cells_by_r["C3"].attrib)
+                self.assertIn("s", cells_by_r["D3"].attrib)
+
+            self.assertEqual(xlsx_scan_mod.inspect_workbook_xml(dst_path)["data_tables"], [])
+
+            # Non-OOXML and corrupt XML fail closed without leaving partial dst
+            bad_xls = tmp_p / "legacy.xls"
+            bad_xls.write_bytes(b"legacy-xls")
+            bad_dst = tmp_p / "should_not_exist.xlsx"
+            with self.assertRaises(xlsx_scan_mod.WorkbookLoadError):
+                xlsx_scan_mod.strip_workbook_data_tables(bad_xls, bad_dst)
+            self.assertFalse(bad_dst.exists())
+
+            corrupt_xlsx = tmp_p / "corrupt.xlsx"
+            with zipfile.ZipFile(corrupt_xlsx, "w") as zbad:
+                zbad.writestr("xl/worksheets/sheet1.xml", b"<worksheet><unclosed>")
+            with self.assertRaises(xlsx_scan_mod.WorkbookLoadError):
+                xlsx_scan_mod.strip_workbook_data_tables(corrupt_xlsx, bad_dst)
+            self.assertFalse(bad_dst.exists())
+
+    def test_strip_data_tables_safety_refusals_and_clean_noop(self) -> None:
+        from openpyxl.worksheet.formula import DataTableFormula
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            dt_path = tmp_p / "has_dt.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Model"
+            ws["B1"] = 0.05
+            ws["B2"] = "=100*(1+B1)"
+            ws["E3"] = DataTableFormula(ref="E3:E5", dt2D=False, r1="B1")
+            wb.save(dt_path)
+            wb.close()
+            orig_bytes = dt_path.read_bytes()
+
+            # 1. Refused without --output (default mode, --check-only, and --in-place)
+            for extra_args in (
+                ["--strip-data-tables"],
+                ["--check-only", "--strip-data-tables"],
+                ["--in-place", "--strip-data-tables"],
+            ):
+                with self.subTest(args=extra_args):
+                    rc, payload = self._run_main([str(dt_path), "30", *extra_args])
+                    self.assertEqual(rc, 1, payload)
+                    self.assertEqual(payload["status"], "error")
+                    self.assertFalse(payload["recalculated_with_libreoffice"])
+                    self.assertIn("--strip-data-tables requires a separate --output", payload["message"])
+                    self.assertEqual(dt_path.read_bytes(), orig_bytes)
+
+            # 2. Refused with same-file --output, symlink --output, and hardlink --output
+            same_targets = [dt_path]
+            sym_path = tmp_p / "sym_dt.xlsx"
+            try:
+                sym_path.symlink_to(dt_path)
+                same_targets.append(sym_path)
+            except OSError:
+                pass
+            hard_path = tmp_p / "hard_dt.xlsx"
+            try:
+                os.link(dt_path, hard_path)
+                same_targets.append(hard_path)
+            except OSError:
+                pass
+            for target in same_targets:
+                with self.subTest(same_target=target.name):
+                    rc, payload = self._run_main(
+                        [str(dt_path), "30", "--strip-data-tables", "--output", str(target)]
+                    )
+                    self.assertEqual(rc, 1, payload)
+                    self.assertEqual(payload["status"], "error")
+                    self.assertFalse(payload["recalculated_with_libreoffice"])
+                    self.assertEqual(payload["source_file"], str(dt_path.resolve()))
+                    self.assertIn("--strip-data-tables requires a separate --output", payload["message"])
+                    self.assertEqual(dt_path.read_bytes(), orig_bytes)
+
+            # 3. Refused on non-OOXML formats (.xls and .ods)
+            for non_ooxml_name in ("legacy.xls", "calc_sheet.ods"):
+                non_ooxml = tmp_p / non_ooxml_name
+                non_ooxml.write_bytes(b"non-ooxml-bytes")
+                out_non = tmp_p / f"out_{non_ooxml.stem}.xlsx"
+                with self.subTest(non_ooxml=non_ooxml_name):
+                    rc, payload = self._run_main(
+                        [str(non_ooxml), "30", "--strip-data-tables", "--output", str(out_non)]
+                    )
+                    self.assertEqual(rc, 1, payload)
+                    self.assertEqual(payload["status"], "error")
+                    self.assertIs(payload["lossy_features_inspected"], False)
+                    self.assertIn("only supported for OOXML", payload["message"])
+                    self.assertFalse(out_non.exists())
+
+            # 4. Corrupt OOXML XML fails closed before writing output
+            corrupt_path = tmp_p / "corrupt_dt.xlsx"
+            out_corrupt = tmp_p / "corrupt_out.xlsx"
+            with zipfile.ZipFile(dt_path, "r") as zin, zipfile.ZipFile(corrupt_path, "w") as zout:
+                for item in zin.infolist():
+                    data = zin.read(item.filename)
+                    if item.filename == "xl/worksheets/sheet1.xml":
+                        data = b"<worksheet><broken"
+                    zout.writestr(item.filename, data)
+            rc_corrupt, payload_corrupt = self._run_main(
+                [str(corrupt_path), "30", "--strip-data-tables", "--output", str(out_corrupt)]
+            )
+            self.assertEqual(rc_corrupt, 1, payload_corrupt)
+            self.assertEqual(payload_corrupt["status"], "error")
+            self.assertFalse(out_corrupt.exists())
+
+            # 5. Graceful no-op on clean .xlsx with NO data tables (data_tables_stripped: False)
+            clean_path = tmp_p / "clean_no_dt.xlsx"
+            clean_out = tmp_p / "clean_no_dt_out.xlsx"
+            wb_c = openpyxl.Workbook()
+            ws_c = wb_c.active
+            ws_c.title = "Clean"
+            ws_c["A1"] = 10
+            ws_c["B1"] = "=A1*3"
+            wb_c.save(clean_path)
+            wb_c.close()
+
+            def _fake_popen(cmd, **kwargs):
+                outdir = Path(cmd[cmd.index("--outdir") + 1])
+                src_arg = Path(cmd[-1])
+                # Verify original clean_path was passed directly (no stripping copy created)
+                self.assertEqual(src_arg, clean_path.resolve())
+                shutil.copyfile(src_arg, outdir / f"{src_arg.stem}.xlsx")
+                proc = mock.MagicMock()
+                proc.returncode = 0
+                proc.communicate.return_value = ("", "")
+                return proc
+
+            with (
+                mock.patch.object(recalc_xlsx_mod, "find_soffice", return_value="/usr/bin/soffice"),
+                mock.patch.object(recalc_xlsx_mod.subprocess, "Popen", side_effect=_fake_popen),
+            ):
+                rc_clean, payload_clean = self._run_main(
+                    [str(clean_path), "30", "--strip-data-tables", "--output", str(clean_out)]
+                )
+            self.assertEqual(rc_clean, 0, payload_clean)
+            self.assertEqual(payload_clean["status"], "success")
+            self.assertIs(payload_clean["data_tables_stripped"], False)
+            self.assertNotIn("stripped_data_tables", payload_clean)
+            self.assertNotIn("data_table_values_unverified", payload_clean)
+            self.assertTrue(clean_out.exists())
+
+    @_skip_unless_required(
+        recalc_xlsx_mod.find_soffice() is None,
+        "LibreOffice (soffice) is required for real --strip-data-tables regression test",
+    )
+    def test_real_libreoffice_strip_data_tables_one_var_indirect_chain_and_two_var(self) -> None:
+        from openpyxl.worksheet.formula import DataTableFormula
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+
+            # Part A: 1-var indirect-chain What-If data table (edit B1 from 5% -> 8%)
+            src_1v = tmp_p / "indirect_1v.xlsx"
+            out_1v = tmp_p / "indirect_1v_audit.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Model"
+            ws["B1"] = 0.05
+            ws["B2"] = "=100*(1+B1)"
+            ws["E2"] = "=B2"
+            ws["D3"], ws["D4"], ws["D5"] = 0.01, 0.02, 0.03
+            ws["E3"] = DataTableFormula(ref="E3:E5", dt2D=False, r1="B1")
+            wb.save(src_1v)
+            wb.close()
+
+            # Simulate analyst edit via openpyxl (changing B1 from 5% -> 8%, stripping cached values)
+            wb_edit = openpyxl.load_workbook(src_1v)
+            wb_edit["Model"]["B1"] = 0.08
+            wb_edit.save(src_1v)
+            wb_edit.close()
+            orig_1v_bytes = src_1v.read_bytes()
+
+            # Plain --output WITHOUT --strip-data-tables MUST STILL refuse (exit 1, no output created)
+            rc_refuse, payload_refuse = self._run_main([str(src_1v), "30", "--output", str(out_1v)])
+            self.assertEqual(rc_refuse, 1, payload_refuse)
+            self.assertFalse(out_1v.exists())
+            self.assertEqual(src_1v.read_bytes(), orig_1v_bytes)
+
+            # --strip-data-tables --output evaluates regular formulas accurately & blanks E3:E5
+            rc_1v, payload_1v = self._run_main(
+                [str(src_1v), "30", "--strip-data-tables", "--output", str(out_1v)]
+            )
+            self.assertEqual(rc_1v, 0, payload_1v)
+            self.assertEqual(payload_1v["status"], "success")
+            self.assertEqual(payload_1v["total_errors"], 0)
+            self.assertEqual(payload_1v["uncached_formulas"], 0)
+            self.assertEqual(payload_1v["on_disk_uncached_formulas"], 0)
+            self.assertIs(payload_1v["data_tables_stripped"], True)
+            self.assertEqual(payload_1v["stripped_data_tables"], ["Model!E3:E5"])
+            self.assertEqual(payload_1v["data_tables"], ["Model!E3:E5"])
+            self.assertIs(payload_1v["data_table_values_unverified"], True)
+            self.assertIs(payload_1v["lossy_features_inspected"], True)
+            self.assertEqual(payload_1v["source_file"], str(src_1v.resolve()))
+            self.assertEqual(payload_1v["file"], str(out_1v.resolve()))
+            self.assertIn("UNVERIFIED", payload_1v.get("warning", ""))
+            self.assertEqual(src_1v.read_bytes(), orig_1v_bytes)
+
+            wb_v = openpyxl.load_workbook(out_1v, data_only=True)
+            wb_f = openpyxl.load_workbook(out_1v, data_only=False)
+            try:
+                self.assertAlmostEqual(wb_v["Model"]["B2"].value, 108.0, places=6)
+                self.assertAlmostEqual(wb_v["Model"]["E2"].value, 108.0, places=6)
+                for coord in ("E3", "E4", "E5"):
+                    self.assertIsNone(wb_v["Model"][coord].value, f"{coord} cached value must be blank")
+                    self.assertIsNone(wb_f["Model"][coord].value, f"{coord} formula must be blank")
+            finally:
+                wb_v.close()
+                wb_f.close()
+            self.assertEqual(xlsx_scan_mod.inspect_workbook_xml(out_1v)["data_tables"], [])
+            self.assertEqual(xlsx_scan_mod.scan_workbook_formulas(out_1v)["data_table_formulas"], 0)
+
+            # Part B: 2-var What-If data table with stale slave cached values + customXml lossy feature
+            src_2v_raw = tmp_p / "two_var_raw.xlsx"
+            src_2v = tmp_p / "two_var.xlsx"
+            out_2v = tmp_p / "two_var_audit.xlsx"
+            wb2 = openpyxl.Workbook()
+            ws2 = wb2.active
+            ws2.title = "Sensitivity"
+            ws2["A1"] = 12
+            ws2["A2"] = 3
+            ws2["B2"] = "=A1*A2"
+            ws2["C2"], ws2["D2"] = 10, 20
+            ws2["B3"], ws2["B4"] = 2, 3
+            ws2["C3"] = DataTableFormula(ref="C3:D4", dt2D=True, r1="A1", r2="A2")
+            ws2["D3"], ws2["C4"], ws2["D4"] = 999, 888, 777
+            wb2.save(src_2v_raw)
+            wb2.close()
+            with zipfile.ZipFile(src_2v_raw, "r") as zin, zipfile.ZipFile(src_2v, "w") as zout:
+                for item in zin.infolist():
+                    zout.writestr(item.filename, zin.read(item.filename))
+                zout.writestr("customXml/item1.xml", b"<root/>")
+            orig_2v_bytes = src_2v.read_bytes()
+
+            rc_2v, payload_2v = self._run_main(
+                [str(src_2v), "30", "--strip-data-tables", "--output", str(out_2v)]
+            )
+            self.assertEqual(rc_2v, 0, payload_2v)
+            self.assertEqual(payload_2v["status"], "success")
+            self.assertEqual(payload_2v["uncached_formulas"], 0)
+            self.assertIs(payload_2v["data_tables_stripped"], True)
+            self.assertEqual(payload_2v["stripped_data_tables"], ["Sensitivity!C3:D4"])
+            self.assertEqual(payload_2v["lossy_features"], ["connections_or_power_query"])
+            self.assertEqual(src_2v.read_bytes(), orig_2v_bytes)
+
+            wb2_v = openpyxl.load_workbook(out_2v, data_only=True)
+            wb2_f = openpyxl.load_workbook(out_2v, data_only=False)
+            try:
+                self.assertEqual(wb2_v["Sensitivity"]["B2"].value, 36)
+                for coord in ("C3", "D3", "C4", "D4"):
+                    self.assertIsNone(wb2_v["Sensitivity"][coord].value)
+                    self.assertIsNone(wb2_f["Sensitivity"][coord].value)
+            finally:
+                wb2_v.close()
+                wb2_f.close()
+
+    @_skip_unless_required(
+        recalc_xlsx_mod.find_soffice() is None,
+        "LibreOffice (soffice) is required for DCF skeleton + What-If data table end-to-end test",
+    )
+    def test_real_libreoffice_dcf_skeleton_with_what_if_data_table_strip_and_validate_dcf(self) -> None:
+        from openpyxl.worksheet.formula import DataTableFormula
+
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_p = Path(tmp)
+            base_skel = tmp_p / "dcf_base.xlsx"
+            dt_skel = tmp_p / "dcf_native_dt.xlsx"
+            audit_copy = tmp_p / "dcf_native_dt_audit.xlsx"
+
+            subprocess.run(
+                [sys.executable, str(BUILD_DCF_SKELETON_PATH), "--output", str(base_skel), "--case", "2"],
+                check=True,
+                capture_output=True,
+                text=True,
+            )
+            # Get baseline EV & Implied Share Price before input edit
+            rc_base, payload_base = self._run_main([str(base_skel), "30", "--in-place"])
+            self.assertEqual(rc_base, 0, payload_base)
+            wb_base = openpyxl.load_workbook(base_skel, data_only=True)
+            try:
+                old_ev = float(wb_base["DCF"]["C99"].value)
+                old_price = float(wb_base["DCF"]["C108"].value)
+            finally:
+                wb_base.close()
+
+            # Simulate analyst edit (+20% higher LTM/Base Revenue in DCF!C20) + native What-If data table
+            shutil.copy2(base_skel, dt_skel)
+            wb = openpyxl.load_workbook(dt_skel)
+            orig_base_rev = float(wb["DCF"]["C20"].value)
+            wb["DCF"]["C20"] = orig_base_rev * 1.20
+            ws_dt = wb.create_sheet("WhatIfSens")
+            ws_dt["A1"] = "Base Implied Price"
+            ws_dt["B1"] = "=DCF!C108"
+            ws_dt["C2"], ws_dt["D2"] = 0.09, 0.11
+            ws_dt["B3"], ws_dt["B4"] = 0.02, 0.03
+            ws_dt["C3"] = DataTableFormula(ref="C3:D4", dt2D=True, r1="DCF!C21", r2="DCF!C69")
+            wb.save(dt_skel)
+            wb.close()
+            orig_dt_bytes = dt_skel.read_bytes()
+
+            # 1. validate_dcf.py directly on uncached native-table copy fails with tailored --strip-data-tables hint
+            res_uncached = validate_dcf_mod.validate_dcf_model(str(dt_skel))
+            self.assertEqual(res_uncached["status"], "FAIL", res_uncached)
+            self.assertTrue(
+                any(
+                    "--strip-data-tables --output" in err and "SUMPRODUCT" in err
+                    for err in res_uncached["errors"]
+                ),
+                res_uncached["errors"],
+            )
+
+            # 2. recalc_xlsx.py --strip-data-tables --output evaluates all non-sensitivity DCF formulas cleanly
+            rc_strip, payload_strip = self._run_main(
+                [str(dt_skel), "30", "--strip-data-tables", "--output", str(audit_copy)]
+            )
+            self.assertEqual(rc_strip, 0, payload_strip)
+            self.assertEqual(payload_strip["status"], "success")
+            self.assertEqual(payload_strip["total_errors"], 0)
+            self.assertEqual(payload_strip["uncached_formulas"], 0)
+            self.assertIs(payload_strip["data_tables_stripped"], True)
+            self.assertEqual(payload_strip["stripped_data_tables"], ["WhatIfSens!C3:D4"])
+            self.assertIs(payload_strip["data_table_values_unverified"], True)
+            self.assertEqual(dt_skel.read_bytes(), orig_dt_bytes)
+
+            # 3. validate_dcf.py on throwaway copy returns PASS (0 errors) with updated EV & Price Target
+            res_audit = validate_dcf_mod.validate_dcf_model(str(audit_copy))
+            self.assertEqual(res_audit["status"], "PASS", res_audit)
+            self.assertEqual(res_audit["error_count"], 0, res_audit["errors"])
+
+            wb_audit = openpyxl.load_workbook(audit_copy, data_only=True)
+            try:
+                new_ev = float(wb_audit["DCF"]["C99"].value)
+                new_price = float(wb_audit["DCF"]["C108"].value)
+                self.assertGreater(new_ev, old_ev)
+                self.assertGreater(new_price, old_price)
+                self.assertAlmostEqual(float(wb_audit["WhatIfSens"]["B1"].value), new_price, places=6)
+                for coord in ("C3", "D3", "C4", "D4"):
+                    self.assertIsNone(wb_audit["WhatIfSens"][coord].value)
+            finally:
+                wb_audit.close()
+
+            # Native source workbook still retains its What-If data table for Microsoft Excel
+            self.assertEqual(
+                xlsx_scan_mod.inspect_workbook_xml(dt_skel)["data_tables"],
+                ["WhatIfSens!C3:D4"],
+            )
 
     def test_plain_text_na_cell_not_flagged_while_error_cell_and_formula_na_fail(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
@@ -3683,6 +4127,15 @@ class TestValidateDcf(unittest.TestCase):
             self.assertEqual(results["status"], "FAIL", results)
             self.assertTrue(any("Total formulas: 1" in i for i in results["info"]), results["info"])
             self.assertTrue(any("Uncached formulas: 1" in i for i in results["info"]), results["info"])
+            self.assertTrue(
+                any(
+                    "Plain --in-place and --output refuse What-If data tables" in e
+                    and "--strip-data-tables --output" in e
+                    and "SUMPRODUCT" in e
+                    for e in results["errors"]
+                ),
+                results["errors"],
+            )
 
     def test_current_and_market_enterprise_value_rows_do_not_mask_dcf_ev(self) -> None:
         for ev_label in ("Enterprise Value", "Implied Enterprise Value"):

@@ -10,6 +10,7 @@ stay strictly consistent across all QA tools.
 
 from __future__ import annotations
 
+import io
 import itertools
 import posixpath
 import re
@@ -429,6 +430,224 @@ def inspect_workbook_xml(xlsx_path: Path) -> dict[str, Any]:
         raise WorkbookLoadError(
             f"Failed to inspect workbook '{xlsx_path}' XML (What-If data tables / uncached formulas): {exc}"
         ) from exc
+
+
+_CELL_COORD_RE = re.compile(r"^\$?([A-Za-z]{1,3})\$?([1-9][0-9]*)$")
+_MC_IGNORABLE_ATTR = "{http://schemas.openxmlformats.org/markup-compatibility/2006}Ignorable"
+
+
+def _parse_a1_coord(coord: str) -> tuple[int, int] | None:
+    """Parse an A1 cell coordinate (e.g. 'E3' or '$E$3') into (col_idx, row_idx)."""
+    match = _CELL_COORD_RE.fullmatch(coord.strip())
+    if not match:
+        return None
+    col_str, row_str = match.group(1), match.group(2)
+    col_idx = 0
+    for ch in col_str.upper():
+        col_idx = col_idx * 26 + (ord(ch) - ord("A") + 1)
+    row_idx = int(row_str)
+    if not (1 <= row_idx <= EXCEL_MAX_ROW and 1 <= col_idx <= EXCEL_MAX_COL):
+        return None
+    return col_idx, row_idx
+
+
+def _parse_a1_rect(ref: str) -> tuple[int, int, int, int] | None:
+    """Parse an A1 cell or range ref ('E3' or 'E3:E5') into (min_col, min_row, max_col, max_row)."""
+    parts = [part.strip() for part in ref.strip().split(":")]
+    if len(parts) == 1:
+        pt = _parse_a1_coord(parts[0])
+        if pt is None:
+            return None
+        return pt[0], pt[1], pt[0], pt[1]
+    if len(parts) == 2:
+        p1 = _parse_a1_coord(parts[0])
+        p2 = _parse_a1_coord(parts[1])
+        if p1 is None or p2 is None:
+            return None
+        return min(p1[0], p2[0]), min(p1[1], p2[1]), max(p1[0], p2[0]), max(p1[1], p2[1])
+    return None
+
+
+def _collect_xml_namespaces(raw_bytes: bytes) -> list[tuple[str, str]]:
+    """Collect ordered (prefix, uri) namespace declarations from an XML byte stream."""
+    ns_pairs: list[tuple[str, str]] = []
+    seen: set[tuple[str, str]] = set()
+    for _, pair in ET.iterparse(io.BytesIO(raw_bytes), events=("start-ns",)):
+        prefix, uri = pair
+        key = (prefix, uri)
+        if key not in seen:
+            seen.add(key)
+            ns_pairs.append(key)
+    return ns_pairs
+
+
+def _used_xml_namespace_uris(root: ET.Element) -> set[str]:
+    """Return all namespace URIs referenced in element tags or attribute names under *root*."""
+    uris: set[str] = set()
+    for elem in root.iter():
+        if elem.tag.startswith("{"):
+            uris.add(elem.tag[1:].split("}", 1)[0])
+        for attr_name in elem.attrib:
+            if attr_name.startswith("{"):
+                uris.add(attr_name[1:].split("}", 1)[0])
+    return uris
+
+
+def _serialize_xml_preserving_namespaces(root: ET.Element, raw_bytes: bytes) -> bytes:
+    """Serialize *root* to UTF-8 XML preserving original namespace prefixes without global leaks."""
+    ns_pairs = _collect_xml_namespaces(raw_bytes)
+    if _MC_IGNORABLE_ATTR in root.attrib:
+        prefix_to_uri = {prefix: uri for prefix, uri in ns_pairs if prefix}
+        used_uris = _used_xml_namespace_uris(root)
+        kept = [
+            tok
+            for tok in root.attrib[_MC_IGNORABLE_ATTR].split()
+            if prefix_to_uri.get(tok) in used_uris
+        ]
+        if kept:
+            root.attrib[_MC_IGNORABLE_ATTR] = " ".join(kept)
+        else:
+            del root.attrib[_MC_IGNORABLE_ATTR]
+
+    ns_map = getattr(ET, "_namespace_map", None)
+    saved_ns_map = dict(ns_map) if isinstance(ns_map, dict) else None
+    try:
+        for prefix, uri in ns_pairs:
+            ET.register_namespace(prefix, uri)
+        return ET.tostring(root, encoding="utf-8", xml_declaration=True)
+    finally:
+        if isinstance(ns_map, dict) and saved_ns_map is not None:
+            ns_map.clear()
+            ns_map.update(saved_ns_map)
+
+
+def strip_workbook_data_tables(src_path: Path, dst_path: Path) -> list[str]:
+    """Write an OOXML copy of *src_path* to *dst_path* with What-If data-table cells blanked.
+
+    Removes every ``<c>`` cell's formula/value/type inside every ``<f t="dataTable" ref="...">``
+    rectangle (preserving ``r`` and ``s`` style attributes so layout is unchanged), drops
+    ``xl/calcChain.xml`` (and any dangling calcChain content-type/relationship references), and
+    copies all other worksheets and non-data-table formulas verbatim.
+
+    Returns the ordered list of stripped data-table locations (``Sheet!ref``), matching
+    ``inspect_workbook_xml(src_path)["data_tables"]``. Raises ``WorkbookLoadError`` on non-OOXML
+    inputs, corrupt archives, or malformed XML without leaving a partial ``dst_path``.
+    """
+    if src_path.suffix.lower() not in OOXML_ZIP_SUFFIXES:
+        raise WorkbookLoadError(
+            f"strip_workbook_data_tables only supports OOXML workbooks "
+            f"({', '.join(OOXML_ZIP_SUFFIXES)}), got '{src_path}'."
+        )
+
+    stripped_by_entry: dict[str, list[str]] = {}
+    try:
+        with zipfile.ZipFile(src_path, "r") as src_zf:
+            infos = src_zf.infolist()
+            titles = _sheet_titles_by_xml_path(src_zf)
+            has_calc_chain = any(
+                info.filename.replace("\\", "/").lstrip("/").lower() == "xl/calcchain.xml"
+                for info in infos
+            )
+
+            with zipfile.ZipFile(dst_path, "w", compression=zipfile.ZIP_DEFLATED) as dst_zf:
+                for info in infos:
+                    name = info.filename
+                    low = name.replace("\\", "/").lstrip("/").lower()
+                    if low == "xl/calcchain.xml":
+                        continue
+
+                    raw_bytes = src_zf.read(name)
+                    out_bytes = raw_bytes
+
+                    if low.startswith("xl/worksheets/") and low.endswith(".xml"):
+                        sheet_label = titles.get(name, Path(name).stem)
+                        root = ET.fromstring(raw_bytes)
+                        rects: list[tuple[int, int, int, int]] = []
+                        direct_cells: set[int] = set()
+                        entry_locs: list[str] = []
+
+                        for elem in root.iter():
+                            if _local_tag(elem.tag) != "c":
+                                continue
+                            cell_r = elem.attrib.get("r")
+                            for child in elem:
+                                if _local_tag(child.tag) == "f" and child.attrib.get("t") == "dataTable":
+                                    dt_ref = child.attrib.get("ref") or cell_r or "dataTable"
+                                    entry_locs.append(f"{sheet_label}!{dt_ref}")
+                                    direct_cells.add(id(elem))
+                                    raw_ref = child.attrib.get("ref")
+                                    if raw_ref:
+                                        parsed_rect = _parse_a1_rect(raw_ref)
+                                        if parsed_rect is not None:
+                                            rects.append(parsed_rect)
+                                    if cell_r:
+                                        parsed_pt = _parse_a1_coord(cell_r)
+                                        if parsed_pt is not None:
+                                            rects.append((parsed_pt[0], parsed_pt[1], parsed_pt[0], parsed_pt[1]))
+
+                        if entry_locs:
+                            stripped_by_entry[name] = entry_locs
+                            for elem in root.iter():
+                                if _local_tag(elem.tag) != "c":
+                                    continue
+                                in_dt = id(elem) in direct_cells
+                                if not in_dt and rects:
+                                    cell_r = elem.attrib.get("r")
+                                    if cell_r:
+                                        parsed_pt = _parse_a1_coord(cell_r)
+                                        if parsed_pt is not None:
+                                            c_idx, r_idx = parsed_pt
+                                            for min_c, min_r, max_c, max_r in rects:
+                                                if min_c <= c_idx <= max_c and min_r <= r_idx <= max_r:
+                                                    in_dt = True
+                                                    break
+                                if in_dt:
+                                    for child in list(elem):
+                                        elem.remove(child)
+                                    elem.text = None
+                                    elem.attrib.pop("t", None)
+                            out_bytes = _serialize_xml_preserving_namespaces(root, raw_bytes)
+                    elif has_calc_chain and low == "[content_types].xml":
+                        root = ET.fromstring(raw_bytes)
+                        changed = False
+                        for child in list(root):
+                            if _local_tag(child.tag) == "Override":
+                                part_name = (child.attrib.get("PartName") or "").strip().lstrip("/").lower()
+                                if part_name == "xl/calcchain.xml":
+                                    root.remove(child)
+                                    changed = True
+                        if changed:
+                            out_bytes = _serialize_xml_preserving_namespaces(root, raw_bytes)
+                    elif has_calc_chain and low == "xl/_rels/workbook.xml.rels":
+                        root = ET.fromstring(raw_bytes)
+                        changed = False
+                        for child in list(root):
+                            if _local_tag(child.tag) == "Relationship":
+                                target = (child.attrib.get("Target") or "").strip()
+                                if target:
+                                    norm = (
+                                        target.lstrip("/")
+                                        if target.startswith("/")
+                                        else posixpath.normpath(posixpath.join("xl", target))
+                                    )
+                                    if norm.lower() == "xl/calcchain.xml":
+                                        root.remove(child)
+                                        changed = True
+                        if changed:
+                            out_bytes = _serialize_xml_preserving_namespaces(root, raw_bytes)
+
+                    dst_zf.writestr(name, out_bytes, compress_type=info.compress_type)
+    except (zipfile.BadZipFile, ET.ParseError, KeyError, OSError) as exc:
+        if dst_path.exists():
+            dst_path.unlink(missing_ok=True)
+        raise WorkbookLoadError(
+            f"Failed to strip What-If data tables from workbook '{src_path}': {exc}"
+        ) from exc
+
+    stripped_locations: list[str] = []
+    for entry in sorted(stripped_by_entry):
+        stripped_locations.extend(stripped_by_entry[entry])
+    return stripped_locations
 
 
 def scan_workbook_formulas(
