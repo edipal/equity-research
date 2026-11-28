@@ -7,13 +7,17 @@ Usage:
         [--allow-unrecalculated] [--check-only | --in-place | --output PATH]
 
 By default (and with --check-only), recalculates in an isolated temporary directory
-and scans for formula errors without modifying the input file on disk. Pass --in-place
-to atomically replace an .xlsx file with its LibreOffice-recalculated copy, or
---output PATH to write the recalculated .xlsx to a separate path.
+and scans for formula errors without modifying the input file on disk (reporting
+`data_table_values_unverified: true` when Excel What-If data tables are present).
+Pass --in-place to atomically replace a clean .xlsx file with its LibreOffice-recalculated
+copy (refuses non-.xlsx files, What-If data tables, and LibreOffice-lossy Excel features),
+or --output PATH to write the recalculated .xlsx to a separate path (refuses What-If data
+tables, which LibreOffice converts to Excel-incompatible TABLE(...) formulas and
+miscalculates on indirect chains; allows other lossy features with warnings).
 
 Outputs a JSON report to stdout and exits:
     0 - status "success" (zero errors, all formula cells verified or --allow-unrecalculated)
-    1 - status "errors_found" or "error" (formula errors, missing/corrupt file, LibreOffice failure/timeout)
+    1 - status "errors_found" or "error" (formula errors, write refusal, missing/corrupt file, LibreOffice failure/timeout)
     2 - status "unverified" or CLI usage error (uncached formulas without LibreOffice recalculation)
 """
 
@@ -110,7 +114,12 @@ def build_parser() -> argparse.ArgumentParser:
     mode_group.add_argument(
         "--output",
         metavar="PATH",
-        help="Write the recalculated .xlsx workbook to PATH without modifying the input file.",
+        help=(
+            "Write the recalculated .xlsx workbook to PATH without modifying the input file "
+            "(refuses Excel What-If data tables, which LibreOffice converts to incompatible "
+            "TABLE(...) formulas and miscalculates on indirect chains; allows other lossy "
+            "features with warnings)."
+        ),
     )
     return parser
 
@@ -441,10 +450,11 @@ def main(argv: list[str] | None = None) -> int:
     err_source_file = xlsx_path if args.output else None
 
     # Single streaming OOXML pass to (1) detect Excel What-If data tables (<f t="dataTable">)
-    # and LibreOffice-lossy Excel features before any in-place overwrite, and (2) count on-disk
-    # uncached formulas without re-opening the input workbook twice in openpyxl after LibreOffice
-    # runs in check-only mode. Fail closed on corrupt OOXML zip/XML when an in-place overwrite
-    # is requested; in non-destructive read-only or separate --output modes, warn and proceed.
+    # before any write (--in-place or --output) and LibreOffice-lossy Excel features before any
+    # in-place overwrite, and (2) count on-disk uncached formulas without re-opening the input
+    # workbook twice in openpyxl after LibreOffice runs in check-only mode. Fail closed on corrupt
+    # OOXML zip/XML in any write mode (--in-place or --output); in read-only --check-only mode,
+    # warn and proceed.
     warnings: list[str] = []
     data_table_locs: list[str] = []
     lossy_features: list[str] = []
@@ -463,9 +473,9 @@ def main(argv: list[str] | None = None) -> int:
         )
     except WorkbookLoadError as exc:
         xml_inspection_failed = True
-        if is_in_place:
+        if dest_path is not None:
             return _fail(
-                xlsx_path,
+                dest_path,
                 str(exc),
                 source_file=err_source_file,
                 extra={"lossy_features_inspected": False},
@@ -486,7 +496,7 @@ def main(argv: list[str] | None = None) -> int:
         locs_preview = ", ".join(data_table_locs[:5])
         if len(data_table_locs) > 5:
             locs_preview += f" (+{len(data_table_locs) - 5} more)"
-        if is_in_place:
+        if dest_path is not None:
             extra_dt: dict = {
                 "data_tables": data_table_locs,
                 "lossy_features_inspected": lossy_features_inspected,
@@ -495,28 +505,43 @@ def main(argv: list[str] | None = None) -> int:
                 extra_dt["lossy_features"] = lossy_features
             if lossy_feature_details:
                 extra_dt["lossy_feature_details"] = lossy_feature_details
+            action_desc = (
+                f"overwrite '{xlsx_path.name}' in place"
+                if is_in_place
+                else f"write LibreOffice-recalculated output '{dest_path.name}' from '{xlsx_path.name}'"
+            )
             return _fail(
-                xlsx_path,
+                dest_path,
                 (
-                    f"Refusing to overwrite '{xlsx_path.name}' in place because it contains "
+                    f"Refusing to {action_desc} because it contains "
                     f"Excel What-If data table(s) ({locs_preview}). LibreOffice re-export "
-                    "converts Excel What-If data tables into incompatible TABLE(...) formulas. "
-                    "Use the default non-destructive check (--check-only) for safe read-only "
-                    "auditing, or pass --output <new.xlsx> if a re-exported copy is explicitly desired."
+                    "converts Excel What-If data tables (<f t=\"dataTable\">) into Calc-only "
+                    "TABLE(...) formulas that Microsoft Excel cannot evaluate AND miscalculates "
+                    "indirect formula chains to flat base values. Replace the What-If data "
+                    "table(s) with explicit live formulas (e.g., SUMPRODUCT sensitivity formulas) "
+                    "before recalculating with LibreOffice, recalculate in native Microsoft Excel, "
+                    "or use the default non-destructive check (--check-only) for read-only "
+                    "auditing (noting that data-table cells remain unverified by LibreOffice)."
                 ),
                 source_file=err_source_file,
                 extra=extra_dt,
             )
-        if args.output:
-            warnings.append(
-                f"Input workbook contains Excel What-If data table(s) ({locs_preview}); "
-                "LibreOffice re-export converts What-If data tables into Calc TABLE(...) formulas "
-                "in the --output copy (the original input file was left untouched)."
-            )
         elif soffice is not None and is_check_only:
             warnings.append(
                 f"Input workbook contains Excel What-If data table(s) ({locs_preview}); "
-                "audited in a temporary copy without modifying the input file."
+                "audited in a temporary copy without modifying the input file. "
+                "LibreOffice converts <f t=\"dataTable\"> into Calc-only TABLE(...) formulas "
+                "and miscalculates indirect chains to flat base values, so What-If data-table "
+                "sensitivity cells are UNVERIFIED by LibreOffice and must be read from original "
+                "Excel-cached values (if unchanged) or rebuilt with explicit live formulas "
+                "(e.g., SUMPRODUCT)."
+            )
+        elif is_check_only:
+            warnings.append(
+                f"Input workbook contains Excel What-If data table(s) ({locs_preview}); "
+                "What-If data-table sensitivity cells are UNVERIFIED by LibreOffice and must be "
+                "recalculated in native Microsoft Excel or rebuilt with explicit live formulas "
+                "(e.g., SUMPRODUCT)."
             )
 
     if lossy_features:
@@ -620,11 +645,19 @@ def main(argv: list[str] | None = None) -> int:
         on_disk_uncached = scan["uncached_formulas"]
 
     if is_check_only and recalculated and on_disk_uncached is not None and on_disk_uncached > 0:
-        warnings.append(
-            f"Input file on disk still has {on_disk_uncached} uncached formula(s) "
-            "(audited in temporary copy only); run with --in-place or --output <recalc.xlsx> "
-            "before reading with openpyxl(data_only=True) or validate_dcf.py."
-        )
+        if data_table_locs:
+            warnings.append(
+                f"Input file on disk still has {on_disk_uncached} uncached formula(s) "
+                "(audited in temporary copy only); replace What-If data table(s) with explicit "
+                "live formulas before running --in-place or --output, or recalculate in native "
+                "Microsoft Excel before reading with openpyxl(data_only=True) or validate_dcf.py."
+            )
+        else:
+            warnings.append(
+                f"Input file on disk still has {on_disk_uncached} uncached formula(s) "
+                "(audited in temporary copy only); run with --in-place or --output <recalc.xlsx> "
+                "before reading with openpyxl(data_only=True) or validate_dcf.py."
+            )
 
     if scan["total_errors"] > 0:
         status = "errors_found"
@@ -652,6 +685,8 @@ def main(argv: list[str] | None = None) -> int:
     }
     if data_table_locs:
         result["data_tables"] = data_table_locs
+    if data_table_locs or scan["data_table_formulas"] > 0:
+        result["data_table_values_unverified"] = True
     if lossy_features:
         result["lossy_features"] = lossy_features
     if lossy_feature_details:

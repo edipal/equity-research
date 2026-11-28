@@ -1220,6 +1220,8 @@ class TestRecalcXlsx(unittest.TestCase):
             self.assertEqual(payload_scan["total_formulas"], 2)  # B2 + C3 DataTableFormula
             self.assertEqual(payload_scan["uncached_formulas"], 2)
             self.assertEqual(payload_scan["data_table_formulas"], 1)
+            self.assertEqual(payload_scan["data_tables"], ["Sensitivity!C3:D4"])
+            self.assertIs(payload_scan["data_table_values_unverified"], True)
             self.assertEqual(path.read_bytes(), orig_bytes)
 
             # 3. Explicit --in-place with soffice: MUST REFUSE to overwrite and never call Popen
@@ -1231,12 +1233,68 @@ class TestRecalcXlsx(unittest.TestCase):
             mock_popen.assert_not_called()
             self.assertEqual(rc_inplace, 1, payload_inplace)
             self.assertEqual(payload_inplace["status"], "error")
+            self.assertEqual(payload_inplace["data_tables"], ["Sensitivity!C3:D4"])
+            self.assertIs(payload_inplace["lossy_features_inspected"], True)
             self.assertIn("What-If data table", payload_inplace["message"])
+            self.assertIn("TABLE(...)", payload_inplace["message"])
+            self.assertIn("flat base values", payload_inplace["message"])
+            self.assertIn("SUMPRODUCT", payload_inplace["message"])
+            self.assertIn("Microsoft Excel", payload_inplace["message"])
             self.assertIn("--check-only", payload_inplace["message"])
-            self.assertIn("--output", payload_inplace["message"])
+            self.assertNotIn("--output", payload_inplace["message"])
             self.assertEqual(path.read_bytes(), orig_bytes)
 
-            # 4. Default mode, --check-only, and --output work safely without modifying original input
+            # 4. Separate --output with soffice: MUST ALSO REFUSE without invoking LibreOffice or creating out_path
+            with (
+                mock.patch.object(recalc_xlsx_mod, "find_soffice", return_value="/usr/bin/soffice"),
+                mock.patch.object(recalc_xlsx_mod.subprocess, "Popen") as mock_popen_out,
+            ):
+                rc_out, payload_out = self._run_main([str(path), "--output", str(out_path)])
+            mock_popen_out.assert_not_called()
+            self.assertEqual(rc_out, 1, payload_out)
+            self.assertEqual(payload_out["status"], "error")
+            self.assertEqual(payload_out["file"], str(out_path.resolve()))
+            self.assertEqual(payload_out["source_file"], str(path.resolve()))
+            self.assertFalse(payload_out["recalculated_with_libreoffice"])
+            self.assertEqual(payload_out["data_tables"], ["Sensitivity!C3:D4"])
+            self.assertIs(payload_out["lossy_features_inspected"], True)
+            self.assertIn("What-If data table", payload_out["message"])
+            self.assertIn("TABLE(...)", payload_out["message"])
+            self.assertIn("flat base values", payload_out["message"])
+            self.assertIn("SUMPRODUCT", payload_out["message"])
+            self.assertIn("Microsoft Excel", payload_out["message"])
+            self.assertFalse(out_path.exists())
+            self.assertEqual(path.read_bytes(), orig_bytes)
+
+            # 4b. Pre-existing --output target MUST NOT be overwritten when data_tables refusal fires;
+            #     and combined data_tables + lossy_features reports both fields on refusal.
+            out_path.write_bytes(b"SENTINEL_DO_NOT_OVERWRITE")
+            combo_path = Path(tmp) / "what_if_and_customxml.xlsx"
+            with zipfile.ZipFile(path, "r") as zin:
+                combo_entries = {name: zin.read(name) for name in zin.namelist()}
+            combo_entries["customXml/item1.xml"] = b"<SensitivityLabel/>"
+            with zipfile.ZipFile(combo_path, "w", compression=zipfile.ZIP_DEFLATED) as zout:
+                for name, data in combo_entries.items():
+                    zout.writestr(name, data)
+            with (
+                mock.patch.object(recalc_xlsx_mod, "find_soffice", return_value="/usr/bin/soffice"),
+                mock.patch.object(recalc_xlsx_mod.subprocess, "Popen") as mock_popen_combo,
+            ):
+                rc_combo, payload_combo = self._run_main([str(combo_path), "--output", str(out_path)])
+            mock_popen_combo.assert_not_called()
+            self.assertEqual(rc_combo, 1, payload_combo)
+            self.assertEqual(payload_combo["status"], "error")
+            self.assertEqual(payload_combo["source_file"], str(combo_path.resolve()))
+            self.assertEqual(payload_combo["data_tables"], ["Sensitivity!C3:D4"])
+            self.assertEqual(payload_combo["lossy_features"], ["connections_or_power_query"])
+            self.assertEqual(
+                payload_combo["lossy_feature_details"],
+                {"connections_or_power_query": ["customXml/item1.xml"]},
+            )
+            self.assertIs(payload_combo["lossy_features_inspected"], True)
+            self.assertEqual(out_path.read_bytes(), b"SENTINEL_DO_NOT_OVERWRITE")
+
+            # 5. Default mode and --check-only work non-destructively with data_table_values_unverified warning
             def fake_popen(cmd, **kwargs):
                 outdir = Path(cmd[cmd.index("--outdir") + 1])
                 converted = outdir / f"{path.stem}.xlsx"
@@ -1256,16 +1314,13 @@ class TestRecalcXlsx(unittest.TestCase):
                     self.assertTrue(payload_chk["check_only"])
                     self.assertFalse(payload_chk["modified_file"])
                     self.assertEqual(payload_chk["data_table_formulas"], 1)
+                    self.assertEqual(payload_chk["data_tables"], ["Sensitivity!C3:D4"])
+                    self.assertIs(payload_chk["data_table_values_unverified"], True)
                     self.assertIn("What-If data table", payload_chk.get("warning", ""))
+                    self.assertIn("TABLE(...)", payload_chk.get("warning", ""))
+                    self.assertIn("flat base values", payload_chk.get("warning", ""))
+                    self.assertIn("UNVERIFIED", payload_chk.get("warning", ""))
                     self.assertEqual(path.read_bytes(), orig_bytes)
-
-                rc_out, payload_out = self._run_main([str(path), "--output", str(out_path)])
-                self.assertEqual(rc_out, 0, payload_out)
-                self.assertTrue(payload_out["modified_file"])
-                self.assertEqual(payload_out["data_table_formulas"], 1)
-                self.assertTrue(out_path.exists())
-                self.assertIn("TABLE(...)", payload_out.get("warning", ""))
-                self.assertEqual(path.read_bytes(), orig_bytes)
 
     def test_what_if_data_table_refuses_same_path_output_flag(self) -> None:
         from openpyxl.worksheet.formula import DataTableFormula
@@ -1719,21 +1774,102 @@ class TestRecalcXlsx(unittest.TestCase):
 
             orig_bytes = path.read_bytes()
 
-            # Both --check-only and --output MUST report data_table_formulas == 1 and data_tables
-            # even though LibreOffice converts <f t="dataTable"> into Calc TABLE(...) formulas.
+            # --check-only MUST report data_table_formulas == 1, data_tables, and data_table_values_unverified
+            # even though LibreOffice converts <f t="dataTable"> into Calc TABLE(...) formulas in the temp copy.
             rc_chk, payload_chk = self._run_main([str(path), "30", "--check-only"])
             self.assertEqual(rc_chk, 0, payload_chk)
             self.assertTrue(payload_chk["recalculated_with_libreoffice"])
             self.assertEqual(payload_chk["data_table_formulas"], 1)
             self.assertEqual(payload_chk["data_tables"], ["Sensitivity!C3:D4"])
+            self.assertIs(payload_chk["data_table_values_unverified"], True)
+            self.assertIn("UNVERIFIED", payload_chk.get("warning", ""))
+            self.assertIn("TABLE(...)", payload_chk.get("warning", ""))
+            self.assertIn("flat base values", payload_chk.get("warning", ""))
             self.assertEqual(path.read_bytes(), orig_bytes)
 
+            # --output MUST refuse (exit 1) without invoking LibreOffice or creating out_path
             rc_out, payload_out = self._run_main([str(path), "30", "--output", str(out_path)])
-            self.assertEqual(rc_out, 0, payload_out)
-            self.assertTrue(payload_out["recalculated_with_libreoffice"])
-            self.assertEqual(payload_out["data_table_formulas"], 1)
+            self.assertEqual(rc_out, 1, payload_out)
+            self.assertEqual(payload_out["status"], "error")
+            self.assertFalse(payload_out["recalculated_with_libreoffice"])
+            self.assertEqual(payload_out["source_file"], str(path.resolve()))
             self.assertEqual(payload_out["data_tables"], ["Sensitivity!C3:D4"])
-            self.assertTrue(out_path.exists())
+            self.assertIs(payload_out["lossy_features_inspected"], True)
+            self.assertFalse(out_path.exists())
+            self.assertEqual(path.read_bytes(), orig_bytes)
+
+    @_skip_unless_required(
+        recalc_xlsx_mod.find_soffice() is None,
+        "LibreOffice (soffice) is required for indirect-chain What-If data table regression test",
+    )
+    def test_real_libreoffice_indirect_chain_what_if_data_table_refuses_output_instead_of_flat_values(
+        self,
+    ) -> None:
+        from openpyxl.worksheet.formula import DataTableFormula
+
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "indirect_chain_dt.xlsx"
+            out_path = Path(tmp) / "indirect_chain_dt_out.xlsx"
+            wb = openpyxl.Workbook()
+            ws = wb.active
+            ws.title = "Model"
+            # Indirect-chain 1-var What-If data table repro:
+            # B1 = 5% base growth, B2 = 100*(1+B1) = 105, E2 = B2 (indirect link),
+            # D3:D5 = 1%/2%/3%, E3:E5 = 1-var column data table on B1 (true values: 101/102/103;
+            # LibreOffice --convert-to xlsx silently turns this into TABLE(...) with flat 105/105/105).
+            ws["B1"] = 0.05
+            ws["B2"] = "=100*(1+B1)"
+            ws["E2"] = "=B2"
+            ws["D3"] = 0.01
+            ws["D4"] = 0.02
+            ws["D5"] = 0.03
+            ws["E3"] = DataTableFormula(ref="E3:E5", dt2D=False, r1="B1")
+            wb.save(path)
+            wb.close()
+
+            orig_bytes = path.read_bytes()
+
+            # 1. XML pre-scan detects the 1-var data table range
+            self.assertEqual(
+                xlsx_scan_mod.inspect_workbook_xml(path)["data_tables"],
+                ["Model!E3:E5"],
+            )
+
+            # 2. --output MUST refuse cleanly instead of silently writing flat 105/105/105 TABLE(...) values
+            rc_out, payload_out = self._run_main([str(path), "30", "--output", str(out_path)])
+            self.assertEqual(rc_out, 1, payload_out)
+            self.assertEqual(payload_out["status"], "error")
+            self.assertFalse(payload_out["recalculated_with_libreoffice"])
+            self.assertEqual(payload_out["file"], str(out_path.resolve()))
+            self.assertEqual(payload_out["source_file"], str(path.resolve()))
+            self.assertEqual(payload_out["data_tables"], ["Model!E3:E5"])
+            self.assertIs(payload_out["lossy_features_inspected"], True)
+            self.assertIn("TABLE(...)", payload_out["message"])
+            self.assertIn("flat base values", payload_out["message"])
+            self.assertIn("SUMPRODUCT", payload_out["message"])
+            self.assertFalse(out_path.exists())
+            self.assertEqual(path.read_bytes(), orig_bytes)
+
+            # 3. --in-place MUST refuse cleanly and leave input byte-identical
+            rc_ip, payload_ip = self._run_main([str(path), "30", "--in-place"])
+            self.assertEqual(rc_ip, 1, payload_ip)
+            self.assertEqual(payload_ip["status"], "error")
+            self.assertFalse(payload_ip["recalculated_with_libreoffice"])
+            self.assertEqual(payload_ip["data_tables"], ["Model!E3:E5"])
+            self.assertEqual(path.read_bytes(), orig_bytes)
+
+            # 4. Default non-destructive --check-only audits standard formulas while flagging data_table_values_unverified
+            rc_chk, payload_chk = self._run_main([str(path), "30"])
+            self.assertEqual(rc_chk, 0, payload_chk)
+            self.assertEqual(payload_chk["status"], "success")
+            self.assertTrue(payload_chk["check_only"])
+            self.assertFalse(payload_chk["modified_file"])
+            self.assertTrue(payload_chk["recalculated_with_libreoffice"])
+            self.assertEqual(payload_chk["data_tables"], ["Model!E3:E5"])
+            self.assertIs(payload_chk["data_table_values_unverified"], True)
+            self.assertIn("UNVERIFIED", payload_chk.get("warning", ""))
+            self.assertIn("flat base values", payload_chk.get("warning", ""))
+            self.assertIn("replace What-If data table(s)", payload_chk.get("warning", ""))
             self.assertEqual(path.read_bytes(), orig_bytes)
 
     def test_plain_text_na_cell_not_flagged_while_error_cell_and_formula_na_fail(self) -> None:
