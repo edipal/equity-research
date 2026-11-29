@@ -181,6 +181,11 @@ def build_parser() -> argparse.ArgumentParser:
         help="Downgrade uncached Excel formulas from UNVERIFIED (exit 2) to WARN.",
     )
     parser.add_argument(
+        "--verify-sec-live",
+        action="store_true",
+        help="Fetch live SEC EDGAR companyfacts directly (bypassing local data/*companyfacts*.json) and emit HIST.SEC.INTEGRITY verifying local committed SEC facts match live EDGAR.",
+    )
+    parser.add_argument(
         "--workers",
         type=_positive_int,
         default=4,
@@ -198,6 +203,7 @@ def verify_single_company(
     market_client: MarketClient,
     tolerance_pct: float = 0.01,
     allow_unrecalculated: bool = False,
+    verify_sec_live: bool = False,
     repo_root: Path = REPO_ROOT,
 ) -> CompanyReport:
     """Validate a single company directory across selected pillars."""
@@ -299,6 +305,7 @@ def verify_single_company(
             sec_client=sec_client,
             market_client=market_client,
             tolerance_pct=tolerance_pct,
+            verify_sec_live=verify_sec_live,
         )
         for chk in hist_checks:
             report.add_check(chk)
@@ -350,6 +357,8 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.company_dir is not None and (args.all or not args.ticker or len(args.ticker) != 1):
         parser.error("--company-dir can only be used with a single --ticker.")
+    if args.verify_sec_live and args.offline:
+        parser.error("--verify-sec-live cannot be combined with --offline.")
 
     companies_root = REPO_ROOT / "research" / "companies"
     targets: list[tuple[str, Path]] = []
@@ -378,6 +387,7 @@ def main(argv: list[str] | None = None) -> int:
         mode={
             "offline": bool(args.offline),
             "use_disk_cache": bool(args.use_disk_cache),
+            "verify_sec_live": bool(args.verify_sec_live),
             "cache_used": False,
             "pillars": list(args.pillars),
             "tolerance_pct": float(args.tolerance),
@@ -397,6 +407,7 @@ def main(argv: list[str] | None = None) -> int:
                 market_client=market_client,
                 tolerance_pct=args.tolerance,
                 allow_unrecalculated=args.allow_unrecalculated,
+                verify_sec_live=args.verify_sec_live,
                 repo_root=REPO_ROOT,
             )
         except Exception as exc:  # Defensive: never crash a batch audit

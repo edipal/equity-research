@@ -13,8 +13,8 @@ from .discovery import CompanyArtifacts
 from .excel_extract import ModelExtraction, PeriodColumn, StatementRow, StatementTable
 from .market_client import MarketClient
 from .models import CheckResult, Severity
-from .registry import IssuerInfo
-from .sec_client import SecClient
+from .registry import IssuerInfo, get_vendor_erratum
+from .sec_client import SecClient, compare_companyfacts_integrity, merge_companyfacts
 
 # Canonical XBRL tag priority matrix from Architectural Plan Section 4.1.2
 # (metric_key, statement_key, period_type, us_gaap_tags, ifrs_tags, abs_compare)
@@ -211,9 +211,16 @@ EXPLICIT_CONT_OPS_TAGS: set[str] = {
     "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
 }
 
-# Strict bounds on SEC continuing-ops WARN downgrades (when no exact continuing-ops XBRL tag exists)
-CONT_OPS_MAX_DELTA_PCT = 0.15
+# Strict bounds on continuing-ops WARN downgrades (when no exact continuing-ops XBRL tag exists)
+CONT_OPS_DEFAULT_MAX_DELTA_PCT = 0.05
+CONT_OPS_MATERIAL_MAX_DELTA_PCT = 0.15
+CONT_OPS_MAX_DELTA_PCT = CONT_OPS_MATERIAL_MAX_DELTA_PCT
 CONT_OPS_REVENUE_MAX_UPWARD_PCT = 0.015
+CONT_OPS_MATERIAL_ASSETS_RATIO = 0.02
+CONT_OPS_MATERIAL_NI_RATIO = 0.05
+
+# Minimum decisive historical checks required on latest_actual_fy and latest_actual_fy - 1 (when modeled)
+MIN_DECISIVE_CHECKS_PER_RECENT_FY = 3
 
 ANNUAL_FORMS = {"10-K", "10-K/A", "20-F", "20-F/A", "40-F", "40-F/A"}
 QUARTERLY_FORMS = {"10-Q", "10-Q/A"}
@@ -417,40 +424,143 @@ DISCONTINUED_OPS_TAGS: tuple[str, ...] = (
     "ProfitLossFromDiscontinuedOperations",
 )
 
+# Balance-sheet disposal-group tags evidencing a material spin-off / held-for-sale divestiture
+DISPOSAL_GROUP_BS_TAGS: tuple[str, ...] = (
+    "AssetsOfDisposalGroupIncludingDiscontinuedOperation",
+    "AssetsOfDisposalGroupIncludingDiscontinuedOperationCurrent",
+    "DisposalGroupIncludingDiscontinuedOperationAssetsNoncurrent",
+    "DisposalGroupIncludingDiscontinuedOperationAssets",
+    "LiabilitiesOfDisposalGroupIncludingDiscontinuedOperation",
+    "LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationCurrent",
+    "LiabilitiesOfDisposalGroupIncludingDiscontinuedOperationNoncurrent",
+    "AssetsOfDisposalGroupsClassifiedAsHeldForSale",
+    "LiabilitiesIncludedInDisposalGroupsClassifiedAsHeldForSale",
+)
 
-def _has_discontinued_ops(
+
+def _latest_annual_reference_magnitude(
+    taxonomy_facts: dict[str, Any],
+    taxonomy: str,
+    currency: str,
+) -> tuple[float | None, float | None]:
+    """Return (latest_annual_assets, latest_annual_net_income) in raw reporting currency units."""
+    latest_assets: tuple[str, str, float] | None = None
+    assets_obj = taxonomy_facts.get("Assets")
+    if isinstance(assets_obj, dict):
+        for e in _select_units_entries(assets_obj, currency, False):
+            if str(e.get("form", "")).upper() not in ANNUAL_FORMS:
+                continue
+            val = e.get("val")
+            end_s = str(e.get("end", ""))[:10]
+            filed_s = str(e.get("filed", ""))[:10]
+            if isinstance(val, (int, float)) and not isinstance(val, bool) and math.isfinite(val) and abs(float(val)) > 0:
+                if latest_assets is None or (end_s, filed_s) > (latest_assets[0], latest_assets[1]):
+                    latest_assets = (end_s, filed_s, float(val))
+
+    ni_tags = (
+        ("NetIncomeLoss", "ProfitLoss", "IncomeLossFromContinuingOperations")
+        if taxonomy == "us-gaap"
+        else ("ProfitLossAttributableToOwnersOfParent", "ProfitLoss", "ProfitLossFromContinuingOperations")
+    )
+    latest_ni: tuple[str, str, float] | None = None
+    for tag in ni_tags:
+        ni_obj = taxonomy_facts.get(tag)
+        if not isinstance(ni_obj, dict):
+            continue
+        for e in _select_units_entries(ni_obj, currency, False):
+            if str(e.get("form", "")).upper() not in ANNUAL_FORMS:
+                continue
+            sd = _parse_iso(e.get("start"))
+            ed = _parse_iso(e.get("end"))
+            val = e.get("val")
+            if sd is None or ed is None or not (330 <= (ed - sd).days <= 390):
+                continue
+            if isinstance(val, (int, float)) and not isinstance(val, bool) and math.isfinite(val) and abs(float(val)) > 0:
+                end_s = str(e.get("end", ""))[:10]
+                filed_s = str(e.get("filed", ""))[:10]
+                if latest_ni is None or (end_s, filed_s) > (latest_ni[0], latest_ni[1]):
+                    latest_ni = (end_s, filed_s, float(val))
+        if latest_ni is not None:
+            break
+
+    return (latest_assets[2] if latest_assets else None), (latest_ni[2] if latest_ni else None)
+
+
+def _assess_post_filing_disc_ops(
     taxonomy_facts: dict[str, Any],
     currency: str,
-    fy_year: int,
-    fye_mmdd: str | None,
-    issuer_fy_offset: int = 0,
-) -> bool:
-    for tag in DISCONTINUED_OPS_TAGS:
-        facts = _extract_annual_facts_for_tag(
-            taxonomy_facts, tag, currency, "duration", False, fye_mmdd, issuer_fy_offset=issuer_fy_offset
-        )
-        if fy_year in facts:
-            val = float(facts[fy_year][0]["val"])
-            if abs(val) > 0:
-                return True
-    return False
+    gt_filed_dt: date | None,
+    gt_end_dt: date | None,
+    *,
+    ref_assets: float | None = None,
+    ref_ni: float | None = None,
+) -> tuple[bool, bool, float, str]:
+    """Assess whether SEC XBRL proves a NEW post-10-K discontinued-operations event under ASC 205-20.
 
+    Returns (has_post_filing_event, is_material_spinoff, max_cap_pct, detail).
+    - Requires a current-period non-zero discontinued-ops fact with `filed > gt_filed_dt`,
+      `end > gt_end_dt`, and `(end > gt_filed_dt or 0 <= (filed - end).days <= 135)` that
+      did not already exist unchanged in a filing dated `<= gt_filed_dt` (excluding reprinted
+      prior-year comparatives).
+    - Default cap is 5.0% (`CONT_OPS_DEFAULT_MAX_DELTA_PCT`), raised to 15.0%
+      (`CONT_OPS_MATERIAL_MAX_DELTA_PCT`) ONLY when post-10-K filings ALSO show a newly
+      reported/recast material disposal group (`|val| / total_assets >= 2%`) or material
+      discontinued-ops earnings (`|disc_ops_ni| / |net_income| >= 5%`).
+    """
+    if gt_filed_dt is None or gt_end_dt is None:
+        return False, False, 0.0, ""
 
-def _issuer_has_discontinued_ops_evidence(
-    taxonomy_facts: dict[str, Any],
-    currency: str,
-    min_fy_year: int | None = None,
-) -> bool:
-    """Return True if SEC XBRL contains non-zero discontinued-operations evidence in a 10-K/10-Q/20-F/40-F
-    filing with period end_dt.year >= min_fy_year (when min_fy_year is specified)."""
     valid_forms = ANNUAL_FORMS | QUARTERLY_FORMS
+
+    def _collect_prior_vals(tags: tuple[str, ...]) -> dict[tuple[str, str], list[float]]:
+        prior_map: dict[tuple[str, str], list[float]] = {}
+        for tag in tags:
+            tag_obj = taxonomy_facts.get(tag)
+            if not isinstance(tag_obj, dict):
+                continue
+            for e in _select_units_entries(tag_obj, currency, False):
+                if str(e.get("form", "")).upper() not in valid_forms:
+                    continue
+                val = e.get("val")
+                if not (
+                    isinstance(val, (int, float))
+                    and not isinstance(val, bool)
+                    and math.isfinite(val)
+                    and abs(float(val)) > 0
+                ):
+                    continue
+                f_dt = _parse_iso(e.get("filed"))
+                e_dt = _parse_iso(e.get("end"))
+                if f_dt is None or e_dt is None or f_dt > gt_filed_dt:
+                    continue
+                end_s = str(e.get("end") or "")[:10]
+                prior_map.setdefault((tag, end_s), []).append(float(val))
+        return prior_map
+
+    def _is_unchanged_prior(
+        prior_map: dict[tuple[str, str], list[float]],
+        tag: str,
+        end_s: str,
+        val: float,
+    ) -> bool:
+        for pv in prior_map.get((tag, end_s), ()):
+            if abs(val - pv) <= 0.01 * max(abs(pv), 1.0):
+                return True
+        return False
+
+    prior_disc = _collect_prior_vals(DISCONTINUED_OPS_TAGS)
+    prior_bs = _collect_prior_vals(DISPOSAL_GROUP_BS_TAGS)
+
+    has_post_event = False
+    max_post_disc_ni = 0.0
+    comp_floor_dt = gt_end_dt - timedelta(days=366)
+
     for tag in DISCONTINUED_OPS_TAGS:
         tag_obj = taxonomy_facts.get(tag)
         if not isinstance(tag_obj, dict):
             continue
         for e in _select_units_entries(tag_obj, currency, False):
-            form = str(e.get("form", "")).upper()
-            if form not in valid_forms:
+            if str(e.get("form", "")).upper() not in valid_forms:
                 continue
             val = e.get("val")
             if not (
@@ -460,12 +570,64 @@ def _issuer_has_discontinued_ops_evidence(
                 and abs(float(val)) > 0
             ):
                 continue
-            if min_fy_year is not None:
-                end_dt = _parse_iso(e.get("end"))
-                if end_dt is None or end_dt.year < min_fy_year:
-                    continue
-            return True
-    return False
+            f_dt = _parse_iso(e.get("filed"))
+            e_dt = _parse_iso(e.get("end"))
+            if f_dt is None or e_dt is None or f_dt <= gt_filed_dt:
+                continue
+            fval = float(val)
+            end_s = str(e.get("end") or "")[:10]
+            if _is_unchanged_prior(prior_disc, tag, end_s, fval):
+                continue
+            if e_dt > gt_end_dt and (e_dt > gt_filed_dt or 0 <= (f_dt - e_dt).days <= 135):
+                has_post_event = True
+            if e_dt >= comp_floor_dt:
+                max_post_disc_ni = max(max_post_disc_ni, abs(fval))
+
+    if not has_post_event:
+        return False, False, 0.0, ""
+
+    max_disposal_bs = 0.0
+    for tag in DISPOSAL_GROUP_BS_TAGS:
+        tag_obj = taxonomy_facts.get(tag)
+        if not isinstance(tag_obj, dict):
+            continue
+        for e in _select_units_entries(tag_obj, currency, False):
+            if str(e.get("form", "")).upper() not in valid_forms:
+                continue
+            val = e.get("val")
+            if not (
+                isinstance(val, (int, float))
+                and not isinstance(val, bool)
+                and math.isfinite(val)
+                and abs(float(val)) > 0
+            ):
+                continue
+            f_dt = _parse_iso(e.get("filed"))
+            e_dt = _parse_iso(e.get("end"))
+            if f_dt is None or e_dt is None or f_dt <= gt_filed_dt or e_dt < gt_end_dt:
+                continue
+            fval = float(val)
+            end_s = str(e.get("end") or "")[:10]
+            if _is_unchanged_prior(prior_bs, tag, end_s, fval):
+                continue
+            max_disposal_bs = max(max_disposal_bs, abs(fval))
+
+    is_material = False
+    mat_notes: list[str] = []
+    if ref_assets is not None and abs(ref_assets) > 0 and max_disposal_bs > 0:
+        bs_ratio = max_disposal_bs / abs(ref_assets)
+        if bs_ratio >= CONT_OPS_MATERIAL_ASSETS_RATIO:
+            is_material = True
+            mat_notes.append(f"post-10-K disposal group {bs_ratio * 100:.1f}% of assets >= 2.0%")
+    if ref_ni is not None and abs(ref_ni) > 0 and max_post_disc_ni > 0:
+        ni_ratio = max_post_disc_ni / abs(ref_ni)
+        if ni_ratio >= CONT_OPS_MATERIAL_NI_RATIO:
+            is_material = True
+            mat_notes.append(f"post-10-K disc-ops NI {ni_ratio * 100:.1f}% of net income >= 5.0%")
+
+    cap = CONT_OPS_MATERIAL_MAX_DELTA_PCT if is_material else CONT_OPS_DEFAULT_MAX_DELTA_PCT
+    detail = "; ".join(mat_notes) if mat_notes else "non-material post-10-K disc-ops (5% cap)"
+    return True, is_material, cap, detail
 
 
 def _detect_taxonomy(companyfacts: dict[str, Any]) -> str | None:
@@ -570,15 +732,15 @@ def _resolve_metric_gt_for_fy(
 
 
 _STATUTORY_LABEL_RE = re.compile(r"\b(?:gaap|ifrs|reported|statutory)\b", re.IGNORECASE)
-_FACT_FILED_RE = re.compile(r"\bfiled\s+(\d{4}-\d{2}-\d{2})\b")
+_FACT_FILED_RE = re.compile(r"\bfiled[\s=]+(\d{4}-\d{2}-\d{2})\b")
 _FACT_END_RE = re.compile(r"\bend=(\d{4}-\d{2}-\d{2})\b")
 
 
 def _extract_fact_dates_from_src(gt_src: str) -> tuple[date | None, date | None]:
     """Parse (filed_date, end_date) from a canonical XBRL ground-truth source string."""
-    m_filed = _FACT_FILED_RE.search(gt_src)
-    m_end = _FACT_END_RE.search(gt_src)
-    return (_parse_iso(m_filed.group(1)) if m_filed else None), (_parse_iso(m_end.group(1)) if m_end else None)
+    filed_dates = [d for s in _FACT_FILED_RE.findall(gt_src) if (d := _parse_iso(s)) is not None]
+    end_dates = [d for s in _FACT_END_RE.findall(gt_src) if (d := _parse_iso(s)) is not None]
+    return (max(filed_dates) if filed_dates else None), (max(end_dates) if end_dates else None)
 
 
 def _compute_verified_split_factor(
@@ -908,12 +1070,7 @@ def _validate_ltm_stub_status(
             continue
         q_end, q_desc = q_info
         ltm_tol = max(tolerance_pct, 0.015)
-        stub_bs_has_disc_ops = _issuer_has_discontinued_ops_evidence(
-            taxonomy_facts, currency, min_fy_year=stub_fy
-        )
-        stub_ltm_has_disc_ops = stub_bs_has_disc_ops or _issuer_has_discontinued_ops_evidence(
-            taxonomy_facts, currency, min_fy_year=stub_fy - 1
-        )
+        ref_assets, ref_ni = _latest_annual_reference_magnitude(taxonomy_facts, taxonomy, currency)
 
         # 1. BS instant checks (Assets, Cash, Equity) on matching BS stub column
         if bs_stmt:
@@ -946,13 +1103,17 @@ def _validate_ltm_stub_status(
                             ok2, d_abs2, d_pct2 = _compare_numeric(m_val, gt_v + st_v, tolerance_pct=ltm_tol, abs_floor=2.5)
                             if ok2:
                                 ok, d_abs, d_pct, gt_v, gt_s = ok2, d_abs2, d_pct2, gt_v + st_v, f"{gt_s} + {st_s}"
+                    bs_filed_dt, bs_end_dt = _extract_fact_dates_from_src(gt_s)
+                    bs_post_disc, _, bs_cap, _ = _assess_post_filing_disc_ops(
+                        taxonomy_facts, currency, bs_filed_dt, bs_end_dt, ref_assets=ref_assets, ref_ni=ref_ni
+                    )
                     if ok:
                         sev = Severity.PASS
                     elif (
                         (row.is_continuing_ops or bs_stmt.sheet_continuing_ops)
-                        and stub_bs_has_disc_ops
+                        and bs_post_disc
                         and d_pct is not None
-                        and d_pct <= CONT_OPS_MAX_DELTA_PCT
+                        and d_pct <= bs_cap
                     ):
                         sev = Severity.WARN
                     else:
@@ -990,9 +1151,9 @@ def _validate_ltm_stub_status(
                     ordered_ltm_tags = [t for t in ordered_ltm_tags if "ContinuingOperations" in t] + [
                         t for t in ordered_ltm_tags if "ContinuingOperations" not in t
                     ]
-                ltm_cands: list[tuple[float, str, str]] = []
+                ltm_cands: list[tuple[float, str, str, str]] = []
                 for tag_cand in ordered_ltm_tags:
-                    pfy_v, _, _ = _resolve_metric_gt_for_fy(
+                    pfy_v, _, pfy_src = _resolve_metric_gt_for_fy(
                         taxonomy_facts, taxonomy, m_key, "duration", (tag_cand,), currency,
                         model.unit_scale, stub_fy - 1, fye_mmdd,
                         row_continuing_ops=is_ltm_cont,
@@ -1002,31 +1163,35 @@ def _validate_ltm_stub_status(
                         taxonomy_facts, (tag_cand,), currency, model.unit_scale, q_end, stub_q
                     )
                     if pfy_v is not None and yc_v is not None and yp_v is not None:
-                        ltm_cands.append((pfy_v + yc_v - yp_v, y_src, tag_cand))
+                        ltm_cands.append((pfy_v + yc_v - yp_v, y_src, tag_cand, pfy_src))
                 if not ltm_cands:
                     continue
-                ltm_gt, ytd_src, matched_tag = ltm_cands[0]
+                ltm_gt, ytd_src, matched_tag, matched_pfy_src = ltm_cands[0]
                 ok, d_abs, d_pct = _compare_numeric(m_val, ltm_gt, tolerance_pct=ltm_tol, abs_floor=2.5)
                 if not ok and len(ltm_cands) > 1:
-                    for alt_gt, alt_src, alt_tag in ltm_cands[1:]:
+                    for alt_gt, alt_src, alt_tag, alt_pfy_src in ltm_cands[1:]:
                         a_ok, a_da, a_dp = _compare_numeric(m_val, alt_gt, tolerance_pct=ltm_tol, abs_floor=2.5)
                         if a_ok:
-                            ok, d_abs, d_pct, ltm_gt, ytd_src, matched_tag = (
-                                a_ok, a_da, a_dp, alt_gt, alt_src, alt_tag
+                            ok, d_abs, d_pct, ltm_gt, ytd_src, matched_tag, matched_pfy_src = (
+                                a_ok, a_da, a_dp, alt_gt, alt_src, alt_tag, alt_pfy_src
                             )
                             break
+                pfy_filed_dt, pfy_end_dt = _extract_fact_dates_from_src(matched_pfy_src)
+                ltm_post_disc, _, ltm_cap, _ = _assess_post_filing_disc_ops(
+                    taxonomy_facts, currency, pfy_filed_dt, pfy_end_dt, ref_assets=ref_assets, ref_ni=ref_ni
+                )
                 ltm_used_cont_tag = matched_tag in EXPLICIT_CONT_OPS_TAGS
                 ltm_upward_rev = (
                     m_key == "revenue"
                     and ltm_gt > 0
                     and m_val > ltm_gt * (1.0 + CONT_OPS_REVENUE_MAX_UPWARD_PCT)
                 )
-                ltm_exceeds_cap = (d_pct is None) or (d_pct > CONT_OPS_MAX_DELTA_PCT)
+                ltm_exceeds_cap = (d_pct is None) or (d_pct > ltm_cap)
                 if ok:
                     sev = Severity.PASS
                 elif (
                     is_ltm_cont
-                    and stub_ltm_has_disc_ops
+                    and ltm_post_disc
                     and not ltm_used_cont_tag
                     and not ltm_upward_rev
                     and not ltm_exceeds_cap
@@ -1037,12 +1202,14 @@ def _validate_ltm_stub_status(
                 ltm_denial = ""
                 if sev == Severity.FAIL and is_ltm_cont:
                     notes = []
+                    if not ltm_post_disc:
+                        notes.append("no post-10-K discontinued-operations event found in SEC XBRL")
                     if ltm_used_cont_tag:
                         notes.append("continuing-ops XBRL tag exists for LTM")
                     if ltm_upward_rev:
                         notes.append("continuing-ops revenue cannot exceed statutory revenue by > 1.5%")
-                    if ltm_exceeds_cap:
-                        notes.append(f"exceeds {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% continuing-ops cap")
+                    if ltm_post_disc and ltm_exceeds_cap:
+                        notes.append(f"exceeds {ltm_cap * 100:.0f}% continuing-ops cap")
                     if notes:
                         ltm_denial = f" [{'; '.join(notes)}]"
                 checks.append(
@@ -1196,9 +1363,9 @@ def _detect_potential_split_ratio(gt_val: float, m_val: float) -> int | None:
     return None
 
 
-def _find_latest_actual_fy(model: ModelExtraction) -> int | None:
-    """Identify the most recent audited annual actual fiscal year across IS/BS/CF (excluding LTM/quarterly stubs)."""
-    years: list[int] = []
+def _find_modeled_actual_fys(model: ModelExtraction) -> set[int]:
+    """Return all audited annual actual fiscal years modeled across IS/BS/CF (excluding LTM/quarterly stubs)."""
+    years: set[int] = set()
     for stmt_key in ("is", "bs", "cf"):
         stmt = model.statements.get(stmt_key)
         if not stmt:
@@ -1206,7 +1373,13 @@ def _find_latest_actual_fy(model: ModelExtraction) -> int | None:
         for p in stmt.periods:
             if p.kind == "historical_fy" and p.fy_year is not None:
                 if any(p.norm_label in row.values_by_period for row in stmt.rows.values()):
-                    years.append(p.fy_year)
+                    years.add(p.fy_year)
+    return years
+
+
+def _find_latest_actual_fy(model: ModelExtraction) -> int | None:
+    """Identify the most recent audited annual actual fiscal year across IS/BS/CF (excluding LTM/quarterly stubs)."""
+    years = _find_modeled_actual_fys(model)
     return max(years) if years else None
 
 
@@ -1220,6 +1393,66 @@ def _count_decisive_checks_for_fy(checks: list[CheckResult], fy_year: int) -> in
         and c.severity in (Severity.PASS, Severity.WARN, Severity.FAIL)
         and pat.search(c.id)
     )
+
+
+def _enforce_recent_fy_decisive_gates(
+    model: ModelExtraction,
+    checks: list[CheckResult],
+    unverified_reasons: list[str],
+    *,
+    gt_source_label: str,
+) -> None:
+    """Require >= MIN_DECISIVE_CHECKS_PER_RECENT_FY (3) decisive historical checks on latest_actual_fy
+    and (when modeled as an annual actual column) latest_actual_fy - 1."""
+    modeled_fys = _find_modeled_actual_fys(model)
+    if not modeled_fys:
+        return
+    latest_actual_fy = max(modeled_fys)
+    latest_cnt = _count_decisive_checks_for_fy(checks, latest_actual_fy)
+    if latest_cnt < MIN_DECISIVE_CHECKS_PER_RECENT_FY:
+        reason = (
+            f"latest actual fiscal year (FY{latest_actual_fy}) has only {latest_cnt} decisive "
+            f"historical check(s) (< {MIN_DECISIVE_CHECKS_PER_RECENT_FY} minimum)"
+        )
+        if reason not in unverified_reasons:
+            unverified_reasons.append(reason)
+        checks.append(
+            CheckResult(
+                id="HIST.LATEST_FY_UNVERIFIED",
+                pillar="historical",
+                severity=Severity.SKIP,
+                metric=f"Latest Actual FY Verification (FY{latest_actual_fy})",
+                sources={"ground_truth": gt_source_label},
+                message=(
+                    f"Latest audited actual fiscal year (FY{latest_actual_fy}) has only {latest_cnt} "
+                    f"decisive historical check(s) (< {MIN_DECISIVE_CHECKS_PER_RECENT_FY} minimum required)."
+                ),
+            )
+        )
+
+    prev_actual_fy = latest_actual_fy - 1
+    if prev_actual_fy in modeled_fys:
+        prev_cnt = _count_decisive_checks_for_fy(checks, prev_actual_fy)
+        if prev_cnt < MIN_DECISIVE_CHECKS_PER_RECENT_FY:
+            reason = (
+                f"trailing actual fiscal year (FY{prev_actual_fy}) has only {prev_cnt} decisive "
+                f"historical check(s) (< {MIN_DECISIVE_CHECKS_PER_RECENT_FY} minimum)"
+            )
+            if reason not in unverified_reasons:
+                unverified_reasons.append(reason)
+            checks.append(
+                CheckResult(
+                    id="HIST.PRIOR_FY_UNVERIFIED",
+                    pillar="historical",
+                    severity=Severity.SKIP,
+                    metric=f"Trailing Actual FY Verification (FY{prev_actual_fy})",
+                    sources={"ground_truth": gt_source_label},
+                    message=(
+                        f"Trailing audited actual fiscal year (FY{prev_actual_fy}) has only {prev_cnt} "
+                        f"decisive historical check(s) (< {MIN_DECISIVE_CHECKS_PER_RECENT_FY} minimum required)."
+                    ),
+                )
+            )
 
 
 def _run_yfinance_annual_checks(
@@ -1242,6 +1475,7 @@ def _run_yfinance_annual_checks(
 
     Returns the number of decisive checks emitted, or -1 if yfinance annual financials are unavailable.
     """
+    _ = audited_has_sources  # Self-attested audited_financials.json can NEVER override yfinance FAILs
     yf_fin = market_client.get_annual_financials(issuer.yf_primary)
     if yf_fin is None:
         return -1
@@ -1272,11 +1506,12 @@ def _run_yfinance_annual_checks(
         row_cands = list(yf_row_names)
         if m_key == "cash" and re.search(r"short[\s-]term|marketable", row.label, re.IGNORECASE):
             row_cands.append("Cash Cash Equivalents And Short Term Investments")
+        _yf_cont_ni_fields = (
+            "Net Income From Continuing Operation Net Minority Interest",
+            "Net Income Continuous Operations",
+        )
         if m_key == "net_income" and (row.is_continuing_ops or stmt.sheet_continuing_ops) and yf_has_disc_ops:
-            row_cands = [
-                "Net Income From Continuing Operation Net Minority Interest",
-                "Net Income Continuous Operations",
-            ] + row_cands
+            row_cands = list(_yf_cont_ni_fields) + row_cands
 
         # Optional J-GAAP / split-deposit row for Cash + Short-Term Time Deposits check (e.g. Keyence)
         st_deposit_row_vals: dict[str, tuple[float, str]] | None = None
@@ -1297,11 +1532,70 @@ def _run_yfinance_annual_checks(
             end_str, row_map = yf_entry
 
             is_eps = m_key == "diluted_eps"
+            is_cont_row_or_stmt = row.is_continuing_ops or stmt.sheet_continuing_ops
+            used_derived_cont_eps = False
             gt_cands: list[tuple[str, float]] = []
-            for cand in row_cands:
-                if cand in row_map:
-                    raw_v = float(row_map[cand])
-                    gt_cands.append((cand, raw_v if is_eps else raw_v / model.unit_scale))
+
+            # Item 1: For non-SEC continuing-ops Diluted EPS when yfinance shows discontinued ops,
+            # derive continuing-ops Diluted EPS directly from yfinance's own NI_cont / Diluted_Avg_Shares
+            # and apply the exact same <=2.5% PASS / 2.5-10.0% WARN / >10.0% FAIL gate.
+            if is_eps and is_cont_row_or_stmt and yf_has_disc_ops:
+                disc_v = row_map.get("Net Income Discontinuous Operations")
+                ni_field_used = "Net Income From Continuing Operation Net Minority Interest"
+                ni_cont_v = row_map.get(ni_field_used)
+                if ni_cont_v is None:
+                    ni_field_used = "Net Income Continuous Operations"
+                    ni_cont_v = row_map.get(ni_field_used)
+                ni_tot_v = row_map.get("Net Income")
+                dil_sh_v = row_map.get("Diluted Average Shares")
+                period_has_disc_ops = (
+                    (
+                        isinstance(disc_v, (int, float))
+                        and not isinstance(disc_v, bool)
+                        and math.isfinite(disc_v)
+                        and abs(float(disc_v)) > 0
+                    )
+                    or (
+                        isinstance(ni_cont_v, (int, float))
+                        and isinstance(ni_tot_v, (int, float))
+                        and not isinstance(ni_cont_v, bool)
+                        and not isinstance(ni_tot_v, bool)
+                        and math.isfinite(ni_cont_v)
+                        and math.isfinite(ni_tot_v)
+                        and abs(float(ni_cont_v) - float(ni_tot_v)) > 1e-6 * max(abs(float(ni_tot_v)), 1.0)
+                    )
+                )
+                if (
+                    period_has_disc_ops
+                    and isinstance(ni_cont_v, (int, float))
+                    and not isinstance(ni_cont_v, bool)
+                    and math.isfinite(ni_cont_v)
+                    and isinstance(dil_sh_v, (int, float))
+                    and not isinstance(dil_sh_v, bool)
+                    and math.isfinite(dil_sh_v)
+                    and float(dil_sh_v) > 0
+                ):
+                    gt_cands.append(
+                        (
+                            f"Derived Continuing Ops Diluted EPS ({ni_field_used} / Diluted Average Shares)",
+                            float(ni_cont_v) / float(dil_sh_v),
+                        )
+                    )
+                    used_derived_cont_eps = True
+
+            if not gt_cands and m_key == "net_income" and is_cont_row_or_stmt and yf_has_disc_ops:
+                # Prefer explicit continuing-ops NI candidates strictly; never let total Net Income
+                # substitute via best_alt when yfinance provides continuing-ops NI directly.
+                for cand in _yf_cont_ni_fields:
+                    if cand in row_map:
+                        raw_v = float(row_map[cand])
+                        gt_cands.append((cand, raw_v / model.unit_scale))
+
+            if not gt_cands:
+                for cand in row_cands:
+                    if cand in row_map:
+                        raw_v = float(row_map[cand])
+                        gt_cands.append((cand, raw_v if is_eps else raw_v / model.unit_scale))
             if not gt_cands:
                 continue
 
@@ -1356,18 +1650,24 @@ def _run_yfinance_annual_checks(
             else:
                 # > 10.0% variance: HARD FAIL on Balance Sheet & Cash Flow ALWAYS!
                 # On Income Statement ONLY, allow downgrade to WARN if explicit adjusted/net-revenue/continuing-ops basis
-                # AND backed by either an explicit passing IFRS reconciliation row OR verified yfinance discontinued ops.
+                # AND backed by either an explicit passing IFRS reconciliation row OR bounded (<=15%) continuing-ops
+                # discrepancy confirmed by yfinance discontinued operations (never uncapped, never when continuing-ops
+                # ground truth was already directly compared).
                 sev = Severity.FAIL
                 detail_suffix = " (> 10.0% non-SEC hard failure gate)"
                 if stmt_key == "is":
                     is_adj = row.is_adjusted or stmt.sheet_adjusted_basis
-                    is_cont = row.is_continuing_ops or stmt.sheet_continuing_ops
+                    is_cont = is_cont_row_or_stmt
                     is_net_rev = (m_key == "revenue") and bool(_NONSEC_NET_REV_RE.search(row.label))
                     upward_nonsec_rev = (
                         m_key == "revenue"
                         and gt_val > 0
                         and m_val > gt_val * (1.0 + CONT_OPS_REVENUE_MAX_UPWARD_PCT)
                     )
+                    used_explicit_yf_cont_ops = used_derived_cont_eps or any(
+                        lbl in _yf_cont_ni_fields for lbl, _ in gt_cands
+                    )
+                    within_nonsec_cont_cap = (d_pct is not None) and (d_pct <= CONT_OPS_MAX_DELTA_PCT)
                     if is_adj or is_cont or is_net_rev:
                         has_recon, recon_lbl = _has_nonsec_ifrs_reconciliation_row(
                             stmt, m_key, row, p, gt_cands, yf_tol=yf_tol, abs_floor=abs_floor, abs_cmp=abs_cmp
@@ -1377,14 +1677,32 @@ def _run_yfinance_annual_checks(
                             detail_suffix = (
                                 f" (downgraded to WARN: adjusted/net-revenue basis with passing IFRS reconciliation row '{recon_lbl}')"
                             )
-                        elif is_cont and yf_has_disc_ops and not upward_nonsec_rev:
-                            # Non-SEC continuing-ops EPS (e.g., NSKFF ~47%) is not capped by CONT_OPS_MAX_DELTA_PCT
-                            # because yfinance provides `Net Income From Continuing Operation` for Net Income but lacks
-                            # a continuing-ops Diluted EPS row (forcing comparison against total consolidated EPS).
+                        elif (
+                            is_cont
+                            and yf_has_disc_ops
+                            and not used_explicit_yf_cont_ops
+                            and not upward_nonsec_rev
+                            and within_nonsec_cont_cap
+                        ):
                             sev = Severity.WARN
                             detail_suffix = (
-                                " (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations)"
+                                f" (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations, "
+                                f"within <= {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% cap)"
                             )
+                        elif is_cont and yf_has_disc_ops:
+                            denial_notes = []
+                            if used_derived_cont_eps:
+                                denial_notes.append("derived continuing-ops Diluted EPS already used as ground truth")
+                            elif used_explicit_yf_cont_ops:
+                                denial_notes.append("yfinance continuing-ops Net Income already used as ground truth")
+                            if upward_nonsec_rev:
+                                denial_notes.append("continuing-ops revenue cannot exceed statutory revenue by > 1.5%")
+                            if not within_nonsec_cont_cap:
+                                denial_notes.append(
+                                    f"exceeds strict {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% non-SEC continuing-ops cap"
+                                )
+                            if denial_notes:
+                                detail_suffix = f" (> 10.0% non-SEC hard failure gate; {'; '.join(denial_notes)})"
 
             sources: dict[str, Any] = {
                 "model": coord,
@@ -1396,7 +1714,39 @@ def _run_yfinance_annual_checks(
                 else f"Differs from yfinance ({matched_yf_lbl}) by {(d_pct or 0.0) * 100:.2f}%{detail_suffix}."
             )
 
-            # Item A: Cross-check optional data/audited_financials.json WITHOUT bypassing yfinance!
+            # Item 3: Check maintainer-pinned VENDOR_ERRATA for verified third-party vendor data bugs.
+            # ONLY downgrade to WARN if an exact erratum exists in scripts/validators/registry.py,
+            # yfinance still serves the known buggy value (within 5%), AND the model matches the
+            # verified audited value (within 1.0%).
+            if sev == Severity.FAIL:
+                erratum = get_vendor_erratum(issuer.ticker, stmt_key, m_key, p.fy_year)
+                if erratum is not None:
+                    vendor_matches_bug = _compare_numeric(
+                        gt_val,
+                        erratum.known_buggy_vendor_value,
+                        tolerance_pct=0.05,
+                        abs_floor=0.05 if is_eps else 2.5,
+                        abs_compare=abs_cmp,
+                    )[0]
+                    model_matches_audited = _compare_numeric(
+                        m_val,
+                        erratum.audited_value,
+                        tolerance_pct=0.01,
+                        abs_floor=0.02 if is_eps else 2.0,
+                        abs_compare=abs_cmp,
+                    )[0]
+                    if vendor_matches_bug and model_matches_audited:
+                        sev = Severity.WARN
+                        sources["vendor_erratum"] = erratum.citation
+                        msg = (
+                            f"Model ({m_val:,.2f}) matches maintainer-pinned audited value "
+                            f"({erratum.audited_value:,.2f}); known vendor bug in {erratum.vendor_source} "
+                            f"({gt_val:,.2f} vs buggy {erratum.known_buggy_vendor_value:,.2f}, "
+                            f"delta {(d_pct or 0.0) * 100:.2f}%): {erratum.citation}."
+                        )
+
+            # Item A + Item 3: Cross-check optional data/audited_financials.json for contradictions ONLY.
+            # Company-local audited_financials.json can NEVER downgrade an independent yfinance FAIL!
             if audited_metrics is not None:
                 aud_val = _lookup_audited_value(audited_metrics, audited_unit_scale, m_key, p.fy_year)
                 if aud_val is not None:
@@ -1415,29 +1765,12 @@ def _run_yfinance_annual_checks(
                             f"({aud_val:,.2f}) by {(aud_dp or 0.0) * 100:.2f}% (> {tolerance_pct * 100:.1f}%)."
                         )
                     elif sev == Severity.FAIL:
-                        # >10% yfinance FAIL where model matches audited_financials.json within 1.0%:
-                        if stmt_key in ("bs", "cf"):
-                            # NEVER allow self-attested audited_financials.json (or unparsed files in data/)
-                            # to downgrade Balance Sheet / Cash Flow >10% yfinance FAIL!
-                            msg = (
-                                f"Differs from yfinance ({matched_yf_lbl}={gt_val:,.2f}) by {(d_pct or 0.0) * 100:.2f}% "
-                                "(> 10.0% hard gate; self-attested audited_financials.json cannot override "
-                                "Balance Sheet / Cash Flow FAIL)."
-                            )
-                        elif stmt_key == "is" and m_key in ("diluted_eps", "net_income", "revenue", "operating_income"):
-                            if audited_has_sources:
-                                # Downgrade to transparent WARN (NEVER PASS!)
-                                sev = Severity.WARN
-                                msg = (
-                                    f"Self-attested audited_financials.json matches model ({m_val:,.2f} vs audited {aud_val:,.2f}), "
-                                    f"overriding yfinance vendor value ({matched_yf_lbl}={gt_val:,.2f}, delta {(d_pct or 0.0) * 100:.2f}%); "
-                                    "independent primary filing verification required."
-                                )
-                            else:
-                                msg = (
-                                    f"Differs from yfinance ({matched_yf_lbl}={gt_val:,.2f}) by {(d_pct or 0.0) * 100:.2f}% "
-                                    "(audited_financials.json lacks source citations and cannot override >10% yfinance FAIL)."
-                                )
+                        msg = (
+                            f"Differs from yfinance ({matched_yf_lbl}={gt_val:,.2f}) by {(d_pct or 0.0) * 100:.2f}% "
+                            "(> 10.0% hard gate; company-local audited_financials.json cannot override "
+                            "independent yfinance FAIL — verified vendor bugs require maintainer-pinned "
+                            "VENDOR_ERRATA in scripts/validators/registry.py)."
+                        )
 
             checks.append(
                 CheckResult(
@@ -1581,22 +1914,13 @@ def _validate_non_sec_historicals(
         )
         return
 
-    # Item C: Ensure latest audited actual fiscal year has at least one decisive check
-    latest_actual_fy = _find_latest_actual_fy(model)
-    if latest_actual_fy is not None and _count_decisive_checks_for_fy(checks, latest_actual_fy) == 0:
-        reason = f"latest actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks"
-        if reason not in unverified_reasons:
-            unverified_reasons.append(reason)
-        checks.append(
-            CheckResult(
-                id="HIST.LATEST_FY_UNVERIFIED",
-                pillar="historical",
-                severity=Severity.SKIP,
-                metric=f"Latest Actual FY Verification (FY{latest_actual_fy})",
-                sources={"ground_truth": f"yfinance:{issuer.yf_primary}"},
-                message=f"Latest audited actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks.",
-            )
-        )
+    # Item 4.2: Require >= 3 decisive historical checks on latest_actual_fy and (if modeled) latest_actual_fy - 1
+    _enforce_recent_fy_decisive_gates(
+        model,
+        checks,
+        unverified_reasons,
+        gt_source_label=f"yfinance:{issuer.yf_primary}",
+    )
 
 
 def run_historical_pillar(
@@ -1609,6 +1933,7 @@ def run_historical_pillar(
     tolerance_pct: float = 0.01,
     verified_splits: list[dict[str, Any]] | None = None,
     splits_available: bool | None = None,
+    verify_sec_live: bool = False,
 ) -> tuple[list[CheckResult], dict[str, Any]]:
     """Execute Pillar 1 historical ground-truth validation."""
     checks: list[CheckResult] = []
@@ -1627,12 +1952,14 @@ def run_historical_pillar(
         )
         return checks, meta
 
-    # Resolve CIK & load submissions/companyfacts (NEVER from manifest!; honor pinned issuer.cik)
+    # Resolve CIK & load submissions/companyfacts (NEVER from manifest!; honor pinned issuer.cik;
+    # in --verify-sec-live mode resolve strictly via pinned issuer.cik or live EDGAR company_tickers.json)
     cik, _ = sec_client.resolve_cik(
         issuer.ticker,
         local_companyfacts=artifacts.companyfacts,
         local_submissions=artifacts.submissions,
         preferred_cik=issuer.cik,
+        prefer_live=verify_sec_live,
     )
     meta["cik"] = cik
 
@@ -1647,12 +1974,167 @@ def run_historical_pillar(
         fye_mmdd = str(submissions["fiscalYearEnd"]).zfill(4)
     meta["fiscal_year_end"] = fye_mmdd
 
+    # Item 4.1: Restrict multi-companyfacts merging strictly to {primary_cik} | set(issuer.predecessor_ciks)
+    ignored_extra_cf: list[str] = []
     companyfacts, cf_src, cf_err = sec_client.load_companyfacts(
         issuer.ticker,
         local_path=artifacts.companyfacts,
         local_paths=artifacts.companyfacts_all or None,
         cik=cik,
+        allowed_predecessor_ciks=issuer.predecessor_ciks,
+        ignored_extra_files=ignored_extra_cf,
     )
+    if ignored_extra_cf:
+        checks.append(
+            CheckResult(
+                id="HIST.SEC.UNREGISTERED_EXTRA_COMPANYFACTS",
+                pillar="historical",
+                severity=Severity.WARN,
+                metric="Unregistered Extra Companyfacts Files",
+                sources={"data_dir": str(artifacts.company_dir / "data")},
+                message=(
+                    f"Ignored unregistered extra companyfacts file(s) in data/: {', '.join(ignored_extra_cf)}. "
+                    f"Only primary CIK ({cik or 'unknown'}) and registered predecessor_ciks "
+                    f"({list(issuer.predecessor_ciks)}) in scripts/validators/registry.py are merged."
+                ),
+            )
+        )
+
+    # Item 4.3: Optional --verify-sec-live mode fetches live SEC EDGAR companyfacts directly and verifies
+    # local committed SEC companyfacts integrity (HIST.SEC.INTEGRITY).
+    if verify_sec_live:
+        if not cik:
+            live_reason = "unable to resolve SEC CIK for --verify-sec-live integrity audit"
+            if live_reason not in unverified_reasons:
+                unverified_reasons.append(live_reason)
+            checks.append(
+                CheckResult(
+                    id="HIST.SEC.INTEGRITY",
+                    pillar="historical",
+                    severity=Severity.SKIP,
+                    metric="SEC EDGAR Live Integrity Check",
+                    sources={"ground_truth": "sec_edgar"},
+                    message="Unable to resolve SEC CIK for live SEC EDGAR integrity verification.",
+                )
+            )
+            companyfacts = None
+            cf_src = "sec_edgar"
+            cf_err = live_reason
+        else:
+            live_primary, live_url, live_err = sec_client.fetch_live_companyfacts(cik)
+            if live_primary is None:
+                live_reason = f"live SEC EDGAR companyfacts fetch failed for CIK {cik}: {live_err}"
+                if live_reason not in unverified_reasons:
+                    unverified_reasons.append(live_reason)
+                checks.append(
+                    CheckResult(
+                        id="HIST.SEC.INTEGRITY",
+                        pillar="historical",
+                        severity=Severity.SKIP,
+                        metric="SEC EDGAR Live Integrity Check",
+                        sources={"ground_truth": live_url},
+                        message=live_err or f"Failed to fetch live SEC EDGAR companyfacts for CIK {cik}.",
+                    )
+                )
+            else:
+                norm_primary_cik = cik.zfill(10)
+                live_by_cik: dict[str, dict[str, Any]] = {norm_primary_cik: live_primary}
+                expected_ciks: set[str] = {norm_primary_cik}
+                live_preds: list[dict[str, Any]] = []
+                pred_fetch_errors: list[str] = []
+                for pcik in issuer.predecessor_ciks:
+                    norm_pcik = str(pcik).strip().zfill(10)
+                    expected_ciks.add(norm_pcik)
+                    p_live, _, p_err = sec_client.fetch_live_companyfacts(norm_pcik)
+                    if p_live is not None:
+                        live_by_cik[norm_pcik] = p_live
+                        live_preds.append(p_live)
+                    elif p_err:
+                        pred_fetch_errors.append(f"CIK {norm_pcik}: {p_err}")
+
+                all_discrepancies: list[str] = []
+                checked_local_files: list[str] = []
+                local_candidates = list(artifacts.companyfacts_all or ([artifacts.companyfacts] if artifacts.companyfacts else []))
+                for lp in local_candidates:
+                    if not lp or not lp.is_file():
+                        continue
+                    try:
+                        loc_raw = json.loads(lp.read_text(encoding="utf-8"))
+                    except (OSError, json.JSONDecodeError) as exc:
+                        checked_local_files.append(lp.name)
+                        all_discrepancies.append(f"{lp.name}: unreadable JSON ({exc})")
+                        continue
+                    if not isinstance(loc_raw, dict):
+                        checked_local_files.append(lp.name)
+                        all_discrepancies.append(f"{lp.name}: JSON root is not an object")
+                        continue
+                    raw_lcik = loc_raw.get("cik")
+                    norm_lcik = str(raw_lcik).strip().zfill(10) if raw_lcik is not None and str(raw_lcik).strip() else ""
+                    checked_local_files.append(lp.name)
+                    if norm_lcik in live_by_cik:
+                        ok_int, diffs = compare_companyfacts_integrity(loc_raw, live_by_cik[norm_lcik])
+                    elif norm_lcik and norm_lcik in expected_ciks:
+                        # Registered predecessor live fetch failed (handled via pred_fetch_errors -> SKIP)
+                        continue
+                    else:
+                        # Missing or tampered CIK: compare against live primary CIK so wrong-CIK files FAIL!
+                        ok_int, diffs = compare_companyfacts_integrity(loc_raw, live_by_cik[norm_primary_cik])
+                        if ok_int:
+                            ok_int = False
+                            diffs = [f"CIK mismatch: local={norm_lcik or 'missing'} vs live={norm_primary_cik}"]
+                    if not ok_int:
+                        all_discrepancies.extend(f"{lp.name}: {d}" for d in diffs)
+
+                if all_discrepancies:
+                    checks.append(
+                        CheckResult(
+                            id="HIST.SEC.INTEGRITY",
+                            pillar="historical",
+                            severity=Severity.FAIL,
+                            metric="SEC EDGAR Live Integrity Check",
+                            sources={"local": ", ".join(checked_local_files), "ground_truth": live_url},
+                            message=(
+                                f"Local committed SEC companyfacts differs from live SEC EDGAR ({len(all_discrepancies)} "
+                                f"discrepancy(ies)): {'; '.join(all_discrepancies[:5])}"
+                            ),
+                        )
+                    )
+                elif pred_fetch_errors:
+                    live_reason = f"predecessor live SEC EDGAR fetch failed: {'; '.join(pred_fetch_errors)}"
+                    if live_reason not in unverified_reasons:
+                        unverified_reasons.append(live_reason)
+                    checks.append(
+                        CheckResult(
+                            id="HIST.SEC.INTEGRITY",
+                            pillar="historical",
+                            severity=Severity.SKIP,
+                            metric="SEC EDGAR Live Integrity Check",
+                            sources={"local": ", ".join(checked_local_files), "ground_truth": live_url},
+                            message=f"Primary CIK matched live EDGAR, but predecessor fetch failed: {'; '.join(pred_fetch_errors)}.",
+                        )
+                    )
+                else:
+                    checks.append(
+                        CheckResult(
+                            id="HIST.SEC.INTEGRITY",
+                            pillar="historical",
+                            severity=Severity.PASS,
+                            metric="SEC EDGAR Live Integrity Check",
+                            sources={"local": ", ".join(checked_local_files) or "none", "ground_truth": live_url},
+                            message=(
+                                f"Verified local committed SEC companyfacts ({', '.join(checked_local_files)}) "
+                                "against live SEC EDGAR with zero discrepancies."
+                                if checked_local_files
+                                else f"Fetched live SEC EDGAR companyfacts directly for CIK {cik}."
+                            ),
+                        )
+                    )
+
+                # Use live SEC EDGAR facts directly for all subsequent historical checks
+                companyfacts = merge_companyfacts(live_primary, live_preds) if live_preds else live_primary
+                cf_src = live_url
+                cf_err = None
+
     if companyfacts is None:
         checks.append(
             CheckResult(
@@ -1684,7 +2166,8 @@ def run_historical_pillar(
     taxonomy_facts = companyfacts["facts"][taxonomy]
     currency = model.currency or issuer.reporting_currency
     issuer_fy_offset = _detect_issuer_fy_offset(taxonomy_facts, currency, fye_mmdd)
-    disc_ops_by_min_fy: dict[int, bool] = {}
+    ref_assets, ref_ni = _latest_annual_reference_magnitude(taxonomy_facts, taxonomy, currency)
+    post_disc_cache: dict[tuple[date | None, date | None], tuple[bool, bool, float, str]] = {}
 
     # Lazy-loaded verified split events for EPS split reconciliation (only fetched if an EPS mismatch occurs)
     splits_loaded = verified_splits is not None
@@ -1970,24 +2453,25 @@ def run_historical_pillar(
                 _compare_numeric(m_val, pv, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=abs_cmp)[0]
                 for pv in prior_vals
             )
-            has_period_disc_ops = _has_discontinued_ops(
-                taxonomy_facts, currency, p.fy_year, fye_mmdd, issuer_fy_offset=issuer_fy_offset
-            )
             # Strictly evaluate adjusted / continuing-ops basis on THIS row or THIS statement ONLY (no cross-statement propagation!)
             is_row_or_stmt_adjusted = row.is_adjusted or stmt.sheet_adjusted_basis
             is_row_or_stmt_cont_ops = row.is_continuing_ops or stmt.sheet_continuing_ops
 
-            # Hardened downgrade rules (Fix 1 + Round 2 + Item B):
-            # 1. Continuing-ops downgrade REQUIRES:
-            #    (a) verified discontinued-operations evidence in SEC XBRL for FY >= p.fy_year,
-            #    (b) no explicit continuing-ops XBRL tag already present for this metric & period,
-            #    (c) no upward revenue inflation (> 1.5% above statutory consolidated revenue), and
-            #    (d) strict <= 15.0% magnitude cap!
-            if p.fy_year not in disc_ops_by_min_fy:
-                disc_ops_by_min_fy[p.fy_year] = _issuer_has_discontinued_ops_evidence(
-                    taxonomy_facts, currency, min_fy_year=p.fy_year
+            # Item 2 (ASC 205-20 Post-10-K Continuing-Ops Recast Gate):
+            # Annual 10-K/20-F statutory facts that already report discontinued operations in the SAME filing
+            # are ALREADY on a continuing-operations basis under ASC 205-20. Only a NEW post-10-K event
+            # (`filed > gt_filed` AND `end > gt_end`) creates a retroactive recast gap!
+            # Default cap is 5.0% (`CONT_OPS_DEFAULT_MAX_DELTA_PCT`), raised to 15.0%
+            # (`CONT_OPS_MATERIAL_MAX_DELTA_PCT`) ONLY when post-10-K filings ALSO prove a material
+            # disposal group / spin-off (>=2% of Total Assets or >=5% of Net Income).
+            gt_filed_dt, gt_end_dt = _extract_fact_dates_from_src(gt_src)
+            cache_k = (gt_filed_dt, gt_end_dt)
+            if cache_k not in post_disc_cache:
+                post_disc_cache[cache_k] = _assess_post_filing_disc_ops(
+                    taxonomy_facts, currency, gt_filed_dt, gt_end_dt, ref_assets=ref_assets, ref_ni=ref_ni
                 )
-            has_relevant_disc_ops = has_period_disc_ops or disc_ops_by_min_fy[p.fy_year]
+            has_post_10k_disc_ops, is_material_spinoff, cont_ops_cap, post_disc_detail = post_disc_cache[cache_k]
+
             used_explicit_cont_ops_tag = any(
                 f"{taxonomy}:{t} (" in gt_src or gt_src.endswith(f"{taxonomy}:{t}")
                 for t in EXPLICIT_CONT_OPS_TAGS
@@ -1997,10 +2481,10 @@ def run_historical_pillar(
                 and gt_val > 0
                 and m_val > gt_val * (1.0 + CONT_OPS_REVENUE_MAX_UPWARD_PCT)
             )
-            exceeds_cont_ops_cap = (d_pct is None) or (d_pct > CONT_OPS_MAX_DELTA_PCT)
+            exceeds_cont_ops_cap = (d_pct is None) or (d_pct > cont_ops_cap)
             allow_cont_ops = (
                 is_row_or_stmt_cont_ops
-                and has_relevant_disc_ops
+                and has_post_10k_disc_ops
                 and not used_explicit_cont_ops_tag
                 and not upward_rev_inflation
                 and not exceeds_cont_ops_cap
@@ -2035,10 +2519,10 @@ def run_historical_pillar(
                 if matched_prior:
                     reasons.append("matches earlier SEC filing prior to recast/restatement")
                 if allow_cont_ops:
-                    if has_period_disc_ops:
-                        reasons.append("issuer reported discontinued operations in period")
-                    else:
-                        reasons.append(f"issuer reported discontinued operations in SEC XBRL filings (>= FY{p.fy_year})")
+                    cap_label = f"{cont_ops_cap * 100:.0f}%"
+                    reasons.append(
+                        f"post-10-K discontinued-operations recast evidenced in SEC XBRL ({post_disc_detail}; <= {cap_label} cap)"
+                    )
                     reasons.append(f"row/statement declares continuing-ops basis ('{row.label}')")
                 if allow_adjusted:
                     reasons.append(
@@ -2067,15 +2551,19 @@ def run_historical_pillar(
                 if is_row_or_stmt_adjusted and not has_stat_sibling:
                     denial_notes.append("statutory GAAP/IFRS sibling row missing or failed XBRL validation")
                 if is_row_or_stmt_cont_ops and not allow_cont_ops:
-                    if not has_relevant_disc_ops:
-                        denial_notes.append(f"no discontinued-operations evidence found in SEC XBRL for FY{p.fy_year} or later")
+                    if not has_post_10k_disc_ops:
+                        denial_notes.append(
+                            f"no post-10-K discontinued-operations event found in SEC XBRL after FY{p.fy_year} filing "
+                            "(10-K already on ASC 205-20 continuing-ops basis)"
+                        )
                     if used_explicit_cont_ops_tag:
                         denial_notes.append("continuing-operations XBRL tag already exists for this period and model does not match it")
                     if upward_rev_inflation:
                         denial_notes.append("continuing-operations revenue cannot exceed statutory consolidated revenue by > 1.5%")
-                    if exceeds_cont_ops_cap:
+                    if has_post_10k_disc_ops and exceeds_cont_ops_cap:
+                        cap_kind = "material spin-off 15%" if is_material_spinoff else "default 5%"
                         denial_notes.append(
-                            f"delta {(d_pct or 0.0) * 100:.2f}% exceeds strict {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% continuing-ops downgrade cap"
+                            f"delta {(d_pct or 0.0) * 100:.2f}% exceeds strict {cap_kind} continuing-ops downgrade cap ({post_disc_detail})"
                         )
                 denial_str = f" [{'; '.join(denial_notes)}]" if denial_notes else ""
                 checks.append(
@@ -2112,7 +2600,8 @@ def run_historical_pillar(
                 )
             )
 
-    # Item C: Latest Audited Actual FY Verification Gate (with online yfinance fallback when SEC XBRL omits latest FY)
+    # Item C + Item 4.2: Latest Audited Actual FY & Trailing FY Verification Gate
+    # (with online yfinance fallback when SEC XBRL omits latest FY, e.g., TSM pre-20-F)
     latest_actual_fy = _find_latest_actual_fy(model)
     if latest_actual_fy is not None and _count_decisive_checks_for_fy(checks, latest_actual_fy) == 0:
         _run_yfinance_annual_checks(
@@ -2125,23 +2614,12 @@ def run_historical_pillar(
             id_prefix="HIST.SEC_FALLBACK_YF",
             source_suffix=f" (SEC XBRL missing FY{latest_actual_fy})",
         )
-        if _count_decisive_checks_for_fy(checks, latest_actual_fy) == 0:
-            reason = f"latest actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks"
-            if reason not in unverified_reasons:
-                unverified_reasons.append(reason)
-            checks.append(
-                CheckResult(
-                    id="HIST.LATEST_FY_UNVERIFIED",
-                    pillar="historical",
-                    severity=Severity.SKIP,
-                    metric=f"Latest Actual FY Verification (FY{latest_actual_fy})",
-                    sources={"ground_truth": f"{cf_src}; yfinance:{issuer.yf_primary}"},
-                    message=(
-                        f"Latest audited actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks "
-                        "(missing from SEC XBRL and yfinance unavailable/lacking FY)."
-                    ),
-                )
-            )
+    _enforce_recent_fy_decisive_gates(
+        model,
+        checks,
+        unverified_reasons,
+        gt_source_label=f"{cf_src}; yfinance:{issuer.yf_primary}",
+    )
 
     _validate_ltm_stub_status(
         taxonomy_facts,

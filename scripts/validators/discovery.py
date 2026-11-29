@@ -124,8 +124,14 @@ def discover_company_artifacts(ticker: str, company_dir: Path) -> CompanyArtifac
             p for p in data_dir.rglob("*companyfacts*.json") if p.is_file()
         )
         if cf_candidates:
-            # Prefer top-level companyfacts over deeply nested copies
-            cf_candidates.sort(key=lambda p: (len(p.parts), p.name))
+            # Prefer top-level canonical filenames over extra/nested companyfacts files
+            cf_candidates.sort(
+                key=lambda p: (
+                    len(p.parts),
+                    0 if p.name in ("companyfacts.json", "sec_companyfacts.json") else 1,
+                    p.name,
+                )
+            )
             artifacts.companyfacts_all = list(cf_candidates)
             artifacts.companyfacts = cf_candidates[0]
 
@@ -133,7 +139,13 @@ def discover_company_artifacts(ticker: str, company_dir: Path) -> CompanyArtifac
             p for p in data_dir.rglob("*submissions*.json") if p.is_file()
         )
         if sub_candidates:
-            sub_candidates.sort(key=lambda p: (len(p.parts), p.name))
+            sub_candidates.sort(
+                key=lambda p: (
+                    len(p.parts),
+                    0 if p.name in ("submissions.json", "sec_submissions.json") else 1,
+                    p.name,
+                )
+            )
             artifacts.submissions_all = list(sub_candidates)
             artifacts.submissions = sub_candidates[0]
 

@@ -138,6 +138,219 @@ def merge_companyfacts(
     return out
 
 
+_INTEGRITY_ANNUAL_FORMS: frozenset[str] = frozenset({
+    "10-K",
+    "10-K/A",
+    "20-F",
+    "20-F/A",
+    "40-F",
+    "40-F/A",
+})
+
+_INTEGRITY_CORE_TAGS: frozenset[str] = frozenset({
+    "Revenues",
+    "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "Revenue",
+    "OperatingIncomeLoss",
+    "ProfitLossFromOperatingActivities",
+    "NetIncomeLoss",
+    "ProfitLoss",
+    "Assets",
+    "NetCashProvidedByUsedInOperatingActivities",
+    "CashFlowsFromUsedInOperatingActivities",
+})
+
+
+def _vals_match_integrity(loc_val: Any, live_val: Any) -> bool:
+    if (
+        isinstance(loc_val, (int, float))
+        and isinstance(live_val, (int, float))
+        and not isinstance(loc_val, bool)
+        and not isinstance(live_val, bool)
+    ):
+        return abs(float(loc_val) - float(live_val)) <= max(1e-6, 1e-6 * abs(float(live_val)))
+    return loc_val == live_val
+
+
+def compare_companyfacts_integrity(
+    local_cf: dict[str, Any],
+    live_cf: dict[str, Any],
+    *,
+    max_discrepancies: int = 10,
+) -> tuple[bool, list[str]]:
+    """Verify that every committed fact in *local_cf* matches live SEC EDGAR *live_cf*
+    and that historical annual core financial facts were not pruned from *local_cf*.
+
+    Returns (is_valid, discrepancies). Allows live EDGAR to have newer filings appended after
+    the local snapshot's maximum filing date, while catching mutated, fabricated, missing-facts,
+    pruned-core-annual, or mismatched CIK/value/date/form entries in local committed SEC files.
+    """
+    discrepancies: list[str] = []
+    local_cik = str(local_cf.get("cik", "")).strip().zfill(10) if local_cf.get("cik") is not None and str(local_cf.get("cik")).strip() else ""
+    live_cik = str(live_cf.get("cik", "")).strip().zfill(10) if live_cf.get("cik") is not None and str(live_cf.get("cik")).strip() else ""
+    if not local_cik and live_cik:
+        discrepancies.append(f"CIK missing in local file (expected live={live_cik})")
+        return False, discrepancies
+    if local_cik and live_cik and local_cik != live_cik:
+        discrepancies.append(f"CIK mismatch: local={local_cik} vs live={live_cik}")
+        return False, discrepancies
+
+    local_facts = local_cf.get("facts")
+    live_facts = live_cf.get("facts")
+    if not isinstance(local_facts, dict) or not isinstance(live_facts, dict):
+        discrepancies.append("Missing 'facts' dictionary in local or live companyfacts payload")
+        return False, discrepancies
+
+    live_has_facts = any(isinstance(v, dict) and len(v) > 0 for v in live_facts.values())
+    local_has_facts = any(isinstance(v, dict) and len(v) > 0 for v in local_facts.values())
+    if live_has_facts and not local_has_facts:
+        discrepancies.append("Local companyfacts 'facts' dictionary is empty while live SEC EDGAR has taxonomy facts")
+        return False, discrepancies
+
+    local_entry_count = 0
+    local_max_filed = ""
+    total_mismatches = 0
+    for tax, tags_map in local_facts.items():
+        if not isinstance(tags_map, dict):
+            continue
+        live_tax = live_facts.get(tax)
+        if not isinstance(live_tax, dict):
+            total_mismatches += 1
+            if len(discrepancies) < max_discrepancies:
+                discrepancies.append(f"Taxonomy '{tax}' in local file not found in live EDGAR")
+            continue
+        for tag, tag_obj in tags_map.items():
+            if not isinstance(tag_obj, dict):
+                continue
+            local_units = tag_obj.get("units")
+            if not isinstance(local_units, dict):
+                continue
+            live_tag_obj = live_tax.get(tag)
+            live_units = live_tag_obj.get("units") if isinstance(live_tag_obj, dict) else None
+            if not isinstance(live_units, dict):
+                total_mismatches += 1
+                if len(discrepancies) < max_discrepancies:
+                    discrepancies.append(f"Tag {tax}:{tag} in local file not found in live EDGAR")
+                continue
+            for ukey, local_entries in local_units.items():
+                if not isinstance(local_entries, list):
+                    continue
+                live_entries = live_units.get(ukey)
+                if not isinstance(live_entries, list):
+                    total_mismatches += 1
+                    if len(discrepancies) < max_discrepancies:
+                        discrepancies.append(f"Unit {tax}:{tag}[{ukey}] in local file not found in live EDGAR")
+                    continue
+                live_idx: dict[tuple[str, str, str, str], list[Any]] = {}
+                for le in live_entries:
+                    if not isinstance(le, dict):
+                        continue
+                    lk = (
+                        str(le.get("start") or "")[:10],
+                        str(le.get("end") or "")[:10],
+                        str(le.get("form") or "").upper(),
+                        str(le.get("filed") or "")[:10],
+                    )
+                    live_idx.setdefault(lk, []).append(le.get("val"))
+
+                for loc_e in local_entries:
+                    if not isinstance(loc_e, dict):
+                        continue
+                    local_entry_count += 1
+                    filed_s = str(loc_e.get("filed") or "")[:10]
+                    if len(filed_s) == 10 and filed_s[4:5] == "-" and filed_s[7:8] == "-":
+                        if filed_s > local_max_filed:
+                            local_max_filed = filed_s
+                    lk = (
+                        str(loc_e.get("start") or "")[:10],
+                        str(loc_e.get("end") or "")[:10],
+                        str(loc_e.get("form") or "").upper(),
+                        filed_s,
+                    )
+                    loc_val = loc_e.get("val")
+                    live_vals = live_idx.get(lk)
+                    matched = False
+                    if live_vals is not None:
+                        for lv in live_vals:
+                            if _vals_match_integrity(loc_val, lv):
+                                matched = True
+                                break
+                    if not matched:
+                        total_mismatches += 1
+                        if len(discrepancies) < max_discrepancies:
+                            discrepancies.append(
+                                f"{tax}:{tag}[{ukey}] (form={lk[2]}, end={lk[1]}, filed={lk[3]}): "
+                                f"local={loc_val!r} vs live={live_vals!r}"
+                            )
+
+    if live_has_facts and local_entry_count == 0:
+        total_mismatches += 1
+        if len(discrepancies) < max_discrepancies:
+            discrepancies.append("Local companyfacts contains zero fact entries while live SEC EDGAR has taxonomy facts")
+        return False, discrepancies
+
+    # Completeness check: verify core financial annual entries in live EDGAR filed <= local_max_filed
+    # were not pruned/omitted from local_cf (genuinely newer filings filed > local_max_filed are allowed).
+    for tax, live_tags_map in live_facts.items():
+        if not isinstance(live_tags_map, dict):
+            continue
+        local_tax = local_facts.get(tax)
+        for tag in _INTEGRITY_CORE_TAGS:
+            live_tag_obj = live_tags_map.get(tag)
+            if not isinstance(live_tag_obj, dict):
+                continue
+            live_units = live_tag_obj.get("units")
+            if not isinstance(live_units, dict):
+                continue
+            local_tag_obj = local_tax.get(tag) if isinstance(local_tax, dict) else None
+            local_units = local_tag_obj.get("units") if isinstance(local_tag_obj, dict) else None
+            for ukey, live_entries in live_units.items():
+                if not isinstance(live_entries, list):
+                    continue
+                local_entries = local_units.get(ukey) if isinstance(local_units, dict) else None
+                local_idx: dict[tuple[str, str, str, str], list[Any]] = {}
+                if isinstance(local_entries, list):
+                    for loc_e in local_entries:
+                        if not isinstance(loc_e, dict):
+                            continue
+                        lk = (
+                            str(loc_e.get("start") or "")[:10],
+                            str(loc_e.get("end") or "")[:10],
+                            str(loc_e.get("form") or "").upper(),
+                            str(loc_e.get("filed") or "")[:10],
+                        )
+                        local_idx.setdefault(lk, []).append(loc_e.get("val"))
+                for le in live_entries:
+                    if not isinstance(le, dict):
+                        continue
+                    form_s = str(le.get("form") or "").upper()
+                    filed_s = str(le.get("filed") or "")[:10]
+                    if form_s not in _INTEGRITY_ANNUAL_FORMS or not filed_s:
+                        continue
+                    if local_max_filed and filed_s > local_max_filed:
+                        continue
+                    lk = (
+                        str(le.get("start") or "")[:10],
+                        str(le.get("end") or "")[:10],
+                        form_s,
+                        filed_s,
+                    )
+                    lv = le.get("val")
+                    loc_vals = local_idx.get(lk)
+                    found = bool(loc_vals is not None and any(_vals_match_integrity(v, lv) for v in loc_vals))
+                    if not found:
+                        total_mismatches += 1
+                        if len(discrepancies) < max_discrepancies:
+                            discrepancies.append(
+                                f"Missing historical annual fact in local file: {tax}:{tag}[{ukey}] "
+                                f"(form={form_s}, end={lk[1]}, filed={filed_s}, live={lv!r})"
+                            )
+
+    if total_mismatches > len(discrepancies):
+        discrepancies.append(f"... and {total_mismatches - len(discrepancies)} additional discrepancy(ies)")
+    return total_mismatches == 0, discrepancies
+
+
 class SecClient:
     """Reads local SEC companyfacts/submissions JSON caches with optional rate-limited EDGAR fallback."""
 
@@ -157,6 +370,7 @@ class SecClient:
         self.timeout = timeout
         self.cache_used = False
         self._ticker_cik_cache: dict[str, str] | None = None
+        self._ticker_cik_live_fetched: bool = False
         self._lock = threading.Lock()
 
     def _can_read_disk_cache(self) -> bool:
@@ -201,23 +415,29 @@ class SecClient:
             return None, f"SEC EDGAR returned HTTP {resp.status_code} ({url})"
         return None, f"SEC EDGAR fetch exhausted retries ({url})"
 
-    def _load_ticker_cik_map(self) -> tuple[dict[str, str], str | None]:
+    def _load_ticker_cik_map(self, *, bypass_cache: bool = False) -> tuple[dict[str, str], str | None]:
         with self._lock:
-            if self._ticker_cik_cache is not None and not self.refresh_cache:
+            if (
+                self._ticker_cik_cache is not None
+                and not self.refresh_cache
+                and (not bypass_cache or self._ticker_cik_live_fetched)
+            ):
                 return self._ticker_cik_cache, None
 
             cache_file = self.cache_dir / "company_tickers.json"
             raw: dict[str, Any] | None = None
             err: str | None = None
-            if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache:
+            if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache and not bypass_cache:
                 try:
                     raw = json.loads(cache_file.read_text(encoding="utf-8"))
                     self.cache_used = True
                 except (OSError, json.JSONDecodeError):
                     raw = None
+            fetched_live = False
             if raw is None:
                 raw, err = self._fetch_json(SEC_COMPANY_TICKERS_URL)
                 if raw is not None:
+                    fetched_live = True
                     try:
                         _atomic_write_json(cache_file, raw)
                     except OSError:
@@ -230,7 +450,10 @@ class SecClient:
                         t = str(entry["ticker"]).upper()
                         cik = str(entry["cik_str"]).zfill(10)
                         mapping[t] = cik
-            self._ticker_cik_cache = mapping
+            if mapping or not bypass_cache:
+                self._ticker_cik_cache = mapping
+                if fetched_live:
+                    self._ticker_cik_live_fetched = True
             return mapping, err
 
     def resolve_cik(
@@ -241,21 +464,27 @@ class SecClient:
         local_submissions: Path | None = None,
         manifest: dict[str, Any] | None = None,
         preferred_cik: str | None = None,
+        prefer_live: bool = False,
     ) -> tuple[str | None, str | None]:
         # Security boundary: NEVER trust manifest["cik"] to select or override an issuer's CIK.
         _ = manifest
         if preferred_cik:
             return str(preferred_cik).strip().zfill(10), None
-        for p in (local_submissions, local_companyfacts):
-            if p and p.is_file():
-                try:
-                    data = json.loads(p.read_text(encoding="utf-8"))
-                    cik = data.get("cik")
-                    if cik is not None:
-                        return str(cik).zfill(10), None
-                except (OSError, json.JSONDecodeError):
-                    continue
-        mapping, err = self._load_ticker_cik_map()
+        if not prefer_live:
+            for p in (local_submissions, local_companyfacts):
+                if p and p.is_file():
+                    try:
+                        data = json.loads(p.read_text(encoding="utf-8"))
+                        cik = data.get("cik") if isinstance(data, dict) else None
+                        if cik is not None and str(cik).strip():
+                            return str(cik).strip().zfill(10), None
+                    except (OSError, json.JSONDecodeError):
+                        continue
+        mapping, err = (
+            self._load_ticker_cik_map(bypass_cache=True)
+            if prefer_live
+            else self._load_ticker_cik_map()
+        )
         t_up = ticker.upper()
         if t_up in mapping:
             return mapping[t_up], None
@@ -270,7 +499,12 @@ class SecClient:
         local_paths: list[Path] | None,
         cik: str | None,
     ) -> tuple[Path | None, list[Path]]:
-        """Pick primary local SEC file matching *cik* (or local_path) and return (primary, others)."""
+        """Pick primary local SEC file matching *cik* (or local_path) and return (primary, others).
+
+        When *cik* is provided, ONLY a candidate whose JSON 'cik' field explicitly matches *cik*
+        is accepted as primary; non-matching or missing-CIK files are returned in *others* and
+        never silently adopted as primary.
+        """
         candidates: list[Path] = []
         seen: set[Path] = set()
         for p in ([local_path] if local_path else []) + list(local_paths or []):
@@ -285,24 +519,39 @@ class SecClient:
         if cik:
             norm_cik = str(cik).strip().zfill(10)
             unpadded = norm_cik.lstrip("0") or "0"
+            cik_verified: list[Path] = []
             for p in candidates:
+                try:
+                    d = json.loads(p.read_text(encoding="utf-8"))
+                    raw_cik = d.get("cik") if isinstance(d, dict) else None
+                    if raw_cik is not None and str(raw_cik).strip() and str(raw_cik).strip().zfill(10) == norm_cik:
+                        cik_verified.append(p)
+                except (OSError, json.JSONDecodeError):
+                    continue
+            for p in cik_verified:
                 if norm_cik in p.name or (len(unpadded) >= 5 and unpadded in p.name):
                     primary = p
                     break
+            if primary is None and cik_verified:
+                primary = cik_verified[0]
             if primary is None:
-                for p in candidates:
-                    try:
-                        d = json.loads(p.read_text(encoding="utf-8"))
-                        raw_cik = d.get("cik") if isinstance(d, dict) else None
-                        if raw_cik is not None and str(raw_cik).strip().zfill(10) == norm_cik:
-                            primary = p
-                            break
-                    except (OSError, json.JSONDecodeError):
-                        continue
-        if primary is None:
+                return None, candidates
+        else:
             primary = candidates[0]
         others = [p for p in candidates if p.resolve() != primary.resolve()]
         return primary, others
+
+    def fetch_live_companyfacts(
+        self,
+        cik: str,
+    ) -> tuple[dict[str, Any] | None, str, str | None]:
+        """Fetch live SEC EDGAR companyfacts directly for *cik*, bypassing local files and disk cache."""
+        norm_cik = str(cik).strip().zfill(10)
+        url = SEC_COMPANYFACTS_URL.format(cik=norm_cik)
+        data, err = self._fetch_json(url)
+        if data is not None:
+            return data, url, None
+        return None, url, err
 
     def load_companyfacts(
         self,
@@ -311,31 +560,82 @@ class SecClient:
         local_path: Path | None = None,
         local_paths: list[Path] | None = None,
         cik: str | None = None,
+        allowed_predecessor_ciks: tuple[str, ...] | list[str] | set[str] | None = None,
+        ignored_extra_files: list[str] | None = None,
     ) -> tuple[dict[str, Any] | None, str, str | None]:
         """Return (companyfacts_dict, source_label, error_message)."""
         primary_path, other_paths = self._select_primary_path(local_path, local_paths, cik)
+        norm_expected_cik = str(cik).strip().zfill(10) if cik and str(cik).strip() else None
+
+        def _record_ignored(paths_to_ignore: list[Path]) -> None:
+            if ignored_extra_files is None:
+                return
+            for op in paths_to_ignore:
+                try:
+                    odata = json.loads(op.read_text(encoding="utf-8"))
+                    raw_ocik = odata.get("cik") if isinstance(odata, dict) else None
+                    norm_ocik = (
+                        str(raw_ocik).strip().zfill(10)
+                        if raw_ocik is not None and str(raw_ocik).strip()
+                        else "missing"
+                    )
+                    ignored_extra_files.append(f"{op.name} (cik={norm_ocik})")
+                except (OSError, json.JSONDecodeError):
+                    ignored_extra_files.append(f"{op.name} (unreadable)")
+
+        if primary_path is None and other_paths:
+            _record_ignored(other_paths)
+
         if primary_path and primary_path.is_file() and not self.refresh_cache:
             try:
                 data = json.loads(primary_path.read_text(encoding="utf-8"))
                 if isinstance(data, dict) and "facts" in data:
-                    predecessors: list[dict[str, Any]] = []
-                    merged_names: list[str] = []
-                    for op in other_paths:
-                        try:
-                            odata = json.loads(op.read_text(encoding="utf-8"))
-                            if isinstance(odata, dict) and "facts" in odata:
-                                predecessors.append(odata)
-                                merged_names.append(op.name)
-                        except (OSError, json.JSONDecodeError):
-                            continue
-                    if predecessors:
-                        data = merge_companyfacts(data, predecessors)
-                        return data, f"{primary_path} (+merged: {', '.join(merged_names)})", None
-                    return data, str(primary_path), None
+                    raw_data_cik = data.get("cik")
+                    norm_data_cik = (
+                        str(raw_data_cik).strip().zfill(10)
+                        if raw_data_cik is not None and str(raw_data_cik).strip()
+                        else None
+                    )
+                    if norm_expected_cik is not None and norm_data_cik != norm_expected_cik:
+                        _record_ignored([primary_path] + other_paths)
+                    else:
+                        allowed_ciks: set[str] = set()
+                        raw_primary_cik = norm_expected_cik if norm_expected_cik is not None else norm_data_cik
+                        if raw_primary_cik is not None:
+                            allowed_ciks.add(raw_primary_cik)
+                        for pc in allowed_predecessor_ciks or ():
+                            if pc and str(pc).strip():
+                                allowed_ciks.add(str(pc).strip().zfill(10))
+
+                        predecessors: list[dict[str, Any]] = []
+                        merged_names: list[str] = []
+                        for op in other_paths:
+                            try:
+                                odata = json.loads(op.read_text(encoding="utf-8"))
+                                if isinstance(odata, dict) and "facts" in odata:
+                                    raw_ocik = odata.get("cik")
+                                    norm_ocik = (
+                                        str(raw_ocik).strip().zfill(10)
+                                        if raw_ocik is not None and str(raw_ocik).strip()
+                                        else None
+                                    )
+                                    if norm_ocik is not None and norm_ocik in allowed_ciks:
+                                        predecessors.append(odata)
+                                        merged_names.append(op.name)
+                                    elif ignored_extra_files is not None:
+                                        ignored_extra_files.append(f"{op.name} (cik={norm_ocik or 'missing'})")
+                            except (OSError, json.JSONDecodeError):
+                                if ignored_extra_files is not None:
+                                    ignored_extra_files.append(f"{op.name} (unreadable)")
+                                continue
+                        if predecessors:
+                            data = merge_companyfacts(data, predecessors)
+                            return data, f"{primary_path} (+merged: {', '.join(merged_names)})", None
+                        return data, str(primary_path), None
             except (OSError, json.JSONDecodeError) as exc:
                 return None, str(primary_path), f"Failed to parse local companyfacts '{primary_path}': {exc}"
 
-        resolved_cik = cik
+        resolved_cik = norm_expected_cik
         if not resolved_cik:
             resolved_cik, err = self.resolve_cik(ticker, local_companyfacts=primary_path)
             if not resolved_cik:

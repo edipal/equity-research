@@ -36,6 +36,46 @@ class IssuerInfo:
     default_fye_mmdd: str | None = None
     # Optional canonical 10-digit SEC CIK (e.g. post-reorg parent holding company CIK)
     cik: str | None = None
+    # Registered predecessor 10-digit SEC CIKs permitted for multi-companyfacts merging
+    predecessor_ciks: tuple[str, ...] = ()
+
+
+@dataclass(frozen=True)
+class VendorErratum:
+    """Maintainer-pinned erratum for a verified third-party financial data vendor bug."""
+
+    audited_value: float
+    known_buggy_vendor_value: float
+    vendor_source: str
+    citation: str
+
+
+# Trusted, maintainer-pinned vendor-feed errata keyed by (ticker, stmt_key, metric, fy_year).
+# Company-local data/audited_financials.json can NEVER override an independent yfinance FAIL;
+# genuine vendor data bugs must be verified against primary filings and pinned here.
+VENDOR_ERRATA: dict[tuple[str, str, str, int], VendorErratum] = {
+    ("SAF.PA", "is", "diluted_eps", 2023): VendorErratum(
+        audited_value=8.07,
+        known_buggy_vendor_value=4.70,
+        vendor_source="yfinance:SAF.PA:Diluted EPS",
+        citation=(
+            "Safran FY2024 Consolidated Financial Statements (released 2025-02-14) & "
+            "FY2025 Consolidated Financial Statements (released 2026-02-13): "
+            "audited FY2023 IFRS Diluted EPS = EUR 8.07; Yahoo Finance erroneously "
+            "serves Adjusted Diluted EPS EUR 4.70"
+        ),
+    ),
+}
+
+
+def get_vendor_erratum(
+    ticker: str,
+    stmt_key: str,
+    metric: str,
+    fy_year: int,
+) -> VendorErratum | None:
+    """Look up a maintainer-pinned vendor erratum for (ticker, stmt_key, metric, fy_year)."""
+    return VENDOR_ERRATA.get((ticker.upper(), stmt_key.lower(), metric.lower(), int(fy_year)))
 
 
 # Explicit registry for international, dual-listed, non-SEC, and special-sector tickers.
@@ -213,7 +253,13 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     # Financials, brokers, exchanges, asset managers, insurers, REITs where standard EV/BS checks need nuance
     "PGR": IssuerInfo(ticker="PGR", yf_primary="PGR", is_financial_or_reit=True),
     "SCHW": IssuerInfo(ticker="SCHW", yf_primary="SCHW", is_financial_or_reit=True),
-    "BLK": IssuerInfo(ticker="BLK", yf_primary="BLK", is_financial_or_reit=True, cik="0002012383"),
+    "BLK": IssuerInfo(
+        ticker="BLK",
+        yf_primary="BLK",
+        is_financial_or_reit=True,
+        cik="0002012383",
+        predecessor_ciks=("0001364742",),
+    ),
     "CME": IssuerInfo(ticker="CME", yf_primary="CME", is_financial_or_reit=True),
     "ICE": IssuerInfo(ticker="ICE", yf_primary="ICE", is_financial_or_reit=True),
     "EQIX": IssuerInfo(ticker="EQIX", yf_primary="EQIX", is_financial_or_reit=True),
@@ -314,6 +360,7 @@ def get_issuer_info(
             dual_class_divisor=base.dual_class_divisor,
             default_fye_mmdd=base.default_fye_mmdd,
             cik=base.cik,
+            predecessor_ciks=base.predecessor_ciks,
         )
 
     return IssuerInfo(
@@ -336,4 +383,5 @@ def get_issuer_info(
         dual_class_divisor=base.dual_class_divisor,
         default_fye_mmdd=manifest.get("fiscal_year_end", base.default_fye_mmdd),
         cik=base.cik,
+        predecessor_ciks=base.predecessor_ciks,
     )
