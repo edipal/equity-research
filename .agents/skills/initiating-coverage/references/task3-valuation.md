@@ -150,7 +150,7 @@ Include 3–5 dated catalysts and 3–5 quantified upside/downside risks in `<TI
 
 ### Step 7: Mandatory Automated QA Gates
 
-After adding the 4 canonical valuation tabs (`WACC`, `DCF`, `Comparable Companies`, `Valuation Summary` — plus inline 5×5 sensitivity on `DCF` or optional `Sensitivity` tab) to `<TICKER>_Financial_Model_<Date>.xlsx`, run BOTH QA scripts:
+After adding the 4 canonical valuation tabs (`WACC`, `DCF`, `Comparable Companies`, `Valuation Summary` — plus inline 5×5 sensitivity on `DCF` or optional `Sensitivity` tab) to `<TICKER>_Financial_Model_<Date>.xlsx`, run ALL THREE QA scripts:
 
 ```bash
 # 1. Recalculate via LibreOffice so cached values are populated directly in the canonical file
@@ -159,9 +159,12 @@ python3 scripts/recalc_xlsx.py research/companies/<TICKER>/models/<TICKER>_Finan
 
 # 2. Validate DCF sheet structure, WACC range, g < WACC, TV % of EV diagnostic, and cached values
 python3 .agents/skills/dcf-model/scripts/validate_dcf.py research/companies/<TICKER>/models/<TICKER>_Financial_Model_<Date>.xlsx
+
+# 3. Run deterministic historical, market, and cross-artifact verification (zero FAILs)
+python3 scripts/verify_coverage.py --ticker <TICKER> --pillars historical,market,consistency
 ```
 
-Both commands MUST exit `0` (`"status": "success"` and `"status": "PASS"`) before handing off Task 3.
+All three commands MUST exit `0` (`"status": "success"`, `"status": "PASS"`, and zero `FAIL`s in `verify_coverage.py`) before handing off Task 3.
 
 ---
 
@@ -175,10 +178,11 @@ Both commands MUST exit `0` (`"status": "success"` and `"status": "PASS"`) befor
    - `Valuation Summary` *(+ optional `Precedent Transactions` cross-check tab)*
 
 **Checklist before proceeding to Task 4:**
-- [ ] `scripts/recalc_xlsx.py` populates cached formula values directly into the canonical `<TICKER>_Financial_Model_<Date>.xlsx` (`"status": "success"`, `uncached_formulas: 0`) and `validate_dcf.py` exits `0` (`"status": "PASS"`)
+- [ ] `scripts/recalc_xlsx.py` populates cached formula values directly into the canonical `<TICKER>_Financial_Model_<Date>.xlsx` (`"status": "success"`, `uncached_formulas: 0`), `validate_dcf.py` exits `0` (`"status": "PASS"`), and `scripts/verify_coverage.py --ticker <TICKER> --pillars historical,market,consistency` exits `0` (zero `FAIL`s)
 - [ ] Single `Case` selector on `Scenarios` linked by `DCF`; explicit UFCF and bridge items linked live to `Income Statement`, `Cash Flow Statement`, and `Balance Sheet` (zero duplicated hardcoded operating driver blocks)
 - [ ] Gross-capitalization (`E + D + P`) WACC, mid-year explicit FCF (`t - 0.5`) and mid-year perpetuity TV (`N - 0.5`) discounting, strict end-of-year `(1+WACC)^N` exit-multiple TV discounting, `g <= 3.5%` and `< WACC`, TV `%` of EV disclosed (never assumption-tuned), centered `IF(WACC<=g,"NM", SUMPRODUCT(...))` 5×5 live sensitivity grid
 - [ ] Comps table includes Max / 75th / Median / 25th / Min statistical summary
 - [ ] Precedent M&A assigned `0%` weight (cross-check only) when M&A is unlikely
 - [ ] Standardized `Buy / Hold / Sell` rating consistent with upside/downside threshold
 - [ ] All arithmetic cross-checked and all forward drivers tagged `[ASSUMPTION]`
+

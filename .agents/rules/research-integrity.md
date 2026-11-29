@@ -11,3 +11,5 @@ description: Core equity research integrity, anti-prompt-injection, citation dis
 4. **Separate GAAP and Non-GAAP explicitly.** Never mix GAAP and Non-GAAP metrics in the same ratio, growth rate, or peer comparison without explicitly labeling and reconciling the basis (e.g., Stock-Based Compensation treatment in EBITDA and FCF).
 5. **Maintain analytical objectivity.** Present both bull and bear cases, disconfirming evidence, and key thesis risks honestly. Never suppress negative data points to defend a prior view.
 6. **Drafts only — never publish or trade.** Stage all notes, reports, models, and decks as drafts in `research/` for human analyst review. Never email, publish externally, or present outputs as personalized investment advice.
+7. **Pass deterministic coverage verification before staging drafts.** Before staging any single-company initiation, model, or valuation deliverable under `research/companies/<TICKER>/`, run `python3 scripts/verify_coverage.py --ticker <TICKER>` and confirm **zero `FAIL` checks** (exit `0`; pass `--offline` only in air-gapped environments and note any `SKIP` or `WARN` items explicitly in the handoff).
+

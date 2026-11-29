@@ -491,6 +491,36 @@ def validate_harness(root: Path = ROOT) -> tuple[list[str], list[str], dict[str,
     else:
         warnings.append("config/mcp_config.example.json not found")
 
+    # 8. Deterministic validation engine availability check (fast offline import check)
+    verify_script = root / "scripts" / "verify_coverage.py"
+    validators_dir = root / "scripts" / "validators"
+    if verify_script.is_file() or validators_dir.is_dir():
+        if not verify_script.is_file():
+            errors.append("scripts/validators/ exists but scripts/verify_coverage.py is missing")
+        elif not (validators_dir / "__init__.py").is_file():
+            errors.append("scripts/verify_coverage.py exists but scripts/validators/__init__.py is missing")
+        else:
+            import importlib.util
+            import sys
+
+            scripts_str = str((root / "scripts").resolve())
+            added_path = False
+            if scripts_str not in sys.path:
+                sys.path.insert(0, scripts_str)
+                added_path = True
+            try:
+                spec = importlib.util.spec_from_file_location("_harness_verify_coverage_check", verify_script)
+                if spec is None or spec.loader is None:
+                    errors.append("scripts/verify_coverage.py could not be loaded via importlib")
+                else:
+                    mod = importlib.util.module_from_spec(spec)
+                    spec.loader.exec_module(mod)
+            except Exception as exc:
+                errors.append(f"scripts/verify_coverage.py failed to import cleanly: {exc}")
+            finally:
+                if added_path and scripts_str in sys.path:
+                    sys.path.remove(scripts_str)
+
     counts = {
         "rules": len(rule_files),
         "skills": len(skill_dirs),
