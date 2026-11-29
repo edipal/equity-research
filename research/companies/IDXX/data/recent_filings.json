@@ -1,0 +1,42 @@
+[
+  {
+    "form": "10-Q",
+    "filingDate": "2026-11-02",
+    "reportDate": "2026-09-30",
+    "accessionNumber": "0000874716-26-000135",
+    "primaryDocument": "idxx-20260930.htm",
+    "primaryDocDescription": "10-Q"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-11-02",
+    "reportDate": "2026-11-02",
+    "accessionNumber": "0001104659-26-120892",
+    "primaryDocument": "tm2628647d1_8k.htm",
+    "primaryDocDescription": "FORM 8-K"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2026-08-04",
+    "reportDate": "2026-06-30",
+    "accessionNumber": "0000874716-26-000123",
+    "primaryDocument": "idxx-20260630.htm",
+    "primaryDocDescription": "10-Q"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "reportDate": "2026-08-04",
+    "accessionNumber": "0001104659-26-090033",
+    "primaryDocument": "tm2622041d1_8k.htm",
+    "primaryDocDescription": "FORM 8-K"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-05-15",
+    "reportDate": "2026-05-12",
+    "accessionNumber": "0000874716-26-000110",
+    "primaryDocument": "idxx-20260512.htm",
+    "primaryDocDescription": "8-K"
+  }
+]

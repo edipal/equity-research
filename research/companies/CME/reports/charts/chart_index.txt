@@ -1,0 +1,81 @@
+CME GROUP INC. (NASDAQ: CME) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Total Charts Generated: 18
+==========================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:  Figure 1: CME Group 3-Year Share Price Performance vs. S&P 500
+    Source: Yahoo Finance (Nov 27, 2026); CME Financial Model
+
+02. chart_02_revenue_and_growth.png
+    Title:  Figure 2: Total Revenue and YoY Growth Trajectory (FY2022A–FY2031E)
+    Source: CME SEC Filings; Financial Model
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:  Figure 3: Revenue Disaggregation by Product Line / Asset Class (Stacked Area)
+    Source: CME SEC Filings; Financial Model
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:  Figure 4: Revenue by Geography and International Revenue Share
+    Source: CME FY2025 10-K Note 21; Financial Model
+
+05. chart_05_adv_by_asset_class.png
+    Title:  Figure 5: Average Daily Volume (ADV) by Asset Class and CME Globex Electronic Share
+    Source: CME SEC Filings; Financial Model
+
+06. chart_06_rpc_and_volume_mix.png
+    Title:  Figure 6: Annual Contract Volume vs. Average Rate Per Contract (RPC)
+    Source: CME SEC Filings; Financial Model
+
+07. chart_07_market_data_growth.png
+    Title:  Figure 7: Market Data & Information Services Revenue and Revenue Mix
+    Source: CME SEC Filings; Financial Model
+
+08. chart_08_operating_margins.png
+    Title:  Figure 8: GAAP EBITDA, Operating (EBIT), and Net Profit Margins
+    Source: CME SEC Filings; Financial Model
+
+09. chart_09_opex_structure.png
+    Title:  Figure 9: Operating Expense Composition and Fixed-Cost Operating Leverage
+    Source: CME SEC Filings; Financial Model
+
+10. chart_10_non_operating_engines.png
+    Title:  Figure 10: Non-Operating Cash Engines — Net Collateral Spread vs. 27% S&P DJI JV
+    Source: CME SEC Filings & Q3 2026 Call; Model
+
+11. chart_11_fcf_and_conversion.png
+    Title:  Figure 11: Levered Free Cash Flow, FCF Margin, and CapEx Intensity
+    Source: CME SEC Filings; Financial Model
+
+12. chart_12_capital_return_dividends_buybacks.png
+    Title:  Figure 12: Shareholder Capital Return (Dividends & Buybacks) and Corporate Cash
+    Source: CME SEC Filings; Financial Model
+
+13. chart_13_eps_trajectory.png
+    Title:  Figure 13: GAAP vs. Non-GAAP Adjusted Diluted EPS Trajectory
+    Source: CME SEC Filings; Financial Model
+
+14. chart_14_scenarios_comparison.png
+    Title:  Figure 14: Bear, Base, and Bull Scenario Comparison (FY2031E Financials & 12M Targets)
+    Source: CME Financial Model
+
+15. chart_15_peer_margins_vs_growth.png
+    Title:  Figure 15: Global Exchange Peers — LTM EBITDA Margin vs. Revenue Growth
+    Source: Yahoo Finance (Nov 27, 2026); Comps Tab
+
+16. chart_16_peer_valuation_multiples.png
+    Title:  Figure 16: Global Exchange Peer Valuation Multiples (LTM EV/EBITDA and Forward P/E)
+    Source: Yahoo Finance (Nov 27, 2026); Comps Tab
+
+17. chart_28_dcf_sensitivity_heatmap.png
+    Title:  Figure 17: DCF Valuation Sensitivity Heatmap (WACC vs. Terminal Growth Rate)
+    Source: CME Financial Model (`DCF` Tab)
+
+18. chart_32_valuation_football_field.png
+    Title:  Figure 18: CME Group Valuation Football Field (Multi-Methodology Summary)
+    Source: CME Financial Model; Yahoo Finance
+
+DISCLOSURE-DRIVEN OMISSIONS (No-Fabrication Rule):
+- Customer cohort retention / LTV-CAC charts omitted: CME is an institutional exchange/CCP
+  operating via ~60+ clearing FCMs rather than a SaaS subscriber-cohort business model.
+- Precedent M&A multiples chart omitted: Large-scale regulated derivatives exchange M&A
+  involving CME is assigned 0% weight due to antitrust/SIFMU regulatory barriers.

@@ -1,0 +1,33 @@
+GE AEROSPACE (NYSE: GE) — CHART INDEX (TASK 4 DELIVERABLE)
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 21
+==============================================================================================================
+
+GENERATED CHARTS:
+chart_01_stock_price_performance.png | Figure 1: GE Aerospace Stock Price & Relative Performance | Section: Page 1 Summary | 2666x1744px (446 KB) | Source: Yahoo Finance (2026-11-27)
+chart_02_revenue_and_growth.png | Figure 2: Adjusted Revenue & YoY Growth Trajectory | Section: Financial Analysis | 2670x1506px (284 KB) | Source: SEC Filings & Model
+chart_03_revenue_by_product_stacked_area.png | Figure 3: Revenue by Segment / Product (Stacked Area) | Section: Financial Analysis | 2670x1566px (271 KB) | Source: SEC Filings & Model
+chart_04_revenue_by_geography_stacked_bar.png | Figure 4: Revenue by Geography (Stacked Bar) | Section: Financial Analysis | 2670x1566px (226 KB) | Source: FY2025 10-K & Model
+chart_05_services_vs_equipment_mix.png | Figure 5: Services vs. Equipment Mix | Section: Company Overview | 2669x1506px (228 KB) | Source: SEC Filings & Model
+chart_06_backlog_rpo_trajectory.png | Figure 6: Backlog (RPO) Trajectory & Coverage | Section: Company Overview | 2669x1506px (271 KB) | Source: FY2025 10-K & Q3 2026 10-Q
+chart_08_segment_margin_comparison.png | Figure 8: CES vs. DPT Segment Margin Comparison | Section: Products & Segments | 2550x1447px (188 KB) | Source: FY2025 10-K & Q3 2026 10-Q
+chart_10_gross_and_operating_margins.png | Figure 10: Gross, EBITDA & Operating Margin Trajectory | Section: Financial Analysis | 2670x1506px (293 KB) | Source: SEC Filings & Model
+chart_11_ebitda_and_eps_trajectory.png | Figure 11: Core EBITDA & Adjusted Diluted EPS | Section: Financial Analysis | 2669x1506px (273 KB) | Source: SEC Filings & Model
+chart_12_free_cash_flow_and_conversion.png | Figure 12: Free Cash Flow & Margin Profile | Section: Financial Analysis | 2670x1506px (231 KB) | Source: SEC Filings & Model
+chart_14_scenario_revenue_and_ebit.png | Figure 14: Bear/Base/Bull Revenue & Margin Scenarios | Section: Scenario Analysis | 2789x1448px (327 KB) | Source: Model Scenarios Tab
+chart_15_tam_and_mro_market.png | Figure 15: Global Engine & MRO Market TAM | Section: Market Opportunity | 2610x1447px (201 KB) | Source: TrendX & Coherent Market Insights (2026)
+chart_18_peer_margin_benchmarking.png | Figure 18: Peer Operating Margin & Growth Benchmarking | Section: Competitive Landscape | 2783x1568px (252 KB) | Source: Yahoo Finance & Q3 2026 10-Q
+chart_25_capital_allocation_and_net_debt.png | Figure 25: Gross Debt, Cash & Net Debt Trajectory | Section: Balance Sheet & Liquidity | 2670x1508px (228 KB) | Source: SEC Filings & Model
+chart_26_debt_maturity_profile.png | Figure 26: Long-Term Debt Maturity Schedule | Section: Balance Sheet & Liquidity | 2550x1389px (162 KB) | Source: FY2025 10-K Note 10
+chart_28_dcf_sensitivity_heatmap.png | Figure 28: DCF 5x5 Sensitivity Heatmaps (Perp & Exit) | Section: Valuation Analysis | 3085x1522px (399 KB) | Source: Model DCF Tab
+chart_29_dcf_value_bridge_waterfall.png | Figure 29: DCF Value Bridge Waterfall | Section: Valuation Analysis | 2730x1508px (185 KB) | Source: Model DCF Tab
+chart_30_comps_growth_vs_multiple.png | Figure 30: Comps Margin vs. Multiple Scatter | Section: Valuation Analysis | 2609x1567px (251 KB) | Source: Comparable Companies Tab
+chart_31_peer_multiples_bar.png | Figure 31: Peer Trading Multiples Bar Chart | Section: Valuation Analysis | 2843x1568px (251 KB) | Source: Comparable Companies Tab
+chart_32_valuation_football_field.png | Figure 32: Valuation Football Field | Section: Valuation Analysis | 2818x1625px (281 KB) | Source: Valuation Summary Tab
+chart_33_scenario_implied_prices.png | Figure 33: Bear/Base/Bull Implied Share Prices | Section: Valuation Analysis | 2610x1447px (207 KB) | Source: Valuation Summary Tab
+
+==============================================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION POLICY):
+- chart_09 / chart_19 / chart_20 (Customer Cohorts / CAC / LTV): Not applicable or undisclosed for industrial jet engine OEMs (no SaaS cohort metrics).
+- chart_17 (Exact Airline-by-Airline Market Share): Granular competitor unit-level shares by airframe are proprietary; ~75% commercial flight share cited in prose.
+- chart_34 (10-Year Historical Standalone Valuation Multiples): Omitted because standalone GE Aerospace only began trading post-GE Vernova spin-off on 2024-04-02; legacy pre-2024 GE multiples reflect conglomerate Healthcare/Energy/Finance mix.

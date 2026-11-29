@@ -1,0 +1,29 @@
+SHOPIFY INC. (NASDAQ: SHOP) — CHART INDEX (300 DPI PNGs)
+Date: 2026-11-28 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==============================================================================
+Total Charts Generated: 19
+
+ 1. chart_01_stock_price_performance.png           | Page 1 Summary                   | 2549x1388px (331 KB) | Yahoo Finance (2026-11-27) & Valuation Summary
+ 2. chart_02_revenue_and_growth.png                | Financial Performance            | 2666x1447px (267 KB) | Income Statement tab
+ 3. chart_03_revenue_by_product_stacked_area.png   | Financial Performance (Priority) | 2667x1477px (200 KB) | Revenue Model tab
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Financial Performance (Priority) | 2667x1477px (171 KB) | Revenue Model tab
+ 5. chart_05_gmv_and_gpv_penetration.png           | Platform KPIs                    | 2665x1447px (222 KB) | Revenue Model tab
+ 6. chart_06_mrr_and_attach_rate.png               | Platform KPIs                    | 2667x1417px (223 KB) | Revenue Model tab
+ 7. chart_07_segment_gross_margins.png             | Margin Analysis                  | 2669x1417px (216 KB) | Revenue Model tab
+ 8. chart_08_opex_leverage.png                     | Operating Leverage               | 2669x1447px (216 KB) | Income Statement tab
+ 9. chart_09_ebit_and_ebitda_margin.png            | Profitability                    | 2666x1447px (234 KB) | Income Statement tab
+10. chart_10_free_cash_flow.png                    | Cash Flow                        | 2666x1417px (212 KB) | Cash Flow Statement tab
+11. chart_11_cash_investments_and_capital.png      | Balance Sheet & Investments      | 2817x1417px (229 KB) | Balance Sheet tab & Q3 2026 10-Q Note 4
+12. chart_12_bear_base_bull_revenue.png            | Scenario Analysis                | 2608x1388px (251 KB) | Scenarios tab
+13. chart_13_bear_base_bull_targets.png            | Scenario Analysis                | 2549x1388px (185 KB) | Valuation Summary tab
+14. chart_28_dcf_sensitivity_heatmap.png           | Valuation (Priority)             | 2208x1567px (225 KB) | DCF tab Sensitivity 1
+15. chart_29_dcf_exit_multiple_heatmap.png         | Valuation                        | 2197x1567px (212 KB) | DCF tab Sensitivity 2
+16. chart_30_comps_rule40_vs_ev_rev.png            | Comparable Companies             | 2545x1477px (221 KB) | Comparable Companies tab
+17. chart_31_comps_multiples_bar.png               | Comparable Companies             | 2612x1417px (138 KB) | Comparable Companies tab
+18. chart_32_valuation_football_field.png          | Valuation Summary (Priority)     | 2833x1567px (272 KB) | Valuation Summary tab
+19. chart_14_dcf_value_bridge.png                  | Valuation Bridge                 | 2728x1417px (183 KB) | DCF tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort / NDR Retention Curves: Omitted because Shopify does not disclose merchant cohort NDR or gross churn in Form 10-K/10-Q filings ([UNSOURCED]).
+- Debt Maturity Schedule: Omitted because Shopify carries $0 financial debt as of Q3 2026 following the November 2025 maturity of its 0.125% convertible senior notes.
+- Private Funding Rounds: Not applicable (public company since May 2015 IPO).

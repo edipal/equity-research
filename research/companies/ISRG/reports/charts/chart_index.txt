@@ -1,0 +1,149 @@
+INTUITIVE SURGICAL, INC. (NASDAQ: ISRG) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+========================================================================================
+Total Charts Generated: 23
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 — 24-Month Stock Price Performance vs. S&P 500
+    Section: Page 1 / Executive Summary
+    Source:  Yahoo Finance (2026-11-27)
+    QA:      2669x1627 px, 405.2 KB — VERIFIED
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 — Total Revenue & YoY Growth Trajectory
+    Section: Financial Performance
+    Source:  10-K / Model Base Case
+    QA:      2669x1478 px, 312.1 KB — VERIFIED
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 — Revenue by Product & Service Line (Stacked Area)
+    Section: Financial Performance (Core)
+    Source:  10-K / Revenue Model
+    QA:      2669x1508 px, 256.7 KB — VERIFIED
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 — Revenue by Geography (Stacked Bar)
+    Section: Financial Performance (Core)
+    Source:  10-K / Revenue Model
+    QA:      2669x1508 px, 282.5 KB — VERIFIED
+
+05. chart_05_recurring_revenue_mix.png
+    Title:   Figure 5 — Recurring Revenue Mix
+    Section: Business Model
+    Source:  10-K / Revenue Model
+    QA:      2669x1448 px, 300.1 KB — VERIFIED
+
+06. chart_06_installed_base_trajectory.png
+    Title:   Figure 6 — Global Robotic Installed Base (da Vinci & Ion)
+    Section: Company & Operations
+    Source:  10-K / 8-K / Revenue Model
+    QA:      2666x1448 px, 234.7 KB — VERIFIED
+
+07. chart_07_procedure_volumes.png
+    Title:   Figure 7 — Global Procedure Volumes (da Vinci & Ion)
+    Section: Company & Operations
+    Source:  10-K / Revenue Model
+    QA:      2670x1448 px, 270.8 KB — VERIFIED
+
+08. chart_08_procedure_specialty_mix.png
+    Title:   Figure 8 — FY2025 da Vinci Procedures by Specialty & Region
+    Section: Company & Operations
+    Source:  FY2025 Form 10-K
+    QA:      2715x1418 px, 249.9 KB — VERIFIED
+
+09. chart_10_gross_and_operating_margins.png
+    Title:   Figure 10 — Gross Margin & Operating Margin Trajectory
+    Section: Financial Performance
+    Source:  Income Statement
+    QA:      2670x1477 px, 338.7 KB — VERIFIED
+
+10. chart_11_ebitda_and_eps_trajectory.png
+    Title:   Figure 11 — GAAP EBITDA & Diluted EPS Trajectory
+    Section: Financial Performance
+    Source:  Income Statement
+    QA:      2669x1478 px, 304.3 KB — VERIFIED
+
+11. chart_12_free_cash_flow_and_sbc.png
+    Title:   Figure 12 — GAAP vs. Economic Free Cash Flow (After SBC)
+    Section: Cash Flow Quality
+    Source:  Cash Flow Statement
+    QA:      2668x1478 px, 356.1 KB — VERIFIED
+
+12. chart_13_balance_sheet_cash_and_buybacks.png
+    Title:   Figure 13 — Cash & Investments vs. Share Repurchases
+    Section: Balance Sheet & Capital Allocation
+    Source:  Balance Sheet / CF
+    QA:      2669x1448 px, 243.5 KB — VERIFIED
+
+13. chart_14_scenario_revenue_and_ebit.png
+    Title:   Figure 14 — Bear / Base / Bull Revenue Forecast Corridor
+    Section: Scenario Analysis
+    Source:  Scenarios Tab
+    QA:      2669x1448 px, 276.2 KB — VERIFIED
+
+14. chart_23_rd_and_sga_intensity.png
+    Title:   Figure 23 — Operating Leverage (SG&A & R&D %)
+    Section: Financial Performance
+    Source:  Income Statement
+    QA:      2670x1418 px, 304.8 KB — VERIFIED
+
+15. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 — DCF 5×5 Sensitivity Heatmaps (Perpetuity & Exit Multiple)
+    Section: Valuation Analysis (Core)
+    Source:  DCF Tab
+    QA:      3077x1522 px, 392.6 KB — VERIFIED
+
+16. chart_29_dcf_value_bridge.png
+    Title:   Figure 29 — DCF Enterprise-to-Equity Value Bridge
+    Section: Valuation Analysis
+    Source:  DCF Tab
+    QA:      2669x1447 px, 180.8 KB — VERIFIED
+
+17. chart_30_comps_ebitda_margin_vs_multiple.png
+    Title:   Figure 30 — Peer Comps Scatter: EBITDA Margin vs. NTM EV/EBITDA
+    Section: Valuation Analysis
+    Source:  Comparable Companies Tab
+    QA:      2610x1477 px, 247.2 KB — VERIFIED
+
+18. chart_31_peer_valuation_multiples.png
+    Title:   Figure 31 — Peer Trading Multiples Benchmarking
+    Section: Valuation Analysis
+    Source:  Comparable Companies Tab
+    QA:      3028x1478 px, 226.6 KB — VERIFIED
+
+19. chart_32_valuation_football_field.png
+    Title:   Figure 32 — Valuation Football Field
+    Section: Valuation Analysis (Core)
+    Source:  Valuation Summary Tab
+    QA:      2780x1508 px, 249.3 KB — VERIFIED
+
+20. chart_33_scenario_implied_prices.png
+    Title:   Figure 33 — Scenario Valuation Summary (Bear / Base / Bull)
+    Section: Valuation Analysis
+    Source:  Valuation Summary Tab
+    QA:      2610x1418 px, 198.2 KB — VERIFIED
+
+21. chart_16_competitive_positioning_matrix.png
+    Title:   Figure 16 — Soft-Tissue Robotic Surgery Competitive Positioning Matrix
+    Section: Competitive Landscape
+    Source:  FDA Filings / Analyst [ASSUMPTION]
+    QA:      2610x1477 px, 259.4 KB — VERIFIED
+
+22. chart_15_tam_penetration.png
+    Title:   Figure 15 — Global Soft-Tissue TAM vs. ISRG Penetration
+    Section: Market Opportunity
+    Source:  10-K / Analyst [ASSUMPTION]
+    QA:      2579x1388 px, 214.1 KB — VERIFIED
+
+23. chart_25_working_capital_days.png
+    Title:   Figure 25 — Working Capital Efficiency (DSO, DIO, DPO)
+    Section: Balance Sheet & Cash Flow
+    Source:  Balance Sheet Tab
+    QA:      2670x1388 px, 248.8 KB — VERIFIED
+
+========================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- chart_09 (Customer Cohort Retention / LTV-CAC): Not disclosed by ISRG in SEC filings.
+- chart_17 (Exact Competitor Global Revenue Share): Rivals (Hugo, OTTAVA, Versius) do not disclose standalone soft-tissue RAS revenue.
+- chart_26 (Debt Maturity Schedule): Omitted because ISRG carries $0.0M gross debt.
+- chart_34 (10-Year Historical Multiple Band): Omitted to avoid unverified third-party NTM consensus series.

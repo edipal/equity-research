@@ -1,0 +1,30 @@
+BLACKROCK, INC. (NYSE: BLK) — CHART INDEX (300 DPI PNGs)
+Generated: 2026-11-28 | Source Model: BLK_Financial_Model_2026-11-28.xlsx
+==============================================================================
+
+GENERATED CHARTS (20 total):
+  Figure 01 | chart_01_stock_price_performance.png         | 2547x1327px (352.7 KB) | Page 1 Summary | Yahoo Finance daily closing prices (2024-11 to 2026-11-27)
+  Figure 02 | chart_02_revenue_and_growth.png              | 2668x1446px (282.3 KB) | Financial Analysis | Income Statement (FY2021A–FY2031E)
+  Figure 03 | chart_03_revenue_by_product_stacked_area.png | 2669x1505px (285.6 KB) | Financial Analysis [CORE] | Revenue Model Tab (FY2021A–FY2031E)
+  Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | 2669x1505px (216.5 KB) | Financial Analysis [CORE] | Revenue Model Geographic Footnote (FY2021A–FY2031E)
+  Figure 05 | chart_05_aum_by_product_stacked_bar.png      | 2669x1505px (223.3 KB) | Company Overview / Financials | Revenue Model AUM Roll-Forward
+  Figure 06 | chart_06_aum_vs_base_fees_mix.png            | 2669x1386px (222.0 KB) | Products & Business Model | Q3 2026 Earnings Release Table 4
+  Figure 07 | chart_07_net_inflows_and_organic_growth.png  | 2668x1416px (259.3 KB) | Financial Analysis | Revenue Model Net Flows & Fee Rate
+  Figure 08 | chart_08_private_markets_growth.png          | 2850x1445px (290.4 KB) | Products & Strategy | Revenue Model & Q3 2026 ER Table 9
+  Figure 09 | chart_09_technology_services_trajectory.png  | 2668x1386px (292.7 KB) | Products & Technology | Revenue Model Tech Services Line
+  Figure 10 | chart_10_gaap_vs_adjusted_margins.png        | 2669x1416px (313.8 KB) | Financial Analysis | Income Statement Margins
+  Figure 11 | chart_11_eps_trajectory_and_dividends.png    | 2669x1416px (213.4 KB) | Financial Analysis | Income Statement EPS & DPS
+  Figure 12 | chart_12_corporate_fcf_and_capital_return.png | 2668x1416px (217.5 KB) | Cash Flow & Capital Allocation | Cash Flow Statement Tab
+  Figure 13 | chart_13_balance_sheet_cash_vs_debt.png      | 2850x1385px (287.2 KB) | Balance Sheet & Credit | Q3 2026 Form 10-Q Debt & Liquidity Tables
+  Figure 14 | chart_14_scenario_comparison_rev_eps.png     | 2790x1385px (239.5 KB) | Scenario Analysis | Scenarios & Valuation Summary Tabs
+  Figure 15 | chart_15_global_aum_tam_evolution.png        | 2669x1357px (178.3 KB) | Industry & Market Opportunity | PwC Asset Management Revolution 2026 (Nov 23, 2026)
+  Figure 16 | chart_28_dcf_sensitivity_heatmap.png         | 2269x1564px (257.7 KB) | Valuation Analysis [CORE] | DCF Tab Live 5x5 Sensitivity Grid
+  Figure 17 | chart_29_dcf_value_bridge_waterfall.png      | 2789x1445px (177.5 KB) | Valuation Analysis | DCF Tab Corporate Valuation Bridge
+  Figure 18 | chart_30_comps_margin_vs_pe_scatter.png      | 2609x1475px (264.8 KB) | Comparable Companies | Comparable Companies Tab
+  Figure 19 | chart_31_peer_multiples_comparison.png       | 2850x1415px (206.8 KB) | Comparable Companies | Comparable Companies Tab
+  Figure 20 | chart_32_valuation_football_field.png        | 2799x1564px (310.6 KB) | Valuation Summary [CORE] | Valuation Summary Tab Football Field
+
+OMITTED CATALOG CHARTS (Disclosed Reasons — Zero Fabrication Policy):
+  - Customer cohort retention / LTV-CAC charts (chart_19/20): BlackRock does not disclose SaaS customer-level cohorts or CAC in SEC filings.
+  - Street consensus target distribution (chart_35): Institutional sell-side distribution feed not connected; omitted per no-fabrication rule.
+  - Working capital DIO/inventory cycle (chart_25): Asset managers carry zero inventory.

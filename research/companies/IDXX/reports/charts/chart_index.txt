@@ -1,0 +1,35 @@
+IDEXX LABORATORIES, INC. (NASDAQ: IDXX) — CHART INDEX
+Generated: 2026-11-28 | Resolution: 300 DPI | Count: 23
+========================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Page 1 Summary | 24M Stock Price vs. S&P 500 | Source: Yahoo Finance (2026-11-27) | 2609x1389px (298 KB)
+02. chart_02_revenue_growth.png | Financial Analysis | Consolidated Revenue & YoY Growth | Source: Income Statement tab | 2666x1448px (299 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Financial Analysis [CORE] | Revenue by Product/Segment Stacked Area | Source: Revenue Model tab | 2727x1538px (280 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Financial Analysis [CORE] | Revenue by Geography Stacked Bar | Source: Revenue Model tab | 2727x1508px (202 KB)
+05. chart_05_cag_recurring_mix.png | Company 101 / Business Model | Recurring Annuity Revenue Mix | Source: Revenue Model tab | 2669x1389px (210 KB)
+06. chart_06_milestones_timeline.png | Company 101 / History | Corporate Milestones Timeline | Source: 10-K / DEF 14A / 10-Q | 2970x1258px (183 KB)
+07. chart_08_segment_margin_profile.png | Company 101 / Products | 9M 2026 Segment Margin Comparison | Source: Q3 2026 10-Q / Release | 2549x1389px (182 KB)
+08. chart_10_gross_margin_trend.png | Financial Analysis | Gross Profit & Gross Margin Trend | Source: Income Statement tab | 2666x1419px (253 KB)
+09. chart_11_ebitda_ebit_margin.png | Financial Analysis | GAAP EBITDA & Operating Margins | Source: Income Statement tab | 2666x1419px (301 KB)
+10. chart_12_free_cash_flow.png | Financial Analysis | CFO, Levered FCF & Conversion % | Source: Cash Flow Statement tab | 2666x1448px (266 KB)
+11. chart_13_eps_buybacks_bridge.png | Financial Analysis | GAAP Diluted EPS & Share Buybacks | Source: Income Statement tab | 2667x1419px (280 KB)
+12. chart_14_scenario_comparison.png | Scenario Analysis | Bear / Base / Bull Revenue & EBIT | Source: Scenarios tab (Cases 1/2/3) | 3028x1425px (384 KB)
+13. chart_15_tam_penetration.png | Industry & TAM | Global TAM & Bloodwork Penetration | Source: IDEXX IR / Pheonix Research | 2970x1394px (236 KB)
+14. chart_16_competitive_positioning.png | Competitive Landscape | Growth vs. EBITDA Margin Matrix | Source: Comparable Companies tab | 2609x1448px (167 KB)
+15. chart_23_opex_leverage.png | Financial Analysis | OpEx Leverage (S&M, G&A, R&D % Rev) | Source: Income Statement tab | 2669x1389px (271 KB)
+16. chart_25_working_capital_cycle.png | Financial Analysis | Working Capital Cycle (DSO/DIO/DPO) | Source: Balance Sheet tab | 2669x1389px (227 KB)
+17. chart_26_debt_maturity_profile.png | Financial Analysis / Balance Sheet | Gross Debt Maturity Schedule | Source: Q3 2026 10-Q Note 11 | 2609x1330px (179 KB)
+18. chart_28_dcf_sensitivity_heatmap.png | Valuation Analysis [CORE] | DCF Sensitivity 5x5 Heatmaps | Source: DCF tab | 3290x1515px (390 KB)
+19. chart_29_dcf_value_bridge.png | Valuation Analysis | DCF Enterprise-to-Equity Bridge | Source: DCF tab | 2727x1448px (175 KB)
+20. chart_30_comps_growth_vs_multiple.png | Valuation Analysis | Comps Margin vs. EV/EBITDA Scatter | Source: Comparable Companies tab | 2609x1419px (187 KB)
+21. chart_31_peer_multiples_bar.png | Valuation Analysis | Peer EV/EBITDA & Forward P/E Bars | Source: Comparable Companies tab | 3120x1455px (202 KB)
+22. chart_32_valuation_football_field.png | Valuation Analysis [CORE] | Valuation Football Field | Source: Valuation Summary tab | 2795x1567px (268 KB)
+23. chart_33_scenario_implied_prices.png | Valuation Analysis | Bear/Base/Bull Implied Share Prices | Source: Valuation Summary tab | 2669x1389px (192 KB)
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_07_org_chart: Detailed full internal organizational chart not disclosed in SEC filings.
+- chart_09_customer_segmentation: Exact revenue split between independent vs. corporate veterinary groups not disclosed in 10-K.
+- chart_17_market_share_pie: Competitor veterinary diagnostics dollar revenues (Mars Antech/Heska private; Zoetis undisclosed dollar base) are not reported publicly.
+- chart_19/20_customer_cohorts_unit_economics: Clinic-level cohort retention curves and CAC/LTV are not disclosed in SEC filings.
+- chart_34_historical_multiples / chart_35_street_target_dist: Multi-year historical forward P/E time series and full analyst target distribution require paid Bloomberg/FactSet feeds.

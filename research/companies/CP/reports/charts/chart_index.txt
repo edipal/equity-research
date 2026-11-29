@@ -1,0 +1,30 @@
+CANADIAN PACIFIC KANSAS CITY LIMITED (NYSE: CP / TSX: CP.TO) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+Total Charts Generated: 20
+
+Figure 01 | chart_01_stock_price_performance.png | CPKC 24-Month Stock Price Performance vs. S&P 500 & Class I Rail Peers | Source: Yahoo Finance (Nov 27, 2026)
+Figure 02 | chart_02_revenue_trajectory.png | Consolidated Revenue Trajectory & YoY Growth (FY23A–FY31E) | Source: FY2025 10-K, Q3 2026 10-Q, Draft Model
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | Revenue by Freight Category — Stacked Area (FY23A–FY31E) | Source: FY2025 10-K Note 4, Draft Model
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | Tri-National Revenue by Geography: Canada, U.S. & Mexico | Source: FY2025 10-K Note 28, Draft Model
+Figure 05 | chart_05_commodity_mix_ltm.png | Freight Revenue by Commodity (LTM Q3 2026) & 9M 2026 Growth | Source: Q3 2026 10-Q Note 3
+Figure 06 | chart_06_company_milestones_timeline.png | CPKC Strategic Evolution & Merger Milestones (1881–2026) | Source: SEC Filings & Company IR
+Figure 07 | chart_07_rtm_yield_trends.png | Volume Growth (RTMs) & Freight Revenue per RTM Yield (FY24A–FY31E) | Source: FY2025 10-K & Draft Model
+Figure 08 | chart_08_psr_operating_kpis.png | PSR Operational Execution Dashboard (Q3 2025 vs. Q3 2026) | Source: Q3 2026 Earnings Release Ex 99.1
+Figure 09 | chart_09_operating_ratio_trajectory.png | GAAP vs. Core Adjusted Operating Ratio Trajectory (FY23A–FY31E) | Source: FY2025 10-K, Q3 2026 Ex 99.1, Model
+Figure 10 | chart_10_opex_structure_bridge.png | Operating Expense Structure (% of Revenue, FY24A–FY31E) | Source: FY2025 10-K & Draft Model
+Figure 11 | chart_11_ebitda_margin_growth.png | GAAP EBITDA & Margin Expansion (FY23A–FY31E) | Source: FY2025 10-K & Draft Model
+Figure 12 | chart_12_fcf_capex_conversion.png | CFO, CapEx & Levered Free Cash Flow Trajectory (FY23A–FY31E) | Source: FY2025 10-K & Draft Model
+Figure 13 | chart_13_eps_and_share_count.png | GAAP vs. Core Adjusted Diluted EPS & NCIB Share Count (FY23A–FY31E) | Source: FY2025 10-K & Draft Model
+Figure 14 | chart_14_scenario_comparison.png | Bear / Base / Bull Scenario Comparison (FY31E Metrics & Targets) | Source: Draft Financial Model
+Figure 15 | chart_15_balance_sheet_deleveraging.png | Balance Sheet Deleveraging & Net Debt/EBITDA (FY23A–FY31E) | Source: FY2025 10-K, Q3 2026 10-Q, Model
+Figure 16 | chart_16_capital_allocation_mix.png | Capital Allocation Mix: CapEx, Buybacks, Dividends & Debt Paydown | Source: FY2025 10-K & Draft Model
+Figure 17 | chart_20_peer_ev_ebitda_comparison.png | Peer Benchmarking: LTM EV/EBITDA vs. Pure Class I Rail Median | Source: Yahoo Finance (Nov 27, 2026) & Model
+Figure 18 | chart_21_peer_margin_vs_multiple.png | Peer Valuation vs. Operating Margin Scatter | Source: Yahoo Finance (Nov 27, 2026) & Model
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png | DCF 5×5 Sensitivity Heatmap (WACC vs. Terminal Growth g) | Source: CPKC Draft Model (DCF Tab)
+Figure 20 | chart_32_valuation_football_field.png | Valuation Football Field — Dual Currency (CAD & USD) | Source: CPKC Draft Model (Valuation Summary)
+
+DISCLOSURE-DRIVEN OMISSIONS (No-Fabrication Rule):
+- Customer cohort / LTV-CAC / SaaS NDR charts: Omitted (not applicable to Class I freight railroad).
+- Private VC funding / sub-regional Mexican state revenue splits: Omitted (not disclosed in Form 10-K).
+- Precedent M&A weighted valuation bar: Omitted from target blend (0% weight; CPKC is not an M&A target).

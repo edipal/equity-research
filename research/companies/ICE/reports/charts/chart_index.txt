@@ -1,0 +1,30 @@
+INTERCONTINENTAL EXCHANGE, INC. (NYSE: ICE) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+Total Charts Generated: 20
+
+ 1. chart_01_stock_price_performance.png             | Page 1 Summary               | 24M ICE Share Price vs S&P 500 & 12M Target (2669x1448px, 332 KB)
+ 2. chart_02_net_revenue_growth.png                  | Financial Performance        | Consolidated Net Revenues & YoY Growth (2666x1448px, 311 KB)
+ 3. chart_03_revenue_by_product_stacked_area.png     | Financial Performance (Core) | Net Revenue by Segment Stacked Area (2667x1508px, 235 KB)
+ 4. chart_04_revenue_by_geography_stacked_bar.png    | Financial Performance (Core) | Net Revenue by Geography Stacked Bar (2667x1508px, 235 KB)
+ 5. chart_05_recurring_vs_transaction_mix.png        | Business Model Quality       | Recurring vs. Net Transaction Revenue Mix (2666x1448px, 234 KB)
+ 6. chart_06_exchanges_subsegment_breakdown.png      | Segment Deep-Dive            | Exchanges Sub-Line Net Revenue Growth (2667x1448px, 228 KB)
+ 7. chart_07_fids_subsegment_breakdown.png           | Segment Deep-Dive            | FIDS Sub-Line Revenue Mix (2667x1448px, 222 KB)
+ 8. chart_08_mortgage_tech_subsegment_breakdown.png  | Segment Deep-Dive            | Mortgage Technology Sub-Line Evolution (2667x1448px, 224 KB)
+ 9. chart_10_gaap_vs_adjusted_margins.png            | Profitability                | GAAP vs. Adjusted Margin Expansion (2669x1448px, 292 KB)
+10. chart_11_eps_trajectory_gaap_vs_adj.png          | Earnings Power               | GAAP vs. Adjusted Diluted EPS Trajectory (2669x1448px, 199 KB)
+11. chart_12_fcf_and_conversion.png                  | Cash Generation              | CFO, GAAP FCF & FCF Margin (2666x1448px, 275 KB)
+12. chart_13_deleveraging_and_capital_return.png     | Balance Sheet & Leverage     | Corporate Debt & Gross Leverage Trajectory (2666x1448px, 259 KB)
+13. chart_14_capital_returns.png                     | Capital Allocation           | Dividends & Share Repurchases (2667x1389px, 232 KB)
+14. chart_26_debt_maturity_profile.png               | Balance Sheet & Debt         | Senior Notes Debt Maturity Wall (2667x1388px, 214 KB)
+15. chart_28_dcf_sensitivity_heatmap.png             | Valuation (Core)             | DCF 5x5 WACC x Terminal g Heatmap (2142x1566px, 253 KB)
+16. chart_29_dcf_ev_to_equity_bridge.png             | Valuation                    | DCF EV-to-Equity Value Bridge Waterfall (2728x1447px, 180 KB)
+17. chart_30_comps_growth_vs_multiple.png            | Relative Valuation           | Comps Growth vs. EV/EBITDA Scatter (2549x1506px, 226 KB)
+18. chart_31_peer_multiples_comparison.png           | Relative Valuation           | Peer EV/EBITDA & P/E Bar Comparison (2970x1420px, 213 KB)
+19. chart_32_valuation_football_field.png            | Valuation (Core)             | Valuation Football Field (2745x1508px, 251 KB)
+20. chart_33_scenario_target_prices.png              | Scenario Analysis            | Bear / Base / Bull Implied Prices (2609x1388px, 199 KB)
+
+OMITTED CATALOG CHARTS (Disclosed per No-Fabrication Rule):
+- Customer Cohort / LTV-CAC / NRR charts: ICE does not disclose customer-level cohorts or LTV/CAC in SEC 10-K/10-Q filings.
+- Private Funding Rounds: Not applicable (ICE has been publicly listed on the NYSE since November 2005).
+- MarketAxess Pro Forma Segment Charts: MarketAxess acquisition is pending (expected close Q1 2027); standalone financials modeled to avoid unclosed M&A distortion.

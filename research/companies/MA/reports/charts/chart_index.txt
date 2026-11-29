@@ -1,0 +1,31 @@
+MASTERCARD INCORPORATED (NYSE: MA) — INITIATING COVERAGE CHART INDEX
+As-of Date: November 28, 2026 | Resolution: 300 DPI | Status: DRAFT — INTERNAL REVIEW ONLY
+==========================================================================================
+Total Generated Charts: 19
+
+GENERATED CHARTS:
+  Figure 01 | chart_01_stock_price_performance.png           | 2549x1389px ( 328.7 KB) | Page 1 Summary | Source: Yahoo Finance (Nov 27, 2026) & Valuation Summary
+  Figure 02 | chart_02_revenue_and_growth.png                | 2668x1448px ( 260.5 KB) | Financial Analysis | Source: Income Statement tab (FY2022A–FY2031E)
+  Figure 03 | chart_03_revenue_by_product_stacked_area.png   | 2668x1508px ( 279.9 KB) | Financial Analysis / Core Priority | Source: Revenue Model tab (Payment Network vs. VAS)
+  Figure 04 | chart_04_revenue_by_geography_stacked_bar.png  | 2669x1508px ( 231.8 KB) | Financial Analysis / Core Priority | Source: Revenue Model tab (Americas vs. APEMEA)
+  Figure 05 | chart_05_operating_scale_kpis.png              | 2668x1448px ( 252.5 KB) | Company 101 / Business Scale | Source: Revenue Model tab KPIs
+  Figure 06 | chart_06_corporate_milestones_timeline.png     | 2730x1151px ( 192.3 KB) | Company 101 / History | Source: SEC filings & Company press releases
+  Figure 07 | chart_08_product_revenue_growth_comparison.png | 2669x1389px ( 226.2 KB) | Products & Services / Financial Analysis | Source: Revenue Model tab
+  Figure 08 | chart_10_profitability_margins.png             | 2668x1419px ( 292.0 KB) | Financial Analysis / Margins | Source: Income Statement tab
+  Figure 09 | chart_11_opex_structure_leverage.png           | 2669x1419px ( 221.1 KB) | Financial Analysis / OpEx | Source: Income Statement tab
+  Figure 10 | chart_12_fcf_and_conversion.png                | 2668x1448px ( 242.2 KB) | Financial Analysis / Cash Flow | Source: Cash Flow Statement tab
+  Figure 11 | chart_13_capital_return_buybacks_dividends.png | 2668x1448px ( 266.9 KB) | Financial Analysis / Capital Allocation | Source: Cash Flow & Income Statement tabs
+  Figure 12 | chart_14_scenario_revenue_comparison.png       | 2669x1419px ( 258.1 KB) | Scenario Analysis | Source: Scenarios tab (Bear/Base/Bull)
+  Figure 13 | chart_15_tam_addressable_opportunity.png       | 2598x1358px ( 227.9 KB) | Market Opportunity (TAM) | Source: Task 1 TAM/SAM analysis [ASSUMPTION]
+  Figure 14 | chart_18_balance_sheet_debt_maturity.png       | 2790x1358px ( 269.5 KB) | Financial Analysis / Balance Sheet | Source: Q3 2026 10-Q Note 16 & Balance Sheet tab
+  Figure 15 | chart_28_dcf_sensitivity_heatmap.png           | 2194x1567px ( 239.9 KB) | Valuation / Core Priority | Source: DCF tab 5x5 sensitivity (cells B77:G82)
+  Figure 16 | chart_29_dcf_value_bridge_waterfall.png        | 2669x1446px ( 166.1 KB) | Valuation / DCF Bridge | Source: DCF tab rows 50–60
+  Figure 17 | chart_30_comps_margin_vs_multiple.png          | 2850x1448px ( 210.5 KB) | Valuation / Comparable Companies | Source: Comparable Companies tab
+  Figure 18 | chart_32_valuation_football_field.png          | 2738x1478px ( 239.8 KB) | Valuation Summary / Core Priority | Source: Valuation Summary tab rows 6–11
+  Figure 19 | chart_33_scenario_implied_prices.png           | 2549x1389px ( 188.3 KB) | Valuation / Scenario Cross-Check | Source: Valuation Summary tab rows 26–29
+
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+  - Customer Cohort Retention / CAC / LTV (chart_09, chart_19, chart_20): Not disclosed in Mastercard 10-K/10-Q filings (B2B2C network model).
+  - Standalone R&D / S&M Intensity (chart_23, chart_24): Mastercard does not break out R&D or S&M separately on GAAP IS (embedded in G&A).
+  - Precedent M&A Multiples Chart: Omitted because strategic takeover of Mastercard (~$583B Mkt Cap) is not applicable (0% weight).
+  - Street Analyst Target Distribution (chart_35): Omitted to avoid unsourced consensus aggregation.

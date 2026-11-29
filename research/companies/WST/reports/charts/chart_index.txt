@@ -1,0 +1,87 @@
+WEST PHARMACEUTICAL SERVICES, INC. (NYSE: WST) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+Total Charts Generated: 19
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png (2609x1328 px, 332 KB)
+    Title:   Figure 1 — WST 2-Year Share Price Performance vs. S&P 500
+    Section: Page 1 / Executive Summary
+    Source:  Yahoo Finance daily closing prices (Nov 2024 – Nov 27, 2026); Analyst 12M Target Price [ASSUMPTION].
+02. chart_02_revenue_growth.png (2668x1447 px, 282 KB)
+    Title:   Figure 2 — Consolidated Net Sales & YoY Growth Trajectory
+    Section: Financial Analysis
+    Source:  SEC Filings (FY2023/FY2025 10-K, Q3 2026 10-Q); Analyst Base Case Projections FY2026E–FY2031E [ASSUMPTION].
+03. chart_03_revenue_by_product_stacked_area.png (2668x1506 px, 235 KB)
+    Title:   Figure 3 — Revenue by Product Category & Segment (Stacked Area)
+    Section: Financial Analysis / Revenue Model
+    Source:  WST FY2023/FY2025 10-K, Q4 2025 & Q3 2026 Releases; Analyst Base Projections FY2026E–FY2031E [ASSUMPTION].
+04. chart_04_revenue_by_geography_stacked_bar.png (2668x1506 px, 213 KB)
+    Title:   Figure 4 — Consolidated Revenue by Geographic Region (Stacked Bar)
+    Section: Financial Analysis / Revenue Model
+    Source:  WST FY2023/FY2025 10-K Note 3 & Q3 2026 Release; Analyst Base Projections FY2026E–FY2031E [ASSUMPTION].
+05. chart_05_hvp_mix_evolution.png (2610x1388 px, 307 KB)
+    Title:   Figure 5 — Structural Mix Shift Toward High-Value Products (HVP)
+    Section: Company 101 / Business Model
+    Source:  WST SEC Filings & Earnings Releases; Analyst Base Case Mix Projections [ASSUMPTION].
+06. chart_06_market_group_mix.png (2548x1388 px, 182 KB)
+    Title:   Figure 6 — 9M 2026 Net Sales by Customer Market Group & Organic Growth
+    Section: Company 101 / Customers
+    Source:  West Pharmaceutical Services Q3 2026 Earnings Release (filed October 29, 2026).
+07. chart_07_segment_profitability.png (2610x1388 px, 256 KB)
+    Title:   Figure 7 — Segment Margin Bifurcation: Proprietary vs. West Vantage
+    Section: Company 101 / Segment Economics
+    Source:  WST FY2025 Form 10-K (Note 19) & Q3 2026 Earnings Release (October 29, 2026).
+08. chart_10_gross_margin_trajectory.png (2667x1417 px, 275 KB)
+    Title:   Figure 8 — Gross Profit & Gross Margin Expansion Trajectory
+    Section: Financial Analysis
+    Source:  WST FY2023/FY2025 10-K; Analyst Base Case Projections FY2026E–FY2031E [ASSUMPTION].
+09. chart_11_ebit_ebitda_margins.png (2669x1417 px, 327 KB)
+    Title:   Figure 9 — Adjusted EBITDA, Operating & Net Margin Progression
+    Section: Financial Analysis
+    Source:  WST SEC Filings & Non-GAAP Reconciliations; Analyst Base Case Projections [ASSUMPTION].
+10. chart_12_fcf_and_capex_cycle.png (2727x1478 px, 283 KB)
+    Title:   Figure 10 — CFO, CapEx Cycle Normalization & FCF Expansion
+    Section: Financial Analysis / Cash Flow
+    Source:  WST FY2023/FY2025 10-K, Q3 2026 Guidance ($215M–$220M CapEx); Analyst Base Projections [ASSUMPTION].
+11. chart_13_eps_and_buybacks.png (2668x1417 px, 295 KB)
+    Title:   Figure 11 — Adjusted Diluted EPS & Shareholder Capital Returns
+    Section: Financial Analysis / Capital Allocation
+    Source:  WST SEC Filings & Q3 2026 Release ($685M YTD buybacks, +18% Q4 div hike); Analyst Projections [ASSUMPTION].
+12. chart_14_scenario_revenue_ebitda.png (2548x1388 px, 178 KB)
+    Title:   Figure 12 — Bear / Base / Bull FY2031E Revenue & EBITDA Comparison
+    Section: Scenario Analysis
+    Source:  WST Financial Model (Scenarios tab, Case = 1/2/3 toggles) [ASSUMPTION].
+13. chart_15_tam_market_opportunity.png (2609x1388 px, 229 KB)
+    Title:   Figure 13 — Global Parenteral Packaging TAM & Serviceable Market
+    Section: Company 101 / Market Opportunity
+    Source:  The Insight Partners (April 2026) for Global Parenteral Packaging TAM; Analyst SAM Sizing [ASSUMPTION].
+14. chart_25_working_capital_cycle.png (2610x1358 px, 254 KB)
+    Title:   Figure 14 — Working Capital Efficiency & Cash Conversion Cycle
+    Section: Financial Analysis / Balance Sheet
+    Source:  WST Balance Sheet & Income Statement Model (FY2022A–FY2031E) [ASSUMPTION for E periods].
+15. chart_28_dcf_sensitivity_heatmap.png (3375x1508 px, 408 KB)
+    Title:   Figure 15 — Dual 5x5 DCF Sensitivity Analysis Heatmap
+    Section: Valuation Analysis / DCF
+    Source:  WST Financial Model (DCF tab live SUMPRODUCT sensitivity matrices) [ASSUMPTION].
+16. chart_29_dcf_value_bridge.png (2728x1447 px, 206 KB)
+    Title:   Figure 16 — Blended DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis / DCF
+    Source:  WST Financial Model (DCF tab, 50/50 Perpetuity & Exit Multiple Blended DCF, Q3 2026 BS bridge) [ASSUMPTION].
+17. chart_30_comps_growth_vs_multiple.png (2610x1477 px, 251 KB)
+    Title:   Figure 17 — Peer EBITDA Margin vs. EV/EBITDA Valuation Scatter
+    Section: Valuation Analysis / Trading Comps
+    Source:  Yahoo Finance market data (Nov 27, 2026); WST Financial Model (Comparable Companies tab).
+18. chart_31_peer_multiples_comparison.png (2730x1447 px, 182 KB)
+    Title:   Figure 18 — Trading Multiples Benchmark (EV/EBITDA & Forward P/E)
+    Section: Valuation Analysis / Trading Comps
+    Source:  Yahoo Finance (Nov 27, 2026); WST Financial Model (Comparable Companies tab).
+19. chart_32_valuation_football_field.png (2837x1627 px, 299 KB)
+    Title:   Figure 19 — Valuation Football Field Summary
+    Section: Valuation Analysis / Summary
+    Source:  WST Financial Model (Valuation Summary tab); Yahoo Finance market data (Nov 27, 2026) [ASSUMPTION].
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort / LTV-CAC / SaaS NDR charts (chart_19/20): Not applicable; WST is a physical consumables manufacturer selling per-unit components under multi-year MSAs and does not disclose SaaS-style cohorts.
+- Detailed debt maturity wall bar chart (chart_26): Omitted as redundant; post-Oct 26, 2026 refinancing, WST holds a single $200M Term Loan A maturing Oct 2031 (minimal $5M/yr amortization starting Mar 2028) and $0 drawn on its $750M revolver, documented in prose and Balance Sheet.
+- Private funding / historical street target distribution (chart_35): Omitted; WST has been public for decades and consensus historical time-series feed is unavailable.

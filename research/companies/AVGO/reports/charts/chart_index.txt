@@ -1,0 +1,32 @@
+BROADCOM INC. (AVGO) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Generated Charts: 22
+
+01. chart_01_stock_price_performance.png             | Page 1 Summary                       | 2688x1392px (300 KB) | StockAnalysis / Digrin (Nov 27, 2026)
+02. chart_02_revenue_and_growth.png                  | Financial Performance                | 2687x1451px (288 KB) | Income Statement tab
+03. chart_03_revenue_by_product_stacked_area.png     | Financial Performance (Core Priority) | 2688x1511px (244 KB) | Revenue Model tab
+04. chart_04_revenue_by_geography_stacked_bar.png    | Financial Performance (Core Priority) | 2688x1511px (174 KB) | Revenue Model tab
+05. chart_05_ai_quarterly_acceleration.png           | Company 101 / AI Engine              | 2688x1391px (170 KB) | Form 8-K Earnings Releases
+06. chart_06_segment_operating_margins.png           | Company 101 / Segments               | 2628x1391px (208 KB) | FY25 10-K & Q3 FY26 10-Q
+07. chart_08_gross_margin_vs_cash_gm.png             | Financial Performance                | 2688x1390px (273 KB) | Income Statement tab
+08. chart_10_ebit_ebitda_margins.png                 | Financial Performance                | 2688x1451px (297 KB) | Income Statement tab
+09. chart_11_gaap_vs_nongaap_eps.png                 | Financial Performance                | 2688x1391px (212 KB) | Income Statement tab
+10. chart_12_fcf_and_conversion.png                  | Cash Flow & Capital Allocation       | 2687x1422px (253 KB) | Cash Flow Statement tab
+11. chart_13_deleveraging_and_cash.png               | Balance Sheet & Credit               | 2686x1421px (247 KB) | Balance Sheet tab
+12. chart_14_capital_returns_dividends_buybacks.png  | Cash Flow & Capital Allocation       | 2688x1391px (205 KB) | Cash Flow Statement tab
+13. chart_15_rpo_and_purchase_commitments.png        | Company 101 / Risk & Visibility      | 2806x1404px (271 KB) | Q3 FY26 10-Q & Oct 2026 8-K
+14. chart_16_scenario_revenue_comparison.png         | Scenario Analysis                    | 2688x1421px (254 KB) | Scenarios tab
+15. chart_28_dcf_sensitivity_heatmap.png             | Valuation Analysis (Core Priority)   | 2220x1569px (269 KB) | DCF tab (Rows 74–79)
+16. chart_29_dcf_value_bridge.png                    | Valuation Analysis                   | 2688x1421px (173 KB) | DCF tab
+17. chart_30_peer_growth_vs_multiple.png             | Comparable Companies                 | 2628x1481px (249 KB) | Comparable Companies tab
+18. chart_31_peer_multiples_comparison.png           | Comparable Companies                 | 2806x1421px (230 KB) | Comparable Companies tab
+19. chart_32_valuation_football_field.png            | Valuation Analysis (Core Priority)   | 2747x1511px (248 KB) | Valuation Summary tab
+20. chart_33_scenario_implied_prices.png             | Valuation Analysis                   | 2628x1391px (189 KB) | Valuation Summary tab
+21. chart_23_rd_and_opex_leverage.png                | Financial Performance                | 2687x1391px (252 KB) | Income Statement tab
+22. chart_24_gaap_to_nongaap_bridge.png              | Accounting Quality / GAAP vs Non-GAAP | 2628x1391px (171 KB) | Income Statement tab
+
+Omitted Optional Catalog Charts (Disclosed Non-Availability — Zero Fabrication Policy):
+- Customer cohort retention / LTV:CAC charts: Broadcom does not disclose enterprise software customer cohort tables or CAC in SEC filings.
+- Individual customer revenue split (Google/Apple/Meta/OpenAI): Broadcom discloses aggregate top-5 end customers (~50% 9M FY26) and distributor share (56%), not individual customer dollar revenue.
+- Precedent M&A transactions multiples chart: Broadcom ($1.49T market cap) is not an acquisition target; M&A control multiples carry 0% valuation weight.

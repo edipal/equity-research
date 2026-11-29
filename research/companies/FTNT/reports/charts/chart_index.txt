@@ -1,0 +1,28 @@
+FORTINET, INC. (NASDAQ: FTNT) — INITIATING COVERAGE CHART INDEX
+Generated: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Generated Charts: 18
+
+01. chart_01_stock_price_performance.png | Figure 1 — 24-Month Stock Price Performance vs. S&P 500 | Section: Page 1 Summary | 2729x1447px (330 KB) | Source: Digrin / StockAnalysis / NASDAQ (Nov 27, 2026)
+02. chart_02_revenue_and_growth.png | Figure 2 — Total Revenue & YoY Growth (FY2022A–FY2031E) | Section: Financial Performance | 2726x1506px (315 KB) | Source: SEC Filings & Draft Model
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 — Revenue by Product & Service Line (Stacked Area) | Section: Financial Performance | 2727x1566px (239 KB) | Source: Revenue Model Tab
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 — Revenue by Geography (Stacked Bar) | Section: Financial Performance | 2727x1566px (179 KB) | Source: Revenue Model Tab
+05. chart_05_billings_and_deferred_revenue.png | Figure 5 — Total Billings & Deferred Revenue | Section: Financial Performance | 2727x1506px (230 KB) | Source: Revenue Model & Balance Sheet Tabs
+06. chart_06_rule_of_45_discipline.png | Figure 6 — Rule of 45 Discipline Track Record | Section: Financial Performance | 2729x1477px (242 KB) | Source: Revenue Model & Income Statement Tabs
+07. chart_07_gross_margin_by_segment.png | Figure 7 — Gross Margin by Segment | Section: Financial Performance | 2729x1477px (277 KB) | Source: Income Statement Tab
+08. chart_08_operating_leverage_and_gaap_vs_nongaap.png | Figure 8 — GAAP vs. Non-GAAP EBIT Margin & SBC % | Section: Financial Performance | 2729x1506px (301 KB) | Source: Income Statement Tab
+09. chart_09_opex_structure.png | Figure 9 — Operating Expense Structure (% of Revenue) | Section: Financial Performance | 2729x1447px (217 KB) | Source: Income Statement Tab
+10. chart_10_fcf_and_conversion.png | Figure 10 — Levered Free Cash Flow & Margin | Section: Financial Performance | 2726x1506px (285 KB) | Source: Cash Flow Statement Tab
+11. chart_11_capital_allocation_buybacks_capex.png | Figure 11 — Capital Allocation & Net Cash Build | Section: Financial Performance | 2724x1506px (280 KB) | Source: Cash Flow & Balance Sheet Tabs
+12. chart_12_eps_trajectory.png | Figure 12 — GAAP vs. Non-GAAP Diluted EPS | Section: Financial Performance | 2728x1447px (217 KB) | Source: Income Statement Tab
+13. chart_13_scenario_comparison.png | Figure 13 — Bear / Base / Bull Scenario Comparison | Section: Scenario Analysis | 3030x1478px (275 KB) | Source: Scenarios & Valuation Summary Tabs
+14. chart_14_peer_quality_scatter.png | Figure 14 — Peer Quality Matrix (Growth vs. GAAP EBIT Margin) | Section: Competitive & Comps Analysis | 2729x1567px (270 KB) | Source: Comparable Companies Tab
+15. chart_15_peer_valuation_multiples.png | Figure 15 — Peer Valuation Multiples Comparison | Section: Valuation Analysis | 3110x1538px (229 KB) | Source: Comparable Companies Tab
+16. chart_28_dcf_sensitivity_heatmap.png | Figure 16 — DCF Sensitivity 5x5 Heatmap (WACC vs. Terminal g) | Section: Valuation Analysis | 2200x1627px (244 KB) | Source: DCF Tab (Rows 65–70)
+17. chart_29_dcf_value_bridge.png | Figure 17 — DCF Enterprise-to-Equity Bridge Waterfall | Section: Valuation Analysis | 2728x1506px (196 KB) | Source: DCF Tab (Rows 48–58)
+18. chart_32_valuation_football_field.png | Figure 18 — Valuation Football Field | Section: Valuation Analysis | 2823x1627px (292 KB) | Source: Valuation Summary Tab
+
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / NDR Waterfall: Fortinet does not disclose net dollar retention (NDR) or annual customer cohorts in SEC 10-K/10-Q filings.
+- Private Funding Rounds / Pre-IPO Cap Table: Not applicable (FTNT has been public since November 2009).
+- Street Consensus Target Distribution Histogram: Individual broker distribution data not available in free primary feeds (aggregate consensus mean $144.68 / 43 analysts cited in prose).

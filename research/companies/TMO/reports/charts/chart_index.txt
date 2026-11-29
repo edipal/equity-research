@@ -1,0 +1,33 @@
+THERMO FISHER SCIENTIFIC INC. (NYSE: TMO) — CHART INDEX
+Date: November 28, 2026 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 18
+
+Fig #   | Filename                                     | Section                  | Source
+-----------------------------------------------------------------------------------------------
+Fig 1   | chart_01_stock_price_performance.png         | Page 1 Summary           | Yahoo Finance (Nov 27, 2026) (2687x1686px, 493 KB)
+Fig 2   | chart_02_revenue_and_growth.png              | Financial Analysis       | 10-K / Model (2688x1508px, 253 KB)
+Fig 3   | chart_03_revenue_by_product_stacked_area.png | Financial Analysis       | Revenue Model tab (2688x1567px, 214 KB)
+Fig 4   | chart_04_revenue_by_geography_stacked_bar.png | Financial Analysis       | Revenue Model tab (2688x1567px, 189 KB)
+Fig 5   | chart_05_product_vs_service_mix.png          | Company 101 / Business Model | Revenue Model tab (2688x1478px, 232 KB)
+Fig 6   | chart_06_segment_profitability_matrix.png    | Company 101 / Products   | FY2025 10-K Note 11 (2628x1448px, 256 KB)
+Fig 7   | chart_07_ma_capital_deployment.png           | Company History / Capital Allocation | 10-K / Q3'26 10-Q (2688x1508px, 222 KB)
+Fig 8   | chart_08_end_market_and_tam.png              | Market Opportunity (TAM) | 2026 Investor Day / Model (2809x1406px, 305 KB)
+Fig 10  | chart_10_gross_and_operating_margins.png     | Financial Analysis       | Income Statement tab (2688x1508px, 270 KB)
+Fig 11  | chart_11_ebitda_and_eps_trajectory.png       | Financial Analysis       | Income Statement tab (2688x1508px, 291 KB)
+Fig 12  | chart_12_free_cash_flow_and_conversion.png   | Financial Analysis       | Cash Flow Statement tab (2688x1478px, 246 KB)
+Fig 14  | chart_14_scenario_comparison_rev_fcf.png     | Scenario Analysis        | Scenarios & Valuation Summary tabs (2747x1406px, 238 KB)
+Fig 25  | chart_25_working_capital_days.png            | Financial Analysis       | Balance Sheet tab (2688x1448px, 239 KB)
+Fig 26  | chart_26_debt_maturity_and_deleveraging.png  | Balance Sheet / Credit   | Q3'26 10-Q Note 3 & BS tab (2805x1436px, 288 KB)
+Fig 28  | chart_28_dcf_sensitivity_heatmap.png         | Valuation Analysis       | DCF tab (2271x1626px, 283 KB)
+Fig 29  | chart_29_dcf_value_bridge.png                | Valuation Analysis       | DCF tab (2747x1508px, 161 KB)
+Fig 30  | chart_30_comps_growth_vs_multiple.png        | Valuation Analysis       | Comparable Companies tab (2806x1465px, 240 KB)
+Fig 32  | chart_32_valuation_football_field.png        | Valuation Analysis       | Valuation Summary tab (2839x1627px, 303 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Customer cohort retention / LTV:CAC / Net Dollar Retention charts omitted because Thermo Fisher
+  is a diversified life sciences tools/CRO/CDMO industrial company that does not disclose SaaS-style
+  customer cohorts or CAC in SEC Form 10-K/10-Q filings.
+- Private funding rounds / cap table charts omitted (public NYSE company since 1967 / merged 2006).
+- Granular country-by-country revenue beyond North America/Europe/APAC/Other omitted beyond U.S.
+  (49.9%) and China (~7.5%) disclosures in primary filings.

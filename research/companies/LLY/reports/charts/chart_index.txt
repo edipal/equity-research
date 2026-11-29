@@ -1,0 +1,25 @@
+ELI LILLY AND COMPANY (NYSE: LLY) — CHART INDEX (300 DPI PNGs)
+As of November 28, 2026 | Generated programmatically from LLY_Financial_Model_2026-11-28.xlsx & primary market data
+Note: All forward projection series ('26E-'31E) represent analyst estimates [ASSUMPTION].
+Omission log: Customer cohort retention charts omitted because Eli Lilly does not disclose patient-level cohort retention in SEC 10-K/10-Q filings.
+-----------------------------------------------------------------------------------------------
+Figure 01 | chart_01_stock_price_performance.png | 2395x1379px | 24-Month Stock Price Performance vs. S&P 500 | Source: Macrotrends / NYSE as of Nov 27, 2026
+Figure 02 | chart_02_revenue_growth_trajectory.png | 2325x1351px | Consolidated Revenue & YoY Growth (FY22A–FY31E) | Source: SEC 10-K/10-Q & LLY Base Model
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | 2302x1435px | Revenue by Product & Therapeutic Area (Stacked Area) | Source: SEC 10-K/10-Q & Revenue Model
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | 2249x1407px | Revenue by Geography (Stacked Bar) | Source: SEC 10-K Note 2 & Revenue Model
+Figure 05 | chart_05_tirzepatide_concentration_and_diversification.png | 2196x1350px | Tirzepatide Concentration vs. Diversification | Source: Revenue Model
+Figure 06 | chart_06_patent_cliff_runway_timeline.png | 2444x1379px | U.S. Patent & Exclusivity Runway Timeline | Source: FY2025 Form 10-K pp. 12–13
+Figure 07 | chart_07_manufacturing_capex_moat.png | 2325x1321px | Manufacturing CapEx Surge & Normalization | Source: Cash Flow Statement
+Figure 08 | chart_08_glp1_tam_and_penetration.png | 2196x1320px | Global GLP-1 TAM Forecasts vs. LLY FY31E CMH | Source: JPM/MS/IQVIA/GS & Model
+Figure 09 | chart_09_key_products_q3_2026_growth.png | 2506x1390px | 9M 2026 Key Products Commercial Momentum | Source: Q3 2026 Earnings Release
+Figure 10 | chart_10_gross_margin_evolution.png | 2325x1323px | GAAP Gross Profit & Gross Margin Evolution | Source: Income Statement
+Figure 11 | chart_11_ebit_ebitda_margins.png | 2196x1350px | GAAP EBIT, EBITDA & Core Performance Margins | Source: Income Statement
+Figure 12 | chart_12_fcf_and_conversion.png | 2378x1350px | CFO, CapEx & Levered FCF Trajectory | Source: Cash Flow Statement
+Figure 13 | chart_13_opex_leverage_profile.png | 2196x1321px | Operating Expense Leverage & IPR&D Normalization | Source: Income Statement
+Figure 14 | chart_14_eps_gaap_vs_nongaap.png | 2325x1321px | GAAP vs. Non-GAAP EPS & Dividend Growth | Source: Income Statement
+Figure 15 | chart_15_balance_sheet_leverage_cash.png | 2357x1321px | Debt, Cash & Net Leverage Trajectory | Source: Balance Sheet
+Figure 16 | chart_16_bear_base_bull_scenarios.png | 2509x1390px | Bear / Base / Bull Scenarios & Price Targets | Source: Scenarios & Valuation Summary
+Figure 17 | chart_20_peer_ev_ebitda_vs_growth.png | 2196x1379px | Peer EV/EBITDA vs. Revenue Growth Bubble Chart | Source: Comparable Companies
+Figure 18 | chart_21_peer_valuation_multiples.png | 2509x1422px | Peer Forward P/E & LTM EV/EBITDA Multiples | Source: Comparable Companies
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png | 2162x1504px | DCF 5×5 Sensitivity Heatmap (WACC × Terminal g) | Source: DCF Tab
+Figure 20 | chart_32_valuation_football_field.png | 2568x1548px | Valuation Football Field Summary | Source: Valuation Summary Tab

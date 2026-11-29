@@ -1,0 +1,102 @@
+THE COCA-COLA COMPANY (NYSE: KO) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 18
+==========================================================================================
+
+GENERATED CHARTS (SEQUENTIAL REPORT FIGURE MAPPING):
+Figure 01 | chart_01_stock_price_performance.png
+          Title:   KO 24-Month Share Price vs. S&P 500 & PepsiCo
+          Section: Page 1 Summary
+          Source:  Yahoo Finance / NYSE daily closing prices through November 27, 2026; internal draft target price.
+
+Figure 02 | chart_02_revenue_and_growth.png
+          Title:   Consolidated Net Operating Revenues & YoY Growth
+          Section: Financial Analysis
+          Source:  KO FY2025 10-K, SEC XBRL (FY21–FY25A), Q3 2026 10-Q, internal Base Case draft model (FY26E–FY30E [ASSUMPTION]).
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+          Title:   Third-Party Net Revenue by Operating Segment (Stacked Area)
+          Section: Financial Analysis
+          Source:  KO FY2025 10-K Note 20, Q3 2026 10-Q Note 18, internal Base Case model (excludes Corporate ~$0.15B) [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:   Net Operating Revenues by Geography (Stacked Bar)
+          Section: Financial Analysis
+          Source:  KO FY2025 10-K Note 3 (Disaggregated Revenues) & internal Base Case draft model [ASSUMPTION].
+
+Figure 05 | chart_05_concentrate_vs_finished_mix.png
+          Title:   Concentrate vs. Finished Product Revenue Mix Evolution
+          Section: Company 101
+          Source:  KO FY2025 10-K Note 3 & internal Base Case model reflecting Nov 27, 2026 CCBA refranchising [ASSUMPTION].
+
+Figure 06 | chart_06_segment_operating_margins.png
+          Title:   Segment GAAP Operating Margin Comparison (FY25A vs 9M26A)
+          Section: Company 101
+          Source:  KO FY2025 10-K Note 20 & Q3 2026 10-Q Note 18 (FY25 North America reflects $960M fairlife earnout charges).
+
+Figure 07 | chart_10_gross_and_operating_margins.png
+          Title:   Gross, EBITDA & GAAP Operating Margin Expansion
+          Section: Financial Analysis
+          Source:  KO FY2025 10-K, SEC XBRL (FY21–FY25A), internal Base Case model (FY26E–FY30E [ASSUMPTION]).
+
+Figure 08 | chart_11_eps_and_dividend_aristocrat.png
+          Title:   GAAP Diluted EPS & Dividend King Trajectory
+          Section: Financial Analysis
+          Source:  KO FY2025 10-K, Feb 2026 Board Dividend Increase ($2.12/sh), internal Base Case model [ASSUMPTION].
+
+Figure 09 | chart_12_free_cash_flow_and_conversion.png
+          Title:   Operating Cash Flow, CapEx & FCF Normalization
+          Section: Financial Analysis
+          Source:  KO FY2025 10-K, Q3 2026 10-Q (LTM FCF $14.3B), internal Base Case model [ASSUMPTION].
+
+Figure 10 | chart_14_scenario_comparison.png
+          Title:   Bear / Base / Bull Scenario Comparison
+          Section: Scenario Analysis
+          Source:  Internal KO 9-tab Financial Model (Scenarios & Valuation Summary tabs) [ASSUMPTION]; NYSE close Nov 27, 2026.
+
+Figure 11 | chart_15_equity_method_investments_value.png
+          Title:   Equity-Method Investments Carrying vs. Market Value
+          Section: Company 101 / Valuation
+          Source:  KO FY2025 Form 10-K Note 6 (Equity Method Investments, quoted fair values as of Dec 31, 2025; excl. $6.2B non-public investees).
+
+Figure 12 | chart_16_irs_tax_dispute_scenarios.png
+          Title:   IRS Transfer Pricing Dispute Cash & Per-Share Swing
+          Section: Risk & Valuation
+          Source:  KO Q3 2026 Form 10-Q Note 11 ($6.6B deposit+interest vs. $15.4B incremental 2010–9M26 exposure); internal scenario estimates [ASSUMPTION].
+
+Figure 13 | chart_26_debt_maturity_profile.png
+          Title:   Long-Term Debt Maturity Schedule
+          Section: Balance Sheet & Risk
+          Source:  KO FY2025 Form 10-K Note 11 (Debt and Borrowing Arrangements; weighted-average effective rate 3.3%).
+
+Figure 14 | chart_27_ownership_structure.png
+          Title:   Principal Shareowners & Ownership Structure
+          Section: Governance
+          Source:  KO 2026 Definitive Proxy Statement (Form DEF 14A, filed March 16, 2026); Berkshire Hathaway holds 400.0M shares since 1994.
+
+Figure 15 | chart_28_dcf_sensitivity_heatmap.png
+          Title:   DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth)
+          Section: Valuation
+          Source:  Internal KO DCF Model (DCF!B80:G85 live SUMPRODUCT formulas); Base center cell = $72.98 vs. Current $97.40 [ASSUMPTION].
+
+Figure 16 | chart_29_dcf_value_bridge_waterfall.png
+          Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+          Section: Valuation
+          Source:  Internal KO DCF Model (DCF tab; Q3 2026 BS items, $38.0B equity-method FV, -$4.4B prob.-weighted IRS adj.) [ASSUMPTION].
+
+Figure 17 | chart_30_comps_margin_vs_multiple.png
+          Title:   Comparable Companies Margin vs. Multiples Benchmarking
+          Section: Valuation
+          Source:  Yahoo Finance market data as of Nov 27, 2026 & KO Comparable Companies model tab.
+
+Figure 18 | chart_32_valuation_football_field.png
+          Title:   Valuation Football Field (Multi-Methodology Range)
+          Section: Valuation
+          Source:  Internal KO Valuation Summary tab (KO_Financial_Model_2026-11-28.xlsx); NYSE closing price Nov 27, 2026.
+
+==========================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — NO FABRICATION RULE):
+- chart_09 (Customer Segmentation by Retail Account): KO does not disclose individual retailer revenue shares in Form 10-K beyond aggregate sales to equity-method bottlers ($19,044M in FY2025).
+- chart_19 / chart_20 (SaaS Cohort Retention / Unit Economics LTV/CAC): Not applicable to a consumer staples beverage franchisor.
+- chart_23 (R&D Intensity): KO does not report standalone R&D expense on the Consolidated Statement of Income.
+- chart_35 (Detailed Wall Street Broker Distribution): Individual sell-side broker target distributions require a paid consensus feed (FactSet/Bloomberg).

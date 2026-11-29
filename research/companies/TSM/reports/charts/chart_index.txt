@@ -1,0 +1,28 @@
+TSMC (NYSE: TSM / TWSE: 2330.TW) — INITIATING COVERAGE CHART INDEX
+As of: 2026-11-28 (Market Close: 2026-11-27) | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+chart_01_stock_price_relative.png                | 3-Year NYSE ADR Price vs. SOXX & S&P 500
+chart_02_adr_premium_fx_parity.png               | NYSE ADR vs. TWSE Ordinary Parity & ADR Premium History
+chart_03_revenue_by_technology_node.png          | Revenue by Technology Node & CoWoS Packaging (Stacked Area)
+chart_04_revenue_by_geography.png                | Geographic Revenue Mix (FY2023A–FY2031E Stacked Bar)
+chart_05_platform_mix_hpc_surge.png              | End-Market Platform Revenue & HPC Share Trajectory
+chart_06_cowos_advanced_packaging.png            | Non-Wafer / CoWoS Advanced Packaging Revenue & Capacity
+chart_07_customer_concentration.png              | Audited Major Customer Concentration & FY2025 Leadership Flip
+chart_08_quarterly_revenue_margins.png           | Quarterly Revenue & Margin Trajectory (1Q25A–4Q26E)
+chart_09_revenue_growth_11y.png                  | 11-Year Revenue & YoY Growth Trajectory (FY2021A–FY2031E)
+chart_10_profitability_margins.png               | EBITDA, Gross, Operating & Net Margin Profile (FY2021A–FY2031E)
+chart_11_capex_da_supercycle.png                 | Gross CapEx, D&A & Government Grants Supercycle
+chart_12_cash_flow_fcf_inflection.png            | Operating Cash Flow, Free Cash Flow & FCF Margin Inflection
+chart_13_eps_dividend_growth.png                 | Diluted EPS (TWD & USD ADR) & Cash Dividend per Share
+chart_14_balance_sheet_roic_roe.png              | Net Cash Balance Sheet & ROIC / ROE Returns
+chart_15_global_foundry_market_share.png         | Global Pure-Play Foundry Market Share (Q2 2026)
+chart_16_comps_ev_ebitda_vs_margin.png           | Peer Comps: EV/EBITDA vs. EBITDA Margin Scatter
+chart_18_wacc_build_waterfall.png                | Native TWD Gross-Capitalization WACC Build Waterfall
+chart_20_adr_fx_premium_sensitivity.png          | NYSE ADR Target Price Sensitivity (USD/TWD FX × ADR Premium)
+chart_28_dcf_sensitivity_heatmap.png             | DCF 2-Way Sensitivity Heatmap (WACC × Terminal g, TWD & USD ADR)
+chart_29_scenario_bear_base_bull.png             | Bear / Base / Bull & Probability-Weighted Target Comparison
+chart_32_valuation_football_field.png            | Valuation Football Field (Dual-Currency TWD & USD ADR)
+========================================================================================
+Total Charts Generated: 21
+Omitted / Undisclosed Notes: Customer cohort churn and private funding history are not applicable/disclosed for TSMC (public since 1994).

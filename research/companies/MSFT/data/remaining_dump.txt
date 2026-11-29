@@ -1,0 +1,528 @@
+
+=== 10-K EXEC OFFICERS (hits=[1847, 2118]) ===
+Information about our Executive Officers
+12
+Item 1A.
+Risk Factors
+14
+Item 1B.
+Unresolved Staff Comments
+29
+Item 1C.
+Cybersecurity
+29
+Item 2.
+Properties
+31
+Item 3.
+Legal Proceedings
+31
+Item 4.
+Mine Safety Disclosures
+31
+PART II
+Item 5.
+Market for Registrant’s Common Equity, Related Stockholder Matters, and Issuer Purchases of Equity Securities
+32
+Item 6.
+[Reserved]
+33
+Item 7.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations
+34
+Item 7A.
+Quantitative and Qualitative Disclosures About Market Risk
+49
+Item 8.
+Financial Statements and Supplementary Data
+50
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+89
+Item 9A.
+Controls and Procedures
+89
+Report of Management on Internal Control over Financial Reporting
+89
+Report of Independent Registered Public Accounting Firm
+90
+Item 9B.
+Other Information
+91
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+91
+PART III
+Item 10.
+Directors, Executive Officers, and Corporate Governance
+91
+Item 11.
+Executive Compensation
+91
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+92
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+92
+Item 14.
+Principal Accountant Fees and Services
+92
+PART IV
+Item 15.
+Exhibit and Financial Statement Schedules
+93
+Item 16.
+Form 10-K Summary
+100
+Signatures
+101
+2
+PART I
+Item 1
+Note About Forward-Looking Statements
+This report includes estimates, projections, statements relating to our business plans, objectives, and expected operating results that are “forward-looking statements” within the meaning of the Private Securities Litigation Reform Act of 1995, Section 27A of the Securities Act of 1933, and Section 21E of the Securities Exchange Act of 1934. Forward-looking statements may appear throughout this report, including the following sections: “Business” (Part I, Item 1 of this Form 10-K), “Risk Factors” (Part I, Item 1A of this Form 10-K), and “Management’s Discussion and Analysis of Financial Condition and Results of Operations” (Part II, Item 7 of this Form 10-K). These forward-looking statements generally are identified by the words “believe,” “project,” “expect,” “anticipate,” “estimate,” “intend,” “strategy,” “future,” “opportunity,” “plan,” “may,” “should,” “will,” “would,” “could,” “will be,” “will continue,” “will likely result,” and similar expressions. Forward-looking statements are based on current expectations and assumptions that are subject to risks and uncertainties that may cause actual results to differ materially. We describe risks and uncertainties that could cause actual results and events to differ materially in “Risk Factors,” “Management’s Discussion and Analysis of Financial Condition and Results of Operations,” and “Quantitative and Qualitative Disclosures About Market Risk” (Part II, Item 7A of this Form 10-K). Readers are cautioned not to place undue reliance on forward-looking statements, which speak only as of the date they are made. We undertake no obligation to update or revise publicly any forward-looking statements, whether because of new information, future events, or otherwise.
+PART
+I
+ITEM 1. B
+USINESS
+GENERAL
+Microsoft is a technology company committed to making digital technology and artificial intelligence (“AI”) available broadly and doing so responsibly. Our mission is to empower every person and every organization on the planet to achieve more.
+We develop and support a broad portfolio of technology solutions for individuals and businesses, focusing on secure, trusted, and innovative platforms and applications that meet evolving customer needs across AI, cloud computing, productivity and collaboration, and personal computing. We strive to create opportunity, growth, and impact in every country around the world.
+AI is fundamentally transforming productivity for every individual, organization, and industry. Microsoft's AI offerings span every layer of the technology stack, enabling transformative outcomes across sectors and unlocking opportunity for every country, community, and individual.
+We believe AI should be as empowering as it is powerful, and we’re committed to designing and deploying AI responsibly with safety and security from the outset.
+What We Offer
+Founded in 1975, we develop and support software, services, devices, and solutions that deliver new value for customers and help people and businesses realize their full potential.
+We offer an array of services, including cloud-based solutions that provide customers with AI, software, services, platforms, and content, and we provide solution support and consulting services. We also deliver relevant online advertising to a global audience.
+Our products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games. We also design and sell devices, including PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories.
+
+=== 10-K CASH FLOW STATEMENT (hits=[3514, 3610]) ===
+(In millions)
+Year Ended June 30,
+2026
+2025
+2024
+Operations
+Net income
+$
+133,749
+$
+101,832
+$
+88,136
+Adjustments to reconcile net income to net cash from operations:
+Depreciation, amortization, and other
+38,534
+29,433
+20,958
+Stock-based compensation expense
+12,405
+11,974
+10,734
+Net recognized losses (gains) on investments and derivatives
+(
+11,047
+)
+5,329
+1,634
+Deferred income taxes
+14,189
+(
+7,056
+)
+(
+4,738
+)
+Changes in operating assets and liabilities:
+Accounts receivable
+(
+12,737
+)
+(
+10,581
+)
+(
+7,191
+)
+Inventories
+(
+461
+)
+309
+1,284
+Other current assets
+(
+2,627
+)
+(
+3,044
+)
+(
+1,648
+)
+Other long-term assets
+(
+3,964
+)
+(
+2,950
+)
+(
+6,817
+)
+Accounts payable
+5,268
+
+=== 10-K SEGMENT & GEO NOTE (hits=[]) ===
+
+=== 10-K OPENAI NOTE 1 (hits=[3993]) ===
+25
+% interest on an as-converted basis. As an equity method investee, OpenAI is a related party as defined in Accounting Standards Codification Topic 850,
+Related Party Disclosures
+(“ASC 850”). In accordance with ASC 850, we are disclosing revenue and accounts receivable balances from transactions with OpenAI. For fiscal year 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $
+24.1
+billion, and accounts receivable from OpenAI as of June 30, 2026 was $
+6.0
+billion. We have made total funding commitments of $
+13.0
+billion related to our investment, of which $
+11.9
+billion has been funded as of June 30, 2026. We calculate our equity method income or loss using the hypothetical liquidation at book value (“HLBV”) method because our liquidation rights and priorities differ from our underlying ownership interest. Under the HLBV method, we recognize income or loss based on the change in the amount we would receive if the net assets of the investee were distributed at book value. In October 2025, OpenAI formed a public benefit corporation and completed a recapitalization (“OpenAI Recapitalization”). During fiscal year 2026, our proportionate ownership of OpenAI decreased due to the OpenAI Recapitalization and other funding activity, and we recorded dilution gains in other income (expense), net. Refer to Note 3 – Other Income (Expense), Net for additional information.
+Derivatives
+Derivative instruments are recognized as either assets or liabilities and measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation.
+For derivative instruments designated as fair value hedges, gains and losses are recognized in other income (expense), net with offsetting gains and losses on the hedged items. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+For derivative instruments designated as cash flow hedges, gains and losses are initially reported as a component of other comprehensive income and subsequently recognized in other income (expense), net with the corresponding hedged item. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+For derivative instruments that are not designated as hedges, gains and losses from changes in fair values are primarily recognized in other income (expense), net.
+Fair Value Measurements
+We account for certain assets and liabilities at fair value. The hierarchy below lists three levels of fair value based on the extent to which inputs used in measuring fair value are observable in the market. We categorize each of our fair value measurements in one of these three levels based on the lowest level input that is significant to the fair value measurement in its entirety. These levels are:
+•
+Level 1
+– inputs are based upon unadjusted quoted prices for identical instruments in active markets. Our Level 1 investments include U.S. government securities, common and preferred stock, and mutual funds. Our Level 1 derivative assets and liabilities include those actively traded on exchanges.
+•
+Level 2
+– inputs are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques (e.g. the Black-Scholes model) for which all significant inputs are observable in the market or can be corroborated by observable market data for substantially the full term of the assets or liabilities. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, credit spreads, foreign exchange rates, and forward and spot prices for currencies. Our Level 2 investments include commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Our Level 2 derivative assets and liabilities include certain cleared swap contracts and over-the-counter forward, option, and swap contracts.
+•
+Level 3
+– inputs are generally unobservable and typically reflect management’s estimates of assumptions that market participants would use in pricing the asset or liability. The fair values are therefore determined using model-based techniques, including option pricing models and discounted cash flow models. Our Level 3 assets and liabilities include investments in corporate notes and bonds, municipal securities, and goodwill and intangible assets, when they are recorded at fair value due to an impairment charge. Unobservable inputs used in the models are significant to the fair values of the assets and liabilities.
+
+=== 10-K OTHER INCOME (hits=[4105]) ===
+The components of other income (expense), net were as follows:
+(In millions)
+Year Ended June 30,
+2026
+2025
+2024
+Interest and dividends income
+$
+3,301
+$
+2,647
+$
+3,157
+Interest expense
+(
+3,051
+)
+(
+2,385
+)
+(
+2,935
+)
+Net recognized gains (losses) on investments
+4,385
+(
+349
+)
+(
+118
+)
+Net gains (losses) on derivatives
+1,867
+(
+260
+
+=== 10-K DEBT (hits=[5645]) ===
+NOTE 10 — DEBT
+The components of long-term debt were as follows:
+(In millions, issuance by calendar year)
+Maturities
+(calendar year)
+Stated Interest
+Rate
+Effective Interest
+Rate
+June 30,
+2026
+June 30,
+2025
+2009
+issuance of $
+3.8
+billion
+2039
+5.20
+%
+5.24
+%
+$
+520
+$
+520
+2010
+issuance of $
+4.8
+billion
+2040
+4.50
+%
+4.57
+%
+486
+486
+2011
+issuance of $
+2.3
+billion
+2041
+5.30
+%
+5.36
+%
+718
+718
+2012
+issuance of $
+2.3
+billion
+2042
+3.50
+%
+3.57
+%
+454
+454
+2013
+issuance of $
+5.2
+billion
+2043
+3.75
+%
+–
+4.88
+%
+3.83
+%
+–
+4.92
+%
+314
+314
+2013
+issuance of €
+4.1
+billion
+2028
+–
+2033
+2.63
+%
+–
+3.13
+%
+2.69
+%
+–
+3.22
+%
+2,630
+2,700
+
+=== 10-Q CASH FLOW STATEMENT (hits=[]) ===
+
+=== 10-Q OTHER INCOME (hits=[1990, 4565]) ===
+The components of other income (expense), net were as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Interest and dividends income
+$
+744
+$
+976
+Interest expense
+(
+870
+)
+(
+698
+)
+Net recognized losses on investments
+(
+46
+)
+(
+572
+)
+Net gains (losses) on derivatives
+(
+42
+)
+1,579
+Net losses on foreign currency remeasurements
+(
+30
+)
+(
+22
+
+=== DEF14A COMP REST (hits=[3632, 3893, 4007, 4192, 4331]) ===
+Amy E. Hood
+Executive Vice President and
+Chief Financial Officer
+2026
+1,000,000
+0
+29,136,390
+3,488,000
+92,399
+33,716,789
+2025
+1,000,000
+0
+25,037,360
+3,421,000
+23,191
+29,481,551
+2024
+1,000,000
+0
+21,094,956
+3,642,750
+61,500
+25,799,206
+Judson B. Althoff
+Chief Executive Officer, Microsoft Commercial Business
+2026
+1,000,000
+0
+28,847,960
+3,488,000
+101,467
+33,437,427
+2025
+993,333
+0
+23,708,619
+3,398,194
+98,588
+28,198,734
+2024
+960,000
+0
+18,515,353
+3,497,040
+77,934
+23,050,327
+Takeshi Numoto
+Executive Vice President and
+Chief Marketing Officer
+2026
+841,667
+0
+12,320,346
+2,547,473
+14,750
+15,724,236
+2025
+800,000
+0
+9,005,380
+2,056,000
+15,250
+11,876,630
+Bradford L. Smith
+Vice Chair and President
+2026
+1,000,000
+0
+28,465,658
+
+=== DEF14A OWNERSHIP REST (hits=[4874, 5141, 5305, 6313]) ===
+John David Rainey
+5,886
+*
+0
+5,886
+Charles W. Scharf
+45,691
+10
+*
+0
+45,691
+John W. Stanton
+87,801
+11
+*
+0
+87,801
+Emma N. Walmsley
+9,913
+*
+1,390
+11,303
+Satya Nadella
+918,226
+12
+*
+0
+918,226
+Amy E. Hood
+459,226
+*
+67,053
+526,279
+Judson B. Althoff
+74,442
+*
+66,725
+141,167
+Takeshi Numoto
+32,191
+*
+11,569
+43,760
+Bradford L. Smith
+372,454
+*
+29,077
+401,531
+Directors and Executive Officers as a Group (18 people)
+2,139,607
+13
+*
+N/A
+N/A
+*
+Less than 1%
+(1)
+Beneficial ownership represents sole voting and investment power.
+(2)
+For directors, includes shares credited under the Deferred Compensation Plan for
+Non-Employee
+Directors that may be distributable within 60 days of September 30, 2026: Mr. Di Sibio, 138; Mr. Johnston, 470; Ms. List, 23,117; Ms. Peterson, 26,511; Ms. Pritzker, 14,550; and Mr. Rainey, 422.
+(3)
+For directors, includes shares credited under the Deferred Compensation Plan for
+Non-Employee
+Directors not beneficially owned because they are not payable within 60 days following termination of Board service: Mr. Hoffman, 17,182; Mr. Johnston, 1,884; Ms. MacGregor, 2,389; Mr. Mason, 427; and Ms. Walmsley, 1,390.
+(4)
+For Named Executives, includes unvested SAs not beneficially owned because they do not vest within 60 days of September 30, 2026.
+(5)
+For Named Executives, excludes unvested PSA shares not beneficially owned that would vest if an Executive Officer retired from Microsoft.
+(6)
+Includes 15,905 shares held by a family trust.
+(7)
+Excludes 68 shares held by a family trust, to which Mr. Johnston disclaims beneficial ownership.
+(8)

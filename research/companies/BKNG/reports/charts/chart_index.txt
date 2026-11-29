@@ -1,0 +1,81 @@
+BOOKING HOLDINGS INC. (NASDAQ: BKNG) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title:  24-Month Split-Adjusted Stock Price Performance vs. S&P 500
+          Source: Yahoo Finance as of 2026-11-27
+
+Figure 02 | chart_02_revenue_and_growth.png
+          Title:  Total GAAP & Adjusted Revenue and Growth (FY2022A–FY2031E)
+          Source: SEC 10-K/10-Q & Draft Model
+
+Figure 03 | chart_03_revenue_by_business_model_stacked_area.png
+          Title:  Revenue by Business Model — Merchant vs. Agency vs. Adv/Other (Stacked Area)
+          Source: SEC 10-K/10-Q & Draft Model
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:  Revenue by Geography — Entity Domicile Basis (Stacked Bar)
+          Source: FY2024-FY2025 10-K Note 17 & Draft Model
+
+Figure 05 | chart_05_room_nights_and_gross_bookings.png
+          Title:  Room Nights Booked and Total Gross Bookings (FY2022A–FY2031E)
+          Source: SEC 10-K/ER & Draft Model
+
+Figure 06 | chart_06_merchant_vs_agency_gross_bookings.png
+          Title:  Merchant vs. Agency Gross Bookings & Mix Shift
+          Source: SEC 10-K/ER & Draft Model
+
+Figure 07 | chart_07_connected_trip_unit_growth.png
+          Title:  Connected Trip Multi-Vertical Units: Airline Tickets & Rental Car Days
+          Source: SEC 10-K/ER & Draft Model
+
+Figure 08 | chart_08_quarterly_momentum_2024_2026.png
+          Title:  Quarterly Room Nights & Gross Bookings YoY Growth (3Q24–4Q26G)
+          Source: Q3 2026 Earnings Release & Call
+
+Figure 09 | chart_09_opex_structure_bridge.png
+          Title:  Operating Expense Mix (% of GAAP Revenue, FY2022A–FY2031E)
+          Source: SEC 10-K/10-Q & Draft Model
+
+Figure 10 | chart_10_ebit_and_ebitda_margins.png
+          Title:  GAAP EBIT, GAAP EBITDA & Non-GAAP Adjusted EBITDA Margins
+          Source: SEC 10-K/ER & Draft Model
+
+Figure 11 | chart_11_fcf_and_conversion.png
+          Title:  Levered Free Cash Flow ($B) & FCF Margin (%)
+          Source: SEC 10-K/10-Q & Draft Model
+
+Figure 12 | chart_12_capital_return_and_share_reduction.png
+          Title:  Share Repurchases, Dividends & Split-Adjusted Share Reduction
+          Source: SEC 10-K/10-Q & Draft Model
+
+Figure 13 | chart_13_balance_sheet_float_and_liquidity.png
+          Title:  Unrestricted Cash, Total Gross Debt & Deferred Merchant Bookings Float
+          Source: SEC 10-K/10-Q & Draft Model
+
+Figure 14 | chart_14_scenario_comparison_bear_base_bull.png
+          Title:  Bear / Base / Bull Scenario Comparison (FY31E Revenue & Valuation)
+          Source: Draft Financial Model
+
+Figure 15 | chart_20_peer_comps_ev_ebitda_vs_margin.png
+          Title:  Peer Comps Scatter: EV/NTM EBITDA vs. LTM EBITDA Margin
+          Source: Yahoo Finance & Draft Comps
+
+Figure 16 | chart_21_peer_comps_multiples_bars.png
+          Title:  Peer Trading Multiples: EV/NTM EBITDA & NTM P/E Comparison
+          Source: Yahoo Finance & Draft Comps
+
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png
+          Title:  DCF Sensitivity 2-Way Heatmap (WACC vs. Terminal Growth g)
+          Source: Draft Model DCF Tab
+
+Figure 18 | chart_32_valuation_football_field.png
+          Title:  Valuation Football Field — Multi-Methodology Implied Price Ranges
+          Source: Draft Model Valuation Summary
+
+OMISSIONS LOG (NO-FABRICATION COMPLIANCE):
+- Customer cohort retention / LTV-to-CAC waterfall charts omitted because Booking Holdings does not disclose
+  annual traveler cohort revenue curves or per-vertical customer acquisition costs in SEC Form 10-K/10-Q filings.
+- Precedent M&A transactions multiples chart omitted because M&A is not an active catalyst for an ~$112B market-cap leader
+  (0% valuation weight per initiating-coverage task3-valuation.md guidelines).

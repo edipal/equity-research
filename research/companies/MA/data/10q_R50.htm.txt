@@ -1,0 +1,81 @@
+Investments - Equity Investments (Details) $ in Millions | 9 Months Ended
+Sep. 30, 2026 USD ($)
+Fair Value, Assets Measured on Recurring Basis, Unobservable Input Reconciliation [Line Items]
+Balance, beginning of period | $ 1,705
+Purchases | 161
+Sales | (109)
+Changes in fair value | (73)
+Other | (13)
+Balance, end of period | 1,671
+Marketable Securities
+Fair Value, Assets Measured on Recurring Basis, Unobservable Input Reconciliation [Line Items]
+Balance, beginning of period | 203
+Purchases | 0
+Sales | (100)
+Changes in fair value | (45)
+Other | (1)
+Balance, end of period | 57
+Nonmarketable Securities
+Fair Value, Assets Measured on Recurring Basis, Unobservable Input Reconciliation [Line Items]
+Balance, beginning of period | 1,502
+Purchases | 161
+Sales | (9)
+Changes in fair value | (28)
+Other | (12)
+Balance, end of period | $ 1,614
+X
+- Definition Equity Securities, FV-NI, Other Adjustments + References No definition available. + Details Name: ma_EquitySecuritiesFVNIOtherAdjustments Namespace Prefix: ma_ Data Type: xbrli:monetaryItemType Balance Type: debit Period Type: duration | Name: | ma_EquitySecuritiesFVNIOtherAdjustments | Namespace Prefix: | ma_ | Data Type: | xbrli:monetaryItemType | Balance Type: | debit | Period Type: | duration
+Name: | ma_EquitySecuritiesFVNIOtherAdjustments
+Namespace Prefix: | ma_
+Data Type: | xbrli:monetaryItemType
+Balance Type: | debit
+Period Type: | duration
+X
+- Definition Equity Securities, FV-NI, Purchases + References No definition available. + Details Name: ma_EquitySecuritiesFVNIPurchases Namespace Prefix: ma_ Data Type: xbrli:monetaryItemType Balance Type: debit Period Type: duration | Name: | ma_EquitySecuritiesFVNIPurchases | Namespace Prefix: | ma_ | Data Type: | xbrli:monetaryItemType | Balance Type: | debit | Period Type: | duration
+Name: | ma_EquitySecuritiesFVNIPurchases
+Namespace Prefix: | ma_
+Data Type: | xbrli:monetaryItemType
+Balance Type: | debit
+Period Type: | duration
+X
+- Definition Equity Securities, FV-NI, Sales + References No definition available. + Details Name: ma_EquitySecuritiesFVNISales Namespace Prefix: ma_ Data Type: xbrli:monetaryItemType Balance Type: credit Period Type: duration | Name: | ma_EquitySecuritiesFVNISales | Namespace Prefix: | ma_ | Data Type: | xbrli:monetaryItemType | Balance Type: | credit | Period Type: | duration
+Name: | ma_EquitySecuritiesFVNISales
+Namespace Prefix: | ma_
+Data Type: | xbrli:monetaryItemType
+Balance Type: | credit
+Period Type: | duration
+X
+- Definition Amount of investment in equity security measured at fair value with change in fair value recognized in net income (FV-NI). + References Reference 1: http://www.xbrl.org/2003/role/disclosureRef -Topic 942 -SubTopic 320 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (a)(1) -Publisher FASB -URI https://asc.fasb.org/1943274/2147477268/942-320-50-2 Reference 2: http://www.xbrl.org/2003/role/disclosureRef -Topic 942 -SubTopic 320 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (a)(3) -Publisher FASB -URI https://asc.fasb.org/1943274/2147477268/942-320-50-2 Reference 3: http://www.xbrl.org/2003/role/disclosureRef -Topic 942 -SubTopic 320 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (a)(2) -Publisher FASB -URI https://asc.fasb.org/1943274/2147477268/942-320-50-2 Reference 4: http://www.xbrl.org/2003/role/disclosureRef -Topic 942 -SubTopic 210 -Name Accounting Standards Codification -Section S45 -Paragraph 1 -Publisher FASB -URI https://asc.fasb.org/1943274/2147477657/942-210-S45-1 Reference 5: http://www.xbrl.org/2003/role/disclosureRef -Topic 942 -SubTopic 210 -Name Accounting Standards Codification -Section S50 -Paragraph 1 -Publisher FASB -URI https://asc.fasb.org/1943274/2147478478/942-210-S50-1 Reference 6: http://www.xbrl.org/2003/role/disclosureRef -Topic 942 -SubTopic 210 -Name Accounting Standards Codification -Section S99 -Paragraph 1 -Subparagraph (SX 210.9-03(6)) -Publisher FASB -URI https://asc.fasb.org/1943274/2147478546/942-210-S99-1 Reference 7: http://www.xbrl.org/2003/role/disclosureRef -Topic 210 -SubTopic 10 -Name Accounting Standards Codification -Section S50 -Paragraph 1 -Publisher FASB -URI https://asc.fasb.org/1943274/2147480657/210-10-S50-1 Reference 8: http://www.xbrl.org/2009/role/commonPracticeRef -Topic 860 -SubTopic 30 -Name Accounting Standards Codification -Section 50 -Paragraph 1A -Subparagraph (b)(1)(i) -Publisher FASB -URI https://asc.fasb.org/1943274/2147481420/860-30-50-1A Reference 9: http://www.xbrl.org/2009/role/commonPracticeRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (bbb)(2)(i) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 10: http://www.xbrl.org/2009/role/commonPracticeRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (bbb)(2) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 11: http://www.xbrl.org/2009/role/commonPracticeRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (bbb)(1) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 12: http://www.xbrl.org/2003/role/disclosureRef -Topic 825 -SubTopic 10 -Name Accounting Standards Codification -Section 45 -Paragraph 1A -Publisher FASB -URI https://asc.fasb.org/1943274/2147482736/825-10-45-1A Reference 13: http://www.xbrl.org/2003/role/disclosureRef -Topic 825 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 11 -Subparagraph (b) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482907/825-10-50-11 Reference 14: http://www.xbrl.org/2003/role/disclosureRef -Topic 825 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 11 -Subparagraph (a) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482907/825-10-50-11 Reference 15: http://www.xbrl.org/2003/role/disclosureRef -Topic 825 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 10 -Publisher FASB -URI https://asc.fasb.org/1943274/2147482907/825-10-50-10 Reference 16: http://www.xbrl.org/2003/role/exampleRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 55 -Paragraph 100 -Publisher FASB -URI https://asc.fasb.org/1943274/2147482078/820-10-55-100 Reference 17: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (a) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 18: http://www.xbrl.org/2003/role/exampleRef -Topic 944 -SubTopic 80 -Name Accounting Standards Codification -Section 55 -Paragraph 14 -Publisher FASB -URI https://asc.fasb.org/1943274/2147480078/944-80-55-14 Reference 19: http://www.xbrl.org/2003/role/exampleRef -Topic 944 -SubTopic 80 -Name Accounting Standards Codification -Section 55 -Paragraph 9 -Publisher FASB -URI https://asc.fasb.org/1943274/2147480078/944-80-55-9 Reference 20: http://www.xbrl.org/2003/role/disclosureRef -Topic 944 -SubTopic 210 -Name Accounting Standards Codification -Section S99 -Paragraph 1 -Subparagraph (SX 210.7-03(a)(1)(b)) -Publisher FASB -URI https://asc.fasb.org/1943274/2147478777/944-210-S99-1 Reference 21: http://www.xbrl.org/2003/role/disclosureRef -Topic 210 -SubTopic 10 -Name Accounting Standards Codification -Section S99 -Paragraph 1 -Subparagraph (SX 210.5-02(2)) -Publisher FASB -URI https://asc.fasb.org/1943274/2147480566/210-10-S99-1 Reference 22: http://www.xbrl.org/2003/role/disclosureRef -Topic 944 -SubTopic 210 -Name Accounting Standards Codification -Section S99 -Paragraph 1 -Subparagraph (SX 210.7-03(a)(1)(6)) -Publisher FASB -URI https://asc.fasb.org/1943274/2147478777/944-210-S99-1 + Details Name: us-gaap_EquitySecuritiesFvNiCurrentAndNoncurrent Namespace Prefix: us-gaap_ Data Type: xbrli:monetaryItemType Balance Type: debit Period Type: instant | Name: | us-gaap_EquitySecuritiesFvNiCurrentAndNoncurrent | Namespace Prefix: | us-gaap_ | Data Type: | xbrli:monetaryItemType | Balance Type: | debit | Period Type: | instant
+Name: | us-gaap_EquitySecuritiesFvNiCurrentAndNoncurrent
+Namespace Prefix: | us-gaap_
+Data Type: | xbrli:monetaryItemType
+Balance Type: | debit
+Period Type: | instant
+X
+- Definition Amount of unrealized gain (loss) on investment in equity security measured at fair value with change in fair value recognized in net income (FV-NI). + References Reference 1: http://www.xbrl.org/2003/role/disclosureRef -Topic 944 -SubTopic 220 -Name Accounting Standards Codification -Section S99 -Paragraph 1 -Subparagraph (SX 210.7-04(3)(d)(2)) -Publisher FASB -URI https://asc.fasb.org/1943274/2147477250/944-220-S99-1 Reference 2: http://www.xbrl.org/2009/role/commonPracticeRef -Topic 321 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 4 -Publisher FASB -URI https://asc.fasb.org/1943274/2147479536/321-10-50-4 + Details Name: us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss Namespace Prefix: us-gaap_ Data Type: xbrli:monetaryItemType Balance Type: credit Period Type: duration | Name: | us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss | Namespace Prefix: | us-gaap_ | Data Type: | xbrli:monetaryItemType | Balance Type: | credit | Period Type: | duration
+Name: | us-gaap_EquitySecuritiesFvNiUnrealizedGainLoss
+Namespace Prefix: | us-gaap_
+Data Type: | xbrli:monetaryItemType
+Balance Type: | credit
+Period Type: | duration
+X
+- Definition Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table. + References Reference 1: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (c)(1a) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 2: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (d) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 3: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 3 -Subparagraph (b) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-3 Reference 4: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (c)(1) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 5: http://www.xbrl.org/2003/role/exampleRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 55 -Paragraph 101 -Publisher FASB -URI https://asc.fasb.org/1943274/2147482078/820-10-55-101 Reference 6: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (c)(3) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 7: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (c)(2) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 Reference 8: http://www.xbrl.org/2003/role/disclosureRef -Topic 820 -SubTopic 10 -Name Accounting Standards Codification -Section 50 -Paragraph 2 -Subparagraph (c) -Publisher FASB -URI https://asc.fasb.org/1943274/2147482106/820-10-50-2 + Details Name: us-gaap_FairValueAssetsMeasuredOnRecurringBasisUnobservableInputReconciliationLineItems Namespace Prefix: us-gaap_ Data Type: xbrli:stringItemType Balance Type: na Period Type: duration | Name: | us-gaap_FairValueAssetsMeasuredOnRecurringBasisUnobservableInputReconciliationLineItems | Namespace Prefix: | us-gaap_ | Data Type: | xbrli:stringItemType | Balance Type: | na | Period Type: | duration
+Name: | us-gaap_FairValueAssetsMeasuredOnRecurringBasisUnobservableInputReconciliationLineItems
+Namespace Prefix: | us-gaap_
+Data Type: | xbrli:stringItemType
+Balance Type: | na
+Period Type: | duration
+X
+- Details Name: us-gaap_FairValueByAssetClassAxis=ma_MarketableSecuritiesMember Namespace Prefix: Data Type: na Balance Type: Period Type: | Name: | us-gaap_FairValueByAssetClassAxis=ma_MarketableSecuritiesMember | Namespace Prefix: | Data Type: | na | Balance Type: | Period Type:
+Name: | us-gaap_FairValueByAssetClassAxis=ma_MarketableSecuritiesMember
+Namespace Prefix:
+Data Type: | na
+Balance Type:
+Period Type:
+X
+- Details Name: us-gaap_FairValueByAssetClassAxis=ma_NonmarketableSecuritiesMember Namespace Prefix: Data Type: na Balance Type: Period Type: | Name: | us-gaap_FairValueByAssetClassAxis=ma_NonmarketableSecuritiesMember | Namespace Prefix: | Data Type: | na | Balance Type: | Period Type:
+Name: | us-gaap_FairValueByAssetClassAxis=ma_NonmarketableSecuritiesMember
+Namespace Prefix:
+Data Type: | na
+Balance Type:
+Period Type:

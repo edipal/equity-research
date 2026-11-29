@@ -1,0 +1,28 @@
+INTUIT INC. (NASDAQ: INTU) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 18
+
+Figure 01 | chart_01_stock_price_performance.png | Intuit 24-Month Stock Price Performance vs. S&P 500 & IGV | Section: Page 1 Summary | Source: Yahoo Finance (Nov 27, 2026)
+Figure 02 | chart_02_revenue_trajectory_growth.png | Consolidated vs. Core Revenue Trajectory & Growth (FY24A–FY31E) | Section: Financial Analysis | Source: FY26 10-K & Draft Model
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | Revenue by Product/Segment Stacked Area (FY24A–FY31E) | Section: Financial Analysis | Source: Recast 8-K & Draft Model
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | Revenue by Geography Stacked Bar (FY24A–FY31E) | Section: Financial Analysis | Source: FY26 10-K Note 14 & Draft Model
+Figure 05 | chart_05_gbs_online_vs_desktop.png | GBS Cloud Online Ecosystem vs. Desktop Mix Shift | Section: Company 101 / Products | Source: Recast 8-K & Draft Model
+Figure 06 | chart_06_consumer_segment_breakdown.png | Consumer Segment Breakdown: TurboTax, Credit Karma & ProTax | Section: Company 101 / Products | Source: FY26 10-K & Draft Model
+Figure 07 | chart_07_tam_penetration_breakdown.png | Market Opportunity: TAM vs. Realistic SAM & Penetration | Section: Market Opportunity (TAM) | Source: Investor Day Sep 2026 & Draft Model
+Figure 08 | chart_08_margin_progression.png | Margin Progression: Gross, GAAP EBIT, Non-GAAP & EBITDA Margins | Section: Financial Analysis | Source: FY26 10-K & Draft Model
+Figure 09 | chart_09_opex_leverage_profile.png | Operating Expense Leverage (% of Revenue, FY24A–FY31E) | Section: Projection Assumptions | Source: FY26 10-K & Draft Model
+Figure 10 | chart_10_sbc_discipline_and_fcf.png | Levered FCF, FCF ex-SBC & SBC % of Revenue Discipline | Section: Financial Analysis | Source: FY26 10-K & Draft Model
+Figure 11 | chart_11_capital_allocation_returns.png | Capital Allocation: Buybacks, Dividends & Share Count | Section: Financial Analysis | Source: FY26 10-K & Draft Model
+Figure 12 | chart_12_balance_sheet_debt_maturity.png | Debt Maturity Wall & Pro-Forma Corporate Liquidity | Section: Balance Sheet & Liquidity | Source: Q1 FY27 10-Q Note 6
+Figure 13 | chart_13_scenario_comparison_rev_ebit.png | Bear / Base / Bull Scenario Output & Valuation Comparison | Section: Scenario Analysis | Source: Draft Model Scenarios Tab
+Figure 14 | chart_14_peer_comps_ev_ebitda_vs_growth.png | Peer Comps Scatter: NTM EV/EBITDA vs. EBITDA Margin | Section: Valuation — Comps | Source: Yahoo Finance & Comps Tab
+Figure 15 | chart_15_peer_comps_forward_pe_margins.png | Forward P/E Multiple Comparison Across Public Peers | Section: Valuation — Comps | Source: Yahoo Finance & Comps Tab
+Figure 16 | chart_16_dcf_ufcf_pv_bridge.png | DCF Enterprise-to-Equity Valuation Bridge | Section: Valuation — DCF | Source: Draft DCF Model
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png | DCF 2-Way Sensitivity Heatmap (WACC vs. Terminal Growth) | Section: Valuation — DCF | Source: Draft DCF Model
+Figure 18 | chart_32_valuation_football_field.png | Valuation Football Field Summary | Section: Valuation Summary | Source: Draft Valuation Model
+
+DISCLOSURE-DRIVEN OMISSIONS (No-Fabrication Compliance):
+- Customer cohort / Net Dollar Retention (NDR) chart omitted: Intuit does not disclose consolidated cohort retention or NDR in SEC filings.
+- Private funding rounds chart omitted: Intuit has been publicly listed on NASDAQ since March 1993.
+- Country-level geographic sub-chart omitted: FY2026 Form 10-K Note 14 discloses only United States (~92%) vs. International (~8%) revenue split.

@@ -1,0 +1,867 @@
+
+================ 10-Q Q1FY27: CASH FLOW STATEMENT ================
+[Line 1268]
+Cash Flows Statements for the Three Months Ended September 30, 2026 and 2025
+6
+e)
+Stockholders’ Equity Statements for the Three Months Ended September 30, 2026 and 2025
+7
+f)
+Notes to Financial Statements
+8
+g)
+Report of Independent Registered Public Accounting Firm
+27
+Item 2.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations
+28
+Item 3.
+Quantitative and Qualitative Disclosures About Market Risk
+42
+Item 4.
+Controls and Procedures
+42
+PART II.
+OTHER INFORMATION
+Item 1.
+Legal Proceedings
+43
+Item 1A.
+Risk Factors
+43
+Item 2.
+Unregistered Sales of Equity Securities and Use of Proceeds
+58
+Item 5.
+Other Information
+59
+Item 6.
+Exhibits
+60
+SIGNATURE
+61
+2
+PART I
+Item 1
+PART I. FINANCI
+AL INFORMATION
+ITEM 1. FINANCI
+AL STATEMENTS
+INCOME STA
+TEMENTS
+(In millions, except per share amounts) (Unaudited)
+Three Months Ended September 30,
+2026
+2025
+Revenue:
+Product
+$
+14,631
+$
+15,922
+Service and other
+77,648
+61,751
+Total revenue
+92,279
+77,673
+Cost of revenue:
+Product
+2,471
+2,922
+Service and other
+27,249
+21,121
+Total cost of revenue
+29,720
+24,043
+Gross margin
+62,559
+53,630
+Research and development
+9,047
+8,146
+
+================ 10-Q Q1FY27: NOTE 16 SEGMENTS & PRODUCTS ================
+[Line 4067]
+NOTE 16 — SEGMENT INFORMATION AND GEOGRAPHIC DATA
+In September 2026, we announced changes in our segment reporting structure. We have recast certain prior period amounts to conform to the way we internally manage and monitor our business. Refer to Note 1 – Accounting Policies for further information.
+In its operation of the business, management, including our CODM, who is also our
+Chief Executive Officer
+, reviews certain financial information, including segmented internal profit and loss statements. The primary profitability measure used by the CODM to review segment operating results is operating income.
+The CODM uses operating income to allocate resources during our annual planning process and throughout the year, as well as to assess the performance of our segments, primarily by monitoring actual results compared to prior periods and expected results.
+During the periods presented, we reported our financial performance based on the following
+two
+segments: Agents and Infra, and Devices and Consumer.
+24
+PART I
+Item 1
+Our reportable segments are described below.
+Agents and Infra
+Our Agents and Infra segment brings together our applications and agents, our multi-model system, and Azure infrastructure. This segment primarily comprises:
+•
+Azure, comprising consumption-based services across non-GPU workloads, including compute, data and analytics, storage, networking, and security; and GPU workloads, including GPU infrastructure-as-a-service and Foundry.
+•
+Microsoft 365 cloud, including Microsoft 365 commercial cloud, comprising Microsoft 365 commercial subscriptions and services, GitHub cloud and other cloud-based developer services, Microsoft 365 Copilot, GitHub Copilot, and security offerings including Agent 365 and Security Copilot; and Microsoft 365 consumer cloud.
+•
+Productivity and server licensing, including Server products, comprising SQL Server, Windows Server, Visual Studio, System Center, related Client Access Licenses, and other on-premises offerings; Microsoft 365 commercial products, comprising Windows commercial on-premises and Office licensed on-premises; and Microsoft 365 consumer products, comprising Office licensed on-premises.
+•
+Industry solutions, including Industry solutions cloud, comprising LinkedIn Talent Solutions and Sales Solutions, Dynamics 365 (including a set of intelligent, cloud-based applications across ERP, CRM, Service, Power Apps, and Power Automate), and Healthcare and Life Sciences cloud; and Industry solutions products, comprising the on-premises portion of these businesses.
+•
+Frontier and support services, including Customer Success Support (formerly Enterprise Support Services), Frontier Company, Microsoft Partner Network, and Learning Experience.
+Devices and Consumer
+Our Devices and Consumer segment consists of products and services that put customers at the center of the experience with our technology. This segment primarily comprises:
+•
+Search and advertising, including Bing, Microsoft Edge, LinkedIn Marketing Solutions and Premium Subscriptions, third-party affiliates, and MSN.
+•
+XBOX, including XBOX content and services, comprising first- and third-party content (including games and in-game content), XBOX Game Pass and other subscriptions, XBOX Cloud Gaming, advertising, and other cloud services; and XBOX hardware.
+•
+Windows OEM and devices, comprising Windows Pro and non-Pro licenses sold through the OEM channel, first-party devices (including Surface and PC accessories), and related Windows offerings beyond OEM licensing.
+Revenue and costs are generally directly attributed to our segments. However, due to the integrated structure of our business, certain revenue recognized and costs incurred by one segment may benefit other segments. Revenue from certain contracts is allocated among the segments based on the relative value of the underlying products and services, which can include allocation based on actual prices charged, prices when sold separately, or estimated costs plus a profit margin. Cost of revenue is allocated in certain cases based on a relative revenue methodology. Operating expenses that are allocated primarily include those relating to our investments in AI infrastructure and training, as well as marketing of products and services, from which multiple segments benefit and are generally allocated based on relative gross margin.
+In addition, certain costs are incurred at a corporate level and allocated to our segments. These allocated costs generally include legal, including settlements and fines, information technology, human resources, finance, excise taxes, field selling, shared facilities services, customer service and support, and severance incurred as part of a corporate program. Each allocation is measured differently based on the specific facts and circumstances of the costs being allocated and is generally based on relative gross margin or relative headcount.
+25
+PART I
+Item 1
+Segment revenue, cost of revenue, operating expenses, and operating income were as follows during the periods presented:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Agents and Infra
+Revenue
+$
+76,795
+$
+61,672
+Cost of revenue
+23,887
+17,701
+Operating expenses
+12,350
+11,253
+Operating income
+$
+40,558
+$
+32,718
+Devices and Consumer
+Revenue
+$
+15,484
+$
+16,001
+Cost of revenue
+5,833
+6,342
+Operating expenses
+4,294
+4,416
+Operating income
+$
+5,357
+$
+5,243
+Total
+Revenue
+$
+92,279
+$
+77,673
+Cost of revenue
+29,720
+24,043
+Operating expenses
+16,644
+15,669
+Operating income
+$
+45,915
+$
+37,961
+No sales to an individual country other than the United States accounted for more than 10% of revenue for the three months ended September 30, 2026 or 2025.
+Revenue, classified by the major geographic areas in which our customers were located, was as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+United States
+(a)
+$
+49,459
+$
+40,077
+Other countries
+42,820
+37,596
+Total
+$
+92,279
+$
+77,673
+(a)
+Includes billings to OEMs and certain multinational organizations because of the nature of these businesses and the impracticability of determining the geographic source of the revenue.
+Revenue, classified by significant product and service offerings, was as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Azure
+$
+33,165
+$
+22,384
+Microsoft 365 cloud
+27,778
+23,694
+Productivity and server licensing
+8,407
+8,678
+Search and advertising
+6,554
+5,942
+XBOX
+5,379
+5,508
+Industry solutions
+5,337
+
+================ 10-Q Q1FY27: DEBT ================
+[Line 3306]
+NOTE 9 — DEBT
+The components of long-term debt were as follows:
+(In millions, issuance by calendar year)
+Maturities
+(calendar year)
+Stated Interest
+Rate
+Effective Interest
+Rate
+September 30,
+2026
+June 30,
+2026
+2009
+issuance of $
+3.8
+billion
+2039
+5.20
+%
+5.24
+%
+$
+520
+$
+520
+2010
+issuance of $
+4.8
+billion
+2040
+4.50
+%
+4.57
+%
+486
+486
+2011
+issuance of $
+2.3
+billion
+2041
+5.30
+%
+5.36
+%
+718
+718
+2012
+issuance of $
+2.3
+billion
+2042
+3.50
+%
+3.57
+%
+454
+454
+2013
+issuance of $
+5.2
+billion
+2043
+3.75
+%
+–
+4.88
+%
+3.83
+%
+–
+4.92
+%
+314
+
+================ 10-Q Q1FY27: RPO ================
+[Line 3644]
+Revenue allocated to remaining performance obligations, which includes unearned revenue and amounts expected to be invoiced and recognized as revenue in future periods, was $
+683
+billion as of September 30, 2026. Revenue allocated to remaining performance obligations related to the commercial portion of revenue was $
+677
+billion as of September 30, 2026, with a weighted average duration of approximately
+2.3
+years. We expect to recognize approximately
+30
+% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next
+12
+months and the remainder thereafter.
+NOTE 12 — LEASES
+We have operating and finance leases for datacenters and related infrastructure, servers and network equipment, corporate offices, and research and development facilities. Our leases have remaining lease terms of less than
+1
+year to
+20
+years, some of which include options to extend the leases for up to
+5
+years, and some of which include options to terminate the leases within
+1
+year.
+The components of lease expense were as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Operating lease cost
+$
+1,894
+$
+1,656
+Finance lease cost:
+Amortization of right-of-use assets
+$
+1,702
+$
+1,173
+Interest on lease liabilities
+769
+546
+[Line 3646]
+billion as of September 30, 2026. Revenue allocated to remaining performance obligations related to the commercial portion of revenue was $
+677
+billion as of September 30, 2026, with a weighted average duration of approximately
+2.3
+years. We expect to recognize approximately
+30
+% of both our total company remaining performance obligation revenue and commercial remaining performance obligation revenue over the next
+12
+months and the remainder thereafter.
+NOTE 12 — LEASES
+We have operating and finance leases for datacenters and related infrastructure, servers and network equipment, corporate offices, and research and development facilities. Our leases have remaining lease terms of less than
+1
+year to
+20
+years, some of which include options to extend the leases for up to
+5
+years, and some of which include options to terminate the leases within
+1
+year.
+The components of lease expense were as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Operating lease cost
+$
+1,894
+$
+1,656
+Finance lease cost:
+Amortization of right-of-use assets
+$
+1,702
+$
+1,173
+Interest on lease liabilities
+769
+546
+Total finance lease cost
+$
+
+================ 10-Q Q1FY27: OPENAI ================
+[Line 1886]
+We have a long-term strategic partnership with OpenAI. We have an investment accounted for under the equity method that represents an approximate
+24
+% interest on an as-converted basis. As an equity method investee, OpenAI is a related party as defined in Accounting Standards Codification Topic 850, Related Party Disclosures (“ASC 850”). In accordance with ASC 850, we are disclosing revenue and accounts receivable balances from transactions with OpenAI. For the three months ended September 30, 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $
+10.0
+billion. Accounts receivable from OpenAI as of September 30, 2026 and June 30, 2026 was $
+7.2
+billion and $
+6.0
+billion, respectively. We have made total funding commitments of $
+13.0
+billion related to our investment, of which $
+12.0
+billion has been funded as of September 30, 2026. We calculate our equity method income or loss using the hypothetical liquidation at book value (“HLBV”) method because our liquidation rights and priorities differ from our underlying ownership interest. Under the HLBV method, we recognize income or loss based on the change in the amount we would receive if the net assets of the investee were distributed at book value.
+Derivatives
+Derivative instruments are recognized as either assets or liabilities and measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation.
+For derivative instruments designated as fair value hedges, gains and losses are recognized in other income (expense), net with offsetting gains and losses on the hedged items. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+For derivative instruments designated as cash flow hedges, gains and losses are initially reported as a component of other comprehensive income and subsequently recognized in other income (expense), net with the corresponding hedged item. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+9
+PART I
+Item 1
+For derivative instruments that are not designated as hedges, gains and losses from changes in fair values are primarily recognized in other income (expense), net.
+Fair Value Measurements
+We account for certain assets and liabilities at fair value. The hierarchy below lists three levels of fair value based on the extent to which inputs used in measuring fair value are observable in the market. We categorize each of our fair value measurements in one of these three levels based on the lowest level input that is significant to the fair value measurement in its entirety. These levels are:
+•
+Level 1
+– inputs are based upon unadjusted quoted prices for identical instruments in active markets. Our Level 1 investments include U.S. government securities, common and preferred stock, and mutual funds. Our Level 1 derivative assets and liabilities include those actively traded on exchanges.
+•
+Level 2
+– inputs are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques (e.g. the Black-Scholes model) for which all significant inputs are observable in the market or can be corroborated by observable market data for substantially the full term of the assets or liabilities. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, credit spreads, foreign exchange rates, and forward and spot prices for currencies. Our Level 2 investments include commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Our Level 2 derivative assets and liabilities include certain cleared swap contracts and over-the-counter forward, option, and swap contracts.
+•
+Level 3
+– inputs are generally unobservable and typically reflect management’s estimates of assumptions that market participants would use in pricing the asset or liability. The fair values are therefore determined using model-based techniques, including option pricing models and discounted cash flow models. Our Level 3 assets and liabilities include investments in corporate notes and bonds, municipal securities, and goodwill and intangible assets, when they are recorded at fair value due to an impairment charge. Unobservable inputs used in the models are significant to the fair values of the assets and liabilities.
+We measure equity investments without readily determinable fair values on a nonrecurring basis. The fair values of these investments are determined based on valuation techniques using the best information available, and may include quoted market prices, market comparables, and discounted cash flow projections.
+Our other current financial assets and current financial liabilities have fair values that approximate their carrying values.
+Contract Balances and Other Receivables
+As of September 30, 2026 and June 30, 2026, long-term accounts receivable, net of allowance for doubtful accounts, was $
+5.6
+billion and $
+5.5
+billion, respectively, and is included in other long-term assets in our consolidated balance sheets.
+As of September 30, 2026 and June 30, 2026, the current portion of other receivables related to activities to facilitate the purchase of server components was $
+35.7
+billion and $
+27.8
+billion, respectively, and are included in other current assets in our consolidated balance sheets. Additionally, as of September 30, 2026 and June 30, 2026, restricted investments pursuant to a supplier agreement were $
+[Line 1888]
+% interest on an as-converted basis. As an equity method investee, OpenAI is a related party as defined in Accounting Standards Codification Topic 850, Related Party Disclosures (“ASC 850”). In accordance with ASC 850, we are disclosing revenue and accounts receivable balances from transactions with OpenAI. For the three months ended September 30, 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $
+10.0
+billion. Accounts receivable from OpenAI as of September 30, 2026 and June 30, 2026 was $
+7.2
+billion and $
+6.0
+billion, respectively. We have made total funding commitments of $
+13.0
+billion related to our investment, of which $
+12.0
+billion has been funded as of September 30, 2026. We calculate our equity method income or loss using the hypothetical liquidation at book value (“HLBV”) method because our liquidation rights and priorities differ from our underlying ownership interest. Under the HLBV method, we recognize income or loss based on the change in the amount we would receive if the net assets of the investee were distributed at book value.
+Derivatives
+Derivative instruments are recognized as either assets or liabilities and measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation.
+For derivative instruments designated as fair value hedges, gains and losses are recognized in other income (expense), net with offsetting gains and losses on the hedged items. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+For derivative instruments designated as cash flow hedges, gains and losses are initially reported as a component of other comprehensive income and subsequently recognized in other income (expense), net with the corresponding hedged item. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+9
+PART I
+Item 1
+For derivative instruments that are not designated as hedges, gains and losses from changes in fair values are primarily recognized in other income (expense), net.
+Fair Value Measurements
+We account for certain assets and liabilities at fair value. The hierarchy below lists three levels of fair value based on the extent to which inputs used in measuring fair value are observable in the market. We categorize each of our fair value measurements in one of these three levels based on the lowest level input that is significant to the fair value measurement in its entirety. These levels are:
+•
+Level 1
+– inputs are based upon unadjusted quoted prices for identical instruments in active markets. Our Level 1 investments include U.S. government securities, common and preferred stock, and mutual funds. Our Level 1 derivative assets and liabilities include those actively traded on exchanges.
+•
+Level 2
+– inputs are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques (e.g. the Black-Scholes model) for which all significant inputs are observable in the market or can be corroborated by observable market data for substantially the full term of the assets or liabilities. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, credit spreads, foreign exchange rates, and forward and spot prices for currencies. Our Level 2 investments include commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Our Level 2 derivative assets and liabilities include certain cleared swap contracts and over-the-counter forward, option, and swap contracts.
+•
+Level 3
+– inputs are generally unobservable and typically reflect management’s estimates of assumptions that market participants would use in pricing the asset or liability. The fair values are therefore determined using model-based techniques, including option pricing models and discounted cash flow models. Our Level 3 assets and liabilities include investments in corporate notes and bonds, municipal securities, and goodwill and intangible assets, when they are recorded at fair value due to an impairment charge. Unobservable inputs used in the models are significant to the fair values of the assets and liabilities.
+We measure equity investments without readily determinable fair values on a nonrecurring basis. The fair values of these investments are determined based on valuation techniques using the best information available, and may include quoted market prices, market comparables, and discounted cash flow projections.
+Our other current financial assets and current financial liabilities have fair values that approximate their carrying values.
+Contract Balances and Other Receivables
+As of September 30, 2026 and June 30, 2026, long-term accounts receivable, net of allowance for doubtful accounts, was $
+5.6
+billion and $
+5.5
+billion, respectively, and is included in other long-term assets in our consolidated balance sheets.
+As of September 30, 2026 and June 30, 2026, the current portion of other receivables related to activities to facilitate the purchase of server components was $
+35.7
+billion and $
+27.8
+billion, respectively, and are included in other current assets in our consolidated balance sheets. Additionally, as of September 30, 2026 and June 30, 2026, restricted investments pursuant to a supplier agreement were $
+12.6
+billion and $
+[Line 1890]
+billion. Accounts receivable from OpenAI as of September 30, 2026 and June 30, 2026 was $
+7.2
+billion and $
+6.0
+billion, respectively. We have made total funding commitments of $
+13.0
+billion related to our investment, of which $
+12.0
+billion has been funded as of September 30, 2026. We calculate our equity method income or loss using the hypothetical liquidation at book value (“HLBV”) method because our liquidation rights and priorities differ from our underlying ownership interest. Under the HLBV method, we recognize income or loss based on the change in the amount we would receive if the net assets of the investee were distributed at book value.
+Derivatives
+Derivative instruments are recognized as either assets or liabilities and measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation.
+For derivative instruments designated as fair value hedges, gains and losses are recognized in other income (expense), net with offsetting gains and losses on the hedged items. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+For derivative instruments designated as cash flow hedges, gains and losses are initially reported as a component of other comprehensive income and subsequently recognized in other income (expense), net with the corresponding hedged item. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+9
+PART I
+Item 1
+For derivative instruments that are not designated as hedges, gains and losses from changes in fair values are primarily recognized in other income (expense), net.
+Fair Value Measurements
+We account for certain assets and liabilities at fair value. The hierarchy below lists three levels of fair value based on the extent to which inputs used in measuring fair value are observable in the market. We categorize each of our fair value measurements in one of these three levels based on the lowest level input that is significant to the fair value measurement in its entirety. These levels are:
+•
+Level 1
+– inputs are based upon unadjusted quoted prices for identical instruments in active markets. Our Level 1 investments include U.S. government securities, common and preferred stock, and mutual funds. Our Level 1 derivative assets and liabilities include those actively traded on exchanges.
+•
+Level 2
+– inputs are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques (e.g. the Black-Scholes model) for which all significant inputs are observable in the market or can be corroborated by observable market data for substantially the full term of the assets or liabilities. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, credit spreads, foreign exchange rates, and forward and spot prices for currencies. Our Level 2 investments include commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Our Level 2 derivative assets and liabilities include certain cleared swap contracts and over-the-counter forward, option, and swap contracts.
+•
+Level 3
+– inputs are generally unobservable and typically reflect management’s estimates of assumptions that market participants would use in pricing the asset or liability. The fair values are therefore determined using model-based techniques, including option pricing models and discounted cash flow models. Our Level 3 assets and liabilities include investments in corporate notes and bonds, municipal securities, and goodwill and intangible assets, when they are recorded at fair value due to an impairment charge. Unobservable inputs used in the models are significant to the fair values of the assets and liabilities.
+We measure equity investments without readily determinable fair values on a nonrecurring basis. The fair values of these investments are determined based on valuation techniques using the best information available, and may include quoted market prices, market comparables, and discounted cash flow projections.
+Our other current financial assets and current financial liabilities have fair values that approximate their carrying values.
+Contract Balances and Other Receivables
+As of September 30, 2026 and June 30, 2026, long-term accounts receivable, net of allowance for doubtful accounts, was $
+5.6
+billion and $
+5.5
+billion, respectively, and is included in other long-term assets in our consolidated balance sheets.
+As of September 30, 2026 and June 30, 2026, the current portion of other receivables related to activities to facilitate the purchase of server components was $
+35.7
+billion and $
+27.8
+billion, respectively, and are included in other current assets in our consolidated balance sheets. Additionally, as of September 30, 2026 and June 30, 2026, restricted investments pursuant to a supplier agreement were $
+12.6
+billion and $
+11.3
+billion, respectively, with $
+[Line 2042]
+billion of net losses for the three months ended September 30, 2026 and 2025, respectively, from investments in OpenAI.
+11
+PART I
+Item 1
+Net Recognized Gains (Losses) on Investments
+Net recognized gains (losses) on debt investments were as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Realized gains from sales of available-for-sale securities
+$
+12
+$
+16
+Realized losses from sales of available-for-sale securities
+(
+18
+)
+(
+10
+)
+Impairments and allowance for credit losses
+(
+35
+)
+4
+Total
+$
+(
+41
+)
+$
+10
+Net recognized gains (losses) on equity investments were as follows:
+(In millions)
+Three Months Ended September 30,
+2026
+2025
+Net realized gains on investments sold
+$
+74
+$
+71
+Net unrealized losses on investments still held
+
+================ 10-Q Q1FY27: OTHER INCOME / INTEREST ================
+[Line 1357]
+Other income (expense), net
+38
+(
+3,660
+)
+Income before income taxes
+45,953
+34,301
+Provision for income taxes
+9,324
+6,554
+Net income
+$
+36,629
+$
+27,747
+Earnings per share:
+Basic
+$
+4.93
+$
+3.73
+Diluted
+$
+4.92
+$
+3.72
+Weighted average shares outstanding:
+Basic
+7,426
+7,433
+Diluted
+7,446
+7,466
+Refer to accompanying notes.
+[Line 1883]
+Debt investments are classified as available-for-sale and realized gains and losses are recorded using the specific identification method. Changes in fair value, excluding credit losses and impairments, are recorded in other comprehensive income. Fair value is calculated based on publicly available market information or other estimates determined by management. If the cost of an investment exceeds its fair value, we evaluate, among other factors, general market conditions, credit quality of debt instrument issuers, and the extent to which the fair value is less than cost. To determine credit losses, we employ a systematic methodology that considers available quantitative and qualitative evidence. In addition, we consider specific adverse conditions related to the financial health of, and business outlook for, the investee. If we have plans to sell the security or it is more likely than not that we will be required to sell the security before recovery, then a decline in fair value below cost is recorded as an impairment charge in other income (expense), net and a new cost basis in the investment is established. If market, industry, and/or investee conditions deteriorate, we may incur future impairments.
+Equity investments with readily determinable fair values are generally measured at fair value. Equity investments that are not recorded at fair value are measured using the equity method of accounting when required or measured at cost less impairments, if any, with adjustments for observable changes in price (referred to as the measurement alternative). Identifying observable changes in price requires judgment in evaluating whether transactions are orderly and whether the securities are comparable, including consideration of the rights and preferences of the securities, the composition of the investor group, and other relevant facts and circumstances. For equity investments not recorded at fair value, we perform a qualitative assessment on a periodic basis and recognize an impairment if there are sufficient indicators that the fair value of the investment is less than carrying value. Changes in fair value are recorded in other income (expense), net. Equity method investments may be recorded on a lag of up to three months when sufficient financial information is not available in a timely manner. For equity method investments recorded on a lag, we recognize the impact of intervening events that have a material impact on our consolidated financial statements in the period in which they occurred.
+Investments that are considered variable interest entities (“VIEs”) are evaluated to determine whether we are the primary beneficiary of the VIE, in which case we would be required to consolidate the entity. We evaluate whether we have (1) the power to direct the activities that most significantly impact the VIE’s economic performance, and (2) the obligation to absorb losses or the right to receive benefits from the VIE that could potentially be significant to the VIE. We have determined we are not the primary beneficiary of any of our VIE investments. Therefore, our VIE investments are not consolidated and the majority are accounted for under the equity method of accounting or the measurement alternative.
+We have a long-term strategic partnership with OpenAI. We have an investment accounted for under the equity method that represents an approximate
+24
+% interest on an as-converted basis. As an equity method investee, OpenAI is a related party as defined in Accounting Standards Codification Topic 850, Related Party Disclosures (“ASC 850”). In accordance with ASC 850, we are disclosing revenue and accounts receivable balances from transactions with OpenAI. For the three months ended September 30, 2026, we recorded revenue from commercial arrangements with OpenAI, inclusive of revenue-sharing payments, of $
+10.0
+billion. Accounts receivable from OpenAI as of September 30, 2026 and June 30, 2026 was $
+7.2
+billion and $
+6.0
+billion, respectively. We have made total funding commitments of $
+13.0
+billion related to our investment, of which $
+12.0
+billion has been funded as of September 30, 2026. We calculate our equity method income or loss using the hypothetical liquidation at book value (“HLBV”) method because our liquidation rights and priorities differ from our underlying ownership interest. Under the HLBV method, we recognize income or loss based on the change in the amount we would receive if the net assets of the investee were distributed at book value.
+Derivatives
+Derivative instruments are recognized as either assets or liabilities and measured at fair value. The accounting for changes in the fair value of a derivative depends on the intended use of the derivative and the resulting designation.
+For derivative instruments designated as fair value hedges, gains and losses are recognized in other income (expense), net with offsetting gains and losses on the hedged items. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+For derivative instruments designated as cash flow hedges, gains and losses are initially reported as a component of other comprehensive income and subsequently recognized in other income (expense), net with the corresponding hedged item. Gains and losses representing hedge components excluded from the assessment of effectiveness are recognized in other income (expense), net.
+9
+PART I
+Item 1
+For derivative instruments that are not designated as hedges, gains and losses from changes in fair values are primarily recognized in other income (expense), net.
+Fair Value Measurements
+We account for certain assets and liabilities at fair value. The hierarchy below lists three levels of fair value based on the extent to which inputs used in measuring fair value are observable in the market. We categorize each of our fair value measurements in one of these three levels based on the lowest level input that is significant to the fair value measurement in its entirety. These levels are:
+•
+Level 1
+– inputs are based upon unadjusted quoted prices for identical instruments in active markets. Our Level 1 investments include U.S. government securities, common and preferred stock, and mutual funds. Our Level 1 derivative assets and liabilities include those actively traded on exchanges.
+•
+Level 2
+– inputs are based upon quoted prices for similar instruments in active markets, quoted prices for identical or similar instruments in markets that are not active, and model-based valuation techniques (e.g. the Black-Scholes model) for which all significant inputs are observable in the market or can be corroborated by observable market data for substantially the full term of the assets or liabilities. Where applicable, these models project future cash flows and discount the future amounts to a present value using market-based observable inputs including interest rate curves, credit spreads, foreign exchange rates, and forward and spot prices for currencies. Our Level 2 investments include commercial paper, certificates of deposit, U.S. agency securities, foreign government bonds, mortgage- and asset-backed securities, corporate notes and bonds, and municipal securities. Our Level 2 derivative assets and liabilities include certain cleared swap contracts and over-the-counter forward, option, and swap contracts.
+•
+Level 3
+– inputs are generally unobservable and typically reflect management’s estimates of assumptions that market participants would use in pricing the asset or liability. The fair values are therefore determined using model-based techniques, including option pricing models and discounted cash flow models. Our Level 3 assets and liabilities include investments in corporate notes and bonds, municipal securities, and goodwill and intangible assets, when they are recorded at fair value due to an impairment charge. Unobservable inputs used in the models are significant to the fair values of the assets and liabilities.
+
+================ DEF14A 2026: SUMMARY COMP ================
+[Line 265]
+Summary Compensation Table
+52
+Grants of Plan-Based Awards
+54
+Outstanding Equity Awards at June 30, 2026
+55
+Option Exercises and Stock Vested
+56
+Nonqualified Deferred Compensation
+56
+Payments at Termination of Employment
+57
+CEO Pay Ratio
+57
+Pay Versus Performance
+58
+Equity Award Grant Practices
+61
+Equity Compensation Plan Information
+61
+Principal Shareholders
+61
+Stock Ownership Information
+62
+Delinquent Section 16(a) Reports
+63
+AUDIT AND FINANCE COMMITTEE MATTERS
+Audit and Finance Committee Report
+64
+Fees Billed by Deloitte & Touche
+66
+Policy on Audit and Finance Committee
+Pre-Approval
+of Audit and Permissible
+Non-Audit
+Services of Independent Auditor
+67
+PROPOSALS TO BE VOTED ON DURING THE MEETING
+Proposal 1:
+Election of 12 Directors
+68
+Proposal 2:
+Advisory Vote to Approve
+Named Executive Officer Compensation
+69
+Proposal 3:
+Ratification of the Selection
+of Deloitte & Touche LLP as our Independent
+Auditor for Fiscal Year 2027
+69
+Shareholder Proposals
+70
+INFORMATION ABOUT THE MEETING
+Date, Time, and Place of Meeting
+81
+Proxy Materials are Available on the Internet
+81
+Participating in the Annual Meeting
+81
+Soliciting Proxies
+
+================ DEF14A 2026: OWNERSHIP ================
+[Line 285]
+Principal Shareholders
+61
+Stock Ownership Information
+62
+Delinquent Section 16(a) Reports
+63
+AUDIT AND FINANCE COMMITTEE MATTERS
+Audit and Finance Committee Report
+64
+Fees Billed by Deloitte & Touche
+66
+Policy on Audit and Finance Committee
+Pre-Approval
+of Audit and Permissible
+Non-Audit
+Services of Independent Auditor
+67
+PROPOSALS TO BE VOTED ON DURING THE MEETING
+Proposal 1:
+Election of 12 Directors
+68
+Proposal 2:
+Advisory Vote to Approve
+Named Executive Officer Compensation
+69
+Proposal 3:
+Ratification of the Selection
+of Deloitte & Touche LLP as our Independent
+Auditor for Fiscal Year 2027
+69
+Shareholder Proposals
+70
+INFORMATION ABOUT THE MEETING
+Date, Time, and Place of Meeting
+81
+Proxy Materials are Available on the Internet
+81
+Participating in the Annual Meeting
+81
+Soliciting Proxies
+81
+Householding
+82
+Election of Directors
+82
+Voting
+82
+Shareholders Entitled to Vote; Quorum
+82
+Vote Required; Effect of Abstentions
+and Broker
+Non-Votes
+82
+Vote Confidentiality
+83
+Tabulation of Votes
+83
+Where to Find More Proxy Voting Information
+83
+Where to Find our Corporate Governance Documents
+83
+Proposals by Shareholders for 2027 Annual Meeting
+84
+Other Business
+84
+ii
+Table of Contents
+Proxy Summary
+This summary highlights information contained elsewhere in this Proxy Statement. This summary does not contain all information you should consider. Please read this entire Proxy Statement carefully before voting.
+Annual Shareholders Meeting
+
+================ DEF14A 2026: BOARD NOMINEES ================
+[Line 183]
+Elect the 12 director nominees named in this Proxy Statement
+•
+Approve, on a nonbinding advisory basis, the compensation paid to our named executive officers
+(“say-on-pay
+vote”)
+•
+Ratify the selection of Deloitte & Touche LLP as our independent auditor for fiscal year 2027
+•
+Vote on four shareholder proposals, if properly presented at the Annual Meeting
+•
+Transact other business that may properly come before the Annual Meeting
+Address of Corporate
+Headquarters
+One Microsoft Way, Redmond, WA 98052
+Meeting Details
+See Part 5 – Information About the Meeting for details
+Important notice regarding the availability of proxy materials for the Annual Meeting to be held on December
+8, 2026.
+Our 2026 Proxy Statement and Annual Report to Shareholders are available at
+microsoft.com/investor
+.
+By Order of the Board of Directors
+Brian DeFoe
+Secretary
+Redmond, Washington
+October 21, 2026
+2026 PROXY STATEMENT
+i
+Table of Contents
+Table of Contents
+PROXY SUMMARY
+1
+BOARD OF DIRECTORS AND GOVERNANCE
+Board of Directors Stewardship
+6
+Our Governance Structure
+9
+Director Selection and Qualifications
+16
+Board Composition
+20
+Our Director Nominees
+22
+Director Compensation
+28
+NAMED EXECUTIVE OFFICER COMPENSATION
+A Letter from the Compensation Committee
+30
+Compensation Discussion and Analysis
+31
+Section
+1:
+Performance Update
+31
+Section
+2:
+Executive Compensation Program
+34
+Section
+3:
+Pay Setting Governance and Process
+36
+Section
+4:
+Fiscal Year 2026 Compensation
+Program Design
+38
+Section
+5:
+Fiscal Year 2026 Compensation
+Decisions and Results
+42
+Section 6:
+Fiscal Year 2027 Executive Compensation Program Changes
+47
+Section 7:
+Other Compensation Policies and Information
+48
+Compensation Committee Report
+51

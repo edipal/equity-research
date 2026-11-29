@@ -1,0 +1,223 @@
+=== Table 42 ===
+  Year Ended December 31,
+  2023 | 2022 | 2021
+  Net cash provided by operating activities | 3,542 | 3,554 | 3,123
+  Less: Capital expenditures | (190) | (225) | (179)
+  Less: Capitalized software development costs | (299) | (257) | (273)
+  Free cash flow | 3,053 | 3,072 | 2,671
+  Add/(less): Section 31 fees, net | 144 | (166) | 150
+  Adjusted free cash flow | 3,197 | 2,906 | 2,821
+=== Table 48 ===
+  As of December 31,
+  2023 | 2022
+  Assets:
+  Current assets:
+  Cash and cash equivalents | 899 | 1,799
+  Short-term restricted cash and cash equivalents | 531 | 6,149
+  Restricted short-term investments | 680 | —
+  Cash and cash equivalent margin deposits and guaranty funds | 78,980 | 141,990
+  Invested deposits, delivery contracts receivable and unsettled variation margin | 1,814 | 5,382
+  Customer accounts receivable, net of allowance for doubtful accounts of $ 21 and $ 22 , respectively | 1,366 | 1,169
+  Prepaid expenses and other current assets | 703 | 458
+  Total current assets | 84,973 | 156,947
+  Property and equipment, net | 1,923 | 1,767
+  Other non-current assets:
+  Goodwill | 30,553 | 21,111
+  Other intangible assets, net | 17,317 | 13,090
+  Long-term restricted cash and cash equivalents | 340 | 405
+  Other non-current assets | 978 | 1,018
+  Total other non-current assets | 49,188 | 35,624
+  Total assets | 136,084 | 194,338
+  Liabilities and Equity:
+  Current liabilities:
+  Accounts payable and accrued liabilities | 1,003 | 866
+  Section 31 fees payable | 79 | 223
+  Accrued salaries and benefits | 459 | 352
+  Deferred revenue | 200 | 170
+  Short-term debt | 1,954 | 4
+  Margin deposits and guaranty funds | 78,980 | 141,990
+  Invested deposits, delivery contracts payable and unsettled variation margin | 1,814 | 5,382
+  Other current liabilities | 137 | 184
+  Total current liabilities | 84,626 | 149,171
+  Non-current liabilities:
+  Non-current deferred tax liability, net | 4,080 | 3,493
+  Long-term debt | 20,659 | 18,118
+  Accrued employee benefits | 193 | 160
+  Non-current operating lease liability | 299 | 254
+  Other non-current liabilities | 441 | 381
+  Total non-current liabilities | 25,672 | 22,406
+  Total liabilities | 110,298 | 171,577
+  Commitments and contingencies
+  Equity:
+  Intercontinental Exchange, Inc. stockholders’ equity:
+  Preferred stock, $ 0.01 par value; 100 shares authorized; none issued or outstanding | — | —
+  Common stock, $ 0.01 par value; 1,500 authorized; 649 and 573 shares issued and outstanding at December 31, 2023, respectively, and 634 and 559 shares issued and outstanding at December 31, 2022, respectively | 6 | 6
+  Treasury stock, at cost; 76 and 75 shares at December 31, 2023 and December 31, 2022, respectively | ( 6,304 ) | ( 6,225 )
+  Additional paid-in capital | 15,953 | 14,313
+  Retained earnings | 16,356 | 14,943
+  Accumulated other comprehensive loss | ( 294 ) | ( 331 )
+  Total Intercontinental Exchange, Inc. stockholders’ equity | 25,717 | 22,706
+  Non-controlling interest in consolidated subsidiaries | 69 | 55
+  Total equity | 25,786 | 22,761
+  Total liabilities and equity | 136,084 | 194,338
+=== Table 49 ===
+  Year Ended December 31,
+  2023 | 2022 | 2021
+  Revenues:
+  Exchanges | 6,355 | 6,415 | 5,878
+  Fixed income and data services | 2,231 | 2,092 | 1,883
+  Mortgage technology | 1,317 | 1,129 | 1,407
+  Total revenues | 9,903 | 9,636 | 9,168
+  Transaction-based expenses:
+  Section 31 fees | 293 | 499 | 248
+  Cash liquidity payments, routing and clearing | 1,622 | 1,845 | 1,774
+  Total revenues, less transaction-based expenses | 7,988 | 7,292 | 7,146
+  Operating expenses:
+  Compensation and benefits | 1,595 | 1,407 | 1,462
+  Professional services | 123 | 131 | 159
+  Acquisition-related transaction and integration costs | 269 | 93 | 102
+  Technology and communication | 734 | 683 | 666
+  Rent and occupancy | 92 | 83 | 84
+  Selling, general and administrative | 266 | 226 | 215
+  Depreciation and amortization | 1,215 | 1,031 | 1,009
+  Total operating expenses | 4,294 | 3,654 | 3,697
+  Operating income | 3,694 | 3,638 | 3,449
+  Other income/(expense):
+  Interest income | 319 | 108 | 1
+  Interest expense | ( 808 ) | ( 616 ) | ( 423 )
+  Other income/(expense), net | ( 311 ) | ( 1,322 ) | 2,671
+  Total other income/(expense), net | ( 800 ) | ( 1,830 ) | 2,249
+  Income before income tax expense | 2,894 | 1,808 | 5,698
+  Income tax expense | 456 | 310 | 1,629
+  Net income | 2,438 | 1,498 | 4,069
+  Net income attributable to non-controlling interest | ( 70 ) | ( 52 ) | ( 11 )
+  Net income attributable to Intercontinental Exchange, Inc. | 2,368 | 1,446 | 4,058
+  Earnings per share attributable to Intercontinental Exchange, Inc. common stockholders:
+  Basic | 4.20 | 2.59 | 7.22
+  Diluted | 4.19 | 2.58 | 7.18
+  Weighted average common shares outstanding:
+  Basic | 564 | 559 | 562
+  Diluted | 565 | 561 | 565
+=== Table 52 ===
+  Year Ended December 31,
+  2023 | 2022 | 2021
+  Operating activities:
+  Net income | 2,438 | 1,498 | 4,069
+  Adjustments to reconcile net income to net cash provided by operating activities:
+  Depreciation and amortization | 1,215 | 1,031 | 1,009
+  Stock-based compensation | 257 | 155 | 188
+  Deferred taxes | ( 329 ) | ( 593 ) | 537
+  Fair value loss on promissory note | 160 | — | —
+  Gain on deconsolidation of Bakkt | — | — | ( 1,419 )
+  (Gains)/losses on sale of investments | 4 | ( 41 ) | ( 1,261 )
+  Net losses from and impairment of unconsolidated investees | 122 | 1,340 | 42
+  Other | 63 | 41 | 45
+  Changes in assets and liabilities:
+  Customer accounts receivable | ( 71 ) | 20 | ( 5 )
+  Other current and non-current assets | ( 41 ) | ( 196 ) | ( 100 )
+  Section 31 fees payable | ( 144 ) | 166 | ( 150 )
+  Deferred revenue | ( 16 ) | ( 27 ) | 34
+  Other current and non-current liabilities | ( 116 ) | 160 | 134
+  Total adjustments | 1,104 | 2,056 | ( 946 )
+  Net cash provided by operating activities | 3,542 | 3,554 | 3,123
+  Investing activities:
+  Capital expenditures | ( 190 ) | ( 225 ) | ( 179 )
+  Capitalized software development costs | ( 299 ) | ( 257 ) | ( 273 )
+  Cash paid for acquisitions, net of cash acquired | ( 10,198 ) | ( 59 ) | ( 66 )
+  Purchases of equity and equity method investments | ( 8 ) | ( 73 ) | ( 117 )
+  Proceeds from the sales of equity investments | 187 | 741 | 1,237
+  Purchases of restricted investments | ( 1,312 ) | — | —
+  Proceeds from restricted investments | 641 | — | —
+  Proceeds from/(purchases of) other investments, net | ( 4 ) | 2 | 1
+  Purchases of invested margin deposits | ( 1,588 ) | ( 6,935 ) | ( 5,050 )
+  Proceeds from sales of invested margin deposits | 3,974 | 7,483 | 3,661
+  Net cash used in investing activities | ( 8,797 ) | 677 | ( 786 )
+  Financing activities:
+  Proceeds from debt offerings, net | 2,400 | 7,891 | —
+  Repayments of debt | ( 2,286 ) | ( 2,705 ) | ( 1,246 )
+  Proceeds from/(redemption of) commercial paper, net | 1,954 | ( 1,012 ) | ( 1,393 )
+  Repurchases of common stock | — | ( 632 ) | ( 250 )
+  Dividends to stockholders | ( 955 ) | ( 853 ) | ( 747 )
+  Change in cash and cash equivalent margin deposits and guaranty funds liability | ( 65,396 ) | ( 4,493 ) | 65,697
+  Payments relating to treasury shares received for restricted stock tax payments and stock option exercises | ( 78 ) | ( 73 ) | ( 70 )
+  Other | 16 | 36 | 35
+  Net cash (used in)/provided by financing activities | ( 64,345 ) | ( 1,841 ) | 62,026
+  Effect of exchange rate changes on cash, cash equivalents, restricted cash and cash equivalents, and cash and cash equivalent margin deposits and guaranty funds | 7 | ( 23 ) | ( 6 )
+  Net (decrease)/increase in cash, cash equivalents, restricted cash and cash equivalents, and cash and cash equivalent margin deposits and guaranty funds | ( 69,593 ) | 2,367 | 64,357
+  Cash, cash equivalents, restricted cash and cash equivalents and cash and cash equivalent margin deposits and guaranty funds at beginning of year | 150,343 | 147,976 | 83,619
+  Cash, cash equivalents, restricted cash and cash equivalents and cash and cash equivalent margin deposits and guaranty funds at end of year | 80,750 | 150,343 | 147,976
+  Supplemental cash flow disclosures:
+  Cash paid for income taxes | 909 | 882 | 1,057
+  Cash paid for interest | 727 | 550 | 406
+=== Table 119 ===
+  Year Ended December 31, 2023
+  Exchanges | Fixed Income and Data Services | Mortgage Technology | Consolidated
+  Revenues:
+  Energy futures and options | 1,498 | — | — | 1,498
+  Agricultural and metals futures and options | 271 | — | — | 271
+  Financial futures and options | 460 | — | — | 460
+  Cash equities and equity options | 2,298 | — | — | 2,298
+  OTC and other | 398 | — | — | 398
+  Data and connectivity services | 933 | — | — | 933
+  Listings | 497 | — | — | 497
+  Fixed income execution | — | 124 | — | 124
+  CDS clearing | — | 360 | — | 360
+  Fixed income data and analytics | — | 1,118 | — | 1,118
+  Other data and network services | — | 629 | — | 629
+  Origination technology | — | — | 694 | 694
+  Closing solutions | — | — | 179 | 179
+  Servicing software | — | — | 288 | 288
+  Data and analytics | — | — | 156 | 156
+  Revenues | 6,355 | 2,231 | 1,317 | 9,903
+  Transaction-based expenses | 1,915 | — | — | 1,915
+  Revenues, less transaction-based expenses | 4,440 | 2,231 | 1,317 | 7,988
+  Operating expenses | 1,281 | 1,420 | 1,593 | 4,294
+  Operating income | 3,159 | 811 | ( 276 ) | 3,694
+=== Table 120 ===
+  Year Ended December 31, 2022
+  Exchanges | Fixed Income and Data Services | Mortgage Technology | Consolidated
+  Revenues:
+  Energy futures and options | 1,162 | — | — | 1,162
+  Agricultural and metals futures and options | 235 | — | — | 235
+  Financial futures and options | 475 | — | — | 475
+  Cash equities and equity options | 2,722 | — | — | 2,722
+  OTC and other | 429 | — | — | 429
+  Data and connectivity services | 877 | — | — | 877
+  Listings | 515 | — | — | 515
+  Fixed income execution | — | 101 | — | 101
+  CDS clearing | — | 305 | — | 305
+  Fixed income data and analytics | — | 1,098 | — | 1,098
+  Other data and network services | — | 588 | — | 588
+  Origination technology | — | — | 798 | 798
+  Closing solutions | — | — | 239 | 239
+  Servicing software | — | — | — | —
+  Data and analytics | — | — | 92 | 92
+  Revenues | 6,415 | 2,092 | 1,129 | 9,636
+  Transaction-based expenses | 2,344 | — | — | 2,344
+  Revenues, less transaction-based expenses | 4,071 | 2,092 | 1,129 | 7,292
+  Operating expenses | 1,209 | 1,373 | 1,072 | 3,654
+  Operating income | 2,862 | 719 | 57 | 3,638
+=== Table 121 ===
+  Year Ended December 31, 2021
+  Exchanges | Fixed Income and Data Services | Mortgage Technology | Consolidated
+  Revenues:
+  Energy futures and options | 1,236 | — | — | 1,236
+  Agricultural and metals futures and options | 228 | — | — | 228
+  Financial futures and options | 394 | — | — | 394
+  Cash equities and equity options | 2,377 | — | — | 2,377
+  OTC and other | 326 | — | — | 326
+  Data and connectivity services | 838 | — | — | 838
+  Listings | 479 | — | — | 479
+  Fixed income execution | — | 52 | — | 52
+  CDS clearing | — | 192 | — | 192
+  Fixed income data and analytics | — | 1,082 | — | 1,082
+  Other data and network services | — | 557 | — | 557
+  Origination technology | — | — | 1,012 | 1,012
+  Closing solutions | — | — | 319 | 319
+  Servicing software | — | — | — | —
+  Data and analytics | — | — | 76 | 76
+  Revenues | 5,878 | 1,883 | 1,407 | 9,168
+  Transaction-based expenses | 2,022 | — | — | 2,022
+  Revenues, less transaction-based expenses | 3,856 | 1,883 | 1,407 | 7,146
+  Operating expenses | 1,333 | 1,354 | 1,010 | 3,697
+  Operating income | 2,523 | 529 | 397 | 3,449

@@ -1,0 +1,101 @@
+HILTON WORLDWIDE HOLDINGS INC. (HLT) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — INTERNAL REVIEW ONLY
+==========================================================================================
+Total Generated Charts: 18
+
+Figure 01 | chart_01_stock_price_performance.png | 2619x1392 px (337 KB)
+          Title:   Hilton (HLT) 24-Month Stock Performance vs. S&P 500
+          Section: Page 1 — Initiating Coverage
+          Source:  Yahoo Finance (Nov 27, 2026)
+
+Figure 02 | chart_02_revenue_ex_reimb_and_growth.png | 2687x1450 px (287 KB)
+          Title:   Revenues Excluding Cost Reimbursements & YoY Growth
+          Section: Financial Analysis
+          Source:  SEC 10-K/10-Q & Draft Model
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | 2688x1509 px (291 KB)
+          Title:   Operating Revenue Mix by Stream (Stacked Area)
+          Section: Financial Analysis
+          Source:  SEC 10-K Note 18 & Draft Model
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | 2688x1509 px (260 KB)
+          Title:   Total GAAP Revenue by Geography (Stacked Bar)
+          Section: Financial Analysis
+          Source:  SEC 10-K Note 18 & Draft Model
+
+Figure 05 | chart_05_system_rooms_and_nug.png | 2686x1450 px (276 KB)
+          Title:   Global System Room Expansion & Net Unit Growth
+          Section: Company Overview / Growth Drivers
+          Source:  SEC 10-K/ER & Draft Model
+
+Figure 06 | chart_06_brand_portfolio_scale.png | 2688x1569 px (353 KB)
+          Title:   Hilton Flagship Brand Portfolio Scale & RevPAR
+          Section: Company 101 — Products & Brands
+          Source:  Q3 2026 ER (Oct 27, 2026)
+
+Figure 07 | chart_07_regional_revpar_q3_2026.png | 2688x1450 px (217 KB)
+          Title:   Regional Comparable RevPAR Divergence (Q3 & 9M 2026)
+          Section: Industry & Regional Performance
+          Source:  Q3 2026 10-Q & ER
+
+Figure 08 | chart_08_pipeline_and_asset_light_mix.png | 2836x1451 px (272 KB)
+          Title:   Asset-Light System Mix & Global Pipeline vs. Peers
+          Section: Competitive Landscape
+          Source:  Q3 2026 Filings & Trackers
+
+Figure 09 | chart_10_ebit_and_adj_ebitda_margins.png | 2687x1480 px (294 KB)
+          Title:   GAAP EBIT vs. Adjusted EBITDA & Margin Expansion
+          Section: Financial Analysis
+          Source:  SEC 10-K/ER & Draft Model
+
+Figure 10 | chart_11_eps_compounding.png | 2688x1420 px (272 KB)
+          Title:   GAAP vs. Adjusted Diluted EPS Compounding
+          Section: Financial Analysis
+          Source:  SEC 10-K/ER & Draft Model
+
+Figure 11 | chart_12_fcf_and_capital_return.png | 2687x1480 px (273 KB)
+          Title:   Levered FCF vs. Capital Return & Diluted Share Reduction
+          Section: Cash Flow & Capital Allocation
+          Source:  SEC 10-K/ER & Draft Model
+
+Figure 12 | chart_14_scenario_ebitda_comparison.png | 2628x1420 px (283 KB)
+          Title:   Bear / Base / Bull Adjusted EBITDA Scenario Trajectories
+          Section: Scenario Analysis
+          Source:  Draft Financial Model (`Scenarios`)
+
+Figure 13 | chart_26_debt_maturity_and_leverage.png | 2866x1451 px (306 KB)
+          Title:   Principal Debt Maturity Schedule & Net Leverage Path
+          Section: Balance Sheet & Financial Risks
+          Source:  Q3 2026 10-Q Note 4 & Draft Model
+
+Figure 14 | chart_28_dcf_sensitivity_heatmap.png | 3102x1481 px (382 KB)
+          Title:   DCF 5x5 Sensitivity Heatmaps (WACC vs. g & Exit Multiple)
+          Section: Valuation Analysis — DCF
+          Source:  Draft Model (`DCF` tab)
+
+Figure 15 | chart_29_dcf_value_bridge.png | 2688x1451 px (170 KB)
+          Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+          Section: Valuation Analysis — DCF
+          Source:  Draft Model (`DCF` tab) & Q3'26 10-Q
+
+Figure 16 | chart_30_comps_margin_vs_multiple.png | 2628x1480 px (219 KB)
+          Title:   Peer Benchmarking Scatter: EBITDA Margin vs. EV/EBITDA
+          Section: Valuation Analysis — Comps
+          Source:  Yahoo Finance (Nov 27, 2026) & Model
+
+Figure 17 | chart_31_peer_multiples_comparison.png | 2985x1451 px (209 KB)
+          Title:   Peer Trading Multiples Comparison (EV/EBITDA & NTM P/E)
+          Section: Valuation Analysis — Comps
+          Source:  Yahoo Finance (Nov 27, 2026)
+
+Figure 18 | chart_32_valuation_football_field.png | 2747x1509 px (263 KB)
+          Title:   Valuation Football Field (Multi-Methodology Range)
+          Section: Valuation Analysis — Summary
+          Source:  Draft Model (`Valuation Summary` tab)
+
+==========================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (PER NO-FABRICATION GUARDRAIL):
+- Customer Cohort Retention / LTV-CAC / SaaS ARR charts: Not applicable (hotel franchisor business model).
+- Precedent M&A Transactions chart: Omitted from target weighting (0% weight; mega-cap $83B M&A unlikely).
+- Quarterly Country-Level Revenue Split beyond U.S. vs. All Other: Not disclosed in SEC Form 10-K Note 18 (no non-U.S. country >10% of revenue).
+- Consensus Street Target Distribution: Omitted (no institutional broker consensus feed connected).

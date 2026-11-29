@@ -1,0 +1,29 @@
+PROGRESSIVE CORPORATION (NYSE: PGR) — INITIATING COVERAGE CHART INDEX
+Generated: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 19
+
+Figure 01 | chart_01_stock_price_performance.png         | 2669x1531px (343.4 KB) | Section: Page 1 / Summary | PGR 24-Month Stock Price Performance vs. S&P 500 | Source: Yahoo Finance (Nov 27, 2026)
+Figure 02 | chart_02_npw_and_npe_growth.png              | 2670x1473px (270.2 KB) | Section: Financial Analysis | NPW, NPE & YoY Growth (FY22A-FY30E) | Source: SEC Filings & Draft Model
+Figure 03 | chart_03_segment_premiums_stacked_area.png   | 2670x1502px (230.1 KB) | Section: Financial Analysis | NPW by Segment & Channel Stacked Area (FY22A-FY30E) | Source: Revenue Model Tab / 10-K
+Figure 04 | chart_04_combined_ratio_trends.png           | 2670x1502px (251.0 KB) | Section: Financial Analysis | GAAP Combined Ratio Decomposition vs. 96% Ceiling (FY22A-FY30E) | Source: Income Statement Tab / 10-K
+Figure 05 | chart_05_pif_growth_by_line.png              | 2670x1473px (174.1 KB) | Section: Company 101 / Operating KPIs | Policies in Force (PIF) Scale & Composition | Source: Revenue Model Tab / Oct 2026 8-K
+Figure 06 | chart_06_channel_profitability_comparison.png | 2670x1444px (182.6 KB) | Section: Company 101 / Products | Underwriting Combined Ratio by Segment & Channel | Source: FY25 10-K & Oct 2026 8-K
+Figure 07 | chart_07_investment_portfolio_and_yield.png  | 2670x1473px (266.7 KB) | Section: Financial Analysis | Investment Portfolio Scale & Net Investment Income | Source: Balance Sheet & IS Tabs
+Figure 08 | chart_08_earnings_engine_mix.png             | 2670x1473px (204.6 KB) | Section: Financial Analysis | Dual-Engine Pre-Tax Profit Mix (Underwriting vs. Float) | Source: Income Statement Tab
+Figure 09 | chart_09_core_eps_and_gaap_eps.png           | 2670x1473px (173.7 KB) | Section: Financial Analysis | GAAP vs. Core Operating Diluted EPS (FY22A-FY30E) | Source: Income Statement Tab
+Figure 10 | chart_10_roe_and_bvps_compounding.png        | 2670x1473px (265.3 KB) | Section: Financial Analysis | BVPS Compounding & Core Operating ROE | Source: Balance Sheet & IS Tabs
+Figure 11 | chart_11_capital_return_and_surplus.png      | 2669x1473px (252.8 KB) | Section: Financial Analysis / Capital Allocation | Capital Return Mix & Statutory Surplus Ratio | Source: Cash Flow & BS Tabs
+Figure 12 | chart_12_distributable_fcf_bridge.png        | 2610x1415px (177.3 KB) | Section: Valuation / Cash Flow | Distributable Excess Capital FCF Build (FY26E-FY30E) | Source: DCF Tab
+Figure 13 | chart_13_us_auto_market_share.png            | 2681x1417px (210.7 KB) | Section: Competitive Landscape | U.S. Private Passenger Auto Market Share (NAIC 2025) | Source: NAIC 2025 & S&P Global
+Figure 14 | chart_14_scenario_eps_and_cr.png             | 2967x1417px (325.6 KB) | Section: Scenario Analysis | Bear / Base / Bull Scenario Trajectories | Source: Scenarios Tab
+Figure 28 | chart_28_dcf_sensitivity_heatmap.png         | 2243x1532px (265.6 KB) | Section: Valuation Analysis | DCF Sensitivity 5x5 Heatmap (WACC vs. Terminal Growth) | Source: DCF Tab
+Figure 29 | chart_29_dcf_value_bridge.png                | 2730x1444px (180.0 KB) | Section: Valuation Analysis | DCF Enterprise-to-Equity Value Bridge Waterfall | Source: DCF Tab
+Figure 30 | chart_30_peer_pb_vs_roe_scatter.png          | 3028x1476px (289.7 KB) | Section: Valuation Analysis / Comps | P&C Peer Benchmarking: P/B vs. ROE & Forward P/E | Source: Comparable Companies Tab
+Figure 32 | chart_32_valuation_football_field.png        | 2803x1531px (274.6 KB) | Section: Valuation Analysis | Valuation Football Field ($240.00 Target vs. $239.14 Current) | Source: Valuation Summary Tab
+Figure 33 | chart_33_historical_valuation_multiples.png  | 2909x1388px (219.5 KB) | Section: Valuation Analysis | Historical & Forward P/E and P/B Multiples | Source: FY25 Ex.13 & Valuation Summary
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Revenue by Geography (Stacked Bar): Omitted because Progressive operates 100% domestically within the United States (all 50 states & D.C.; FY2025 Form 10-K Item 1) and does not report international geographic segments.
+- Private Funding Rounds / Customer Cohort NDR: Not applicable / not disclosed for a mature public P&C insurer.
+- Precedent M&A Multiples Chart: Omitted (0% valuation weight; large-cap P&C M&A is not an active catalyst for $138B PGR).

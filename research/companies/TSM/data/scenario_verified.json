@@ -1,0 +1,44 @@
+{
+  "Bear": {
+    "rev27": 6198.9,
+    "rev31": 7884.7,
+    "gm31": 0.565,
+    "twd": 1723.94,
+    "usd": 261.85,
+    "perp_twd": 1553.64,
+    "exit_twd": 1946.79,
+    "wacc": 0.092,
+    "tv_pct": 0.7449,
+    "bs_err": 0,
+    "cf_err": 0,
+    "master": "ALL CHECKS PASS"
+  },
+  "Base": {
+    "rev27": 6965.0,
+    "rev31": 10655.0,
+    "gm31": 0.615,
+    "twd": 2722.77,
+    "usd": 413.57,
+    "perp_twd": 2404.66,
+    "exit_twd": 3227.73,
+    "wacc": 0.092,
+    "tv_pct": 0.7836,
+    "bs_err": 0,
+    "cf_err": 0,
+    "master": "ALL CHECKS PASS"
+  },
+  "Bull": {
+    "rev27": 7591.9,
+    "rev31": 13478.6,
+    "gm31": 0.642,
+    "twd": 3785.36,
+    "usd": 574.97,
+    "perp_twd": 3355.58,
+    "exit_twd": 4636.29,
+    "wacc": 0.092,
+    "tv_pct": 0.8101,
+    "bs_err": 0,
+    "cf_err": 0,
+    "master": "ALL CHECKS PASS"
+  }
+}

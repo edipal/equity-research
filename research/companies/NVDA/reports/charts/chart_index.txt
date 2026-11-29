@@ -1,0 +1,116 @@
+NVIDIA CORPORATION (NASDAQ: NVDA) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+
+GENERATED CHARTS (20 Publication-Grade 300 DPI PNGs):
+------------------------------------------------------------------------------------------
+01. chart_01_stock_price_performance.png (2688x1447 px, 329.0 KB)
+    Title:   Figure 1 - NVDA 24M Stock Price Performance vs. S&P 500
+    Section: Page 1 Summary
+    Source:  S&P Global Market Intelligence / Stock Analysis & Digrin monthly closes through Nov 27, 2026 (*Nov 20 CEO-absence close shown).
+
+02. chart_02_revenue_growth.png (2687x1506 px, 256.5 KB)
+    Title:   Figure 2 - Consolidated Revenue & YoY Growth (FY24A–FY32E)
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 Form 10-K, Q3 FY2027 Form 8-K, internal draft model [ASSUMPTION].
+
+03. chart_03_revenue_by_product_stacked_area.png (2688x1506 px, 239.3 KB)
+    Title:   Figure 3 - Revenue by Market Platform Stacked Area
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K Note 16 (recast to FY27 platform basis), Q3 FY27 Form 8-K, internal draft model [ASSUMPTION].
+
+04. chart_04_revenue_by_geography_stacked_bar.png (2688x1506 px, 243.3 KB)
+    Title:   Figure 4 - Revenue by Geography Stacked Bar
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K Note 16 (76% of FY26 Taiwan DC attributed to US/EU end customers), Q3 FY27 8-K, internal model [ASSUMPTION].
+
+05. chart_05_datacenter_mix_hyperscale_acie.png (2985x1448 px, 272.8 KB)
+    Title:   Figure 5 - Data Center Hyperscale vs. ACIE & Networking Mix
+    Section: Company 101 & Segments
+    Source:  NVIDIA FY2026 Form 10-K Note 16, Q2 FY27 10-Q, Q3 FY27 Form 8-K, internal draft model [ASSUMPTION].
+
+06. chart_06_quarterly_revenue_trajectory.png (2688x1447 px, 212.2 KB)
+    Title:   Figure 6 - Quarterly Revenue Ramp (Q1 FY26–Q4 FY27E)
+    Section: Financial Performance
+    Source:  NVIDIA Q1–Q3 FY27 SEC filings (10-Qs, Q3 8-K filed Nov 17, 2026); Q4 FY27E midpoint $130.0B ±3% (14-week quarter).
+
+07. chart_08_gross_margin_trajectory.png (2688x1447 px, 325.6 KB)
+    Title:   Figure 7 - GAAP Gross, EBITDA & Operating Margins
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K, Q3 FY27 8-K, internal draft model (SBC expensed in GAAP EBIT/EBITDA) [ASSUMPTION].
+
+08. chart_10_opex_intensity.png (2688x1388 px, 185.6 KB)
+    Title:   Figure 8 - GAAP Operating Expense Intensity (R&D & SG&A)
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K, Q3 FY27 8-K, internal draft model [ASSUMPTION].
+
+09. chart_11_ebitda_and_eps.png (2687x1447 px, 237.2 KB)
+    Title:   Figure 9 - GAAP EBITDA & Diluted EPS Growth
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K, Q3 FY27 8-K, internal draft model (SBC expensed) [ASSUMPTION].
+
+10. chart_12_fcf_and_capital_return.png (2688x1447 px, 211.4 KB)
+    Title:   Figure 10 - Free Cash Flow & Capital Return
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K, Q3 FY27 8-K ($227.3B buyback auth remaining; $1.00/sh annualized dividend), internal model [ASSUMPTION].
+
+11. chart_14_scenario_comparison.png (2985x1448 px, 323.8 KB)
+    Title:   Figure 11 - Bear / Base / Bull Scenario Comparison
+    Section: Scenario Analysis
+    Source:  Internal draft financial model (Scenarios & Valuation Summary tabs; Case=1/2/3 verified via LibreOffice) [ASSUMPTION].
+
+12. chart_15_balance_sheet_cash_vs_debt.png (2688x1448 px, 214.6 KB)
+    Title:   Figure 12 - Balance Sheet Cash, Equity Portfolio & Debt
+    Section: Balance Sheet & Liquidity
+    Source:  NVIDIA FY2026 Form 10-K & Q3 FY2027 Form 8-K (Oct 25, 2026); includes June 2026 $25.0B senior notes issuance.
+
+13. chart_16_commitments_and_guarantees.png (3044x1448 px, 305.8 KB)
+    Title:   Figure 13 - Commitments ($518B) & Credit Guarantees ($118B)
+    Section: Risk & Balance Sheet Analysis
+    Source:  NVIDIA Q3 FY2027 Form 8-K Ex. 99.2 CFO Commentary (as of Oct 25, 2026); zero guarantee payments made to date.
+
+14. chart_25_working_capital_cycle.png (2688x1389 px, 217.3 KB)
+    Title:   Figure 14 - Working Capital Cycle (DSO/DIO/DPO/CCC)
+    Section: Financial Performance
+    Source:  NVIDIA FY2026 10-K, Q3 FY27 8-K, internal draft model [ASSUMPTION].
+
+15. chart_28_dcf_sensitivity_heatmap.png (2220x1567 px, 260.7 KB)
+    Title:   Figure 15 - DCF Sensitivity 5x5 Heatmap ($/share)
+    Section: Valuation Analysis
+    Source:  Internal draft DCF model (DCF tab live SUMPRODUCT grid; centered on 12.00% WACC & 3.25% g = $173.87; current $150.49).
+
+16. chart_29_dcf_value_bridge.png (2747x1448 px, 181.0 KB)
+    Title:   Figure 16 - DCF Value Bridge Waterfall ($/share)
+    Section: Valuation Analysis
+    Source:  Internal draft DCF model (Q3 FY27A BS bridge; 24,186M diluted shares; WACC 12.00%, g 3.25%; TV = 68.3% of EV).
+
+17. chart_30_peer_comps_scatter_and_bars.png (3044x1478 px, 289.2 KB)
+    Title:   Figure 17 - Peer Multiples & Growth Benchmarking
+    Section: Valuation Analysis
+    Source:  S&P Global Market Intelligence / Stock Analysis as of Nov 27–28, 2026; NVDA NTM P/E 11.8x on model FY28E GAAP EPS ($12.70).
+
+18. chart_32_valuation_football_field.png (2836x1625 px, 307.8 KB)
+    Title:   Figure 18 - Valuation Football Field
+    Section: Valuation Analysis
+    Source:  Internal draft valuation model (Valuation Summary tab); Street consensus per S&P Global Market Intelligence (Nov 24, 2026).
+
+19. chart_17_semiconductor_scale_and_margins.png (2747x1419 px, 229.6 KB)
+    Title:   Figure 19 - Semiconductor Peer Scale & EBITDA Margins
+    Section: Competitive Landscape
+    Source:  S&P Global Market Intelligence / Stock Analysis as of Nov 27–28, 2026; NVDA LTM Q3 FY27 actuals.
+
+20. chart_27_ownership_and_debt_maturity.png (2866x1388 px, 260.0 KB)
+    Title:   Figure 20 - Beneficial Ownership & Debt Maturity Schedule
+    Section: Governance & Balance Sheet
+    Source:  NVIDIA 2026 DEF 14A (as of Mar 23, 2026), S&P Global institutional %, & Q2 FY27 10-Q Note 9 Debt Schedule (post-Q3 2026 repayment).
+
+==========================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+------------------------------------------------------------------------------------------
+- Customer Cohort Retention / ARR Bridge / LTV-CAC (chart_19/20): Omitted because NVIDIA is
+  predominantly a semiconductor/systems hardware platform and does not disclose SaaS ARR
+  cohorts, NRR, or CAC in SEC filings.
+- Precedent M&A Transaction Multiples: Omitted because NVIDIA's $3.63T market capitalization
+  precludes strategic takeover comparables (assigned 0% valuation weight).
+- Exact Customer-Level Revenue Shares by Name: Omitted because SEC filings anonymize direct
+  customers (disclosing only anonymized percentages: 14%/11%/11% in Q3 FY27).

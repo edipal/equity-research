@@ -1,0 +1,33 @@
+CINTAS CORPORATION (NASDAQ: CTAS) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Generated Charts: 23
+
+Figure 01 | chart_01_stock_price_performance.png | 24-Month Indexed Stock Performance vs. S&P 500 & XLI | Section: Page 1 Summary | Source: Yahoo Finance (Nov 27, 2026) | 2669x1388px (400 KB)
+Figure 02 | chart_02_revenue_and_growth.png | Consolidated Revenue & YoY Growth (FY23A–FY31E) | Section: Financial Analysis | Source: FY26 10-K & Model | 2670x1447px (237 KB)
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | Revenue by Operating Segment (Stacked Area) | Section: Financial Analysis | Source: FY26 10-K Note 2 & Model | 2670x1506px (214 KB)
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | Revenue by Geography & Vertical Mix Shift | Section: Financial Analysis | Source: FY26 10-K & Q4 FY26 Call | 2762x1508px (272 KB)
+Figure 05 | chart_05_physical_footprint_scale.png | Physical Infrastructure Footprint (496 Facilities) | Section: Company Overview | Source: FY26 10-K Item 2 | 2616x1328px (195 KB)
+Figure 06 | chart_08_segment_margin_profile.png | Segment Gross & Operating Margin Profile | Section: Products & Services | Source: FY26 10-K & Q1 FY27 10-Q | 2790x1418px (277 KB)
+Figure 07 | chart_10_gross_operating_margins.png | Gross, SG&A & Adjusted Operating Margins (FY23A–FY31E) | Section: Financial Analysis | Source: FY26 10-K & Model | 2670x1448px (250 KB)
+Figure 08 | chart_11_ebitda_and_margin.png | Adjusted EBITDA & Margin Trajectory (FY23A–FY31E) | Section: Financial Analysis | Source: FY26 10-K & Model | 2670x1417px (236 KB)
+Figure 09 | chart_12_fcf_and_conversion.png | Levered Free Cash Flow & Conversion % (FY23A–FY31E) | Section: Financial Analysis | Source: FY26 10-K & Model | 2670x1417px (237 KB)
+Figure 10 | chart_13_capital_allocation.png | Standalone Capital Allocation Mix (FY23A–FY31E) | Section: Financial Analysis | Source: FY26 10-K & Model | 2670x1447px (172 KB)
+Figure 11 | chart_14_scenario_revenue_eps.png | Bear / Base / Bull Scenario Revenue & FY31E EPS | Section: Scenario Analysis | Source: Model Scenarios Tab | 2790x1448px (274 KB)
+Figure 12 | chart_15_tam_penetration.png | North American TAM vs. Cintas Penetration | Section: Market Opportunity | Source: FY26 10-K & Estimates | 2670x1389px (217 KB)
+Figure 13 | chart_16_competitive_margin_moat.png | Competitive Margin Moat vs. Direct & Route Peers | Section: Competitive Landscape | Source: Comparable Companies Tab | 2670x1447px (157 KB)
+Figure 14 | chart_18_unifirst_arb_spread.png | UniFirst Merger Arbitrage Spread & FTC Risk | Section: M&A / Catalysts | Source: Yahoo Finance & SEC 8-Ks | 2666x1419px (338 KB)
+Figure 15 | chart_25_working_capital_and_leverage.png | Working Capital & Standalone Leverage (FY23A–FY31E) | Section: Balance Sheet | Source: FY26 10-K & Model | 2669x1389px (233 KB)
+Figure 16 | chart_26_debt_maturity_profile.png | Senior Notes Debt Maturity Wall | Section: Balance Sheet | Source: Q1 FY27 10-Q Note 5 | 2550x1330px (170 KB)
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png | DCF Perpetuity 5x5 Sensitivity Heatmap (WACC vs. g) | Section: Valuation Analysis | Source: Model DCF Tab | 2146x1565px (244 KB)
+Figure 18 | chart_28b_dcf_exit_sensitivity_heatmap.png | DCF Exit Multiple 5x5 Sensitivity Heatmap (WACC vs. Exit Mult.) | Section: Valuation Analysis | Source: Model DCF Tab | 2146x1565px (250 KB)
+Figure 19 | chart_29_dcf_ev_to_equity_waterfall.png | DCF EV-to-Equity Value Waterfall Bridge | Section: Valuation Analysis | Source: Model DCF Tab | 2610x1419px (154 KB)
+Figure 20 | chart_30_comps_margin_vs_multiple.png | Comps Scatter: Operating Margin vs. EV/EBITDA | Section: Valuation Analysis | Source: Comparable Companies Tab | 2609x1447px (211 KB)
+Figure 21 | chart_31_peer_multiples_bar.png | Peer Trading Multiples Bar (EV/EBITDA & Fwd P/E) | Section: Valuation Analysis | Source: Comparable Companies Tab | 2790x1448px (226 KB)
+Figure 22 | chart_32_valuation_football_field.png | Valuation Football Field Summary | Section: Valuation Analysis | Source: Valuation Summary Tab | 2730x1567px (276 KB)
+Figure 23 | chart_33_scenario_implied_targets.png | Bear / Base / Bull Implied Share Prices | Section: Valuation Analysis | Source: Valuation Summary Tab | 2550x1359px (166 KB)
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION POLICY):
+- Customer Cohort Retention / LTV-CAC Charts (chart_19, chart_20): Omitted because Cintas does not disclose customer acquisition costs, churn percentages, or cohort dollar retention in SEC Form 10-K/10-Q filings.
+- R&D Intensity Chart (chart_23): Omitted because Cintas does not separately report R&D expense on its GAAP Income Statement (IT/technology investments are embedded in SG&A and CapEx).
+- Street Consensus Target Distribution (chart_35): Omitted because full sell-side analyst target distribution requires a licensed FactSet/Bloomberg feed not connected in this environment.

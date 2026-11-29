@@ -1,0 +1,100 @@
+ABBOTT LABORATORIES (NYSE: ABT) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+Total Charts Generated: 18
+
+Figure 01 | chart_01_stock_price_performance.png (2747x1924 px, 605 KB)
+   Title:   ABT 24-Month Share Price & 5-Year Relative Performance
+   Section: Page 1 / Executive Summary
+   Source:  Yahoo Finance daily closing prices through 2026-11-27; Target Price per ABT Financial Model.
+
+Figure 02 | chart_02_revenue_and_growth.png (2687x1449 px, 277 KB)
+   Title:   Consolidated Revenue & YoY Growth Trajectory (FY22A–FY31E)
+   Section: Financial Analysis
+   Source:  Abbott FY2023 & FY2025 Form 10-K, Q3 2026 Form 10-Q; FY2026E–FY2031E Base Case [ASSUMPTION].
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png (2747x1538 px, 235 KB)
+   Title:   Revenue by Reportable Segment — Stacked Area (FY22A–FY31E)
+   Section: Financial Analysis / Revenue Model
+   Source:  Abbott FY2023 & FY2025 10-K Note 16, Q3 2026 10-Q; FY2026E–FY2031E Base Case [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png (2747x1508 px, 211 KB)
+   Title:   Revenue by Geography: U.S. vs. International (FY22A–FY31E)
+   Section: Financial Analysis / Revenue Model
+   Source:  Abbott FY2023 & FY2025 10-K Note 16, Q3 2026 10-Q Item 2; FY2026E–FY2031E Base Case [ASSUMPTION].
+
+Figure 05 | chart_05_medical_devices_subsegments.png (2836x1536 px, 230 KB)
+   Title:   Medical Devices 7-Division Revenue Expansion (FY23A–FY25A)
+   Section: Company 101 / Products
+   Source:  Abbott FY2025 Form 10-K Item 7 (p. 27) and Q3 2026 Earnings Release (Structural Heart 9M26 shown on comparable basis).
+
+Figure 06 | chart_06_top_countries_revenue.png (2688x1419 px, 194 KB)
+   Title:   Top Disclosed Non-U.S. Markets (FY23A–FY25A)
+   Section: Company 101 / Geographic Footprint
+   Source:  Abbott FY2025 Form 10-K Note 16 (p. 75); United States ($17,126M in FY25) & All Other ($15,979M) excluded for scale.
+
+Figure 07 | chart_07_segment_profitability_margins.png (2688x1449 px, 207 KB)
+   Title:   Segment Operating Margin Profiles (FY23A–9M26A)
+   Section: Financial Analysis / Margins
+   Source:  Abbott FY2025 Form 10-K Note 16 & Q3 2026 Form 10-Q Note 15 (prior to unallocated corporate, SBC & intangible amortization).
+
+Figure 08 | chart_08_gross_and_operating_margins.png (2747x1507 px, 295 KB)
+   Title:   Consolidated Profitability & Margin Expansion (FY22A–FY31E)
+   Section: Financial Analysis / Margins
+   Source:  Abbott FY2023/FY2025 Form 10-K, Q3 2026 Form 10-Q; FY2026E–FY2031E Base Case [ASSUMPTION].
+
+Figure 09 | chart_09_gaap_vs_adjusted_eps.png (2747x1477 px, 192 KB)
+   Title:   GAAP vs. Non-GAAP Adjusted Diluted EPS (FY22A–FY31E)
+   Section: Financial Analysis / Earnings
+   Source:  Abbott Earnings Releases & Form 10-K/10-Q; FY2026E–FY2031E Base Case [ASSUMPTION] (FY26E Guidance: $5.50–$5.55).
+
+Figure 10 | chart_10_fcf_and_conversion.png (2746x1507 px, 250 KB)
+   Title:   Cash Flow Generation: CFO, CapEx & Free Cash Flow (FY22A–FY31E)
+   Section: Financial Analysis / Cash Flow
+   Source:  Abbott FY2023/FY2025 Form 10-K Cash Flows; FY2026E–FY2031E Base Case [ASSUMPTION].
+
+Figure 11 | chart_11_dividend_king_history.png (2746x1477 px, 240 KB)
+   Title:   Dividend King Track Record & Capital Returns (FY22A–FY31E)
+   Section: Financial Analysis / Capital Allocation
+   Source:  Abbott FY2025 10-K, Q3 2026 10-Q (411 consecutive quarterly dividends since 1924); FY2026E–FY2031E [ASSUMPTION].
+
+Figure 12 | chart_12_deleveraging_roadmap.png (2746x1478 px, 245 KB)
+   Title:   Post-Exact Sciences Deleveraging Roadmap (FY22A–FY31E)
+   Section: Financial Analysis / Balance Sheet
+   Source:  Abbott FY2025 10-K, Mar 2026 Debt 8-K, Q3 2026 10-Q; FY2026E–FY2031E Base Case [ASSUMPTION].
+
+Figure 13 | chart_13_scenario_comparison.png (2864x1448 px, 317 KB)
+   Title:   Bear / Base / Bull Financial Scenario Trajectories
+   Section: Scenario Analysis
+   Source:  ABT Financial Model (Scenarios tab — single live Case toggle 1=Bear, 2=Base, 3=Bull) [ASSUMPTION].
+
+Figure 14 | chart_14_peer_multiples_bar.png (2866x1478 px, 204 KB)
+   Title:   Diversified MedTech & Diagnostics Peer Multiples
+   Section: Valuation / Comparable Companies
+   Source:  Yahoo Finance closing prices & consensus NTM estimates (2026-11-27); ABT reflects FY2027E Base Case.
+
+Figure 15 | chart_15_comps_margin_vs_multiple.png (2628x1478 px, 193 KB)
+   Title:   Peer Positioning: EBITDA Margin vs. EV / NTM EBITDA
+   Section: Valuation / Comparable Companies
+   Source:  Yahoo Finance (2026-11-27) & ABT Financial Model (Comparable Companies tab).
+
+Figure 28 | chart_28_dcf_sensitivity_heatmap.png (2217x1567 px, 245 KB)
+   Title:   DCF Sensitivity Analysis 5x5 Heatmap (WACC vs. Terminal g)
+   Section: Valuation / DCF
+   Source:  ABT Financial Model (DCF tab Table 5A; Base Case center cell = $128.74 at 7.77% WACC & 2.50% g; Current = $108.07).
+
+Figure 29 | chart_29_dcf_value_bridge_waterfall.png (2777x1507 px, 175 KB)
+   Title:   Base Case DCF Enterprise-to-Equity Value Bridge
+   Section: Valuation / DCF
+   Source:  ABT Financial Model (DCF tab; Q3 2026 Balance Sheet bridge excl. $318M rabbi trust; 7.77% WACC).
+
+Figure 32 | chart_32_valuation_football_field.png (2806x1567 px, 278 KB)
+   Title:   Valuation Football Field Summary
+   Section: Valuation / Summary
+   Source:  ABT Financial Model (Valuation Summary tab); white dots indicate Base / Median point estimates.
+
+==========================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohort / LTV-CAC / SaaS Retention Charts: Omitted — Abbott is a diversified healthcare/MedTech manufacturer and does not disclose SaaS-style customer cohorts or NDR.
+- Private Funding Rounds / Pre-IPO Valuation History: Omitted — Abbott has been publicly traded since 1929 (NYSE: 1937).
+- Precedent M&A Transaction Multiples Bar Chart: Omitted — No near-term takeover catalyst for $189B market-cap ABT; SOTP Nutrition Spin-Off cross-check included instead.

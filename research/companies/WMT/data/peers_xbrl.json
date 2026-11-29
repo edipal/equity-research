@@ -1,0 +1,284 @@
+{
+  "AMZN": {
+    "rev": [
+      716924000000,
+      "2025-12-31",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "ebit": [
+      79975000000,
+      "2025-12-31",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      65756000000,
+      "2025-12-31",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      77670000000,
+      "2025-12-31",
+      "NetIncomeLoss"
+    ],
+    "eps": [
+      7.17,
+      "2025-12-31",
+      "EarningsPerShareDiluted"
+    ],
+    "shs": [
+      10811000000,
+      "2026-09-30",
+      "CommonStockSharesOutstanding"
+    ],
+    "cash": [
+      55783000000,
+      "2026-09-30",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      173125000000,
+      "2026-09-30",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      6827000000,
+      "2026-09-30",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "COST": {
+    "rev": [
+      275235000000,
+      "2025-08-31",
+      "Revenues"
+    ],
+    "ebit": [
+      11685000000,
+      "2026-08-30",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      2674000000,
+      "2026-08-30",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      9226000000,
+      "2026-08-30",
+      "NetIncomeLoss"
+    ],
+    "eps": [
+      null,
+      null,
+      null
+    ],
+    "shs": [
+      443266000,
+      "2026-08-30",
+      "CommonStockSharesOutstanding"
+    ],
+    "cash": [
+      20207000000,
+      "2026-08-30",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      3914000000,
+      "2026-08-30",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      2248000000,
+      "2026-08-30",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "TGT": {
+    "rev": [
+      104780000000,
+      "2026-01-31",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "ebit": [
+      5117000000,
+      "2026-01-31",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      3134000000,
+      "2026-01-31",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      3705000000,
+      "2026-01-31",
+      "NetIncomeLoss"
+    ],
+    "eps": [
+      8.13,
+      "2026-01-31",
+      "EarningsPerShareDiluted"
+    ],
+    "shs": [
+      452734623,
+      "2026-10-31",
+      "CommonStockSharesOutstanding"
+    ],
+    "cash": [
+      4464000000,
+      "2026-10-31",
+      "CashCashEquivalentsAndShortTermInvestments"
+    ],
+    "ltd": [
+      14398000000,
+      "2026-01-31",
+      "LongTermDebt"
+    ],
+    "std": [
+      null,
+      null,
+      null
+    ]
+  },
+  "KR": {
+    "rev": [
+      147642000000,
+      "2026-01-31",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "ebit": [
+      1890000000,
+      "2026-01-31",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      3332000000,
+      "2026-01-31",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      1016000000,
+      "2026-01-31",
+      "NetIncomeLoss"
+    ],
+    "eps": [
+      1.54,
+      "2026-01-31",
+      "EarningsPerShareDiluted"
+    ],
+    "shs": [
+      null,
+      null,
+      null
+    ],
+    "cash": [
+      1676000000,
+      "2026-08-15",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      13915000000,
+      "2026-08-15",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      1452000000,
+      "2026-08-15",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "BJ": {
+    "rev": [
+      21457274000,
+      "2026-01-31",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "ebit": [
+      816604000,
+      "2026-01-31",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      288594000,
+      "2026-01-31",
+      "DepreciationAndAmortization"
+    ],
+    "ni": [
+      578377000,
+      "2026-01-31",
+      "NetIncomeLoss"
+    ],
+    "eps": [
+      4.38,
+      "2026-01-31",
+      "EarningsPerShareDiluted"
+    ],
+    "shs": [
+      126277000,
+      "2026-10-31",
+      "CommonStockSharesOutstanding"
+    ],
+    "cash": [
+      29124000,
+      "2026-10-31",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      399318000,
+      "2026-10-31",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      70000000,
+      "2026-10-31",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "DG": {
+    "rev": [
+      42724369000,
+      "2026-01-30",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "ebit": [
+      2203668000,
+      "2026-01-30",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      1046318000,
+      "2026-01-30",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      1512311000,
+      "2026-01-30",
+      "NetIncomeLoss"
+    ],
+    "eps": [
+      6.85,
+      "2026-01-30",
+      "EarningsPerShareDiluted"
+    ],
+    "shs": [
+      220222000,
+      "2026-01-30",
+      "CommonStockSharesOutstanding"
+    ],
+    "cash": [
+      1589590000,
+      "2026-07-31",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      4558145000,
+      "2026-07-31",
+      "LongTermDebtAndCapitalLeaseObligations"
+    ],
+    "std": [
+      null,
+      null,
+      null
+    ]
+  }
+}

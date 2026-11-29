@@ -1,0 +1,33 @@
+ADYEN N.V. (EURONEXT AMSTERDAM: ADYEN.AS) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Date: November 28, 2026 | Total Charts Generated: 21 (300 DPI PNG)
+Model Anchor: research/companies/ADYEN.AS/models/ADYEN_Financial_Model_2026-11-28.xlsx
+
+===============================================================================
+FIGURE | FILENAME                                     | SECTION         | TITLE & PRIMARY DATA SOURCE
+===============================================================================
+Fig 01 | chart_01_stock_price_performance.png         | Cover / Sec 1   | 24-Month Share Price vs. EURO STOXX 50 (Yahoo Finance close Nov 27, 2026; Adyen IR events)
+Fig 02 | chart_02_net_revenue_and_growth.png          | Section 3       | Net Revenue Trajectory & YoY Growth FY22A–FY30E (Adyen Annual/H1 Reports; Analyst Model [ASSUMPTION])
+Fig 03 | chart_03_revenue_by_product_stacked_area.png | Section 2 / 3   | Net Revenue Mix Shift by Commercial Pillar FY22A–FY30E (Digital, Unified Commerce, Platforms)
+Fig 04 | chart_04_revenue_by_geography_stacked_bar.png| Section 2 / 3   | Geographic Net Revenue Mix FY22A–FY30E (EMEA, North America, APAC, LatAm)
+Fig 05 | chart_05_processed_volume_and_take_rate.png  | Section 2 / 3   | Total Processed Volume (€B) by Pillar & Blended Take Rate (bps) FY22A–FY30E
+Fig 06 | chart_06_pillar_take_rate_evolution.png      | Section 3       | Implied Net Take Rate Evolution by Commercial Pillar (bps) FY22A–FY30E
+Fig 07 | chart_07_ebitda_ebit_margin_trajectory.png   | Section 3       | IFRS EBITDA (€M) & Operating Margin Trajectory (EBITDA & EBIT %) FY22A–FY30E
+Fig 08 | chart_08_opex_and_sbc_intensity.png          | Section 3       | Operating Expense Decomposition & SBC Intensity (% Net Revenue) FY22A–FY30E
+Fig 09 | chart_09_fcf_and_conversion.png              | Section 3       | Management FCF, DCF Unlevered FCF & EBITDA-to-FCF Conversion (%) FY22A–FY30E
+Fig 10 | chart_10_capex_and_intensity.png             | Section 3       | Capital Expenditures (€M) & CapEx Intensity (% Net Revenue) FY22A–FY30E
+Fig 11 | chart_11_payments_bank_cash_decomposition.png| Section 3 / 4   | Payments-Bank Cash Decomposition: Own Unrestricted vs. Restricted vs. Merchant Float
+Fig 12 | chart_12_float_interest_income_vs_ebit.png   | Section 3       | Core Operating EBIT vs. Below-the-Line Float Interest Income FY22A–FY30E
+Fig 13 | chart_13_bear_base_bull_revenue_ebitda.png   | Section 3       | Bear / Base / Bull Net Revenue & IFRS EBITDA Scenarios FY26E–FY30E
+Fig 14 | chart_14_global_payments_tam_and_share.png   | Section 2       | Global Enterprise Payments Volume SAM (€34T) & Embedded Finance TAM (~€127B)
+Fig 15 | chart_15_peer_rule_of_x_benchmarking.png     | Section 4       | Global Payments Peer Benchmarking — Growth vs. EBITDA Margin (Rule of X Bubble Chart)
+Fig 16 | chart_16_peer_valuation_multiples.png        | Section 4       | Comparable Company Multiples — EV/EBITDA & Forward P/E vs. Medians
+Fig 17 | chart_17_dcf_value_bridge_waterfall.png      | Section 4       | DCF Enterprise-to-Equity Value Bridge Waterfall (Perpetuity Base Case, Own Cash Only)
+Fig 18 | chart_28_dcf_sensitivity_heatmap.png         | Section 4       | 5×5 DCF Sensitivity Heatmap — Perpetuity Growth Method (WACC × Terminal Growth g)
+Fig 19 | chart_29_dcf_exit_multiple_heatmap.png       | Section 4       | 5×5 DCF Sensitivity Heatmap — Exit Multiple Method (WACC × Exit EV/EBITDA)
+Fig 20 | chart_32_valuation_football_field.png        | Section 4       | Multi-Methodology Valuation Football Field (DCF & Comps vs. Current €882.60 & Target €1,145)
+Fig 21 | chart_33_scenario_target_prices.png          | Section 1 / 4   | Bear (€788) / Base (€1,145) / Bull (€1,474) & Probability-Weighted (€1,123) Implied Targets
+
+NOTE ON COUNT & DISCLOSURE-DRIVEN OMISSIONS:
+- 21 total publication-grade 300 DPI PNG charts generated (chart_01 through chart_17, plus canonical valuation charts chart_28, chart_29, chart_32, chart_33).
+- Disclosure-driven omissions: Customer-level churn cohorts and merchant-level net dollar retention (NDR) are not broken out numerically by Adyen in EU-IFRS filings (management discloses qualitatively "<1% volume churn" and ">80% growth from existing merchants"); therefore, cohort retention bar charts are omitted rather than fabricated.

@@ -1,0 +1,29 @@
+COSTCO WHOLESALE CORPORATION (NASDAQ: COST) — CHART INDEX
+Generated: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — INTERNAL ANALYST REVIEW ONLY
+Total Charts Generated: 18
+
+Disclosure-Driven Omissions (per No-Fabrication Rule):
+- Customer cohort / LTV-CAC retention curve: Costco discloses trailing U.S./Canada (92.3%) and worldwide (89.8%) renewal rates but does not disclose vintage-cohort retention curves or CAC in Form 10-K.
+- Precedent M&A transactions multiples chart: Omitted (0% weight) given $489B standalone mega-cap scale and absence of comparable warehouse-club M&A transactions.
+- Private funding rounds / cap table chart: N/A (public company since 1985 IPO).
+
+Chart Manifest:
+--------------------------------------------------------------------------------------------------------------
+Figure 01 | chart_01_stock_price_performance.png | COST 2-Year Stock Price Performance vs. S&P 500 | Page 1 stock performance chart vs benchmark and $810 Target Price | Source: Yahoo Finance (yfinance) daily closes through Nov 27, 2026 (ex-$30 special dividend Nov 24); Internal Draft Model.
+Figure 02 | chart_02_revenue_and_growth.png | Consolidated Revenue & YoY Growth (FY22A–FY31E) | Historical and projected revenue scale and deceleration curve | Source: Costco FY2024 & FY2026 Form 10-Ks (filed Oct 7, 2026); Internal Draft Model [ASSUMPTION].
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | Disaggregated Revenue by Merchandise Category (Stacked Area) | Core Priority Chart: Category mix across Foods, Non-Foods, Fresh, Ancillary & Fees | Source: Costco FY2024 & FY2026 Form 10-Ks (Note 11); Internal Draft Model [ASSUMPTION].
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | Revenue by Geographic Segment (Stacked Bar) | Core Priority Chart: U.S., Canada, and Other International expansion | Source: Costco FY2024 & FY2026 Form 10-Ks (Note 11); Internal Draft Model [ASSUMPTION].
+Figure 05 | chart_05_membership_fee_profit_anchor.png | Membership Fee Revenue & % of Operating Income | Illustrates quasi-subscription earnings anchor (~50% of EBIT) | Source: Costco FY2024 & FY2026 Form 10-Ks; Internal Draft Model [ASSUMPTION].
+Figure 06 | chart_06_warehouse_expansion_footprint.png | Global Warehouse Count & Sales per Warehouse | Unit expansion path toward 1,087 clubs and $389M/club density by FY31E | Source: Costco FY2024 & FY2026 Form 10-Ks (Item 2); Q4 FY26 Call FY27E guide (28 net); Internal Draft Model [ASSUMPTION].
+Figure 07 | chart_07_member_and_executive_growth.png | Paid Members vs. Executive Penetration | Executive tier crossed 50.3% of paid members and 75.2% of net sales in FY26 | Source: Costco FY2024 & FY2026 Form 10-Ks (Item 1); Internal Draft Model [ASSUMPTION].
+Figure 08 | chart_08_segment_margin_comparison.png | FY2026A Segment Revenue vs. Operating Margin | Highlights Canada (5.19%) and Other Int'l (4.51%) margin premium over U.S. (3.48%) | Source: Costco FY2026 Form 10-K (Note 11 — Segment Reporting, filed Oct 7, 2026).
+Figure 09 | chart_09_real_estate_ownership_mix.png | Warehouse Real Estate Ownership Structure (FY2026A) | 94.9% owned buildings insulate Costco from long-term retail rent inflation | Source: Costco FY2026 Form 10-K (Item 2 — Properties, filed Oct 7, 2026).
+Figure 10 | chart_10_gross_and_operating_margins.png | Gross, SG&A, EBIT & EBITDA Margins (FY22A–FY31E) | Shows +47 bps projected EBIT margin expansion to 4.33% by FY31E | Source: Costco FY2024 & FY2026 Form 10-Ks; Internal Draft Model [ASSUMPTION].
+Figure 11 | chart_11_ebitda_and_eps_trajectory.png | GAAP EBITDA & Diluted EPS Trajectory (FY22A–FY31E) | GAAP EPS compounds from $20.76 (FY26A) to $33.00 (FY31E, +9.7% CAGR) | Source: Costco FY2024 & FY2026 Form 10-Ks; Internal Draft Model [ASSUMPTION].
+Figure 12 | chart_12_fcf_and_capex_profile.png | CFO, CapEx & Levered Free Cash Flow (FY22A–FY31E) | Captures FY27E $7.5B CapEx step-up and FCF scaling to $13.7B by FY31E | Source: Costco FY2024 & FY2026 Form 10-Ks; Q4 FY26 Call CapEx Guide; Internal Draft Model [ASSUMPTION].
+Figure 13 | chart_13_cash_and_capital_returns.png | Cash & ST Investments vs. Gross Debt & Special Dividends | Visualizes Dec 4, 2026 $13.3B special dividend drawdown and subsequent cash rebuild | Source: Costco FY2024 & FY2026 Form 10-Ks; Form 8-K (Nov 10, 2026); Internal Draft Model [ASSUMPTION].
+Figure 14 | chart_14_scenario_comparison_bear_base_bull.png | Bear / Base / Bull 5-Year Scenario Comparison | Even Bull Case ($993) sits -9.6% below current $1,097.81 share price | Source: Internal Draft Model (COST_Financial_Model_2026-11-28.xlsx, Scenarios & Valuation Summary tabs) [ASSUMPTION].
+Figure 15 | chart_18_peer_ev_ebitda_vs_margin.png | Peer Valuation Scatter: EV/EBITDA vs. Operating Margin | Illustrates Costco's extreme 34.0x EV/EBITDA outlier positioning vs. peers | Source: Yahoo Finance (yfinance) Nov 27, 2026; COST FY2026 Form 10-K & Internal Draft Model.
+Figure 16 | chart_19_peer_multiples_benchmark.png | Peer Multiples Benchmark: Forward P/E & EV/EBITDA | Highlights 136% EV/EBITDA and 159% Forward P/E premium vs. peer medians | Source: Yahoo Finance (yfinance) Nov 27, 2026; Internal Draft Model (COST Forward P/E = FY27E EPS $22.09).
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png | DCF Sensitivity 2-Way 5x5 Heatmaps (Perpetuity & Exit Multiple) | Core Priority Chart: Float-formatted sensitivity matrices centered on Base WACC 9.11% | Source: Internal Draft Model (COST_Financial_Model_2026-11-28.xlsx, DCF tab live SUMPRODUCT grids).
+Figure 18 | chart_32_valuation_football_field.png | Valuation Football Field (Multi-Methodology Summary) | Core Priority Chart: Multi-methodology range vs $1,097.81 current price and $810 Target | Source: Internal Draft Model (COST_Financial_Model_2026-11-28.xlsx, Valuation Summary tab); Yahoo Finance Nov 27, 2026.

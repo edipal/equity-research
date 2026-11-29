@@ -1,0 +1,33 @@
+HERMÈS INTERNATIONAL SCA (HRMS.PA) — CHART INDEX (TASK 4)
+Generated: 2026-11-28 | Resolution: 300 DPI PNG | Model Source: HRMS_Financial_Model_2026-11-28.xlsx
+Total Charts Generated: 22
+===============================================================================================
+
+GENERATED CHARTS:
+  - chart_01_stock_price_performance.png           | 2588x1514px | [Page 1 / Cover] 24M Share Price Performance vs. 12M Target Price & Entry Zone
+  - chart_02_revenue_and_growth.png                | 2745x1514px | [Financial Analysis] Consolidated Revenue (€B) and YoY Growth (%) FY21A–FY30E
+  - chart_03_revenue_by_product_stacked_area.png   | 2588x1541px | [Company 101 / Products] Revenue by Artisanal Métier Stacked Area (FY21A–FY30E)
+  - chart_04_revenue_by_geography_stacked_bar.png  | 2588x1541px | [Company 101 / Geography] Geographic Revenue Stacked Bar (FY21A–FY30E)
+  - chart_05_q3_9m26_metier_geo_growth.png         | 3116x1571px | [Company 101 / Recent Trends] Q3 2026 Métier & 9M 2026 Regional cFX Growth Bifurcation
+  - chart_06_quarterly_revenue_momentum.png        | 2639x1460px | [Financial Analysis] Quarterly Revenue (€M) & cFX Growth Deceleration (Q1'25–Q3'26)
+  - chart_07_margin_profile_evolution.png          | 2588x1514px | [Financial Analysis] Gross, Adjusted EBITDA, EBIT, and Net Margin Evolution (FY21A–FY30E)
+  - chart_08_fcf_and_cash_conversion.png           | 2745x1514px | [Financial Analysis] CFO, CapEx, Adjusted FCF & FCF Margin (FY21A–FY30E)
+  - chart_09_net_cash_and_capital_returns.png      | 2694x1514px | [Financial Analysis] Restated Net Cash Fortress & Capital Returns (FY21A–FY30E)
+  - chart_10_artisan_workshop_capacity.png         | 2662x1487px | [Company 101 / Moat] French Leather Workshops (25→28) & Global Workforce Growth
+  - chart_11_birkin_kelly_pricing_power.png        | 2535x1487px | [Company 101 / Pricing] Birkin 25 / Kelly 25 / Mini Kelly 2022–2026 Retail vs. Resale Premium
+  - chart_12_luxury_tam_and_share.png              | 2703x1487px | [Industry & TAM] Global Personal Luxury Goods TAM (€B) & Hermès Market Share (%)
+  - chart_13_scenario_comparison.png               | 3116x1539px | [Scenarios] Bear / Base / Bull Revenue (€B) and Diluted EPS (€) Fan
+  - chart_14_peer_margin_growth_matrix.png         | 2535x1568px | [Competitive Landscape] Luxury Peer Quality Matrix: EBIT Margin vs. 3Y Forward Growth
+  - chart_15_peer_ev_ebitda_vs_margin.png          | 2535x1541px | [Valuation / Comps] EV/EBITDA Multiple vs. EBITDA Margin Peer Scatter
+  - chart_16_peer_multiples_comparison.png         | 3116x1603px | [Valuation / Comps] EV/EBITDA & Forward P/E Peer Bar Comparison
+  - chart_28_dcf_sensitivity_heatmap.png           | 3314x1616px | [Valuation / DCF] Dual 5×5 DCF Sensitivity Heatmaps (Perpetuity & Exit Multiple)
+  - chart_29_dcf_value_bridge.png                  | 2535x1514px | [Valuation / DCF] Blended DCF Enterprise-to-Equity Value Waterfall (€B)
+  - chart_30_tax_surtax_normalization.png          | 2535x1460px | [Financial Analysis / Risks] Effective Tax Rate & French Surtax Normalization Trajectory
+  - chart_31_pe_valuation_reset.png                | 2535x1460px | [Valuation] Historical P/E Multiple Reset vs. FY27E Current & Target P/E
+  - chart_32_valuation_football_field.png          | 3173x1568px | [Valuation Summary] Valuation Football Field Across 6 Methodologies & Benchmarks
+  - chart_33_scenario_implied_prices.png           | 2481x1460px | [Valuation Summary] Bear / Base / Bull & Probability-Weighted Target Price Skew
+
+OMITTED CATALOG CHARTS (NOT APPLICABLE TO HERMÈS):
+  - SaaS/ARR/NDR/LTV-CAC Unit Economics charts: N/A (physical artisanal ultra-luxury retail, not SaaS)
+  - Debt Maturity Wall / Leverage Ratio charts: N/A (virtually debt-free: €5M gross debt vs €12.9B net cash)
+  - Precedent M&A Premium charts: N/A (SCA structure + H51 50.2% lock-up through 2031 precludes hostile M&A)

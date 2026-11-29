@@ -1,0 +1,29 @@
+WALMART INC. (NASDAQ: WMT) — CHART INDEX (300 DPI PNG)
+Generated: 2026-11-28 | Source Model: WMT_Financial_Model_2026-11-28.xlsx
+==============================================================================
+
+GENERATED CHARTS (19 total):
+ 1. chart_01_stock_price_performance.png | Page 1 Summary | 2556x1389 px (288 KB) | Source: Walmart IR / Digrin monthly closes (Dec 2024–Nov 27, 2026)
+ 2. chart_02_revenue_and_growth.png | Financial Analysis | 2555x1389 px (256 KB) | Source: Income Statement tab (FY24A–FY31E)
+ 3. chart_03_revenue_by_product_stacked_area.png | Financial Analysis (Core) | 2556x1448 px (200 KB) | Source: Revenue Model tab — Segment Net Sales (FY24A–FY31E)
+ 4. chart_04_revenue_by_geography_stacked_bar.png | Financial Analysis (Core) | 2556x1448 px (207 KB) | Source: Revenue Model tab — U.S. vs. International (FY24A–FY31E)
+ 5. chart_05_wmt_us_merchandise_mix.png | Company 101 — Products | 2497x1359 px (158 KB) | Source: FY2026 Form 10-K Note 11
+ 6. chart_06_international_markets_mix.png | Company 101 — International | 2497x1359 px (192 KB) | Source: FY2026 Form 10-K Note 11
+ 7. chart_07_ecommerce_and_advertising_flywheel.png | Company 101 — Ecosystem | 2792x1361 px (257 KB) | Source: FY26 10-K Note 11 & Revenue Model tab
+ 8. chart_08_gross_margin_and_osga_trajectory.png | Financial Analysis | 2556x1389 px (268 KB) | Source: Income Statement tab (FY24A–FY31E)
+ 9. chart_09_ebit_and_ebitda_margins.png | Financial Analysis | 2555x1419 px (284 KB) | Source: Income Statement tab (FY24A–FY31E)
+10. chart_10_eps_and_dividend_growth.png | Financial Analysis | 2556x1389 px (198 KB) | Source: Income Statement tab (FY24A–FY31E)
+11. chart_11_cfo_capex_fcf_bridge.png | Financial Analysis | 2555x1419 px (266 KB) | Source: Cash Flow Statement tab (FY24A–FY31E)
+12. chart_12_working_capital_and_balance_sheet.png | Financial Analysis | 2792x1361 px (243 KB) | Source: Balance Sheet tab (FY24A–FY31E)
+13. chart_13_segment_operating_income_mix.png | Financial Analysis | 2792x1361 px (255 KB) | Source: FY26 10-K Note 11 & Q3 FY27 8-K
+14. chart_14_scenario_comparison_rev_ebit_eps.png | Scenario Analysis | 2792x1361 px (288 KB) | Source: Scenarios & Valuation Summary tabs
+15. chart_15_peer_ntm_multiples_bar.png | Valuation — Comps | 2792x1391 px (218 KB) | Source: Comparable Companies tab
+16. chart_16_peer_margin_vs_multiple_scatter.png | Valuation — Comps | 2556x1419 px (204 KB) | Source: Comparable Companies tab
+17. chart_28_dcf_sensitivity_heatmap.png | Valuation — DCF (Core) | 2996x1420 px (360 KB) | Source: DCF tab live 5x5 SUMPRODUCT sensitivity grids
+18. chart_29_dcf_ev_to_equity_bridge.png | Valuation — DCF | 2615x1419 px (185 KB) | Source: DCF tab Equity Bridge
+19. chart_32_valuation_football_field.png | Valuation Summary (Core) | 2669x1567 px (260 KB) | Source: Valuation Summary tab
+
+OMITTED CATALOG CHARTS (Disclosed Non-Fabrication Rationale):
+- Customer cohort retention / LTV-CAC charts (chart_19/20): Walmart does not disclose Walmart+ subscriber churn or cohort LTV/CAC in SEC filings.
+- Precedent M&A transactions chart: Excluded because Walmart's $1.06T scale and 44.1% Walton family voting control make takeover valuation inapplicable.
+- Historical 5Y forward P/E consensus time series (chart_34): Omitted to avoid estimating historical Street consensus series without a paid Bloomberg/FactSet feed.

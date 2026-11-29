@@ -1,0 +1,28 @@
+AMAZON.COM, INC. (NASDAQ: AMZN) — CHART INDEX (TASK 4)
+Generated: 2026-11-28 | Resolution: 300 DPI | Source: Audited 9-Tab Financial Model & Primary SEC Filings
+===============================================================================================
+Total Generated Charts: 19
+
+01. chart_01_stock_price_performance.png           | Page 1 / Executive Summary       | 2670x1388px (272 KB)
+02. chart_02_revenue_and_growth.png                | Financial Analysis               | 2670x1506px (301 KB)
+03. chart_03_revenue_by_product_stacked_area.png   | Financial Analysis (Core Priority) | 2670x1506px (217 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis (Core Priority) | 2670x1506px (180 KB)
+05. chart_05_revenue_disaggregation_mix.png        | Company 101 / Business Model     | 2670x1447px (241 KB)
+06. chart_06_aws_revenue_and_margin.png            | Company 101 / AWS Deep-Dive      | 2670x1477px (283 KB)
+07. chart_07_segment_ebit_contribution.png         | Financial Analysis               | 2670x1477px (209 KB)
+08. chart_10_gross_and_ebit_margins.png            | Financial Analysis               | 2670x1447px (296 KB)
+09. chart_11_opex_leverage_breakdown.png           | Financial Analysis / Projections | 2670x1447px (271 KB)
+10. chart_12_ai_capex_vs_cfo_fcf.png               | Financial Analysis / Cash Flow   | 2730x1536px (243 KB)
+11. chart_13_balance_sheet_debt_cash_ai_stakes.png | Financial Analysis / Balance Sheet | 2670x1447px (151 KB)
+12. chart_14_scenario_revenue_fcf_comparison.png   | Scenario Analysis                | 2730x1361px (250 KB)
+13. chart_17_cloud_market_share_backlog.png        | Competitive Landscape            | 2728x1361px (236 KB)
+14. chart_28_dcf_sensitivity_heatmap.png           | Valuation Analysis (Core Priority) | 2197x1565px (259 KB)
+15. chart_29_dcf_exit_sensitivity_heatmap.png      | Valuation Analysis               | 2197x1565px (259 KB)
+16. chart_30_dcf_value_bridge_waterfall.png        | Valuation Analysis               | 2730x1477px (174 KB)
+17. chart_31_peer_comps_multiples.png              | Valuation Analysis / Comps       | 2792x1450px (235 KB)
+18. chart_32_valuation_football_field.png          | Valuation Analysis (Core Priority) | 2718x1566px (265 KB)
+19. chart_33_sotp_valuation_breakdown.png          | Valuation Analysis / SOTP        | 2670x1447px (201 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort / LTV-CAC retention curves (chart_09, chart_19, chart_20): Not disclosed in AMZN 10-K/10-Q filings.
+- Historical 5Y forward multiple time series (chart_34) & Street target distribution (chart_35): Institutional paid consensus feed unavailable; omitted rather than fabricated.

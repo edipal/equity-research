@@ -1,0 +1,31 @@
+STRYKER CORPORATION (NYSE: SYK) — CHART INDEX (300 DPI PNGs)
+Generated: 2026-11-28 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==============================================================================
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png           | 2475x1549px |  382.1 KB | Section: Page 1 Summary | Source: Yahoo Finance daily closing prices (2024-11-29 to 2026-11-27)
+ 2. chart_02_revenue_and_growth.png                | 2586x1451px |  254.0 KB | Section: Financial Analysis | Source: SYK FY2025 10-K, Q3 2026 10-Q, Income Statement tab
+ 3. chart_03_revenue_by_product_stacked_area.png   | 2516x1559px |  257.1 KB | Section: Financial Analysis (Core Priority) | Source: SYK FY2025 10-K, Q3 2026 10-Q, Revenue Model tab
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | 2463x1505px |  199.0 KB | Section: Financial Analysis (Core Priority) | Source: SYK FY2025 10-K Note 14, Revenue Model tab
+ 5. chart_05_q3_2026_franchise_divergence.png      | 2443x1440px |  215.1 KB | Section: Company Overview & Q3 Read | Source: SYK Q3 2026 Form 10-Q Note 10
+ 6. chart_06_segment_mix_evolution.png             | 2365x1387px |  203.2 KB | Section: Company 101 & Mix | Source: SYK Revenue Model tab
+ 7. chart_07_strategic_ma_history.png              | 2463x1389px |  210.6 KB | Section: Company History & M&A | Source: SYK SEC 10-K & Q3 2026 10-Q Notes 7 & 12
+ 8. chart_08_tam_and_penetration.png               | 2463x1441px |  233.4 KB | Section: Market Opportunity (TAM) | Source: Task 1 TAM analysis & Q3 2026 10-Q
+ 9. chart_09_margins_gaap_vs_nongaap.png           | 2730x1472px |  353.5 KB | Section: Financial Analysis | Source: SYK Income Statement tab (GAAP & Non-GAAP separated)
+10. chart_10_eps_gaap_vs_adjusted.png              | 2409x1416px |  209.2 KB | Section: Financial Analysis | Source: SYK Income Statement tab
+11. chart_11_opex_leverage.png                     | 2356x1387px |  238.7 KB | Section: Financial Analysis | Source: SYK Income Statement tab
+12. chart_12_free_cash_flow.png                    | 2586x1441px |  263.3 KB | Section: Financial Analysis | Source: SYK Cash Flow Statement tab
+13. chart_13_balance_sheet_deleveraging.png        | 2556x1414px |  222.1 KB | Section: Balance Sheet & Liquidity | Source: SYK Balance Sheet tab
+14. chart_14_debt_maturity_schedule.png            | 2356x1333px |  173.1 KB | Section: Balance Sheet & Debt | Source: SYK Q3 2026 Form 10-Q Note 8
+15. chart_15_working_capital_cycle.png             | 2356x1360px |  200.7 KB | Section: Balance Sheet & Working Capital | Source: SYK Balance Sheet tab
+16. chart_16_scenario_comparison.png               | 2569x1441px |  251.1 KB | Section: Scenario Analysis | Source: SYK Scenarios & Valuation Summary tabs
+17. chart_28_dcf_sensitivity_heatmap.png           | 2112x1559px |  266.6 KB | Section: Valuation Analysis (Core Priority) | Source: SYK DCF tab (5x5 live SUMPRODUCT sensitivity)
+18. chart_29_dcf_value_bridge.png                  | 2463x1441px |  182.6 KB | Section: Valuation Analysis | Source: SYK DCF tab
+19. chart_30_peer_multiples_comparison.png         | 2785x1503px |  216.3 KB | Section: Valuation Analysis (Comps) | Source: Comparable Companies tab / Yahoo Finance (2026-11-27)
+20. chart_31_peer_margin_vs_multiple_scatter.png   | 2443x1440px |  197.5 KB | Section: Valuation Analysis (Comps) | Source: Comparable Companies tab / Yahoo Finance (2026-11-27)
+21. chart_32_valuation_football_field.png          | 2764x1558px |  257.4 KB | Section: Valuation Summary (Core Priority) | Source: SYK Valuation Summary tab
+
+OMITTED CATALOG CHARTS (Disclosed per No-Fabrication Rule):
+- Customer Cohort / LTV-CAC / NRR Charts (chart_09, chart_19, chart_20): Omitted because Stryker is a diversified medical device manufacturer selling via hospital/ASC capital and procedural consumables rather than SaaS subscription cohorts; customer-level cohort metrics are not disclosed in SEC Form 10-K/10-Q filings.
+- Historical 5Y Forward Multiple Time Series (chart_34) & Sell-Side Target Distribution (chart_35): Omitted because historical daily consensus forward multiple series and individual broker target distributions are paid institutional feed datasets (FactSet/Bloomberg) not available from free primary feeds.
+- Precedent M&A Transactions Chart: Omitted because Stryker ($128B+ market cap) is a strategic acquirer rather than a takeover target (Precedents assigned 0% weight).

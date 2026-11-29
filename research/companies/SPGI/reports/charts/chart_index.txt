@@ -1,0 +1,29 @@
+S&P GLOBAL INC. (NYSE: SPGI) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Charts Generated: 20
+
+Figure 01 | chart_01_stock_price_performance.png          | 2747x1561 px |  362.8 KB | Section: Page 1 / Executive Summary | SPGI 2-Year Stock Price Performance vs. S&P 500 | Source: Yahoo Finance (2026-11-27)
+Figure 02 | chart_02_revenue_and_growth.png               | 2688x1447 px |  233.3 KB | Section: Financial Analysis | Continuing Operations Revenue & YoY Growth | Source: SEC Filings & SPGI Financial Model
+Figure 03 | chart_03_revenue_by_product_stacked_area.png  | 2717x1504 px |  252.8 KB | Section: Segment Analysis | Revenue by Reportable Division (Stacked Area) | Source: SEC Filings & Revenue Model
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | 2707x1504 px |  185.6 KB | Section: Segment Analysis | Revenue by Geography (Stacked Bar) | Source: Q3 2026 10-Q & Revenue Model
+Figure 05 | chart_05_revenue_durability_mix.png           | 2840x1420 px |  269.6 KB | Section: Company Overview | 9M 2026 Revenue Durability & Type Mix | Source: Q3 2026 10-Q Note 11
+Figure 06 | chart_06_ratings_trans_vs_nontrans.png        | 2795x1418 px |  210.2 KB | Section: Segment Analysis | Ratings Transaction vs. Non-Transaction Mix | Source: SEC Filings & Revenue Model
+Figure 07 | chart_07_us_corporate_maturity_wall.png       | 2633x1390 px |  212.4 KB | Section: Industry & Drivers | S&P-Rated U.S. Corporate Maturity Wall (2026–2030) | Source: S&P Global Ratings Credit Trends (2026)
+Figure 08 | chart_08_indices_growth_and_mix.png           | 2688x1418 px |  185.6 KB | Section: Segment Analysis | S&P Dow Jones Indices Revenue Build | Source: SEC Filings & Revenue Model
+Figure 09 | chart_09_segment_adj_margins.png              | 2725x1390 px |  196.8 KB | Section: Segment Analysis | Division Adjusted Operating Margin Comparison | Source: July 6 8-K/A & Q3 2026 ER
+Figure 10 | chart_10_profitability_margins_trend.png      | 2802x1419 px |  295.5 KB | Section: Financial Analysis | Consolidated Margin Trajectory (GAAP vs. Non-GAAP) | Source: Income Statement Model
+Figure 11 | chart_11_eps_gaap_vs_adjusted.png             | 2688x1418 px |  200.0 KB | Section: Financial Analysis | GAAP vs. Non-GAAP Adjusted Diluted EPS | Source: Income Statement Model
+Figure 12 | chart_12_fcf_and_capital_return.png           | 2746x1448 px |  267.6 KB | Section: Cash Flow & Capital Allocation | Free Cash Flow, Capital Returns & Share Count | Source: Cash Flow Statement Model
+Figure 13 | chart_13_debt_maturity_profile.png            | 2858x1420 px |  308.0 KB | Section: Balance Sheet & Credit | Debt Maturity Wall & Leverage Trajectory | Source: Q3 2026 10-Q Note 4 & Nov 2026 8-K
+Figure 14 | chart_14_scenario_revenue_eps.png             | 2806x1449 px |  313.7 KB | Section: Scenario Analysis | Bear / Base / Bull Scenario Comparison | Source: SPGI Financial Model (Cases 1–3)
+Figure 15 | chart_15_relative_share_performance.png       | 2747x1418 px |  640.4 KB | Section: Competitive Positioning | 3-Year Relative Performance vs. Peers | Source: Yahoo Finance (2026-11-27)
+Figure 16 | chart_28_dcf_sensitivity_heatmap.png          | 2258x1562 px |  260.7 KB | Section: Valuation Analysis | DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal g) | Source: SPGI Financial Model (DCF Tab)
+Figure 17 | chart_29_dcf_value_bridge.png                 | 2806x1448 px |  184.8 KB | Section: Valuation Analysis | DCF Enterprise-to-Equity Valuation Bridge | Source: SPGI Financial Model (DCF Tab)
+Figure 18 | chart_30_comps_margin_vs_multiple.png         | 2628x1448 px |  232.1 KB | Section: Comparable Companies | Peer Benchmarking: Margin vs. NTM EV/EBITDA | Source: Yahoo Finance & Comps Tab
+Figure 19 | chart_31_sotp_valuation_bridge.png            | 2836x1448 px |  225.5 KB | Section: Valuation Analysis | Sum-of-the-Parts (SOTP) Valuation & CME NCI Bridge | Source: SPGI Financial Model (Comps & SOTP Tab)
+Figure 20 | chart_32_valuation_football_field.png         | 3009x1504 px |  324.0 KB | Section: Valuation Summary | Valuation Football Field (5 Methodologies) | Source: SPGI Financial Model
+
+Omitted Optional Catalog Charts (No-Fabrication Compliance):
+- Customer Cohort Retention / LTV-CAC: Not disclosed in SPGI primary SEC filings (10-K / 10-Q).
+- Precedent M&A Transactions Grid: Omitted from primary valuation weighting because SPGI is not an active M&A takeover target; OSTTRA ($3.1B) and With Intelligence ($1.8B) transactions are documented directly in prose.

@@ -1,0 +1,60 @@
+ASTRAZENECA PLC (AZN) — INITIATING COVERAGE CHART INDEX
+Generated: 2026-11-28 | Resolution: 300 DPI PNG | Model Source: AZN_Financial_Model_2026-11-28.xlsx
+===============================================================================================
+Figure 01 | chart_01_stock_price_performance.png
+          Title:  AstraZeneca (NYSE: AZN) 2-Year Stock Price Performance vs. S&P 500 & XLV
+          Source: Yahoo Finance daily closing prices (2024-11-29 to 2026-11-27, 1:1 Ordinary Share basis); internal draft model.
+Figure 02 | chart_02_revenue_growth.png
+          Title:  Total Revenue Trajectory & YoY Growth (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F (filed 2026-02-24), Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+          Title:  Total Revenue by Therapy Area Stacked Area (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F Note 2, Q3 2026 Form 6-K Table 5, internal Base Case model [ASSUMPTION].
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:  Total Revenue by Geographic Region Stacked Bar (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F pp.31-33, Q3 2026 Form 6-K Table 6, internal Base Case model [ASSUMPTION].
+Figure 05 | chart_05_top_medicines_9m2026.png
+          Title:  Top 12 Individual Medicines — 9M 2026 Product Revenue & YoY Growth
+          Source: AstraZeneca Q3 & 9M 2026 Form 6-K (filed 2026-10-30, Table 5). *Enhertu and Tezspire include Alliance Revenue.
+Figure 06 | chart_06_alliance_revenue_scaling.png
+          Title:  High-Margin Alliance Revenue Growth & Share of Total Revenue (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F Note 2, Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 07 | chart_07_patent_expiry_runway.png
+          Title:  Key Marketed Portfolio Patent Exclusivity Runway (2026–2038+)
+          Source: AstraZeneca FY2025 Form 20-F (Item 4, Patent Expiries as at Feb 10, 2026) & 2026 FDA/EMA approvals.
+Figure 08 | chart_10_margins_ifrs_vs_core.png
+          Title:  Gross Margin, EBITDA Margin, and IFRS vs. Core Operating Margin (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F, Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 09 | chart_11_opex_leverage_rd_sga.png
+          Title:  R&D Investment & SG&A Operating Leverage (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F, Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 10 | chart_12_eps_reported_vs_core.png
+          Title:  Reported IFRS vs. Core (Non-IFRS) Diluted EPS Trajectory (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F, Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 11 | chart_13_free_cash_flow.png
+          Title:  Operating Cash Flow, Traditional FCF & Economic FCF (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F, Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 12 | chart_14_capital_allocation.png
+          Title:  Capital Deployment (PP&E, Pipeline Intangibles, Dividends) vs. CFO (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F, internal Base Case model [ASSUMPTION].
+Figure 13 | chart_15_balance_sheet_deleveraging.png
+          Title:  Gross Debt, Cash & Net Debt / EBITDA Deleveraging Path (FY2023A–FY2030E)
+          Source: AstraZeneca FY2025 Form 20-F, Q3 2026 Form 6-K, internal Base Case model [ASSUMPTION].
+Figure 14 | chart_16_scenario_comparison.png
+          Title:  Bear / Base / Bull Scenario Comparison — FY2030E Revenue & Implied Target Price
+          Source: Audited AZN_Financial_Model_2026-11-28.xlsx (Scenarios & Valuation Summary tabs) [ASSUMPTION].
+Figure 15 | chart_22_peer_ev_ebitda.png
+          Title:  Comparable Companies — EV / LTM EBITDA vs. Peer Median (2026-11-27)
+          Source: Yahoo Finance USD-normalized peer data as of 2026-11-27; AZN live model.
+Figure 16 | chart_23_peer_pe_vs_margin_scatter.png
+          Title:  Peer Valuation vs. Quality — Forward P/E vs. Gross Margin Scatter
+          Source: Yahoo Finance USD-normalized peer data (2026-11-27); AZN FY27E Core P/E from audited model.
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png
+          Title:  DCF Sensitivity 2-Way Heatmap (WACC × Terminal Growth Rate g, $/Share)
+          Source: Audited AZN_Financial_Model_2026-11-28.xlsx (DCF tab live SUMPRODUCT grid, Base Case).
+Figure 18 | chart_32_valuation_football_field.png
+          Title:  Valuation Football Field — DCF, Trading Comps & Scenario Ranges vs. Current & Target Price
+          Source: Audited AZN_Financial_Model_2026-11-28.xlsx (Valuation Summary tab) & Yahoo Finance (2026-11-27).
+===============================================================================================
+Total Charts Generated: 18
+Disclosure-Driven Omissions: SaaS/cohort retention, store-count/unit-economics, and precedent M&A deal charts omitted because AstraZeneca is a global innovative biopharmaceutical company (no subscription cohort disclosures; no active M&A takeout catalyst).

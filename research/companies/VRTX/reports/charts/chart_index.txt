@@ -1,0 +1,81 @@
+VERTEX PHARMACEUTICALS INCORPORATED (NASDAQ: VRTX) — CHART INDEX
+Date: November 28, 2026 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Charts Generated: 18 (300 DPI PNG, Carlito/Calibri institutional palette)
+=====================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+  Title:  VRTX 24-Month Stock Price Performance vs. S&P 500 & XBI
+  Source: Yahoo Finance market data through November 27, 2026; internal draft valuation model.
+
+Figure 02 | chart_02_revenue_and_growth.png
+  Title:  Consolidated Revenue ($B) & YoY Growth (%) (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K (2026-02-13), Q3 2026 10-Q (2026-11-03), internal draft model [ASSUMPTION].
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+  Title:  Revenue by Product & Franchise Stacked Area (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q, internal draft Revenue Model [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+  Title:  Revenue Disaggregation by Geography (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q Note on Disaggregated Revenues, internal draft model [ASSUMPTION].
+
+Figure 05 | chart_05_cf_transition_trikafta_vs_alyftrek.png
+  Title:  CF Lifecycle Migration (TRIKAFTA vs. ALYFTREK) & Non-CF Mix Share
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q, internal draft Revenue Model [ASSUMPTION].
+
+Figure 06 | chart_06_non_cf_diversification_ramp.png
+  Title:  Four-Pillar Non-CF Commercial Revenue Ramp (FY2025A–FY2031E)
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q, internal draft Revenue Model [ASSUMPTION].
+
+Figure 07 | chart_07_patent_exclusivity_runway.png
+  Title:  U.S. Core Patent & Regulatory Exclusivity Runway by Product
+  Source: Vertex FY2025 Form 10-K (filed Feb 13, 2026) Intellectual Property table; *biologic/Crinetics estimates [ASSUMPTION].
+
+Figure 08 | chart_08_tam_and_som_opportunity.png
+  Title:  Multi-Pillar Addressable Market (TAM vs. Peak SOM Potential)
+  Source: Vertex epidemiology disclosures (Jan & Nov 2026) and internal specialty pricing estimates [ASSUMPTION].
+
+Figure 09 | chart_09_gross_margin_and_cogs_mix.png
+  Title:  GAAP Gross Profit ($B) & Gross Margin Trajectory (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q, internal draft Income Statement [ASSUMPTION].
+
+Figure 10 | chart_10_opex_leverage_profile.png
+  Title:  Operating Expense Leverage: R&D, SG&A & COGS as % of Revenue
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q (FY26E SG&A/R&D incl. $502M Crinetics costs), internal draft model [ASSUMPTION].
+
+Figure 11 | chart_11_ebit_ebitda_margins.png
+  Title:  GAAP EBIT, GAAP EBITDA ($B) & Margin Expansion (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q, internal draft model (SBC expensed in GAAP EBIT/EBITDA) [ASSUMPTION].
+
+Figure 12 | chart_12_eps_gaap_vs_nongaap.png
+  Title:  GAAP vs. Non-GAAP Diluted EPS Trajectory (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K, Q4'25 & Q3'26 Form 8-K Non-GAAP reconciliations, internal draft model [ASSUMPTION].
+
+Figure 13 | chart_13_fcf_and_conversion.png
+  Title:  Operating Cash Flow, Levered FCF & FCF Margin (FY2023A–FY2031E)
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q, internal draft Cash Flow Statement [ASSUMPTION].
+
+Figure 14 | chart_14_balance_sheet_net_cash_bridge.png
+  Title:  Post-Crinetics Balance Sheet Deleveraging & Net Cash Trajectory
+  Source: Vertex FY2025 10-K, Q3 2026 10-Q Note M (Term Loan maturities), internal draft Balance Sheet [ASSUMPTION].
+
+Figure 15 | chart_15_scenario_comparison_rev_ebitda.png
+  Title:  Bear / Base / Bull Scenario Comparison: FY2031E Revenue & Implied Value
+  Source: Internal draft financial model (verified Case=1, 2, 3 outputs in VRTX_Financial_Model_2026-11-28.xlsx) [ASSUMPTION].
+
+Figure 16 | chart_16_peer_comps_valuation_scatter.png
+  Title:  Large-Cap Biopharma Peer Multiples Benchmark (Forward P/E & EV/EBITDA)
+  Source: Yahoo Finance market data as of November 27, 2026; VRTX normalized to FY2027E EBITDA ($5.68B) & Non-GAAP EPS ($19.62).
+
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png
+  Title:  DCF 2-Way Sensitivity Heatmap: WACC vs. Terminal Growth Rate (g)
+  Source: Internal draft DCF model (live SUMPRODUCT 5x5 grid on DCF tab; center cell USD 472.53 vs. USD 534.57 close) [ASSUMPTION].
+
+Figure 18 | chart_32_valuation_football_field.png
+  Title:  Valuation Football Field Summary (DCF, Trading Comps & 52-Week Range)
+  Source: Internal draft Valuation Summary tab (VRTX_Financial_Model_2026-11-28.xlsx); Yahoo Finance close 2026-11-27.
+
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- Customer cohort / LTV-CAC / SaaS NDR charts: Omitted (biopharma prescription model; not applicable/not disclosed).
+- Precedent M&A multiples chart: Omitted (assigned 0% weight; $138B VRTX is an acquirer rather than a takeover target).
+- Country-level sub-European revenue splits: Omitted (SEC Form 10-K/10-Q disaggregates U.S., Europe, Other only).

@@ -1,0 +1,31 @@
+MONSTER BEVERAGE CORPORATION (NASDAQ: MNST) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Total Generated Charts: 21
+======================================================================================
+
+GENERATED CHARTS:
+  - chart_01_stock_price_performance.png           | Page 1 Summary               | 24M Split-Adjusted Stock Price vs. 12M Target (2609x1388px, 268 KB)
+  - chart_02_revenue_and_growth.png                | Financial Analysis           | Consolidated Revenue & YoY Growth (2666x1506px, 310 KB)
+  - chart_03_revenue_by_product_stacked_area.png   | Revenue Model                | Revenue by Reportable Segment (Stacked Area) (2667x1506px, 242 KB)
+  - chart_04_revenue_by_geography_stacked_bar.png  | Revenue Model                | Revenue by Geography (Stacked Bar) (2726x1566px, 261 KB)
+  - chart_05_international_mix_evolution.png       | Company Overview             | Geographic Mix Shift Evolution (2609x1447px, 254 KB)
+  - chart_06_segment_profitability_margins.png     | Products & Segments          | FY2025A Segment Gross & Operating Margins (2549x1447px, 210 KB)
+  - chart_07_quarterly_momentum_2025_2026.png      | Financial Analysis           | Quarterly Revenue & Gross Margin Progression (2605x1447px, 255 KB)
+  - chart_08_case_volume_and_asp.png               | Operating KPIs               | Energy Drink Case Volume & Net Sales per Case (2607x1447px, 281 KB)
+  - chart_10_gross_and_operating_margins.png       | Financial Analysis           | Gross, OpEx & Operating Margin Trajectory (2669x1506px, 296 KB)
+  - chart_11_ebitda_and_eps_trajectory.png         | Financial Analysis           | GAAP EBITDA & Split-Adjusted Diluted EPS (2665x1506px, 286 KB)
+  - chart_12_free_cash_flow_and_conversion.png     | Cash Flow Analysis           | Levered FCF, CapEx & FCF Margin (2666x1506px, 252 KB)
+  - chart_13_balance_sheet_cash_and_buybacks.png   | Balance Sheet & Capital Allocation | Net Cash & Share Repurchases (2665x1477px, 294 KB)
+  - chart_14_scenario_revenue_and_ebitda.png       | Scenario Analysis            | Bear/Base/Bull FY2031E Operating Comparison (2548x1447px, 192 KB)
+  - chart_17_us_energy_market_share.png            | Competitive Landscape        | U.S. RTD Energy Drink Dollar Market Share (2478x1388px, 179 KB)
+  - chart_27_ownership_structure.png               | Governance & Ownership       | Beneficial Ownership Structure (1917x1447px, 185 KB)
+  - chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF              | DCF 5x5 Sensitivity Heatmap (WACC vs. g) (2172x1566px, 258 KB)
+  - chart_29_dcf_value_bridge.png                  | Valuation — DCF              | DCF Enterprise-to-Equity Value Bridge (2728x1506px, 187 KB)
+  - chart_31_peer_multiples_comparison.png         | Valuation — Comps            | Peer Trading Multiples Comparison (2970x1448px, 208 KB)
+  - chart_32_valuation_football_field.png          | Valuation Summary            | Valuation Football Field (2717x1567px, 277 KB)
+  - chart_33_scenario_implied_prices.png           | Valuation Summary            | Scenario Implied Prices & Expected Value (2549x1447px, 185 KB)
+  - chart_34_peer_margin_vs_multiple_scatter.png   | Valuation — Comps            | Peer Operating Margin vs. EV/EBITDA Scatter (2548x1447px, 226 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+  - chart_09 (Customer Cohort / Retention): Not applicable/disclosed — MNST sells through CPG/Coca-Cola bottlers, not SaaS subscriptions.
+  - chart_19 / chart_20 (SaaS CAC / LTV Unit Economics): Not applicable to CPG energy beverage business model.
+  - chart_26 (Debt Maturity Schedule): Omitted — MNST repaid 100% of its $750M term loan in April 2025 and carries $0 funded bank debt as of Q3 2026.

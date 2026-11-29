@@ -1,0 +1,31 @@
+VISA INC. (NYSE: V) — CHART INDEX (300 DPI PNGs)
+Generated: 2026-11-28 | Source Model: research/companies/V/models/V_Financial_Model_2026-11-28.xlsx
+================================================================================================
+Total Charts Generated: 20
+
+01. chart_01_stock_price_performance.png | 2747x1737px (488 KB) | Section: Page 1 Summary | Figure 1 - Visa 2-Year Stock Price & Relative Performance | Source: Yahoo Finance (2026-11-27)
+02. chart_02_revenue_and_growth.png | 2686x1553px (301 KB) | Section: Financial Performance | Figure 2 - GAAP Net Revenue & YoY Growth | Source: FY2026 10-K & Income Statement tab
+03. chart_03_revenue_by_product_stacked_area.png | 2688x1615px (261 KB) | Section: Financial Performance (Core) | Figure 3 - Gross Revenue by Category (Stacked Area) | Source: FY2026 10-K Note 3 & Revenue Model tab
+04. chart_04_revenue_by_geography_stacked_bar.png | 2688x1615px (259 KB) | Section: Financial Performance (Core) | Figure 4 - Net Revenue by Geography (Stacked Bar) | Source: FY2026 10-K Note 3 & Revenue Model tab
+05. chart_05_client_incentives_trend.png | 2687x1492px (247 KB) | Section: Financial Performance | Figure 5 - Client Incentives Trend | Source: FY2026 10-K Note 3 & Revenue Model tab
+06. chart_06_vas_revenue_trajectory.png | 2687x1492px (285 KB) | Section: Company 101 / Products | Figure 6 - Value-Added Services Growth Engine | Source: FY2026 10-K Note 3 & Revenue Model tab
+07. chart_07_payments_volume_and_txns.png | 2688x1492px (213 KB) | Section: Company 101 / Scale | Figure 7 - Payments Volume & Processed Transactions | Source: FY2026 10-K Item 7 & Revenue Model tab
+08. chart_08_milestones_timeline.png | 2836x1309px (193 KB) | Section: Company 101 / History | Figure 8 - Corporate Milestones & M&A Timeline | Source: Visa SEC Filings (1958–2026)
+09. chart_09_opex_structure_breakdown.png | 2688x1553px (214 KB) | Section: Financial Performance | Figure 9 - Operating Expense Structure | Source: Income Statement tab
+10. chart_10_profitability_margins.png | 2688x1492px (288 KB) | Section: Financial Performance | Figure 10 - GAAP Profitability Margin Profile | Source: Income Statement tab
+11. chart_11_eps_and_dividend_growth.png | 2688x1492px (242 KB) | Section: Financial Performance | Figure 11 - Diluted EPS & Dividend Growth | Source: Income Statement tab
+12. chart_12_fcf_and_capital_return.png | 2688x1492px (185 KB) | Section: Financial Performance | Figure 12 - FCF vs. Shareholder Capital Return | Source: Cash Flow Statement tab
+13. chart_13_balance_sheet_debt_maturity.png | 2688x1431px (179 KB) | Section: Balance Sheet & Liquidity | Figure 13 - Senior Notes Debt Maturity Schedule | Source: FY2026 10-K Note 10
+14. chart_14_scenario_revenue_ebitda.png | 2806x1504px (246 KB) | Section: Scenario Analysis | Figure 14 - Bear/Base/Bull Financial & Valuation Comparison | Source: Scenarios & Valuation Summary tabs
+15. chart_16_competitive_positioning_matrix.png | 2688x1615px (198 KB) | Section: Competitive Landscape | Figure 15 - Competitive Positioning Matrix | Source: Comparable Companies tab
+16. chart_28_dcf_sensitivity_heatmap.png | 2223x1676px (273 KB) | Section: Valuation Analysis (Core) | Figure 16 - DCF Sensitivity 5x5 Heatmap | Source: DCF tab (live SUMPRODUCT grid)
+17. chart_29_dcf_value_bridge_waterfall.png | 2688x1492px (169 KB) | Section: Valuation Analysis | Figure 17 - DCF Enterprise-to-Equity Value Bridge | Source: DCF tab
+18. chart_30_comps_growth_vs_multiple.png | 2628x1553px (177 KB) | Section: Valuation Analysis | Figure 18 - Comps Margin vs. EV/EBITDA Scatter | Source: Comparable Companies tab
+19. chart_31_peer_multiples_comparison.png | 2866x1504px (220 KB) | Section: Valuation Analysis | Figure 19 - Peer Valuation Multiples Bar Chart | Source: Comparable Companies tab
+20. chart_32_valuation_football_field.png | 2806x1615px (274 KB) | Section: Valuation Analysis (Core) | Figure 20 - Valuation Football Field | Source: Valuation Summary tab
+
+================================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohort / LTV-CAC Retention Charts (chart_19/20): Visa is a four-party network serving >14,000 FIs and does not disclose SaaS-style customer cohort retention or CAC in SEC filings.
+- Precedent M&A Football Field Bar: Omitted (0% weight) because Visa's ~$805B equity market capitalization precludes control-premium M&A buyouts.
+- Detailed Sub-Regional International Breakdown (EMEA/APAC/LAC net revenue): Visa reports net revenue strictly as U.S. vs. International in Form 10-K Note 3 & Note 14 (no single non-U.S. country >= 10%).

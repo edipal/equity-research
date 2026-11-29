@@ -1,0 +1,29 @@
+THE TJX COMPANIES, INC. (NYSE: TJX) — CHART INDEX
+Date: November 28, 2026 | Resolution: 300 DPI PNG
+================================================================================
+
+GENERATED CHARTS (19 total):
+01. chart_01_stock_price_performance.png | Page 1 — Stock Price Performance (2Y vs. S&P 500 & ROST) | Source: Yahoo Finance (Nov 27, 2026) | 2669x1744px (457.4 KB)
+02. chart_02_revenue_and_growth.png | Financial Analysis — Consolidated Net Sales & YoY Growth | Source: FY22-FY26 10-Ks & Model | 2728x1506px (280.9 KB)
+03. chart_03_revenue_by_product_stacked_area.png | CORE PRIORITY — Revenue by Segment (Stacked Area) | Source: Revenue Model Tab | 2729x1566px (211.7 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | CORE PRIORITY — Revenue by Geography (Stacked Bar) | Source: Revenue Model Tab | 2729x1566px (232.8 KB)
+05. chart_05_store_footprint_runway.png | Company & Market — Global Store Expansion Runway (7,500 Target) | Source: 10-K & Revenue Model Tab | 2729x1506px (217.6 KB)
+06. chart_06_q3fy27_division_comps.png | Operating Momentum — Q3 FY27 vs Q3 FY26 Division Comps | Source: Q3 FY27 Release (Nov 18, 2026) | 2609x1447px (181.2 KB)
+07. chart_07_segment_profit_margins.png | Profitability — Segment Profit Margins by Division | Source: FY26 10-K & Q3 FY27 Release | 2609x1477px (186.9 KB)
+08. chart_08_product_category_mix.png | Products & Merchandising — Merchandise Category Mix | Source: FY26 10-K Note G | 2370x1388px (160.8 KB)
+09. chart_10_gross_and_ebit_margins.png | Profitability — Gross Margin, SG&A % & EBIT Margin | Source: Income Statement Tab | 2729x1506px (261.2 KB)
+10. chart_11_ebitda_and_margin.png | Profitability — GAAP EBITDA & Margin Progression | Source: Income Statement Tab | 2728x1506px (228.2 KB)
+11. chart_12_fcf_and_capital_returns.png | Cash Flow — FCF vs. Share Repurchases & Dividends | Source: Cash Flow Statement Tab | 2729x1536px (159.5 KB)
+12. chart_13_diluted_eps_and_dps.png | Per-Share Economics — GAAP/Adj Diluted EPS & DPS | Source: Income Statement Tab | 2727x1506px (271.3 KB)
+13. chart_14_scenario_revenue_ebit.png | Scenario Analysis — Bear/Base/Bull Revenue Trajectories | Source: Scenarios Tab | 2669x1477px (258.4 KB)
+14. chart_25_working_capital_and_balance_sheet.png | Balance Sheet — Cash vs. Funded Debt & Net Cash | Source: Balance Sheet Tab | 2729x1477px (205.2 KB)
+15. chart_28_dcf_sensitivity_heatmap.png | CORE PRIORITY — DCF 5x5 Sensitivity Heatmap (WACC x g) | Source: DCF Tab | 2197x1627px (249.8 KB)
+16. chart_29_dcf_value_bridge.png | Valuation — DCF Enterprise-to-Equity Value Bridge | Source: DCF Tab | 2729x1506px (165.2 KB)
+17. chart_30_comps_scatter_ebitda_multiple.png | Relative Valuation — Peer EBITDA Margin vs. NTM EV/EBITDA | Source: Comparable Companies Tab | 2589x1538px (207.7 KB)
+18. chart_31_peer_multiples_comparison.png | Relative Valuation — Peer NTM EV/EBITDA & NTM P/E Multiples | Source: Comparable Companies Tab | 2969x1508px (181.6 KB)
+19. chart_32_valuation_football_field.png | CORE PRIORITY — Valuation Football Field | Source: Valuation Summary Tab | 2796x1566px (274.0 KB)
+
+DISCLOSURE-DRIVEN OMISSIONS (NO FABRICATION):
+- Customer cohort retention / LTV-CAC / ARR charts (chart_09, chart_19, chart_20): Omitted — TJX is a physical off-price retailer that does not disclose customer cohorts or subscription unit economics in SEC filings.
+- Precedent M&A transactions chart: Omitted — No comparable mega-cap global off-price retail M&A transactions exist; M&A is not an active thesis catalyst (assigned 0% weight per initiating-coverage guidelines).
+- Individual country European revenue split (UK vs. Germany vs. Poland vs. Spain): Omitted — FY2026 10-K Note G reports consolidated TJX International (Europe & Australia) without country-level net sales disaggregation.
