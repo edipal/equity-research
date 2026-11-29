@@ -1,6 +1,6 @@
 # Deterministic Equity Research Accuracy Audit Report
 
-- **Generated At (UTC):** `2026-11-29T13:32:17Z`
+- **Generated At (UTC):** `2026-11-29T16:23:03Z`
 - **Overall Status:** `PASS_WITH_WARNINGS`
 - **Mode:** `offline=False`, `use_disk_cache=False`, `cache_used=True`, `pillars=historical,market,consistency`, `tolerance=1.0%`
 - **Companies Audited:** **61**
@@ -9,8 +9,8 @@
 
 | Company Status | Count |
 |---|---:|
-| `PASS` | 33 |
-| `PASS_WITH_WARNINGS` | 28 |
+| `PASS` | 34 |
+| `PASS_WITH_WARNINGS` | 27 |
 | `FAIL` | 0 |
 | `UNVERIFIED` | 0 |
 | `ERROR` | 0 |
@@ -19,7 +19,7 @@
 
 | Pillar | PASS | WARN | FAIL | SKIP | Total |
 |---|---:|---:|---:|---:|---:|
-| `historical` | 3200 | 47 | 0 | 44 | 3291 |
+| `historical` | 3238 | 46 | 0 | 32 | 3316 |
 | `market` | 194 | 3 | 0 | 0 | 197 |
 | `consistency` | 1084 | 16 | 0 | 8 | 1108 |
 
@@ -29,7 +29,7 @@ _Zero hard failures detected across all audited companies._
 
 ## 3. Warnings (`WARN`) for Human Review
 
-Total `WARN` checks: **66**
+Total `WARN` checks: **65**
 
 | Ticker | Pillar | Check ID | Metric | Details |
 |---|---|---|---|---|
@@ -44,11 +44,9 @@ Total `WARN` checks: **66**
 | `BKNG` | `historical` | `HIST.IS.DILUTED_EPS.FY2023A` | diluted_eps (FY2023A) | Model EPS (4.70) matches SEC XBRL (117.40) after verified 25x stock-split adjustment (2026-04-06 (25:1)). |
 | `BKNG` | `historical` | `HIST.IS.DILUTED_EPS.FY2024A` | diluted_eps (FY2024A) | Model EPS (6.91) matches SEC XBRL (172.69) after verified 25x stock-split adjustment (2026-04-06 (25:1)). |
 | `BKNG` | `historical` | `HIST.IS.DILUTED_EPS.FY2025A` | diluted_eps (FY2025A) | Model EPS (6.62) matches SEC XBRL (165.57) after verified 25x stock-split adjustment (2026-04-06 (25:1)). |
-| `BLK` | `historical` | `HIST.LTM.LTM_Q3_26` | LTM/Stub Period (LTM Q3 26) | Stub column 'LTM Q3 26' (Q3 FY2026) post-dates newest XBRL 10-Q (10-Q Q2 FY2024 (end=2024-06-30, filed=2024-08-06)); likely sourced from 8-K earnings release. |
 | `BLK` | `consistency` | `INV.CF_TIEOUT` | Cash Flow Ending Cash Tie-Out to Balance Sheet | CF ending cash ('Ending Cash, Equivalents & Restricted Cash (GAAP)') differs from BS cash ('Cash & Cash Equivalents (incl. CIPs)') in 1/10 column(s): FY2022A (Cash Flow Statement!D32): CF End=7,433.00 vs BS Cash=7,416.00. |
 | `COST` | `consistency` | `INV.EV_BRIDGE` | Enterprise Value Bridge | EV bridge MktCap(488,817.5) + Debt(7,575.0) + Pref/NCI(0.0) - Cash(21,301.0) = 475,091.5 vs stated 488,389.5 (delta 2.72%). |
-| `EW` | `historical` | `HIST.LTM.IS.NET_INCOME.LTM_Q3_26A` | net_income (LTM Q3 26A LTM) | LTM flow 'Net Income from Continuing Operations (GAAP)' (987.70) differs from XBRL LTM (1,021.30) by 3.29%. |
-| `GE` | `historical` | `HIST.IS.NET_INCOME.FY2023A` | net_income (FY2023A) | Differs from latest statutory SEC XBRL by 3.12% (downgraded to WARN: matches earlier SEC filing prior to recast/restatement; issuer reported discontinued operations in period; row/statement declares continuing-ops basis ('GAAP Continuing Net Income Attributable to Common')). |
+| `GE` | `historical` | `HIST.IS.NET_INCOME.FY2023A` | net_income (FY2023A) | Differs from latest statutory SEC XBRL by 3.12% (downgraded to WARN: matches earlier SEC filing prior to recast/restatement). |
 | `GE` | `consistency` | `CONS.FIN_TABLE.RESEARCH_MD` | Financial Table Sync (model vs research_md) | 2/8 FY cells differ >1.5% vs research_md: fcf FY2024 (research_md=6,129.00 vs model=4,898.00, 25.13%); fcf FY2025 (research_md=7,668.00 vs model=7,393.00, 3.72%). |
 | `GE` | `consistency` | `INV.SBC_CONSISTENCY` | GAAP / Non-GAAP & SBC Labeling | Deliverable(s) ['valuation_md', 'thesis_md'] reference Non-GAAP/Adjusted metrics without explicit GAAP label. |
 | `HLT` | `consistency` | `INV.SBC_CONSISTENCY` | GAAP / Non-GAAP & SBC Labeling | Deliverable(s) ['thesis_md'] reference Non-GAAP/Adjusted metrics without explicit GAAP label. |
@@ -75,9 +73,10 @@ Total `WARN` checks: **66**
 | `PLD` | `historical` | `HIST.LTM.LTM_Q3_2026` | LTM/Stub Period (LTM Q3 2026) | Stub column 'LTM Q3 2026' (Q3 FY2026) post-dates newest XBRL 10-Q (10-Q Q1 FY2026 (end=2026-03-31, filed=2026-04-30)); likely sourced from 8-K earnings release. |
 | `PLD` | `consistency` | `INV.SBC_CONSISTENCY` | GAAP / Non-GAAP & SBC Labeling | Deliverable(s) ['thesis_md'] reference Non-GAAP/Adjusted metrics without explicit GAAP label. |
 | `ROST` | `historical` | `HIST.LTM.LTM_Q3_FY26A` | LTM/Stub Period (LTM Q3 FY26A) | Stub column 'LTM Q3 FY26A' (Q3 FY2026) post-dates newest XBRL 10-Q (10-Q Q2 FY2026 (end=2026-08-01, filed=2026-09-01)); likely sourced from 8-K earnings release. |
+| `SAF.PA` | `historical` | `HIST.NONSEC.IS.OPERATING_INCOME.FY2025` | operating_income (FY2025) | Differs from yfinance (Operating Income) by 4.25% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
+| `SAF.PA` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2023` | diluted_eps (FY2023) | Self-attested audited_financials.json matches model (8.07 vs audited 8.07), overriding yfinance vendor value (Diluted EPS=4.70, delta 71.70%); independent primary filing verification required. |
 | `SAP` | `historical` | `HIST.LTM.LTM_Q3_26` | LTM/Stub Period (LTM Q3 26) | Stub column 'LTM Q3 26' cannot be verified against XBRL 10-Q (foreign 6-K filer or 8-K-only press release). |
 | `SCHW` | `consistency` | `INV.SBC_CONSISTENCY` | GAAP / Non-GAAP & SBC Labeling | Deliverable(s) ['thesis_md'] reference Non-GAAP/Adjusted metrics without explicit GAAP label. |
-| `SNPS` | `historical` | `HIST.IS.NET_INCOME.FY2024A` | net_income (FY2024A) | Differs from latest statutory SEC XBRL by 1.91% (downgraded to WARN: issuer reported discontinued operations in period; row/statement declares continuing-ops basis ('Net Income from Continuing Operations')). |
 | `SPGI` | `historical` | `HIST.IS.REVENUE.FY2023A` | revenue (FY2023A) | Differs from latest statutory SEC XBRL by 11.87% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
 | `SPGI` | `historical` | `HIST.IS.REVENUE.FY2024A` | revenue (FY2024A) | Differs from latest statutory SEC XBRL by 11.32% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
 | `SPGI` | `historical` | `HIST.IS.REVENUE.FY2025A` | revenue (FY2025A) | Differs from latest statutory SEC XBRL by 11.39% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
@@ -114,14 +113,14 @@ Total `WARN` checks: **66**
 | `AVGO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 66 | 0 | 0 | 0 |
 | `AZN` | `PASS_WITH_WARNINGS` | `USD` | `ifrs-full` | `2026-11-27` | 63 | 1 | 0 | 0 |
 | `BKNG` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 68 | 4 | 0 | 1 |
-| `BLK` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 55 | 2 | 0 | 13 |
+| `BLK` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 83 | 1 | 0 | 1 |
 | `BRK-A` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 48 | 0 | 0 | 3 |
 | `CME` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 1 |
 | `COST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 96 | 1 | 0 | 0 |
 | `CP` | `PASS` | `CAD` | `us-gaap` | `2026-11-27` | 70 | 0 | 0 | 0 |
 | `CTAS` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 82 | 0 | 0 | 0 |
 | `EQIX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 1 |
-| `EW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 75 | 1 | 0 | 0 |
+| `EW` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 76 | 0 | 0 | 0 |
 | `FTNT` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 91 | 0 | 0 | 0 |
 | `GE` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 41 | 3 | 0 | 1 |
 | `GOOGL` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 67 | 0 | 0 | 1 |
@@ -149,17 +148,17 @@ Total `WARN` checks: **66**
 | `PGR` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 60 | 0 | 0 | 2 |
 | `PLD` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 67 | 2 | 0 | 1 |
 | `ROST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 90 | 1 | 0 | 1 |
-| `SAF.PA` | `PASS` | `EUR` | `non-sec` | `2026-11-28` | 58 | 0 | 0 | 0 |
+| `SAF.PA` | `PASS_WITH_WARNINGS` | `EUR` | `non-sec` | `2026-11-28` | 56 | 2 | 0 | 0 |
 | `SAP` | `PASS_WITH_WARNINGS` | `EUR` | `ifrs-full` | `2026-11-27` | 55 | 1 | 0 | 0 |
 | `SCHW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 83 | 1 | 0 | 2 |
 | `SHOP` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 0 |
-| `SNPS` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 68 | 1 | 0 | 0 |
+| `SNPS` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 69 | 0 | 0 | 0 |
 | `SPGI` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 38 | 14 | 0 | 0 |
 | `SPOT` | `PASS_WITH_WARNINGS` | `EUR` | `ifrs-full` | `2026-11-27` | 74 | 2 | 0 | 0 |
 | `SYK` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 72 | 0 | 0 | 0 |
 | `TJX` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 97 | 1 | 0 | 1 |
 | `TMO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 68 | 0 | 0 | 2 |
-| `TSM` | `PASS` | `TWD` | `ifrs-full` | `2026-11-28` | 72 | 0 | 0 | 13 |
+| `TSM` | `PASS` | `TWD` | `ifrs-full` | `2026-11-28` | 82 | 0 | 0 | 13 |
 | `V` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 1 | 0 | 1 |
 | `VEEV` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 0 | 0 | 1 |
 | `VRTX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 72 | 0 | 0 | 0 |

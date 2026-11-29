@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "status": "PASS_WITH_WARNINGS",
-  "generated_at": "2026-11-29T13:32:17Z",
+  "generated_at": "2026-11-29T16:23:03Z",
   "mode": {
     "offline": false,
     "use_disk_cache": false,
@@ -17,13 +17,13 @@
   },
   "summary": {
     "companies": 61,
-    "pass": 4478,
-    "warn": 66,
+    "pass": 4516,
+    "warn": 65,
     "fail": 0,
-    "skip": 52,
+    "skip": 40,
     "company_statuses": {
-      "PASS": 33,
-      "PASS_WITH_WARNINGS": 28,
+      "PASS": 34,
+      "PASS_WITH_WARNINGS": 27,
       "FAIL": 0,
       "UNVERIFIED": 0,
       "ERROR": 0
@@ -12171,8 +12171,8 @@
         "research_md": "research/companies/BLK/reports/BLK_Research_Document_2026-11-28.md",
         "thesis_md": "research/companies/BLK/thesis.md",
         "docx": "research/companies/BLK/reports/BLK_Initiation_Report_2026-11-28.docx",
-        "companyfacts": "research/companies/BLK/data/sec_companyfacts_0001364742.json",
-        "submissions": "research/companies/BLK/data/sec_submissions_0001364742.json",
+        "companyfacts": "research/companies/BLK/data/sec_companyfacts_0002012383.json",
+        "submissions": "research/companies/BLK/data/sec_submissions_0002012383.json",
         "manifest": null
       },
       "metadata": {
@@ -12185,13 +12185,13 @@
         "sec_filer": true,
         "total_formulas": 1382,
         "uncached_formulas": 0,
-        "cik": "0001364742"
+        "cik": "0002012383"
       },
       "counts": {
-        "pass": 55,
-        "warn": 2,
+        "pass": 83,
+        "warn": 1,
         "fail": 0,
-        "skip": 13
+        "skip": 1
       },
       "checks": [
         {
@@ -12222,7 +12222,7 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!D11",
-            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
@@ -12238,25 +12238,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!E11",
-            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.IS.REVENUE.MISSING_XBRL",
+          "id": "HIST.IS.REVENUE.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "revenue (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "revenue (FY2024A)",
+          "expected": 20407.0,
+          "actual": 20407.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Income Statement!Row11",
-            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax,Revenues"
+            "model": "Income Statement!F11",
+            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'revenue' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.IS.REVENUE.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "revenue (FY2025A)",
+          "expected": 24216.0,
+          "actual": 24216.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Income Statement!G11",
+            "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.IS.OPERATING_INCOME.FY2021A",
@@ -12286,7 +12302,7 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!D24",
-            "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
@@ -12302,25 +12318,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!E24",
-            "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.IS.OPERATING_INCOME.MISSING_XBRL",
+          "id": "HIST.IS.OPERATING_INCOME.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "operating_income (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "operating_income (FY2024A)",
+          "expected": 7574.0,
+          "actual": 7574.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Income Statement!Row24",
-            "ground_truth": "us-gaap:OperatingIncomeLoss"
+            "model": "Income Statement!F24",
+            "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'operating_income' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.IS.OPERATING_INCOME.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "operating_income (FY2025A)",
+          "expected": 7045.0,
+          "actual": 7045.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Income Statement!G24",
+            "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.IS.PRETAX_INCOME.FY2021A",
@@ -12350,7 +12382,7 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!D32",
-            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
@@ -12366,25 +12398,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!E32",
-            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.IS.PRETAX_INCOME.MISSING_XBRL",
+          "id": "HIST.IS.PRETAX_INCOME.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "pretax_income (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "pretax_income (FY2024A)",
+          "expected": 8295.0,
+          "actual": 8295.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Income Statement!Row32",
-            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest,IncomeLossFromContinuingOperationsBeforeIncomeTaxesMinorityInterestAndIncomeLossFromEquityMethodInvestments"
+            "model": "Income Statement!F32",
+            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'pretax_income' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.IS.PRETAX_INCOME.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "pretax_income (FY2025A)",
+          "expected": 7619.0,
+          "actual": 7619.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Income Statement!G32",
+            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.IS.INCOME_TAX.FY2021A",
@@ -12414,7 +12462,7 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!D33",
-            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
@@ -12430,25 +12478,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!E33",
-            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.IS.INCOME_TAX.MISSING_XBRL",
+          "id": "HIST.IS.INCOME_TAX.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "income_tax (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "income_tax (FY2024A)",
+          "expected": 1783.0,
+          "actual": 1783.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Income Statement!Row33",
-            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit"
+            "model": "Income Statement!F33",
+            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'income_tax' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.IS.INCOME_TAX.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "income_tax (FY2025A)",
+          "expected": 1677.0,
+          "actual": 1677.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Income Statement!G33",
+            "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.IS.NET_INCOME.FY2021A",
@@ -12478,9 +12542,9 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!D35",
-            "ground_truth": "us-gaap:ProfitLoss (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:ProfitLoss (10-K filed 2025-02-25, end=2022-12-31)"
           },
-          "message": "Matches alternate SEC XBRL tag (us-gaap:ProfitLoss (10-K filed 2024-02-23, end=2022-12-31)) within 0.00%."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:ProfitLoss (10-K filed 2025-02-25, end=2022-12-31)) within 0.00%."
         },
         {
           "id": "HIST.IS.NET_INCOME.FY2023A",
@@ -12494,25 +12558,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!E35",
-            "ground_truth": "us-gaap:ProfitLoss (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:ProfitLoss (10-K filed 2026-02-25, end=2023-12-31)"
           },
-          "message": "Matches alternate SEC XBRL tag (us-gaap:ProfitLoss (10-K filed 2024-02-23, end=2023-12-31)) within 0.00%."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:ProfitLoss (10-K filed 2026-02-25, end=2023-12-31)) within 0.00%."
         },
         {
-          "id": "HIST.IS.NET_INCOME.MISSING_XBRL",
+          "id": "HIST.IS.NET_INCOME.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "net_income (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "net_income (FY2024A)",
+          "expected": 6512.0,
+          "actual": 6512.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Income Statement!Row35",
-            "ground_truth": "us-gaap:NetIncomeLoss,ProfitLoss"
+            "model": "Income Statement!F35",
+            "ground_truth": "us-gaap:ProfitLoss (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'net_income' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:ProfitLoss (10-K filed 2026-02-25, end=2024-12-31)) within 0.00%."
+        },
+        {
+          "id": "HIST.IS.NET_INCOME.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "net_income (FY2025A)",
+          "expected": 5942.0,
+          "actual": 5942.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Income Statement!G35",
+            "ground_truth": "us-gaap:ProfitLoss (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches alternate SEC XBRL tag (us-gaap:ProfitLoss (10-K filed 2026-02-25, end=2025-12-31)) within 0.00%."
         },
         {
           "id": "HIST.IS.DILUTED_EPS.FY2021A",
@@ -12542,7 +12622,7 @@
           "tolerance": "1.0% / 0.02",
           "sources": {
             "model": "Income Statement!D42",
-            "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.02%."
         },
@@ -12558,25 +12638,41 @@
           "tolerance": "1.0% / 0.02",
           "sources": {
             "model": "Income Statement!E42",
-            "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.IS.DILUTED_EPS.MISSING_XBRL",
+          "id": "HIST.IS.DILUTED_EPS.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "diluted_eps (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "diluted_eps (FY2024A)",
+          "expected": 42.01,
+          "actual": 42.0119,
+          "delta_abs": 0.001873,
+          "delta_pct": 4.5e-05,
+          "tolerance": "1.0% / 0.02",
           "sources": {
-            "model": "Income Statement!Row42",
-            "ground_truth": "us-gaap:EarningsPerShareDiluted,IncomeLossFromContinuingOperationsPerDilutedShare"
+            "model": "Income Statement!F42",
+            "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'diluted_eps' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.IS.DILUTED_EPS.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "diluted_eps (FY2025A)",
+          "expected": 35.31,
+          "actual": 35.3014,
+          "delta_abs": -0.008571,
+          "delta_pct": 0.000243,
+          "tolerance": "1.0% / 0.02",
+          "sources": {
+            "model": "Income Statement!G42",
+            "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.02%."
         },
         {
           "id": "HIST.BS.CASH.FY2021A",
@@ -12622,25 +12718,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Balance Sheet!E6",
-            "ground_truth": "us-gaap:CashAndCashEquivalentsAtCarryingValue (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:CashAndCashEquivalentsAtCarryingValue (10-K filed 2025-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.BS.CASH.MISSING_XBRL",
+          "id": "HIST.BS.CASH.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "cash (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "cash (FY2024A)",
+          "expected": 12762.0,
+          "actual": 12762.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Balance Sheet!Row6",
-            "ground_truth": "us-gaap:CashAndCashEquivalentsAtCarryingValue,CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents"
+            "model": "Balance Sheet!F6",
+            "ground_truth": "us-gaap:CashAndCashEquivalentsAtCarryingValue (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'cash' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.BS.CASH.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (FY2025A)",
+          "expected": 11468.0,
+          "actual": 11468.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Balance Sheet!G6",
+            "ground_truth": "us-gaap:CashAndCashEquivalentsAtCarryingValue (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.BS.TOTAL_ASSETS.FY2021A",
@@ -12686,25 +12798,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Balance Sheet!E15",
-            "ground_truth": "us-gaap:Assets (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:Assets (10-K filed 2025-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_ASSETS.MISSING_XBRL",
+          "id": "HIST.BS.TOTAL_ASSETS.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "total_assets (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "total_assets (FY2024A)",
+          "expected": 138615.0,
+          "actual": 138615.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Balance Sheet!Row15",
-            "ground_truth": "us-gaap:Assets"
+            "model": "Balance Sheet!F15",
+            "ground_truth": "us-gaap:Assets (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'total_assets' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.BS.TOTAL_ASSETS.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_assets (FY2025A)",
+          "expected": 169998.0,
+          "actual": 169998.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Balance Sheet!G15",
+            "ground_truth": "us-gaap:Assets (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.BS.TOTAL_LIABILITIES.FY2021A",
@@ -12750,25 +12878,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Balance Sheet!E26",
-            "ground_truth": "us-gaap:Liabilities (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:Liabilities (10-K filed 2025-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_LIABILITIES.MISSING_XBRL",
+          "id": "HIST.BS.TOTAL_LIABILITIES.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "total_liabilities (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "total_liabilities (FY2024A)",
+          "expected": 89260.0,
+          "actual": 89260.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Balance Sheet!Row26",
-            "ground_truth": "us-gaap:Liabilities"
+            "model": "Balance Sheet!F26",
+            "ground_truth": "us-gaap:Liabilities (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'total_liabilities' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.BS.TOTAL_LIABILITIES.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_liabilities (FY2025A)",
+          "expected": 108456.0,
+          "actual": 108456.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Balance Sheet!G26",
+            "ground_truth": "us-gaap:Liabilities (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.CF.CAPEX.FY2021A",
@@ -12798,7 +12942,7 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Cash Flow Statement!D16",
-            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
@@ -12814,25 +12958,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Cash Flow Statement!E16",
-            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.CF.CAPEX.MISSING_XBRL",
+          "id": "HIST.CF.CAPEX.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "capex (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "capex (FY2024A)",
+          "expected": 255.0,
+          "actual": -255.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Cash Flow Statement!Row16",
-            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment,PaymentsToAcquireProductiveAssets"
+            "model": "Cash Flow Statement!F16",
+            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'capex' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.CF.CAPEX.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "capex (FY2025A)",
+          "expected": 375.0,
+          "actual": -375.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Cash Flow Statement!G16",
+            "ground_truth": "us-gaap:PaymentsToAcquirePropertyPlantAndEquipment (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.CF.SBC.FY2021A",
@@ -12862,7 +13022,7 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Cash Flow Statement!D8",
-            "ground_truth": "us-gaap:ShareBasedCompensation (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:ShareBasedCompensation (10-K filed 2025-02-25, end=2022-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
@@ -12878,25 +13038,41 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Cash Flow Statement!E8",
-            "ground_truth": "us-gaap:ShareBasedCompensation (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:ShareBasedCompensation (10-K filed 2026-02-25, end=2023-12-31)"
           },
           "message": "Matches SEC XBRL within 0.00%."
         },
         {
-          "id": "HIST.CF.SBC.MISSING_XBRL",
+          "id": "HIST.CF.SBC.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "sbc (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "sbc (FY2024A)",
+          "expected": 753.0,
+          "actual": 753.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Cash Flow Statement!Row8",
-            "ground_truth": "us-gaap:ShareBasedCompensation,AllocatedShareBasedCompensationExpense"
+            "model": "Cash Flow Statement!F8",
+            "ground_truth": "us-gaap:ShareBasedCompensation (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'sbc' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches SEC XBRL within 0.00%."
+        },
+        {
+          "id": "HIST.CF.SBC.FY2025A",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "sbc (FY2025A)",
+          "expected": 1307.0,
+          "actual": 1307.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
+          "sources": {
+            "model": "Cash Flow Statement!G8",
+            "ground_truth": "us-gaap:ShareBasedCompensation (10-K filed 2026-02-25, end=2025-12-31)"
+          },
+          "message": "Matches SEC XBRL within 0.00%."
         },
         {
           "id": "HIST.CF.DA.FY2021A",
@@ -12926,9 +13102,9 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Cash Flow Statement!D7",
-            "ground_truth": "us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2024-02-23, end=2022-12-31)"
+            "ground_truth": "us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2025-02-25, end=2022-12-31)"
           },
-          "message": "Matches alternate SEC XBRL tag (us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2024-02-23, end=2022-12-31)) within 0.00%."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2025-02-25, end=2022-12-31)) within 0.00%."
         },
         {
           "id": "HIST.CF.DA.FY2023A",
@@ -12942,41 +13118,105 @@
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Cash Flow Statement!E7",
-            "ground_truth": "us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2024-02-23, end=2023-12-31)"
+            "ground_truth": "us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2026-02-25, end=2023-12-31)"
           },
-          "message": "Matches alternate SEC XBRL tag (us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2024-02-23, end=2023-12-31)) within 0.00%."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2026-02-25, end=2023-12-31)) within 0.00%."
         },
         {
-          "id": "HIST.CF.DA.MISSING_XBRL",
+          "id": "HIST.CF.DA.FY2024A",
           "pillar": "historical",
-          "severity": "SKIP",
-          "metric": "da (FY2024A, FY2025A)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "da (FY2024A)",
+          "expected": 529.0,
+          "actual": 529.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Cash Flow Statement!Row7",
-            "ground_truth": "us-gaap:DepreciationDepletionAndAmortization,DepreciationAndAmortization"
+            "model": "Cash Flow Statement!F7",
+            "ground_truth": "us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2026-02-25, end=2024-12-31)"
           },
-          "message": "No matching SEC XBRL fact found for modeled metric 'da' in historical period(s): FY2024A, FY2025A."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2026-02-25, end=2024-12-31)) within 0.00%."
         },
         {
-          "id": "HIST.LTM.LTM_Q3_26",
+          "id": "HIST.CF.DA.FY2025A",
           "pillar": "historical",
-          "severity": "WARN",
-          "metric": "LTM/Stub Period (LTM Q3 26)",
-          "expected": null,
-          "actual": null,
-          "delta_abs": null,
-          "delta_pct": null,
-          "tolerance": "",
+          "severity": "PASS",
+          "metric": "da (FY2025A)",
+          "expected": 1126.0,
+          "actual": 1126.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.0% / 2.0",
           "sources": {
-            "model": "Income Statement!Col8",
-            "ground_truth": "10-Q Q2 FY2024 (end=2024-06-30, filed=2024-08-06)"
+            "model": "Cash Flow Statement!G7",
+            "ground_truth": "us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2026-02-25, end=2025-12-31)"
           },
-          "message": "Stub column 'LTM Q3 26' (Q3 FY2026) post-dates newest XBRL 10-Q (10-Q Q2 FY2024 (end=2024-06-30, filed=2024-08-06)); likely sourced from 8-K earnings release."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:DepreciationAmortizationAndAccretionNet (10-K filed 2026-02-25, end=2025-12-31)) within 0.00%."
+        },
+        {
+          "id": "HIST.LTM.BS.TOTAL_ASSETS.LTM_Q3_26",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_assets (LTM Q3 26 10-Q)",
+          "expected": 177898.0,
+          "actual": 177898.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.5% / 2.5",
+          "sources": {
+            "model": "Balance Sheet!H15",
+            "ground_truth": "us-gaap:Assets (10-Q end=2026-09-30, filed=2026-11-04)"
+          },
+          "message": "10-Q BS instant matches within 0.00%."
+        },
+        {
+          "id": "HIST.LTM.BS.CASH.LTM_Q3_26",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (LTM Q3 26 10-Q)",
+          "expected": 12877.0,
+          "actual": 12877.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.5% / 2.5",
+          "sources": {
+            "model": "Balance Sheet!H6",
+            "ground_truth": "us-gaap:CashAndCashEquivalentsAtCarryingValue (10-Q end=2026-09-30, filed=2026-11-04)"
+          },
+          "message": "10-Q BS instant matches within 0.00%."
+        },
+        {
+          "id": "HIST.LTM.IS.REVENUE.LTM_Q3_26",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "revenue (LTM Q3 26 LTM)",
+          "expected": 28542.0,
+          "actual": 28542.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.5% / 2.5",
+          "sources": {
+            "model": "Income Statement!H11",
+            "ground_truth": "LTM(FY2025 + YTD RevenueFromContractWithCustomerExcludingAssessedTax (10-Q end=2026-09-30) vs RevenueFromContractWithCustomerExcludingAssessedTax (10-Q end=2025-09-30))"
+          },
+          "message": "LTM flow matches Prior_FY + YTD_Curr - YTD_Prior within 0.00%."
+        },
+        {
+          "id": "HIST.LTM.IS.NET_INCOME.LTM_Q3_26",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "net_income (LTM Q3 26 LTM)",
+          "expected": 7523.0,
+          "actual": 7523.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "1.5% / 2.5",
+          "sources": {
+            "model": "Income Statement!H35",
+            "ground_truth": "LTM(FY2025 + YTD ProfitLoss (10-Q end=2026-09-30) vs ProfitLoss (10-Q end=2025-09-30))"
+          },
+          "message": "LTM flow matches Prior_FY + YTD_Curr - YTD_Prior within 0.00%."
         },
         {
           "id": "MKT.PRICE",
@@ -20893,7 +21133,7 @@
     },
     {
       "ticker": "EW",
-      "status": "PASS_WITH_WARNINGS",
+      "status": "PASS",
       "artifacts": {
         "model": "research/companies/EW/models/EW_Financial_Model_2026-11-28.xlsx",
         "valuation_md": "research/companies/EW/reports/EW_Valuation_Analysis_2026-11-28.md",
@@ -20917,8 +21157,8 @@
         "cik": "0001099800"
       },
       "counts": {
-        "pass": 75,
-        "warn": 1,
+        "pass": 76,
+        "warn": 0,
         "fail": 0,
         "skip": 0
       },
@@ -21774,18 +22014,18 @@
         {
           "id": "HIST.LTM.IS.NET_INCOME.LTM_Q3_26A",
           "pillar": "historical",
-          "severity": "WARN",
+          "severity": "PASS",
           "metric": "net_income (LTM Q3 26A LTM)",
-          "expected": 1021.3,
+          "expected": 987.7,
           "actual": 987.7,
-          "delta_abs": -33.6,
-          "delta_pct": 0.032899,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
           "tolerance": "1.5% / 2.5",
           "sources": {
             "model": "Income Statement!F29",
-            "ground_truth": "LTM(FY2025 + YTD NetIncomeLoss (10-Q end=2026-09-30) vs NetIncomeLoss (10-Q end=2025-09-30))"
+            "ground_truth": "LTM(FY2025 + YTD IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest (10-Q end=2026-09-30) vs IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest (10-Q end=2025-09-30))"
           },
-          "message": "LTM flow 'Net Income from Continuing Operations (GAAP)' (987.70) differs from XBRL LTM (1,021.30) by 3.29%."
+          "message": "LTM flow matches Prior_FY + YTD_Curr - YTD_Prior within 0.00%."
         },
         {
           "id": "MKT.PRICE",
@@ -23817,7 +24057,7 @@
             "model": "Income Statement!B27",
             "ground_truth": "us-gaap:IncomeLossFromContinuingOperations (10-K filed 2026-01-29, end=2023-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 3.12% (downgraded to WARN: matches earlier SEC filing prior to recast/restatement; issuer reported discontinued operations in period; row/statement declares continuing-ops basis ('GAAP Continuing Net Income Attributable to Common'))."
+          "message": "Differs from latest statutory SEC XBRL by 3.12% (downgraded to WARN: matches earlier SEC filing prior to recast/restatement)."
         },
         {
           "id": "HIST.IS.NET_INCOME.FY2024A",
@@ -24096,16 +24336,16 @@
           "pillar": "historical",
           "severity": "PASS",
           "metric": "net_income (LTM Q3 26A LTM)",
-          "expected": 9103.0,
+          "expected": 9223.0,
           "actual": 9201.0,
-          "delta_abs": 98.0,
-          "delta_pct": 0.010766,
+          "delta_abs": -22.0,
+          "delta_pct": 0.002385,
           "tolerance": "1.5% / 2.5",
           "sources": {
             "model": "Income Statement!E27",
-            "ground_truth": "LTM(FY2025 + YTD NetIncomeLoss (10-Q end=2026-09-30) vs NetIncomeLoss (10-Q end=2025-09-30))"
+            "ground_truth": "LTM(FY2025 + YTD IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest (10-Q end=2026-09-30) vs IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest (10-Q end=2025-09-30))"
           },
-          "message": "LTM flow matches Prior_FY + YTD_Curr - YTD_Prior within 1.08%."
+          "message": "LTM flow matches Prior_FY + YTD_Curr - YTD_Prior within 0.24%."
         },
         {
           "id": "MKT.PRICE",
@@ -56503,7 +56743,7 @@
     },
     {
       "ticker": "SAF.PA",
-      "status": "PASS",
+      "status": "PASS_WITH_WARNINGS",
       "artifacts": {
         "model": "research/companies/SAF.PA/models/SAF_Financial_Model_2026-11-28.xlsx",
         "valuation_md": "research/companies/SAF.PA/reports/SAF_Valuation_Analysis_2026-11-28.md",
@@ -56526,14 +56766,14 @@
         "uncached_formulas": 0
       },
       "counts": {
-        "pass": 58,
-        "warn": 0,
+        "pass": 56,
+        "warn": 2,
         "fail": 0,
         "skip": 0
       },
       "checks": [
         {
-          "id": "HIST.IS.REVENUE.FY2022",
+          "id": "HIST.NONSEC.IS.REVENUE.FY2022",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "revenue (FY2022)",
@@ -56541,63 +56781,16 @@
           "actual": 19523.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!C43",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Revenue (2022-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Revenue) within 0.00%."
         },
         {
-          "id": "HIST.IS.OPERATING_INCOME.FY2022",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "operating_income (FY2022)",
-          "expected": 2493.0,
-          "actual": 2493.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Income Statement!C44",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.NET_INCOME.FY2022",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "net_income (FY2022)",
-          "expected": -2459.0,
-          "actual": -2459.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Income Statement!C46",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.DILUTED_EPS.FY2022",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "diluted_eps (FY2022)",
-          "expected": -5.76,
-          "actual": -5.76,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 0.02",
-          "sources": {
-            "model": "Income Statement!C47",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.REVENUE.FY2023",
+          "id": "HIST.NONSEC.IS.REVENUE.FY2023",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "revenue (FY2023)",
@@ -56605,63 +56798,16 @@
           "actual": 23651.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!D43",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Revenue (2023-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Revenue) within 0.00%."
         },
         {
-          "id": "HIST.IS.OPERATING_INCOME.FY2023",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "operating_income (FY2023)",
-          "expected": 3309.0,
-          "actual": 3309.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Income Statement!D44",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.NET_INCOME.FY2023",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "net_income (FY2023)",
-          "expected": 3444.0,
-          "actual": 3444.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Income Statement!D46",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.DILUTED_EPS.FY2023",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "diluted_eps (FY2023)",
-          "expected": 8.07,
-          "actual": 8.07,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 0.02",
-          "sources": {
-            "model": "Income Statement!D47",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.REVENUE.FY2024",
+          "id": "HIST.NONSEC.IS.REVENUE.FY2024",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "revenue (FY2024)",
@@ -56669,63 +56815,16 @@
           "actual": 27716.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!E43",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Revenue (2024-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Revenue) within 0.00%."
         },
         {
-          "id": "HIST.IS.OPERATING_INCOME.FY2024",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "operating_income (FY2024)",
-          "expected": 4186.0,
-          "actual": 4186.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Income Statement!E44",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.NET_INCOME.FY2024",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "net_income (FY2024)",
-          "expected": -667.0,
-          "actual": -667.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Income Statement!E46",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.DILUTED_EPS.FY2024",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "diluted_eps (FY2024)",
-          "expected": -1.6,
-          "actual": -1.6,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 0.02",
-          "sources": {
-            "model": "Income Statement!E47",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.IS.REVENUE.FY2025",
+          "id": "HIST.NONSEC.IS.REVENUE.FY2025",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "revenue (FY2025)",
@@ -56733,31 +56832,135 @@
           "actual": 31189.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!F43",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Revenue (2025-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Revenue) within 0.00%."
         },
         {
-          "id": "HIST.IS.OPERATING_INCOME.FY2025",
+          "id": "HIST.NONSEC.IS.OPERATING_INCOME.FY2022",
           "pillar": "historical",
           "severity": "PASS",
-          "metric": "operating_income (FY2025)",
-          "expected": 4787.0,
-          "actual": 4787.0,
+          "metric": "operating_income (FY2022)",
+          "expected": 2493.0,
+          "actual": 2493.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
-            "model": "Income Statement!F44",
-            "ground_truth": "audited_financials.json"
+            "model": "Income Statement!C44",
+            "ground_truth": "yfinance:SAF.PA:Total Operating Income As Reported (2022-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Operating Income As Reported) within 0.00%."
         },
         {
-          "id": "HIST.IS.NET_INCOME.FY2025",
+          "id": "HIST.NONSEC.IS.OPERATING_INCOME.FY2023",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "operating_income (FY2023)",
+          "expected": 3309.0,
+          "actual": 3309.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!D44",
+            "ground_truth": "yfinance:SAF.PA:Total Operating Income As Reported (2023-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Operating Income As Reported) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.OPERATING_INCOME.FY2024",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "operating_income (FY2024)",
+          "expected": 4192.0,
+          "actual": 4186.0,
+          "delta_abs": -6.0,
+          "delta_pct": 0.001431,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!E44",
+            "ground_truth": "yfinance:SAF.PA:Total Operating Income As Reported (2024-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Operating Income As Reported) within 0.14%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.OPERATING_INCOME.FY2025",
+          "pillar": "historical",
+          "severity": "WARN",
+          "metric": "operating_income (FY2025)",
+          "expected": 4592.0,
+          "actual": 4787.0,
+          "delta_abs": 195.0,
+          "delta_pct": 0.042465,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!F44",
+            "ground_truth": "yfinance:SAF.PA:Operating Income (2025-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Differs from yfinance (Operating Income) by 4.25% (within 2.5%\u201310.0% non-SEC vendor taxonomy buffer)."
+        },
+        {
+          "id": "HIST.NONSEC.IS.NET_INCOME.FY2022",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "net_income (FY2022)",
+          "expected": -2459.0,
+          "actual": -2459.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!C46",
+            "ground_truth": "yfinance:SAF.PA:Net Income (2022-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Net Income) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.NET_INCOME.FY2023",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "net_income (FY2023)",
+          "expected": 3444.0,
+          "actual": 3444.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!D46",
+            "ground_truth": "yfinance:SAF.PA:Net Income (2023-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Net Income) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.NET_INCOME.FY2024",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "net_income (FY2024)",
+          "expected": -667.0,
+          "actual": -667.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!E46",
+            "ground_truth": "yfinance:SAF.PA:Net Income (2024-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Net Income) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.NET_INCOME.FY2025",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "net_income (FY2025)",
@@ -56765,15 +56968,67 @@
           "actual": 7177.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!F46",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Net Income (2025-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Net Income) within 0.00%."
         },
         {
-          "id": "HIST.IS.DILUTED_EPS.FY2025",
+          "id": "HIST.NONSEC.IS.DILUTED_EPS.FY2022",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "diluted_eps (FY2022)",
+          "expected": -5.76,
+          "actual": -5.76,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!C47",
+            "ground_truth": "yfinance:SAF.PA:Diluted EPS (2022-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Diluted EPS) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.DILUTED_EPS.FY2023",
+          "pillar": "historical",
+          "severity": "WARN",
+          "metric": "diluted_eps (FY2023)",
+          "expected": 4.7,
+          "actual": 8.07,
+          "delta_abs": 3.37,
+          "delta_pct": 0.717021,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!D47",
+            "ground_truth": "yfinance:SAF.PA:Diluted EPS (2023-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Self-attested audited_financials.json matches model (8.07 vs audited 8.07), overriding yfinance vendor value (Diluted EPS=4.70, delta 71.70%); independent primary filing verification required."
+        },
+        {
+          "id": "HIST.NONSEC.IS.DILUTED_EPS.FY2024",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "diluted_eps (FY2024)",
+          "expected": -1.6,
+          "actual": -1.6,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!E47",
+            "ground_truth": "yfinance:SAF.PA:Diluted EPS (2024-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Diluted EPS) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.IS.DILUTED_EPS.FY2025",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "diluted_eps (FY2025)",
@@ -56781,31 +57036,16 @@
           "actual": 17.17,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 0.02",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!F47",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Diluted EPS (2025-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Diluted EPS) within 0.00%."
         },
         {
-          "id": "HIST.BS.CASH.FY2022",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "cash (FY2022)",
-          "expected": 6687.0,
-          "actual": 6687.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!C19",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_ASSETS.FY2022",
+          "id": "HIST.NONSEC.BS.TOTAL_ASSETS.FY2022",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "total_assets (FY2022)",
@@ -56813,63 +57053,16 @@
           "actual": 46828.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Balance Sheet!C22",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Assets (2022-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Assets) within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_EQUITY.FY2022",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "total_equity (FY2022)",
-          "expected": 10866.0,
-          "actual": 10866.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!C25",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_LIABILITIES.FY2022",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "total_liabilities (FY2022)",
-          "expected": 35962.0,
-          "actual": 35962.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!C38",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.CASH.FY2023",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "cash (FY2023)",
-          "expected": 6676.0,
-          "actual": 6676.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!D19",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_ASSETS.FY2023",
+          "id": "HIST.NONSEC.BS.TOTAL_ASSETS.FY2023",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "total_assets (FY2023)",
@@ -56877,63 +57070,16 @@
           "actual": 50468.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Balance Sheet!D22",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Assets (2023-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Assets) within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_EQUITY.FY2023",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "total_equity (FY2023)",
-          "expected": 12088.0,
-          "actual": 12088.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!D25",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_LIABILITIES.FY2023",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "total_liabilities (FY2023)",
-          "expected": 38380.0,
-          "actual": 38380.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!D38",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.CASH.FY2024",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "cash (FY2024)",
-          "expected": 6514.0,
-          "actual": 6514.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!E19",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_ASSETS.FY2024",
+          "id": "HIST.NONSEC.BS.TOTAL_ASSETS.FY2024",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "total_assets (FY2024)",
@@ -56941,63 +57087,16 @@
           "actual": 55012.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Balance Sheet!E22",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Assets (2024-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Assets) within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_EQUITY.FY2024",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "total_equity (FY2024)",
-          "expected": 10725.0,
-          "actual": 10725.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!E25",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_LIABILITIES.FY2024",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "total_liabilities (FY2024)",
-          "expected": 44287.0,
-          "actual": 44287.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!E38",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.CASH.FY2025",
-          "pillar": "historical",
-          "severity": "PASS",
-          "metric": "cash (FY2025)",
-          "expected": 6789.0,
-          "actual": 6789.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
-          "sources": {
-            "model": "Balance Sheet!F19",
-            "ground_truth": "audited_financials.json"
-          },
-          "message": "Matches audited financials within 0.00%."
-        },
-        {
-          "id": "HIST.BS.TOTAL_ASSETS.FY2025",
+          "id": "HIST.NONSEC.BS.TOTAL_ASSETS.FY2025",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "total_assets (FY2025)",
@@ -57005,31 +57104,67 @@
           "actual": 61814.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Balance Sheet!F22",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Assets (2025-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Assets) within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_EQUITY.FY2025",
+          "id": "HIST.NONSEC.BS.TOTAL_LIABILITIES.FY2022",
           "pillar": "historical",
           "severity": "PASS",
-          "metric": "total_equity (FY2025)",
-          "expected": 15461.0,
-          "actual": 15461.0,
+          "metric": "total_liabilities (FY2022)",
+          "expected": 35962.0,
+          "actual": 35962.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
-            "model": "Balance Sheet!F25",
-            "ground_truth": "audited_financials.json"
+            "model": "Balance Sheet!C38",
+            "ground_truth": "yfinance:SAF.PA:Total Liabilities Net Minority Interest (2022-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Liabilities Net Minority Interest) within 0.00%."
         },
         {
-          "id": "HIST.BS.TOTAL_LIABILITIES.FY2025",
+          "id": "HIST.NONSEC.BS.TOTAL_LIABILITIES.FY2023",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_liabilities (FY2023)",
+          "expected": 38380.0,
+          "actual": 38380.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!D38",
+            "ground_truth": "yfinance:SAF.PA:Total Liabilities Net Minority Interest (2023-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Liabilities Net Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.TOTAL_LIABILITIES.FY2024",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_liabilities (FY2024)",
+          "expected": 44287.0,
+          "actual": 44287.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!E38",
+            "ground_truth": "yfinance:SAF.PA:Total Liabilities Net Minority Interest (2024-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Liabilities Net Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.TOTAL_LIABILITIES.FY2025",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "total_liabilities (FY2025)",
@@ -57037,76 +57172,217 @@
           "actual": 46353.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Balance Sheet!F38",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Total Liabilities Net Minority Interest (2025-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Total Liabilities Net Minority Interest) within 0.00%."
         },
         {
-          "id": "HIST.CF.CAPEX.FY2022",
+          "id": "HIST.NONSEC.BS.TOTAL_EQUITY.FY2022",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_equity (FY2022)",
+          "expected": 10866.0,
+          "actual": 10866.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!C25",
+            "ground_truth": "yfinance:SAF.PA:Total Equity Gross Minority Interest (2022-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Equity Gross Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.TOTAL_EQUITY.FY2023",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_equity (FY2023)",
+          "expected": 12088.0,
+          "actual": 12088.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!D25",
+            "ground_truth": "yfinance:SAF.PA:Total Equity Gross Minority Interest (2023-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Equity Gross Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.TOTAL_EQUITY.FY2024",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_equity (FY2024)",
+          "expected": 10725.0,
+          "actual": 10725.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!E25",
+            "ground_truth": "yfinance:SAF.PA:Total Equity Gross Minority Interest (2024-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Equity Gross Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.TOTAL_EQUITY.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_equity (FY2025)",
+          "expected": 15461.0,
+          "actual": 15461.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!F25",
+            "ground_truth": "yfinance:SAF.PA:Total Equity Gross Minority Interest (2025-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Total Equity Gross Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.CASH.FY2022",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (FY2022)",
+          "expected": 6687.0,
+          "actual": 6687.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!C19",
+            "ground_truth": "yfinance:SAF.PA:Cash And Cash Equivalents (2022-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Cash And Cash Equivalents) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.CASH.FY2023",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (FY2023)",
+          "expected": 6676.0,
+          "actual": 6676.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!D19",
+            "ground_truth": "yfinance:SAF.PA:Cash And Cash Equivalents (2023-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Cash And Cash Equivalents) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.CASH.FY2024",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (FY2024)",
+          "expected": 6514.0,
+          "actual": 6514.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!E19",
+            "ground_truth": "yfinance:SAF.PA:Cash And Cash Equivalents (2024-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Cash And Cash Equivalents) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.BS.CASH.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (FY2025)",
+          "expected": 6789.0,
+          "actual": 6789.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!F19",
+            "ground_truth": "yfinance:SAF.PA:Cash And Cash Equivalents (2025-12-31)",
+            "audited_financials": "audited_financials.json"
+          },
+          "message": "Matches yfinance annual data (Cash And Cash Equivalents) within 0.00%."
+        },
+        {
+          "id": "HIST.NONSEC.CF.CAPEX.FY2022",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "capex (FY2022)",
-          "expected": 879.0,
+          "expected": -879.0,
           "actual": -879.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Cash Flow Statement!C20",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Capital Expenditure (2022-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Capital Expenditure) within 0.00%."
         },
         {
-          "id": "HIST.CF.CAPEX.FY2023",
+          "id": "HIST.NONSEC.CF.CAPEX.FY2023",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "capex (FY2023)",
-          "expected": 1325.0,
+          "expected": -1325.0,
           "actual": -1325.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Cash Flow Statement!D20",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Capital Expenditure (2023-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Capital Expenditure) within 0.00%."
         },
         {
-          "id": "HIST.CF.CAPEX.FY2024",
+          "id": "HIST.NONSEC.CF.CAPEX.FY2024",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "capex (FY2024)",
-          "expected": 1543.0,
+          "expected": -1544.0,
           "actual": -1543.0,
-          "delta_abs": 0.0,
-          "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "delta_abs": -1.0,
+          "delta_pct": 0.000648,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Cash Flow Statement!E20",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Capital Expenditure (2024-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Capital Expenditure) within 0.06%."
         },
         {
-          "id": "HIST.CF.CAPEX.FY2025",
+          "id": "HIST.NONSEC.CF.CAPEX.FY2025",
           "pillar": "historical",
           "severity": "PASS",
           "metric": "capex (FY2025)",
-          "expected": 1800.0,
+          "expected": -1800.0,
           "actual": -1800.0,
           "delta_abs": 0.0,
           "delta_pct": 0.0,
-          "tolerance": "1.0% / 2.0",
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Cash Flow Statement!F20",
-            "ground_truth": "audited_financials.json"
+            "ground_truth": "yfinance:SAF.PA:Capital Expenditure (2025-12-31)",
+            "audited_financials": "audited_financials.json"
           },
-          "message": "Matches audited financials within 0.00%."
+          "message": "Matches yfinance annual data (Capital Expenditure) within 0.00%."
         },
         {
           "id": "MKT.PRICE",
@@ -61132,7 +61408,7 @@
     },
     {
       "ticker": "SNPS",
-      "status": "PASS_WITH_WARNINGS",
+      "status": "PASS",
       "artifacts": {
         "model": "research/companies/SNPS/models/SNPS_Financial_Model_2026-11-28.xlsx",
         "valuation_md": "research/companies/SNPS/reports/SNPS_Valuation_Analysis_2026-11-28.md",
@@ -61156,8 +61432,8 @@
         "cik": "0000883241"
       },
       "counts": {
-        "pass": 68,
-        "warn": 1,
+        "pass": 69,
+        "warn": 0,
         "fail": 0,
         "skip": 0
       },
@@ -61469,18 +61745,18 @@
         {
           "id": "HIST.IS.NET_INCOME.FY2024A",
           "pillar": "historical",
-          "severity": "WARN",
+          "severity": "PASS",
           "metric": "net_income (FY2024A)",
-          "expected": 1441.71,
+          "expected": 1414.14,
           "actual": 1414.14,
-          "delta_abs": -27.57,
-          "delta_pct": 0.019123,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
           "tolerance": "1.0% / 2.0",
           "sources": {
             "model": "Income Statement!C26",
-            "ground_truth": "us-gaap:IncomeLossFromContinuingOperations (10-K filed 2025-12-22, end=2024-10-31)"
+            "ground_truth": "us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest (10-K filed 2025-12-22, end=2024-10-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 1.91% (downgraded to WARN: issuer reported discontinued operations in period; row/statement declares continuing-ops basis ('Net Income from Continuing Operations'))."
+          "message": "Matches alternate SEC XBRL tag (us-gaap:IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest (10-K filed 2025-12-22, end=2024-10-31)) within 0.00%."
         },
         {
           "id": "HIST.IS.NET_INCOME.FY2025A",
@@ -68437,7 +68713,7 @@
         "cik": "0001046179"
       },
       "counts": {
-        "pass": 72,
+        "pass": 82,
         "warn": 0,
         "fail": 0,
         "skip": 13
@@ -69482,6 +69758,166 @@
             "ground_truth": "ifrs-full:CashFlowsFromUsedInOperatingActivities"
           },
           "message": "No matching SEC XBRL fact found for modeled metric 'cfo' in historical period(s): FY2025A."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.IS.REVENUE.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "revenue (FY2025)",
+          "expected": 3809054.3,
+          "actual": 3809054.3,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!F6",
+            "ground_truth": "yfinance:2330.TW:Total Revenue (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Total Revenue) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.IS.GROSS_PROFIT.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "gross_profit (FY2025)",
+          "expected": 2281294.0,
+          "actual": 2281294.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!F9",
+            "ground_truth": "yfinance:2330.TW:Gross Profit (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Gross Profit) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.IS.OPERATING_INCOME.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "operating_income (FY2025)",
+          "expected": 1936095.6,
+          "actual": 1936091.7,
+          "delta_abs": -3.9,
+          "delta_pct": 2e-06,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!F16",
+            "ground_truth": "yfinance:2330.TW:Operating Income (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Operating Income) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.IS.NET_INCOME.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "net_income (FY2025)",
+          "expected": 1697604.0,
+          "actual": 1697604.0,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!F27",
+            "ground_truth": "yfinance:2330.TW:Net Income (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Net Income) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.IS.DILUTED_EPS.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "diluted_eps (FY2025)",
+          "expected": 65.47,
+          "actual": 65.4672,
+          "delta_abs": -0.002791,
+          "delta_pct": 4.3e-05,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Income Statement!F30",
+            "ground_truth": "yfinance:2330.TW:Diluted EPS (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Diluted EPS) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.BS.TOTAL_ASSETS.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_assets (FY2025)",
+          "expected": 7932842.5,
+          "actual": 7932842.5,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!F19",
+            "ground_truth": "yfinance:2330.TW:Total Assets (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Total Assets) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.BS.TOTAL_LIABILITIES.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_liabilities (FY2025)",
+          "expected": 2536623.3,
+          "actual": 2536623.3,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!F32",
+            "ground_truth": "yfinance:2330.TW:Total Liabilities Net Minority Interest (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Total Liabilities Net Minority Interest) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.BS.TOTAL_EQUITY.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "total_equity (FY2025)",
+          "expected": 5355038.7,
+          "actual": 5396219.2,
+          "delta_abs": 41180.5,
+          "delta_pct": 0.00769,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!F40",
+            "ground_truth": "yfinance:2330.TW:Stockholders Equity (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Stockholders Equity) within 0.77%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.BS.CASH.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cash (FY2025)",
+          "expected": 2767856.4,
+          "actual": 2767856.4,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Balance Sheet!F6",
+            "ground_truth": "yfinance:2330.TW:Cash And Cash Equivalents (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Cash And Cash Equivalents) within 0.00%."
+        },
+        {
+          "id": "HIST.SEC_FALLBACK_YF.CF.CFO.FY2025",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "cfo (FY2025)",
+          "expected": 2274975.6,
+          "actual": 2274975.6,
+          "delta_abs": 0.0,
+          "delta_pct": 0.0,
+          "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
+          "sources": {
+            "model": "Cash Flow Statement!F11",
+            "ground_truth": "yfinance:2330.TW:Operating Cash Flow (2025-12-31) (SEC XBRL missing FY2025)"
+          },
+          "message": "Matches yfinance annual data (Operating Cash Flow) within 0.00%."
         },
         {
           "id": "MKT.PRICE",

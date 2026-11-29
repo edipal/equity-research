@@ -1166,12 +1166,31 @@ def build_workbook():
     set_label(ws_cf, 46, "Implied Distributable Payout % of GAAP Net Income to Common", italic=True)
     set_label(ws_cf, 47, "Total Actual / Modeled Capital Returned to Common (Dividends + Buybacks)", bold=True)
 
-    # Historical Cash Flows FY21A-FY25A + LTM Q3'26 (from 10-Ks & Q3 10-Q; reconciled to BS Cash & Cash Equivalents)
-    # Note: Schwab's GAAP CF tracks Cash + Restricted Cash; we show GAAP CFO/CFI/CFF & exact BS Cash roll-forward cleanly
-    hist_cfo_other = [2941, -1580, 3890, 1477, 295, -398]   # Exact 10-K/10-Q: deferred tax + premium amort + other + other assets + accrued/other liab -> exact GAAP CFO (2118/2057/19587/2670/9311/12493)
+    # Historical Cash Flows FY21A-FY25A + LTM Q3'26 (verbatim from 2023 10-K [FY21-FY22], 2025 10-K [FY23-FY25], & Q3'26 10-Q [9M'26/9M'25])
+    # Note: Schwab's GAAP CF tracks Cash + Restricted Cash; we show GAAP CFO/CFI/CFF & exact BS Cash roll-forward cleanly.
+    # Line-by-line audited CFO decomposition (R6..R13 -> exact GAAP CFO: 2,118 / 2,057 / 19,587 / 2,670 / 9,311 / 12,493):
+    #   R10 Segregated Investments: [-3398, -874, 23759, -14090, -4510, -4510+19402-(-8671)=23563]
+    #   R11 Brokerage & B/D Receivables (Receivables from B/D & clearing orgs + Receivables from brokerage clients):
+    #       FY21: -26168 (2023 10-K); FY22: 23947 (2023 10-K);
+    #       FY23: -451 + (-2135) = -2586 (2025 10-K comparative reclass);
+    #       FY24: 887 + (-16779) = -15892 (2025 10-K); FY25: -4750 + (-19390) = -24140 (2025 10-K);
+    #       LTM Q3'26: -24140 + (-20013-23544) - (-2288-8509) = -56900 (2025 10-K + Q3'26 10-Q)
+    #   R12 Brokerage & B/D Payables (Payables to B/D & clearing orgs + Payables to brokerage clients):
+    #       FY21: 21470 (2023 10-K); FY22: -28233 (2023 10-K);
+    #       FY23: 1808 + (-12652) = -10844 (2025 10-K comparative reclass);
+    #       FY24: 6688 + 16773 = 23461 (2025 10-K); FY25: 12353 + 14782 = 27135 (2025 10-K);
+    #       LTM Q3'26: 27135 + (20763+8899) - (9071+13838) = 33888 (2025 10-K + Q3'26 10-Q)
+    #   R13 Other Operating Activities & Working Capital = Deferred Tax + Net Premium Amort + Other + ΔOther Assets + ΔAccrued Exp & Other Liab:
+    #       FY21: 53 + 2346 + 372 - 1152 + 1322 = 2941 (2023 10-K)
+    #       FY22: -18 + 1375 + 490 + 99 - 3526 = -1580 (2023 10-K)
+    #       FY23: -478 + 830 + 702 - 1569 + 3048 = 2533 (2025 10-K comparative reclass)
+    #       FY24: -191 + 806 + 552 + 92 + 218 = 1477 (2025 10-K)
+    #       FY25: 361 + 695 + 729 - 1298 - 192 = 295 (2025 10-K)
+    #       LTM Q3'26: 295 + (-30+450+628-2792+3) - (397+524+525-1038-1456) = -398 (2025 10-K + Q3'26 10-Q)
+    hist_cfo_other = [2941, -1580, 2533, 1477, 295, -398]
     hist_seg_cf = [-3398, -874, 23759, -14090, -4510, 23563]
-    hist_rec_cf = [-26168, 23947, -2135, -15892, -24140, -56900]
-    hist_pay_cf = [21470, -28233, -12652, 23461, 27135, 33888]
+    hist_rec_cf = [-26168, 23947, -2586, -15892, -24140, -56900]
+    hist_pay_cf = [21470, -28233, -10844, 23461, 27135, 33888]
     hist_sec_inv = [-63514, 39351, 58947, 40856, 37628, 17924]
     hist_capex = [-916, -971, -700, -620, -548, -797]       # LTM = -548 - 639 + 390 = -797
     hist_loan_inv = [-10845, -5788, 99, -4787, -12807, -18750]
