@@ -214,7 +214,7 @@ EXPLICIT_CONT_OPS_TAGS: set[str] = {
 # Strict bounds on continuing-ops WARN downgrades (when no exact continuing-ops XBRL tag exists)
 CONT_OPS_DEFAULT_MAX_DELTA_PCT = 0.05
 CONT_OPS_MATERIAL_MAX_DELTA_PCT = 0.15
-CONT_OPS_MAX_DELTA_PCT = CONT_OPS_MATERIAL_MAX_DELTA_PCT
+CONT_OPS_MAX_DELTA_PCT = CONT_OPS_DEFAULT_MAX_DELTA_PCT
 CONT_OPS_REVENUE_MAX_UPWARD_PCT = 0.015
 CONT_OPS_MATERIAL_ASSETS_RATIO = 0.02
 CONT_OPS_MATERIAL_NI_RATIO = 0.05
@@ -1283,6 +1283,9 @@ def _has_nonsec_ifrs_reconciliation_row(
     for cand in stmt.all_metric_rows.get(m_key, []):
         if cand.row_idx == primary_row.row_idx or cand.is_adjusted:
             continue
+        # If the entire sheet banner declares Adjusted basis, require the sibling row to explicitly declare GAAP/IFRS/Reported
+        if stmt.sheet_adjusted_basis and not _STATUTORY_LABEL_RE.search(cand.label):
+            continue
         if period.norm_label not in cand.values_by_period:
             continue
         sib_v = cand.values_by_period[period.norm_label][0]
@@ -1471,7 +1474,8 @@ def _run_yfinance_annual_checks(
     audited_name: str = "",
     checked_cells: set[tuple[str, str, int]] | None = None,
 ) -> int:
-    """Run independent yfinance annual statement checks (<=2.5% PASS / 2.5-10% WARN / >10% FAIL).
+    """Run independent yfinance annual statement checks (<=2.5% PASS / 2.5-10.0% WARN / >10.0% FAIL default;
+    2.5-5.0% WARN / >5.0% FAIL for continuing-ops IS revenue, operating income, and net income).
 
     Returns the number of decisive checks emitted, or -1 if yfinance annual financials are unavailable.
     """
@@ -1641,20 +1645,34 @@ def _run_yfinance_annual_checks(
             if checked_cells is not None:
                 checked_cells.add((stmt_key, m_key, p.fy_year))
 
+            is_cont_non_eps_is = (
+                stmt_key == "is"
+                and is_cont_row_or_stmt
+                and m_key in ("revenue", "operating_income", "net_income")
+            )
+            effective_fail_cap = CONT_OPS_DEFAULT_MAX_DELTA_PCT if is_cont_non_eps_is else yf_fail_cap
+
             if ok:
                 sev = Severity.PASS
                 detail_suffix = ""
-            elif d_pct is not None and d_pct <= yf_fail_cap:
+            elif d_pct is not None and d_pct <= effective_fail_cap:
                 sev = Severity.WARN
-                detail_suffix = " (within 2.5%–10.0% non-SEC vendor taxonomy buffer)"
+                if is_cont_non_eps_is:
+                    detail_suffix = (
+                        f" (within 2.5%–{CONT_OPS_DEFAULT_MAX_DELTA_PCT * 100:.1f}% non-SEC continuing-ops cap)"
+                    )
+                else:
+                    detail_suffix = " (within 2.5%–10.0% non-SEC vendor taxonomy buffer)"
             else:
-                # > 10.0% variance: HARD FAIL on Balance Sheet & Cash Flow ALWAYS!
-                # On Income Statement ONLY, allow downgrade to WARN if explicit adjusted/net-revenue/continuing-ops basis
-                # AND backed by either an explicit passing IFRS reconciliation row OR bounded (<=15%) continuing-ops
-                # discrepancy confirmed by yfinance discontinued operations (never uncapped, never when continuing-ops
-                # ground truth was already directly compared).
+                # > effective_fail_cap variance: HARD FAIL on Balance Sheet & Cash Flow ALWAYS!
+                # On Income Statement ONLY, allow _has_nonsec_ifrs_reconciliation_row() downgrade ONLY for
+                # genuinely adjusted (non-continuing-ops) or net-revenue rows ((is_adj and not is_cont) or is_net_rev).
+                # Continuing-ops IS metrics (revenue, operating_income, net_income) are capped strictly at 5.0%
+                # (CONT_OPS_DEFAULT_MAX_DELTA_PCT); continuing-ops NI and Diluted EPS already compare directly
+                # against yfinance continuing-ops NI / derived continuing-ops Diluted EPS.
                 sev = Severity.FAIL
-                detail_suffix = " (> 10.0% non-SEC hard failure gate)"
+                cap_pct_str = f"{effective_fail_cap * 100:.1f}%"
+                detail_suffix = f" (> {cap_pct_str} non-SEC hard failure gate)"
                 if stmt_key == "is":
                     is_adj = row.is_adjusted or stmt.sheet_adjusted_basis
                     is_cont = is_cont_row_or_stmt
@@ -1667,8 +1685,7 @@ def _run_yfinance_annual_checks(
                     used_explicit_yf_cont_ops = used_derived_cont_eps or any(
                         lbl in _yf_cont_ni_fields for lbl, _ in gt_cands
                     )
-                    within_nonsec_cont_cap = (d_pct is not None) and (d_pct <= CONT_OPS_MAX_DELTA_PCT)
-                    if is_adj or is_cont or is_net_rev:
+                    if (is_adj and not is_cont) or is_net_rev:
                         has_recon, recon_lbl = _has_nonsec_ifrs_reconciliation_row(
                             stmt, m_key, row, p, gt_cands, yf_tol=yf_tol, abs_floor=abs_floor, abs_cmp=abs_cmp
                         )
@@ -1677,32 +1694,20 @@ def _run_yfinance_annual_checks(
                             detail_suffix = (
                                 f" (downgraded to WARN: adjusted/net-revenue basis with passing IFRS reconciliation row '{recon_lbl}')"
                             )
-                        elif (
-                            is_cont
-                            and yf_has_disc_ops
-                            and not used_explicit_yf_cont_ops
-                            and not upward_nonsec_rev
-                            and within_nonsec_cont_cap
-                        ):
-                            sev = Severity.WARN
-                            detail_suffix = (
-                                f" (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations, "
-                                f"within <= {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% cap)"
+                    if sev == Severity.FAIL and is_cont and yf_has_disc_ops:
+                        denial_notes = []
+                        if used_derived_cont_eps:
+                            denial_notes.append("derived continuing-ops Diluted EPS already used as ground truth")
+                        elif used_explicit_yf_cont_ops:
+                            denial_notes.append("yfinance continuing-ops Net Income already used as ground truth")
+                        if upward_nonsec_rev:
+                            denial_notes.append("continuing-ops revenue cannot exceed statutory revenue by > 1.5%")
+                        if d_pct is None or d_pct > CONT_OPS_DEFAULT_MAX_DELTA_PCT:
+                            denial_notes.append(
+                                f"exceeds strict {CONT_OPS_DEFAULT_MAX_DELTA_PCT * 100:.0f}% non-SEC continuing-ops cap"
                             )
-                        elif is_cont and yf_has_disc_ops:
-                            denial_notes = []
-                            if used_derived_cont_eps:
-                                denial_notes.append("derived continuing-ops Diluted EPS already used as ground truth")
-                            elif used_explicit_yf_cont_ops:
-                                denial_notes.append("yfinance continuing-ops Net Income already used as ground truth")
-                            if upward_nonsec_rev:
-                                denial_notes.append("continuing-ops revenue cannot exceed statutory revenue by > 1.5%")
-                            if not within_nonsec_cont_cap:
-                                denial_notes.append(
-                                    f"exceeds strict {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% non-SEC continuing-ops cap"
-                                )
-                            if denial_notes:
-                                detail_suffix = f" (> 10.0% non-SEC hard failure gate; {'; '.join(denial_notes)})"
+                        if denial_notes:
+                            detail_suffix = f" (> {cap_pct_str} non-SEC hard failure gate; {'; '.join(denial_notes)})"
 
             sources: dict[str, Any] = {
                 "model": coord,
@@ -1953,8 +1958,8 @@ def run_historical_pillar(
         return checks, meta
 
     # Resolve CIK & load submissions/companyfacts (NEVER from manifest!; honor pinned issuer.cik;
-    # in --verify-sec-live mode resolve strictly via pinned issuer.cik or live EDGAR company_tickers.json)
-    cik, _ = sec_client.resolve_cik(
+    # in live SEC verification mode resolve strictly via pinned issuer.cik or SEC EDGAR company_tickers.json)
+    cik, cik_err = sec_client.resolve_cik(
         issuer.ticker,
         local_companyfacts=artifacts.companyfacts,
         local_submissions=artifacts.submissions,
@@ -2000,11 +2005,13 @@ def run_historical_pillar(
             )
         )
 
-    # Item 4.3: Optional --verify-sec-live mode fetches live SEC EDGAR companyfacts directly and verifies
+    # Item 4.3 / Re-Review 4 Item 3: Live SEC EDGAR integrity verification (enabled by default when online)
+    # fetches SEC EDGAR companyfacts directly (or via external .cache/verify_coverage/sec/) and verifies
     # local committed SEC companyfacts integrity (HIST.SEC.INTEGRITY).
     if verify_sec_live:
         if not cik:
-            live_reason = "unable to resolve SEC CIK for --verify-sec-live integrity audit"
+            err_detail = f": {cik_err}" if cik_err else ""
+            live_reason = f"unable to resolve SEC CIK for live SEC EDGAR integrity verification{err_detail}"
             if live_reason not in unverified_reasons:
                 unverified_reasons.append(live_reason)
             checks.append(
@@ -2014,7 +2021,7 @@ def run_historical_pillar(
                     severity=Severity.SKIP,
                     metric="SEC EDGAR Live Integrity Check",
                     sources={"ground_truth": "sec_edgar"},
-                    message="Unable to resolve SEC CIK for live SEC EDGAR integrity verification.",
+                    message=cik_err or "Unable to resolve SEC CIK for live SEC EDGAR integrity verification.",
                 )
             )
             companyfacts = None

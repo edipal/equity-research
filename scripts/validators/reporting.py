@@ -18,6 +18,7 @@ def format_terminal_summary(report: RunReport) -> str:
         f"Companies: {report.summary['companies']} | "
         f"Pillars: {','.join(mode.get('pillars', []))} | "
         f"Offline: {mode.get('offline', False)} | "
+        f"VerifySecLive: {mode.get('verify_sec_live', False)} | "
         f"UseDiskCache: {mode.get('use_disk_cache', False)} | "
         f"CacheUsed: {mode.get('cache_used', False)}"
     )
@@ -101,6 +102,7 @@ def render_markdown_report(report: RunReport) -> str:
         f"- **Generated At (UTC):** `{report.generated_at}`",
         f"- **Overall Status:** `{report.status}`",
         f"- **Mode:** `offline={report.mode.get('offline')}`, "
+        f"`verify_sec_live={report.mode.get('verify_sec_live', False)}`, "
         f"`use_disk_cache={report.mode.get('use_disk_cache', False)}`, "
         f"`cache_used={report.mode.get('cache_used', False)}`, "
         f"`pillars={','.join(report.mode.get('pillars', []))}`, "

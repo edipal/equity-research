@@ -2531,8 +2531,8 @@ class TestVerifyCoverageOffline(unittest.TestCase):
     # Re-Review 3 Surgical Hardening Regression Tests (Items 1–4)
     # ------------------------------------------------------------------
 
-    def test_r3_item1_nonsec_continuing_ops_eps_derivation_and_15pct_cap(self) -> None:
-        """Re-Review 3 Item 1: Non-SEC continuing-ops EPS derives NI_cont/Diluted_Sh (PASS on match, WARN 3.7%, FAIL -50%); OI -30% FAILs."""
+    def test_r3_item1_nonsec_continuing_ops_eps_derivation_and_5pct_cap(self) -> None:
+        """Re-Review 3 Item 1: Non-SEC continuing-ops EPS derives NI_cont/Diluted_Sh (PASS on match, WARN 3.7%, FAIL -50%); OI -30% FAILs (>5% cap)."""
         with tempfile.TemporaryDirectory() as td:
             base = Path(td)
             cdir = _create_synthetic_company(base, "NSKFF")
@@ -2616,7 +2616,7 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             self.assertEqual(rep_bad.status, "FAIL")
             self.assertEqual(by_bad["HIST.NONSEC.IS.DILUTED_EPS.FY2025"].severity, Severity.FAIL)
             self.assertEqual(by_bad["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].severity, Severity.FAIL)
-            self.assertIn("15% non-SEC continuing-ops cap", by_bad["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].message)
+            self.assertIn("5% non-SEC continuing-ops cap", by_bad["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].message)
 
     def test_r3_item2_sec_continuing_ops_post_10k_and_materiality_gate(self) -> None:
         """Re-Review 3 Item 2: Already-recast 10-K (-12%) FAILs; non-material post-10-K (-12%) FAILs (>5% cap); material post-10-K spin-off (-12%) WARNs."""
@@ -3280,6 +3280,535 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             eps_chk = by_id["HIST.NONSEC.IS.DILUTED_EPS.FY2025"]
             self.assertEqual(eps_chk.severity, Severity.PASS)
             self.assertIn("Net Income Continuous Operations / Diluted Average Shares", eps_chk.sources["ground_truth"])
+
+    # ------------------------------------------------------------------
+    # Re-Review 4 Final Hardening Regression Tests (Items 1–3)
+    # ------------------------------------------------------------------
+
+    def test_r4_item1_nonsec_cont_ops_recon_excuse_restricted_to_adjusted_and_net_revenue(self) -> None:
+        """Re-Review 4 Item 1: Non-SEC continuing-ops NI (x2 / x0.5) CANNOT use sibling recon row to WARN (MUST FAIL); Adyen Net Revenue + IFRS recon still WARNs."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "NSKFF")
+            (cdir / "data" / "companyfacts.json").unlink()
+            (cdir / "data" / "submissions.json").unlink()
+
+            model_path = cdir / "models" / "NSKFF_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            ws_is = wb["Income Statement"]
+            ws_is["A1"] = "KONGSBERG — INCOME STATEMENT (CONTINUING OPERATIONS, NOK Millions)"
+            ws_is["C4"], ws_is["D4"] = 24648.0, 31562.0
+            ws_is["C7"], ws_is["D7"] = 3212.0, 4697.0
+            # Sibling Net Income (EAT) matches yfinance (4173.0), while primary Net Income Attributable to Parent is mutated x2 / x0.5!
+            ws_is["A8"] = "Net Income (EAT — Continuing Operations)"
+            ws_is["C8"], ws_is["D8"] = 2624.0, 4173.0
+            ws_is["A12"] = "Net Income Attributable to Parent (Continuing Ops)"
+            ws_is["B12"], ws_is["C12"], ws_is["D12"], ws_is["E12"] = 2000.0, 2624.0, 4173.0 * 2.0, 4500.0
+            ws_is["C9"], ws_is["D9"] = 2.98, 4.7444
+            wb.save(model_path)
+
+            yf_kog = {
+                "symbol": "KOG.OL",
+                "currency": "NOK",
+                "income_stmt": {
+                    "2024-12-31": {
+                        "Total Revenue": 24648e6,
+                        "Operating Income": 3212e6,
+                        "Net Income": 5126e6,
+                        "Net Income From Continuing Operation Net Minority Interest": 2624e6,
+                        "Net Income Discontinuous Operations": 2502e6,
+                        "Diluted EPS": 5.82,
+                        "Diluted Average Shares": 879.53e6,
+                    },
+                    "2025-12-31": {
+                        "Total Revenue": 31562e6,
+                        "Operating Income": 4697e6,
+                        "Net Income": 7953e6,
+                        "Net Income From Continuing Operation Net Minority Interest": 4173e6,
+                        "Net Income Discontinuous Operations": 3780e6,
+                        "Diluted EPS": 9.04,
+                        "Diluted Average Shares": 879.56e6,
+                    },
+                },
+                "balance_sheet": {
+                    "2024-12-31": {"Total Assets": 2200e6, "Total Liabilities Net Minority Interest": 850e6, "Stockholders Equity": 1350e6, "Cash And Cash Equivalents": 350e6},
+                    "2025-12-31": {"Total Assets": 2500e6, "Total Liabilities Net Minority Interest": 900e6, "Stockholders Equity": 1600e6, "Cash And Cash Equivalents": 400e6},
+                },
+                "cashflow": {
+                    "2024-12-31": {"Operating Cash Flow": 250e6, "Capital Expenditure": -45e6},
+                    "2025-12-31": {"Operating Cash Flow": 300e6, "Capital Expenditure": -50e6},
+                },
+            }
+            mkt = MarketClient(base / "cache", offline=True)
+
+            # 1. Double (x2) Net Income Attributable to Parent -> MUST FAIL (sibling EAT match cannot excuse continuing-ops NI!)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_x2 = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_x2 = {c.id: c for c in rep_x2.checks}
+            self.assertEqual(rep_x2.status, "FAIL")
+            self.assertEqual(by_x2["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.FAIL)
+
+            # 2. Halve (x0.5) Net Income Attributable to Parent -> MUST ALSO FAIL!
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["D12"] = 4173.0 * 0.5
+            wb.save(model_path)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_half = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_half = {c.id: c for c in rep_half.checks}
+            self.assertEqual(rep_half.status, "FAIL")
+            self.assertEqual(by_half["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.FAIL)
+
+            # 3. Adyen-style Net Revenue reconciled by 'Non-Interest Revenue (IFRS)' STILL downgrades cleanly to WARN!
+            cdir_ady = _create_synthetic_company(base, "ADYEN.AS")
+            (cdir_ady / "data" / "companyfacts.json").unlink()
+            (cdir_ady / "data" / "submissions.json").unlink()
+            ady_model = cdir_ady / "models" / "ADYEN.AS_Financial_Model_2026-11-28.xlsx"
+            wb_ady = openpyxl.load_workbook(ady_model)
+            wb_ady["Income Statement"]["A4"] = "NET REVENUE"
+            wb_ady["Income Statement"]["C4"], wb_ady["Income Statement"]["D4"] = 750.0, 820.0
+            wb_ady["Income Statement"]["A12"] = "Non-Interest Revenue (IFRS)"
+            wb_ady["Income Statement"]["C12"], wb_ady["Income Statement"]["D12"] = 900.0, 1000.0
+            wb_ady.save(ady_model)
+            yf_ady = {
+                "symbol": "ADYEN.AS",
+                "currency": "EUR",
+                "income_stmt": {
+                    "2024-12-31": {"Total Revenue": 900e6, "Operating Income": 225e6, "Net Income": 170e6, "Diluted EPS": 1.70},
+                    "2025-12-31": {"Total Revenue": 1000e6, "Operating Income": 250e6, "Net Income": 200e6, "Diluted EPS": 2.00},
+                },
+                "balance_sheet": {
+                    "2024-12-31": {"Total Assets": 2200e6, "Total Liabilities Net Minority Interest": 850e6, "Stockholders Equity": 1350e6, "Cash And Cash Equivalents": 350e6},
+                    "2025-12-31": {"Total Assets": 2500e6, "Total Liabilities Net Minority Interest": 900e6, "Stockholders Equity": 1600e6, "Cash And Cash Equivalents": 400e6},
+                },
+                "cashflow": {
+                    "2024-12-31": {"Operating Cash Flow": 250e6, "Capital Expenditure": -45e6},
+                    "2025-12-31": {"Operating Cash Flow": 300e6, "Capital Expenditure": -50e6},
+                },
+            }
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_ady):
+                rep_ady = verify_coverage.verify_single_company(
+                    "ADYEN.AS",
+                    cdir_ady,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_ady = {c.id: c for c in rep_ady.checks}
+            self.assertEqual(rep_ady.counts["fail"], 0)
+            self.assertEqual(by_ady["HIST.NONSEC.IS.REVENUE.FY2025"].severity, Severity.WARN)
+            self.assertIn("Non-Interest Revenue (IFRS)", by_ady["HIST.NONSEC.IS.REVENUE.FY2025"].message)
+
+    def test_r4_r2_blocking1_adjusted_cont_ops_and_nonsec_statutory_label_parity(self) -> None:
+        """Re-Review 4 Round 2 Blocking #1: ADJUSTED banner on continuing-ops IS MUST FAIL on +100% NI; non-cont-ops adjusted sheet requires explicit statutory/IFRS sibling label."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            mkt = MarketClient(base / "cache", offline=True)
+
+            # 1. NSKFF with "ADJUSTED" added to continuing-ops sheet banner -> +100% corrupted NI MUST STILL FAIL!
+            cdir_nsk = _create_synthetic_company(base, "NSKFF")
+            (cdir_nsk / "data" / "companyfacts.json").unlink()
+            (cdir_nsk / "data" / "submissions.json").unlink()
+            nsk_model = cdir_nsk / "models" / "NSKFF_Financial_Model_2026-11-28.xlsx"
+            wb_nsk = openpyxl.load_workbook(nsk_model)
+            ws_nsk = wb_nsk["Income Statement"]
+            ws_nsk["A1"] = "KONGSBERG — ADJUSTED INCOME STATEMENT (CONTINUING OPERATIONS, NOK Millions)"
+            ws_nsk["C4"], ws_nsk["D4"] = 24648.0, 31562.0
+            ws_nsk["C7"], ws_nsk["D7"] = 3212.0, 4697.0
+            ws_nsk["A8"] = "Net Income (EAT — Continuing Operations)"
+            ws_nsk["C8"], ws_nsk["D8"] = 2624.0, 4173.0
+            ws_nsk["A12"] = "Net Income Attributable to Parent (Continuing Ops)"
+            ws_nsk["B12"], ws_nsk["C12"], ws_nsk["D12"], ws_nsk["E12"] = 2000.0, 2624.0, 8346.0, 4500.0
+            ws_nsk["C9"], ws_nsk["D9"] = 2.98, 4.7444
+            wb_nsk.save(nsk_model)
+
+            yf_kog = {
+                "symbol": "KOG.OL",
+                "currency": "NOK",
+                "income_stmt": {
+                    "2024-12-31": {
+                        "Total Revenue": 24648e6,
+                        "Operating Income": 3212e6,
+                        "Net Income": 5126e6,
+                        "Net Income From Continuing Operation Net Minority Interest": 2624e6,
+                        "Net Income Discontinuous Operations": 2502e6,
+                        "Diluted EPS": 5.82,
+                        "Diluted Average Shares": 879.53e6,
+                    },
+                    "2025-12-31": {
+                        "Total Revenue": 31562e6,
+                        "Operating Income": 4697e6,
+                        "Net Income": 7953e6,
+                        "Net Income From Continuing Operation Net Minority Interest": 4173e6,
+                        "Net Income Discontinuous Operations": 3780e6,
+                        "Diluted EPS": 9.04,
+                        "Diluted Average Shares": 879.56e6,
+                    },
+                },
+                "balance_sheet": {
+                    "2024-12-31": {"Total Assets": 2200e6, "Total Liabilities Net Minority Interest": 850e6, "Stockholders Equity": 1350e6, "Cash And Cash Equivalents": 350e6},
+                    "2025-12-31": {"Total Assets": 2500e6, "Total Liabilities Net Minority Interest": 900e6, "Stockholders Equity": 1600e6, "Cash And Cash Equivalents": 400e6},
+                },
+                "cashflow": {
+                    "2024-12-31": {"Operating Cash Flow": 250e6, "Capital Expenditure": -45e6},
+                    "2025-12-31": {"Operating Cash Flow": 300e6, "Capital Expenditure": -50e6},
+                },
+            }
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_nsk = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir_nsk,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_nsk = {c.id: c for c in rep_nsk.checks}
+            self.assertEqual(rep_nsk.status, "FAIL")
+            self.assertEqual(by_nsk["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.FAIL)
+
+            # Even if the continuing-ops sibling explicitly says IFRS, (is_adj and not is_cont) STILL blocks bypass!
+            wb_nsk = openpyxl.load_workbook(nsk_model)
+            wb_nsk["Income Statement"]["A8"] = "Consolidated IFRS Net Income (Continuing Operations)"
+            wb_nsk.save(nsk_model)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_nsk_ifrs = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir_nsk,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_nsk_ifrs = {c.id: c for c in rep_nsk_ifrs.checks}
+            self.assertEqual(rep_nsk_ifrs.status, "FAIL")
+            self.assertEqual(by_nsk_ifrs["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.FAIL)
+
+            # 2. Non-continuing-ops model with sheet_adjusted_basis=True (SAF.PA-style):
+            #    (a) Unlabeled 'Net Income (EAT)' sibling (missing _STATUTORY_LABEL_RE) CANNOT excuse +100% corruption -> FAIL!
+            cdir_saf = _create_synthetic_company(base, "SAF.PA")
+            (cdir_saf / "data" / "companyfacts.json").unlink()
+            (cdir_saf / "data" / "submissions.json").unlink()
+            saf_model = cdir_saf / "models" / "SAF.PA_Financial_Model_2026-11-28.xlsx"
+            wb_saf = openpyxl.load_workbook(saf_model)
+            ws_saf = wb_saf["Income Statement"]
+            ws_saf["A1"] = "SAFRAN — ADJUSTED INCOME STATEMENT (EUR Millions)"
+            ws_saf["C4"], ws_saf["D4"] = 27317.0, 31300.0
+            ws_saf["C7"], ws_saf["D7"] = 4119.0, 4900.0
+            ws_saf["A8"] = "Net Income (EAT)"
+            ws_saf["C8"], ws_saf["D8"] = 2500.0, 3000.0
+            ws_saf["A12"] = "Net Income Attributable to Parent"
+            ws_saf["B12"], ws_saf["C12"], ws_saf["D12"], ws_saf["E12"] = 2000.0, 2500.0, 6000.0, 6500.0
+            ws_saf["C9"], ws_saf["D9"] = 6.0, 7.2
+            wb_saf.save(saf_model)
+
+            yf_saf = {
+                "symbol": "SAF.PA",
+                "currency": "EUR",
+                "income_stmt": {
+                    "2024-12-31": {"Total Revenue": 27317e6, "Operating Income": 4119e6, "Net Income": 2500e6, "Diluted EPS": 6.0},
+                    "2025-12-31": {"Total Revenue": 31300e6, "Operating Income": 4900e6, "Net Income": 3000e6, "Diluted EPS": 7.2},
+                },
+                "balance_sheet": {
+                    "2024-12-31": {"Total Assets": 2200e6, "Total Liabilities Net Minority Interest": 850e6, "Stockholders Equity": 1350e6, "Cash And Cash Equivalents": 350e6},
+                    "2025-12-31": {"Total Assets": 2500e6, "Total Liabilities Net Minority Interest": 900e6, "Stockholders Equity": 1600e6, "Cash And Cash Equivalents": 400e6},
+                },
+                "cashflow": {
+                    "2024-12-31": {"Operating Cash Flow": 250e6, "Capital Expenditure": -45e6},
+                    "2025-12-31": {"Operating Cash Flow": 300e6, "Capital Expenditure": -50e6},
+                },
+            }
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_saf):
+                rep_saf_unlabeled = verify_coverage.verify_single_company(
+                    "SAF.PA",
+                    cdir_saf,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_saf_unlabeled = {c.id: c for c in rep_saf_unlabeled.checks}
+            self.assertEqual(rep_saf_unlabeled.status, "FAIL")
+            self.assertEqual(by_saf_unlabeled["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.FAIL)
+
+            #    (b) Explicit 'Consolidated IFRS Net Income' sibling (SAF.PA-style) reconciles cleanly -> WARN (0 FAILs)!
+            wb_saf = openpyxl.load_workbook(saf_model)
+            wb_saf["Income Statement"]["A8"] = "Consolidated IFRS Net Income"
+            wb_saf.save(saf_model)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_saf):
+                rep_saf_ifrs = verify_coverage.verify_single_company(
+                    "SAF.PA",
+                    cdir_saf,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_saf_ifrs = {c.id: c for c in rep_saf_ifrs.checks}
+            self.assertEqual(rep_saf_ifrs.counts["fail"], 0, msg=[c.to_dict() for c in rep_saf_ifrs.checks if c.severity == Severity.FAIL])
+            self.assertEqual(by_saf_ifrs["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.WARN)
+            self.assertIn("Consolidated IFRS Net Income", by_saf_ifrs["HIST.NONSEC.IS.NET_INCOME.FY2025"].message)
+
+    def test_r4_item2_nonsec_continuing_ops_5pct_cap(self) -> None:
+        """Re-Review 4 Item 2: Non-SEC continuing-ops Revenue & Operating Income -13% (and -7%) FAIL (>5% cap), while -3% (<=5%) WARNs."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "NSKFF")
+            (cdir / "data" / "companyfacts.json").unlink()
+            (cdir / "data" / "submissions.json").unlink()
+
+            model_path = cdir / "models" / "NSKFF_Financial_Model_2026-11-28.xlsx"
+            yf_kog = {
+                "symbol": "KOG.OL",
+                "currency": "NOK",
+                "income_stmt": {
+                    "2024-12-31": {
+                        "Total Revenue": 24648e6,
+                        "Operating Income": 3212e6,
+                        "Net Income": 5126e6,
+                        "Net Income From Continuing Operation Net Minority Interest": 2624e6,
+                        "Net Income Discontinuous Operations": 2502e6,
+                        "Diluted EPS": 5.82,
+                        "Diluted Average Shares": 879.53e6,
+                    },
+                    "2025-12-31": {
+                        "Total Revenue": 31562e6,
+                        "Operating Income": 4697e6,
+                        "Net Income": 7953e6,
+                        "Net Income From Continuing Operation Net Minority Interest": 4173e6,
+                        "Net Income Discontinuous Operations": 3780e6,
+                        "Diluted EPS": 9.04,
+                        "Diluted Average Shares": 879.56e6,
+                    },
+                },
+                "balance_sheet": {
+                    "2024-12-31": {"Total Assets": 2200e6, "Total Liabilities Net Minority Interest": 850e6, "Stockholders Equity": 1350e6, "Cash And Cash Equivalents": 350e6},
+                    "2025-12-31": {"Total Assets": 2500e6, "Total Liabilities Net Minority Interest": 900e6, "Stockholders Equity": 1600e6, "Cash And Cash Equivalents": 400e6},
+                },
+                "cashflow": {
+                    "2024-12-31": {"Operating Cash Flow": 250e6, "Capital Expenditure": -45e6},
+                    "2025-12-31": {"Operating Cash Flow": 300e6, "Capital Expenditure": -50e6},
+                },
+            }
+            mkt = MarketClient(base / "cache", offline=True)
+
+            # 1. -13% on Revenue & Operating Income -> BOTH FAIL (>5% cap)
+            wb = openpyxl.load_workbook(model_path)
+            ws_is = wb["Income Statement"]
+            ws_is["A1"] = "KONGSBERG — INCOME STATEMENT (CONTINUING OPERATIONS, NOK Millions)"
+            ws_is["C4"], ws_is["D4"] = 24648.0, 31562.0 * 0.87  # -13%
+            ws_is["C7"], ws_is["D7"] = 3212.0, 4697.0 * 0.87    # -13%
+            ws_is["C8"], ws_is["D8"] = 2624.0, 4173.0
+            ws_is["C9"], ws_is["D9"] = 2.98, 4.7444
+            wb.save(model_path)
+
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_13 = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_13 = {c.id: c for c in rep_13.checks}
+            self.assertEqual(rep_13.status, "FAIL")
+            self.assertEqual(by_13["HIST.NONSEC.IS.REVENUE.FY2025"].severity, Severity.FAIL)
+            self.assertIn("5% non-SEC continuing-ops cap", by_13["HIST.NONSEC.IS.REVENUE.FY2025"].message)
+            self.assertEqual(by_13["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].severity, Severity.FAIL)
+            self.assertIn("5% non-SEC continuing-ops cap", by_13["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].message)
+
+            # 2. -7% (>5% and <=10%) on Revenue & Operating Income -> ALSO FAIL!
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["D4"] = 31562.0 * 0.93  # -7%
+            wb["Income Statement"]["D7"] = 4697.0 * 0.93   # -7%
+            wb.save(model_path)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_7 = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_7 = {c.id: c for c in rep_7.checks}
+            self.assertEqual(rep_7.status, "FAIL")
+            self.assertEqual(by_7["HIST.NONSEC.IS.REVENUE.FY2025"].severity, Severity.FAIL)
+            self.assertEqual(by_7["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].severity, Severity.FAIL)
+
+            # 3. -3% (<=5%) on Revenue & Operating Income -> WARN (0 FAILs)
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["D4"] = 31562.0 * 0.97  # -3%
+            wb["Income Statement"]["D7"] = 4697.0 * 0.97   # -3%
+            wb.save(model_path)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_kog):
+                rep_3 = verify_coverage.verify_single_company(
+                    "NSKFF",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_3 = {c.id: c for c in rep_3.checks}
+            self.assertEqual(rep_3.counts["fail"], 0)
+            self.assertEqual(by_3["HIST.NONSEC.IS.REVENUE.FY2025"].severity, Severity.WARN)
+            self.assertEqual(by_3["HIST.NONSEC.IS.OPERATING_INCOME.FY2025"].severity, Severity.WARN)
+
+    def test_r4_item3_verify_sec_live_default_online_flags_cache_and_missing_ua(self) -> None:
+        """Re-Review 4 Item 3: Online default enables verify_sec_live=True; unset SEC_EDGAR_USER_AGENT -> UNVERIFIED (exit 2); --no-verify-sec-live skips live check; external cache respected without trusting local data/."""
+        import os
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "MSFT")
+            local_cf = json.loads((cdir / "data" / "companyfacts.json").read_text(encoding="utf-8"))
+            local_cf["cik"] = 789019  # Match pinned MSFT CIK (0000789019)
+            (cdir / "data" / "companyfacts.json").write_text(json.dumps(local_cf), encoding="utf-8")
+            (cdir / "data" / "submissions.json").write_text(
+                json.dumps({"cik": "0000789019", "fiscalYearEnd": "1231"}), encoding="utf-8"
+            )
+
+            clean_env = {k: v for k, v in os.environ.items() if k != "SEC_EDGAR_USER_AGENT"}
+
+            # 1. Default online CLI WITHOUT SEC_EDGAR_USER_AGENT on a clean cache -> verify_sec_live=True -> UNVERIFIED (exit 2), NOT PASS!
+            proc_no_ua = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "MSFT",
+                    "--company-dir",
+                    str(cdir),
+                    "--cache-dir",
+                    str(base / "clean_cache"),
+                    "--pillars",
+                    "historical",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                env=clean_env,
+                check=False,
+            )
+            self.assertEqual(proc_no_ua.returncode, 2, msg=proc_no_ua.stdout + proc_no_ua.stderr)
+            payload_no_ua = json.loads(proc_no_ua.stdout)
+            self.assertEqual(payload_no_ua["mode"]["offline"], False)
+            self.assertEqual(payload_no_ua["mode"]["verify_sec_live"], True)
+            self.assertEqual(payload_no_ua["status"], "UNVERIFIED")
+            by_no_ua = {c["id"]: c for c in payload_no_ua["companies"][0]["checks"]}
+            self.assertEqual(by_no_ua["HIST.SEC.INTEGRITY"]["severity"], "SKIP")
+            self.assertIn("SEC_EDGAR_USER_AGENT", by_no_ua["HIST.SEC.INTEGRITY"]["message"])
+
+            # 2. Online CLI with --no-verify-sec-live skips live SEC check and PASSes using local committed SEC file
+            proc_opt_out = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "MSFT",
+                    "--company-dir",
+                    str(cdir),
+                    "--cache-dir",
+                    str(base / "clean_cache"),
+                    "--pillars",
+                    "historical",
+                    "--no-verify-sec-live",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                env=clean_env,
+                check=False,
+            )
+            self.assertEqual(proc_opt_out.returncode, 0, msg=proc_opt_out.stdout + proc_opt_out.stderr)
+            payload_opt_out = json.loads(proc_opt_out.stdout)
+            self.assertEqual(payload_opt_out["mode"]["verify_sec_live"], False)
+            self.assertEqual(payload_opt_out["status"], "PASS")
+
+            # 3. CLI rejects --verify-sec-live --offline AND --verify-sec-live --no-verify-sec-live (both exit 2)
+            for bad_flags in (["--offline", "--verify-sec-live"], ["--verify-sec-live", "--no-verify-sec-live"]):
+                proc_bad = subprocess.run(
+                    [
+                        sys.executable,
+                        str(SCRIPTS_DIR / "verify_coverage.py"),
+                        "--ticker",
+                        "MSFT",
+                        "--company-dir",
+                        str(cdir),
+                        *bad_flags,
+                    ],
+                    capture_output=True,
+                    text=True,
+                    env=clean_env,
+                    check=False,
+                )
+                self.assertEqual(proc_bad.returncode, 2, msg=f"Expected exit 2 for {bad_flags}")
+
+            # 4. External cache in SecClient.fetch_live_companyfacts():
+            #    When external cache holds true EDGAR facts and local data/companyfacts.json is tampered,
+            #    default online verify_single_company() (verify_sec_live=None -> True) catches tampering (FAIL)
+            #    using the external cache without HTTP, while refresh_cache=True bypasses the external cache!
+            ext_cache_dir = base / "ext_cache"
+            ext_sec_file = ext_cache_dir / "sec" / "CIK0000789019_companyfacts.json"
+            ext_sec_file.parent.mkdir(parents=True, exist_ok=True)
+            ext_sec_file.write_text(json.dumps(local_cf), encoding="utf-8")
+            (ext_cache_dir / "sec" / "company_tickers.json").write_text(
+                json.dumps({"0": {"cik_str": 789019, "ticker": "MSFT", "title": "MICROSOFT CORP"}}),
+                encoding="utf-8",
+            )
+
+            # Tamper BOTH model (+5%) AND local committed companyfacts.json (+5%)
+            wb = openpyxl.load_workbook(cdir / "models" / "MSFT_Financial_Model_2026-11-28.xlsx")
+            wb["Income Statement"]["D4"] = 1050.0
+            wb.save(cdir / "models" / "MSFT_Financial_Model_2026-11-28.xlsx")
+            tampered_cf = json.loads(json.dumps(local_cf))
+            tampered_cf["facts"]["us-gaap"]["Revenues"]["units"]["USD"][2]["val"] = 1_050_000_000
+            (cdir / "data" / "companyfacts.json").write_text(json.dumps(tampered_cf), encoding="utf-8")
+
+            def _forbid_http(*args: Any, **kwargs: Any) -> Any:
+                raise AssertionError("Should read external cache, not hit HTTP when not refresh_cache!")
+
+            sec_online_cached = SecClient(ext_cache_dir, offline=False, refresh_cache=False)
+            with mock.patch("requests.get", side_effect=_forbid_http):
+                rep_cached_fail = verify_coverage.verify_single_company(
+                    "MSFT",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=sec_online_cached,
+                    market_client=MarketClient(ext_cache_dir, offline=True),
+                )
+            by_cf = {c.id: c for c in rep_cached_fail.checks}
+            self.assertEqual(rep_cached_fail.status, "FAIL")
+            self.assertEqual(by_cf["HIST.SEC.INTEGRITY"].severity, Severity.FAIL)
+            self.assertEqual(by_cf["HIST.IS.REVENUE.FY2025A"].severity, Severity.FAIL)
+            self.assertTrue(sec_online_cached.cache_used)
+
+            # With refresh_cache=True, fetch_live_companyfacts bypasses external cache and calls _fetch_json!
+            sec_refresh = SecClient(ext_cache_dir, offline=False, refresh_cache=True)
+            with mock.patch.object(sec_refresh, "_fetch_json", return_value=(local_cf, None)) as m_fetch:
+                fetched, src, err = sec_refresh.fetch_live_companyfacts("0000789019")
+            self.assertIsNone(err)
+            self.assertIsNotNone(fetched)
+            self.assertEqual(m_fetch.call_count, 1)
+            self.assertNotIn("cached:", src)
+
+            # Cached payload missing "cik" MUST be rejected (falls back to _fetch_json rather than trusting cache)
+            no_cik_cf = {k: v for k, v in local_cf.items() if k != "cik"}
+            ext_sec_file.write_text(json.dumps(no_cik_cf), encoding="utf-8")
+            sec_no_cik = SecClient(ext_cache_dir, offline=False, refresh_cache=False)
+            with mock.patch.object(sec_no_cik, "_fetch_json", return_value=(local_cf, None)) as m_fetch_no_cik:
+                fetched2, src2, err2 = sec_no_cik.fetch_live_companyfacts("0000789019")
+            self.assertIsNone(err2)
+            self.assertIsNotNone(fetched2)
+            self.assertEqual(m_fetch_no_cik.call_count, 1)
+            self.assertNotIn("cached:", src2)
+            self.assertFalse(sec_no_cik.cache_used)
 
 
 if __name__ == "__main__":

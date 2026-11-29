@@ -370,7 +370,6 @@ class SecClient:
         self.timeout = timeout
         self.cache_used = False
         self._ticker_cik_cache: dict[str, str] | None = None
-        self._ticker_cik_live_fetched: bool = False
         self._lock = threading.Lock()
 
     def _can_read_disk_cache(self) -> bool:
@@ -415,29 +414,23 @@ class SecClient:
             return None, f"SEC EDGAR returned HTTP {resp.status_code} ({url})"
         return None, f"SEC EDGAR fetch exhausted retries ({url})"
 
-    def _load_ticker_cik_map(self, *, bypass_cache: bool = False) -> tuple[dict[str, str], str | None]:
+    def _load_ticker_cik_map(self) -> tuple[dict[str, str], str | None]:
         with self._lock:
-            if (
-                self._ticker_cik_cache is not None
-                and not self.refresh_cache
-                and (not bypass_cache or self._ticker_cik_live_fetched)
-            ):
+            if self._ticker_cik_cache is not None and not self.refresh_cache:
                 return self._ticker_cik_cache, None
 
             cache_file = self.cache_dir / "company_tickers.json"
             raw: dict[str, Any] | None = None
             err: str | None = None
-            if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache and not bypass_cache:
+            if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache:
                 try:
                     raw = json.loads(cache_file.read_text(encoding="utf-8"))
                     self.cache_used = True
                 except (OSError, json.JSONDecodeError):
                     raw = None
-            fetched_live = False
             if raw is None:
                 raw, err = self._fetch_json(SEC_COMPANY_TICKERS_URL)
                 if raw is not None:
-                    fetched_live = True
                     try:
                         _atomic_write_json(cache_file, raw)
                     except OSError:
@@ -450,10 +443,7 @@ class SecClient:
                         t = str(entry["ticker"]).upper()
                         cik = str(entry["cik_str"]).zfill(10)
                         mapping[t] = cik
-            if mapping or not bypass_cache:
-                self._ticker_cik_cache = mapping
-                if fetched_live:
-                    self._ticker_cik_live_fetched = True
+            self._ticker_cik_cache = mapping
             return mapping, err
 
     def resolve_cik(
@@ -480,11 +470,7 @@ class SecClient:
                             return str(cik).strip().zfill(10), None
                     except (OSError, json.JSONDecodeError):
                         continue
-        mapping, err = (
-            self._load_ticker_cik_map(bypass_cache=True)
-            if prefer_live
-            else self._load_ticker_cik_map()
-        )
+        mapping, err = self._load_ticker_cik_map()
         t_up = ticker.upper()
         if t_up in mapping:
             return mapping[t_up], None
@@ -545,11 +531,37 @@ class SecClient:
         self,
         cik: str,
     ) -> tuple[dict[str, Any] | None, str, str | None]:
-        """Fetch live SEC EDGAR companyfacts directly for *cik*, bypassing local files and disk cache."""
+        """Fetch SEC EDGAR companyfacts for *cik*, strictly ignoring local committed data/ files.
+
+        Uses the external disk cache under ``<cache_dir>/sec/CIK{cik}_companyfacts.json`` when
+        online and ``not self.refresh_cache`` (keeping repeated runs fast and polite to SEC EDGAR),
+        while ``--refresh-cache`` always forces a fresh HTTP pull from SEC EDGAR.
+        """
         norm_cik = str(cik).strip().zfill(10)
         url = SEC_COMPANYFACTS_URL.format(cik=norm_cik)
+        if self.offline:
+            return None, url, "Offline mode enabled; skipping live SEC EDGAR fetch."
+
+        cache_file = self.cache_dir / f"CIK{norm_cik}_companyfacts.json"
+        if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache:
+            try:
+                cached = json.loads(cache_file.read_text(encoding="utf-8"))
+                if isinstance(cached, dict) and "facts" in cached:
+                    raw_c = cached.get("cik")
+                    norm_c = str(raw_c).strip().zfill(10) if raw_c is not None and str(raw_c).strip() else ""
+                    if norm_c == norm_cik:
+                        with self._lock:
+                            self.cache_used = True
+                        return cached, f"{url} (cached: {cache_file})", None
+            except (OSError, json.JSONDecodeError):
+                pass
+
         data, err = self._fetch_json(url)
         if data is not None:
+            try:
+                _atomic_write_json(cache_file, data)
+            except OSError:
+                pass
             return data, url, None
         return None, url, err
 

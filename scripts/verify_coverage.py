@@ -180,10 +180,19 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="Downgrade uncached Excel formulas from UNVERIFIED (exit 2) to WARN.",
     )
-    parser.add_argument(
+    sec_live_grp = parser.add_mutually_exclusive_group()
+    sec_live_grp.add_argument(
         "--verify-sec-live",
+        dest="verify_sec_live",
         action="store_true",
-        help="Fetch live SEC EDGAR companyfacts directly (bypassing local data/*companyfacts*.json) and emit HIST.SEC.INTEGRITY verifying local committed SEC facts match live EDGAR.",
+        default=None,
+        help="Verify local committed SEC companyfacts against live SEC EDGAR (enabled by default when online; requires SEC_EDGAR_USER_AGENT).",
+    )
+    sec_live_grp.add_argument(
+        "--no-verify-sec-live",
+        dest="verify_sec_live",
+        action="store_false",
+        help="Skip live SEC EDGAR integrity verification and trust local committed SEC files (for fast local iteration only, never as the final pre-staging gate).",
     )
     parser.add_argument(
         "--workers",
@@ -203,10 +212,11 @@ def verify_single_company(
     market_client: MarketClient,
     tolerance_pct: float = 0.01,
     allow_unrecalculated: bool = False,
-    verify_sec_live: bool = False,
+    verify_sec_live: bool | None = None,
     repo_root: Path = REPO_ROOT,
 ) -> CompanyReport:
     """Validate a single company directory across selected pillars."""
+    effective_verify_sec_live = (not sec_client.offline) if verify_sec_live is None else bool(verify_sec_live)
     report = CompanyReport(ticker=ticker, requested_pillars=list(pillars))
     if not company_dir.is_dir():
         report.error_message = f"Company directory not found: {company_dir}"
@@ -305,7 +315,7 @@ def verify_single_company(
             sec_client=sec_client,
             market_client=market_client,
             tolerance_pct=tolerance_pct,
-            verify_sec_live=verify_sec_live,
+            verify_sec_live=effective_verify_sec_live,
         )
         for chk in hist_checks:
             report.add_check(chk)
@@ -357,8 +367,9 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.company_dir is not None and (args.all or not args.ticker or len(args.ticker) != 1):
         parser.error("--company-dir can only be used with a single --ticker.")
-    if args.verify_sec_live and args.offline:
+    if args.verify_sec_live is True and args.offline:
         parser.error("--verify-sec-live cannot be combined with --offline.")
+    effective_verify_sec_live = (not args.offline) if args.verify_sec_live is None else bool(args.verify_sec_live)
 
     companies_root = REPO_ROOT / "research" / "companies"
     targets: list[tuple[str, Path]] = []
@@ -387,7 +398,7 @@ def main(argv: list[str] | None = None) -> int:
         mode={
             "offline": bool(args.offline),
             "use_disk_cache": bool(args.use_disk_cache),
-            "verify_sec_live": bool(args.verify_sec_live),
+            "verify_sec_live": effective_verify_sec_live,
             "cache_used": False,
             "pillars": list(args.pillars),
             "tolerance_pct": float(args.tolerance),
@@ -407,7 +418,7 @@ def main(argv: list[str] | None = None) -> int:
                 market_client=market_client,
                 tolerance_pct=args.tolerance,
                 allow_unrecalculated=args.allow_unrecalculated,
-                verify_sec_live=args.verify_sec_live,
+                verify_sec_live=effective_verify_sec_live,
                 repo_root=REPO_ROOT,
             )
         except Exception as exc:  # Defensive: never crash a batch audit
