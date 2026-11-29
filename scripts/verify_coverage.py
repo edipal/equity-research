@@ -36,6 +36,7 @@ from validators.artifact_extract import (  # noqa: E402
 from validators.discovery import (  # noqa: E402
     discover_all_tickers,
     discover_company_artifacts,
+    select_preferred_sec_file,
 )
 from validators.excel_extract import WorkbookLoadError, extract_model  # noqa: E402
 from validators.market_client import MarketClient  # noqa: E402
@@ -207,13 +208,20 @@ def verify_single_company(
         return report
 
     artifacts = discover_company_artifacts(ticker, company_dir)
-    report.artifacts = artifacts.to_rel_dict(repo_root)
     has_local_cf = bool(artifacts.companyfacts and artifacts.companyfacts.is_file())
     issuer = get_issuer_info(
         ticker,
         manifest=artifacts.manifest,
         has_local_companyfacts=has_local_cf,
     )
+    if issuer.cik:
+        pref_cf = select_preferred_sec_file(artifacts.companyfacts_all, issuer.cik)
+        if pref_cf is not None:
+            artifacts.companyfacts = pref_cf
+        pref_sub = select_preferred_sec_file(artifacts.submissions_all, issuer.cik)
+        if pref_sub is not None:
+            artifacts.submissions = pref_sub
+    report.artifacts = artifacts.to_rel_dict(repo_root)
 
     if artifacts.model is None or not artifacts.model.is_file():
         report.error_message = f"No Excel financial model found under {company_dir / 'models'}."
@@ -272,13 +280,14 @@ def verify_single_company(
         if artifacts.docx and artifacts.docx.is_file():
             artifacts_map["docx"] = extract_docx_artifact(artifacts.docx)
 
-    # Resolve trusted CIK from committed SEC files / SEC ticker map (never from manifest!)
+    # Resolve trusted CIK from pinned registry / committed SEC files / SEC ticker map (never from manifest!)
     trusted_cik: str | None = None
     if issuer.sec_filer or has_local_cf:
         trusted_cik, _ = sec_client.resolve_cik(
             issuer.ticker,
             local_companyfacts=artifacts.companyfacts,
             local_submissions=artifacts.submissions,
+            preferred_cik=issuer.cik,
         )
 
     # Pillar 1: Historical Ground Truth
@@ -293,7 +302,11 @@ def verify_single_company(
         )
         for chk in hist_checks:
             report.add_check(chk)
-        report.metadata.update({k: v for k, v in hist_meta.items() if v is not None})
+        for reason in hist_meta.get("unverified_reasons") or []:
+            report.add_unverified_reason(str(reason))
+        report.metadata.update(
+            {k: v for k, v in hist_meta.items() if k != "unverified_reasons" and v is not None}
+        )
         if hist_meta.get("cik"):
             trusted_cik = hist_meta["cik"]
 

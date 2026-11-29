@@ -90,7 +90,12 @@ XBRL_METRIC_SPECS: list[tuple[str, str, str, tuple[str, ...], tuple[str, ...], b
         "net_income",
         "is",
         "duration",
-        ("NetIncomeLoss", "ProfitLoss", "IncomeLossFromContinuingOperations"),
+        (
+            "NetIncomeLoss",
+            "ProfitLoss",
+            "IncomeLossFromContinuingOperations",
+            "IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+        ),
         ("ProfitLossAttributableToOwnersOfParent", "ProfitLoss", "ProfitLossFromContinuingOperations"),
         False,
     ),
@@ -194,6 +199,21 @@ DISJOINT_DA_PAIRS: tuple[tuple[str, str], ...] = (
     ("DepreciationNonproduction", "AmortizationOfIntangibleAssets"),
     ("Depreciation", "AmortizationOfIntangibleAssetsExcludingGoodwill"),
 )
+
+# Explicit continuing-operations XBRL tags: when present for a period, model must match them directly
+EXPLICIT_CONT_OPS_TAGS: set[str] = {
+    "IncomeLossFromContinuingOperations",
+    "IncomeLossFromContinuingOperationsIncludingPortionAttributableToNoncontrollingInterest",
+    "IncomeLossFromContinuingOperationsPerDilutedShare",
+    "DilutedEarningsLossPerShareFromContinuingOperations",
+    "ProfitLossFromContinuingOperations",
+    "IncomeTaxExpenseContinuingOperations",
+    "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
+}
+
+# Strict bounds on SEC continuing-ops WARN downgrades (when no exact continuing-ops XBRL tag exists)
+CONT_OPS_MAX_DELTA_PCT = 0.15
+CONT_OPS_REVENUE_MAX_UPWARD_PCT = 0.015
 
 ANNUAL_FORMS = {"10-K", "10-K/A", "20-F", "20-F/A", "40-F", "40-F/A"}
 QUARTERLY_FORMS = {"10-Q", "10-Q/A"}
@@ -928,7 +948,12 @@ def _validate_ltm_stub_status(
                                 ok, d_abs, d_pct, gt_v, gt_s = ok2, d_abs2, d_pct2, gt_v + st_v, f"{gt_s} + {st_s}"
                     if ok:
                         sev = Severity.PASS
-                    elif (row.is_continuing_ops or bs_stmt.sheet_continuing_ops) and stub_bs_has_disc_ops:
+                    elif (
+                        (row.is_continuing_ops or bs_stmt.sheet_continuing_ops)
+                        and stub_bs_has_disc_ops
+                        and d_pct is not None
+                        and d_pct <= CONT_OPS_MAX_DELTA_PCT
+                    ):
                         sev = Severity.WARN
                     else:
                         sev = Severity.WARN if (d_pct is not None and d_pct <= 0.03) else Severity.FAIL
@@ -959,35 +984,67 @@ def _validate_ltm_stub_status(
                 if row is None or p.norm_label not in row.values_by_period:
                     continue
                 m_val, coord = row.values_by_period[p.norm_label]
-                ltm_cands: list[tuple[float, str]] = []
-                for tag_cand in m_tags:
+                is_ltm_cont = row.is_continuing_ops or is_stmt.sheet_continuing_ops
+                ordered_ltm_tags = list(m_tags)
+                if is_ltm_cont:
+                    ordered_ltm_tags = [t for t in ordered_ltm_tags if "ContinuingOperations" in t] + [
+                        t for t in ordered_ltm_tags if "ContinuingOperations" not in t
+                    ]
+                ltm_cands: list[tuple[float, str, str]] = []
+                for tag_cand in ordered_ltm_tags:
                     pfy_v, _, _ = _resolve_metric_gt_for_fy(
                         taxonomy_facts, taxonomy, m_key, "duration", (tag_cand,), currency,
                         model.unit_scale, stub_fy - 1, fye_mmdd,
-                        row_continuing_ops=row.is_continuing_ops or is_stmt.sheet_continuing_ops,
+                        row_continuing_ops=is_ltm_cont,
                         issuer_fy_offset=issuer_fy_offset, allow_derived=False,
                     )
                     yc_v, yp_v, y_src = _extract_10q_ytd_pair(
                         taxonomy_facts, (tag_cand,), currency, model.unit_scale, q_end, stub_q
                     )
                     if pfy_v is not None and yc_v is not None and yp_v is not None:
-                        ltm_cands.append((pfy_v + yc_v - yp_v, y_src))
+                        ltm_cands.append((pfy_v + yc_v - yp_v, y_src, tag_cand))
                 if not ltm_cands:
                     continue
-                ltm_gt, ytd_src = ltm_cands[0]
+                ltm_gt, ytd_src, matched_tag = ltm_cands[0]
                 ok, d_abs, d_pct = _compare_numeric(m_val, ltm_gt, tolerance_pct=ltm_tol, abs_floor=2.5)
                 if not ok and len(ltm_cands) > 1:
-                    for alt_gt, alt_src in ltm_cands[1:]:
+                    for alt_gt, alt_src, alt_tag in ltm_cands[1:]:
                         a_ok, a_da, a_dp = _compare_numeric(m_val, alt_gt, tolerance_pct=ltm_tol, abs_floor=2.5)
                         if a_ok:
-                            ok, d_abs, d_pct, ltm_gt, ytd_src = a_ok, a_da, a_dp, alt_gt, alt_src
+                            ok, d_abs, d_pct, ltm_gt, ytd_src, matched_tag = (
+                                a_ok, a_da, a_dp, alt_gt, alt_src, alt_tag
+                            )
                             break
+                ltm_used_cont_tag = matched_tag in EXPLICIT_CONT_OPS_TAGS
+                ltm_upward_rev = (
+                    m_key == "revenue"
+                    and ltm_gt > 0
+                    and m_val > ltm_gt * (1.0 + CONT_OPS_REVENUE_MAX_UPWARD_PCT)
+                )
+                ltm_exceeds_cap = (d_pct is None) or (d_pct > CONT_OPS_MAX_DELTA_PCT)
                 if ok:
                     sev = Severity.PASS
-                elif (row.is_continuing_ops or is_stmt.sheet_continuing_ops) and stub_ltm_has_disc_ops:
+                elif (
+                    is_ltm_cont
+                    and stub_ltm_has_disc_ops
+                    and not ltm_used_cont_tag
+                    and not ltm_upward_rev
+                    and not ltm_exceeds_cap
+                ):
                     sev = Severity.WARN
                 else:
                     sev = Severity.WARN if (d_pct is not None and d_pct <= 0.03) else Severity.FAIL
+                ltm_denial = ""
+                if sev == Severity.FAIL and is_ltm_cont:
+                    notes = []
+                    if ltm_used_cont_tag:
+                        notes.append("continuing-ops XBRL tag exists for LTM")
+                    if ltm_upward_rev:
+                        notes.append("continuing-ops revenue cannot exceed statutory revenue by > 1.5%")
+                    if ltm_exceeds_cap:
+                        notes.append(f"exceeds {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% continuing-ops cap")
+                    if notes:
+                        ltm_denial = f" [{'; '.join(notes)}]"
                 checks.append(
                     CheckResult(
                         id=f"HIST.LTM.IS.{m_key.upper()}.{stub_id_tok}",
@@ -1003,7 +1060,7 @@ def _validate_ltm_stub_status(
                         message=(
                             f"LTM flow matches Prior_FY + YTD_Curr - YTD_Prior within {(d_pct or 0.0) * 100:.2f}%."
                             if sev == Severity.PASS
-                            else f"LTM flow '{row.label}' ({m_val:,.2f}) differs from XBRL LTM ({ltm_gt:,.2f}) by {(d_pct or 0.0) * 100:.2f}%."
+                            else f"LTM flow '{row.label}' ({m_val:,.2f}) differs from XBRL LTM ({ltm_gt:,.2f}) by {(d_pct or 0.0) * 100:.2f}%{ltm_denial}."
                         ),
                     )
                 )
@@ -1084,94 +1141,110 @@ def _has_nonsec_ifrs_reconciliation_row(
     return False, ""
 
 
-def _validate_non_sec_historicals(
+def _parse_audited_financials(path: Path) -> tuple[dict[str, Any] | None, float, bool, str | None]:
+    """Parse data/audited_financials.json -> (metrics_map, unit_scale, has_sources, error_msg)."""
+    try:
+        audited = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        return None, 1.0, False, str(exc)
+    if not isinstance(audited, dict):
+        return None, 1.0, False, "Expected JSON object at root."
+    unit_scale = float(audited.get("unit_scale", 1.0))
+    metrics_map = audited.get("metrics", audited)
+    if not isinstance(metrics_map, dict):
+        return None, unit_scale, False, "Missing or invalid 'metrics' object."
+    raw_sources = audited.get("sources")
+    if isinstance(raw_sources, list):
+        has_sources = any(isinstance(s, str) and bool(s.strip()) for s in raw_sources)
+    elif isinstance(raw_sources, str):
+        has_sources = bool(raw_sources.strip())
+    else:
+        has_sources = False
+    return metrics_map, unit_scale, has_sources, None
+
+
+def _lookup_audited_value(
+    metrics_map: dict[str, Any],
+    unit_scale: float,
+    m_key: str,
+    fy_year: int,
+) -> float | None:
+    gt_series = metrics_map.get(m_key)
+    if not isinstance(gt_series, dict):
+        return None
+    gt_raw = gt_series.get(f"FY{fy_year}")
+    if gt_raw is None:
+        gt_raw = gt_series.get(str(fy_year))
+    if gt_raw is None or isinstance(gt_raw, bool) or not isinstance(gt_raw, (int, float)):
+        return None
+    fval = float(gt_raw)
+    if not math.isfinite(fval):
+        return None
+    return fval / (1.0 if m_key == "diluted_eps" else unit_scale)
+
+
+def _detect_potential_split_ratio(gt_val: float, m_val: float) -> int | None:
+    """Return integer N in [2, 50] if gt_val/m_val (or inverse) is within 1.5% of N with matching sign."""
+    if abs(gt_val) < 1e-6 or abs(m_val) < 1e-6:
+        return None
+    if (gt_val > 0) != (m_val > 0):
+        return None
+    ratio = max(abs(gt_val), abs(m_val)) / min(abs(gt_val), abs(m_val))
+    nearest = round(ratio)
+    if 2 <= nearest <= 50 and abs(ratio - nearest) / nearest <= 0.015:
+        return int(nearest)
+    return None
+
+
+def _find_latest_actual_fy(model: ModelExtraction) -> int | None:
+    """Identify the most recent audited annual actual fiscal year across IS/BS/CF (excluding LTM/quarterly stubs)."""
+    years: list[int] = []
+    for stmt_key in ("is", "bs", "cf"):
+        stmt = model.statements.get(stmt_key)
+        if not stmt:
+            continue
+        for p in stmt.periods:
+            if p.kind == "historical_fy" and p.fy_year is not None:
+                if any(p.norm_label in row.values_by_period for row in stmt.rows.values()):
+                    years.append(p.fy_year)
+    return max(years) if years else None
+
+
+def _count_decisive_checks_for_fy(checks: list[CheckResult], fy_year: int) -> int:
+    """Count decisive historical checks (PASS/WARN/FAIL) emitted for annual period FY<fy_year>."""
+    pat = re.compile(rf"\.FY{fy_year}A?$")
+    return sum(
+        1
+        for c in checks
+        if c.pillar == "historical"
+        and c.severity in (Severity.PASS, Severity.WARN, Severity.FAIL)
+        and pat.search(c.id)
+    )
+
+
+def _run_yfinance_annual_checks(
     issuer: IssuerInfo,
-    artifacts: CompanyArtifacts,
     model: ModelExtraction,
     market_client: MarketClient,
     tolerance_pct: float,
     checks: list[CheckResult],
-) -> None:
-    """Validate non-SEC issuers against local data/audited_financials.json or yfinance annual statements."""
-    # 1. Local audited_financials.json (strict 1.0% FAIL gate if supplied)
-    if artifacts.audited_financials and artifacts.audited_financials.is_file():
-        try:
-            audited = json.loads(artifacts.audited_financials.read_text(encoding="utf-8"))
-        except (OSError, json.JSONDecodeError) as exc:
-            checks.append(
-                CheckResult(
-                    id="HIST.NONSEC.AUDITED_PARSE",
-                    pillar="historical",
-                    severity=Severity.WARN,
-                    metric="Audited Financials JSON",
-                    message=f"Could not parse {artifacts.audited_financials.name}: {exc}",
-                )
-            )
-            return
-        if isinstance(audited, dict):
-            unit_scale = float(audited.get("unit_scale", 1.0))
-            metrics_map = audited.get("metrics", audited)
-            for stmt_key in ("is", "bs", "cf"):
-                stmt = model.statements.get(stmt_key)
-                if not stmt:
-                    continue
-                for p in stmt.periods:
-                    if p.kind != "historical_fy" or p.fy_year is None:
-                        continue
-                    fy_key = f"FY{p.fy_year}"
-                    for m_key, row in stmt.rows.items():
-                        if p.norm_label not in row.values_by_period:
-                            continue
-                        gt_series = metrics_map.get(m_key)
-                        if not isinstance(gt_series, dict):
-                            continue
-                        gt_raw = gt_series.get(fy_key) or gt_series.get(str(p.fy_year))
-                        if gt_raw is None:
-                            continue
-                        m_val, coord = row.values_by_period[p.norm_label]
-                        gt_val = float(gt_raw) / (1.0 if m_key == "diluted_eps" else unit_scale)
-                        abs_floor = 0.02 if m_key == "diluted_eps" else 2.0
-                        ok, d_abs, d_pct = _compare_numeric(
-                            m_val, gt_val, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=(m_key == "capex")
-                        )
-                        checks.append(
-                            CheckResult(
-                                id=f"HIST.{stmt_key.upper()}.{m_key.upper()}.{fy_key}",
-                                pillar="historical",
-                                severity=Severity.PASS if ok else Severity.FAIL,
-                                metric=f"{m_key} ({fy_key})",
-                                expected=round(gt_val, 4),
-                                actual=round(m_val, 4),
-                                delta_abs=d_abs,
-                                delta_pct=d_pct,
-                                tolerance=f"{tolerance_pct * 100:.1f}% / {abs_floor}",
-                                sources={"model": coord, "ground_truth": str(artifacts.audited_financials.name)},
-                                message=(
-                                    f"Matches audited financials within {(d_pct or 0.0) * 100:.2f}%."
-                                    if ok
-                                    else f"Deviates from audited financials by {(d_pct or 0.0) * 100:.2f}%."
-                                ),
-                            )
-                        )
-        return
+    *,
+    target_fy_years: set[int] | None = None,
+    id_prefix: str = "HIST.NONSEC",
+    source_suffix: str = "",
+    audited_metrics: dict[str, Any] | None = None,
+    audited_unit_scale: float = 1.0,
+    audited_has_sources: bool = False,
+    audited_name: str = "",
+    checked_cells: set[tuple[str, str, int]] | None = None,
+) -> int:
+    """Run independent yfinance annual statement checks (<=2.5% PASS / 2.5-10% WARN / >10% FAIL).
 
-    # 2. yfinance annual statement cross-check with real hard FAIL gate (>10.0%)
+    Returns the number of decisive checks emitted, or -1 if yfinance annual financials are unavailable.
+    """
     yf_fin = market_client.get_annual_financials(issuer.yf_primary)
     if yf_fin is None:
-        checks.append(
-            CheckResult(
-                id="HIST.NONSEC.GROUND_TRUTH_MISSING",
-                pillar="historical",
-                severity=Severity.SKIP,
-                metric="Non-SEC Historical Verification",
-                sources={"ground_truth": f"yfinance:{issuer.yf_primary}"},
-                message=(
-                    f"Non-SEC issuer ({issuer.ticker} -> {issuer.yf_primary}): "
-                    "no local audited_financials.json and yfinance annual financials unavailable (offline/uncached)."
-                ),
-            )
-        )
-        return
+        return -1
 
     yf_tol = max(0.025, tolerance_pct)
     yf_fail_cap = 0.10
@@ -1215,6 +1288,8 @@ def _validate_non_sec_historicals(
 
         for p in stmt.periods:
             if p.kind != "historical_fy" or p.fy_year is None or p.norm_label not in row.values_by_period:
+                continue
+            if target_fy_years is not None and p.fy_year not in target_fy_years:
                 continue
             yf_entry = yf_by_fy.get(p.fy_year)
             if yf_entry is None:
@@ -1269,6 +1344,9 @@ def _validate_non_sec_historicals(
                     cash_dep_note = " (Cash + Short-Term Time Deposits)"
 
             compared += 1
+            if checked_cells is not None:
+                checked_cells.add((stmt_key, m_key, p.fy_year))
+
             if ok:
                 sev = Severity.PASS
                 detail_suffix = ""
@@ -1285,6 +1363,11 @@ def _validate_non_sec_historicals(
                     is_adj = row.is_adjusted or stmt.sheet_adjusted_basis
                     is_cont = row.is_continuing_ops or stmt.sheet_continuing_ops
                     is_net_rev = (m_key == "revenue") and bool(_NONSEC_NET_REV_RE.search(row.label))
+                    upward_nonsec_rev = (
+                        m_key == "revenue"
+                        and gt_val > 0
+                        and m_val > gt_val * (1.0 + CONT_OPS_REVENUE_MAX_UPWARD_PCT)
+                    )
                     if is_adj or is_cont or is_net_rev:
                         has_recon, recon_lbl = _has_nonsec_ifrs_reconciliation_row(
                             stmt, m_key, row, p, gt_cands, yf_tol=yf_tol, abs_floor=abs_floor, abs_cmp=abs_cmp
@@ -1294,15 +1377,71 @@ def _validate_non_sec_historicals(
                             detail_suffix = (
                                 f" (downgraded to WARN: adjusted/net-revenue basis with passing IFRS reconciliation row '{recon_lbl}')"
                             )
-                        elif is_cont and yf_has_disc_ops:
+                        elif is_cont and yf_has_disc_ops and not upward_nonsec_rev:
+                            # Non-SEC continuing-ops EPS (e.g., NSKFF ~47%) is not capped by CONT_OPS_MAX_DELTA_PCT
+                            # because yfinance provides `Net Income From Continuing Operation` for Net Income but lacks
+                            # a continuing-ops Diluted EPS row (forcing comparison against total consolidated EPS).
                             sev = Severity.WARN
                             detail_suffix = (
                                 " (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations)"
                             )
 
+            sources: dict[str, Any] = {
+                "model": coord,
+                "ground_truth": f"yfinance:{issuer.yf_primary}:{matched_yf_lbl} ({end_str}){source_suffix}",
+            }
+            msg = (
+                f"Matches yfinance annual data ({matched_yf_lbl}){cash_dep_note} within {(d_pct or 0.0) * 100:.2f}%."
+                if ok
+                else f"Differs from yfinance ({matched_yf_lbl}) by {(d_pct or 0.0) * 100:.2f}%{detail_suffix}."
+            )
+
+            # Item A: Cross-check optional data/audited_financials.json WITHOUT bypassing yfinance!
+            if audited_metrics is not None:
+                aud_val = _lookup_audited_value(audited_metrics, audited_unit_scale, m_key, p.fy_year)
+                if aud_val is not None:
+                    aud_floor = 0.02 if is_eps else 2.0
+                    aud_ok, aud_da, aud_dp = _compare_numeric(
+                        m_val, aud_val, tolerance_pct=tolerance_pct, abs_floor=aud_floor, abs_compare=abs_cmp
+                    )
+                    sources["audited_financials"] = audited_name or "audited_financials.json"
+                    if not aud_ok:
+                        # Contradicting local audited_financials.json (>1.0%) ALWAYS emits FAIL
+                        sev = Severity.FAIL
+                        gt_val = aud_val
+                        d_abs, d_pct = aud_da, aud_dp
+                        msg = (
+                            f"Model ({m_val:,.2f}) contradicts local {audited_name or 'audited_financials.json'} "
+                            f"({aud_val:,.2f}) by {(aud_dp or 0.0) * 100:.2f}% (> {tolerance_pct * 100:.1f}%)."
+                        )
+                    elif sev == Severity.FAIL:
+                        # >10% yfinance FAIL where model matches audited_financials.json within 1.0%:
+                        if stmt_key in ("bs", "cf"):
+                            # NEVER allow self-attested audited_financials.json (or unparsed files in data/)
+                            # to downgrade Balance Sheet / Cash Flow >10% yfinance FAIL!
+                            msg = (
+                                f"Differs from yfinance ({matched_yf_lbl}={gt_val:,.2f}) by {(d_pct or 0.0) * 100:.2f}% "
+                                "(> 10.0% hard gate; self-attested audited_financials.json cannot override "
+                                "Balance Sheet / Cash Flow FAIL)."
+                            )
+                        elif stmt_key == "is" and m_key in ("diluted_eps", "net_income", "revenue", "operating_income"):
+                            if audited_has_sources:
+                                # Downgrade to transparent WARN (NEVER PASS!)
+                                sev = Severity.WARN
+                                msg = (
+                                    f"Self-attested audited_financials.json matches model ({m_val:,.2f} vs audited {aud_val:,.2f}), "
+                                    f"overriding yfinance vendor value ({matched_yf_lbl}={gt_val:,.2f}, delta {(d_pct or 0.0) * 100:.2f}%); "
+                                    "independent primary filing verification required."
+                                )
+                            else:
+                                msg = (
+                                    f"Differs from yfinance ({matched_yf_lbl}={gt_val:,.2f}) by {(d_pct or 0.0) * 100:.2f}% "
+                                    "(audited_financials.json lacks source citations and cannot override >10% yfinance FAIL)."
+                                )
+
             checks.append(
                 CheckResult(
-                    id=f"HIST.NONSEC.{stmt_key.upper()}.{m_key.upper()}.FY{p.fy_year}",
+                    id=f"{id_prefix}.{stmt_key.upper()}.{m_key.upper()}.FY{p.fy_year}",
                     pillar="historical",
                     severity=sev,
                     metric=f"{m_key}{cash_dep_note} (FY{p.fy_year})",
@@ -1311,24 +1450,151 @@ def _validate_non_sec_historicals(
                     delta_abs=d_abs,
                     delta_pct=d_pct,
                     tolerance=f"<={yf_tol * 100:.1f}% PASS / <={yf_fail_cap * 100:.1f}% WARN / >{yf_fail_cap * 100:.1f}% FAIL",
-                    sources={"model": coord, "ground_truth": f"yfinance:{issuer.yf_primary}:{matched_yf_lbl} ({end_str})"},
-                    message=(
-                        f"Matches yfinance annual data ({matched_yf_lbl}){cash_dep_note} within {(d_pct or 0.0) * 100:.2f}%."
-                        if ok
-                        else f"Differs from yfinance ({matched_yf_lbl}) by {(d_pct or 0.0) * 100:.2f}%{detail_suffix}."
-                    ),
+                    sources=sources,
+                    message=msg,
                 )
             )
 
-    if compared == 0:
+    return compared
+
+
+def _validate_non_sec_historicals(
+    issuer: IssuerInfo,
+    artifacts: CompanyArtifacts,
+    model: ModelExtraction,
+    market_client: MarketClient,
+    tolerance_pct: float,
+    checks: list[CheckResult],
+    unverified_reasons: list[str],
+) -> None:
+    """Validate non-SEC issuers independently against yfinance, cross-checking optional audited_financials.json."""
+    audited_metrics: dict[str, Any] | None = None
+    audited_unit_scale = 1.0
+    audited_has_sources = False
+    audited_name = ""
+
+    if artifacts.audited_financials and artifacts.audited_financials.is_file():
+        audited_name = artifacts.audited_financials.name
+        audited_metrics, audited_unit_scale, audited_has_sources, parse_err = _parse_audited_financials(
+            artifacts.audited_financials
+        )
+        if parse_err is not None:
+            checks.append(
+                CheckResult(
+                    id="HIST.NONSEC.AUDITED_PARSE",
+                    pillar="historical",
+                    severity=Severity.WARN,
+                    metric="Audited Financials JSON",
+                    message=f"Could not parse {audited_name}: {parse_err}",
+                )
+            )
+
+    # 1. ALWAYS run independent yfinance cross-check (NEVER skip when audited_financials.json exists!)
+    checked_cells: set[tuple[str, str, int]] = set()
+    compared = _run_yfinance_annual_checks(
+        issuer=issuer,
+        model=model,
+        market_client=market_client,
+        tolerance_pct=tolerance_pct,
+        checks=checks,
+        id_prefix="HIST.NONSEC",
+        audited_metrics=audited_metrics,
+        audited_unit_scale=audited_unit_scale,
+        audited_has_sources=audited_has_sources,
+        audited_name=audited_name,
+        checked_cells=checked_cells,
+    )
+
+    # 2. Check any modeled cells in audited_financials.json not already compared against yfinance:
+    #    - Always emit FAIL if model contradicts audited_financials.json (>1.0%).
+    #    - NEVER mint offline PASS from self-attested JSON or unparsed files in data/.
+    if audited_metrics is not None:
+        for stmt_key in ("is", "bs", "cf"):
+            stmt = model.statements.get(stmt_key)
+            if not stmt:
+                continue
+            for p in stmt.periods:
+                if p.kind != "historical_fy" or p.fy_year is None:
+                    continue
+                fy_key = f"FY{p.fy_year}"
+                for m_key, row in stmt.rows.items():
+                    if (stmt_key, m_key, p.fy_year) in checked_cells:
+                        continue
+                    if p.norm_label not in row.values_by_period:
+                        continue
+                    aud_val = _lookup_audited_value(audited_metrics, audited_unit_scale, m_key, p.fy_year)
+                    if aud_val is None:
+                        continue
+                    m_val, coord = row.values_by_period[p.norm_label]
+                    abs_floor = 0.02 if m_key == "diluted_eps" else 2.0
+                    aud_ok, aud_da, aud_dp = _compare_numeric(
+                        m_val, aud_val, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=(m_key == "capex")
+                    )
+                    if not aud_ok:
+                        checks.append(
+                            CheckResult(
+                                id=f"HIST.NONSEC.AUDITED.{stmt_key.upper()}.{m_key.upper()}.{fy_key}",
+                                pillar="historical",
+                                severity=Severity.FAIL,
+                                metric=f"{m_key} ({fy_key})",
+                                expected=round(aud_val, 4),
+                                actual=round(m_val, 4),
+                                delta_abs=aud_da,
+                                delta_pct=aud_dp,
+                                tolerance=f"{tolerance_pct * 100:.1f}% / {abs_floor}",
+                                sources={"model": coord, "ground_truth": audited_name},
+                                message=(
+                                    f"Model ({m_val:,.2f}) contradicts local {audited_name} "
+                                    f"({aud_val:,.2f}) by {(aud_dp or 0.0) * 100:.2f}% (> {tolerance_pct * 100:.1f}%)."
+                                ),
+                            )
+                        )
+
+    if compared <= 0:
+        if audited_metrics is not None:
+            reason = (
+                f"non-SEC issuer ({issuer.ticker}) relies solely on self-attested {audited_name} "
+                "with yfinance unavailable (offline/uncached)"
+            )
+            if reason not in unverified_reasons:
+                unverified_reasons.append(reason)
+            msg = (
+                f"Non-SEC issuer ({issuer.ticker} -> {issuer.yf_primary}): yfinance unavailable and "
+                f"{audited_name} is self-attested; cannot emit offline PASS."
+            )
+        elif compared < 0:
+            msg = (
+                f"Non-SEC issuer ({issuer.ticker} -> {issuer.yf_primary}): "
+                "yfinance annual financials unavailable (offline/uncached)."
+            )
+        else:
+            msg = f"No overlapping FY periods/metrics matched between model and yfinance:{issuer.yf_primary}."
         checks.append(
             CheckResult(
                 id="HIST.NONSEC.GROUND_TRUTH_MISSING",
                 pillar="historical",
                 severity=Severity.SKIP,
-                metric="Non-SEC Historical Overlap",
+                metric="Non-SEC Historical Verification",
                 sources={"ground_truth": f"yfinance:{issuer.yf_primary}"},
-                message=f"No overlapping FY periods/metrics matched between model and yfinance:{issuer.yf_primary}.",
+                message=msg,
+            )
+        )
+        return
+
+    # Item C: Ensure latest audited actual fiscal year has at least one decisive check
+    latest_actual_fy = _find_latest_actual_fy(model)
+    if latest_actual_fy is not None and _count_decisive_checks_for_fy(checks, latest_actual_fy) == 0:
+        reason = f"latest actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks"
+        if reason not in unverified_reasons:
+            unverified_reasons.append(reason)
+        checks.append(
+            CheckResult(
+                id="HIST.LATEST_FY_UNVERIFIED",
+                pillar="historical",
+                severity=Severity.SKIP,
+                metric=f"Latest Actual FY Verification (FY{latest_actual_fy})",
+                sources={"ground_truth": f"yfinance:{issuer.yf_primary}"},
+                message=f"Latest audited actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks.",
             )
         )
 
@@ -1342,31 +1608,38 @@ def run_historical_pillar(
     *,
     tolerance_pct: float = 0.01,
     verified_splits: list[dict[str, Any]] | None = None,
+    splits_available: bool | None = None,
 ) -> tuple[list[CheckResult], dict[str, Any]]:
     """Execute Pillar 1 historical ground-truth validation."""
     checks: list[CheckResult] = []
+    unverified_reasons: list[str] = []
     meta: dict[str, Any] = {
         "taxonomy": None,
         "fiscal_year_end": issuer.default_fye_mmdd,
         "cik": None,
+        "unverified_reasons": unverified_reasons,
     }
 
     if not issuer.sec_filer:
         meta["taxonomy"] = "non-sec"
-        _validate_non_sec_historicals(issuer, artifacts, model, market_client, tolerance_pct, checks)
+        _validate_non_sec_historicals(
+            issuer, artifacts, model, market_client, tolerance_pct, checks, unverified_reasons
+        )
         return checks, meta
 
-    # Resolve CIK & load submissions/companyfacts (NEVER from manifest!)
+    # Resolve CIK & load submissions/companyfacts (NEVER from manifest!; honor pinned issuer.cik)
     cik, _ = sec_client.resolve_cik(
         issuer.ticker,
         local_companyfacts=artifacts.companyfacts,
         local_submissions=artifacts.submissions,
+        preferred_cik=issuer.cik,
     )
     meta["cik"] = cik
 
     submissions, _, _ = sec_client.load_submissions(
         issuer.ticker,
         local_path=artifacts.submissions,
+        local_paths=artifacts.submissions_all or None,
         cik=cik,
     )
     fye_mmdd = issuer.default_fye_mmdd
@@ -1377,6 +1650,7 @@ def run_historical_pillar(
     companyfacts, cf_src, cf_err = sec_client.load_companyfacts(
         issuer.ticker,
         local_path=artifacts.companyfacts,
+        local_paths=artifacts.companyfacts_all or None,
         cik=cik,
     )
     if companyfacts is None:
@@ -1624,42 +1898,69 @@ def run_historical_pillar(
                         )
                         continue
 
-            # (d) Verified stock-split EPS check (NEVER guess integer ratios without verified split events!)
+            # (d) Verified stock-split EPS check (Item D: offline potential split -> SKIP + UNVERIFIED; online unverified -> FAIL)
             if is_eps:
                 if not splits_loaded:
                     splits_cache = market_client.get_splits(issuer.yf_primary)
                     splits_loaded = True
-                fact_filed_dt, fact_end_dt = _extract_fact_dates_from_src(gt_src)
-                cum_split, split_events = _compute_verified_split_factor(
-                    splits_cache, fact_filed_dt, fact_end_dt, split_cutoff_dt
-                )
-                if split_events and abs(cum_split - 1.0) > 1e-6:
-                    adj_expected = gt_val / cum_split
-                    sp_tol = max(tolerance_pct, 0.015)
-                    sp_floor = max(abs_floor, 0.03)
-                    sp_ok, sp_da, sp_dp = _compare_numeric(
-                        m_val, adj_expected, tolerance_pct=sp_tol, abs_floor=sp_floor, abs_compare=False
+                has_split_history = splits_available if splits_available is not None else (splits_cache is not None)
+                if has_split_history:
+                    fact_filed_dt, fact_end_dt = _extract_fact_dates_from_src(gt_src)
+                    cum_split, split_events = _compute_verified_split_factor(
+                        splits_cache, fact_filed_dt, fact_end_dt, split_cutoff_dt
                     )
-                    if sp_ok:
-                        events_str = ", ".join(split_events)
+                    if split_events and abs(cum_split - 1.0) > 1e-6:
+                        adj_expected = gt_val / cum_split
+                        sp_tol = max(tolerance_pct, 0.015)
+                        sp_floor = max(abs_floor, 0.03)
+                        sp_ok, sp_da, sp_dp = _compare_numeric(
+                            m_val, adj_expected, tolerance_pct=sp_tol, abs_floor=sp_floor, abs_compare=False
+                        )
+                        if sp_ok:
+                            events_str = ", ".join(split_events)
+                            checks.append(
+                                CheckResult(
+                                    id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.FY{p.fy_year}A",
+                                    pillar="historical",
+                                    severity=Severity.WARN,
+                                    metric=f"{metric_key} (FY{p.fy_year}A)",
+                                    expected=round(adj_expected, 4),
+                                    actual=round(m_val, 4),
+                                    delta_abs=sp_da,
+                                    delta_pct=sp_dp,
+                                    tolerance=f"{sp_tol * 100:.1f}% / {sp_floor}",
+                                    sources={
+                                        "model": coord,
+                                        "ground_truth": f"{gt_src}; verified splits: {events_str}",
+                                    },
+                                    message=(
+                                        f"Model EPS ({m_val:.2f}) matches SEC XBRL ({gt_val:.2f}) after verified "
+                                        f"{cum_split:g}x stock-split adjustment ({events_str})."
+                                    ),
+                                )
+                            )
+                            continue
+                else:
+                    pot_ratio = _detect_potential_split_ratio(gt_val, m_val)
+                    if pot_ratio is not None:
+                        sp_reason = "historical diluted EPS requires stock-split verification unavailable offline"
+                        if sp_reason not in unverified_reasons:
+                            unverified_reasons.append(sp_reason)
                         checks.append(
                             CheckResult(
                                 id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.FY{p.fy_year}A",
                                 pillar="historical",
-                                severity=Severity.WARN,
+                                severity=Severity.SKIP,
                                 metric=f"{metric_key} (FY{p.fy_year}A)",
-                                expected=round(adj_expected, 4),
+                                expected=round(gt_val, 4),
                                 actual=round(m_val, 4),
-                                delta_abs=sp_da,
-                                delta_pct=sp_dp,
-                                tolerance=f"{sp_tol * 100:.1f}% / {sp_floor}",
-                                sources={
-                                    "model": coord,
-                                    "ground_truth": f"{gt_src}; verified splits: {events_str}",
-                                },
+                                delta_abs=d_abs,
+                                delta_pct=d_pct,
+                                tolerance=f"{tolerance_pct * 100:.1f}% / {abs_floor}",
+                                sources={"model": coord, "ground_truth": gt_src},
                                 message=(
-                                    f"Model EPS ({m_val:.2f}) matches SEC XBRL ({gt_val:.2f}) after verified "
-                                    f"{cum_split:g}x stock-split adjustment ({events_str})."
+                                    f"Offline mode: stock-split history unavailable to verify potential "
+                                    f"{pot_ratio}:1 split-adjusted EPS ratio (model={m_val:.2f} vs XBRL={gt_val:.2f})."
                                 ),
                             )
                         )
@@ -1676,15 +1977,34 @@ def run_historical_pillar(
             is_row_or_stmt_adjusted = row.is_adjusted or stmt.sheet_adjusted_basis
             is_row_or_stmt_cont_ops = row.is_continuing_ops or stmt.sheet_continuing_ops
 
-            # Hardened downgrade rules (Fix 1 + Round 2):
-            # 1. Continuing-ops downgrade REQUIRES verified discontinued-operations evidence in SEC XBRL
-            #    in period p.fy_year OR a subsequent period (end_dt.year >= p.fy_year, covering retroactive recasts).
+            # Hardened downgrade rules (Fix 1 + Round 2 + Item B):
+            # 1. Continuing-ops downgrade REQUIRES:
+            #    (a) verified discontinued-operations evidence in SEC XBRL for FY >= p.fy_year,
+            #    (b) no explicit continuing-ops XBRL tag already present for this metric & period,
+            #    (c) no upward revenue inflation (> 1.5% above statutory consolidated revenue), and
+            #    (d) strict <= 15.0% magnitude cap!
             if p.fy_year not in disc_ops_by_min_fy:
                 disc_ops_by_min_fy[p.fy_year] = _issuer_has_discontinued_ops_evidence(
                     taxonomy_facts, currency, min_fy_year=p.fy_year
                 )
             has_relevant_disc_ops = has_period_disc_ops or disc_ops_by_min_fy[p.fy_year]
-            allow_cont_ops = is_row_or_stmt_cont_ops and has_relevant_disc_ops
+            used_explicit_cont_ops_tag = any(
+                f"{taxonomy}:{t} (" in gt_src or gt_src.endswith(f"{taxonomy}:{t}")
+                for t in EXPLICIT_CONT_OPS_TAGS
+            )
+            upward_rev_inflation = (
+                metric_key == "revenue"
+                and gt_val > 0
+                and m_val > gt_val * (1.0 + CONT_OPS_REVENUE_MAX_UPWARD_PCT)
+            )
+            exceeds_cont_ops_cap = (d_pct is None) or (d_pct > CONT_OPS_MAX_DELTA_PCT)
+            allow_cont_ops = (
+                is_row_or_stmt_cont_ops
+                and has_relevant_disc_ops
+                and not used_explicit_cont_ops_tag
+                and not upward_rev_inflation
+                and not exceeds_cont_ops_cap
+            )
             # 2. Adjusted/Non-GAAP downgrade on SEC statements REQUIRES a distinct unadjusted statutory GAAP/IFRS sibling row
             #    for the SAME metric on the SAME statement that actually PASSES XBRL validation!
             has_stat_sibling = False
@@ -1746,8 +2066,17 @@ def run_historical_pillar(
                 denial_notes = []
                 if is_row_or_stmt_adjusted and not has_stat_sibling:
                     denial_notes.append("statutory GAAP/IFRS sibling row missing or failed XBRL validation")
-                if is_row_or_stmt_cont_ops and not has_relevant_disc_ops:
-                    denial_notes.append(f"no discontinued-operations evidence found in SEC XBRL for FY{p.fy_year} or later")
+                if is_row_or_stmt_cont_ops and not allow_cont_ops:
+                    if not has_relevant_disc_ops:
+                        denial_notes.append(f"no discontinued-operations evidence found in SEC XBRL for FY{p.fy_year} or later")
+                    if used_explicit_cont_ops_tag:
+                        denial_notes.append("continuing-operations XBRL tag already exists for this period and model does not match it")
+                    if upward_rev_inflation:
+                        denial_notes.append("continuing-operations revenue cannot exceed statutory consolidated revenue by > 1.5%")
+                    if exceeds_cont_ops_cap:
+                        denial_notes.append(
+                            f"delta {(d_pct or 0.0) * 100:.2f}% exceeds strict {CONT_OPS_MAX_DELTA_PCT * 100:.0f}% continuing-ops downgrade cap"
+                        )
                 denial_str = f" [{'; '.join(denial_notes)}]" if denial_notes else ""
                 checks.append(
                     CheckResult(
@@ -1779,6 +2108,37 @@ def run_historical_pillar(
                     message=(
                         f"No matching SEC XBRL fact found for modeled metric '{metric_key}' "
                         f"in historical period(s): {', '.join(missing_fy_labels)}."
+                    ),
+                )
+            )
+
+    # Item C: Latest Audited Actual FY Verification Gate (with online yfinance fallback when SEC XBRL omits latest FY)
+    latest_actual_fy = _find_latest_actual_fy(model)
+    if latest_actual_fy is not None and _count_decisive_checks_for_fy(checks, latest_actual_fy) == 0:
+        _run_yfinance_annual_checks(
+            issuer=issuer,
+            model=model,
+            market_client=market_client,
+            tolerance_pct=tolerance_pct,
+            checks=checks,
+            target_fy_years={latest_actual_fy},
+            id_prefix="HIST.SEC_FALLBACK_YF",
+            source_suffix=f" (SEC XBRL missing FY{latest_actual_fy})",
+        )
+        if _count_decisive_checks_for_fy(checks, latest_actual_fy) == 0:
+            reason = f"latest actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks"
+            if reason not in unverified_reasons:
+                unverified_reasons.append(reason)
+            checks.append(
+                CheckResult(
+                    id="HIST.LATEST_FY_UNVERIFIED",
+                    pillar="historical",
+                    severity=Severity.SKIP,
+                    metric=f"Latest Actual FY Verification (FY{latest_actual_fy})",
+                    sources={"ground_truth": f"{cf_src}; yfinance:{issuer.yf_primary}"},
+                    message=(
+                        f"Latest audited actual fiscal year (FY{latest_actual_fy}) has 0 decisive historical checks "
+                        "(missing from SEC XBRL and yfinance unavailable/lacking FY)."
                     ),
                 )
             )

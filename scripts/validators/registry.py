@@ -34,6 +34,8 @@ class IssuerInfo:
     dual_class_divisor: float | None = None
     # Override fiscal year end MMDD if known for non-SEC issuers
     default_fye_mmdd: str | None = None
+    # Optional canonical 10-digit SEC CIK (e.g. post-reorg parent holding company CIK)
+    cik: str | None = None
 
 
 # Explicit registry for international, dual-listed, non-SEC, and special-sector tickers.
@@ -211,7 +213,7 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     # Financials, brokers, exchanges, asset managers, insurers, REITs where standard EV/BS checks need nuance
     "PGR": IssuerInfo(ticker="PGR", yf_primary="PGR", is_financial_or_reit=True),
     "SCHW": IssuerInfo(ticker="SCHW", yf_primary="SCHW", is_financial_or_reit=True),
-    "BLK": IssuerInfo(ticker="BLK", yf_primary="BLK", is_financial_or_reit=True),
+    "BLK": IssuerInfo(ticker="BLK", yf_primary="BLK", is_financial_or_reit=True, cik="0002012383"),
     "CME": IssuerInfo(ticker="CME", yf_primary="CME", is_financial_or_reit=True),
     "ICE": IssuerInfo(ticker="ICE", yf_primary="ICE", is_financial_or_reit=True),
     "EQIX": IssuerInfo(ticker="EQIX", yf_primary="EQIX", is_financial_or_reit=True),
@@ -311,6 +313,7 @@ def get_issuer_info(
             dual_class_secondary=base.dual_class_secondary,
             dual_class_divisor=base.dual_class_divisor,
             default_fye_mmdd=base.default_fye_mmdd,
+            cik=base.cik,
         )
 
     return IssuerInfo(
@@ -332,4 +335,5 @@ def get_issuer_info(
         dual_class_secondary=base.dual_class_secondary,
         dual_class_divisor=base.dual_class_divisor,
         default_fye_mmdd=manifest.get("fiscal_year_end", base.default_fye_mmdd),
+        cik=base.cik,
     )

@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import json
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
 
@@ -24,6 +24,8 @@ class CompanyArtifacts:
     docx: Path | None = None
     companyfacts: Path | None = None
     submissions: Path | None = None
+    companyfacts_all: list[Path] = field(default_factory=list)
+    submissions_all: list[Path] = field(default_factory=list)
     audited_financials: Path | None = None
     manifest_path: Path | None = None
     manifest: dict[str, Any] | None = None
@@ -49,6 +51,28 @@ class CompanyArtifacts:
             "submissions": _fmt(self.submissions),
             "manifest": _fmt(self.manifest_path),
         }
+
+
+def select_preferred_sec_file(paths: list[Path], preferred_cik: str | None) -> Path | None:
+    """Pick the local SEC JSON file matching preferred_cik (filename or JSON 'cik'), falling back to paths[0]."""
+    valid = [p for p in paths if p.is_file()]
+    if not valid:
+        return None
+    if preferred_cik:
+        norm_cik = str(preferred_cik).strip().zfill(10)
+        unpadded = norm_cik.lstrip("0") or "0"
+        for p in valid:
+            if norm_cik in p.name or (len(unpadded) >= 5 and unpadded in p.name):
+                return p
+        for p in valid:
+            try:
+                data = json.loads(p.read_text(encoding="utf-8"))
+                raw_cik = data.get("cik") if isinstance(data, dict) else None
+                if raw_cik is not None and str(raw_cik).strip().zfill(10) == norm_cik:
+                    return p
+            except (OSError, json.JSONDecodeError):
+                continue
+    return valid[0]
 
 
 def _pick_latest(paths: list[Path]) -> Path | None:
@@ -102,6 +126,7 @@ def discover_company_artifacts(ticker: str, company_dir: Path) -> CompanyArtifac
         if cf_candidates:
             # Prefer top-level companyfacts over deeply nested copies
             cf_candidates.sort(key=lambda p: (len(p.parts), p.name))
+            artifacts.companyfacts_all = list(cf_candidates)
             artifacts.companyfacts = cf_candidates[0]
 
         sub_candidates = sorted(
@@ -109,6 +134,7 @@ def discover_company_artifacts(ticker: str, company_dir: Path) -> CompanyArtifac
         )
         if sub_candidates:
             sub_candidates.sort(key=lambda p: (len(p.parts), p.name))
+            artifacts.submissions_all = list(sub_candidates)
             artifacts.submissions = sub_candidates[0]
 
         audited = data_dir / "audited_financials.json"

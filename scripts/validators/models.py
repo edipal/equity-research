@@ -60,10 +60,15 @@ class CompanyReport:
     requested_pillars: list[str] = field(default_factory=list)
     unverified: bool = False
     unverified_reasons: list[str] = field(default_factory=list)
+    extra_unverified_reasons: list[str] = field(default_factory=list)
     error_message: str | None = None
 
     def add_check(self, check: CheckResult) -> None:
         self.checks.append(check)
+
+    def add_unverified_reason(self, reason: str) -> None:
+        if reason and reason not in self.extra_unverified_reasons:
+            self.extra_unverified_reasons.append(reason)
 
     def finalize(self) -> None:
         counts = {"pass": 0, "warn": 0, "fail": 0, "skip": 0}
@@ -112,6 +117,10 @@ class CompanyReport:
         if "historical" in self.requested_pillars and hist_gt_missing and not any("historical" in r for r in reasons):
             coverage_unverified = True
             reasons.append("historical ground truth missing")
+        for extra_r in self.extra_unverified_reasons:
+            coverage_unverified = True
+            if extra_r not in reasons:
+                reasons.append(extra_r)
 
         self.unverified_reasons = reasons
         if reasons:

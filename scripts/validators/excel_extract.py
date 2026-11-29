@@ -539,12 +539,24 @@ def _classify_period_header(
 
     if LTM_RE.search(s):
         return "ltm_stub", None, s
+    # Interim balance-sheet dates like "30 Sep 2026A" or "Sep 30, 2026A" (non-December month + day)
+    if re.search(
+        r"\b(?:\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*|"
+        r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*\s+\d{1,2})\s*,?\s*20[12]\d[AE]?\b",
+        s,
+        re.IGNORECASE,
+    ):
+        return "ltm_stub", None, s
 
-    m = FY_YEAR_RE.search(s)
-    if not m:
-        return None
-    yr_raw = m.group(1)
-    yr = int(yr_raw) if len(yr_raw) == 4 else 2000 + int(yr_raw)
+    m4 = re.search(r"\b(20[12]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
+    if m4:
+        yr = int(m4.group(1))
+    else:
+        m = FY_YEAR_RE.search(s)
+        if not m:
+            return None
+        yr_raw = m.group(1)
+        yr = int(yr_raw) if len(yr_raw) == 4 else 2000 + int(yr_raw)
     if not (2015 <= yr <= 2040):
         return None
 

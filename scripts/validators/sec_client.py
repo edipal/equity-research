@@ -51,6 +51,93 @@ def _atomic_write_json(path: Path, payload: Any) -> None:
         raise
 
 
+def merge_companyfacts(
+    primary: dict[str, Any],
+    predecessors: list[dict[str, Any]],
+) -> dict[str, Any]:
+    """Merge predecessor SEC companyfacts JSONs into a successor primary payload without overriding newer filings.
+
+    Preserves primary's cik and entityName. On overlapping (taxonomy, tag, unit, end, form) entries,
+    predecessor facts are only appended when their filed date is strictly older than primary's newest
+    filed date for that period/form (or when primary lacks that period/form entirely), ensuring the
+    successor holding company's filings always win while pre-reorg historical FYs remain verifiable.
+    """
+    merged_facts: dict[str, dict[str, Any]] = {}
+    primary_facts = primary.get("facts")
+    if isinstance(primary_facts, dict):
+        for tax, tags_map in primary_facts.items():
+            if not isinstance(tags_map, dict):
+                continue
+            merged_facts[tax] = {}
+            for tag, tag_obj in tags_map.items():
+                if not isinstance(tag_obj, dict):
+                    continue
+                units_copy: dict[str, list[dict[str, Any]]] = {}
+                raw_units = tag_obj.get("units")
+                if isinstance(raw_units, dict):
+                    for ukey, entries in raw_units.items():
+                        if isinstance(entries, list):
+                            units_copy[ukey] = list(entries)
+                copied_tag = dict(tag_obj)
+                copied_tag["units"] = units_copy
+                merged_facts[tax][tag] = copied_tag
+
+    for pred in predecessors:
+        pred_facts = pred.get("facts") if isinstance(pred, dict) else None
+        if not isinstance(pred_facts, dict):
+            continue
+        for tax, tags_map in pred_facts.items():
+            if not isinstance(tags_map, dict):
+                continue
+            target_tax = merged_facts.setdefault(tax, {})
+            for tag, tag_obj in tags_map.items():
+                if not isinstance(tag_obj, dict):
+                    continue
+                pred_units = tag_obj.get("units")
+                if not isinstance(pred_units, dict):
+                    continue
+                if tag not in target_tax:
+                    copied_tag = dict(tag_obj)
+                    copied_tag["units"] = {
+                        ukey: list(entries) for ukey, entries in pred_units.items() if isinstance(entries, list)
+                    }
+                    target_tax[tag] = copied_tag
+                    continue
+                target_units = target_tax[tag].setdefault("units", {})
+                for ukey, pred_entries in pred_units.items():
+                    if not isinstance(pred_entries, list):
+                        continue
+                    existing = target_units.setdefault(ukey, [])
+                    # Index primary newest filed date by (end, form, bool(start)) and exact keys to avoid duplicates
+                    newest_primary_filed: dict[tuple[str, str, bool], str] = {}
+                    seen_exact: set[tuple[Any, Any, Any, Any, Any]] = set()
+                    for e in existing:
+                        if not isinstance(e, dict):
+                            continue
+                        k_per = (str(e.get("end", ""))[:10], str(e.get("form", "")).upper(), bool(e.get("start")))
+                        f_str = str(e.get("filed", ""))
+                        if k_per not in newest_primary_filed or f_str > newest_primary_filed[k_per]:
+                            newest_primary_filed[k_per] = f_str
+                        seen_exact.add((e.get("start"), e.get("end"), e.get("form"), e.get("filed"), e.get("val")))
+                    for pe in pred_entries:
+                        if not isinstance(pe, dict):
+                            continue
+                        exact_k = (pe.get("start"), pe.get("end"), pe.get("form"), pe.get("filed"), pe.get("val"))
+                        if exact_k in seen_exact:
+                            continue
+                        k_per = (str(pe.get("end", ""))[:10], str(pe.get("form", "")).upper(), bool(pe.get("start")))
+                        p_filed = str(pe.get("filed", ""))
+                        if k_per in newest_primary_filed and p_filed >= newest_primary_filed[k_per]:
+                            # Never allow a predecessor/subsidiary filing to override a successor parent fact
+                            continue
+                        existing.append(pe)
+                        seen_exact.add(exact_k)
+
+    out = dict(primary)
+    out["facts"] = merged_facts
+    return out
+
+
 class SecClient:
     """Reads local SEC companyfacts/submissions JSON caches with optional rate-limited EDGAR fallback."""
 
@@ -153,9 +240,12 @@ class SecClient:
         local_companyfacts: Path | None = None,
         local_submissions: Path | None = None,
         manifest: dict[str, Any] | None = None,
+        preferred_cik: str | None = None,
     ) -> tuple[str | None, str | None]:
         # Security boundary: NEVER trust manifest["cik"] to select or override an issuer's CIK.
         _ = manifest
+        if preferred_cik:
+            return str(preferred_cik).strip().zfill(10), None
         for p in (local_submissions, local_companyfacts):
             if p and p.is_file():
                 try:
@@ -174,25 +264,80 @@ class SecClient:
             return mapping[alt], None
         return None, err or f"Unable to resolve SEC CIK for ticker {ticker}."
 
+    @staticmethod
+    def _select_primary_path(
+        local_path: Path | None,
+        local_paths: list[Path] | None,
+        cik: str | None,
+    ) -> tuple[Path | None, list[Path]]:
+        """Pick primary local SEC file matching *cik* (or local_path) and return (primary, others)."""
+        candidates: list[Path] = []
+        seen: set[Path] = set()
+        for p in ([local_path] if local_path else []) + list(local_paths or []):
+            if p and p.is_file():
+                rp = p.resolve()
+                if rp not in seen:
+                    seen.add(rp)
+                    candidates.append(p)
+        if not candidates:
+            return None, []
+        primary: Path | None = None
+        if cik:
+            norm_cik = str(cik).strip().zfill(10)
+            unpadded = norm_cik.lstrip("0") or "0"
+            for p in candidates:
+                if norm_cik in p.name or (len(unpadded) >= 5 and unpadded in p.name):
+                    primary = p
+                    break
+            if primary is None:
+                for p in candidates:
+                    try:
+                        d = json.loads(p.read_text(encoding="utf-8"))
+                        raw_cik = d.get("cik") if isinstance(d, dict) else None
+                        if raw_cik is not None and str(raw_cik).strip().zfill(10) == norm_cik:
+                            primary = p
+                            break
+                    except (OSError, json.JSONDecodeError):
+                        continue
+        if primary is None:
+            primary = candidates[0]
+        others = [p for p in candidates if p.resolve() != primary.resolve()]
+        return primary, others
+
     def load_companyfacts(
         self,
         ticker: str,
         *,
         local_path: Path | None = None,
+        local_paths: list[Path] | None = None,
         cik: str | None = None,
     ) -> tuple[dict[str, Any] | None, str, str | None]:
         """Return (companyfacts_dict, source_label, error_message)."""
-        if local_path and local_path.is_file() and not self.refresh_cache:
+        primary_path, other_paths = self._select_primary_path(local_path, local_paths, cik)
+        if primary_path and primary_path.is_file() and not self.refresh_cache:
             try:
-                data = json.loads(local_path.read_text(encoding="utf-8"))
+                data = json.loads(primary_path.read_text(encoding="utf-8"))
                 if isinstance(data, dict) and "facts" in data:
-                    return data, str(local_path), None
+                    predecessors: list[dict[str, Any]] = []
+                    merged_names: list[str] = []
+                    for op in other_paths:
+                        try:
+                            odata = json.loads(op.read_text(encoding="utf-8"))
+                            if isinstance(odata, dict) and "facts" in odata:
+                                predecessors.append(odata)
+                                merged_names.append(op.name)
+                        except (OSError, json.JSONDecodeError):
+                            continue
+                    if predecessors:
+                        data = merge_companyfacts(data, predecessors)
+                        return data, f"{primary_path} (+merged: {', '.join(merged_names)})", None
+                    return data, str(primary_path), None
             except (OSError, json.JSONDecodeError) as exc:
-                return None, str(local_path), f"Failed to parse local companyfacts '{local_path}': {exc}"
+                return None, str(primary_path), f"Failed to parse local companyfacts '{primary_path}': {exc}"
 
         resolved_cik = cik
         if not resolved_cik:
-            resolved_cik, err = self.resolve_cik(ticker, local_companyfacts=local_path)
+            resolved_cik, err = self.resolve_cik(ticker, local_companyfacts=primary_path)
             if not resolved_cik:
                 return None, "sec_edgar", err
 
@@ -222,20 +367,22 @@ class SecClient:
         ticker: str,
         *,
         local_path: Path | None = None,
+        local_paths: list[Path] | None = None,
         cik: str | None = None,
     ) -> tuple[dict[str, Any] | None, str, str | None]:
         """Return (submissions_dict, source_label, error_message)."""
-        if local_path and local_path.is_file() and not self.refresh_cache:
+        primary_path, _ = self._select_primary_path(local_path, local_paths, cik)
+        if primary_path and primary_path.is_file() and not self.refresh_cache:
             try:
-                data = json.loads(local_path.read_text(encoding="utf-8"))
+                data = json.loads(primary_path.read_text(encoding="utf-8"))
                 if isinstance(data, dict):
-                    return data, str(local_path), None
+                    return data, str(primary_path), None
             except (OSError, json.JSONDecodeError) as exc:
-                return None, str(local_path), f"Failed to parse local submissions '{local_path}': {exc}"
+                return None, str(primary_path), f"Failed to parse local submissions '{primary_path}': {exc}"
 
         resolved_cik = cik
         if not resolved_cik:
-            resolved_cik, err = self.resolve_cik(ticker, local_submissions=local_path)
+            resolved_cik, err = self.resolve_cik(ticker, local_submissions=primary_path)
             if not resolved_cik:
                 return None, "sec_edgar", err
 
