@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
   "status": "PASS_WITH_WARNINGS",
-  "generated_at": "2026-11-29T20:14:38Z",
+  "generated_at": "2026-11-29T20:52:56Z",
   "mode": {
     "offline": false,
     "use_disk_cache": false,
-    "verify_sec_live": false,
+    "verify_sec_live": true,
     "cache_used": true,
     "pillars": [
       "historical",
@@ -18,7 +18,7 @@
   },
   "summary": {
     "companies": 61,
-    "pass": 4517,
+    "pass": 4572,
     "warn": 64,
     "fail": 0,
     "skip": 40,
@@ -57,12 +57,28 @@
         "cik": "0001559720"
       },
       "counts": {
-        "pass": 98,
+        "pass": 99,
         "warn": 0,
         "fail": 0,
         "skip": 2
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001559720.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -1699,12 +1715,28 @@
         "cik": "0000001800"
       },
       "counts": {
-        "pass": 72,
+        "pass": 73,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000001800.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -2904,12 +2936,28 @@
         "cik": "0000796343"
       },
       "counts": {
-        "pass": 66,
+        "pass": 67,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "edgar_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000796343.json"
+          },
+          "message": "Verified local committed SEC companyfacts (edgar_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -5908,12 +5956,28 @@
         "cik": "0001018724"
       },
       "counts": {
-        "pass": 105,
+        "pass": 106,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001018724.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -7650,12 +7714,28 @@
         "cik": "0000937966"
       },
       "counts": {
-        "pass": 69,
+        "pass": 70,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000937966.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -8795,12 +8875,28 @@
         "cik": "0001730168"
       },
       "counts": {
-        "pass": 66,
+        "pass": 67,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -9895,12 +9991,28 @@
         "cik": "0000901832"
       },
       "counts": {
-        "pass": 63,
+        "pass": 64,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000901832.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -10974,12 +11086,28 @@
         "cik": "0001075531"
       },
       "counts": {
-        "pass": 68,
+        "pass": 69,
         "warn": 4,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001075531.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -12189,12 +12317,28 @@
         "cik": "0002012383"
       },
       "counts": {
-        "pass": 83,
+        "pass": 84,
         "warn": 1,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts_0001364742.json, sec_companyfacts_0002012383.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002012383.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts_0001364742.json, sec_companyfacts_0002012383.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -13600,12 +13744,28 @@
         "cik": "0001067983"
       },
       "counts": {
-        "pass": 48,
+        "pass": 49,
         "warn": 0,
         "fail": 0,
         "skip": 3
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001067983.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -14462,12 +14622,28 @@
         "cik": "0001156375"
       },
       "counts": {
-        "pass": 77,
+        "pass": 78,
         "warn": 0,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001156375.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -15753,12 +15929,28 @@
         "cik": "0000909832"
       },
       "counts": {
-        "pass": 96,
+        "pass": 97,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -17346,12 +17538,28 @@
         "cik": "0000016875"
       },
       "counts": {
-        "pass": 70,
+        "pass": 71,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000016875.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -18501,7 +18709,7 @@
         "currency": "USD",
         "trading_currency": "USD",
         "unit_scale": 1000000,
-        "fiscal_year_end": null,
+        "fiscal_year_end": "0531",
         "taxonomy": "us-gaap",
         "valuation_date": "2026-11-27",
         "sec_filer": true,
@@ -18510,12 +18718,28 @@
         "cik": "0000723254"
       },
       "counts": {
-        "pass": 82,
+        "pass": 83,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000723254.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -19870,12 +20094,28 @@
         "cik": "0001101239"
       },
       "counts": {
-        "pass": 77,
+        "pass": 78,
         "warn": 0,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001101239.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -21158,12 +21398,28 @@
         "cik": "0001099800"
       },
       "counts": {
-        "pass": 76,
+        "pass": 77,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001099800.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -22424,12 +22680,28 @@
         "cik": "0001262039"
       },
       "counts": {
-        "pass": 91,
+        "pass": 92,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001262039.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -23926,12 +24198,28 @@
         "cik": "0000040545"
       },
       "counts": {
-        "pass": 41,
+        "pass": 42,
         "warn": 3,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000040545.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -24700,12 +24988,28 @@
         "cik": "0001652044"
       },
       "counts": {
-        "pass": 67,
+        "pass": 68,
         "warn": 0,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001652044.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -25834,12 +26138,28 @@
         "cik": "0001585689"
       },
       "counts": {
-        "pass": 82,
+        "pass": 83,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001585689.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -28206,12 +28526,28 @@
         "cik": "0001571949"
       },
       "counts": {
-        "pass": 74,
+        "pass": 75,
         "warn": 0,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001571949.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -29451,12 +29787,28 @@
         "cik": "0000874716"
       },
       "counts": {
-        "pass": 87,
+        "pass": 88,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000874716.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -30891,12 +31243,28 @@
         "cik": "0000896878"
       },
       "counts": {
-        "pass": 66,
+        "pass": 67,
         "warn": 0,
         "fail": 0,
         "skip": 2
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000896878.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2024A",
           "pillar": "historical",
@@ -32019,12 +32387,28 @@
         "cik": "0001035267"
       },
       "counts": {
-        "pass": 96,
+        "pass": 97,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001035267.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -33598,12 +33982,28 @@
         "cik": "0000021344"
       },
       "counts": {
-        "pass": 73,
+        "pass": 74,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000021344.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -35832,12 +36232,28 @@
         "cik": "0000059478"
       },
       "counts": {
-        "pass": 79,
+        "pass": 80,
         "warn": 0,
         "fail": 0,
         "skip": 2
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -37176,12 +37592,28 @@
         "cik": "0001141391"
       },
       "counts": {
-        "pass": 84,
+        "pass": 85,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -38568,12 +39000,28 @@
         "cik": "0001059556"
       },
       "counts": {
-        "pass": 76,
+        "pass": 77,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001059556.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -39833,12 +40281,28 @@
         "cik": "0001099590"
       },
       "counts": {
-        "pass": 60,
+        "pass": 61,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001099590.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.GROSS_PROFIT.FY2023A",
           "pillar": "historical",
@@ -40840,12 +41304,28 @@
         "cik": "0001326801"
       },
       "counts": {
-        "pass": 80,
+        "pass": 81,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001326801.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -42167,12 +42647,28 @@
         "cik": "0000865752"
       },
       "counts": {
-        "pass": 86,
+        "pass": 87,
         "warn": 6,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000865752.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -43696,12 +44192,28 @@
         "cik": "0001408198"
       },
       "counts": {
-        "pass": 83,
+        "pass": 84,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001408198.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -45083,12 +45595,28 @@
         "cik": "0000789019"
       },
       "counts": {
-        "pass": 101,
+        "pass": 102,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000789019.json (cached: /home/antigravity/edipal/equity-research/.cache/verify_coverage/sec/CIK0000789019_companyfacts.json)"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -46740,12 +47268,28 @@
         "cik": "0001065280"
       },
       "counts": {
-        "pass": 74,
+        "pass": 75,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001065280.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -48000,12 +48544,28 @@
         "cik": "0001373715"
       },
       "counts": {
-        "pass": 86,
+        "pass": 87,
         "warn": 2,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001373715.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -49536,7 +50096,7 @@
             "model": "Income Statement!B26",
             "ground_truth": "yfinance:KOG.OL:Net Income Continuous Operations (2024-12-31)"
           },
-          "message": "Differs from yfinance (Net Income Continuous Operations) by 2.99% (within 2.5%\u201310.0% non-SEC vendor taxonomy buffer)."
+          "message": "Differs from yfinance (Net Income Continuous Operations) by 2.99% (within 2.5%\u20135.0% non-SEC continuing-ops cap)."
         },
         {
           "id": "HIST.NONSEC.IS.NET_INCOME.FY2025",
@@ -50091,12 +50651,28 @@
         "cik": "0001045810"
       },
       "counts": {
-        "pass": 70,
+        "pass": 71,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2024A",
           "pillar": "historical",
@@ -51270,12 +51846,28 @@
         "cik": "0000898173"
       },
       "counts": {
-        "pass": 106,
+        "pass": 107,
         "warn": 2,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000898173.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -53039,12 +53631,28 @@
         "cik": "0000080661"
       },
       "counts": {
-        "pass": 60,
+        "pass": 61,
         "warn": 0,
         "fail": 0,
         "skip": 2
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000080661.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -54076,12 +54684,28 @@
         "cik": "0001045609"
       },
       "counts": {
-        "pass": 67,
+        "pass": 68,
         "warn": 2,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001045609.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -55247,12 +55871,28 @@
         "cik": "0000745732"
       },
       "counts": {
-        "pass": 90,
+        "pass": 91,
         "warn": 1,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000745732.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -57790,12 +58430,28 @@
         "cik": "0001000184"
       },
       "counts": {
-        "pass": 55,
+        "pass": 56,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001000184.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -58733,12 +59389,28 @@
         "cik": "0000316709"
       },
       "counts": {
-        "pass": 83,
+        "pass": 84,
         "warn": 1,
         "fail": 0,
         "skip": 2
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000316709.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -60153,12 +60825,28 @@
         "cik": "0001594805"
       },
       "counts": {
-        "pass": 77,
+        "pass": 78,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001594805.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -61434,12 +62122,28 @@
         "cik": "0000883241"
       },
       "counts": {
-        "pass": 69,
+        "pass": 70,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000883241.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -62588,12 +63292,28 @@
         "cik": "0000064040"
       },
       "counts": {
-        "pass": 38,
+        "pass": 39,
         "warn": 14,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000064040.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -63460,12 +64180,28 @@
         "cik": "0001639920"
       },
       "counts": {
-        "pass": 74,
+        "pass": 75,
         "warn": 2,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001639920.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -64721,12 +65457,28 @@
         "cik": "0000310764"
       },
       "counts": {
-        "pass": 72,
+        "pass": 73,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310764.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -65922,12 +66674,28 @@
         "cik": "0000109198"
       },
       "counts": {
-        "pass": 97,
+        "pass": 98,
         "warn": 1,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000109198.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -67551,12 +68319,28 @@
         "cik": "0000097745"
       },
       "counts": {
-        "pass": 68,
+        "pass": 69,
         "warn": 0,
         "fail": 0,
         "skip": 2
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000097745.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -68715,12 +69499,28 @@
         "cik": "0001046179"
       },
       "counts": {
-        "pass": 82,
+        "pass": 83,
         "warn": 0,
         "fail": 0,
         "skip": 13
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001046179.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2021A",
           "pillar": "historical",
@@ -70283,12 +71083,28 @@
         "cik": "0001403161"
       },
       "counts": {
-        "pass": 87,
+        "pass": 88,
         "warn": 1,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001403161.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2022A",
           "pillar": "historical",
@@ -71750,12 +72566,28 @@
         "cik": "0001393052"
       },
       "counts": {
-        "pass": 87,
+        "pass": 88,
         "warn": 0,
         "fail": 0,
         "skip": 1
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001393052.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -73205,12 +74037,28 @@
         "cik": "0000875320"
       },
       "counts": {
-        "pass": 72,
+        "pass": 73,
         "warn": 0,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000875320.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2023A",
           "pillar": "historical",
@@ -74408,12 +75256,28 @@
         "cik": "0000104169"
       },
       "counts": {
-        "pass": 69,
+        "pass": 70,
         "warn": 2,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json"
+          },
+          "message": "Verified local committed SEC companyfacts (companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.REVENUE.FY2024A",
           "pillar": "historical",
@@ -75592,12 +76456,28 @@
         "cik": "0000105770"
       },
       "counts": {
-        "pass": 77,
+        "pass": 78,
         "warn": 1,
         "fail": 0,
         "skip": 0
       },
       "checks": [
+        {
+          "id": "HIST.SEC.INTEGRITY",
+          "pillar": "historical",
+          "severity": "PASS",
+          "metric": "SEC EDGAR Live Integrity Check",
+          "expected": null,
+          "actual": null,
+          "delta_abs": null,
+          "delta_pct": null,
+          "tolerance": "",
+          "sources": {
+            "local": "sec_companyfacts.json",
+            "ground_truth": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000105770.json"
+          },
+          "message": "Verified local committed SEC companyfacts (sec_companyfacts.json) against live SEC EDGAR with zero discrepancies."
+        },
         {
           "id": "HIST.IS.GROSS_PROFIT.FY2022A",
           "pillar": "historical",

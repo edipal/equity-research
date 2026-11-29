@@ -1,8 +1,8 @@
 # Deterministic Equity Research Accuracy Audit Report
 
-- **Generated At (UTC):** `2026-11-29T20:14:38Z`
+- **Generated At (UTC):** `2026-11-29T20:52:56Z`
 - **Overall Status:** `PASS_WITH_WARNINGS`
-- **Mode:** `offline=False`, `use_disk_cache=False`, `cache_used=True`, `pillars=historical,market,consistency`, `tolerance=1.0%`
+- **Mode:** `offline=False`, `verify_sec_live=True`, `use_disk_cache=False`, `cache_used=True`, `pillars=historical,market,consistency`, `tolerance=1.0%`
 - **Companies Audited:** **61**
 
 ## 1. Universe Scoreboard
@@ -19,7 +19,7 @@
 
 | Pillar | PASS | WARN | FAIL | SKIP | Total |
 |---|---:|---:|---:|---:|---:|
-| `historical` | 3239 | 45 | 0 | 32 | 3316 |
+| `historical` | 3294 | 45 | 0 | 32 | 3371 |
 | `market` | 194 | 3 | 0 | 0 | 197 |
 | `consistency` | 1084 | 16 | 0 | 8 | 1108 |
 
@@ -61,7 +61,7 @@ Total `WARN` checks: **64**
 | `NFLX` | `historical` | `HIST.IS.DILUTED_EPS.FY2022A` | diluted_eps (FY2022A) | Model EPS (1.00) matches SEC XBRL (9.95) after verified 10x stock-split adjustment (2025-11-17 (10:1)). |
 | `NOW` | `historical` | `HIST.IS.DILUTED_EPS.FY2022A` | diluted_eps (FY2022A) | Model EPS (0.32) matches SEC XBRL (1.60) after verified 5x stock-split adjustment (2025-12-18 (5:1)). |
 | `NOW` | `consistency` | `INV.EV_BRIDGE` | Enterprise Value Bridge | EV bridge MktCap(97,440.0) + Debt(7,524.0) + Pref/NCI(0.0) - Cash(6,961.0) = 98,003.0 vs stated 95,953.0 (delta 2.14%). |
-| `NSKFF` | `historical` | `HIST.NONSEC.IS.NET_INCOME.FY2024` | net_income (FY2024) | Differs from yfinance (Net Income Continuous Operations) by 2.99% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
+| `NSKFF` | `historical` | `HIST.NONSEC.IS.NET_INCOME.FY2024` | net_income (FY2024) | Differs from yfinance (Net Income Continuous Operations) by 2.99% (within 2.5%–5.0% non-SEC continuing-ops cap). |
 | `NSKFF` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2024` | diluted_eps (FY2024) | Differs from yfinance (Derived Continuing Ops Diluted EPS (Net Income From Continuing Operation Net Minority Interest / Diluted Average Shares)) by 3.69% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
 | `NSKFF` | `historical` | `HIST.NONSEC.CF.CAPEX.FY2025` | capex (FY2025) | Differs from yfinance (Capital Expenditure) by 3.44% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
 | `NSKFF` | `market` | `MKT.PRICE.SECONDARY` | Secondary/ADR Price (NSKFF, 2026-11-27) | Secondary/ADR price (36.32) vs yfinance (33.44): delta 8.61%. |
@@ -102,64 +102,64 @@ Total `WARN` checks: **64**
 
 | Ticker | Status | Currency | Taxonomy | Valuation Date | PASS | WARN | FAIL | SKIP |
 |---|---|---|---|---|---:|---:|---:|---:|
-| `ABNB` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 98 | 0 | 0 | 2 |
-| `ABT` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 72 | 0 | 0 | 0 |
-| `ADBE` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 66 | 0 | 0 | 0 |
+| `ABNB` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 99 | 0 | 0 | 2 |
+| `ABT` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 73 | 0 | 0 | 0 |
+| `ADBE` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 67 | 0 | 0 | 0 |
 | `ADYEN.AS` | `PASS_WITH_WARNINGS` | `EUR` | `non-sec` | `2026-11-27` | 47 | 5 | 0 | 0 |
 | `AIR.PA` | `PASS` | `EUR` | `non-sec` | `2026-11-27` | 61 | 0 | 0 | 0 |
-| `AMZN` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 105 | 1 | 0 | 0 |
-| `ASML` | `PASS` | `EUR` | `us-gaap` | `2026-11-27` | 69 | 0 | 0 | 0 |
-| `AVGO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 66 | 0 | 0 | 0 |
-| `AZN` | `PASS_WITH_WARNINGS` | `USD` | `ifrs-full` | `2026-11-27` | 63 | 1 | 0 | 0 |
-| `BKNG` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 68 | 4 | 0 | 1 |
-| `BLK` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 83 | 1 | 0 | 1 |
-| `BRK-A` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 48 | 0 | 0 | 3 |
-| `CME` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 1 |
-| `COST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 96 | 1 | 0 | 0 |
-| `CP` | `PASS` | `CAD` | `us-gaap` | `2026-11-27` | 70 | 0 | 0 | 0 |
-| `CTAS` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 82 | 0 | 0 | 0 |
-| `EQIX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 1 |
-| `EW` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 76 | 0 | 0 | 0 |
-| `FTNT` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 91 | 0 | 0 | 0 |
-| `GE` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 41 | 3 | 0 | 1 |
-| `GOOGL` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 67 | 0 | 0 | 1 |
-| `HLT` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 82 | 1 | 0 | 0 |
+| `AMZN` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 106 | 1 | 0 | 0 |
+| `ASML` | `PASS` | `EUR` | `us-gaap` | `2026-11-27` | 70 | 0 | 0 | 0 |
+| `AVGO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 67 | 0 | 0 | 0 |
+| `AZN` | `PASS_WITH_WARNINGS` | `USD` | `ifrs-full` | `2026-11-27` | 64 | 1 | 0 | 0 |
+| `BKNG` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 69 | 4 | 0 | 1 |
+| `BLK` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 84 | 1 | 0 | 1 |
+| `BRK-A` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 49 | 0 | 0 | 3 |
+| `CME` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 78 | 0 | 0 | 1 |
+| `COST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 97 | 1 | 0 | 0 |
+| `CP` | `PASS` | `CAD` | `us-gaap` | `2026-11-27` | 71 | 0 | 0 | 0 |
+| `CTAS` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 83 | 0 | 0 | 0 |
+| `EQIX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 78 | 0 | 0 | 1 |
+| `EW` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 77 | 0 | 0 | 0 |
+| `FTNT` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 92 | 0 | 0 | 0 |
+| `GE` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 42 | 3 | 0 | 1 |
+| `GOOGL` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 68 | 0 | 0 | 1 |
+| `HLT` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 83 | 1 | 0 | 0 |
 | `HRMS.PA` | `PASS` | `EUR` | `non-sec` | `2026-11-28` | 59 | 0 | 0 | 0 |
-| `ICE` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 74 | 0 | 0 | 1 |
-| `IDXX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 0 | 0 | 0 |
-| `INTU` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 66 | 0 | 0 | 2 |
-| `ISRG` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 96 | 0 | 0 | 0 |
-| `KO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 73 | 0 | 0 | 0 |
+| `ICE` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 75 | 0 | 0 | 1 |
+| `IDXX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 88 | 0 | 0 | 0 |
+| `INTU` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 67 | 0 | 0 | 2 |
+| `ISRG` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 97 | 0 | 0 | 0 |
+| `KO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 74 | 0 | 0 | 0 |
 | `KYCCF` | `PASS_WITH_WARNINGS` | `JPY` | `non-sec` | `2026-11-27` | 60 | 1 | 0 | 0 |
-| `LLY` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 79 | 0 | 0 | 2 |
-| `MA` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 84 | 0 | 0 | 0 |
-| `MCO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 76 | 0 | 0 | 0 |
-| `MELI` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 60 | 0 | 0 | 0 |
-| `META` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 80 | 0 | 0 | 0 |
-| `MNST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 86 | 6 | 0 | 0 |
-| `MSCI` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 83 | 1 | 0 | 0 |
-| `MSFT` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 101 | 0 | 0 | 0 |
-| `NFLX` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 74 | 1 | 0 | 0 |
-| `NOW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 86 | 2 | 0 | 0 |
+| `LLY` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 80 | 0 | 0 | 2 |
+| `MA` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 85 | 0 | 0 | 0 |
+| `MCO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 0 |
+| `MELI` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 61 | 0 | 0 | 0 |
+| `META` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 81 | 0 | 0 | 0 |
+| `MNST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 6 | 0 | 0 |
+| `MSCI` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 84 | 1 | 0 | 0 |
+| `MSFT` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 102 | 0 | 0 | 0 |
+| `NFLX` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 75 | 1 | 0 | 0 |
+| `NOW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 2 | 0 | 0 |
 | `NSKFF` | `PASS_WITH_WARNINGS` | `NOK` | `non-sec` | `2026-11-27` | 32 | 5 | 0 | 0 |
-| `NVDA` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 70 | 1 | 0 | 0 |
-| `ORLY` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 106 | 2 | 0 | 0 |
-| `PGR` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 60 | 0 | 0 | 2 |
-| `PLD` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 67 | 2 | 0 | 1 |
-| `ROST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 90 | 1 | 0 | 1 |
+| `NVDA` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 71 | 1 | 0 | 0 |
+| `ORLY` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 107 | 2 | 0 | 0 |
+| `PGR` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 61 | 0 | 0 | 2 |
+| `PLD` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 68 | 2 | 0 | 1 |
+| `ROST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 91 | 1 | 0 | 1 |
 | `SAF.PA` | `PASS_WITH_WARNINGS` | `EUR` | `non-sec` | `2026-11-28` | 56 | 2 | 0 | 0 |
-| `SAP` | `PASS_WITH_WARNINGS` | `EUR` | `ifrs-full` | `2026-11-27` | 55 | 1 | 0 | 0 |
-| `SCHW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 83 | 1 | 0 | 2 |
-| `SHOP` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 0 | 0 | 0 |
-| `SNPS` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 69 | 0 | 0 | 0 |
-| `SPGI` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 38 | 14 | 0 | 0 |
-| `SPOT` | `PASS_WITH_WARNINGS` | `EUR` | `ifrs-full` | `2026-11-27` | 74 | 2 | 0 | 0 |
-| `SYK` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 72 | 0 | 0 | 0 |
-| `TJX` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 97 | 1 | 0 | 1 |
-| `TMO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 68 | 0 | 0 | 2 |
-| `TSM` | `PASS` | `TWD` | `ifrs-full` | `2026-11-28` | 82 | 0 | 0 | 13 |
-| `V` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 1 | 0 | 1 |
-| `VEEV` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 87 | 0 | 0 | 1 |
-| `VRTX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 72 | 0 | 0 | 0 |
-| `WMT` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 69 | 2 | 0 | 0 |
-| `WST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 77 | 1 | 0 | 0 |
+| `SAP` | `PASS_WITH_WARNINGS` | `EUR` | `ifrs-full` | `2026-11-27` | 56 | 1 | 0 | 0 |
+| `SCHW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 84 | 1 | 0 | 2 |
+| `SHOP` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 78 | 0 | 0 | 0 |
+| `SNPS` | `PASS` | `USD` | `us-gaap` | `2026-11-28` | 70 | 0 | 0 | 0 |
+| `SPGI` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 39 | 14 | 0 | 0 |
+| `SPOT` | `PASS_WITH_WARNINGS` | `EUR` | `ifrs-full` | `2026-11-27` | 75 | 2 | 0 | 0 |
+| `SYK` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 73 | 0 | 0 | 0 |
+| `TJX` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 98 | 1 | 0 | 1 |
+| `TMO` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 69 | 0 | 0 | 2 |
+| `TSM` | `PASS` | `TWD` | `ifrs-full` | `2026-11-28` | 83 | 0 | 0 | 13 |
+| `V` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 88 | 1 | 0 | 1 |
+| `VEEV` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 88 | 0 | 0 | 1 |
+| `VRTX` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 73 | 0 | 0 | 0 |
+| `WMT` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 70 | 2 | 0 | 0 |
+| `WST` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 78 | 1 | 0 | 0 |
