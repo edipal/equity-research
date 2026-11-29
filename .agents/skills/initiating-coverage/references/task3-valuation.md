@@ -166,6 +166,8 @@ python3 scripts/verify_coverage.py --ticker <TICKER> --pillars historical,market
 
 All three commands MUST exit `0` (`"status": "success"`, `"status": "PASS"`, and zero `FAIL`s in `verify_coverage.py`) before handing off Task 3.
 
+*(Note: Optional `data/coverage_manifest.json` sidecars are declarative cross-check metadata only and can **never** override trusted `sec_filer`, `cik`, or `is_financial_or_reit` flags — attempting to spoof or downgrade those fields emits a hard `CONS.MANIFEST.TRUST_VIOLATION` `FAIL`.)*
+
 ---
 
 ## Output Files & Success Criteria

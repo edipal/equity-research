@@ -219,8 +219,17 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
 }
 
 
-def get_issuer_info(ticker: str, manifest: dict | None = None) -> IssuerInfo:
-    """Resolve IssuerInfo from explicit registry, manifest override, or default US SEC filer."""
+def get_issuer_info(
+    ticker: str,
+    manifest: dict | None = None,
+    *,
+    has_local_companyfacts: bool = False,
+) -> IssuerInfo:
+    """Resolve IssuerInfo from explicit registry, local SEC evidence, or default US SEC filer.
+
+    Security boundary: `coverage_manifest.json` is declarative cross-check metadata only and
+    can NEVER override trusted `sec_filer` or `is_financial_or_reit` flags.
+    """
     key = ticker.upper()
     base = ISSUER_REGISTRY.get(key)
     if base is None:
@@ -277,15 +286,39 @@ def get_issuer_info(ticker: str, manifest: dict | None = None) -> IssuerInfo:
         else:
             base = IssuerInfo(ticker=key, yf_primary=key)
 
+    trusted_sec_filer = bool(base.sec_filer or has_local_companyfacts)
+    trusted_is_financial = bool(base.is_financial_or_reit)
+
     if not manifest:
-        return base
+        if trusted_sec_filer == base.sec_filer:
+            return base
+        return IssuerInfo(
+            ticker=base.ticker,
+            yf_primary=base.yf_primary,
+            trading_currency=base.trading_currency,
+            reporting_currency=base.reporting_currency,
+            sec_filer=trusted_sec_filer,
+            yf_secondary=base.yf_secondary,
+            secondary_currency=base.secondary_currency,
+            adr_ratio=base.adr_ratio,
+            fx_pair=base.fx_pair,
+            fx_quote_mode=base.fx_quote_mode,
+            rf_benchmark=base.rf_benchmark,
+            rf_bounds=base.rf_bounds,
+            is_otc_only=base.is_otc_only,
+            is_financial_or_reit=trusted_is_financial,
+            yf_primary_pence=base.yf_primary_pence,
+            dual_class_secondary=base.dual_class_secondary,
+            dual_class_divisor=base.dual_class_divisor,
+            default_fye_mmdd=base.default_fye_mmdd,
+        )
 
     return IssuerInfo(
         ticker=key,
         yf_primary=str(manifest.get("primary_listing") or base.yf_primary),
         trading_currency=str(manifest.get("trading_currency") or base.trading_currency).upper(),
         reporting_currency=str(manifest.get("reporting_currency") or base.reporting_currency).upper(),
-        sec_filer=bool(manifest["sec_filer"]) if "sec_filer" in manifest else base.sec_filer,
+        sec_filer=trusted_sec_filer,
         yf_secondary=manifest.get("adr_ticker", base.yf_secondary),
         secondary_currency=manifest.get("secondary_currency", base.secondary_currency),
         adr_ratio=float(manifest["adr_ratio"]) if manifest.get("adr_ratio") is not None else base.adr_ratio,
@@ -293,10 +326,10 @@ def get_issuer_info(ticker: str, manifest: dict | None = None) -> IssuerInfo:
         fx_quote_mode=manifest.get("fx_quote_mode", base.fx_quote_mode),
         rf_benchmark=manifest.get("rf_benchmark", base.rf_benchmark),
         rf_bounds=base.rf_bounds,
-        is_otc_only=bool(manifest.get("is_otc_only", base.is_otc_only)),
-        is_financial_or_reit=bool(manifest.get("is_financial_or_reit", base.is_financial_or_reit)),
+        is_otc_only=base.is_otc_only,
+        is_financial_or_reit=trusted_is_financial,
         yf_primary_pence=bool(manifest.get("yf_primary_pence", base.yf_primary_pence)),
-        dual_class_secondary=manifest.get("dual_class_secondary", base.dual_class_secondary),
+        dual_class_secondary=base.dual_class_secondary,
         dual_class_divisor=base.dual_class_divisor,
         default_fye_mmdd=manifest.get("fiscal_year_end", base.default_fye_mmdd),
     )

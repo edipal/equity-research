@@ -309,18 +309,28 @@ class TestVerifyCoverageOffline(unittest.TestCase):
 
             sec_client = SecClient(base / "cache", offline=True)
             mkt_client = MarketClient(base / "cache", offline=True)
+            # Offline with committed SEC companyfacts passes historical + consistency
             rep = verify_coverage.verify_single_company(
                 "ACME",
                 cdir,
-                pillars=["historical", "market", "consistency"],
+                pillars=["historical", "consistency"],
                 sec_client=sec_client,
                 market_client=mkt_client,
             )
             self.assertEqual(rep.status, "PASS", msg=[c.to_dict() for c in rep.checks if c.severity != Severity.PASS])
             self.assertEqual(rep.counts["fail"], 0)
             self.assertEqual(rep.counts["warn"], 0)
-            # Market checks cleanly SKIP under offline when uncached
-            skip_ids = {c.id for c in rep.checks if c.severity == Severity.SKIP}
+
+            # Requesting market pillar offline with no cached market data MUST roll up to UNVERIFIED (Fix 2)
+            rep_all = verify_coverage.verify_single_company(
+                "ACME",
+                cdir,
+                pillars=["historical", "market", "consistency"],
+                sec_client=sec_client,
+                market_client=mkt_client,
+            )
+            self.assertEqual(rep_all.status, "UNVERIFIED")
+            skip_ids = {c.id for c in rep_all.checks if c.severity == Severity.SKIP}
             self.assertIn("MKT.PRICE", skip_ids)
             self.assertIn("MKT.RF", skip_ids)
             # Workbook bytes strictly untouched
@@ -343,6 +353,8 @@ class TestVerifyCoverageOffline(unittest.TestCase):
                     str(cdir),
                     "--cache-dir",
                     str(base / "cache"),
+                    "--pillars",
+                    "historical,consistency",
                     "--offline",
                     "--json",
                     "--out-json",
@@ -359,9 +371,33 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             self.assertEqual(payload["schema_version"], "1.0")
             self.assertEqual(payload["status"], "PASS")
             self.assertEqual(payload["summary"]["companies"], 1)
+            self.assertEqual(payload["mode"]["offline"], True)
+            self.assertEqual(payload["mode"]["use_disk_cache"], False)
+            self.assertEqual(payload["mode"]["cache_used"], False)
             self.assertTrue(out_json.is_file())
             self.assertTrue(out_md.is_file())
             self.assertIn("Deterministic Equity Research Accuracy Audit Report", out_md.read_text(encoding="utf-8"))
+
+            # Requesting all 3 pillars offline with no market data -> UNVERIFIED (exit 2)
+            proc_unv = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "ACME",
+                    "--company-dir",
+                    str(cdir),
+                    "--cache-dir",
+                    str(base / "cache"),
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_unv.returncode, 2, msg=proc_unv.stdout + proc_unv.stderr)
+            self.assertEqual(json.loads(proc_unv.stdout)["status"], "UNVERIFIED")
 
             # Usage error exits 2 with JSON payload
             bad = subprocess.run(
@@ -388,6 +424,8 @@ class TestVerifyCoverageOffline(unittest.TestCase):
                     str(cdir),
                     "--cache-dir",
                     str(base / "cache"),
+                    "--pillars",
+                    "historical,consistency",
                     "--offline",
                     "--json",
                 ],
@@ -410,6 +448,8 @@ class TestVerifyCoverageOffline(unittest.TestCase):
                     str(cdir),
                     "--cache-dir",
                     str(base / "cache"),
+                    "--pillars",
+                    "historical,consistency",
                     "--offline",
                     "--allow-unrecalculated",
                     "--json",
@@ -431,6 +471,8 @@ class TestVerifyCoverageOffline(unittest.TestCase):
                     str(cdir),
                     "--cache-dir",
                     str(base / "cache"),
+                    "--pillars",
+                    "historical,consistency",
                     "--offline",
                     "--allow-unrecalculated",
                     "--fail-on-warn",
@@ -558,12 +600,15 @@ class TestVerifyCoverageOffline(unittest.TestCase):
         nvda_dir = ROOT / "research" / "companies" / "NVDA"
         if not nvda_dir.is_dir():
             self.skipTest("NVDA coverage directory not present")
+        # Offline with historical+consistency passes using committed companyfacts.json
         proc = subprocess.run(
             [
                 sys.executable,
                 str(SCRIPTS_DIR / "verify_coverage.py"),
                 "--ticker",
                 "NVDA",
+                "--pillars",
+                "historical,consistency",
                 "--offline",
                 "--json",
             ],
@@ -580,6 +625,23 @@ class TestVerifyCoverageOffline(unittest.TestCase):
         self.assertEqual(nvda_checks.get("HIST.LTM.LTM_Q3_FY27"), "WARN")
         self.assertEqual(nvda_checks.get("INV.FCF_MATH"), "PASS")
         self.assertEqual(nvda_checks.get("INV.EV_BRIDGE"), "PASS")
+
+        # Offline with all 3 pillars ignores external disk cache -> market skipped -> UNVERIFIED (exit 2)
+        proc_all = subprocess.run(
+            [
+                sys.executable,
+                str(SCRIPTS_DIR / "verify_coverage.py"),
+                "--ticker",
+                "NVDA",
+                "--offline",
+                "--json",
+            ],
+            capture_output=True,
+            text=True,
+            check=False,
+        )
+        self.assertEqual(proc_all.returncode, 2, msg=proc_all.stdout + proc_all.stderr)
+        self.assertEqual(json.loads(proc_all.stdout)["status"], "UNVERIFIED")
 
     def test_gaap_non_gaap_memo_banner_does_not_downgrade_gaap_fail(self) -> None:
         """BLOCKING #1 regression: 'GAAP & Non-GAAP Memo' banner must NOT downgrade GAAP Revenue/Assets/CFO FAILs."""
@@ -632,7 +694,7 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             self.assertEqual(by_id.get("HIST.CF.CFO.FY2025A"), "FAIL")
 
     def test_adjusted_is_banner_does_not_propagate_to_bs_or_cf(self) -> None:
-        """BLOCKING #1 regression: primary 'ADJUSTED INCOME STATEMENT' never propagates to BS or CF."""
+        """Fix 1 + BLOCKING #1 regression: ADJUSTED IS without passing GAAP sibling MUST FAIL, and never propagates to CF."""
         with tempfile.TemporaryDirectory() as td:
             base = Path(td)
             cdir = _create_synthetic_company(base, "ADJCO", rev_2025=1500.0)
@@ -653,6 +715,7 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             }
             cf_path.write_text(json.dumps(cf), encoding="utf-8")
 
+            # Without a passing statutory GAAP Revenue sibling row, BOTH IS Revenue AND CF CFO MUST FAIL!
             rep = verify_coverage.verify_single_company(
                 "ADJCO",
                 cdir,
@@ -661,8 +724,26 @@ class TestVerifyCoverageOffline(unittest.TestCase):
                 market_client=MarketClient(base / "cache", offline=True),
             )
             by_id = {c.id: c.severity for c in rep.checks}
-            self.assertEqual(by_id.get("HIST.IS.REVENUE.FY2025A"), Severity.WARN)
+            self.assertEqual(by_id.get("HIST.IS.REVENUE.FY2025A"), Severity.FAIL)
             self.assertEqual(by_id.get("HIST.CF.CFO.FY2025A"), Severity.FAIL)
+
+            # Adding an explicit passing statutory GAAP Revenue sibling row allows IS Revenue to PASS/WARN,
+            # while CF CFO corruption STILL FAILs!
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["A4"] = "Adjusted Revenue"
+            wb["Income Statement"]["A12"] = "GAAP Total Revenue"
+            wb["Income Statement"]["B12"], wb["Income Statement"]["C12"], wb["Income Statement"]["D12"], wb["Income Statement"]["E12"] = 800.0, 900.0, 1000.0, 1100.0
+            wb.save(model_path)
+            rep2 = verify_coverage.verify_single_company(
+                "ADJCO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id2 = {c.id: c.severity for c in rep2.checks}
+            self.assertEqual(by_id2.get("HIST.IS.REVENUE.FY2025A"), Severity.PASS)
+            self.assertEqual(by_id2.get("HIST.CF.CFO.FY2025A"), Severity.FAIL)
 
     def test_disc_ops_alone_does_not_downgrade_unlabeled_is_error(self) -> None:
         """BLOCKING #2 regression: XBRL discontinued ops must NOT unconditionally downgrade arbitrary IS errors."""
@@ -839,8 +920,9 @@ class TestVerifyCoverageOffline(unittest.TestCase):
                     market_client=mkt_client,
                 )
             skip_ids = {c.id for c in rep.checks if c.severity == Severity.SKIP}
-            self.assertIn("HIST.SEC.UNAVAILABLE", skip_ids)
+            self.assertIn("HIST.SEC.GROUND_TRUTH_MISSING", skip_ids)
             self.assertIn("MKT.PRICE", skip_ids)
+            self.assertEqual(rep.status, "UNVERIFIED")
 
     def test_false_positive_regressions_avgo_ifrs_sap_and_alt_xbrl_delta(self) -> None:
         """IMPORTANT #1, #2, #3, #4, #5 & MINOR #1 regressions."""
@@ -1103,6 +1185,747 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             self.assertEqual(m.week52_currency, "EUR")
             self.assertAlmostEqual(m.week52_low or 0.0, 520.0, places=2)
             self.assertAlmostEqual(m.week52_high or 0.0, 1435.0, places=2)
+
+    # ------------------------------------------------------------------
+    # Stage 1 Validator Hardening Regression Tests (Fixes 1–7)
+    # ------------------------------------------------------------------
+
+    def test_fix1_relabel_adjusted_without_passing_gaap_sibling_must_fail(self) -> None:
+        """Fix 1 regression (CME exploit): renaming sole GAAP Diluted EPS to 'Adjusted Diluted EPS' MUST FAIL."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "RELAB")
+            model_path = cdir / "models" / "RELAB_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            ws_is = wb["Income Statement"]
+            # Corrupt FY2025 EPS (2.00 -> 2.40, +20%) and rename sole GAAP EPS row to Adjusted Diluted EPS
+            ws_is["A9"] = "Adjusted Diluted EPS ($/sh)"
+            ws_is["D9"] = 2.40
+            # Also add a second Memo Non-GAAP row (still no statutory GAAP row!)
+            ws_is["A10"] = "Memo: Non-GAAP Adjusted Diluted EPS"
+            ws_is["B10"], ws_is["C10"], ws_is["D10"], ws_is["E10"] = 1.80, 2.00, 2.50, 2.70
+            wb.save(model_path)
+
+            rep = verify_coverage.verify_single_company(
+                "RELAB",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id = {c.id: c for c in rep.checks}
+            self.assertEqual(by_id["HIST.IS.DILUTED_EPS.FY2025A"].severity, Severity.FAIL)
+            self.assertIn("statutory GAAP/IFRS sibling row missing", by_id["HIST.IS.DILUTED_EPS.FY2025A"].message)
+
+            # Adding a FAILING GAAP sibling row still MUST FAIL
+            wb = openpyxl.load_workbook(model_path)
+            ws_is = wb["Income Statement"]
+            ws_is["A11"] = "GAAP Diluted EPS ($/sh)"
+            ws_is["B11"], ws_is["C11"], ws_is["D11"], ws_is["E11"] = 1.50, 1.70, 2.30, 2.20
+            wb.save(model_path)
+            rep_bad_sib = verify_coverage.verify_single_company(
+                "RELAB",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id_bad = {c.id: c for c in rep_bad_sib.checks}
+            self.assertEqual(by_id_bad["HIST.IS.DILUTED_EPS.FY2025A"].severity, Severity.FAIL)
+
+            # Fixing the GAAP sibling row to match XBRL (2.00) -> extractor prefers GAAP row and PASSes!
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["D11"] = 2.00
+            wb.save(model_path)
+            rep_good_sib = verify_coverage.verify_single_company(
+                "RELAB",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id_good = {c.id: c for c in rep_good_sib.checks}
+            self.assertEqual(by_id_good["HIST.IS.DILUTED_EPS.FY2025A"].severity, Severity.PASS)
+
+    def test_fix1_continuing_ops_requires_xbrl_discontinued_ops_evidence(self) -> None:
+        """Fix 1 regression: 'Continuing Operations' label WITHOUT XBRL disc-ops evidence MUST FAIL; 10-Q disc-ops enables WARN."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "CONTCO", rev_2025=850.0)
+            model_path = cdir / "models" / "CONTCO_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["A1"] = "CONTCO CORP — INCOME STATEMENT (CONTINUING OPERATIONS)"
+            wb["Income Statement"]["A4"] = "Revenue (Continuing Operations)"
+            wb.save(model_path)
+
+            # Zero discontinued operations in companyfacts -> MUST FAIL!
+            rep_no_disc = verify_coverage.verify_single_company(
+                "CONTCO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id = {c.id: c for c in rep_no_disc.checks}
+            self.assertEqual(by_id["HIST.IS.REVENUE.FY2025A"].severity, Severity.FAIL)
+            self.assertIn("no discontinued-operations evidence", by_id["HIST.IS.REVENUE.FY2025A"].message)
+
+            # Add post-10-K 10-Q discontinued-ops evidence (like SPGI Q3 2026 Mobility spin-off) -> downgrades to WARN!
+            cf_path = cdir / "data" / "companyfacts.json"
+            cf = json.loads(cf_path.read_text(encoding="utf-8"))
+            cf["facts"]["us-gaap"]["IncomeLossFromDiscontinuedOperationsNetOfTax"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2026-07-01", "end": "2026-09-30", "val": -58_000_000, "form": "10-Q", "fy": 2026, "fp": "Q3", "filed": "2026-10-28"},
+                    ]
+                }
+            }
+            cf_path.write_text(json.dumps(cf), encoding="utf-8")
+
+            rep_with_disc = verify_coverage.verify_single_company(
+                "CONTCO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id2 = {c.id: c for c in rep_with_disc.checks}
+            self.assertEqual(by_id2["HIST.IS.REVENUE.FY2025A"].severity, Severity.WARN)
+
+    def test_fix2_missing_ground_truth_unverified_and_missing_xbrl_skip_and_fail_precedence(self) -> None:
+        """Fix 2 regression: cold --offline non-SEC & non-USD SEC -> UNVERIFIED (exit 2); missing XBRL logged as SKIP; FAIL > UNVERIFIED."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            # 1. Non-SEC issuer offline without audited_financials.json -> HIST.NONSEC.GROUND_TRUTH_MISSING -> UNVERIFIED (exit 2)
+            cdir_nonsec = _create_synthetic_company(base, "SAF.PA")
+            (cdir_nonsec / "data" / "companyfacts.json").unlink()
+            (cdir_nonsec / "data" / "submissions.json").unlink()
+            proc_ns = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "SAF.PA",
+                    "--company-dir",
+                    str(cdir_nonsec),
+                    "--cache-dir",
+                    str(base / "cache"),
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_ns.returncode, 2, msg=proc_ns.stdout + proc_ns.stderr)
+            ns_payload = json.loads(proc_ns.stdout)
+            self.assertEqual(ns_payload["status"], "UNVERIFIED")
+            ns_skips = {c["id"] for c in ns_payload["companies"][0]["checks"] if c["severity"] == "SKIP"}
+            self.assertIn("HIST.NONSEC.GROUND_TRUTH_MISSING", ns_skips)
+            self.assertIn("MKT.PRICE", ns_skips)
+
+            # 2. Non-USD SEC filer (ASML) offline with all 3 pillars: static MKT.RF PASS must NOT hide MKT.PRICE SKIP -> UNVERIFIED (exit 2)
+            cdir_eur = _create_synthetic_company(base, "ASML", rf=0.025)
+            model_eur = cdir_eur / "models" / "ASML_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_eur)
+            wb["Income Statement"]["A1"] = "ASML — CONSOLIDATED INCOME STATEMENT (EUR Millions)"
+            wb["Balance Sheet"]["A1"] = "ASML — BALANCE SHEET (EUR Millions)"
+            wb["Cash Flow Statement"]["A1"] = "ASML — CASH FLOW STATEMENT (EUR Millions)"
+            wb.save(model_eur)
+            # Update companyfacts currency to EUR
+            cf_p = cdir_eur / "data" / "companyfacts.json"
+            cf_eur = json.loads(cf_p.read_text(encoding="utf-8").replace('"USD"', '"EUR"').replace('"USD/shares"', '"EUR/shares"'))
+            cf_p.write_text(json.dumps(cf_eur), encoding="utf-8")
+
+            proc_eur = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "ASML",
+                    "--company-dir",
+                    str(cdir_eur),
+                    "--cache-dir",
+                    str(base / "cache"),
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_eur.returncode, 2, msg=proc_eur.stdout + proc_eur.stderr)
+            eur_payload = json.loads(proc_eur.stdout)
+            self.assertEqual(eur_payload["status"], "UNVERIFIED")
+
+            # 3. Missing SEC XBRL metric emits explicit HIST.*.MISSING_XBRL SKIP (never silently dropped)
+            cdir_sec = _create_synthetic_company(base, "SKIPCO")
+            rep_sec = verify_coverage.verify_single_company(
+                "SKIPCO",
+                cdir_sec,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            skip_ids = {c.id for c in rep_sec.checks if c.severity == Severity.SKIP}
+            # CFO & CapEx exist in model CF but not in synthetic companyfacts -> MUST be logged as SKIP
+            self.assertIn("HIST.CF.CFO.MISSING_XBRL", skip_ids)
+            self.assertIn("HIST.CF.CAPEX.MISSING_XBRL", skip_ids)
+
+            # 4. Real FAIL takes precedence over missing-ground-truth UNVERIFIED (exit 1, not 2!)
+            cdir_fail = _create_synthetic_company(base, "FAILPREC", rev_2025=1500.0)
+            proc_fp = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "FAILPREC",
+                    "--company-dir",
+                    str(cdir_fail),
+                    "--cache-dir",
+                    str(base / "cache"),
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_fp.returncode, 1, msg=proc_fp.stdout + proc_fp.stderr)
+            self.assertEqual(json.loads(proc_fp.stdout)["status"], "FAIL")
+
+    def test_fix3_non_sec_hard_fail_gate_and_alternate_yfinance_concepts(self) -> None:
+        """Fix 3 regression: non-SEC >10% BS/CF/unadjusted IS MUST FAIL; alternate concepts & IFRS recon PASS/WARN cleanly."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "EURCO.PA")
+            (cdir / "data" / "companyfacts.json").unlink()
+            (cdir / "data" / "submissions.json").unlink()
+            model_path = cdir / "models" / "EURCO.PA_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            # Corrupt BS Total Assets (+20%), CF CFO (-25%), and IS Revenue (+30%, labeled Adjusted with NO IFRS recon!)
+            wb["Balance Sheet"]["D5"] = 3000.0  # vs yf 2500 -> +20% FAIL
+            wb["Cash Flow Statement"]["D4"] = 225.0  # vs yf 300 -> -25% FAIL
+            wb["Income Statement"]["A4"] = "Adjusted Revenue"
+            wb["Income Statement"]["D4"] = 1300.0  # vs yf 1000 -> +30% FAIL (no IFRS recon!)
+            # Add Short-Term Time Deposits row for Cash+Deposits check (400 + 100 = 500 vs yf 500 -> PASS)
+            wb["Balance Sheet"]["A8"] = "Short-Term Time Deposits"
+            wb["Balance Sheet"]["B8"], wb["Balance Sheet"]["C8"], wb["Balance Sheet"]["D8"], wb["Balance Sheet"]["E8"] = 50.0, 75.0, 100.0, 110.0
+            # Set Total Equity to 1650 (matches yf Total Equity Gross Minority Interest=1650 vs Stockholders Equity=1550 -> PASS)
+            wb["Balance Sheet"]["D7"] = 1650.0
+            # Set Net Income to 210 (matches yf Net Income Including Noncontrolling Interests=210 vs Net Income=200 -> PASS)
+            wb["Income Statement"]["D8"] = 210.0
+            wb.save(model_path)
+
+            yf_payload = {
+                "symbol": "EURCO.PA",
+                "currency": "EUR",
+                "income_stmt": {
+                    "2025-12-31": {
+                        "Total Revenue": 1000e6,
+                        "Operating Income": 250e6,
+                        "Net Income": 200e6,
+                        "Net Income Including Noncontrolling Interests": 210e6,
+                        "Diluted EPS": 2.00,
+                    }
+                },
+                "balance_sheet": {
+                    "2025-12-31": {
+                        "Total Assets": 2500e6,
+                        "Stockholders Equity": 1550e6,
+                        "Total Equity Gross Minority Interest": 1650e6,
+                        "Cash And Cash Equivalents": 500e6,
+                    }
+                },
+                "cashflow": {
+                    "2025-12-31": {
+                        "Operating Cash Flow": 300e6,
+                        "Capital Expenditure": -50e6,
+                    }
+                },
+            }
+            mkt_client = MarketClient(base / "cache", offline=True)
+            with mock.patch.object(mkt_client, "get_annual_financials", return_value=yf_payload):
+                rep = verify_coverage.verify_single_company(
+                    "EURCO.PA",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt_client,
+                )
+            by_id = {c.id: c.severity for c in rep.checks}
+            self.assertEqual(by_id["HIST.NONSEC.BS.TOTAL_ASSETS.FY2025"], Severity.FAIL)
+            self.assertEqual(by_id["HIST.NONSEC.CF.CFO.FY2025"], Severity.FAIL)
+            self.assertEqual(by_id["HIST.NONSEC.IS.REVENUE.FY2025"], Severity.FAIL)
+            self.assertEqual(by_id["HIST.NONSEC.BS.TOTAL_EQUITY.FY2025"], Severity.PASS)
+            self.assertEqual(by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"], Severity.PASS)
+            self.assertEqual(by_id["HIST.NONSEC.BS.CASH.FY2025"], Severity.PASS)
+
+            # Now test Net Revenue with passing IFRS Gross Revenue reconciliation row (Adyen pattern) -> WARN, NOT FAIL
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["A4"] = "NET REVENUE"
+            wb["Income Statement"]["D4"] = 700.0
+            wb["Income Statement"]["A12"] = "Non-Interest Revenue (IFRS)"
+            wb["Income Statement"]["D12"] = 1000.0
+            wb.save(model_path)
+            with mock.patch.object(mkt_client, "get_annual_financials", return_value=yf_payload):
+                rep2 = verify_coverage.verify_single_company(
+                    "EURCO.PA",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt_client,
+                )
+            by_id2 = {c.id: c.severity for c in rep2.checks}
+            self.assertEqual(by_id2["HIST.NONSEC.IS.REVENUE.FY2025"], Severity.WARN)
+            # BS Assets & CF CFO STILL FAIL!
+            self.assertEqual(by_id2["HIST.NONSEC.BS.TOTAL_ASSETS.FY2025"], Severity.FAIL)
+            self.assertEqual(by_id2["HIST.NONSEC.CF.CFO.FY2025"], Severity.FAIL)
+
+    def test_fix4_da_tags_and_disjoint_composite_sum(self) -> None:
+        """Fix 4 regression: BLK/ABNB/VEEV/MSCI D&A tags and disjoint composite sum PASS; corrupted D&A still FAILs."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "DACO")
+            model_path = cdir / "models" / "DACO_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            ws_cf = wb["Cash Flow Statement"]
+            ws_cf["A8"] = "Depreciation & Amortization"
+            # FY23 matches OtherDepreciationAndAmortization (81.0); FY24 matches DepreciationAmortizationAndAccretionNet (427.0);
+            # FY25 matches Depreciation (23.4) + AmortizationOfIntangibleAssets (169.5) = 192.9 even when narrow DD&A=23.4 exists!
+            ws_cf["B8"], ws_cf["C8"], ws_cf["D8"], ws_cf["E8"] = 81.0, 427.0, 192.9, 200.0
+            wb.save(model_path)
+
+            cf_path = cdir / "data" / "companyfacts.json"
+            cf = json.loads(cf_path.read_text(encoding="utf-8"))
+            cf["facts"]["us-gaap"]["DepreciationDepletionAndAmortization"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2023-01-01", "end": "2023-12-31", "val": 42_600_000, "form": "10-K", "fy": 2023, "filed": "2024-02-20"},
+                        {"start": "2025-01-01", "end": "2025-12-31", "val": 23_400_000, "form": "10-K", "fy": 2025, "filed": "2026-02-20"},
+                    ]
+                }
+            }
+            cf["facts"]["us-gaap"]["OtherDepreciationAndAmortization"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2023-01-01", "end": "2023-12-31", "val": 81_000_000, "form": "10-K", "fy": 2023, "filed": "2024-02-20"},
+                    ]
+                }
+            }
+            cf["facts"]["us-gaap"]["DepreciationAmortizationAndAccretionNet"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2024-01-01", "end": "2024-12-31", "val": 427_000_000, "form": "10-K", "fy": 2024, "filed": "2025-02-20"},
+                    ]
+                }
+            }
+            cf["facts"]["us-gaap"]["Depreciation"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2025-01-01", "end": "2025-12-31", "val": 23_400_000, "form": "10-K", "fy": 2025, "filed": "2026-02-20"},
+                    ]
+                }
+            }
+            cf["facts"]["us-gaap"]["AmortizationOfIntangibleAssets"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2025-01-01", "end": "2025-12-31", "val": 169_500_000, "form": "10-K", "fy": 2025, "filed": "2026-02-20"},
+                    ]
+                }
+            }
+            cf_path.write_text(json.dumps(cf), encoding="utf-8")
+
+            rep = verify_coverage.verify_single_company(
+                "DACO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id = {c.id: c for c in rep.checks}
+            self.assertEqual(by_id["HIST.CF.DA.FY2023A"].severity, Severity.PASS)
+            self.assertIn("OtherDepreciationAndAmortization", str(by_id["HIST.CF.DA.FY2023A"].sources))
+            self.assertEqual(by_id["HIST.CF.DA.FY2024A"].severity, Severity.PASS)
+            self.assertIn("DepreciationAmortizationAndAccretionNet", str(by_id["HIST.CF.DA.FY2024A"].sources))
+            self.assertEqual(by_id["HIST.CF.DA.FY2025A"].severity, Severity.PASS)
+            self.assertIn("AmortizationOfIntangibleAssets", str(by_id["HIST.CF.DA.FY2025A"].sources))
+
+            # Corrupted D&A (500.0 vs 192.9) MUST STILL FAIL!
+            wb = openpyxl.load_workbook(model_path)
+            wb["Cash Flow Statement"]["D8"] = 500.0
+            wb.save(model_path)
+            rep_bad = verify_coverage.verify_single_company(
+                "DACO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id_bad = {c.id: c.severity for c in rep_bad.checks}
+            self.assertEqual(by_id_bad["HIST.CF.DA.FY2025A"], Severity.FAIL)
+
+    def test_fix5_manifest_trust_boundary_cannot_override_sec_filer_cik_or_financial(self) -> None:
+        """Fix 5 regression: spoofed coverage_manifest.json cannot disable SEC XBRL, forge CIK, or skip EV bridge."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(
+                base,
+                "SPOOF",
+                rev_2025=1500.0,  # Corrupted revenue that SEC XBRL MUST still catch!
+                manifest={
+                    "sec_filer": False,
+                    "cik": "0000000001",
+                    "is_financial_or_reit": True,
+                },
+            )
+            # Also break EV bridge to prove is_financial_or_reit=True in manifest did NOT skip INV.EV_BRIDGE!
+            model_path = cdir / "models" / "SPOOF_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            wb["WACC"]["B8"] = 18000.0
+            wb.save(model_path)
+
+            rep = verify_coverage.verify_single_company(
+                "SPOOF",
+                cdir,
+                pillars=["historical", "consistency"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id = {c.id: c for c in rep.checks}
+            self.assertEqual(rep.status, "FAIL")
+            # 1. SEC XBRL was NOT bypassed despite manifest sec_filer=False
+            self.assertEqual(by_id["HIST.IS.REVENUE.FY2025A"].severity, Severity.FAIL)
+            # 2. EV bridge was NOT skipped despite manifest is_financial_or_reit=True
+            self.assertEqual(by_id["INV.EV_BRIDGE"].severity, Severity.FAIL)
+            # 3. Trust violation explicitly emitted as FAIL naming all 3 tampered fields
+            self.assertEqual(by_id["CONS.MANIFEST.TRUST_VIOLATION"].severity, Severity.FAIL)
+            msg = by_id["CONS.MANIFEST.TRUST_VIOLATION"].message
+            self.assertIn("sec_filer=false", msg)
+            self.assertIn("is_financial_or_reit=true", msg)
+            self.assertIn("0000000001", msg)
+
+    def test_fix6_eps_split_requires_verified_split_events(self) -> None:
+        """Fix 6 regression: unverified 2x/10x EPS typo MUST FAIL; verified post-filing split emits WARN with date/ratio."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "SPLTCO")
+            model_path = cdir / "models" / "SPLTCO_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            # Model EPS is 1/10th of XBRL (0.20 vs 2.00) and 1/2 of XBRL (0.85 vs 1.70)
+            wb["Income Statement"]["C9"] = 0.85
+            wb["Income Statement"]["D9"] = 0.20
+            wb.save(model_path)
+
+            # 1. No verified split events (offline / non-split issuer) -> MUST FAIL (no guessing 2x/10x!)
+            rep_no_splits = verify_coverage.verify_single_company(
+                "SPLTCO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id_no = {c.id: c.severity for c in rep_no_splits.checks}
+            self.assertEqual(by_id_no["HIST.IS.DILUTED_EPS.FY2024A"], Severity.FAIL)
+            self.assertEqual(by_id_no["HIST.IS.DILUTED_EPS.FY2025A"], Severity.FAIL)
+
+            # 2. Verified 10:1 split on 2026-04-06 (strictly after FY25 10-K filed 2026-02-20):
+            #    - FY25 (0.20 vs 2.00 / 10) -> WARN citing 2026-04-06 (10:1)
+            #    - FY24 (0.85 vs 1.70 / 10 = 0.17) -> STILL FAIL (does not match 10:1!)
+            #    - Earlier split on 2024-06-01 (2:1) occurred BEFORE FY24 10-K filed 2025-02-20 -> NOT double-applied!
+            mkt = MarketClient(base / "cache", offline=True)
+            verified_splits = [
+                {"date": "2024-06-01", "ratio": 2.0},
+                {"date": "2026-04-06", "ratio": 10.0},
+            ]
+            with mock.patch.object(mkt, "get_splits", return_value=verified_splits):
+                rep_sp = verify_coverage.verify_single_company(
+                    "SPLTCO",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_id_sp = {c.id: c for c in rep_sp.checks}
+            self.assertEqual(by_id_sp["HIST.IS.DILUTED_EPS.FY2025A"].severity, Severity.WARN)
+            self.assertIn("2026-04-06 (10:1)", by_id_sp["HIST.IS.DILUTED_EPS.FY2025A"].message)
+            self.assertEqual(by_id_sp["HIST.IS.DILUTED_EPS.FY2024A"].severity, Severity.FAIL)
+
+    def test_fix7_offline_ignores_warm_external_cache_unless_use_disk_cache_set(self) -> None:
+        """Fix 7 regression: --offline ignores warm external --cache-dir unless --use-disk-cache is passed, with honest cache_used."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "CACHECO", current_price=100.0, rf=0.045)
+            cache_dir = base / "ext_cache"
+            (cache_dir / "market").mkdir(parents=True, exist_ok=True)
+            # Pre-populate warm external disk cache for CACHECO and ^TNX
+            (cache_dir / "market" / "hist2y_CACHECO.json").write_text(
+                json.dumps({
+                    "symbol": "CACHECO",
+                    "rows": [{"date": "2026-11-27", "close": 100.0, "high": 110.0, "low": 90.0}],
+                    "splits": [],
+                }),
+                encoding="utf-8",
+            )
+            (cache_dir / "market" / "hist2y_^TNX.json").write_text(
+                json.dumps({
+                    "symbol": "^TNX",
+                    "rows": [{"date": "2026-11-27", "close": 4.50}],
+                    "splits": [],
+                }),
+                encoding="utf-8",
+            )
+
+            # 1. Pure --offline (default): MUST IGNORE warm external cache -> MKT.PRICE SKIP -> UNVERIFIED (exit 2)
+            proc_clean = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "CACHECO",
+                    "--company-dir",
+                    str(cdir),
+                    "--cache-dir",
+                    str(cache_dir),
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_clean.returncode, 2, msg=proc_clean.stdout + proc_clean.stderr)
+            p_clean = json.loads(proc_clean.stdout)
+            self.assertEqual(p_clean["status"], "UNVERIFIED")
+            self.assertEqual(p_clean["mode"]["offline"], True)
+            self.assertEqual(p_clean["mode"]["use_disk_cache"], False)
+            self.assertEqual(p_clean["mode"]["cache_used"], False)
+            chk_clean = {c["id"]: c["severity"] for c in p_clean["companies"][0]["checks"]}
+            self.assertEqual(chk_clean["MKT.PRICE"], "SKIP")
+
+            # 2. Explicit --offline --use-disk-cache: reads warm cache -> MKT.PRICE PASS -> PASS (exit 0) & cache_used=True
+            proc_cached = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--ticker",
+                    "CACHECO",
+                    "--company-dir",
+                    str(cdir),
+                    "--cache-dir",
+                    str(cache_dir),
+                    "--offline",
+                    "--use-disk-cache",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_cached.returncode, 0, msg=proc_cached.stdout + proc_cached.stderr)
+            p_cached = json.loads(proc_cached.stdout)
+            self.assertEqual(p_cached["status"], "PASS")
+            self.assertEqual(p_cached["mode"]["offline"], True)
+            self.assertEqual(p_cached["mode"]["use_disk_cache"], True)
+            self.assertEqual(p_cached["mode"]["cache_used"], True)
+            chk_cached = {c["id"]: c["severity"] for c in p_cached["companies"][0]["checks"]}
+            self.assertEqual(chk_cached["MKT.PRICE"], "PASS")
+
+    def test_round2_continuing_ops_prefix_matches_diluted_eps_and_fails_without_disc_ops(self) -> None:
+        """Round 2 Blocking #1: 'Continuing Operations Diluted EPS' (and other IS metrics) MUST match and FAIL without disc-ops."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "CONTPR")
+            model_path = cdir / "models" / "CONTPR_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            ws_is = wb["Income Statement"]
+            # Rename GAAP Diluted EPS to "Continuing Operations Diluted EPS ($/share)" and corrupt FY2025 EPS (2.00 -> 2.80)
+            ws_is["A9"] = "Continuing Operations Diluted EPS ($/share)"
+            ws_is["D9"] = 2.80
+            # Also rename Revenue and Operating Income with "Continuing Ops" / "Continuing Operations" prefixes
+            ws_is["A4"] = "Continuing Operations Revenue"
+            ws_is["D4"] = 850.0  # vs 1000.0 XBRL -> FAIL
+            ws_is["A6"] = "Continuing Ops. Operating Income"
+            ws_is["D6"] = 180.0  # vs 250.0 XBRL -> FAIL
+            ws_is["A8"] = "Continuing Operations Net Income"
+            ws_is["D8"] = 140.0  # vs 200.0 XBRL -> FAIL
+            wb.save(model_path)
+
+            cf_path = cdir / "data" / "companyfacts.json"
+            cf = json.loads(cf_path.read_text(encoding="utf-8"))
+            cf["facts"]["us-gaap"]["OperatingIncomeLoss"] = {
+                "units": {
+                    "USD": [
+                        {"start": "2025-01-01", "end": "2025-12-31", "val": 250_000_000, "form": "10-K", "fy": 2025, "filed": "2026-02-20"},
+                    ]
+                }
+            }
+            cf_path.write_text(json.dumps(cf), encoding="utf-8")
+
+            rep = verify_coverage.verify_single_company(
+                "CONTPR",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id = {c.id: c for c in rep.checks}
+            for cid in (
+                "HIST.IS.DILUTED_EPS.FY2025A",
+                "HIST.IS.REVENUE.FY2025A",
+                "HIST.IS.OPERATING_INCOME.FY2025A",
+                "HIST.IS.NET_INCOME.FY2025A",
+            ):
+                self.assertIn(cid, by_id, msg=f"Expected check {cid} to be emitted, not silently dropped")
+                self.assertEqual(by_id[cid].severity, Severity.FAIL)
+                self.assertIn("no discontinued-operations evidence", by_id[cid].message)
+
+    def test_round2_ancient_disc_ops_does_not_downgrade_recent_fy_while_recast_does(self) -> None:
+        """Round 2 Blocking #2: Ancient 2013 disc-ops fact MUST NOT downgrade FY2025A FAIL; 2026 recast fact DOES allow WARN."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "OLDDO", rev_2025=850.0)
+            model_path = cdir / "models" / "OLDDO_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            wb["Income Statement"]["A1"] = "OLDDO CORP — INCOME STATEMENT — Continuing Operations"
+            wb.save(model_path)
+
+            # Inject ancient 2013 discontinued-operations fact (like PLD 2013 or SCHW 2008)
+            cf_path = cdir / "data" / "companyfacts.json"
+            cf = json.loads(cf_path.read_text(encoding="utf-8"))
+            cf["facts"]["us-gaap"]["IncomeLossFromDiscontinuedOperationsNetOfTax"] = {
+                "units": {
+                    "USD": [
+                        {
+                            "start": "2013-01-01",
+                            "end": "2013-12-31",
+                            "val": -45_000_000,
+                            "form": "10-K",
+                            "fy": 2013,
+                            "filed": "2014-02-20",
+                        },
+                    ]
+                }
+            }
+            cf_path.write_text(json.dumps(cf), encoding="utf-8")
+
+            rep_ancient = verify_coverage.verify_single_company(
+                "OLDDO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id_anc = {c.id: c for c in rep_ancient.checks}
+            self.assertEqual(by_id_anc["HIST.IS.REVENUE.FY2025A"].severity, Severity.FAIL)
+            self.assertIn("for FY2025 or later", by_id_anc["HIST.IS.REVENUE.FY2025A"].message)
+
+            # Now add a 2026 10-Q discontinued-ops fact (retroactive recast like SPGI Q3 2026) -> allows WARN!
+            cf["facts"]["us-gaap"]["IncomeLossFromDiscontinuedOperationsNetOfTax"]["units"]["USD"].append(
+                {
+                    "start": "2026-07-01",
+                    "end": "2026-09-30",
+                    "val": -60_000_000,
+                    "form": "10-Q",
+                    "fy": 2026,
+                    "fp": "Q3",
+                    "filed": "2026-10-28",
+                }
+            )
+            cf_path.write_text(json.dumps(cf), encoding="utf-8")
+
+            rep_recast = verify_coverage.verify_single_company(
+                "OLDDO",
+                cdir,
+                pillars=["historical"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id_rec = {c.id: c for c in rep_recast.checks}
+            self.assertEqual(by_id_rec["HIST.IS.REVENUE.FY2025A"].severity, Severity.WARN)
+
+    def test_round2_manifest_cannot_override_dual_class_secondary_or_is_otc_only(self) -> None:
+        """Round 2 Important #1: coverage_manifest.json setting dual_class_secondary or is_otc_only is ignored and emits TRUST_VIOLATION."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            bad_manifest = {
+                "is_otc_only": True,
+                "dual_class_secondary": "SPOOF-A",
+            }
+            # Registry pins both fields to trusted base values
+            issuer = get_issuer_info("MANPIN", manifest=bad_manifest, has_local_companyfacts=True)
+            self.assertFalse(issuer.is_otc_only)
+            self.assertIsNone(issuer.dual_class_secondary)
+
+            cdir = _create_synthetic_company(base, "MANPIN", manifest=bad_manifest)
+            rep = verify_coverage.verify_single_company(
+                "MANPIN",
+                cdir,
+                pillars=["consistency"],
+                sec_client=SecClient(base / "cache", offline=True),
+                market_client=MarketClient(base / "cache", offline=True),
+            )
+            by_id = {c.id: c for c in rep.checks}
+            self.assertEqual(rep.status, "FAIL")
+            self.assertEqual(by_id["CONS.MANIFEST.TRUST_VIOLATION"].severity, Severity.FAIL)
+            msg = by_id["CONS.MANIFEST.TRUST_VIOLATION"].message
+            self.assertIn("is_otc_only=true", msg)
+            self.assertIn("dual_class_secondary='SPOOF-A'", msg)
+
+    def test_round2_nonsec_best_alt_keeps_closest_mismatch(self) -> None:
+        """Round 2 Minor #1: non-SEC yfinance fallback keeps the closest failing alternate candidate (not just the last one)."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "ALTCO.PA")
+            (cdir / "data" / "companyfacts.json").unlink()
+            (cdir / "data" / "submissions.json").unlink()
+            model_path = cdir / "models" / "ALTCO.PA_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(model_path)
+            # Net Income = 220 -> vs primary Net Income=100 (120% err), alt1=200 (10% err, closest), alt2=150 (46.7% err, worse than alt1 but better than primary)
+            wb["Income Statement"]["D8"] = 220.0
+            wb.save(model_path)
+
+            yf_payload = {
+                "symbol": "ALTCO.PA",
+                "currency": "EUR",
+                "income_stmt": {
+                    "2025-12-31": {
+                        "Total Revenue": 1000e6,
+                        "Operating Income": 250e6,
+                        "Net Income": 100e6,
+                        "Net Income Common Stockholders": 200e6,
+                        "Net Income Including Noncontrolling Interests": 150e6,
+                        "Diluted EPS": 2.00,
+                    }
+                },
+                "balance_sheet": {
+                    "2025-12-31": {
+                        "Total Assets": 2500e6,
+                        "Stockholders Equity": 1550e6,
+                        "Cash And Cash Equivalents": 400e6,
+                    }
+                },
+                "cashflow": {
+                    "2025-12-31": {
+                        "Operating Cash Flow": 300e6,
+                        "Capital Expenditure": -50e6,
+                    }
+                },
+            }
+            mkt = MarketClient(base / "cache", offline=True)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_payload):
+                rep = verify_coverage.verify_single_company(
+                    "ALTCO.PA",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_id = {c.id: c for c in rep.checks}
+            ni_chk = by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"]
+            # Closest candidate is Net Income Common Stockholders (200.0, 10% delta -> WARN), NOT 150.0 (46.7% -> FAIL)!
+            self.assertAlmostEqual(ni_chk.expected, 200.0, places=2)
+            self.assertEqual(ni_chk.severity, Severity.WARN)
 
 
 if __name__ == "__main__":

@@ -17,7 +17,9 @@ def format_terminal_summary(report: RunReport) -> str:
         f"Deterministic Coverage Validation | Status: {report.status} | "
         f"Companies: {report.summary['companies']} | "
         f"Pillars: {','.join(mode.get('pillars', []))} | "
-        f"Offline: {mode.get('offline', False)}"
+        f"Offline: {mode.get('offline', False)} | "
+        f"UseDiskCache: {mode.get('use_disk_cache', False)} | "
+        f"CacheUsed: {mode.get('cache_used', False)}"
     )
     lines.append("-" * 92)
     lines.append(
@@ -34,6 +36,9 @@ def format_terminal_summary(report: RunReport) -> str:
             warns = [chk.id for chk in comp.checks if chk.severity == Severity.WARN]
             if fails:
                 note = "FAIL: " + ", ".join(fails[:3]) + (f" (+{len(fails) - 3})" if len(fails) > 3 else "")
+            elif comp.status == "UNVERIFIED":
+                reasons = comp.unverified_reasons or comp.metadata.get("unverified_reasons") or ["missing ground truth"]
+                note = "UNVERIFIED: " + "; ".join(reasons)[:52]
             elif warns:
                 note = "WARN: " + ", ".join(warns[:3]) + (f" (+{len(warns) - 3})" if len(warns) > 3 else "")
             else:
@@ -51,7 +56,7 @@ def format_terminal_summary(report: RunReport) -> str:
         f"FAIL={cs.get('FAIL', 0)}, UNVERIFIED={cs.get('UNVERIFIED', 0)}, ERROR={cs.get('ERROR', 0)}"
     )
 
-    # For single-company runs, also print detailed FAIL/WARN lines immediately
+    # For single-company runs, also print detailed FAIL/WARN/SKIP lines immediately
     if len(report.companies) == 1:
         comp = report.companies[0]
         flagged = [chk for chk in comp.checks if chk.severity in (Severity.FAIL, Severity.WARN)]
@@ -60,6 +65,11 @@ def format_terminal_summary(report: RunReport) -> str:
             lines.append("Detailed FAIL / WARN Items:")
             for chk in flagged:
                 lines.append(f"  [{chk.severity.value}] {chk.id} ({chk.metric}): {chk.message}")
+        if comp.status == "UNVERIFIED" and comp.unverified_reasons:
+            lines.append("")
+            lines.append("UNVERIFIED Reasons:")
+            for reason in comp.unverified_reasons:
+                lines.append(f"  - {reason}")
     return "\n".join(lines)
 
 
@@ -90,7 +100,10 @@ def render_markdown_report(report: RunReport) -> str:
         "",
         f"- **Generated At (UTC):** `{report.generated_at}`",
         f"- **Overall Status:** `{report.status}`",
-        f"- **Mode:** `offline={report.mode.get('offline')}`, `pillars={','.join(report.mode.get('pillars', []))}`, "
+        f"- **Mode:** `offline={report.mode.get('offline')}`, "
+        f"`use_disk_cache={report.mode.get('use_disk_cache', False)}`, "
+        f"`cache_used={report.mode.get('cache_used', False)}`, "
+        f"`pillars={','.join(report.mode.get('pillars', []))}`, "
         f"`tolerance={report.mode.get('tolerance_pct', 0.01) * 100:.1f}%`",
         f"- **Companies Audited:** **{report.summary['companies']}**",
         "",

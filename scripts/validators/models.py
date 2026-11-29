@@ -57,7 +57,9 @@ class CompanyReport:
     metadata: dict[str, Any] = field(default_factory=dict)
     counts: dict[str, int] = field(default_factory=lambda: {"pass": 0, "warn": 0, "fail": 0, "skip": 0})
     checks: list[CheckResult] = field(default_factory=list)
+    requested_pillars: list[str] = field(default_factory=list)
     unverified: bool = False
+    unverified_reasons: list[str] = field(default_factory=list)
     error_message: str | None = None
 
     def add_check(self, check: CheckResult) -> None:
@@ -65,20 +67,63 @@ class CompanyReport:
 
     def finalize(self) -> None:
         counts = {"pass": 0, "warn": 0, "fail": 0, "skip": 0}
+        decisive_by_pillar: dict[str, int] = {}
+        non_uncached_fails = 0
+        mkt_price_skipped = False
+        hist_gt_missing = False
+
         for chk in self.checks:
             sev = chk.severity if isinstance(chk.severity, Severity) else Severity(chk.severity)
             if sev == Severity.PASS:
                 counts["pass"] += 1
+                decisive_by_pillar[chk.pillar] = decisive_by_pillar.get(chk.pillar, 0) + 1
             elif sev == Severity.WARN:
                 counts["warn"] += 1
+                decisive_by_pillar[chk.pillar] = decisive_by_pillar.get(chk.pillar, 0) + 1
             elif sev == Severity.FAIL:
                 counts["fail"] += 1
+                decisive_by_pillar[chk.pillar] = decisive_by_pillar.get(chk.pillar, 0) + 1
+                if chk.id != "MODEL.UNCACHED_FORMULAS":
+                    non_uncached_fails += 1
             elif sev == Severity.SKIP:
                 counts["skip"] += 1
+                if chk.id == "MKT.PRICE":
+                    mkt_price_skipped = True
+                if chk.id in ("HIST.SEC.GROUND_TRUTH_MISSING", "HIST.NONSEC.GROUND_TRUTH_MISSING"):
+                    hist_gt_missing = True
+
         self.counts = counts
+
+        reasons: list[str] = []
+        if self.unverified:
+            reasons.append("workbook contains uncached formulas")
+        coverage_unverified = False
+        for pillar in self.requested_pillars:
+            dec_cnt = decisive_by_pillar.get(pillar, 0)
+            if dec_cnt == 0:
+                coverage_unverified = True
+                reasons.append(f"pillar '{pillar}' produced 0 decisive checks")
+            elif pillar == "historical" and dec_cnt < 3:
+                coverage_unverified = True
+                reasons.append(f"historical pillar produced only {dec_cnt} decisive check(s) (< 3 minimum)")
+            elif pillar == "market" and mkt_price_skipped:
+                coverage_unverified = True
+                reasons.append("market pillar MKT.PRICE was SKIP (market ground truth unavailable)")
+        if "historical" in self.requested_pillars and hist_gt_missing and not any("historical" in r for r in reasons):
+            coverage_unverified = True
+            reasons.append("historical ground truth missing")
+
+        self.unverified_reasons = reasons
+        if reasons:
+            self.metadata["unverified_reasons"] = list(reasons)
+        else:
+            self.metadata.pop("unverified_reasons", None)
+
         if self.error_message:
             self.status = "ERROR"
-        elif self.unverified:
+        elif non_uncached_fails > 0:
+            self.status = "FAIL"
+        elif self.unverified or coverage_unverified:
             self.status = "UNVERIFIED"
         elif counts["fail"] > 0:
             self.status = "FAIL"
@@ -146,10 +191,10 @@ class RunReport:
 
         if company_status_counts["ERROR"] > 0:
             self.status = "ERROR"
-        elif company_status_counts["UNVERIFIED"] > 0:
-            self.status = "UNVERIFIED"
         elif company_status_counts["FAIL"] > 0:
             self.status = "FAIL"
+        elif company_status_counts["UNVERIFIED"] > 0:
+            self.status = "UNVERIFIED"
         elif company_status_counts["PASS_WITH_WARNINGS"] > 0:
             self.status = "PASS_WITH_WARNINGS"
         else:

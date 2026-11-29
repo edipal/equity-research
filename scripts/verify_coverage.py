@@ -11,7 +11,7 @@ Audits any single covered company or the entire coverage universe under
 Exit codes (aligned with scripts/recalc_xlsx.py and validate_dcf.py):
   0 - PASS (or PASS_WITH_WARNINGS unless --fail-on-warn)
   1 - FAIL or ERROR
-  2 - CLI usage error or UNVERIFIED (uncached Excel formulas without --allow-unrecalculated)
+  2 - CLI usage error, uncached Excel formulas (without --allow-unrecalculated), or UNVERIFIED (missing required ground truth)
 """
 
 from __future__ import annotations
@@ -127,7 +127,12 @@ def build_parser() -> argparse.ArgumentParser:
     parser.add_argument(
         "--offline",
         action="store_true",
-        help="Never make HTTP requests; use local caches only and emit SKIP for uncached remote data.",
+        help="Never make HTTP requests; read ONLY committed files under research/companies/<TICKER>/data/ (ignores external --cache-dir unless --use-disk-cache is passed).",
+    )
+    parser.add_argument(
+        "--use-disk-cache",
+        action="store_true",
+        help="Allow reading external --cache-dir even when --offline is enabled.",
     )
     parser.add_argument(
         "--refresh-cache",
@@ -195,7 +200,7 @@ def verify_single_company(
     repo_root: Path = REPO_ROOT,
 ) -> CompanyReport:
     """Validate a single company directory across selected pillars."""
-    report = CompanyReport(ticker=ticker)
+    report = CompanyReport(ticker=ticker, requested_pillars=list(pillars))
     if not company_dir.is_dir():
         report.error_message = f"Company directory not found: {company_dir}"
         report.finalize()
@@ -203,7 +208,12 @@ def verify_single_company(
 
     artifacts = discover_company_artifacts(ticker, company_dir)
     report.artifacts = artifacts.to_rel_dict(repo_root)
-    issuer = get_issuer_info(ticker, manifest=artifacts.manifest)
+    has_local_cf = bool(artifacts.companyfacts and artifacts.companyfacts.is_file())
+    issuer = get_issuer_info(
+        ticker,
+        manifest=artifacts.manifest,
+        has_local_companyfacts=has_local_cf,
+    )
 
     if artifacts.model is None or not artifacts.model.is_file():
         report.error_message = f"No Excel financial model found under {company_dir / 'models'}."
@@ -262,6 +272,15 @@ def verify_single_company(
         if artifacts.docx and artifacts.docx.is_file():
             artifacts_map["docx"] = extract_docx_artifact(artifacts.docx)
 
+    # Resolve trusted CIK from committed SEC files / SEC ticker map (never from manifest!)
+    trusted_cik: str | None = None
+    if issuer.sec_filer or has_local_cf:
+        trusted_cik, _ = sec_client.resolve_cik(
+            issuer.ticker,
+            local_companyfacts=artifacts.companyfacts,
+            local_submissions=artifacts.submissions,
+        )
+
     # Pillar 1: Historical Ground Truth
     if "historical" in pillars:
         hist_checks, hist_meta = run_historical_pillar(
@@ -275,6 +294,8 @@ def verify_single_company(
         for chk in hist_checks:
             report.add_check(chk)
         report.metadata.update({k: v for k, v in hist_meta.items() if v is not None})
+        if hist_meta.get("cik"):
+            trusted_cik = hist_meta["cik"]
 
     # Pillar 2: Market Data Ground Truth
     if "market" in pillars:
@@ -298,6 +319,8 @@ def verify_single_company(
             artifacts_map=artifacts_map,
             allow_unrecalculated=allow_unrecalculated,
             manifest=artifacts.manifest,
+            has_local_companyfacts=has_local_cf,
+            trusted_cik=trusted_cik,
         )
         for chk in cons_checks:
             report.add_check(chk)
@@ -328,17 +351,21 @@ def main(argv: list[str] | None = None) -> int:
     sec_client = SecClient(
         cache_dir=args.cache_dir,
         offline=args.offline,
+        use_disk_cache=args.use_disk_cache,
         refresh_cache=args.refresh_cache,
     )
     market_client = MarketClient(
         cache_dir=args.cache_dir,
         offline=args.offline,
+        use_disk_cache=args.use_disk_cache,
         refresh_cache=args.refresh_cache,
     )
 
     run_report = RunReport(
         mode={
             "offline": bool(args.offline),
+            "use_disk_cache": bool(args.use_disk_cache),
+            "cache_used": False,
             "pillars": list(args.pillars),
             "tolerance_pct": float(args.tolerance),
             "fail_on_warn": bool(args.fail_on_warn),
@@ -370,6 +397,7 @@ def main(argv: list[str] | None = None) -> int:
         with concurrent.futures.ThreadPoolExecutor(max_workers=min(args.workers, len(targets))) as pool:
             results = list(pool.map(_run_one, targets))
 
+    run_report.mode["cache_used"] = bool(sec_client.cache_used or market_client.cache_used)
     run_report.companies = results
     run_report.finalize()
 

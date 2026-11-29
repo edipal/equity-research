@@ -1006,13 +1006,94 @@ def _check_invariants(
 
 def _check_manifest_consistency(
     manifest: dict[str, Any],
+    issuer: IssuerInfo,
     model: ModelExtraction,
     rating: str | None,
     price: float | None,
     target: float | None,
     checks: list[CheckResult],
+    *,
+    has_local_companyfacts: bool = False,
+    trusted_cik: str | None = None,
 ) -> None:
-    """When optional data/coverage_manifest.json is present, cross-check headline fields against model & reports."""
+    """Validate optional data/coverage_manifest.json trust boundaries and cross-check headline fields."""
+    # 1. Trust boundary validation (Fix 5): manifest cannot downgrade/falsify sec_filer, cik,
+    #    is_financial_or_reit, is_otc_only, or dual_class_secondary
+    violations: list[str] = []
+    if "sec_filer" in manifest:
+        man_sec = bool(manifest["sec_filer"])
+        if (issuer.sec_filer or has_local_companyfacts) and not man_sec:
+            violations.append(
+                f"manifest declares sec_filer=false for trusted SEC filer '{issuer.ticker}'"
+                + (" (local companyfacts.json present)" if has_local_companyfacts else "")
+            )
+    if "is_financial_or_reit" in manifest:
+        man_fin = bool(manifest["is_financial_or_reit"])
+        if man_fin and not issuer.is_financial_or_reit:
+            violations.append(
+                f"manifest declares is_financial_or_reit=true for non-financial issuer '{issuer.ticker}'"
+            )
+    if "is_otc_only" in manifest:
+        man_otc = bool(manifest["is_otc_only"])
+        if man_otc != bool(issuer.is_otc_only):
+            violations.append(
+                f"manifest declares is_otc_only={str(man_otc).lower()} for issuer '{issuer.ticker}' "
+                f"(trusted={str(bool(issuer.is_otc_only)).lower()})"
+            )
+    if "dual_class_secondary" in manifest:
+        raw_man_dcs = manifest["dual_class_secondary"]
+        man_dcs = (
+            str(raw_man_dcs).strip().upper()
+            if raw_man_dcs is not None and str(raw_man_dcs).strip() != ""
+            else None
+        )
+        trusted_dcs = issuer.dual_class_secondary.strip().upper() if issuer.dual_class_secondary else None
+        if man_dcs != trusted_dcs:
+            violations.append(
+                f"manifest declares dual_class_secondary={man_dcs!r} for issuer '{issuer.ticker}' "
+                f"(trusted={trusted_dcs!r})"
+            )
+    if "cik" in manifest and manifest["cik"] is not None and str(manifest["cik"]).strip() != "":
+        raw_man_cik = str(manifest["cik"]).strip()
+        man_cik_norm = raw_man_cik.zfill(10) if raw_man_cik.isdigit() else raw_man_cik
+        if trusted_cik:
+            trusted_norm = str(trusted_cik).strip().zfill(10)
+            if man_cik_norm != trusted_norm:
+                violations.append(
+                    f"manifest cik '{raw_man_cik}' conflicts with trusted SEC CIK '{trusted_norm}'"
+                )
+        elif not raw_man_cik.isdigit():
+            violations.append(f"manifest cik '{raw_man_cik}' is not a valid numeric SEC CIK")
+
+    if violations:
+        checks.append(
+            CheckResult(
+                id="CONS.MANIFEST.TRUST_VIOLATION",
+                pillar="consistency",
+                severity=Severity.FAIL,
+                metric="Manifest Trust Boundary",
+                expected={
+                    "sec_filer": bool(issuer.sec_filer or has_local_companyfacts),
+                    "is_financial_or_reit": bool(issuer.is_financial_or_reit),
+                    "is_otc_only": bool(issuer.is_otc_only),
+                    "dual_class_secondary": issuer.dual_class_secondary,
+                    "cik": trusted_cik,
+                },
+                actual={
+                    k: manifest[k]
+                    for k in ("sec_filer", "is_financial_or_reit", "is_otc_only", "dual_class_secondary", "cik")
+                    if k in manifest
+                },
+                sources={"manifest": "data/coverage_manifest.json"},
+                message=(
+                    "coverage_manifest.json attempted to override trusted issuer metadata: "
+                    + "; ".join(violations)
+                    + "."
+                ),
+            )
+        )
+
+    # 2. Declarative headline metric cross-check
     hm = manifest.get("headline_metrics")
     if not isinstance(hm, dict):
         return
@@ -1069,6 +1150,8 @@ def run_consistency_pillar(
     *,
     allow_unrecalculated: bool = False,
     manifest: dict[str, Any] | None = None,
+    has_local_companyfacts: bool = False,
+    trusted_cik: str | None = None,
 ) -> tuple[list[CheckResult], bool]:
     """Execute Pillar 3 cross-artifact reconciliation & deterministic invariants.
 
@@ -1135,8 +1218,18 @@ def run_consistency_pillar(
     # 2. Deterministic Accounting & Valuation Invariants
     _check_invariants(issuer, model, artifacts_map, rating, price, target, checks)
 
-    # 3. Optional coverage_manifest.json cross-check
+    # 3. Optional coverage_manifest.json cross-check & trust boundary validation
     if manifest:
-        _check_manifest_consistency(manifest, model, rating, price, target, checks)
+        _check_manifest_consistency(
+            manifest,
+            issuer,
+            model,
+            rating,
+            price,
+            target,
+            checks,
+            has_local_companyfacts=has_local_companyfacts,
+            trusted_cik=trusted_cik,
+        )
 
     return checks, is_unverified

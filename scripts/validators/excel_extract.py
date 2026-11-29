@@ -88,7 +88,7 @@ STATUTORY_WITH_MEMO_BANNER_RE = re.compile(
     r"\bexplicit(?:ly)?\s+(?:separated|reconciled)\b)",
     re.IGNORECASE,
 )
-CONTINUING_OPS_RE = re.compile(r"\bcontinuing\s+operations?\b|\bex[\s-]mobility\b|\bdiscontinued\b", re.IGNORECASE)
+CONTINUING_OPS_RE = re.compile(r"\bcontinuing\s+(?:operations?|ops\.?)\b|\bex[\s-]mobility\b|\bdiscontinued\b", re.IGNORECASE)
 CONTINUING_OPS_BANNER_RE = re.compile(
     r"\bcontinuing\s+operations?\b|\bcontinuing\s+ops\b",
     re.IGNORECASE,
@@ -114,18 +114,22 @@ RATIO_OR_GROWTH_EXCLUDE_RE = re.compile(
     re.IGNORECASE,
 )
 
+# Optional leading continuing-operations qualifier (matches "Continuing ", "Continuing Ops ", "Continuing Ops. ", "Continuing Operations ")
+_CONT_OPS_PREFIX = r"(?:continuing\s+(?:(?:ops\.?|operations?)\s+)?)?"
+
 # Canonical row matching rules per statement: (canonical_key, positive_patterns, extra_exclude_pattern)
 IS_METRIC_RULES: list[tuple[str, tuple[re.Pattern[str], ...], re.Pattern[str] | None]] = [
     (
         "revenue",
         (
-            re.compile(r"^(?:total\s+)?(?:net\s+)?(?:operating\s+)?revenues?(?:\s*\([^)]*\))?$", re.IGNORECASE),
-            re.compile(r"^(?:total\s+)?(?:net\s+)?sales(?:\s*\([^)]*\))?$", re.IGNORECASE),
-            re.compile(r"^(?:total\s+)?(?:net\s+)?revenues?\s*(?:and|&)\s*(?:other|sales)", re.IGNORECASE),
-            re.compile(r"^(?:total\s+)?net\s+revenue\b", re.IGNORECASE),
-            re.compile(r"^(?:total\s+)?revenue\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:(?:gaap|ifrs)\s+)?(?:total\s+)?(?:consolidated\s+)?(?:gaap\s+|ifrs\s+)?{_CONT_OPS_PREFIX}(?:gross\s+|net\s+)?(?:operating\s+)?revenues?(?:\s*\([^)]*\))?$", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:total\s+)?{_CONT_OPS_PREFIX}(?:net\s+)?sales(?:\s*\([^)]*\))?$", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:total\s+)?{_CONT_OPS_PREFIX}(?:net\s+)?revenues?\s*(?:and|&)\s*(?:other|sales)", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:total\s+)?{_CONT_OPS_PREFIX}net\s+revenue\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:(?:gaap|ifrs)\s+)?(?:total\s+)?(?:consolidated\s+)?(?:gaap\s+|ifrs\s+)?{_CONT_OPS_PREFIX}revenue\b", re.IGNORECASE),
+            re.compile(rf"^(?:subtotal:\s*)?{_CONT_OPS_PREFIX}adjusted\s+revenues?\b", re.IGNORECASE),
         ),
-        re.compile(r"\b(?:deferred|unearned|per\s+|segment|cost\s+of|gross|recurring|remaining|backlog|other\s+rev)\b", re.IGNORECASE),
+        re.compile(r"\b(?:deferred|unearned|per\s+|segment|cost\s+of|recurring|remaining|backlog|other\s+rev)\b|(?<!consolidated\s)\bgross\b", re.IGNORECASE),
     ),
     (
         "cost_of_revenue",
@@ -146,12 +150,12 @@ IS_METRIC_RULES: list[tuple[str, tuple[re.Pattern[str], ...], re.Pattern[str] | 
     (
         "operating_income",
         (
-            re.compile(r"^(?:gaap\s+)?operating\s+(?:income|profit|earnings)(?:\s*\(ebit\))?(?:\s*\([^)]*\))?$", re.IGNORECASE),
-            re.compile(r"^income\s+from\s+operations\b", re.IGNORECASE),
-            re.compile(r"^(?:reported\s+)?ebit\b(?!da)", re.IGNORECASE),
-            re.compile(r"^(?:adjusted\s+|recurring\s+)?operating\s+(?:income|profit)\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:consolidated\s+)?(?:gaap\s+|ifrs\s+|reported\s+)?{_CONT_OPS_PREFIX}operating\s+(?:income|profit|earnings)(?:\s*\(ebit\))?(?:\s*\([^)]*\))?$", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}income\s+from\s+operations\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:reported\s+)?{_CONT_OPS_PREFIX}ebit\b(?!da)", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:consolidated\s+)?(?:gaap\s+|ifrs\s+|reported\s+|adjusted\s+|recurring\s+)*{_CONT_OPS_PREFIX}operating\s+(?:income|profit)\b", re.IGNORECASE),
         ),
-        re.compile(r"\b(?:non-operating|other|ebitda|before\s+tax|margin|cash\s+flow)\b", re.IGNORECASE),
+        re.compile(r"(?:^other\b|\b(?:non-operating|other\s+income|ebitda|before\s+tax|margin|cash\s+flow)\b)", re.IGNORECASE),
     ),
     (
         "ebitda",
@@ -163,41 +167,41 @@ IS_METRIC_RULES: list[tuple[str, tuple[re.Pattern[str], ...], re.Pattern[str] | 
     (
         "pretax_income",
         (
-            re.compile(r"^(?:income|profit|earnings)\s+before\s+(?:income\s+)?tax(?:es)?\b", re.IGNORECASE),
-            re.compile(r"^pre[\s-]?tax\s+(?:income|profit|earnings)\b", re.IGNORECASE),
-            re.compile(r"^ebt\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:income|profit|earnings)\s+before\s+(?:income\s+)?tax(?:es)?\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}pre[\s-]?tax\s+(?:income|profit|earnings)\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}ebt\b", re.IGNORECASE),
         ),
         re.compile(r"\b(?:adjusted|non-gaap)\b", re.IGNORECASE),
     ),
     (
         "income_tax",
         (
-            re.compile(r"^(?:provision\s+for\s+|benefit\s+from\s+)?income\s+tax(?:es|\s+expense|\s+provision)?\b", re.IGNORECASE),
-            re.compile(r"^tax(?:es|\s+expense|\s+provision)\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:provision\s+for\s+|benefit\s+from\s+)?{_CONT_OPS_PREFIX}income\s+tax(?:es|\s+expense|\s+provision)?\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}tax(?:es|\s+expense|\s+provision)\b", re.IGNORECASE),
         ),
         re.compile(r"\b(?:deferred|rate|payable|receivable|cash\s+tax|shield|before|pre[\s-]?tax|after|effective)\b", re.IGNORECASE),
     ),
     (
         "net_income",
         (
-            re.compile(r"^(?:gaap\s+)?net\s+(?:income|earnings|profit)(?:\s*\([^)]*\))?$", re.IGNORECASE),
-            re.compile(r"^net\s+(?:income|earnings|profit)\s+(?:attributable\s+to|available\s+to|from\s+continuing)\b", re.IGNORECASE),
-            re.compile(r"^net\s+(?:income|profit)\s*[—–-]\s*group\s+share\b", re.IGNORECASE),
-            re.compile(r"^(?:group\s+|consolidated\s+)?net\s+(?:income|profit|earnings)\b", re.IGNORECASE),
-            re.compile(r"^profit\s+attributable\s+to\b", re.IGNORECASE),
-            re.compile(r"^(?:adjusted\s+)?net\s+(?:income|profit)\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:gaap\s+)?{_CONT_OPS_PREFIX}net\s+(?:income|earnings|profit)(?:\s*\([^)]*\))?$", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}net\s+(?:income|earnings|profit)\s+(?:attributable\s+to|available\s+to|from\s+continuing)\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}net\s+(?:income|profit)\s*[—–-]\s*group\s+share\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:group\s+|consolidated\s+)?(?:gaap\s+|ifrs\s+|reported\s+)?{_CONT_OPS_PREFIX}net\s+(?:income|profit|earnings)\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}profit\s+attributable\s+to\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:adjusted\s+)?{_CONT_OPS_PREFIX}net\s+(?:income|profit)\b", re.IGNORECASE),
         ),
         re.compile(r"\b(?:per\s+share|eps|non[\s-]?controlling|minority|discontinued|comprehensive|cash\s+flow|associates?|equity\s+method)\b", re.IGNORECASE),
     ),
     (
         "diluted_eps",
         (
-            re.compile(r"^(?:gaap\s+|reported\s+|ifrs\s+)?diluted\s+eps\b", re.IGNORECASE),
-            re.compile(r"^(?:gaap\s+|reported\s+|ifrs\s+)?eps\s*[-–—(]?\s*diluted\b", re.IGNORECASE),
-            re.compile(r"^(?:gaap\s+|reported\s+|ifrs\s+)?(?:diluted\s+)?earnings\s+per\s+(?:diluted\s+)?share\b", re.IGNORECASE),
-            re.compile(r"^(?:adjusted\s+|non[\s-]?gaap\s+|non[\s-]?ifrs\s+|core\s+(?:operating\s+)?)?diluted\s+eps\b", re.IGNORECASE),
-            re.compile(r"^eps\s*\((?:diluted|reported|gaap|basic/diluted)\)", re.IGNORECASE),
-            re.compile(r"^diluted\s+eps\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:consolidated\s+)?(?:gaap\s+|reported\s+|ifrs\s+)?{_CONT_OPS_PREFIX}diluted\s+eps\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:consolidated\s+)?(?:gaap\s+|reported\s+|ifrs\s+)?{_CONT_OPS_PREFIX}eps\s*[-–—(]?\s*diluted\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:consolidated\s+)?(?:gaap\s+|reported\s+|ifrs\s+)?{_CONT_OPS_PREFIX}(?:diluted\s+)?earnings\s+per\s+(?:diluted\s+)?share\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}(?:adjusted\s+|non[\s-]?gaap\s+|non[\s-]?ifrs\s+|core\s+(?:operating\s+)?)?{_CONT_OPS_PREFIX}diluted\s+eps\b", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}eps\s*\((?:diluted|reported|gaap|basic/diluted)\)", re.IGNORECASE),
+            re.compile(rf"^{_CONT_OPS_PREFIX}diluted\s+eps\b", re.IGNORECASE),
         ),
         re.compile(r"\b(?:basic\s+eps|growth|p/e|multiple|adr|ads|consensus|street)\b", re.IGNORECASE),
     ),
@@ -390,6 +394,7 @@ class StatementTable:
     units_col: int | None = None
     periods: list[PeriodColumn] = field(default_factory=list)
     rows: dict[str, StatementRow] = field(default_factory=dict)
+    all_metric_rows: dict[str, list[StatementRow]] = field(default_factory=dict)
     all_rows_by_label: list[tuple[int, str, dict[str, tuple[float, str]]]] = field(default_factory=list)
     sheet_adjusted_basis: bool = False
     sheet_continuing_ops: bool = False
@@ -743,16 +748,19 @@ def _parse_statement_tab(
             is_continuing_ops=is_cont_row,
             values_by_period=vals,
         )
+        table.all_metric_rows.setdefault(metric, []).append(candidate)
 
-        # Prefer GAAP / non-adjusted row over adjusted row if both exist (e.g., GAAP Net Income vs Adj. Net Income)
+        # Always prefer unadjusted statutory GAAP/IFRS row over adjusted/Non-GAAP memo row
         existing = table.rows.get(metric)
         if existing is None:
             table.rows[metric] = candidate
+        elif existing.is_adjusted and not candidate.is_adjusted:
+            table.rows[metric] = candidate
+        elif candidate.is_adjusted and not existing.is_adjusted:
+            continue
         else:
-            # Prefer non-adjusted over adjusted; prefer "Total ..." for totals, COGS, & CapEx
-            if existing.is_adjusted and not candidate.is_adjusted:
-                table.rows[metric] = candidate
-            elif (
+            # Prefer "Total ..." for totals, COGS, & CapEx
+            if (
                 metric in ("revenue", "cost_of_revenue", "total_assets", "total_liabilities", "total_equity", "total_debt", "capex")
                 and not existing.label.lower().startswith("total")
                 and candidate.label.lower().startswith("total")

@@ -59,15 +59,21 @@ class SecClient:
         cache_dir: Path,
         *,
         offline: bool = False,
+        use_disk_cache: bool = False,
         refresh_cache: bool = False,
         timeout: int = 20,
     ) -> None:
         self.cache_dir = cache_dir / "sec"
         self.offline = offline
+        self.use_disk_cache = use_disk_cache
         self.refresh_cache = refresh_cache
         self.timeout = timeout
+        self.cache_used = False
         self._ticker_cik_cache: dict[str, str] | None = None
         self._lock = threading.Lock()
+
+    def _can_read_disk_cache(self) -> bool:
+        return (not self.offline) or self.use_disk_cache
 
     def _user_agent(self) -> str | None:
         ua = os.environ.get("SEC_EDGAR_USER_AGENT", "").strip()
@@ -116,9 +122,10 @@ class SecClient:
             cache_file = self.cache_dir / "company_tickers.json"
             raw: dict[str, Any] | None = None
             err: str | None = None
-            if cache_file.is_file() and not self.refresh_cache:
+            if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache:
                 try:
                     raw = json.loads(cache_file.read_text(encoding="utf-8"))
+                    self.cache_used = True
                 except (OSError, json.JSONDecodeError):
                     raw = None
             if raw is None:
@@ -147,8 +154,8 @@ class SecClient:
         local_submissions: Path | None = None,
         manifest: dict[str, Any] | None = None,
     ) -> tuple[str | None, str | None]:
-        if manifest and manifest.get("cik"):
-            return str(manifest["cik"]).zfill(10), None
+        # Security boundary: NEVER trust manifest["cik"] to select or override an issuer's CIK.
+        _ = manifest
         for p in (local_submissions, local_companyfacts):
             if p and p.is_file():
                 try:
@@ -190,10 +197,12 @@ class SecClient:
                 return None, "sec_edgar", err
 
         cache_file = self.cache_dir / f"CIK{resolved_cik}_companyfacts.json"
-        if cache_file.is_file() and not self.refresh_cache:
+        if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache:
             try:
                 data = json.loads(cache_file.read_text(encoding="utf-8"))
                 if isinstance(data, dict) and "facts" in data:
+                    with self._lock:
+                        self.cache_used = True
                     return data, str(cache_file), None
             except (OSError, json.JSONDecodeError):
                 pass
@@ -231,10 +240,12 @@ class SecClient:
                 return None, "sec_edgar", err
 
         cache_file = self.cache_dir / f"CIK{resolved_cik}_submissions.json"
-        if cache_file.is_file() and not self.refresh_cache:
+        if self._can_read_disk_cache() and cache_file.is_file() and not self.refresh_cache:
             try:
                 data = json.loads(cache_file.read_text(encoding="utf-8"))
                 if isinstance(data, dict):
+                    with self._lock:
+                        self.cache_used = True
                     return data, str(cache_file), None
             except (OSError, json.JSONDecodeError):
                 pass

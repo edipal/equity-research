@@ -5,12 +5,12 @@ from __future__ import annotations
 import json
 import math
 import re
-from datetime import date, datetime
+from datetime import date, datetime, timedelta
 from pathlib import Path
 from typing import Any
 
 from .discovery import CompanyArtifacts
-from .excel_extract import ModelExtraction, PeriodColumn, StatementRow
+from .excel_extract import ModelExtraction, PeriodColumn, StatementRow, StatementTable
 from .market_client import MarketClient
 from .models import CheckResult, Severity
 from .registry import IssuerInfo
@@ -176,25 +176,39 @@ XBRL_METRIC_SPECS: list[tuple[str, str, str, tuple[str, ...], tuple[str, ...], b
         "da",
         "cf",
         "duration",
-        ("DepreciationDepletionAndAmortization", "DepreciationAndAmortization"),
+        (
+            "DepreciationDepletionAndAmortization",
+            "DepreciationAndAmortization",
+            "DepreciationAmortizationAndAccretionNet",
+            "OtherDepreciationAndAmortization",
+        ),
         ("DepreciationAndAmortisationExpense", "AdjustmentsForDepreciationAndAmortisationExpense"),
         True,
     ),
 ]
 
+# Strictly disjoint US-GAAP D&A component pairs (never pair overlapping total + component tags!)
+DISJOINT_DA_PAIRS: tuple[tuple[str, str], ...] = (
+    ("Depreciation", "AmortizationOfIntangibleAssets"),
+    ("PropertyPlantAndEquipmentDepreciation", "AmortizationOfIntangibleAssets"),
+    ("DepreciationNonproduction", "AmortizationOfIntangibleAssets"),
+    ("Depreciation", "AmortizationOfIntangibleAssetsExcludingGoodwill"),
+)
+
 ANNUAL_FORMS = {"10-K", "10-K/A", "20-F", "20-F/A", "40-F", "40-F/A"}
 QUARTERLY_FORMS = {"10-Q", "10-Q/A"}
 
-# yfinance non-SEC line mapping: canonical_key -> (statement_key, candidate_row_names, abs_compare)
+# yfinance non-SEC line mapping: (metric_key, stmt_key, yf_table_key, candidate_row_names, abs_compare)
 YF_METRIC_MAP: list[tuple[str, str, str, tuple[str, ...], bool]] = [
     ("revenue", "is", "income_stmt", ("Total Revenue", "Operating Revenue"), False),
     ("gross_profit", "is", "income_stmt", ("Gross Profit",), False),
-    ("operating_income", "is", "income_stmt", ("Operating Income", "EBIT"), False),
-    ("net_income", "is", "income_stmt", ("Net Income", "Net Income Common Stockholders"), False),
+    ("operating_income", "is", "income_stmt", ("Operating Income", "Total Operating Income As Reported", "EBIT"), False),
+    ("net_income", "is", "income_stmt", ("Net Income", "Net Income Common Stockholders", "Net Income Including Noncontrolling Interests"), False),
     ("diluted_eps", "is", "income_stmt", ("Diluted EPS",), False),
     ("total_assets", "bs", "balance_sheet", ("Total Assets",), False),
+    ("total_liabilities", "bs", "balance_sheet", ("Total Liabilities Net Minority Interest", "Total Liabilities"), False),
     ("total_equity", "bs", "balance_sheet", ("Stockholders Equity", "Common Stock Equity", "Total Equity Gross Minority Interest"), False),
-    ("cash", "bs", "balance_sheet", ("Cash And Cash Equivalents", "Cash Cash Equivalents And Short Term Investments"), False),
+    ("cash", "bs", "balance_sheet", ("Cash And Cash Equivalents",), False),
     ("cfo", "cf", "cashflow", ("Operating Cash Flow", "Cash Flow From Continuing Operating Activities"), False),
     ("capex", "cf", "cashflow", ("Capital Expenditure", "Purchase Of PPE"), True),
 ]
@@ -376,6 +390,14 @@ def _extract_annual_facts_for_tag(
     return by_fy
 
 
+DISCONTINUED_OPS_TAGS: tuple[str, ...] = (
+    "IncomeLossFromDiscontinuedOperationsNetOfTax",
+    "DiscontinuedOperationIncomeLossFromDiscontinuedOperationBeforeIncomeTax",
+    "IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity",
+    "ProfitLossFromDiscontinuedOperations",
+)
+
+
 def _has_discontinued_ops(
     taxonomy_facts: dict[str, Any],
     currency: str,
@@ -383,12 +405,7 @@ def _has_discontinued_ops(
     fye_mmdd: str | None,
     issuer_fy_offset: int = 0,
 ) -> bool:
-    for tag in (
-        "IncomeLossFromDiscontinuedOperationsNetOfTax",
-        "DiscontinuedOperationIncomeLossFromDiscontinuedOperationBeforeIncomeTax",
-        "IncomeLossFromDiscontinuedOperationsNetOfTaxAttributableToReportingEntity",
-        "ProfitLossFromDiscontinuedOperations",
-    ):
+    for tag in DISCONTINUED_OPS_TAGS:
         facts = _extract_annual_facts_for_tag(
             taxonomy_facts, tag, currency, "duration", False, fye_mmdd, issuer_fy_offset=issuer_fy_offset
         )
@@ -396,6 +413,38 @@ def _has_discontinued_ops(
             val = float(facts[fy_year][0]["val"])
             if abs(val) > 0:
                 return True
+    return False
+
+
+def _issuer_has_discontinued_ops_evidence(
+    taxonomy_facts: dict[str, Any],
+    currency: str,
+    min_fy_year: int | None = None,
+) -> bool:
+    """Return True if SEC XBRL contains non-zero discontinued-operations evidence in a 10-K/10-Q/20-F/40-F
+    filing with period end_dt.year >= min_fy_year (when min_fy_year is specified)."""
+    valid_forms = ANNUAL_FORMS | QUARTERLY_FORMS
+    for tag in DISCONTINUED_OPS_TAGS:
+        tag_obj = taxonomy_facts.get(tag)
+        if not isinstance(tag_obj, dict):
+            continue
+        for e in _select_units_entries(tag_obj, currency, False):
+            form = str(e.get("form", "")).upper()
+            if form not in valid_forms:
+                continue
+            val = e.get("val")
+            if not (
+                isinstance(val, (int, float))
+                and not isinstance(val, bool)
+                and math.isfinite(val)
+                and abs(float(val)) > 0
+            ):
+                continue
+            if min_fy_year is not None:
+                end_dt = _parse_iso(e.get("end"))
+                if end_dt is None or end_dt.year < min_fy_year:
+                    continue
+            return True
     return False
 
 
@@ -485,29 +534,118 @@ def _resolve_metric_gt_for_fy(
             return a_v - eq_v, [], f"Derived({a_s} - {eq_s})"
 
     if metric_key == "da" and taxonomy == "us-gaap":
-        dep_v, _, dep_s = _resolve_metric_gt_for_fy(
-            taxonomy_facts, taxonomy, "da", "duration", ("Depreciation",), currency, unit_scale, fy_year, fye_mmdd,
-            issuer_fy_offset=issuer_fy_offset, allow_derived=False,
-        )
-        amo_v, _, amo_s = _resolve_metric_gt_for_fy(
-            taxonomy_facts, taxonomy, "da", "duration", ("AmortizationOfIntangibleAssets",), currency, unit_scale, fy_year, fye_mmdd,
-            issuer_fy_offset=issuer_fy_offset, allow_derived=False,
-        )
-        if dep_v is not None and amo_v is not None:
-            return dep_v + amo_v, [], f"Derived({dep_s} + {amo_s})"
+        for dep_tag, amo_tag in DISJOINT_DA_PAIRS:
+            dep_v, _, dep_s = _resolve_metric_gt_for_fy(
+                taxonomy_facts, taxonomy, "da", "duration", (dep_tag,), currency, unit_scale, fy_year, fye_mmdd,
+                issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+            )
+            amo_v, _, amo_s = _resolve_metric_gt_for_fy(
+                taxonomy_facts, taxonomy, "da", "duration", (amo_tag,), currency, unit_scale, fy_year, fye_mmdd,
+                issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+            )
+            if dep_v is not None and amo_v is not None:
+                return abs(dep_v) + abs(amo_v), [], f"Derived({dep_s} + {amo_s})"
 
     return None, [], ""
 
 
-def _detect_split_ratio_match(model_val: float, gt_val: float) -> float | None:
-    """Return integer split factor (e.g., 2, 3, 4, 5, 10, 15, 20) if gt_val / model_val matches within 1%."""
-    if abs(model_val) < 1e-6 or abs(gt_val) < 1e-6 or (model_val * gt_val) < 0:
-        return None
-    ratio = abs(gt_val / model_val)
-    for factor in (2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25, 50):
-        if abs(ratio - factor) / factor <= 0.01:
-            return float(factor)
-    return None
+_STATUTORY_LABEL_RE = re.compile(r"\b(?:gaap|ifrs|reported|statutory)\b", re.IGNORECASE)
+_FACT_FILED_RE = re.compile(r"\bfiled\s+(\d{4}-\d{2}-\d{2})\b")
+_FACT_END_RE = re.compile(r"\bend=(\d{4}-\d{2}-\d{2})\b")
+
+
+def _extract_fact_dates_from_src(gt_src: str) -> tuple[date | None, date | None]:
+    """Parse (filed_date, end_date) from a canonical XBRL ground-truth source string."""
+    m_filed = _FACT_FILED_RE.search(gt_src)
+    m_end = _FACT_END_RE.search(gt_src)
+    return (_parse_iso(m_filed.group(1)) if m_filed else None), (_parse_iso(m_end.group(1)) if m_end else None)
+
+
+def _compute_verified_split_factor(
+    verified_splits: list[dict[str, Any]] | None,
+    fact_filed_dt: date | None,
+    fact_end_dt: date | None,
+    cutoff_dt: date,
+) -> tuple[float, list[str]]:
+    """Compute cumulative stock-split factor from verified split events occurring strictly after the XBRL fact date.
+
+    Per ASC 260, 10-K/20-F comparative EPS figures are retrospectively adjusted for splits effective on or before
+    the filing date; only splits effective strictly after `fact_filed_dt` (falling back to `fact_end_dt`) remain
+    unadjusted in the XBRL fact.
+    """
+    if not verified_splits:
+        return 1.0, []
+    ref_dt = fact_filed_dt or fact_end_dt
+    if ref_dt is None:
+        return 1.0, []
+
+    cum_factor = 1.0
+    matched_events: list[str] = []
+    for ev in verified_splits:
+        if not isinstance(ev, dict):
+            continue
+        sp_dt = _parse_iso(str(ev.get("date", "")))
+        ratio_raw = ev.get("ratio")
+        if sp_dt is None or not isinstance(ratio_raw, (int, float)) or isinstance(ratio_raw, bool):
+            continue
+        ratio = float(ratio_raw)
+        if not math.isfinite(ratio) or ratio <= 0.0 or abs(ratio - 1.0) <= 1e-6:
+            continue
+        if ref_dt < sp_dt <= cutoff_dt:
+            cum_factor *= ratio
+            if ratio >= 1.0:
+                r_str = f"{ratio:g}:1"
+            else:
+                r_str = f"1:{(1.0 / ratio):g}"
+            matched_events.append(f"{sp_dt.isoformat()} ({r_str})")
+    return cum_factor, matched_events
+
+
+def _has_passing_statutory_sibling(
+    stmt: StatementTable,
+    metric_key: str,
+    primary_row: StatementRow,
+    period: PeriodColumn,
+    *,
+    gt_val: float,
+    tags: tuple[str, ...],
+    taxonomy_facts: dict[str, Any],
+    taxonomy: str,
+    period_type: str,
+    currency: str,
+    unit_scale: float,
+    fye_mmdd: str | None,
+    issuer_fy_offset: int,
+    tolerance_pct: float,
+    abs_floor: float,
+    abs_cmp: bool,
+) -> tuple[bool, str]:
+    """Return (True, sibling_label) ONLY if a distinct unadjusted statutory row for the SAME metric passes XBRL."""
+    candidates = stmt.all_metric_rows.get(metric_key, [])
+    for cand in candidates:
+        if cand.row_idx == primary_row.row_idx:
+            continue
+        if cand.is_adjusted:
+            continue
+        # If the entire sheet banner declares Adjusted basis, require the sibling row to explicitly declare GAAP/IFRS/Reported
+        if stmt.sheet_adjusted_basis and not _STATUTORY_LABEL_RE.search(cand.label):
+            continue
+        if period.norm_label not in cand.values_by_period:
+            continue
+        sib_val, _ = cand.values_by_period[period.norm_label]
+        if _compare_numeric(sib_val, gt_val, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=abs_cmp)[0]:
+            return True, cand.label
+        for alt_tag in tags:
+            alt_val, _, _ = _resolve_metric_gt_for_fy(
+                taxonomy_facts, taxonomy, metric_key, period_type, (alt_tag,),
+                currency, unit_scale, period.fy_year or 0, fye_mmdd,
+                issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+            )
+            if alt_val is not None and _compare_numeric(
+                sib_val, alt_val, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=abs_cmp
+            )[0]:
+                return True, cand.label
+    return False, ""
 
 
 _STUB_MONTH_MAP = {
@@ -750,6 +888,12 @@ def _validate_ltm_stub_status(
             continue
         q_end, q_desc = q_info
         ltm_tol = max(tolerance_pct, 0.015)
+        stub_bs_has_disc_ops = _issuer_has_discontinued_ops_evidence(
+            taxonomy_facts, currency, min_fy_year=stub_fy
+        )
+        stub_ltm_has_disc_ops = stub_bs_has_disc_ops or _issuer_has_discontinued_ops_evidence(
+            taxonomy_facts, currency, min_fy_year=stub_fy - 1
+        )
 
         # 1. BS instant checks (Assets, Cash, Equity) on matching BS stub column
         if bs_stmt:
@@ -784,7 +928,7 @@ def _validate_ltm_stub_status(
                                 ok, d_abs, d_pct, gt_v, gt_s = ok2, d_abs2, d_pct2, gt_v + st_v, f"{gt_s} + {st_s}"
                     if ok:
                         sev = Severity.PASS
-                    elif row.is_adjusted or bs_stmt.sheet_adjusted_basis or row.is_continuing_ops or bs_stmt.sheet_continuing_ops:
+                    elif (row.is_continuing_ops or bs_stmt.sheet_continuing_ops) and stub_bs_has_disc_ops:
                         sev = Severity.WARN
                     else:
                         sev = Severity.WARN if (d_pct is not None and d_pct <= 0.03) else Severity.FAIL
@@ -815,22 +959,32 @@ def _validate_ltm_stub_status(
                 if row is None or p.norm_label not in row.values_by_period:
                     continue
                 m_val, coord = row.values_by_period[p.norm_label]
-                prior_fy_val, _, prior_src = _resolve_metric_gt_for_fy(
-                    taxonomy_facts, taxonomy, m_key, "duration", m_tags, currency,
-                    model.unit_scale, stub_fy - 1, fye_mmdd,
-                    row_continuing_ops=row.is_continuing_ops or is_stmt.sheet_continuing_ops,
-                    issuer_fy_offset=issuer_fy_offset, allow_derived=False,
-                )
-                ytd_curr, ytd_prior, ytd_src = _extract_10q_ytd_pair(
-                    taxonomy_facts, m_tags, currency, model.unit_scale, q_end, stub_q
-                )
-                if prior_fy_val is None or ytd_curr is None or ytd_prior is None:
+                ltm_cands: list[tuple[float, str]] = []
+                for tag_cand in m_tags:
+                    pfy_v, _, _ = _resolve_metric_gt_for_fy(
+                        taxonomy_facts, taxonomy, m_key, "duration", (tag_cand,), currency,
+                        model.unit_scale, stub_fy - 1, fye_mmdd,
+                        row_continuing_ops=row.is_continuing_ops or is_stmt.sheet_continuing_ops,
+                        issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+                    )
+                    yc_v, yp_v, y_src = _extract_10q_ytd_pair(
+                        taxonomy_facts, (tag_cand,), currency, model.unit_scale, q_end, stub_q
+                    )
+                    if pfy_v is not None and yc_v is not None and yp_v is not None:
+                        ltm_cands.append((pfy_v + yc_v - yp_v, y_src))
+                if not ltm_cands:
                     continue
-                ltm_gt = prior_fy_val + ytd_curr - ytd_prior
+                ltm_gt, ytd_src = ltm_cands[0]
                 ok, d_abs, d_pct = _compare_numeric(m_val, ltm_gt, tolerance_pct=ltm_tol, abs_floor=2.5)
+                if not ok and len(ltm_cands) > 1:
+                    for alt_gt, alt_src in ltm_cands[1:]:
+                        a_ok, a_da, a_dp = _compare_numeric(m_val, alt_gt, tolerance_pct=ltm_tol, abs_floor=2.5)
+                        if a_ok:
+                            ok, d_abs, d_pct, ltm_gt, ytd_src = a_ok, a_da, a_dp, alt_gt, alt_src
+                            break
                 if ok:
                     sev = Severity.PASS
-                elif row.is_adjusted or is_stmt.sheet_adjusted_basis or row.is_continuing_ops or is_stmt.sheet_continuing_ops:
+                elif (row.is_continuing_ops or is_stmt.sheet_continuing_ops) and stub_ltm_has_disc_ops:
                     sev = Severity.WARN
                 else:
                     sev = Severity.WARN if (d_pct is not None and d_pct <= 0.03) else Severity.FAIL
@@ -869,6 +1023,65 @@ def _compare_numeric(
     delta_pct = abs(delta_abs) / abs(g_v) if abs(g_v) > 1e-9 else (0.0 if abs(delta_abs) <= abs_floor else 1.0)
     within = abs(delta_abs) <= max(tolerance_pct * abs(g_v), abs_floor)
     return within, delta_abs, delta_pct
+
+
+_ST_TIME_DEPOSIT_RE = re.compile(r"^(?:short[\s-]term\s+)?time\s+deposits?\b", re.IGNORECASE)
+_NONSEC_NET_REV_RE = re.compile(r"\bnet\s+revenue\b", re.IGNORECASE)
+
+
+def _yf_has_discontinued_ops(yf_fin: dict[str, Any]) -> bool:
+    """Return True if yfinance income_stmt contains non-zero Net Income Discontinuous Operations."""
+    inc = yf_fin.get("income_stmt")
+    if not isinstance(inc, dict):
+        return False
+    for row_map in inc.values():
+        if not isinstance(row_map, dict):
+            continue
+        disc = row_map.get("Net Income Discontinuous Operations")
+        if isinstance(disc, (int, float)) and not isinstance(disc, bool) and math.isfinite(disc) and abs(float(disc)) > 0:
+            return True
+    return False
+
+
+def _has_nonsec_ifrs_reconciliation_row(
+    stmt: StatementTable,
+    m_key: str,
+    primary_row: StatementRow,
+    period: PeriodColumn,
+    gt_cands: list[tuple[str, float]],
+    *,
+    yf_tol: float,
+    abs_floor: float,
+    abs_cmp: bool,
+) -> tuple[bool, str]:
+    """Return (True, label) if a distinct statutory/IFRS reconciliation line on the same statement matches yfinance."""
+    # 1. Check sibling rows already matched to the same canonical metric
+    for cand in stmt.all_metric_rows.get(m_key, []):
+        if cand.row_idx == primary_row.row_idx or cand.is_adjusted:
+            continue
+        if period.norm_label not in cand.values_by_period:
+            continue
+        sib_v = cand.values_by_period[period.norm_label][0]
+        for _, g_v in gt_cands:
+            if _compare_numeric(sib_v, g_v, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=abs_cmp)[0]:
+                return True, cand.label
+
+    # 2. For Net Revenue vs IFRS Gross Revenue (e.g., Adyen 'Non-Interest Revenue (IFRS)' vs 'NET REVENUE'),
+    # check explicit IFRS/Gross revenue lines on the same statement.
+    if m_key == "revenue":
+        for r_idx, raw_lbl, vals in stmt.all_rows_by_label:
+            if r_idx == primary_row.row_idx or period.norm_label not in vals:
+                continue
+            if re.search(r"(?:%|\bmargin\b|\bgrowth\b|\bcost\s+of\b)", raw_lbl, re.IGNORECASE):
+                continue
+            if re.search(r"\brevenue\b", raw_lbl, re.IGNORECASE) and re.search(
+                r"\b(?:ifrs|gaap|gross|non[\s-]interest|statutory|reported)\b", raw_lbl, re.IGNORECASE
+            ):
+                sib_v = vals[period.norm_label][0]
+                for _, g_v in gt_cands:
+                    if _compare_numeric(sib_v, g_v, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=abs_cmp)[0]:
+                        return True, raw_lbl
+    return False, ""
 
 
 def _validate_non_sec_historicals(
@@ -942,26 +1155,29 @@ def _validate_non_sec_historicals(
                         )
         return
 
-    # 2. yfinance annual statement cross-check (WARN on > 2.5% variance due to vendor/adjusted-P&L quirks)
+    # 2. yfinance annual statement cross-check with real hard FAIL gate (>10.0%)
     yf_fin = market_client.get_annual_financials(issuer.yf_primary)
     if yf_fin is None:
         checks.append(
             CheckResult(
-                id="HIST.NONSEC.GROUND_TRUTH",
+                id="HIST.NONSEC.GROUND_TRUTH_MISSING",
                 pillar="historical",
                 severity=Severity.SKIP,
                 metric="Non-SEC Historical Verification",
                 sources={"ground_truth": f"yfinance:{issuer.yf_primary}"},
                 message=(
                     f"Non-SEC issuer ({issuer.ticker} -> {issuer.yf_primary}): "
-                    "yfinance annual financials unavailable (offline/uncached)."
+                    "no local audited_financials.json and yfinance annual financials unavailable (offline/uncached)."
                 ),
             )
         )
         return
 
     yf_tol = max(0.025, tolerance_pct)
+    yf_fail_cap = 0.10
+    yf_has_disc_ops = _yf_has_discontinued_ops(yf_fin)
     compared = 0
+
     for m_key, stmt_key, yf_tbl_key, yf_row_names, abs_cmp in YF_METRIC_MAP:
         stmt = model.statements.get(stmt_key)
         yf_tbl = yf_fin.get(yf_tbl_key, {})
@@ -979,51 +1195,127 @@ def _validate_non_sec_historicals(
                 continue
             yf_by_fy[ed.year] = (end_str, row_map)
 
+        # Build dynamic candidate list for this row
+        row_cands = list(yf_row_names)
+        if m_key == "cash" and re.search(r"short[\s-]term|marketable", row.label, re.IGNORECASE):
+            row_cands.append("Cash Cash Equivalents And Short Term Investments")
+        if m_key == "net_income" and (row.is_continuing_ops or stmt.sheet_continuing_ops) and yf_has_disc_ops:
+            row_cands = [
+                "Net Income From Continuing Operation Net Minority Interest",
+                "Net Income Continuous Operations",
+            ] + row_cands
+
+        # Optional J-GAAP / split-deposit row for Cash + Short-Term Time Deposits check (e.g. Keyence)
+        st_deposit_row_vals: dict[str, tuple[float, str]] | None = None
+        if m_key == "cash":
+            for r_idx, raw_lbl, vals in stmt.all_rows_by_label:
+                if r_idx != row.row_idx and _ST_TIME_DEPOSIT_RE.search(raw_lbl):
+                    st_deposit_row_vals = vals
+                    break
+
         for p in stmt.periods:
             if p.kind != "historical_fy" or p.fy_year is None or p.norm_label not in row.values_by_period:
                 continue
-            # Also check fy_year - 1 for Mar FYEs (e.g., Keyence FY2025 ending 2025-03-20)
             yf_entry = yf_by_fy.get(p.fy_year)
             if yf_entry is None:
                 continue
             end_str, row_map = yf_entry
-            gt_raw = None
-            matched_yf_lbl = ""
-            for cand in yf_row_names:
+
+            is_eps = m_key == "diluted_eps"
+            gt_cands: list[tuple[str, float]] = []
+            for cand in row_cands:
                 if cand in row_map:
-                    gt_raw = row_map[cand]
-                    matched_yf_lbl = cand
-                    break
-            if gt_raw is None:
+                    raw_v = float(row_map[cand])
+                    gt_cands.append((cand, raw_v if is_eps else raw_v / model.unit_scale))
+            if not gt_cands:
                 continue
 
             m_val, coord = row.values_by_period[p.norm_label]
-            is_eps = m_key == "diluted_eps"
-            gt_val = float(gt_raw) if is_eps else float(gt_raw) / model.unit_scale
             abs_floor = (0.5 if model.currency in ("JPY", "TWD") else 0.05) if is_eps else 2.5
+
+            # Evaluate primary candidate first, then alternate yfinance concepts (keeping best match if passing)
+            matched_yf_lbl, gt_val = gt_cands[0]
             ok, d_abs, d_pct = _compare_numeric(
                 m_val, gt_val, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=abs_cmp
             )
+            if not ok and len(gt_cands) > 1:
+                best_alt = None
+                best_dp = d_pct if d_pct is not None else 1.0
+                for alt_lbl, alt_v in gt_cands[1:]:
+                    a_ok, a_da, a_dp = _compare_numeric(
+                        m_val, alt_v, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=abs_cmp
+                    )
+                    if a_ok:
+                        matched_yf_lbl, gt_val, ok, d_abs, d_pct = alt_lbl, alt_v, a_ok, a_da, a_dp
+                        best_alt = None
+                        break
+                    cand_dp = a_dp if a_dp is not None else 1.0
+                    if cand_dp < best_dp:
+                        best_dp = cand_dp
+                        best_alt = (alt_lbl, alt_v, a_ok, a_da, a_dp)
+                if not ok and best_alt is not None:
+                    matched_yf_lbl, gt_val, ok, d_abs, d_pct = best_alt
+
+            # J-GAAP Cash + Short-Term Time Deposits check against yfinance Cash And Cash Equivalents
+            cash_dep_note = ""
+            if not ok and m_key == "cash" and st_deposit_row_vals and p.norm_label in st_deposit_row_vals:
+                dep_v = st_deposit_row_vals[p.norm_label][0]
+                c_ok, c_da, c_dp = _compare_numeric(
+                    m_val + dep_v, gt_val, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=False
+                )
+                if c_ok:
+                    ok, d_abs, d_pct = c_ok, c_da, c_dp
+                    m_val = m_val + dep_v
+                    cash_dep_note = " (Cash + Short-Term Time Deposits)"
+
             compared += 1
-            basis_hint = " (adjusted/continuing-ops basis noted)" if (
-                row.is_adjusted or row.is_continuing_ops or stmt.sheet_adjusted_basis or stmt.sheet_continuing_ops
-            ) else ""
+            if ok:
+                sev = Severity.PASS
+                detail_suffix = ""
+            elif d_pct is not None and d_pct <= yf_fail_cap:
+                sev = Severity.WARN
+                detail_suffix = " (within 2.5%–10.0% non-SEC vendor taxonomy buffer)"
+            else:
+                # > 10.0% variance: HARD FAIL on Balance Sheet & Cash Flow ALWAYS!
+                # On Income Statement ONLY, allow downgrade to WARN if explicit adjusted/net-revenue/continuing-ops basis
+                # AND backed by either an explicit passing IFRS reconciliation row OR verified yfinance discontinued ops.
+                sev = Severity.FAIL
+                detail_suffix = " (> 10.0% non-SEC hard failure gate)"
+                if stmt_key == "is":
+                    is_adj = row.is_adjusted or stmt.sheet_adjusted_basis
+                    is_cont = row.is_continuing_ops or stmt.sheet_continuing_ops
+                    is_net_rev = (m_key == "revenue") and bool(_NONSEC_NET_REV_RE.search(row.label))
+                    if is_adj or is_cont or is_net_rev:
+                        has_recon, recon_lbl = _has_nonsec_ifrs_reconciliation_row(
+                            stmt, m_key, row, p, gt_cands, yf_tol=yf_tol, abs_floor=abs_floor, abs_cmp=abs_cmp
+                        )
+                        if has_recon:
+                            sev = Severity.WARN
+                            detail_suffix = (
+                                f" (downgraded to WARN: adjusted/net-revenue basis with passing IFRS reconciliation row '{recon_lbl}')"
+                            )
+                        elif is_cont and yf_has_disc_ops:
+                            sev = Severity.WARN
+                            detail_suffix = (
+                                " (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations)"
+                            )
+
             checks.append(
                 CheckResult(
                     id=f"HIST.NONSEC.{stmt_key.upper()}.{m_key.upper()}.FY{p.fy_year}",
                     pillar="historical",
-                    severity=Severity.PASS if ok else Severity.WARN,
-                    metric=f"{m_key} (FY{p.fy_year})",
+                    severity=sev,
+                    metric=f"{m_key}{cash_dep_note} (FY{p.fy_year})",
                     expected=round(gt_val, 4),
                     actual=round(m_val, 4),
                     delta_abs=d_abs,
                     delta_pct=d_pct,
-                    tolerance=f"{yf_tol * 100:.1f}% (yfinance non-SEC)",
+                    tolerance=f"<={yf_tol * 100:.1f}% PASS / <={yf_fail_cap * 100:.1f}% WARN / >{yf_fail_cap * 100:.1f}% FAIL",
                     sources={"model": coord, "ground_truth": f"yfinance:{issuer.yf_primary}:{matched_yf_lbl} ({end_str})"},
                     message=(
-                        f"Matches yfinance annual data within {(d_pct or 0.0) * 100:.2f}%."
+                        f"Matches yfinance annual data ({matched_yf_lbl}){cash_dep_note} within {(d_pct or 0.0) * 100:.2f}%."
                         if ok
-                        else f"Differs from yfinance ({matched_yf_lbl}) by {(d_pct or 0.0) * 100:.2f}%{basis_hint}."
+                        else f"Differs from yfinance ({matched_yf_lbl}) by {(d_pct or 0.0) * 100:.2f}%{detail_suffix}."
                     ),
                 )
             )
@@ -1031,9 +1323,9 @@ def _validate_non_sec_historicals(
     if compared == 0:
         checks.append(
             CheckResult(
-                id="HIST.NONSEC.NO_OVERLAP",
+                id="HIST.NONSEC.GROUND_TRUTH_MISSING",
                 pillar="historical",
-                severity=Severity.WARN,
+                severity=Severity.SKIP,
                 metric="Non-SEC Historical Overlap",
                 sources={"ground_truth": f"yfinance:{issuer.yf_primary}"},
                 message=f"No overlapping FY periods/metrics matched between model and yfinance:{issuer.yf_primary}.",
@@ -1049,6 +1341,7 @@ def run_historical_pillar(
     market_client: MarketClient,
     *,
     tolerance_pct: float = 0.01,
+    verified_splits: list[dict[str, Any]] | None = None,
 ) -> tuple[list[CheckResult], dict[str, Any]]:
     """Execute Pillar 1 historical ground-truth validation."""
     checks: list[CheckResult] = []
@@ -1063,12 +1356,11 @@ def run_historical_pillar(
         _validate_non_sec_historicals(issuer, artifacts, model, market_client, tolerance_pct, checks)
         return checks, meta
 
-    # Resolve CIK & load submissions/companyfacts
+    # Resolve CIK & load submissions/companyfacts (NEVER from manifest!)
     cik, _ = sec_client.resolve_cik(
         issuer.ticker,
         local_companyfacts=artifacts.companyfacts,
         local_submissions=artifacts.submissions,
-        manifest=artifacts.manifest,
     )
     meta["cik"] = cik
 
@@ -1090,9 +1382,9 @@ def run_historical_pillar(
     if companyfacts is None:
         checks.append(
             CheckResult(
-                id="HIST.SEC.UNAVAILABLE",
+                id="HIST.SEC.GROUND_TRUTH_MISSING",
                 pillar="historical",
-                severity=Severity.SKIP if sec_client.offline else Severity.WARN,
+                severity=Severity.SKIP,
                 metric="SEC XBRL Companyfacts",
                 sources={"ground_truth": cf_src},
                 message=cf_err or "SEC XBRL companyfacts unavailable.",
@@ -1105,9 +1397,9 @@ def run_historical_pillar(
     if taxonomy is None:
         checks.append(
             CheckResult(
-                id="HIST.SEC.TAXONOMY",
+                id="HIST.SEC.GROUND_TRUTH_MISSING",
                 pillar="historical",
-                severity=Severity.WARN,
+                severity=Severity.SKIP,
                 metric="SEC XBRL Taxonomy",
                 sources={"ground_truth": cf_src},
                 message="Neither us-gaap nor ifrs-full taxonomy found in companyfacts JSON.",
@@ -1118,6 +1410,13 @@ def run_historical_pillar(
     taxonomy_facts = companyfacts["facts"][taxonomy]
     currency = model.currency or issuer.reporting_currency
     issuer_fy_offset = _detect_issuer_fy_offset(taxonomy_facts, currency, fye_mmdd)
+    disc_ops_by_min_fy: dict[int, bool] = {}
+
+    # Lazy-loaded verified split events for EPS split reconciliation (only fetched if an EPS mismatch occurs)
+    splits_loaded = verified_splits is not None
+    splits_cache: list[dict[str, Any]] | None = verified_splits
+    val_dt_parsed = _parse_iso(model.valuation_date)
+    split_cutoff_dt = (val_dt_parsed + timedelta(days=30)) if val_dt_parsed else (date.today() + timedelta(days=30))
 
     for metric_key, stmt_key, period_type, gaap_tags, ifrs_tags, abs_cmp in XBRL_METRIC_SPECS:
         stmt = model.statements.get(stmt_key)
@@ -1130,6 +1429,7 @@ def run_historical_pillar(
         tags = gaap_tags if taxonomy == "us-gaap" else ifrs_tags
         is_eps = metric_key == "diluted_eps"
         abs_floor = (0.5 if currency in ("JPY", "TWD") else 0.02) if is_eps else 2.0
+        missing_fy_labels: list[str] = []
 
         for p in stmt.periods:
             if p.kind != "historical_fy" or p.fy_year is None or p.norm_label not in row.values_by_period:
@@ -1150,6 +1450,7 @@ def run_historical_pillar(
                 issuer_fy_offset=issuer_fy_offset,
             )
             if gt_val is None:
+                missing_fy_labels.append(f"FY{p.fy_year}A")
                 continue
 
             ok, d_abs, d_pct = _compare_numeric(
@@ -1208,6 +1509,47 @@ def run_historical_pillar(
                     )
                 )
                 continue
+
+            # (a2) Strictly disjoint D&A component sum fallback (e.g., MSCI Depreciation + AmortizationOfIntangibleAssets)
+            if metric_key == "da" and taxonomy == "us-gaap":
+                da_comp_match: tuple[float, float, float | None, str] | None = None
+                for dep_tag, amo_tag in DISJOINT_DA_PAIRS:
+                    dep_v, _, dep_s = _resolve_metric_gt_for_fy(
+                        taxonomy_facts, taxonomy, "da", "duration", (dep_tag,),
+                        currency, model.unit_scale, p.fy_year, fye_mmdd,
+                        issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+                    )
+                    amo_v, _, amo_s = _resolve_metric_gt_for_fy(
+                        taxonomy_facts, taxonomy, "da", "duration", (amo_tag,),
+                        currency, model.unit_scale, p.fy_year, fye_mmdd,
+                        issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+                    )
+                    if dep_v is not None and amo_v is not None:
+                        comb_da = abs(dep_v) + abs(amo_v)
+                        c_ok, c_da, c_dp = _compare_numeric(
+                            m_val, comb_da, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=True
+                        )
+                        if c_ok:
+                            da_comp_match = (comb_da, c_da, c_dp, f"Derived({dep_s} + {amo_s})")
+                            break
+                if da_comp_match is not None:
+                    comb_da, c_da, c_dp, comb_src = da_comp_match
+                    checks.append(
+                        CheckResult(
+                            id=f"HIST.{stmt_key.upper()}.DA.FY{p.fy_year}A",
+                            pillar="historical",
+                            severity=Severity.PASS,
+                            metric=f"da (FY{p.fy_year}A)",
+                            expected=round(comb_da, 4),
+                            actual=round(abs(m_val), 4),
+                            delta_abs=c_da,
+                            delta_pct=c_dp,
+                            tolerance=f"{tolerance_pct * 100:.1f}% / {abs_floor}",
+                            sources={"model": coord, "ground_truth": comb_src},
+                            message=f"Matches composite SEC XBRL D&A ({comb_src}) within {(c_dp or 0.0) * 100:.2f}%.",
+                        )
+                    )
+                    continue
 
             # (b) Special check for CapEx combining PP&E + Intangibles/Software when explicitly labeled
             if metric_key == "capex" and re.search(r"intangible|software|total", row.label, re.IGNORECASE):
@@ -1282,50 +1624,106 @@ def run_historical_pillar(
                         )
                         continue
 
-            # (d) Pre-split XBRL EPS check (e.g., ORLY 15-for-1 split in 2025 leaves older 10-K years pre-split in XBRL)
-            split_factor = _detect_split_ratio_match(m_val, gt_val) if is_eps else None
-            if split_factor is not None:
-                checks.append(
-                    CheckResult(
-                        id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.FY{p.fy_year}A",
-                        pillar="historical",
-                        severity=Severity.WARN,
-                        metric=f"{metric_key} (FY{p.fy_year}A)",
-                        expected=round(gt_val / split_factor, 4),
-                        actual=round(m_val, 4),
-                        delta_abs=m_val - (gt_val / split_factor),
-                        delta_pct=abs(m_val - (gt_val / split_factor)) / max(abs(gt_val / split_factor), 1e-9),
-                        tolerance=f"{tolerance_pct * 100:.1f}% / {abs_floor}",
-                        sources={"model": coord, "ground_truth": gt_src},
-                        message=(
-                            f"Model EPS ({m_val:.2f}) matches SEC XBRL ({gt_val:.2f}) after {int(split_factor)}:1 "
-                            "stock-split adjustment (older 10-K XBRL facts are pre-split)."
-                        ),
-                    )
+            # (d) Verified stock-split EPS check (NEVER guess integer ratios without verified split events!)
+            if is_eps:
+                if not splits_loaded:
+                    splits_cache = market_client.get_splits(issuer.yf_primary)
+                    splits_loaded = True
+                fact_filed_dt, fact_end_dt = _extract_fact_dates_from_src(gt_src)
+                cum_split, split_events = _compute_verified_split_factor(
+                    splits_cache, fact_filed_dt, fact_end_dt, split_cutoff_dt
                 )
-                continue
+                if split_events and abs(cum_split - 1.0) > 1e-6:
+                    adj_expected = gt_val / cum_split
+                    sp_tol = max(tolerance_pct, 0.015)
+                    sp_floor = max(abs_floor, 0.03)
+                    sp_ok, sp_da, sp_dp = _compare_numeric(
+                        m_val, adj_expected, tolerance_pct=sp_tol, abs_floor=sp_floor, abs_compare=False
+                    )
+                    if sp_ok:
+                        events_str = ", ".join(split_events)
+                        checks.append(
+                            CheckResult(
+                                id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.FY{p.fy_year}A",
+                                pillar="historical",
+                                severity=Severity.WARN,
+                                metric=f"{metric_key} (FY{p.fy_year}A)",
+                                expected=round(adj_expected, 4),
+                                actual=round(m_val, 4),
+                                delta_abs=sp_da,
+                                delta_pct=sp_dp,
+                                tolerance=f"{sp_tol * 100:.1f}% / {sp_floor}",
+                                sources={
+                                    "model": coord,
+                                    "ground_truth": f"{gt_src}; verified splits: {events_str}",
+                                },
+                                message=(
+                                    f"Model EPS ({m_val:.2f}) matches SEC XBRL ({gt_val:.2f}) after verified "
+                                    f"{cum_split:g}x stock-split adjustment ({events_str})."
+                                ),
+                            )
+                        )
+                        continue
 
             matched_prior = any(
                 _compare_numeric(m_val, pv, tolerance_pct=tolerance_pct, abs_floor=abs_floor, abs_compare=abs_cmp)[0]
                 for pv in prior_vals
             )
-            has_disc_ops = _has_discontinued_ops(
+            has_period_disc_ops = _has_discontinued_ops(
                 taxonomy_facts, currency, p.fy_year, fye_mmdd, issuer_fy_offset=issuer_fy_offset
             )
             # Strictly evaluate adjusted / continuing-ops basis on THIS row or THIS statement ONLY (no cross-statement propagation!)
             is_row_or_stmt_adjusted = row.is_adjusted or stmt.sheet_adjusted_basis
             is_row_or_stmt_cont_ops = row.is_continuing_ops or stmt.sheet_continuing_ops
 
-            if matched_prior or is_row_or_stmt_adjusted or is_row_or_stmt_cont_ops:
+            # Hardened downgrade rules (Fix 1 + Round 2):
+            # 1. Continuing-ops downgrade REQUIRES verified discontinued-operations evidence in SEC XBRL
+            #    in period p.fy_year OR a subsequent period (end_dt.year >= p.fy_year, covering retroactive recasts).
+            if p.fy_year not in disc_ops_by_min_fy:
+                disc_ops_by_min_fy[p.fy_year] = _issuer_has_discontinued_ops_evidence(
+                    taxonomy_facts, currency, min_fy_year=p.fy_year
+                )
+            has_relevant_disc_ops = has_period_disc_ops or disc_ops_by_min_fy[p.fy_year]
+            allow_cont_ops = is_row_or_stmt_cont_ops and has_relevant_disc_ops
+            # 2. Adjusted/Non-GAAP downgrade on SEC statements REQUIRES a distinct unadjusted statutory GAAP/IFRS sibling row
+            #    for the SAME metric on the SAME statement that actually PASSES XBRL validation!
+            has_stat_sibling = False
+            stat_sibling_lbl = ""
+            if is_row_or_stmt_adjusted:
+                has_stat_sibling, stat_sibling_lbl = _has_passing_statutory_sibling(
+                    stmt=stmt,
+                    metric_key=metric_key,
+                    primary_row=row,
+                    period=p,
+                    gt_val=gt_val,
+                    tags=tags,
+                    taxonomy_facts=taxonomy_facts,
+                    taxonomy=taxonomy,
+                    period_type=period_type,
+                    currency=currency,
+                    unit_scale=model.unit_scale,
+                    fye_mmdd=fye_mmdd,
+                    issuer_fy_offset=issuer_fy_offset,
+                    tolerance_pct=tolerance_pct,
+                    abs_floor=abs_floor,
+                    abs_cmp=abs_cmp,
+                )
+            allow_adjusted = is_row_or_stmt_adjusted and has_stat_sibling
+
+            if matched_prior or allow_cont_ops or allow_adjusted:
                 reasons = []
                 if matched_prior:
                     reasons.append("matches earlier SEC filing prior to recast/restatement")
-                if has_disc_ops and is_row_or_stmt_cont_ops:
-                    reasons.append("issuer reported discontinued operations in period")
-                if is_row_or_stmt_adjusted:
-                    reasons.append(f"row/statement explicitly declares adjusted basis ('{row.label}')")
-                elif is_row_or_stmt_cont_ops:
-                    reasons.append(f"row/statement explicitly declares continuing-ops basis ('{row.label}')")
+                if allow_cont_ops:
+                    if has_period_disc_ops:
+                        reasons.append("issuer reported discontinued operations in period")
+                    else:
+                        reasons.append(f"issuer reported discontinued operations in SEC XBRL filings (>= FY{p.fy_year})")
+                    reasons.append(f"row/statement declares continuing-ops basis ('{row.label}')")
+                if allow_adjusted:
+                    reasons.append(
+                        f"row/statement declares adjusted basis ('{row.label}') with passing statutory sibling ('{stat_sibling_lbl}')"
+                    )
                 checks.append(
                     CheckResult(
                         id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.FY{p.fy_year}A",
@@ -1345,6 +1743,12 @@ def run_historical_pillar(
                     )
                 )
             else:
+                denial_notes = []
+                if is_row_or_stmt_adjusted and not has_stat_sibling:
+                    denial_notes.append("statutory GAAP/IFRS sibling row missing or failed XBRL validation")
+                if is_row_or_stmt_cont_ops and not has_relevant_disc_ops:
+                    denial_notes.append(f"no discontinued-operations evidence found in SEC XBRL for FY{p.fy_year} or later")
+                denial_str = f" [{'; '.join(denial_notes)}]" if denial_notes else ""
                 checks.append(
                     CheckResult(
                         id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.FY{p.fy_year}A",
@@ -1359,10 +1763,25 @@ def run_historical_pillar(
                         sources={"model": coord, "ground_truth": gt_src},
                         message=(
                             f"Model '{row.label}' ({m_val:,.2f}) differs from SEC XBRL ({gt_val:,.2f}) "
-                            f"by {(d_pct or 0.0) * 100:.2f}% (> {tolerance_pct * 100:.1f}%)."
+                            f"by {(d_pct or 0.0) * 100:.2f}% (> {tolerance_pct * 100:.1f}%){denial_str}."
                         ),
                     )
                 )
+
+        if missing_fy_labels:
+            checks.append(
+                CheckResult(
+                    id=f"HIST.{stmt_key.upper()}.{metric_key.upper()}.MISSING_XBRL",
+                    pillar="historical",
+                    severity=Severity.SKIP,
+                    metric=f"{metric_key} ({', '.join(missing_fy_labels)})",
+                    sources={"model": f"{stmt.sheet}!Row{row.row_idx}", "ground_truth": f"{taxonomy}:{','.join(tags[:2])}"},
+                    message=(
+                        f"No matching SEC XBRL fact found for modeled metric '{metric_key}' "
+                        f"in historical period(s): {', '.join(missing_fy_labels)}."
+                    ),
+                )
+            )
 
     _validate_ltm_stub_status(
         taxonomy_facts,

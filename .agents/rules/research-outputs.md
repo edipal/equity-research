@@ -11,7 +11,7 @@ description: Directory structure, naming conventions, and institutional formatti
    - `research/companies/<TICKER>/models/` — `.xlsx` models (`<TICKER>_3Statement_YYYY-MM-DD.xlsx`, `<TICKER>_DCF_YYYY-MM-DD.xlsx`, `<TICKER>_Comps_YYYY-MM-DD.xlsx`) and generator scripts
    - `research/companies/<TICKER>/notes/` — Earnings previews, earnings updates, channel checks, meeting notes (`<TICKER>_Q3FY26_Earnings_YYYY-MM-DD.md`)
    - `research/companies/<TICKER>/reports/` — Initiating coverage reports (`.md`, `.docx`, `.pdf`), charts, and pitch decks (`.pptx`)
-   - `research/companies/<TICKER>/data/` — Raw filings, extracted CSVs, source logs, and optional `coverage_manifest.json` sidecar (schema-locked metadata & headline targets consumed by `scripts/verify_coverage.py`)
+   - `research/companies/<TICKER>/data/` — Raw filings, extracted CSVs, source logs, and optional `coverage_manifest.json` sidecar (declarative cross-check metadata & headline targets consumed by `scripts/verify_coverage.py`; cannot override trusted `sec_filer`, `cik`, or `is_financial_or_reit` — doing so fails `CONS.MANIFEST.TRUST_VIOLATION`)
    - `research/sectors/<sector-slug>/` — Sector primers (`overview.md`), competitive landscapes (`competitive-landscape.md`), peer comps (`comps/`), and decks (`decks/`)
    - `research/screens/` — Quantitative and thematic stock screens (`YYYY-MM-DD_<screen-name>.md` / `.xlsx`)
    - `research/morning-notes/YYYY-MM-DD.md` — Daily morning notes

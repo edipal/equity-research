@@ -57,28 +57,40 @@ class MarketClient:
         cache_dir: Path,
         *,
         offline: bool = False,
+        use_disk_cache: bool = False,
         refresh_cache: bool = False,
     ) -> None:
         self.cache_dir = cache_dir / "market"
         self.fin_cache_dir = cache_dir / "yf_financials"
         self.offline = offline
+        self.use_disk_cache = use_disk_cache
         self.refresh_cache = refresh_cache
+        self.cache_used = False
         self._mem_cache: dict[str, Any] = {}
         self._refreshed_keys: set[str] = set()
         self._lock = threading.Lock()
         self._yf_lock = threading.Lock()
 
+    def _can_read_disk_cache(self) -> bool:
+        return (not self.offline) or self.use_disk_cache
+
     def _read_cache(self, path: Path) -> Any | None:
+        if not self._can_read_disk_cache():
+            return None
         key = str(path)
         with self._lock:
             can_use_cache = (not self.refresh_cache) or (key in self._refreshed_keys)
             if can_use_cache and key in self._mem_cache:
+                if key not in self._refreshed_keys:
+                    self.cache_used = True
                 return self._mem_cache[key]
         if can_use_cache and path.is_file():
             try:
                 data = json.loads(path.read_text(encoding="utf-8"))
                 with self._lock:
                     self._mem_cache[key] = data
+                    if key not in self._refreshed_keys:
+                        self.cache_used = True
                 return data
             except (OSError, json.JSONDecodeError):
                 return None
@@ -93,6 +105,76 @@ class MarketClient:
             _atomic_write_json(path, data)
         except OSError:
             pass
+
+    def get_splits(self, symbol: str) -> list[dict[str, Any]] | None:
+        """Fetch and cache verified historical stock split events (10y actions merged with 2y history).
+
+        Uses `history(period='10y', actions=True)` rather than `Ticker.splits` (`period='max'` from 1927,
+        which intermittently triggers Yahoo Finance 'possibly delisted' empty responses) and never caches
+        an empty split list when Yahoo returns an empty DataFrame.
+        """
+        cache_file = self.cache_dir / f"splits_{_safe_filename(symbol)}.json"
+        cached = self._read_cache(cache_file)
+        if isinstance(cached, dict) and isinstance(cached.get("splits"), list):
+            return cached["splits"]
+        if self.offline:
+            if self.use_disk_cache:
+                h2y = self._read_cache(self.cache_dir / f"hist2y_{_safe_filename(symbol)}.json")
+                if isinstance(h2y, dict) and isinstance(h2y.get("splits"), list):
+                    return h2y["splits"]
+            return None
+
+        try:
+            import yfinance as yf
+        except ImportError:
+            return None
+
+        by_date: dict[str, float] = {}
+        got_valid_df = False
+
+        # 1. Fetch 10-year actions history (covers all multi-year historical 10-K periods without 1927 max-range errors)
+        df = None
+        for attempt in range(2):
+            try:
+                with self._yf_lock:
+                    tk = yf.Ticker(symbol)
+                    df = tk.history(period="10y", auto_adjust=False, actions=True)
+            except Exception:
+                df = None
+            if df is not None and not getattr(df, "empty", True):
+                got_valid_df = True
+                break
+            if attempt == 0:
+                time.sleep(1.0)
+
+        if got_valid_df and df is not None:
+            splits_s = _extract_series(df, "Stock Splits")
+            if splits_s is not None:
+                for idx_val, val in splits_s.items():
+                    if val is None or (isinstance(val, float) and math.isnan(val)):
+                        continue
+                    fval = float(val)
+                    if math.isfinite(fval) and fval > 0.0 and abs(fval - 1.0) > 1e-6:
+                        d_str = idx_val.strftime("%Y-%m-%d") if hasattr(idx_val, "strftime") else str(idx_val)[:10]
+                        by_date[d_str] = fval
+
+        # 2. Merge with 2y history splits (already cached or reliable fallback)
+        h2y = self.get_history_2y(symbol)
+        if isinstance(h2y, dict) and isinstance(h2y.get("splits"), list):
+            got_valid_df = True
+            for ev in h2y["splits"]:
+                if isinstance(ev, dict) and ev.get("date") and ev.get("ratio"):
+                    fval = float(ev["ratio"])
+                    if math.isfinite(fval) and fval > 0.0 and abs(fval - 1.0) > 1e-6:
+                        by_date.setdefault(str(ev["date"])[:10], fval)
+
+        if not got_valid_df:
+            return None
+
+        events = [{"date": d, "ratio": r} for d, r in sorted(by_date.items())]
+        payload = {"symbol": symbol, "splits": events}
+        self._write_cache(cache_file, payload)
+        return events
 
     def get_history_2y(self, symbol: str) -> dict[str, Any] | None:
         """Fetch and cache 2 years of unadjusted daily OHLCV + splits via Ticker.history(period='2y')."""
