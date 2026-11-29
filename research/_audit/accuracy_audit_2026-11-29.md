@@ -1,6 +1,6 @@
 # Deterministic Equity Research Accuracy Audit Report
 
-- **Generated At (UTC):** `2026-11-29T16:23:03Z`
+- **Generated At (UTC):** `2026-11-29T20:14:38Z`
 - **Overall Status:** `PASS_WITH_WARNINGS`
 - **Mode:** `offline=False`, `use_disk_cache=False`, `cache_used=True`, `pillars=historical,market,consistency`, `tolerance=1.0%`
 - **Companies Audited:** **61**
@@ -19,7 +19,7 @@
 
 | Pillar | PASS | WARN | FAIL | SKIP | Total |
 |---|---:|---:|---:|---:|---:|
-| `historical` | 3238 | 46 | 0 | 32 | 3316 |
+| `historical` | 3239 | 45 | 0 | 32 | 3316 |
 | `market` | 194 | 3 | 0 | 0 | 197 |
 | `consistency` | 1084 | 16 | 0 | 8 | 1108 |
 
@@ -29,7 +29,7 @@ _Zero hard failures detected across all audited companies._
 
 ## 3. Warnings (`WARN`) for Human Review
 
-Total `WARN` checks: **65**
+Total `WARN` checks: **64**
 
 | Ticker | Pillar | Check ID | Metric | Details |
 |---|---|---|---|---|
@@ -62,8 +62,7 @@ Total `WARN` checks: **65**
 | `NOW` | `historical` | `HIST.IS.DILUTED_EPS.FY2022A` | diluted_eps (FY2022A) | Model EPS (0.32) matches SEC XBRL (1.60) after verified 5x stock-split adjustment (2025-12-18 (5:1)). |
 | `NOW` | `consistency` | `INV.EV_BRIDGE` | Enterprise Value Bridge | EV bridge MktCap(97,440.0) + Debt(7,524.0) + Pref/NCI(0.0) - Cash(6,961.0) = 98,003.0 vs stated 95,953.0 (delta 2.14%). |
 | `NSKFF` | `historical` | `HIST.NONSEC.IS.NET_INCOME.FY2024` | net_income (FY2024) | Differs from yfinance (Net Income Continuous Operations) by 2.99% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
-| `NSKFF` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2024` | diluted_eps (FY2024) | Differs from yfinance (Diluted EPS) by 46.85% (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations). |
-| `NSKFF` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2025` | diluted_eps (FY2025) | Differs from yfinance (Diluted EPS) by 47.52% (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations). |
+| `NSKFF` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2024` | diluted_eps (FY2024) | Differs from yfinance (Derived Continuing Ops Diluted EPS (Net Income From Continuing Operation Net Minority Interest / Diluted Average Shares)) by 3.69% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
 | `NSKFF` | `historical` | `HIST.NONSEC.CF.CAPEX.FY2025` | capex (FY2025) | Differs from yfinance (Capital Expenditure) by 3.44% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
 | `NSKFF` | `market` | `MKT.PRICE.SECONDARY` | Secondary/ADR Price (NSKFF, 2026-11-27) | Secondary/ADR price (36.32) vs yfinance (33.44): delta 8.61%. |
 | `NSKFF` | `consistency` | `INV.EV_BRIDGE` | Enterprise Value Bridge | EV bridge MktCap(313,404.8) + Debt(3,477.0) + Pref/NCI(1,188.0) - Cash(6,365.0) = 311,704.8 vs stated 306,469.8 (delta 1.71%). |
@@ -74,21 +73,21 @@ Total `WARN` checks: **65**
 | `PLD` | `consistency` | `INV.SBC_CONSISTENCY` | GAAP / Non-GAAP & SBC Labeling | Deliverable(s) ['thesis_md'] reference Non-GAAP/Adjusted metrics without explicit GAAP label. |
 | `ROST` | `historical` | `HIST.LTM.LTM_Q3_FY26A` | LTM/Stub Period (LTM Q3 FY26A) | Stub column 'LTM Q3 FY26A' (Q3 FY2026) post-dates newest XBRL 10-Q (10-Q Q2 FY2026 (end=2026-08-01, filed=2026-09-01)); likely sourced from 8-K earnings release. |
 | `SAF.PA` | `historical` | `HIST.NONSEC.IS.OPERATING_INCOME.FY2025` | operating_income (FY2025) | Differs from yfinance (Operating Income) by 4.25% (within 2.5%–10.0% non-SEC vendor taxonomy buffer). |
-| `SAF.PA` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2023` | diluted_eps (FY2023) | Self-attested audited_financials.json matches model (8.07 vs audited 8.07), overriding yfinance vendor value (Diluted EPS=4.70, delta 71.70%); independent primary filing verification required. |
+| `SAF.PA` | `historical` | `HIST.NONSEC.IS.DILUTED_EPS.FY2023` | diluted_eps (FY2023) | Model (8.07) matches maintainer-pinned audited value (8.07); known vendor bug in yfinance:SAF.PA:Diluted EPS (4.70 vs buggy 4.70, delta 71.70%): Safran FY2024 Consolidated Financial Statements (released 2025-02-14) & FY2025 Consolidated Financial Statements (released 2026-02-13): audited FY2023 IFRS Diluted EPS = EUR 8.07; Yahoo Finance erroneously serves Adjusted Diluted EPS EUR 4.70. |
 | `SAP` | `historical` | `HIST.LTM.LTM_Q3_26` | LTM/Stub Period (LTM Q3 26) | Stub column 'LTM Q3 26' cannot be verified against XBRL 10-Q (foreign 6-K filer or 8-K-only press release). |
 | `SCHW` | `consistency` | `INV.SBC_CONSISTENCY` | GAAP / Non-GAAP & SBC Labeling | Deliverable(s) ['thesis_md'] reference Non-GAAP/Adjusted metrics without explicit GAAP label. |
-| `SPGI` | `historical` | `HIST.IS.REVENUE.FY2023A` | revenue (FY2023A) | Differs from latest statutory SEC XBRL by 11.87% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
-| `SPGI` | `historical` | `HIST.IS.REVENUE.FY2024A` | revenue (FY2024A) | Differs from latest statutory SEC XBRL by 11.32% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
-| `SPGI` | `historical` | `HIST.IS.REVENUE.FY2025A` | revenue (FY2025A) | Differs from latest statutory SEC XBRL by 11.39% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
-| `SPGI` | `historical` | `HIST.IS.OPERATING_INCOME.FY2023A` | operating_income (FY2023A) | Differs from latest statutory SEC XBRL by 7.89% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)')). |
-| `SPGI` | `historical` | `HIST.IS.OPERATING_INCOME.FY2024A` | operating_income (FY2024A) | Differs from latest statutory SEC XBRL by 6.70% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)')). |
-| `SPGI` | `historical` | `HIST.IS.OPERATING_INCOME.FY2025A` | operating_income (FY2025A) | Differs from latest statutory SEC XBRL by 5.76% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)')). |
-| `SPGI` | `historical` | `HIST.IS.INCOME_TAX.FY2023A` | income_tax (FY2023A) | Differs from latest statutory SEC XBRL by 8.10% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('Provision for Income Taxes')). |
-| `SPGI` | `historical` | `HIST.IS.INCOME_TAX.FY2024A` | income_tax (FY2024A) | Differs from latest statutory SEC XBRL by 8.06% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('Provision for Income Taxes')). |
-| `SPGI` | `historical` | `HIST.IS.INCOME_TAX.FY2025A` | income_tax (FY2025A) | Differs from latest statutory SEC XBRL by 4.90% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('Provision for Income Taxes')). |
-| `SPGI` | `historical` | `HIST.IS.DILUTED_EPS.FY2023A` | diluted_eps (FY2023A) | Differs from latest statutory SEC XBRL by 9.66% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('GAAP Diluted EPS — Continuing Operations ($)')). |
-| `SPGI` | `historical` | `HIST.IS.DILUTED_EPS.FY2024A` | diluted_eps (FY2024A) | Differs from latest statutory SEC XBRL by 7.35% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('GAAP Diluted EPS — Continuing Operations ($)')). |
-| `SPGI` | `historical` | `HIST.IS.DILUTED_EPS.FY2025A` | diluted_eps (FY2025A) | Differs from latest statutory SEC XBRL by 6.86% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('GAAP Diluted EPS — Continuing Operations ($)')). |
+| `SPGI` | `historical` | `HIST.IS.REVENUE.FY2023A` | revenue (FY2023A) | Differs from latest statutory SEC XBRL by 11.87% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
+| `SPGI` | `historical` | `HIST.IS.REVENUE.FY2024A` | revenue (FY2024A) | Differs from latest statutory SEC XBRL by 11.32% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
+| `SPGI` | `historical` | `HIST.IS.REVENUE.FY2025A` | revenue (FY2025A) | Differs from latest statutory SEC XBRL by 11.39% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)')). |
+| `SPGI` | `historical` | `HIST.IS.OPERATING_INCOME.FY2023A` | operating_income (FY2023A) | Differs from latest statutory SEC XBRL by 7.89% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)')). |
+| `SPGI` | `historical` | `HIST.IS.OPERATING_INCOME.FY2024A` | operating_income (FY2024A) | Differs from latest statutory SEC XBRL by 6.70% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)')). |
+| `SPGI` | `historical` | `HIST.IS.OPERATING_INCOME.FY2025A` | operating_income (FY2025A) | Differs from latest statutory SEC XBRL by 5.76% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)')). |
+| `SPGI` | `historical` | `HIST.IS.INCOME_TAX.FY2023A` | income_tax (FY2023A) | Differs from latest statutory SEC XBRL by 8.10% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Provision for Income Taxes')). |
+| `SPGI` | `historical` | `HIST.IS.INCOME_TAX.FY2024A` | income_tax (FY2024A) | Differs from latest statutory SEC XBRL by 8.06% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Provision for Income Taxes')). |
+| `SPGI` | `historical` | `HIST.IS.INCOME_TAX.FY2025A` | income_tax (FY2025A) | Differs from latest statutory SEC XBRL by 4.90% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Provision for Income Taxes')). |
+| `SPGI` | `historical` | `HIST.IS.DILUTED_EPS.FY2023A` | diluted_eps (FY2023A) | Differs from latest statutory SEC XBRL by 9.66% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Diluted EPS — Continuing Operations ($)')). |
+| `SPGI` | `historical` | `HIST.IS.DILUTED_EPS.FY2024A` | diluted_eps (FY2024A) | Differs from latest statutory SEC XBRL by 7.35% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Diluted EPS — Continuing Operations ($)')). |
+| `SPGI` | `historical` | `HIST.IS.DILUTED_EPS.FY2025A` | diluted_eps (FY2025A) | Differs from latest statutory SEC XBRL by 6.86% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Diluted EPS — Continuing Operations ($)')). |
 | `SPGI` | `historical` | `HIST.LTM.IS.REVENUE.LTM_Q3_26` | revenue (LTM Q3'26 LTM) | LTM flow 'Revenue (Continuing Operations)' (14,546.00) differs from XBRL LTM (16,293.00) by 10.72%. |
 | `SPGI` | `consistency` | `INV.FCF_MATH` | Free Cash Flow Arithmetic (CFO - CapEx) | FCF ('Free Cash Flow (Attributable to SPGI = CFO - CapEx - NCI Dist)') differs from CFO - \|CapEx\| in 9/9 column(s): FY2023A (Cash Flow Statement!B37): FCF=3,287.00 vs CFO-CapEx=3,567.00; FY2024A (Cash Flow Statement!C37): FCF=5,278.00 vs CFO-CapEx=5,565.00; FY2025A (Cash Flow Statement!D37): FCF=5,135.00 vs CFO-CapEx=5,456.00. |
 | `SPOT` | `historical` | `HIST.LTM.LTM_Q3_26A` | LTM/Stub Period (LTM Q3'26A) | Stub column 'LTM Q3'26A' cannot be verified against XBRL 10-Q (foreign 6-K filer or 8-K-only press release). |
@@ -142,7 +141,7 @@ Total `WARN` checks: **65**
 | `MSFT` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 101 | 0 | 0 | 0 |
 | `NFLX` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 74 | 1 | 0 | 0 |
 | `NOW` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 86 | 2 | 0 | 0 |
-| `NSKFF` | `PASS_WITH_WARNINGS` | `NOK` | `non-sec` | `2026-11-27` | 31 | 6 | 0 | 0 |
+| `NSKFF` | `PASS_WITH_WARNINGS` | `NOK` | `non-sec` | `2026-11-27` | 32 | 5 | 0 | 0 |
 | `NVDA` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-27` | 70 | 1 | 0 | 0 |
 | `ORLY` | `PASS_WITH_WARNINGS` | `USD` | `us-gaap` | `2026-11-28` | 106 | 2 | 0 | 0 |
 | `PGR` | `PASS` | `USD` | `us-gaap` | `2026-11-27` | 60 | 0 | 0 | 2 |

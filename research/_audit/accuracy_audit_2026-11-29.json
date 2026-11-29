@@ -1,10 +1,11 @@
 {
   "schema_version": "1.0",
   "status": "PASS_WITH_WARNINGS",
-  "generated_at": "2026-11-29T16:23:03Z",
+  "generated_at": "2026-11-29T20:14:38Z",
   "mode": {
     "offline": false,
     "use_disk_cache": false,
+    "verify_sec_live": false,
     "cache_used": true,
     "pillars": [
       "historical",
@@ -17,8 +18,8 @@
   },
   "summary": {
     "companies": 61,
-    "pass": 4516,
-    "warn": 65,
+    "pass": 4517,
+    "warn": 64,
     "fail": 0,
     "skip": 40,
     "company_statuses": {
@@ -49451,8 +49452,8 @@
         "uncached_formulas": 0
       },
       "counts": {
-        "pass": 31,
-        "warn": 6,
+        "pass": 32,
+        "warn": 5,
         "fail": 0,
         "skip": 0
       },
@@ -49558,32 +49559,32 @@
           "pillar": "historical",
           "severity": "WARN",
           "metric": "diluted_eps (FY2024)",
-          "expected": 5.82,
+          "expected": 2.9834,
           "actual": 3.0934,
-          "delta_abs": -2.726581,
-          "delta_pct": 0.468485,
+          "delta_abs": 0.110007,
+          "delta_pct": 0.036873,
           "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!B28",
-            "ground_truth": "yfinance:KOG.OL:Diluted EPS (2024-12-31)"
+            "ground_truth": "yfinance:KOG.OL:Derived Continuing Ops Diluted EPS (Net Income From Continuing Operation Net Minority Interest / Diluted Average Shares) (2024-12-31)"
           },
-          "message": "Differs from yfinance (Diluted EPS) by 46.85% (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations)."
+          "message": "Differs from yfinance (Derived Continuing Ops Diluted EPS (Net Income From Continuing Operation Net Minority Interest / Diluted Average Shares)) by 3.69% (within 2.5%\u201310.0% non-SEC vendor taxonomy buffer)."
         },
         {
           "id": "HIST.NONSEC.IS.DILUTED_EPS.FY2025",
           "pillar": "historical",
-          "severity": "WARN",
+          "severity": "PASS",
           "metric": "diluted_eps (FY2025)",
-          "expected": 9.04,
+          "expected": 4.7444,
           "actual": 4.7442,
-          "delta_abs": -4.295848,
-          "delta_pct": 0.475204,
+          "delta_abs": -0.000266,
+          "delta_pct": 5.6e-05,
           "tolerance": "<=2.5% PASS / <=10.0% WARN / >10.0% FAIL",
           "sources": {
             "model": "Income Statement!C28",
-            "ground_truth": "yfinance:KOG.OL:Diluted EPS (2025-12-31)"
+            "ground_truth": "yfinance:KOG.OL:Derived Continuing Ops Diluted EPS (Net Income From Continuing Operation Net Minority Interest / Diluted Average Shares) (2025-12-31)"
           },
-          "message": "Differs from yfinance (Diluted EPS) by 47.52% (downgraded to WARN: continuing-ops basis confirmed by yfinance discontinued operations)."
+          "message": "Matches yfinance annual data (Derived Continuing Ops Diluted EPS (Net Income From Continuing Operation Net Minority Interest / Diluted Average Shares)) within 0.01%."
         },
         {
           "id": "HIST.NONSEC.BS.TOTAL_ASSETS.FY2025",
@@ -57006,9 +57007,10 @@
           "sources": {
             "model": "Income Statement!D47",
             "ground_truth": "yfinance:SAF.PA:Diluted EPS (2023-12-31)",
+            "vendor_erratum": "Safran FY2024 Consolidated Financial Statements (released 2025-02-14) & FY2025 Consolidated Financial Statements (released 2026-02-13): audited FY2023 IFRS Diluted EPS = EUR 8.07; Yahoo Finance erroneously serves Adjusted Diluted EPS EUR 4.70",
             "audited_financials": "audited_financials.json"
           },
-          "message": "Self-attested audited_financials.json matches model (8.07 vs audited 8.07), overriding yfinance vendor value (Diluted EPS=4.70, delta 71.70%); independent primary filing verification required."
+          "message": "Model (8.07) matches maintainer-pinned audited value (8.07); known vendor bug in yfinance:SAF.PA:Diluted EPS (4.70 vs buggy 4.70, delta 71.70%): Safran FY2024 Consolidated Financial Statements (released 2025-02-14) & FY2025 Consolidated Financial Statements (released 2026-02-13): audited FY2023 IFRS Diluted EPS = EUR 8.07; Yahoo Finance erroneously serves Adjusted Diluted EPS EUR 4.70."
         },
         {
           "id": "HIST.NONSEC.IS.DILUTED_EPS.FY2024",
@@ -62606,7 +62608,7 @@
             "model": "Income Statement!B6",
             "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2026-02-11, end=2023-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 11.87% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)'))."
+          "message": "Differs from latest statutory SEC XBRL by 11.87% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)'))."
         },
         {
           "id": "HIST.IS.REVENUE.FY2024A",
@@ -62622,7 +62624,7 @@
             "model": "Income Statement!C6",
             "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2026-02-11, end=2024-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 11.32% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)'))."
+          "message": "Differs from latest statutory SEC XBRL by 11.32% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)'))."
         },
         {
           "id": "HIST.IS.REVENUE.FY2025A",
@@ -62638,7 +62640,7 @@
             "model": "Income Statement!D6",
             "ground_truth": "us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax (10-K filed 2026-02-11, end=2025-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 11.39% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)'))."
+          "message": "Differs from latest statutory SEC XBRL by 11.39% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Revenue (Continuing Operations)'))."
         },
         {
           "id": "HIST.IS.OPERATING_INCOME.FY2023A",
@@ -62654,7 +62656,7 @@
             "model": "Income Statement!B15",
             "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2026-02-11, end=2023-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 7.89% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)'))."
+          "message": "Differs from latest statutory SEC XBRL by 7.89% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)'))."
         },
         {
           "id": "HIST.IS.OPERATING_INCOME.FY2024A",
@@ -62670,7 +62672,7 @@
             "model": "Income Statement!C15",
             "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2026-02-11, end=2024-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 6.70% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)'))."
+          "message": "Differs from latest statutory SEC XBRL by 6.70% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)'))."
         },
         {
           "id": "HIST.IS.OPERATING_INCOME.FY2025A",
@@ -62686,7 +62688,7 @@
             "model": "Income Statement!D15",
             "ground_truth": "us-gaap:OperatingIncomeLoss (10-K filed 2026-02-11, end=2025-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 5.76% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)'))."
+          "message": "Differs from latest statutory SEC XBRL by 5.76% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Operating Profit (EBIT)'))."
         },
         {
           "id": "HIST.IS.INCOME_TAX.FY2023A",
@@ -62702,7 +62704,7 @@
             "model": "Income Statement!B24",
             "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2026-02-11, end=2023-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 8.10% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('Provision for Income Taxes'))."
+          "message": "Differs from latest statutory SEC XBRL by 8.10% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Provision for Income Taxes'))."
         },
         {
           "id": "HIST.IS.INCOME_TAX.FY2024A",
@@ -62718,7 +62720,7 @@
             "model": "Income Statement!C24",
             "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2026-02-11, end=2024-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 8.06% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('Provision for Income Taxes'))."
+          "message": "Differs from latest statutory SEC XBRL by 8.06% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Provision for Income Taxes'))."
         },
         {
           "id": "HIST.IS.INCOME_TAX.FY2025A",
@@ -62734,7 +62736,7 @@
             "model": "Income Statement!D24",
             "ground_truth": "us-gaap:IncomeTaxExpenseBenefit (10-K filed 2026-02-11, end=2025-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 4.90% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('Provision for Income Taxes'))."
+          "message": "Differs from latest statutory SEC XBRL by 4.90% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('Provision for Income Taxes'))."
         },
         {
           "id": "HIST.IS.NET_INCOME.FY2023A",
@@ -62798,7 +62800,7 @@
             "model": "Income Statement!B30",
             "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2026-02-11, end=2023-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 9.66% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2023); row/statement declares continuing-ops basis ('GAAP Diluted EPS \u2014 Continuing Operations ($)'))."
+          "message": "Differs from latest statutory SEC XBRL by 9.66% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Diluted EPS \u2014 Continuing Operations ($)'))."
         },
         {
           "id": "HIST.IS.DILUTED_EPS.FY2024A",
@@ -62814,7 +62816,7 @@
             "model": "Income Statement!C30",
             "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2026-02-11, end=2024-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 7.35% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2024); row/statement declares continuing-ops basis ('GAAP Diluted EPS \u2014 Continuing Operations ($)'))."
+          "message": "Differs from latest statutory SEC XBRL by 7.35% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Diluted EPS \u2014 Continuing Operations ($)'))."
         },
         {
           "id": "HIST.IS.DILUTED_EPS.FY2025A",
@@ -62830,7 +62832,7 @@
             "model": "Income Statement!D30",
             "ground_truth": "us-gaap:EarningsPerShareDiluted (10-K filed 2026-02-11, end=2025-12-31)"
           },
-          "message": "Differs from latest statutory SEC XBRL by 6.86% (downgraded to WARN: issuer reported discontinued operations in SEC XBRL filings (>= FY2025); row/statement declares continuing-ops basis ('GAAP Diluted EPS \u2014 Continuing Operations ($)'))."
+          "message": "Differs from latest statutory SEC XBRL by 6.86% (downgraded to WARN: post-10-K discontinued-operations recast evidenced in SEC XBRL (post-10-K disposal group 21.2% of assets >= 2.0%; post-10-K disc-ops NI 5.5% of net income >= 5.0%; <= 15% cap); row/statement declares continuing-ops basis ('GAAP Diluted EPS \u2014 Continuing Operations ($)'))."
         },
         {
           "id": "HIST.BS.CASH.FY2024A",
