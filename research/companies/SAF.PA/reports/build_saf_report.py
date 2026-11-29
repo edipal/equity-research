@@ -826,7 +826,7 @@ def main() -> None:
         ["Adjusted Net Income (Group Share)", "€1,178", "€2,028", "€3,068", "€3,174", "€1,924"],
         ["Consolidated IFRS Net Income (Group Share)", "(€2,459)", "€3,444", "(€667)", "€7,177", "€1,750"],
         ["Adjusted Diluted EPS (€)", "€2.68", "€4.70", "€7.29", "€7.60", "€4.63"],
-        ["Consolidated IFRS Diluted EPS (€)", "(€5.76)", "€7.99", "(€1.59)", "€17.17", "€4.21"],
+        ["Consolidated IFRS Diluted EPS (€)", "(€5.76)", "€8.07", "(€1.60)", "€17.17", "€4.21"],
         ["**Free Cash Flow (Identical Adjusted & IFRS)**", "**€2,666**", "**€2,945**", "**€3,189**", "**€3,921**", "**€2,616**"],
     ]
     add_styled_table(doc, ifrs_headers, ifrs_rows, col_widths=[2.76, 0.86, 0.86, 0.86, 0.86, 0.86],

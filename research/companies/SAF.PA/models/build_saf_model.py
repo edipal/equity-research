@@ -890,7 +890,7 @@ def build_income_statement(ws) -> None:
         ("Consolidated IFRS Recurring Operating Income", "€M", [2493.0, 3309.0, 4186.0, 4787.0], 2636.0, "Includes non-cash PPA amortization (€304M in FY25)"),
         ("IFRS Financial Result (incl. FX Hedge MTM)", "€M", [-4898.0, 1958.0, -5051.0, 5961.0], 249.0, "Driven by IFRS 9 unrealized FX derivative MTM (+€5,701M FY25)"),
         ("Consolidated IFRS Net Income (Group Share)", "€M", [-2459.0, 3444.0, -667.0, 7177.0], 1750.0, "Non-economic MTM swings neutralized in Adjusted Net Income"),
-        ("Consolidated IFRS Diluted EPS", "€", [-5.76, 8.24, -1.60, 17.17], 4.21, "Adjusted Diluted EPS (€7.60 FY25; €4.63 H1 26) reflects core earnings"),
+        ("Consolidated IFRS Diluted EPS", "€", [-5.76, 8.07, -1.60, 17.17], 4.21, "Audited IFRS Diluted EPS (FY23 €8.07 vs €8.24 basic; FY24 €(1.60); FY25 €17.17); Adjusted Diluted EPS (€7.60 FY25; €4.63 H1 26) reflects core earnings"),
     ]
     for idx, (label, unit, h_vals, h1_26, note) in enumerate(ifrs_rows):
         r = 43 + idx

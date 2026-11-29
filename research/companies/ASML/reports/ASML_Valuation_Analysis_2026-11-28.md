@@ -176,7 +176,7 @@ We benchmark ASML against **8 premier global Wafer Fab Equipment (WFE) and Dutch
 | DCF — Exit Multiple (`19.0× FY30E EBITDA`) | €1,357.80 | €1,515.79 | €1,680.56 | 30% | €454.74 | $1,663.12 | +26.5% |
 | Trading Comps — `EV / FY2027E EBITDA` (`20.5×`) | €1,256.64 | €1,426.32 | €1,596.00 | 20% | €285.26 | $1,564.96 | +19.1% |
 | Trading Comps — `Forward FY2027E P/E` (`25.0×`) | €994.44 | €1,391.21 | €1,558.16 | 20% | €278.24 | $1,526.44 | +16.1% |
-| 52-Week Trading Range *(Reference Only)* | €520.00 | €1,198.00 | €1,435.00 | 0% | €0.00 | $1,314.45 | 0.0% |
+| 52-Week Trading Range *(Reference Only)* | €866.40 | €1,198.00 | €1,741.00 | 0% | €0.00 | $1,314.45 | 0.0% |
 | **Blended 12-Month Target Price** | **€1,167.75** | **€1,373.46** | **€1,552.86** | **100%** | **€1,373.46** | **$1,506.96** | **+14.6%** |
 | **Rounded 12-Month Target Price** | — | **€1,370.00** | — | — | **€1,370.00** | **$1,510.00** | **+14.4%** |
 

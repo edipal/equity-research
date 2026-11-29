@@ -736,7 +736,7 @@ is_rows = [
     ["Strategic Capital Expenses"] + [fmt_num(ws_is.cell(12, c).value, "curr") for c in is_cols],
     ["General & Administrative (G&A)"] + [fmt_num(ws_is.cell(13, c).value, "curr") for c in is_cols],
     ["Depreciation & Amortization (D&A)"] + [fmt_num(ws_is.cell(14, c).value, "curr") for c in is_cols],
-    ["Operating Income before Gains"] + [fmt_num(ws_is.cell(17, c).value, "curr") for c in is_cols],
+    ["Net Operating Profit (Before Gains)"] + [fmt_num(ws_is.cell(17, c).value, "curr") for c in is_cols],
     ["Gains on RE Dispositions (Dev + Other)"] + [fmt_num(ws_is.cell(19, c).value + ws_is.cell(20, c).value, "curr") for c in is_cols],
     ["GAAP Operating Income"] + [fmt_num(ws_is.cell(21, c).value, "curr") for c in is_cols],
     ["Earnings from Unconsolidated Entities"] + [fmt_num(ws_is.cell(22, c).value, "curr") for c in is_cols],

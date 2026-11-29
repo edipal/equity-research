@@ -1761,7 +1761,7 @@ def build_workbook():
         (7,  "DCF — Exit Multiple (19.0x FY30E EBITDA)",        "=DCF!C58",  "=DCF!C40",  "=DCF!E56",  0.30, "Intrinsic exit-multiple cross-check (+/-50bps WACC, +/-2x)"),
         (8,  "Trading Comps — EV / FY2027E EBITDA (20.5x)",     "='Comparable Companies'!G25", "='Comparable Companies'!H25", "='Comparable Companies'!I25", 0.20, "18.0x Low / 20.5x Base / 23.0x High FY27E EBITDA"),
         (9,  "Trading Comps — Forward FY2027E P/E (25.0x)",     "='Comparable Companies'!G26", "='Comparable Companies'!H26", "='Comparable Companies'!I26", 0.20, "Peer median 17.9x Low / 25.0x Monopoly Base / 28.0x High"),
-        (10, "52-Week Market Trading Range (Reference Only)",   520.00,      "=WACC!B6",  1435.00,     0.00, "Market reference only (0% weight; M&A inapplicable for ASML)"),
+        (10, "52-Week Market Trading Range (Reference Only)",   866.40,      "=WACC!B6",  1741.00,     0.00, "Market reference only (0% weight; M&A inapplicable for ASML)"),
     ]
     for r, lbl, lo, ba, hi, wt, note in val_methods:
         set_cell(ws_val, r, 1, lbl, FONT_FORMULA, align="left")

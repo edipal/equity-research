@@ -925,7 +925,7 @@ def build_workbook() -> Path:
     set_cell(ws_bs, 15, 4, 6365, font=FONT_INPUT_BOLD, num_fmt=FMT_MNOK, fill=INPUT_FILL, comment="Source: Q3 2026 Report p. 15 (30.09.2026 post-demerger, post-M&A, post-dividend)")
     for col in range(5, 11):
         cl = get_column_letter(col)
-        set_cell(ws_bs, 15, col, f"='Cash Flow Statement'!{cl}27", font=FONT_LINK_BOLD, num_fmt=FMT_MNOK)
+        set_cell(ws_bs, 15, col, f"='Cash Flow Statement'!{cl}28", font=FONT_LINK_BOLD, num_fmt=FMT_MNOK)
 
     # Row 16: Derivatives & Other Short-Term Receivables (combined non-WC derivatives + ST rec)
     set_cell(ws_bs, 16, 1, "Derivatives (FX Hedges)", font=FONT_FORM, align="left")
@@ -1301,29 +1301,34 @@ def build_workbook() -> Path:
     set_cell(ws_cf, 26, 5, "='Balance Sheet'!D15", font=FONT_LINK, num_fmt=FMT_MNOK)
     for col in range(6, 11):
         prev = get_column_letter(col - 1)
-        set_cell(ws_cf, 26, col, f"={prev}27", font=FONT_FORM, num_fmt=FMT_MNOK)
+        set_cell(ws_cf, 26, col, f"={prev}28", font=FONT_FORM, num_fmt=FMT_MNOK)
 
-    set_cell(ws_cf, 27, 1, "Ending Cash and Cash Equivalents (Ties to Balance Sheet)", font=FONT_FORM_BOLD, fill=TOTAL_FILL, border=BORDER_TOTAL, align="left")
+    set_cell(ws_cf, 27, 1, "Less: Cash Classified as Held for Distribution (Kongsberg Maritime)", font=FONT_FORM, align="left")
+    set_cell(ws_cf, 27, 3, -860, font=FONT_INPUT, num_fmt=FMT_MNOK, fill=INPUT_FILL, comment="Source: FY2025 Annual Report / Q3 2026 Report p. 15 & 17 (MNOK 860 Kongsberg Maritime cash reclassified to Assets Held for Distribution at 31.12.2025; Group cash 21,049 - 860 = 20,189 Continuing Ops BS cash)")
+    for col in range(4, 11):
+        set_cell(ws_cf, 27, col, 0, font=FONT_INPUT, num_fmt=FMT_MNOK, fill=INPUT_FILL)
+
+    set_cell(ws_cf, 28, 1, "Ending Cash and Cash Equivalents (Ties to Balance Sheet)", font=FONT_FORM_BOLD, fill=TOTAL_FILL, border=BORDER_TOTAL, align="left")
     for col in range(3, 11):
         cl = get_column_letter(col)
-        set_cell(ws_cf, 27, col, f"={cl}26+{cl}13+{cl}20+{cl}25", font=FONT_FORM_BOLD, num_fmt=FMT_MNOK, fill=TOTAL_FILL, border=BORDER_TOTAL)
+        set_cell(ws_cf, 28, col, f"={cl}26+{cl}13+{cl}20+{cl}25+{cl}27", font=FONT_FORM_BOLD, num_fmt=FMT_MNOK, fill=TOTAL_FILL, border=BORDER_TOTAL)
 
-    # Free Cash Flow Memo (Rows 29..32)
-    style_section(ws_cf, 29, 10, "MEMO: FREE CASH FLOW SUMMARY (MNOK)")
-    set_cell(ws_cf, 30, 1, "Total Capital Expenditures (PP&E + Capitalised Dev)", font=FONT_FORM, align="left")
+    # Free Cash Flow Memo (Rows 30..33)
+    style_section(ws_cf, 30, 10, "MEMO: FREE CASH FLOW SUMMARY (MNOK)")
+    set_cell(ws_cf, 31, 1, "Total Capital Expenditures (PP&E + Capitalised Dev)", font=FONT_FORM, align="left")
     for col in range(3, 11):
         cl = get_column_letter(col)
-        set_cell(ws_cf, 30, col, f"={cl}16+{cl}17", font=FONT_FORM, num_fmt=FMT_MNOK)
+        set_cell(ws_cf, 31, col, f"={cl}16+{cl}17", font=FONT_FORM, num_fmt=FMT_MNOK)
 
-    set_cell(ws_cf, 31, 1, "Levered Free Cash Flow (CFO + Total CapEx)", font=FONT_FORM_BOLD, fill=TOTAL_FILL, border=BORDER_SUBTOTAL, align="left")
+    set_cell(ws_cf, 32, 1, "Levered Free Cash Flow (CFO + Total CapEx)", font=FONT_FORM_BOLD, fill=TOTAL_FILL, border=BORDER_SUBTOTAL, align="left")
     for col in range(3, 11):
         cl = get_column_letter(col)
-        set_cell(ws_cf, 31, col, f"={cl}13+{cl}30", font=FONT_FORM_BOLD, num_fmt=FMT_MNOK, fill=TOTAL_FILL, border=BORDER_SUBTOTAL)
+        set_cell(ws_cf, 32, col, f"={cl}13+{cl}31", font=FONT_FORM_BOLD, num_fmt=FMT_MNOK, fill=TOTAL_FILL, border=BORDER_SUBTOTAL)
 
-    set_cell(ws_cf, 32, 1, "  Levered FCF Margin (% of IFRS Revenue)", font=FONT_ITALIC, align="left")
+    set_cell(ws_cf, 33, 1, "  Levered FCF Margin (% of IFRS Revenue)", font=FONT_ITALIC, align="left")
     for col in range(6, 11):
         cl = get_column_letter(col)
-        set_cell(ws_cf, 32, col, f"={cl}31/'Income Statement'!{cl}6", font=FONT_FORM, num_fmt=FMT_PCT)
+        set_cell(ws_cf, 33, col, f"={cl}32/'Income Statement'!{cl}6", font=FONT_FORM, num_fmt=FMT_PCT)
 
     # =========================================================================
     # TAB 6: WACC (Gross-Debt Capitalization E + D + P)
@@ -1511,7 +1516,7 @@ def build_workbook() -> Path:
     # Row 16: (-) Capital Expenditures (PP&E + Capitalised R&D)
     set_cell(ws_dcf, 16, 1, "(-) Total Capital Expenditures (PP&E + Cap. Dev)", font=FONT_LINK, align="left")
     for idx, sc in enumerate(src_cols, start=2):
-        set_cell(ws_dcf, 16, idx, f"='Cash Flow Statement'!{sc}30", font=FONT_LINK, num_fmt=FMT_MNOK)
+        set_cell(ws_dcf, 16, idx, f"='Cash Flow Statement'!{sc}31", font=FONT_LINK, num_fmt=FMT_MNOK)
     set_cell(ws_dcf, 16, 7, "=SUM(B16:F16)", font=FONT_FORM, num_fmt=FMT_MNOK)
     set_cell(ws_dcf, 16, 8, "Elevated 2027-2028 capacity cycle tapering 2029+", font=FONT_ITALIC, align="left")
 

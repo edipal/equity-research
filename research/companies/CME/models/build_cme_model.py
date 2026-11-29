@@ -620,10 +620,15 @@ def build_workbook():
     set_cell(ws_is, 39, 1, "Weighted-Average Diluted Shares (millions)", font=F_FORM, align=AL_LEFT)
     set_cell(ws_is, 40, 1, "GAAP Diluted EPS ($/share)", font=F_FORM_B, fill=FILL_HDR, border=B_SUBTOTAL, align=AL_LEFT)
     set_cell(ws_is, 41, 1, "Memo: Non-GAAP Adjusted Diluted EPS (ex-Intang Amort, after-tax)", font=F_FORM_I, align=AL_LEFT)
+    set_cell(ws_is, 42, 1, "Memo: Net Income Allocated to Participating Securities (ASC 260, $M)", font=F_FORM_I, align=AL_LEFT)
 
     tax_h = [799.3, 927.4, 1015.6, 1258.3, 1355.9]  # LTM = 1258.3 + 960.4 - 862.8 = 1355.9
     bsh_h = [358.713, 359.023, 359.389, 359.648, 359.336]
     dsh_h = [359.181, 359.500, 359.944, 360.310, 358.641]  # Q3 26 diluted = 358.641M after buybacks & Series G conv
+    # ASC 260 two-class participating securities allocation (Series G preferred & unvested restricted stock):
+    # FY22-FY25 exact 10-K: 2657.2-2691.0=-33.8; 3185.6-3226.2=-40.6; 3481.5-3525.8=-44.3; 4021.0-4072.2=-51.2
+    # LTM Q3'26: FY25 (-51.2) + 9M26 (0.0 post-Series G conv) - 9M25 (-36.3) = -14.9
+    part_h = [-33.8, -40.6, -44.3, -51.2, -14.9]
     # Forecast share count reflects ~2.0M/yr buyback retirement net of ~0.35M RSU vesting (~-1.6M shares/yr)
     bsh_f = [358.5, 356.8, 355.0, 353.3, 351.6, 349.9]
     dsh_f = [359.5, 357.8, 356.0, 354.3, 352.6, 350.9]
@@ -637,6 +642,8 @@ def build_workbook():
             set_cell(ws_is, 35, c, f"={cl}34/{cl}33", fmt=FMT_PCT, font=F_FORM_I)
             set_cell(ws_is, 38, c, bsh_h[i], fmt=FMT_DEC2, font=F_INPUT, fill=FILL_INPUT, comment="Source: FY2023/2025 10-K & Q3 2026 10-Q")
             set_cell(ws_is, 39, c, dsh_h[i], fmt=FMT_DEC2, font=F_INPUT, fill=FILL_INPUT, comment="Source: FY2023/2025 10-K & Q3 2026 10-Q (Q3 2026 diluted shares post-buyback)")
+            set_cell(ws_is, 42, c, part_h[i], fmt=FMT_USD, font=F_INPUT, fill=FILL_INPUT,
+                     comment="Source: FY2023/2025 10-K & Q3 2026 10-Q ASC 260 two-class participating securities allocation (Series G preferred converted Mar 5, 2026).")
         else:
             yi = c - 7
             set_cell(ws_is, 35, c, 0.232, fmt=FMT_PCT, font=F_INPUT, fill=FILL_INPUT,
@@ -646,10 +653,12 @@ def build_workbook():
                      comment="[ASSUMPTION] Reflects ~$1.8B 9M26 buybacks + ~$600M/yr ongoing share repurchases net of RSU vesting.")
             set_cell(ws_is, 39, c, dsh_f[yi], fmt=FMT_DEC2, font=F_INPUT, fill=FILL_INPUT,
                      comment="[ASSUMPTION] Basic shares + ~1.0M dilutive RSUs/PSUs.")
+            set_cell(ws_is, 42, c, 0.0, fmt=FMT_USD, font=F_INPUT, fill=FILL_INPUT,
+                     comment="[ASSUMPTION] $0 participating preferred allocation following March 5, 2026 Series G preferred conversion.")
         set_cell(ws_is, 36, c, f"={cl}33-{cl}34", fmt=FMT_USD, font=F_FORM_B, fill=FILL_TOTAL, border=B_TOTAL)
         set_cell(ws_is, 37, c, f"={cl}36/{cl}9", fmt=FMT_PCT, font=F_FORM_I)
-        # Note: in FY22-FY25 preferred stock took ~$34-$51M allocation; post March 5, 2026 conversion preferred = 0!
-        set_cell(ws_is, 40, c, f"={cl}36/{cl}39", fmt=FMT_PX, font=F_FORM_B, fill=FILL_HDR, border=B_SUBTOTAL)
+        # GAAP Diluted EPS uses ASC 260 two-class numerator (Net Income + Participating Securities Allocation) / Diluted Shares
+        set_cell(ws_is, 40, c, f"=({cl}36+{cl}42)/{cl}39", fmt=FMT_PX, font=F_FORM_B, fill=FILL_HDR, border=B_SUBTOTAL)
         # Non-GAAP Adjusted Diluted EPS adds back after-tax Amortization of Purchased Intangibles (~$0.48/sh/yr)
         set_cell(ws_is, 41, c, f"=({cl}36+{cl}15*(1-{cl}35))/{cl}39", fmt=FMT_PX, font=F_FORM_I)
 

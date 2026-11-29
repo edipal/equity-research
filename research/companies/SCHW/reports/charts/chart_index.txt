@@ -22,7 +22,7 @@ GENERATED CHARTS:
   16. chart_16_peer_multiples_bar.png                | Comparable Companies         | 2792x1420px (197.7 KB) | Comparable Companies Tab
   17. chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF (Core)       | 2197x1565px (230.7 KB) | DCF Tab 5x5 Sensitivity
   18. chart_29_dcf_value_bridge_waterfall.png        | Valuation — DCF Bridge       | 2669x1417px (164.8 KB) | DCF Tab
-  19. chart_32_valuation_football_field.png          | Valuation Summary (Core)     | 2708x1566px (285.3 KB) | Valuation Summary Tab
+  19. chart_32_valuation_football_field.png          | Valuation Summary (Core)     | 2708x1566px (284.4 KB) | Valuation Summary Tab
 
 DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION POLICY):
   - Revenue by Geography (catalog chart_04_revenue_by_geography): OMITTED. Per SCHW FY2025 Form 10-K Note 24,

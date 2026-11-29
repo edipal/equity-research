@@ -1279,9 +1279,9 @@ def main() -> None:
 
     # DCF Bridge Table
     dcf_bridge_rows = [
-        ["Sum of PV of Explicit 5Y UFCFs (FY27E–FY31E, Mid-Year t - 0.5)", fm(ws_dcf["C50"].value, 0), "17.1% of Perp. EV; FY27E $34.2B → FY31E $67.8B UFCF"],
-        ["PV of Terminal Value — Perpetuity Growth (g = 3.00%, t = 4.5)", fm(ws_dcf["C54"].value, 0), "82.9% of Perp. EV (high-growth reinvestment profile)"],
-        ["Implied Enterprise Value (Perpetuity Growth Method)", fm(ws_dcf["C55"].value, 0), "Implies 21.7x FY27E GAAP EBITDA & 16.2x FY31E Exit"],
+        ["Sum of PV of Explicit 5Y UFCFs (FY27E–FY31E, Mid-Year t - 0.5)", fm(ws_dcf["C54"].value, 0), "17.1% of Perp. EV; FY27E $34.2B → FY31E $67.8B UFCF"],
+        ["PV of Terminal Value — Perpetuity Growth (g = 3.00%, t = 4.5)", fm(ws_dcf["C55"].value, 0), "82.9% of Perp. EV (high-growth reinvestment profile)"],
+        ["Implied Enterprise Value (Perpetuity Growth Method)", fm(ws_dcf["C56"].value, 0), "Implies 21.7x FY27E GAAP EBITDA & 16.2x FY31E Exit"],
         ["Less: Total Gross Debt (Q3 2026A; excludes ASC 842 op leases)", fm(-ws_dcf["C57"].value, 0), "Q3 2026 Form 10-Q ($2,517M ST + $46,986M LT)"],
         ["Less: Preferred Stock & Non-Controlling Interest", "$0", "None outstanding per Q3 2026 Form 10-Q"],
         ["Plus: Cash & Cash Equivalents (Q3 2026A)", fm(ws_dcf["C60"].value, 0), "Q3 2026 Form 10-Q Balance Sheet"],

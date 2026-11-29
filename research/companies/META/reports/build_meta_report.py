@@ -462,7 +462,7 @@ def build_report():
     set_table_borders(meta_tbl)
     meta_cells = [
         [f"Analyst: [ANALYST NAME — REVIEW REQUIRED]", f"Date: 2026-11-28", f"Market Cap: ${mkt_cap_b:,.1f}B", f"Pro Forma EV: ${ev_pf_b:,.1f}B"],
-        [f"52W Range: $479.80 – $796.25", f"Diluted Shares: {dil_sh:,.1f}M", f"WACC / Term. g: {wacc_val:.2%} / {tg_val:.2%}", f"Bear / Base / Bull: $420 / $690 / $890"],
+        [f"52W Range: $520.26 – $779.82", f"Diluted Shares: {dil_sh:,.1f}M", f"WACC / Term. g: {wacc_val:.2%} / {tg_val:.2%}", f"Bear / Base / Bull: $420 / $690 / $890"],
     ]
     for r_i, r_vals in enumerate(meta_cells):
         for c_i, val in enumerate(r_vals):

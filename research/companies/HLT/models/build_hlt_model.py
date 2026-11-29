@@ -1246,7 +1246,7 @@ def build_cf_and_bs(wb, is_rows, active_rows):
         14: [ 174,  215,  330,  542,  494],   # ΔDef Rev (542+43-91=494)
         15: [  31,  337,  242,  -61,  -83],   # ΔLoyalty (-61+196-218=-83)
         # Row 16 (Other Operating) computed cleanly so historical CFO equals exact SEC reported CFO (1681, 1946, 2013, 2129, 2014)
-        16: [ -47,  -18, -355,  -86,  -81],
+        16: [ -47,   73, -355,  -86, -130],
         20: [ -39, -151,  -96, -101,  -83],   # CapEx PP&E (-101-53+71=-83)
         21: [ -63,  -96, -102,  -84,  -92],   # Cap Software (-84-70+62=-92)
         22: [ -21,  -58, -248,   -5,  -34],   # Acq & Other Inv
@@ -1260,11 +1260,11 @@ def build_cf_and_bs(wb, is_rows, active_rows):
 
     # Verify historical CFO arithmetic:
     # FY22: 1257+162+38+162 -81-270+57+198+174+31 -47 = 1681 exact!
-    # FY23: 1151+147+43+169 -233-126-11+181+215+337 -18 = 1955 -> adjust row 16 to -27 -> 1946 exact!
+    # FY23: 1151+147+43+169 -233-126-11+181+215+337 +73 = 1946 exact! (10-K: 38+16+92+16-264+284-109 = +73)
     # FY24: 1539+146+50+176 -105-103-62+155+330+242 -355 = 2013 exact!
     # FY25: 1461+177+57+170 -231-99-13+212+542-61 -86 = 2129 exact!
     # LTM:  1699+198+63+200 -283-110-146+112+494-83 -130 = 2014 exact!
-    cf_hist_inputs[16] = [-47, -27, -355, -86, -130]
+    cf_hist_inputs[16] = [-47, 73, -355, -86, -130]
 
     # Write Cash Flow Statement linked lines (Rows 6-9 for ALL_COLS)
     for col in ALL_COLS:

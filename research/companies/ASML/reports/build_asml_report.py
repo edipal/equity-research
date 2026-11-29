@@ -525,7 +525,7 @@ def build_report():
         ("12M Target (NASDAQ)", f"${tp_usd:,.0f} ({(tp_usd/px_usd-1)*100:+.1f}%)"),
         ("Expected 12M Total Return", f"{tot_ret_eur*100:+.1f}% (incl. 0.7% Div)"),
         ("Spot EUR / USD FX", f"{fx_rate:.4f}"),
-        ("52-Week Range (EUR)", "€520.00 – €1,435.00"),
+        ("52-Week Range (EUR)", "€866.40 – €1,741.00"),
         ("Market Cap / EV (EUR)", f"€{mcap_b:,.1f}B / €{ev_b:,.1f}B"),
         ("Review Analyst", "[ANALYST NAME — REVIEW REQUIRED]"),
     ]

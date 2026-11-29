@@ -1639,7 +1639,7 @@ def build_workbook():
         (8,  "Trading Comps — EV / FY2027E EBITDA (12.5x)",   "='Comparable Companies'!I25", "='Comparable Companies'!J25", "='Comparable Companies'!K25", 0.20, "11.0x–14.0x CapEx-adjusted NTM EBITDA"),
         (9,  "Trading Comps — Forward P/E (FY2027E EPS)",     "='Comparable Companies'!I26", "='Comparable Companies'!J26", "='Comparable Companies'!K26", 0.20, "All-8 Median to 75th Pct; Base = Mega-Cap Median"),
         (10, "Trading Comps — EV / FY2027E Revenue (Memo)",   "='Comparable Companies'!I27", "='Comparable Companies'!J27", "='Comparable Companies'!K27", 0.00, "Cross-check only (0% weight; ignores CapEx drag)"),
-        (11, "52-Week Trading Range (Market Reference)",      479.80, "=WACC!B6", 796.25, 0.00, "Market reference only (0% weight; Yahoo Finance 52W)"),
+        (11, "52-Week Trading Range (Market Reference)",      520.26, "=WACC!B6", 779.82, 0.00, "Market reference only (0% weight; Yahoo Finance 52W)"),
     ]
     for r, lbl, fl, fb, fh, wt, note in val_methods:
         is_zero = (wt == 0.0)

@@ -1,0 +1,75 @@
+{
+  "ticker": "SAF.PA",
+  "company_name": "Safran SA",
+  "currency": "EUR",
+  "unit_scale": 1.0,
+  "units_note": "Monetary figures in EUR millions (€M); per-share metrics in EUR (€).",
+  "basis": "Statutory Consolidated IFRS (per Safran Universal Registration Documents and audited Full-Year Results releases). Note: Yahoo Finance (yfinance) mixes Safran's Non-IFRS Adjusted Diluted EPS (€4.70 in FY2023) into statutory fields; this file provides audited statutory Consolidated IFRS ground truth.",
+  "sources": [
+    "Safran 2025 Universal Registration Document (AMF ESEF, March 2026) & FY2025 Full-Year Results Release (2026-02-13, Consolidated data IFRS & Balance Sheet)",
+    "Safran 2024 Universal Registration Document (filed AMF 2025-03-28) & FY2024 Full-Year Results Release (2025-02-14, Consolidated data IFRS)",
+    "Safran 2023 Universal Registration Document (filed AMF 2024-03-28) & FY2023 Full-Year Results Release (2024-02-15, Consolidated data IFRS)"
+  ],
+  "metrics": {
+    "revenue": {
+      "FY2022": 19523.0,
+      "FY2023": 23651.0,
+      "FY2024": 27716.0,
+      "FY2025": 31189.0
+    },
+    "operating_income": {
+      "FY2022": 2493.0,
+      "FY2023": 3309.0,
+      "FY2024": 4186.0,
+      "FY2025": 4787.0
+    },
+    "net_income": {
+      "FY2022": -2459.0,
+      "FY2023": 3444.0,
+      "FY2024": -667.0,
+      "FY2025": 7177.0
+    },
+    "diluted_eps": {
+      "FY2022": -5.76,
+      "FY2023": 8.07,
+      "FY2024": -1.60,
+      "FY2025": 17.17
+    },
+    "total_assets": {
+      "FY2022": 46828.0,
+      "FY2023": 50468.0,
+      "FY2024": 55012.0,
+      "FY2025": 61814.0
+    },
+    "total_liabilities": {
+      "FY2022": 35962.0,
+      "FY2023": 38380.0,
+      "FY2024": 44287.0,
+      "FY2025": 46353.0
+    },
+    "total_equity": {
+      "FY2022": 10866.0,
+      "FY2023": 12088.0,
+      "FY2024": 10725.0,
+      "FY2025": 15461.0
+    },
+    "cash": {
+      "FY2022": 6687.0,
+      "FY2023": 6676.0,
+      "FY2024": 6514.0,
+      "FY2025": 6789.0
+    },
+    "cfo": {
+      "FY2022": 3545.0,
+      "FY2023": 4270.0,
+      "FY2024": 4732.0,
+      "FY2025": 5721.0
+    },
+    "capex": {
+      "FY2022": 879.0,
+      "FY2023": 1325.0,
+      "FY2024": 1543.0,
+      "FY2025": 1800.0
+    }
+  }
+}

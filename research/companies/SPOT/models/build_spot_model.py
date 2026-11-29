@@ -679,6 +679,7 @@ def build_income_statement_sheet(wb: openpyxl.Workbook) -> None:
     set_label(ws, 36, "Diluted Weighted-Average Shares (Millions)")
     set_label(ws, 37, "Diluted Earnings Per Share (€)", bold=True, fill=SUBHEADER_FILL)
     set_label(ws, 38, "Memo: Depreciation & Amortization (Embedded in P&L)", italic=True, indent=1)
+    set_label(ws, 39, "Memo: IAS 33 Dilutive Earnings Numerator Adjustment (€M)", italic=True, indent=1)
 
     # Historical audited data (FY22A, FY23A, FY24A, FY25A, LTM Q3'26A)
     # Note: FY25 reclass Prem COGS/Ad COGS: FY25 total COGS=11,690 (Prem 10,204, Ad 1,486 -> Prem GM 33.7%, Ad GM 17.2% matching Q3'26 Deck p.24 chart!)
@@ -693,6 +694,7 @@ def build_income_statement_sheet(wb: openpyxl.Workbook) -> None:
     h_sh = [195.85, 194.73, 206.99, 210.51, 208.92]  # Diluted weighted avg shares (M)
     h_da = [171, 158, 121, 102, 113]       # Depr + Amort: FY22=118+53, FY23=110+48, FY24=85+36, FY25=79+23, LTM=102+(71+17)-(59+18)=113
     h_sbc = [381, 321, 267, 247, 286]      # LTM: 247 + 229 - 190 = 286
+    h_ias33 = [-144, 0, 0, 0, 0]           # FY2024 20-F Note 9 IAS 33 fair-value dilution adj: -€144M in FY22 (-€574M / 195.85M = -€2.93)
 
     src_is = "Source: Audited FY2024/FY2025 Form 20-F & Q3 2026 Form 6-K (LTM = FY25A + 9M26A - 9M25A)."
     for i, col_l in enumerate(HIST_COLS):
@@ -735,7 +737,8 @@ def build_income_statement_sheet(wb: openpyxl.Workbook) -> None:
         set_formula(ws, 34, col_i, f"={col_l}33/{col_l}8", FMT_PCT_1, italic=True)
         set_formula(ws, 35, col_i, f"=IF({col_l}31>0,{col_l}32/{col_l}31,0)", FMT_PCT_1, italic=True)
         set_input(ws, 36, col_i, h_sh[i], FMT_SHARES, src_is)
-        set_formula(ws, 37, col_i, f"={col_l}33/{col_l}36", FMT_EUR_2, bold=True, fill=SUBHEADER_FILL)
+        set_input(ws, 39, col_i, h_ias33[i], FMT_EUR_M, "IAS 33 fair-value dilution adjustment on exchangeable notes/warrants (FY2024 Form 20-F Note 9: -€144M in FY2022A -> -€574M diluted numerator / 195.85M = -€2.93).")
+        set_formula(ws, 37, col_i, f"=({col_l}33+{col_l}39)/{col_l}36", FMT_EUR_2, bold=True, fill=SUBHEADER_FILL)
 
     # Forecast Columns (H=FY26E, I..M=FY27E..FY31E) -> map to Scenarios cols C..H
     for idx, col_l in enumerate(PROJ_COLS):
@@ -790,7 +793,8 @@ def build_income_statement_sheet(wb: openpyxl.Workbook) -> None:
             set_input(ws, 36, col_i, 208.60, FMT_SHARES, "FY2026E diluted shares (9M26 actual 208.92M, Q3'26 208.58M, Q4 buybacks offset grants).")
         else:
             set_formula(ws, 36, col_i, f"={prev_l}36*(1-0.007)", FMT_SHARES)
-        set_formula(ws, 37, col_i, f"={col_l}33/{col_l}36", FMT_EUR_2, bold=True, fill=SUBHEADER_FILL)
+        set_input(ws, 39, col_i, 0, FMT_EUR_M, "[ASSUMPTION] Zero IAS 33 fair-value dilution adjustment post-exchangeable note maturity.")
+        set_formula(ws, 37, col_i, f"=({col_l}33+{col_l}39)/{col_l}36", FMT_EUR_2, bold=True, fill=SUBHEADER_FILL)
 
     autofit_columns(ws, {"A": 3, "B": 48, **{c: 13 for c in COLS}})
 

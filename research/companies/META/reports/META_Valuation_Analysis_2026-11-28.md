@@ -15,7 +15,7 @@
 | **Current Share Price (2026-11-27)** | **$628.96** | Yahoo Finance close (NASDAQ: META) |
 | **12-Month Target Price** | **$690.00** | Exact blended model output $687.98 rounded to nearest $5 |
 | **Implied Price Return / Total Return** | **+9.7% / +10.0%** | Includes 0.33% indicated dividend yield (~$2.10/sh) |
-| **52-Week Trading Range** | **$479.80 – $796.25** | Yahoo Finance (2026-11-27) |
+| **52-Week Trading Range** | **$520.26 – $779.82** | Yahoo Finance (2026-11-27) |
 | **Bear / Base / Bull Targets** | **$420 / $690 / $890** | Exact blended case outputs: $422.43 / $687.98 / $890.83 |
 | **Probability-Weighted Value (20/60/20)** | **$675.44 (+7.4%)** | Cross-checks within 1.8% of $687.98 blended target |
 | **WACC / Terminal Growth (`g`) / Exit Mult** | **10.92% / 3.25% / 11.0x** | Gross-cap 3-tranche WACC (`E+D+P`); `g <= Rf` (4.94%) |
@@ -164,7 +164,7 @@ We benchmark Meta against **8 public peers** spanning Mega-Cap AI/Digital Ad Hyp
 | Trading Comps — EV / FY2027E EBITDA (`12.5x`) | $642.41 | $728.68 | $814.96 | 20% | $145.74 | +15.9% |
 | Trading Comps — Forward P/E (`20.3x FY27E EPS`) | $546.80 | $651.70 | $675.00 | 20% | $130.34 | +3.6% |
 | *Trading Comps — EV / FY27E Revenue (Memo)* | *$605.23* | *$827.77* | *$940.89* | *0%* | *$0.00* | *+31.6%* |
-| *52-Week Trading Range (Market Reference)* | *$479.80* | *$628.96* | *$796.25* | *0%* | *$0.00* | *0.0%* |
+| *52-Week Trading Range (Market Reference)* | *$520.26* | *$628.96* | *$779.82* | *0%* | *$0.00* | *0.0%* |
 | **BLENDED 12-MONTH PRICE TARGET** | **$606.13** | **$687.98** | **$760.53** | **100%** | **$687.98** | **+9.4%** |
 | **Rounded 12M Target Price (+0.33% Div Yield)** | | **$690.00** | | | **+10.0% Total Return** | **HOLD** |
 

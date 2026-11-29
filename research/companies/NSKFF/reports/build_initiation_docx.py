@@ -830,13 +830,13 @@ def build_report() -> Path:
     add_heading_styled(doc, "Table A.3 — Consolidated Cash Flow Statement (IFRS)", level=2)
     cf_cols = [3, 4, 5, 6, 7, 8, 9, 10]
     cf_hdrs = ["Cash Flow (MNOK)"] + [ws_cf.cell(5, c).value for c in cf_cols]
-    cf_pick = [6, 7, 8, 9, 10, 12, 13, 16, 17, 18, 19, 20, 22, 23, 25, 27, 31]
+    cf_pick = [6, 7, 8, 9, 10, 12, 13, 16, 17, 18, 19, 20, 22, 23, 25, 27, 28, 32]
     cf_rows = []
     for r in cf_pick:
         lbl = str(ws_cf.cell(r, 1).value)
         vals = [fmt_n(ws_cf.cell(r, c).value) for c in cf_cols]
         cf_rows.append([lbl] + vals)
-    add_styled_table(doc, cf_hdrs, cf_rows, highlight_rows={6, 11, 15, 16}, font_size=6.8)
+    add_styled_table(doc, cf_hdrs, cf_rows, highlight_rows={6, 11, 16, 17}, font_size=6.8)
 
     # =========================================================================
     # APPENDIX B: DATA SOURCES & REFERENCES (WITH CLICKABLE HYPERLINKS)

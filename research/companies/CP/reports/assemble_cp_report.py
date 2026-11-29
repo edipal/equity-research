@@ -523,7 +523,7 @@ def build_report():
         ["GAAP EBITDA (CAD M)"] + [f"{ws_is.cell(21, c).value:,.0f}" for c in p1_cols],
         ["GAAP Diluted EPS (CAD)"] + [f"C${ws_is.cell(36, c).value:.2f}" for c in p1_cols],
         ["Core Adjusted Diluted EPS (CAD)"] + [f"C${ws_is.cell(43, c).value:.2f}" for c in p1_cols],
-        ["Levered Free Cash Flow (CAD M)"] + [f"{ws_cf.cell(21, c).value:,.0f}" for c in p1_cols],
+        ["Levered Free Cash Flow (CAD M)"] + [f"{ws_cf.cell(22, c).value:,.0f}" for c in p1_cols],
         ["P / Core Adjusted EPS (x)"] + [f"{cur_cad / ws_is.cell(43, c).value:.1f}x" for c in p1_cols],
         ["EV / GAAP EBITDA (x)"] + [f"{(ev_cad * 1e3) / ws_is.cell(21, c).value:.1f}x" for c in p1_cols],
     ]
@@ -897,11 +897,12 @@ def build_report():
     add_heading_bar(doc, "Table A2: Consolidated Cash Flow & Balance Sheet Highlights", level=2)
     cf_bs_extract = [
         (ws_cf, 15, "Operating Cash Flow (CFO)", FMT_INT),
-        (ws_cf, 18, "Capital Expenditures", FMT_INT),
-        (ws_cf, 21, "Levered Free Cash Flow", FMT_INT),
-        (ws_cf, 25, "Dividends Paid", FMT_INT),
-        (ws_cf, 26, "NCIB Share Buybacks", FMT_INT),
-        (ws_cf, 34, "Ending Cash & Equivalents", FMT_INT),
+        (ws_cf, 18, "Capital Expenditures (Additions to Properties)", FMT_INT),
+        (ws_cf, 19, "Additions to Meridian Speedway Properties", FMT_INT),
+        (ws_cf, 22, "Levered Free Cash Flow", FMT_INT),
+        (ws_cf, 26, "Dividends Paid", FMT_INT),
+        (ws_cf, 27, "NCIB Share Buybacks", FMT_INT),
+        (ws_cf, 35, "Ending Cash & Equivalents", FMT_INT),
         (ws_bs, 18, "Total Assets", FMT_INT),
         (ws_bs, 41, "Total Gross Debt", FMT_INT),
         (ws_bs, 42, "Net Debt (Gross Debt - Cash)", FMT_INT),

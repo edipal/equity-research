@@ -62,44 +62,44 @@ Because the valuation date is November 28, 2026 (with Q1–Q3 2026 reported and 
 
 | Unlevered FCF Build ($M, Base Case) `[ASSUMPTION]` | FY2026E Anchor | FY2027E (Yr 1) | FY2028E (Yr 2) | FY2029E (Yr 3) | FY2030E (Yr 4) | FY2031E (Yr 5) |
 |---|---:|---:|---:|---:|---:|---:|
-| **Revenue** | **$91,560** | **$108,828** | **$125,843** | **$141,111** | **$154,193** | **$164,661** |
-| *YoY Revenue Growth (%)* | *+40.5%* | *+18.9%* | *+15.6%* | *+12.1%* | *+9.3%* | *+6.8%* |
-| GAAP Gross Profit | $77,093 | $92,068 | $106,967 | $119,944 | $130,756 | $139,138 |
+| **Revenue** | **$91,560** | **$108,492** | **$124,488** | **$138,821** | **$153,165** | **$164,661** |
+| *YoY Revenue Growth (%)* | *+40.5%* | *+18.5%* | *+14.7%* | *+11.5%* | *+10.3%* | *+7.5%* |
+| GAAP Gross Profit | $77,093 | $91,784 | $105,815 | $117,998 | $129,884 | $139,138 |
 | *GAAP Gross Margin (%)* | *84.2%* | *84.6%* | *85.0%* | *85.0%* | *84.8%* | *84.5%* |
-| Less: R&D Expense | ($16,023) | ($18,501) | ($20,890) | ($23,001) | ($24,825) | ($26,346) |
-| Less: SG&A Expense | ($13,185) | ($15,018) | ($16,737) | ($18,203) | ($19,428) | ($20,583) |
-| Less: Acquired IPR&D & Special Charges | ($9,888) | ($3,156) | ($3,272) | ($3,387) | ($3,546) | ($3,787) |
-| **GAAP EBIT (SBC & IPR&D Retained)** | **$37,997** | **$55,393** | **$66,068** | **$75,353** | **$82,956** | **$88,423** |
+| Less: R&D Expense | ($16,023) | ($18,444) | ($20,665) | ($22,628) | ($24,660) | ($26,346) |
+| Less: SG&A Expense | ($13,185) | ($14,972) | ($16,557) | ($17,908) | ($19,299) | ($20,583) |
+| Less: Acquired IPR&D & Special Charges | ($9,888) | ($3,146) | ($3,237) | ($3,332) | ($3,523) | ($3,787) |
+| **GAAP EBIT (SBC & IPR&D Retained)** | **$37,997** | **$55,222** | **$65,356** | **$74,131** | **$82,403** | **$88,423** |
 | *GAAP EBIT Margin (%)* | *41.5%* | *50.9%* | *52.5%* | *53.4%* | *53.8%* | *53.7%* |
-| Less: Cash Taxes on EBIT (20.0% ETR) | ($7,599) | ($11,079) | ($13,214) | ($15,071) | ($16,591) | ($17,685) |
-| **NOPAT** | **$30,398** | **$44,315** | **$52,854** | **$60,283** | **$66,365** | **$70,738** |
-| Plus: Depreciation & Amortization (D&A) | $2,289 | $2,830 | $3,524 | $4,092 | $4,626 | $5,104 |
-| *Memo: GAAP EBITDA* | *$40,286* | *$58,223* | *$69,591* | *$79,445* | *$87,582* | *$93,527* |
-| Less: Capital Expenditures (CapEx) | ($11,537) | ($12,189) | ($10,697) | ($9,172) | ($8,481) | ($8,233) |
-| Less: Change in Operating NWC (ΔNWC) | ($5,372) | ($824) | ($1,656) | ($1,039) | ($520) | $214 |
-| **Unlevered Free Cash Flow (UFCF)** | **$15,778** | **$34,132** | **$44,025** | **$54,164** | **$61,990** | **$67,824** |
-| *UFCF Margin (% of Revenue)* | *17.2%* | *31.4%* | *35.0%* | *38.4%* | *40.2%* | *41.2%* |
+| Less: Cash Taxes on EBIT (20.0% ETR) | ($7,599) | ($11,044) | ($13,071) | ($14,826) | ($16,481) | ($17,685) |
+| **NOPAT** | **$30,398** | **$44,178** | **$52,285** | **$59,304** | **$65,922** | **$70,738** |
+| Plus: Depreciation & Amortization (D&A) | $2,289 | $2,821 | $3,486 | $4,026 | $4,595 | $5,104 |
+| *Memo: GAAP EBITDA* | *$40,286* | *$58,043* | *$68,842* | *$78,156* | *$86,998* | *$93,527* |
+| Less: Capital Expenditures (CapEx) | ($11,537) | ($12,151) | ($10,581) | ($9,023) | ($8,424) | ($8,233) |
+| Less: Change in Operating NWC (ΔNWC; + = Cash Outflow) | ($1,690) | ($685) | $12 | $441 | ($126) | $206 |
+| **Unlevered Free Cash Flow (UFCF)** | **$19,460** | **$34,163** | **$45,201** | **$54,748** | **$61,967** | **$67,816** |
+| *UFCF Margin (% of Revenue)* | *21.3%* | *31.5%* | *36.3%* | *39.4%* | *40.5%* | *41.2%* |
 | Mid-Year Discount Period (`t - 0.5`) | Anchor | 0.5 | 1.5 | 2.5 | 3.5 | 4.5 |
-| Mid-Year Discount Factor (`WACC = 7.78%`) | — | 0.9632 | 0.8937 | 0.8292 | 0.7694 | 0.7138 |
-| **PV of Unlevered FCF ($M)** | — | **$32,877** | **$39,346** | **$44,913** | **$47,692** | **$48,415** |
+| Mid-Year Discount Factor (`WACC = 7.78%`) | — | 0.9632 | 0.8937 | 0.8292 | 0.7693 | 0.7138 |
+| **PV of Unlevered FCF ($M)** | — | **$32,906** | **$40,395** | **$45,395** | **$47,671** | **$48,404** |
 
-*Source: `LLY_Financial_Model_2026-11-28.xlsx` (`DCF` tab, Base Case `Case = 2`). Sum of PV of Explicit UFCFs (FY2027E–FY2031E) = $213,243M.*
+*Source: `LLY_Financial_Model_2026-11-28.xlsx` (`DCF` tab, Base Case `Case = 2`). Sum of PV of Explicit UFCFs (FY2027E–FY2031E) = $214,771M.*
 
 ### 2.3 Terminal Value, Equity Bridge & TV Concentration Disclosure
 
 - **Perpetuity Growth Method (Primary — Mid-Year Perpetuity Convention `N - 0.5 = 4.5`):**
-  - Terminal Year UFCF (`FY2031E`): **$67,824M** | Base Terminal Growth Rate (`g`): **3.00%** (strictly `<= 3.5%` and `< 7.78%` WACC, reflecting durable global chronic-disease volume growth and patent-protected pipeline cadence) `[ASSUMPTION]`.
-  - Undiscounted Perpetuity TV = `$67,824M × (1.030) / (7.78% - 3.00%)` = **$1,461,671M**.
-  - PV of Perpetuity TV (`t = 4.5`) = `$1,461,671M × 0.7138` = **$1,043,397M**.
-  - **Implied Enterprise Value (Perpetuity):** `$213,243M + $1,043,397M` = **$1,256,640M**.
+  - Terminal Year UFCF (`FY2031E`): **$67,816M** | Base Terminal Growth Rate (`g`): **3.00%** (strictly `<= 3.5%` and `< 7.78%` WACC, reflecting durable global chronic-disease volume growth and patent-protected pipeline cadence) `[ASSUMPTION]`.
+  - Undiscounted Perpetuity TV = `$67,816M × (1.030) / (7.7816% - 3.00%)` = **$1,460,813M**.
+  - PV of Perpetuity TV (`t = 4.5`) = `$1,460,813M × 0.71375` = **$1,042,662M**.
+  - **Implied Enterprise Value (Perpetuity):** `$214,771M + $1,042,662M` = **$1,257,433M**.
   - **Enterprise-to-Equity Bridge (Q3 2026A Actual Balance Sheet):**
     - Less: Total Gross Debt (`-$49,503M`) | Preferred (`$0`) | NCI (`$0`)
     - Plus: Cash & Equivalents (`+$4,885M`) | Noncurrent Equity & Marketable Investments (`+$4,013M`)
-    - **Implied Equity Value:** **$1,216,035M** ÷ **893.05M** TSM diluted shares (`890.75M` basic economic shares [940.75M issued less 50.00M Employee Benefit Trust shares] + `2.30M` unvested RSUs + `0` options) = **$1,362.55 / share (-2.1% vs. $1,392.38)**.
+    - **Implied Equity Value:** **$1,216,828M** ÷ **893.05M** TSM diluted shares (`890.75M` basic economic shares [940.75M issued less 50.00M Employee Benefit Trust shares] + `2.30M` unvested RSUs + `0` options) = **$1,362.55 / share (-2.1% vs. $1,392.38)**.
 - **Terminal Value Diagnostic Disclosure (`TV % of EV = 82.9%`):** Our Perpetuity Terminal Value accounts for **82.9%** of Implied Enterprise Value, above the 50%–70% mature-company diagnostic benchmark (`validate_dcf.py` informational warning). Consistent with institutional discipline, **we do not artificially tune WACC or `g` to force TV/EV into 50%–70%**. The 82.9% TV concentration is economically driven by two transparent factors: (1) front-loaded manufacturing CapEx ($11.5B–$12.2B/yr in FY26E–FY27E) temporarily depresses early-year explicit UFCFs before CapEx tapers to 5.0% of revenue by FY31E, and (2) Lilly's high-growth multi-franchise ramp (Foundayo, retatrutide, Kisunla, Ebglyss, Omvoh) back-end loads steady-state cash generation into the 2030s. Crucially, the implied end-of-year exit multiple from our Perpetuity TV is a highly reasonable **16.2x FY2031E GAAP EBITDA** (right in line with today's mature large-cap pharma median of 15.6x EV/EBITDA!).
 - **Exit Multiple Method (Cross-Check — Strict End-of-Year Discounting `N = 5.0`):**
-  - Applying **20.0x** to FY2031E GAAP EBITDA (`$93,527M`, reflecting Lilly's superior 2031–2036 patent runway and R&D productivity vs. mature pharma) yields Undiscounted Exit TV of **$1,870,547M**.
-  - Discounted strictly at end-of-year `(1 + 7.78%)^5.0` = **$1,286,705M** PV of Exit TV → Implied EV **$1,499,948M** → Implied Equity Value **$1,459,343M** → **$1,635.05 / share (+17.4%)**.
+  - Applying **20.0x** to FY2031E GAAP EBITDA (`$93,527M`, reflecting Lilly's superior 2031–2036 patent runway and R&D productivity vs. mature pharma) yields Undiscounted Exit TV of **$1,870,546M**.
+  - Discounted strictly at end-of-year `(1 + 7.7816%)^5.0` = **$1,286,012M** PV of Exit TV → Implied EV **$1,500,783M** → Implied Equity Value **$1,460,178M** → **$1,635.05 / share (+17.4%)**.
 
 ### 2.4 Live 5×5 DCF Sensitivity Matrix (WACC × Terminal Growth `g`)
 

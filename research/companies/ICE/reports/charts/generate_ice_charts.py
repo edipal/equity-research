@@ -565,7 +565,7 @@ for i, (lo, ba, hi, col) in enumerate(zip(ff_lows, ff_bases, ff_highs, ff_cols))
 
 ax.axvline(cur_px, color=RED, linestyle="--", linewidth=2.0, label=f"Current Price: ${cur_px:.2f}")
 ax.axvline(tgt_px, color="#000000", linestyle="-", linewidth=2.2, label=f"12M Target Price: ${tgt_px:.2f} (+21.0%)")
-ax.set_xlim(120, 305)
+ax.set_xlim(98, 305)
 ax.set_yticks(yf_pos)
 ax.set_yticklabels(ff_methods, fontsize=9.5, fontweight="bold")
 ax.set_xlabel("Implied Equity Value Per Share (USD)", fontsize=10.5, fontweight="bold")

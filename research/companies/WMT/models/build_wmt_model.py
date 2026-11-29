@@ -674,7 +674,7 @@ def build_workbook():
         set_cell(ws_is, r, 2, lbl, fnt, fill=fl, border=bd)
 
     hist_da = [11853, 12973, 14203, 15504]  # FY24-26 10-K CF; LTM Q3 FY27 ROI table exact $15,504M
-    hist_sbc = [2100, 2800, 3600, 3750]     # FY26 10-K Note 3 ($2.1B, $2.8B, $3.6B); LTM est $3.75B
+    hist_sbc = [2093, 2769, 3603, 3750]     # FY26 10-K Share-Based Compensation Note ($2,093M, $2,769M, $3,603M); LTM est $3.75B
     hist_adj_oi = [27100, 29348, 31000, 33500]  # FY26 $31.0B per Q3 FY27 guidance base
     hist_adj_eps = [2.22, 2.51, 2.64, 2.85]     # FY26 $2.64 per Q3 FY27 guidance base
 
@@ -1039,7 +1039,7 @@ def build_workbook():
     # Let's reconcile exact 10-K CFO (35726, 36443, 41565, LTM 43549):
     hist_cf = {
         10: [-175,  -635,   2277,   1637],   # Deferred taxes (LTM: 2277+1670-2310=1637)
-        11: [708,   173,    538,    -1125],  # Other operating ex-SBC (reconciles exact CFO to 10-K/8-K: 35726, 36443, 41565, 43549)
+        11: [715,   204,    535,    -1125],  # Other operating ex-SBC (reconciles exact CFO to 10-K/8-K: 35726, 36443, 41565, 43549)
         12: [1943,  181,    752,    -1106],  # Working capital changes (exact sum of 5 WC lines in 10-K/8-K)
         16: [-20606,-23783, -26642, -30636], # CapEx
         17: [-9,    -1896,  -53,    -1007],  # Acquisitions (LTM incl Vibe.co $998M in 9M27)

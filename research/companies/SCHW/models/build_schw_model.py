@@ -1168,7 +1168,7 @@ def build_workbook():
 
     # Historical Cash Flows FY21A-FY25A + LTM Q3'26 (from 10-Ks & Q3 10-Q; reconciled to BS Cash & Cash Equivalents)
     # Note: Schwab's GAAP CF tracks Cash + Restricted Cash; we show GAAP CFO/CFI/CFF & exact BS Cash roll-forward cleanly
-    hist_cfo_other = [981, -1720, 4882, -1107, -141, 418]   # Deferred tax + premium amort + accrued/other
+    hist_cfo_other = [2941, -1580, 3890, 1477, 295, -398]   # Exact 10-K/10-Q: deferred tax + premium amort + other + other assets + accrued/other liab -> exact GAAP CFO (2118/2057/19587/2670/9311/12493)
     hist_seg_cf = [-3398, -874, 23759, -14090, -4510, 23563]
     hist_rec_cf = [-26168, 23947, -2135, -15892, -24140, -56900]
     hist_pay_cf = [21470, -28233, -12652, 23461, 27135, 33888]
@@ -2054,9 +2054,9 @@ def build_workbook():
 
     # Row 11: 52-Week Trading Range Reference (0% weight)
     set_label(ws_val, 11, "Reference: 52-Week Trading Range (NYSE) [0% Wt]", italic=True)
-    set_input(ws_val, 11, 2, 65.88, FMT_PRICE, "Source: Yahoo Finance 52-week low as of 2026-11-27.")
+    set_input(ws_val, 11, 2, 83.96, FMT_PRICE, "Source: Yahoo Finance 52-week low as of 2026-11-27.")
     set_formula(ws_val, 11, 3, "=DCF!C8", FMT_PRICE, link=True)
-    set_input(ws_val, 11, 4, 111.73, FMT_PRICE, "Source: Yahoo Finance 52-week high as of 2026-11-27.")
+    set_input(ws_val, 11, 4, 114.53, FMT_PRICE, "Source: Yahoo Finance 52-week high as of 2026-11-27.")
     set_input(ws_val, 11, 5, 0.00, FMT_PCT, "Market reference only (0% weight).")
     set_formula(ws_val, 11, 6, "=0", FMT_PRICE)
     set_formula(ws_val, 11, 7, "=0", FMT_PRICE)

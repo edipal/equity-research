@@ -28,7 +28,7 @@ Because Schwab is a chartered broker-bank whose bank deposits ($244.1B), brokera
 | **P/TBV vs. ROTCE (Gordon Justified)** | $92.05 | **$102.53** | $113.00 | 25% | $25.63 | FY2027E TBVPS $20.94 × 4.40x / **4.90x** / 5.40x `[ASSUMPTION]` |
 | *Cross-Check: DCF Exit P/E (FY31E NI × 14–16x)* | *$115.74* | *$124.21* | *$133.03* | *0%* | *$0.00* | *End-of-Year 5 discounting `(1+Ke)^5.0`* |
 | *Cross-Check: Broad Peer NTM P/E Quartiles* | *$76.41* | *$81.41* | *$124.32* | *0%* | *$0.00* | *25th (10.0x) / Med (10.6x) / 75th (16.2x) incl. IBDs* |
-| *Reference: 52-Week NYSE Trading Range* | *$65.88* | *$94.06* | *$111.73* | *0%* | *$0.00* | *Market reference as of 2026-11-27* |
+| *Reference: 52-Week NYSE Trading Range* | *$83.96* | *$94.06* | *$114.53* | *0%* | *$0.00* | *Market reference as of 2026-11-27* |
 | **Blended 12-Month Target Price (Exact)** | **$101.78** | **$113.72** | **$127.23** | **100%** | **$113.72** | **Rounded 12M Target: $114.00 (+21.2% / BUY)** |
 
 *At our $114.00 target price, SCHW implies **14.8x FY2027E Adjusted Diluted EPS ($7.68)** and **5.44x FY2027E TBVPS ($20.94)**—a well-supported multiple for a ~41% ROTCE compounder returning $9.8B–$13.1B annually to common stockholders across FY2027E–FY2031E.*

@@ -41,8 +41,9 @@ All statements are modeled in CPKC's native US GAAP reporting currency (**CAD Mi
 | **GAAP Diluted EPS (CAD)** | **C$4.21** | **C$3.98** | **C$4.52** | **C$4.34** | **C$4.55** | **C$5.41** | **C$6.14** | **C$6.84** | **C$7.59** | **C$8.33** |
 | **Core Adjusted Diluted EPS (Non-GAAP)** | **C$3.84** | **C$4.25** | **C$4.61** | **C$4.90** | **C$5.05** | **C$5.73** | **C$6.45** | **C$7.16** | **C$7.91** | **C$8.65** |
 | **Operating Cash Flow (CFO)** | **4,137** | **5,269** | **5,309** | **5,776** | **6,028** | **6,578** | **7,226** | **7,824** | **8,394** | **8,943** |
-| **Capital Expenditures** | (2,499) | (2,863) | (3,140) | (2,848) | (2,647) | (2,693) | (2,727) | (2,762) | (2,819) | (2,868) |
-| **Levered Free Cash Flow (CFO - CapEx)** | **1,638** | **2,406** | **2,169** | **2,928** | **3,380** | **3,885** | **4,499** | **5,062** | **5,575** | **6,075** |
+| **Capital Expenditures (Additions to Properties)** | (2,468) | (2,825) | (3,102) | (2,823) | (2,647) | (2,693) | (2,727) | (2,762) | (2,819) | (2,868) |
+| *Additions to Meridian Speedway Properties* | *(31)* | *(38)* | *(38)* | *(25)* | *0* | *0* | *0* | *0* | *0* | *0* |
+| **Levered Free Cash Flow (CFO - Total CapEx)** | **1,638** | **2,406** | **2,169** | **2,928** | **3,380** | **3,885** | **4,499** | **5,062** | **5,575** | **6,075** |
 | **Net Debt / GAAP EBITDA (x)** | **3.71x** | **3.09x** | **3.02x** | **3.22x** | **3.01x** | **2.62x** | **2.29x** | **2.02x** | **1.77x** | **1.54x** |
 
 *Source: CPKC FY2025 Form 10-K (filed Feb 26, 2026), Q3 2026 Form 10-Q (filed Oct 29, 2026), Q3 2026 Ex 99.1, and internal draft model (`[ASSUMPTION]` for FY26E–FY31E). GAAP and Non-GAAP Core Adjusted figures are explicitly separated.*

@@ -26,7 +26,7 @@ Despite generating **66.5%–68.2% GAAP EBITDA margins**, delivering **+13.2% Yo
 | **DCF — Terminal Exit EV/EBITDA (EoY)** | $209.73 | **$227.64** | $246.30 | 25.0% | $56.91 | WACC 8.21% (±50 bps), Exit 16.0x (±1.0x) |
 | **Trading Comps — EV / FY2027E EBITDA** | $209.67 | **$233.25** | $277.56 | 20.0% | $46.65 | 7 US Peers: 25th (16.4x) / Med (18.1x) / 75th (21.1x) |
 | **Trading Comps — P / E (FY2027E Adj. EPS)** | $209.76 | **$211.92** | $230.01 | 20.0% | $42.38 | 7 US Peers: 25th (22.7x) / Med (23.0x) / 75th (24.9x) |
-| *52-Week Trading Range (Reference Only)* | *$143.13* | *$178.49* | *$189.35* | *0.0%* | *$0.00* | *Market reference only (0% weight)* |
+| *52-Week Trading Range (Reference Only)* | *$121.79* | *$178.49* | *$181.38* | *0.0%* | *$0.00* | *Market reference only (0% weight)* |
 | **Blended 12-Month Target Price (Exact)** | **$197.04** | **$215.68** | **$244.69** | **100.0%** | **$215.68** | **Rounded 12M Target Price: $216.00 (+21.0%)** |
 
 *Source: ICE Financial Model (`ICE_Financial_Model_2026-11-28.xlsx`, tabs `DCF`, `Comparable Companies`, `Valuation Summary`), SEC filings, and Yahoo Finance market data as of November 27, 2026. All forward projections tagged `[ASSUMPTION]`.*

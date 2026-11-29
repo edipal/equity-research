@@ -500,7 +500,7 @@ def build_report():
         ("Price (2026-11-27):", f"${cur_px:.2f}", True, DARK_RGB),
         ("12M Target Price:", f"${tgt_px:.2f} ({upside*100:+.1f}%)", True, NAVY_RGB),
         ("Expected 12M Return:", f"{tot_ret*100:+.1f}% (incl. {div_yld*100:.1f}% div.)", True, DARK_RGB),
-        ("52-Week Range:", "$65.88 – $111.73", False, DARK_RGB),
+        ("52-Week Range:", "$83.96 – $114.53", False, DARK_RGB),
         ("Market Cap (Diluted):", f"${mcap_b:,.1f}B", False, DARK_RGB),
         ("Client Assets (Oct '26):", "$13.27 Trillion", False, DARK_RGB),
         ("FY27E Adj. P/E / P/TBV:", f"{cur_px/fy27_aeps:.1f}x / {cur_px/fy27_tbvps:.2f}x", False, DARK_RGB),

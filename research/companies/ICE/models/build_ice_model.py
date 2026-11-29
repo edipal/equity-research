@@ -1837,9 +1837,9 @@ ws_val["H9"] = "7 US Exchange/Data peers (25th / Med / 75th)"
 
 # Row 10: 52-Week Trading Range (0% weight, football field reference only!)
 put_label(ws_val, 10, "52-Week Trading Range (Reference Only)", font=F_FORM_I)
-put_val(ws_val, 10, 3, 143.13, font=F_INPUT, fill=FILL_GREY, fmt=FMT_PRICE, comment="52-week low reference (Yahoo Finance Nov 27, 2026)")
+put_val(ws_val, 10, 3, 121.79, font=F_INPUT, fill=FILL_GREY, fmt=FMT_PRICE, comment="52-week low reference (Yahoo Finance Nov 27, 2026)")
 put_val(ws_val, 10, 4, "=DCF!C8", font=F_LINK, fill=FILL_WHITE, fmt=FMT_PRICE)
-put_val(ws_val, 10, 5, 189.35, font=F_INPUT, fill=FILL_GREY, fmt=FMT_PRICE, comment="52-week high reference (Yahoo Finance Nov 27, 2026)")
+put_val(ws_val, 10, 5, 181.38, font=F_INPUT, fill=FILL_GREY, fmt=FMT_PRICE, comment="52-week high reference (Yahoo Finance Nov 27, 2026)")
 put_val(ws_val, 10, 6, 0.00, font=F_INPUT, fill=FILL_GREY, fmt=FMT_PCT, comment="0% weight — market reference only")
 put_val(ws_val, 10, 7, "=D10*F10", font=F_FORM_I, fill=FILL_WHITE, fmt=FMT_PRICE)
 ws_val["H10"] = "Market trading reference (0% weight)"

@@ -956,7 +956,7 @@ def build_workbook(out_path: str, include_task3: bool = True):
     # Historical: 933.7, 934.6, 917.1, LTM ~890.0 (9M26 WA diluted = 887.3, Q3 26 = 877.6, ending basic Oct 27 = 869.6)
     # Projected: Driven dynamically by share repurchases from Cash Flow Statement!
     # Beginning/ending share roll-forward: Shares(t) = Shares(t-1) - (Buybacks(t) / Assumed_Avg_Buyback_Price(t)) + Option_Dilution(0.5M)
-    CF_BUYBACK = 26  # Exact row on Cash Flow Statement (defined below, negative cash outflow)
+    CF_BUYBACK = 27  # Exact row on Cash Flow Statement (defined below, negative cash outflow)
     ws_is.row_dimensions[35].height = 19
     ws_is.cell(35, 1, "Weighted-Average Diluted Shares").font = F_FORMULA; ws_is.cell(35, 1).border = BDR_CELL
     ws_is.cell(35, 2, "Millions").alignment = AL_CENTER; ws_is.cell(35, 2).font = F_NOTE; ws_is.cell(35, 2).border = BDR_CELL
@@ -1152,20 +1152,20 @@ def build_workbook(out_path: str, include_task3: bool = True):
         c = ws_cf.cell(7, ci, f"='Income Statement'!{col}15")
         c.font = F_LINK; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 8: Stock-Based Compensation (equity-settled APIC addition; small ~15-25M/yr since PSU/DSU are cash-settled per Note 24!)
-    # Wait: in FY25 10-K CF, SBC is inside Other operating activities; BS APIC went 88 -> 94 -> 105 -> 114 (+11M in FY25, +9M in 9M26).
-    # Let's explicitly show Equity-Settled Stock-Based Comp (Option expense) = 15M/yr projected so APIC ties cleanly!
+    # Row 8: Stock-Based Compensation Expense (FY2025 10-K Note 24: C$122M FY23, C$108M FY24, C$59M FY25; projected equity-settled options C$18M/yr)
     ws_cf.row_dimensions[8].height = 19
-    ws_cf.cell(8, 1, "Stock-Based Compensation (Equity-Settled Options)").font = F_FORMULA; ws_cf.cell(8, 1).border = BDR_CELL
+    ws_cf.cell(8, 1, "Stock-Based Compensation Expense (Note 24)").font = F_FORMULA; ws_cf.cell(8, 1).border = BDR_CELL
     ws_cf.cell(8, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(8, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [12, 12, 14, 15]):
+    for ci, v in zip([3, 4, 5, 6], [122, 108, 59, 60]):
         c = ws_cf.cell(8, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+        if ci == 5:
+            set_comment(c, "Source: FY2025 10-K Note 24 (Stock-based compensation total expense: C$122M FY23, C$108M FY24, C$59M FY25). Cash-settled PSU/DSU liability settlements are offset within Row 10 so GAAP CFO ties identically to 10-K.")
     for ci in PROJ_COLS:
         c = ws_cf.cell(8, ci, 18)
         c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
         if ci == 7:
-            set_comment(c, "Equity-settled stock option expense (Note 24: CPKC's PSU/DSU plans are cash-settled liabilities; only stock options increase APIC).")
+            set_comment(c, "Projected equity-settled stock option expense increasing APIC (Note 24: PSU/DSU plans are cash-settled liability awards settled through operating cash flows).")
 
     # Row 9: Deferred Income Taxes (FY23A -7885, FY24A 28, FY25A 171, LTM = 171+183-24 = 330; Proj = 15% of total tax expense)
     ws_cf.row_dimensions[9].height = 19
@@ -1179,17 +1179,17 @@ def build_workbook(out_path: str, include_task3: bool = True):
         c = ws_cf.cell(9, ci, f"=-'Income Statement'!{col}29*0.15")
         c.font = F_LINK; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 10: Pension Recovery & Other Non-Cash Operating Items
+    # Row 10: Pension Recovery, Cash-Settled SBC & Other Non-Cash Operating Items
     # Check audited CFO exact ties for historicals:
-    # FY23A: CFO = 4137. NI(3923)+DA(1543)+SBC(12)+DefTax(-7885)+NWC(-308) = -2715 => Row 10 = +6852 (incl. +7175 remeas -230 eqKCS +300 KCS div -306 pension -135 MexTax +48 other)
-    # FY24A: CFO = 5269. NI(3713)+DA(1900)+SBC(12)+DefTax(28)+NWC(24) = 5677 => Row 10 = -408 (pension -305, FX -65, MexTax -12, other -26)
-    # FY25A: CFO = 5309. NI(4137)+DA(2019)+SBC(14)+DefTax(171)+NWC(-196) = 6145 => Row 10 = -836 (gain on PCRC -333, pension -367, MexTax -12, other -124)
-    # LTM Q3 26A: CFO = 5309 + 4252 - 3785 = 5776. NI(3862)+DA(2079)+SBC(15)+DefTax(330)+NWC(-150) = 6136 => Row 10 = -360 (pension recovery net of funding)
+    # FY23A: CFO = 4137. NI(3923)+DA(1543)+SBC(122)+DefTax(-7885)+NWC(-308) = -2605 => Row 10 = +6742 (incl. +7175 remeas -230 eqKCS +300 KCS div -306 pension -135 MexTax -110 cash-settled SBC +48 other)
+    # FY24A: CFO = 5269. NI(3713)+DA(1900)+SBC(108)+DefTax(28)+NWC(24) = 5773 => Row 10 = -504 (pension -305, FX -65, MexTax -12, cash-settled SBC -96, other -26)
+    # FY25A: CFO = 5309. NI(4137)+DA(2019)+SBC(59)+DefTax(171)+NWC(-196) = 6190 => Row 10 = -881 (gain on PCRC -333, pension -367, MexTax -12, cash-settled SBC -45, other -124)
+    # LTM Q3 26A: CFO = 5309 + 4252 - 3785 = 5776. NI(3862)+DA(2079)+SBC(60)+DefTax(330)+NWC(-150) = 6181 => Row 10 = -405
     # Projected: ties exactly to -(IS!25 * 0.85) non-cash pension recovery -> BS Pension Asset increases by +IS!25*0.85!
     ws_cf.row_dimensions[10].height = 19
-    ws_cf.cell(10, 1, "Pension Recovery & Other Non-Cash Items").font = F_FORMULA; ws_cf.cell(10, 1).border = BDR_CELL
+    ws_cf.cell(10, 1, "Pension Recovery, Cash-Settled SBC & Other Non-Cash Items").font = F_FORMULA; ws_cf.cell(10, 1).border = BDR_CELL
     ws_cf.cell(10, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(10, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [6852, -408, -836, -360]):
+    for ci, v in zip([3, 4, 5, 6], [6742, -504, -881, -405]):
         c = ws_cf.cell(10, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
     for ci in PROJ_COLS:
@@ -1238,203 +1238,205 @@ def build_workbook(out_path: str, include_task3: bool = True):
 
     # Section 2: Investing Activities
     add_section_hdr(ws_cf, 17, "2. INVESTING ACTIVITIES & FREE CASH FLOW", 12)
-    # Row 18: CapEx (Additions to Properties + Meridian Speedway):
-    # Historical: FY23A -(2468+31)=-2499, FY24A -(2825+38)=-2863, FY25A -(3102+38)=-3140, LTM = -(3140+2053-2345)=-2848
-    # Projected: Driven by CapEx % of Revenue (Row 38) + Scenarios!$F$11!
-    # Management guidance: FY26E ~C$2.65B (~16.2% of Rev), FY27E-FY31E C$2.6B-C$2.95B (~15.5% -> 13.5% of Rev)
+    # Row 18: Capital Expenditures (Additions to Properties) — exact match to 10-K & SEC XBRL PaymentsToAcquirePropertyPlantAndEquipment!
+    # Historical: FY23A -2468, FY24A -2825, FY25A -3102, LTM Q3 26A = -(3102+2035-2314) = -2823
+    # Projected: Driven by CapEx % of Revenue (Row 39) + Scenarios!$F$11!
     ws_cf.row_dimensions[18].height = 19
-    ws_cf.cell(18, 1, "Capital Expenditures (Properties & Meridian Speedway)").font = F_FORMULA; ws_cf.cell(18, 1).border = BDR_CELL
+    ws_cf.cell(18, 1, "Capital Expenditures (Additions to Properties)").font = F_FORMULA; ws_cf.cell(18, 1).border = BDR_CELL
     ws_cf.cell(18, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(18, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [-2499, -2863, -3140, -2848]):
+    for ci, v in zip([3, 4, 5, 6], [-2468, -2825, -3102, -2823]):
         c = ws_cf.cell(18, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+        if ci == 5:
+            set_comment(c, "Source: FY2025 10-K Consolidated Statement of Cash Flows p. 64 ('Additions to properties': -2,468 FY23, -2,825 FY24, -3,102 FY25; LTM Q3 26A = -(3,102+2,035-2,314) = -2,823 per Q3 2026 10-Q).")
     for ci in PROJ_COLS:
         col = get_column_letter(ci)
         scale = "0.25*" if ci == 7 else ""
-        c = ws_cf.cell(18, ci, f"=-'Income Statement'!{col}8*({col}38+{scale}Scenarios!$F$11)")
+        c = ws_cf.cell(18, ci, f"=-'Income Statement'!{col}8*({col}39+{scale}Scenarios!$F$11)")
         c.font = F_FORMULA; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 19: Proceeds from Asset Sales & Other Investing (FY23A +337, FY24A +67, FY25A +475 [incl. PCRC 493], LTM = +475+39-442 = +72; Proj: 0)
+    # Row 19: Additions to Meridian Speedway Properties (FY23A -31, FY24A -38, FY25A -38, LTM Q3 26A = -(38+18-31) = -25; included in consolidated CapEx envelope in projections)
     ws_cf.row_dimensions[19].height = 19
-    ws_cf.cell(19, 1, "Proceeds from Asset / Equity Sales & Other Investing").font = F_FORMULA; ws_cf.cell(19, 1).border = BDR_CELL
+    ws_cf.cell(19, 1, "Additions to Meridian Speedway Properties").font = F_FORMULA; ws_cf.cell(19, 1).border = BDR_CELL
     ws_cf.cell(19, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(19, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [337, 67, 475, 72]):
+    for ci, v in zip([3, 4, 5, 6], [-31, -38, -38, -25]):
         c = ws_cf.cell(19, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+        if ci == 5:
+            set_comment(c, "Source: FY2025 10-K Consolidated Statement of Cash Flows p. 64 ('Additions to Meridian Speedway properties': -31 FY23, -38 FY24, -38 FY25; LTM Q3 26A = -(38+18-31) = -25 per Q3 2026 10-Q).")
     for ci in PROJ_COLS:
         c = ws_cf.cell(19, ci, 0)
         c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 20: CFI
-    ws_cf.row_dimensions[20].height = 20
-    ws_cf.cell(20, 1, "Net Cash Used in Investing Activities (CFI)").font = F_FORMULA_B
-    ws_cf.cell(20, 2, "CAD M").alignment = AL_CENTER
-    for ci in range(3, 13):
-        col = get_column_letter(ci)
-        c = ws_cf.cell(20, ci, f"=SUM({col}18:{col}19)")
-        c.font = F_FORMULA_B; c.fill = FILL_LTBLUE; c.number_format = FMT_CURR; c.border = BDR_SUBTOTAL; c.alignment = AL_RIGHT
-    ws_cf.cell(20, 1).fill = FILL_LTBLUE; ws_cf.cell(20, 1).border = BDR_SUBTOTAL
+    # Row 20: Proceeds from Asset Sales & Other Investing (FY23A +337, FY24A +67, FY25A +475 [incl. PCRC 493], LTM = +475+39-442 = +72; Proj: 0)
+    ws_cf.row_dimensions[20].height = 19
+    ws_cf.cell(20, 1, "Proceeds from Asset / Equity Sales & Other Investing").font = F_FORMULA; ws_cf.cell(20, 1).border = BDR_CELL
+    ws_cf.cell(20, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(20, 2).border = BDR_CELL
+    for ci, v in zip([3, 4, 5, 6], [337, 67, 475, 72]):
+        c = ws_cf.cell(20, ci, v)
+        c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+    for ci in PROJ_COLS:
+        c = ws_cf.cell(20, ci, 0)
+        c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Rows 21..22: Levered FCF & Margin
-    ws_cf.row_dimensions[21].height = 21
-    ws_cf.cell(21, 1, "Memo: Levered Free Cash Flow (CFO - CapEx)").font = F_FORMULA_B
+    # Row 21: CFI
+    ws_cf.row_dimensions[21].height = 20
+    ws_cf.cell(21, 1, "Net Cash Used in Investing Activities (CFI)").font = F_FORMULA_B
     ws_cf.cell(21, 2, "CAD M").alignment = AL_CENTER
     for ci in range(3, 13):
         col = get_column_letter(ci)
-        c = ws_cf.cell(21, ci, f"={col}15+{col}18")
-        c.font = F_FORMULA_B; c.fill = FILL_MEDBLUE; c.number_format = FMT_CURR; c.border = BDR_TOTAL; c.alignment = AL_RIGHT
-    ws_cf.cell(21, 1).fill = FILL_MEDBLUE; ws_cf.cell(21, 1).border = BDR_TOTAL
+        c = ws_cf.cell(21, ci, f"=SUM({col}18:{col}20)")
+        c.font = F_FORMULA_B; c.fill = FILL_LTBLUE; c.number_format = FMT_CURR; c.border = BDR_SUBTOTAL; c.alignment = AL_RIGHT
+    ws_cf.cell(21, 1).fill = FILL_LTBLUE; ws_cf.cell(21, 1).border = BDR_SUBTOTAL
 
-    ws_cf.row_dimensions[22].height = 18
-    ws_cf.cell(22, 1, "Memo: Levered FCF Margin (% of Revenue)").font = F_FORMULA_I
-    ws_cf.cell(22, 2, "%").alignment = AL_CENTER
+    # Rows 22..23: Levered FCF & Margin (includes both Additions to Properties and Meridian Speedway per CPKC Non-GAAP FCF definition)
+    ws_cf.row_dimensions[22].height = 21
+    ws_cf.cell(22, 1, "Memo: Levered Free Cash Flow (CFO - Total CapEx)").font = F_FORMULA_B
+    ws_cf.cell(22, 2, "CAD M").alignment = AL_CENTER
     for ci in range(3, 13):
         col = get_column_letter(ci)
-        c = ws_cf.cell(22, ci, f"={col}21/'Income Statement'!{col}8")
+        c = ws_cf.cell(22, ci, f"={col}15+{col}18+{col}19")
+        c.font = F_FORMULA_B; c.fill = FILL_MEDBLUE; c.number_format = FMT_CURR; c.border = BDR_TOTAL; c.alignment = AL_RIGHT
+    ws_cf.cell(22, 1).fill = FILL_MEDBLUE; ws_cf.cell(22, 1).border = BDR_TOTAL
+
+    ws_cf.row_dimensions[23].height = 18
+    ws_cf.cell(23, 1, "Memo: Levered FCF Margin (% of Revenue)").font = F_FORMULA_I
+    ws_cf.cell(23, 2, "%").alignment = AL_CENTER
+    for ci in range(3, 13):
+        col = get_column_letter(ci)
+        c = ws_cf.cell(23, ci, f"={col}22/'Income Statement'!{col}8")
         c.font = F_FORMULA_I; c.number_format = FMT_PCT; c.alignment = AL_RIGHT
 
     # Section 3: Financing Activities
-    add_section_hdr(ws_cf, 24, "3. FINANCING ACTIVITIES & CASH ROLL-FORWARD", 12)
-    # Row 25: Dividends Paid (FY23A -707, FY24A -709, FY25A -796, LTM = -(796+644-592) = -848; FY26E = -(644 + 869.6*0.268) = -877; grows ~10%/yr per S&P & Q3 raise)
-    ws_cf.row_dimensions[25].height = 19
-    ws_cf.cell(25, 1, "Dividends Paid").font = F_FORMULA; ws_cf.cell(25, 1).border = BDR_CELL
-    ws_cf.cell(25, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(25, 2).border = BDR_CELL
+    add_section_hdr(ws_cf, 25, "3. FINANCING ACTIVITIES & CASH ROLL-FORWARD", 12)
+    # Row 26: Dividends Paid (FY23A -707, FY24A -709, FY25A -796, LTM = -(796+644-592) = -848; FY26E = -(644 + 869.6*0.268) = -877; grows ~10%/yr per S&P & Q3 raise)
+    ws_cf.row_dimensions[26].height = 19
+    ws_cf.cell(26, 1, "Dividends Paid").font = F_FORMULA; ws_cf.cell(26, 1).border = BDR_CELL
+    ws_cf.cell(26, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(26, 2).border = BDR_CELL
     for ci, v in zip([3, 4, 5, 6], [-707, -709, -796, -848]):
-        c = ws_cf.cell(25, ci, v)
+        c = ws_cf.cell(26, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
     for pi, ci in enumerate(PROJ_COLS):
         if ci == 7:
-            c = ws_cf.cell(25, ci, -877)
+            c = ws_cf.cell(26, ci, -877)
             c.font = F_INPUT; c.fill = FILL_GREY
             set_comment(c, "9M26 actual dividends paid (C$644M) + Q426E dividend (869.6M shares * C$0.268/sh = C$233M).")
         else:
             prev_col = get_column_letter(ci - 1)
-            c = ws_cf.cell(25, ci, f"={prev_col}25*(1+0.09)")
+            c = ws_cf.cell(26, ci, f"={prev_col}26*(1+0.09)")
             c.font = F_FORMULA
         c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 26: Share Repurchases (NCIB) (FY23A 0, FY24A 0, FY25A -3942, LTM = -(3942+3388-3545) = -3785; FY26E = -3900 anchored to 9M26 -3388; FY27E-31E = -MAX(0, FCF + Div) * Scenarios!$F$12)
-    ws_cf.row_dimensions[26].height = 19
-    ws_cf.cell(26, 1, "Purchase of Common Shares (NCIB Buybacks)").font = F_FORMULA; ws_cf.cell(26, 1).border = BDR_CELL
-    ws_cf.cell(26, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(26, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [0, 0, -3942, -3785]):
-        c = ws_cf.cell(26, ci, v)
-        c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
-    for ci in PROJ_COLS:
-        col = get_column_letter(ci)
-        if ci == 7:
-            c = ws_cf.cell(26, ci, -3900)
-            c.font = F_INPUT; c.fill = FILL_GREY
-            set_comment(c, "9M26 actual buybacks C$3,388M + estimated Q4 2026 C$512M under active 44.9M-share NCIB.")
-        else:
-            c = ws_cf.cell(26, ci, f"=-MAX(0,{col}21+{col}25)*Scenarios!$F$12")
-            c.font = F_FORMULA
-        c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
-
-    # Row 27: Common Share Issuance (Option exercises) (FY23A 69, FY24A 69, FY25A 73, LTM = 73+68-52 = 89; Proj: 70)
+    # Row 27: Share Repurchases (NCIB) (FY23A 0, FY24A 0, FY25A -3942, LTM = -(3942+3388-3545) = -3785; FY26E = -3900 anchored to 9M26 -3388; FY27E-31E = -MAX(0, FCF + Div) * Scenarios!$F$12)
     ws_cf.row_dimensions[27].height = 19
-    ws_cf.cell(27, 1, "Issuance of Common Shares (Option Exercises)").font = F_FORMULA; ws_cf.cell(27, 1).border = BDR_CELL
+    ws_cf.cell(27, 1, "Purchase of Common Shares (NCIB Buybacks)").font = F_FORMULA; ws_cf.cell(27, 1).border = BDR_CELL
     ws_cf.cell(27, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(27, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [69, 69, 73, 89]):
+    for ci, v in zip([3, 4, 5, 6], [0, 0, -3942, -3785]):
         c = ws_cf.cell(27, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
     for ci in PROJ_COLS:
-        c = ws_cf.cell(27, ci, 70)
-        c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
-
-    # Row 28: Net Debt Issuance / (Repayment)
-    # Historical:
-    # FY23A: -2395 + 1095 = -1300
-    # FY24A: -2327 + 439 + 274 = -1614
-    # FY25A: -951 + 3102 - 346 - 278 = +1527
-    # LTM Q3 26A: +1527 + (-703+1621+995) - (-945+3102+46-277) = +1527 + 1913 - 1926 = +1514
-    # Projected:
-    # FY26E: +1600 (anchored to 9M26 net debt issuance +1913 less Q4 CP paydown ~313 -> YE26E debt ~24.8B)
-    # FY27E-FY31E: Gradual deleveraging of -500M/yr (Bear -900M/yr via excess cash, or fixed disciplined -600M/yr debt paydown)
-    ws_cf.row_dimensions[28].height = 19
-    ws_cf.cell(28, 1, "Net Debt Issuance / (Repayment)").font = F_FORMULA; ws_cf.cell(28, 1).border = BDR_CELL
-    ws_cf.cell(28, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(28, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [-1300, -1614, 1527, 1514]):
-        c = ws_cf.cell(28, ci, v)
-        c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
-    for pi, ci in enumerate(PROJ_COLS):
+        col = get_column_letter(ci)
         if ci == 7:
-            c = ws_cf.cell(28, ci, 1600)
+            c = ws_cf.cell(27, ci, -3900)
             c.font = F_INPUT; c.fill = FILL_GREY
-            set_comment(c, "9M26 net debt & CP issuance (+C$1,913M) partly funding NCIB, net of ~C$313M Q4 paydown.")
+            set_comment(c, "9M26 actual buybacks C$3,388M + estimated Q4 2026 C$512M under active 44.9M-share NCIB.")
         else:
-            # Disciplined post-2026 deleveraging (Bear pays down more debt, Bull keeps moderate paydown)
-            c = ws_cf.cell(28, ci, '=CHOOSE(INT(Scenarios!$C$5),-900,-600,-400)')
+            c = ws_cf.cell(27, ci, f"=-MAX(0,{col}22+{col}26)*Scenarios!$F$12")
             c.font = F_FORMULA
         c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 29: Other Financing & FX Effect on Cash (FY23A -17-7=-24, FY24A +2+54=+56, FY25A -8-53=-61, LTM = -61+(-4+32)-(-8-43)=+18; Proj: 0)
-    ws_cf.row_dimensions[29].height = 19
-    ws_cf.cell(29, 1, "Other Financing Activities & FX Effect on Cash").font = F_FORMULA; ws_cf.cell(29, 1).border = BDR_CELL
-    ws_cf.cell(29, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(29, 2).border = BDR_CELL
-    for ci, v in zip([3, 4, 5, 6], [-24, 56, -61, 18]):
-        c = ws_cf.cell(29, ci, v)
+    # Row 28: Common Share Issuance (Option exercises) (FY23A 69, FY24A 69, FY25A 73, LTM = 73+68-52 = 89; Proj: 70)
+    ws_cf.row_dimensions[28].height = 19
+    ws_cf.cell(28, 1, "Issuance of Common Shares (Option Exercises)").font = F_FORMULA; ws_cf.cell(28, 1).border = BDR_CELL
+    ws_cf.cell(28, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(28, 2).border = BDR_CELL
+    for ci, v in zip([3, 4, 5, 6], [69, 69, 73, 89]):
+        c = ws_cf.cell(28, ci, v)
         c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
     for ci in PROJ_COLS:
-        c = ws_cf.cell(29, ci, 0)
+        c = ws_cf.cell(28, ci, 70)
         c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Row 30: CFF (incl. FX on cash)
-    ws_cf.row_dimensions[30].height = 20
-    ws_cf.cell(30, 1, "Net Cash Used in Financing Activities (incl. FX)").font = F_FORMULA_B
-    ws_cf.cell(30, 2, "CAD M").alignment = AL_CENTER
-    for ci in range(3, 13):
-        col = get_column_letter(ci)
-        c = ws_cf.cell(30, ci, f"=SUM({col}25:{col}29)")
-        c.font = F_FORMULA_B; c.fill = FILL_LTBLUE; c.number_format = FMT_CURR; c.border = BDR_SUBTOTAL; c.alignment = AL_RIGHT
-    ws_cf.cell(30, 1).fill = FILL_LTBLUE; ws_cf.cell(30, 1).border = BDR_SUBTOTAL
+    # Row 29: Net Debt Issuance / (Repayment)
+    ws_cf.row_dimensions[29].height = 19
+    ws_cf.cell(29, 1, "Net Debt Issuance / (Repayment)").font = F_FORMULA; ws_cf.cell(29, 1).border = BDR_CELL
+    ws_cf.cell(29, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(29, 2).border = BDR_CELL
+    for ci, v in zip([3, 4, 5, 6], [-1300, -1614, 1527, 1514]):
+        c = ws_cf.cell(29, ci, v)
+        c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+    for pi, ci in enumerate(PROJ_COLS):
+        if ci == 7:
+            c = ws_cf.cell(29, ci, 1600)
+            c.font = F_INPUT; c.fill = FILL_GREY
+            set_comment(c, "9M26 net debt & CP issuance (+C$1,913M) partly funding NCIB, net of ~C$313M Q4 paydown.")
+        else:
+            c = ws_cf.cell(29, ci, '=CHOOSE(INT(Scenarios!$C$5),-900,-600,-400)')
+            c.font = F_FORMULA
+        c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    # Rows 32..34: Net Change in Cash, Beginning Cash, Ending Cash
-    ws_cf.row_dimensions[32].height = 20
-    ws_cf.cell(32, 1, "Net Increase / (Decrease) in Cash & Equivalents").font = F_FORMULA_B
-    ws_cf.cell(32, 2, "CAD M").alignment = AL_CENTER
+    # Row 30: Other Financing & FX Effect on Cash (FY23A -17-7=-24, FY24A +2+54=+56, FY25A -8-53=-61, LTM = -61+(-4+32)-(-8-43)=+18; Proj: 0)
+    ws_cf.row_dimensions[30].height = 19
+    ws_cf.cell(30, 1, "Other Financing Activities & FX Effect on Cash").font = F_FORMULA; ws_cf.cell(30, 1).border = BDR_CELL
+    ws_cf.cell(30, 2, "CAD M").alignment = AL_CENTER; ws_cf.cell(30, 2).border = BDR_CELL
+    for ci, v in zip([3, 4, 5, 6], [-24, 56, -61, 18]):
+        c = ws_cf.cell(30, ci, v)
+        c.font = F_INPUT; c.fill = FILL_GREY if ci < 6 else FILL_WHITE; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+    for ci in PROJ_COLS:
+        c = ws_cf.cell(30, ci, 0)
+        c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
+
+    # Row 31: CFF (incl. FX on cash)
+    ws_cf.row_dimensions[31].height = 20
+    ws_cf.cell(31, 1, "Net Cash Used in Financing Activities (incl. FX)").font = F_FORMULA_B
+    ws_cf.cell(31, 2, "CAD M").alignment = AL_CENTER
     for ci in range(3, 13):
         col = get_column_letter(ci)
-        c = ws_cf.cell(32, ci, f"={col}15+{col}20+{col}30")
+        c = ws_cf.cell(31, ci, f"=SUM({col}26:{col}30)")
+        c.font = F_FORMULA_B; c.fill = FILL_LTBLUE; c.number_format = FMT_CURR; c.border = BDR_SUBTOTAL; c.alignment = AL_RIGHT
+    ws_cf.cell(31, 1).fill = FILL_LTBLUE; ws_cf.cell(31, 1).border = BDR_SUBTOTAL
+
+    # Rows 33..35: Net Change in Cash, Beginning Cash, Ending Cash
+    ws_cf.row_dimensions[33].height = 20
+    ws_cf.cell(33, 1, "Net Increase / (Decrease) in Cash & Equivalents").font = F_FORMULA_B
+    ws_cf.cell(33, 2, "CAD M").alignment = AL_CENTER
+    for ci in range(3, 13):
+        col = get_column_letter(ci)
+        c = ws_cf.cell(33, ci, f"={col}15+{col}21+{col}31")
         c.font = F_FORMULA_B; c.number_format = FMT_CURR; c.border = BDR_SUBTOTAL; c.alignment = AL_RIGHT
 
-    ws_cf.row_dimensions[33].height = 19
-    ws_cf.cell(33, 1, "Cash & Equivalents — Beginning of Period").font = F_FORMULA
-    ws_cf.cell(33, 2, "CAD M").alignment = AL_CENTER
-    # Historical Beg Cash: FY23A 451, FY24A =C34 (464), FY25A =D34 (739), LTM Q3 26 Beg = 411 (Sep 30, 2025 per Q3 26 10-Q!)
-    ws_cf.cell(33, 3, 451).font = F_INPUT; ws_cf.cell(33, 3).fill = FILL_GREY; ws_cf.cell(33, 3).number_format = FMT_CURR; ws_cf.cell(33, 3).border = BDR_CELL
-    ws_cf.cell(33, 4, "=C34").font = F_FORMULA; ws_cf.cell(33, 4).number_format = FMT_CURR; ws_cf.cell(33, 4).border = BDR_CELL
-    ws_cf.cell(33, 5, "=D34").font = F_FORMULA; ws_cf.cell(33, 5).number_format = FMT_CURR; ws_cf.cell(33, 5).border = BDR_CELL
-    ws_cf.cell(33, 6, 411).font = F_INPUT; ws_cf.cell(33, 6).number_format = FMT_CURR; ws_cf.cell(33, 6).border = BDR_CELL
+    ws_cf.row_dimensions[34].height = 19
+    ws_cf.cell(34, 1, "Cash & Equivalents — Beginning of Period").font = F_FORMULA
+    ws_cf.cell(34, 2, "CAD M").alignment = AL_CENTER
+    ws_cf.cell(34, 3, 451).font = F_INPUT; ws_cf.cell(34, 3).fill = FILL_GREY; ws_cf.cell(34, 3).number_format = FMT_CURR; ws_cf.cell(34, 3).border = BDR_CELL
+    ws_cf.cell(34, 4, "=C35").font = F_FORMULA; ws_cf.cell(34, 4).number_format = FMT_CURR; ws_cf.cell(34, 4).border = BDR_CELL
+    ws_cf.cell(34, 5, "=D35").font = F_FORMULA; ws_cf.cell(34, 5).number_format = FMT_CURR; ws_cf.cell(34, 5).border = BDR_CELL
+    ws_cf.cell(34, 6, 411).font = F_INPUT; ws_cf.cell(34, 6).number_format = FMT_CURR; ws_cf.cell(34, 6).border = BDR_CELL
     for ci in PROJ_COLS:
         prev_col = get_column_letter(5 if ci == 7 else ci - 1)
-        c = ws_cf.cell(33, ci, f"={prev_col}34")
+        c = ws_cf.cell(34, ci, f"={prev_col}35")
         c.font = F_FORMULA; c.number_format = FMT_CURR; c.border = BDR_CELL; c.alignment = AL_RIGHT
 
-    ws_cf.row_dimensions[34].height = 21
-    ws_cf.cell(34, 1, "Cash & Equivalents — End of Period").font = F_FORMULA_B
-    ws_cf.cell(34, 2, "CAD M").alignment = AL_CENTER
+    ws_cf.row_dimensions[35].height = 21
+    ws_cf.cell(35, 1, "Cash & Equivalents — End of Period").font = F_FORMULA_B
+    ws_cf.cell(35, 2, "CAD M").alignment = AL_CENTER
     for ci in range(3, 13):
         col = get_column_letter(ci)
-        c = ws_cf.cell(34, ci, f"={col}33+{col}32")
+        c = ws_cf.cell(35, ci, f"={col}34+{col}33")
         c.font = F_FORMULA_B; c.fill = FILL_MEDBLUE; c.number_format = FMT_CURR; c.border = BDR_TOTAL; c.alignment = AL_RIGHT
-    ws_cf.cell(34, 1).fill = FILL_MEDBLUE; ws_cf.cell(34, 1).border = BDR_TOTAL
-    # Check LTM Ending Cash: 411 + (5776 - 2776 - 3012) = 411 - 12 = 399!! MATCHES Q3 2026 BS CASH C$399M EXACTLY!!
+    ws_cf.cell(35, 1).fill = FILL_MEDBLUE; ws_cf.cell(35, 1).border = BDR_TOTAL
 
-    # Section 4: CapEx % of Revenue Driver (Row 38)
-    add_section_hdr(ws_cf, 36, "4. CAPITAL EXPENDITURE DRIVERS [ASSUMPTION]", 12)
-    style_col_headers(ws_cf, 37, PERIOD_HEADERS)
-    ws_cf.row_dimensions[38].height = 19
-    ws_cf.cell(38, 1, "Base CapEx % of Revenue").font = F_FORMULA_I; ws_cf.cell(38, 1).border = BDR_CELL
-    ws_cf.cell(38, 2, "%").alignment = AL_CENTER; ws_cf.cell(38, 2).border = BDR_CELL
+    # Section 4: CapEx % of Revenue Driver (Row 39)
+    add_section_hdr(ws_cf, 37, "4. CAPITAL EXPENDITURE DRIVERS [ASSUMPTION]", 12)
+    style_col_headers(ws_cf, 38, PERIOD_HEADERS)
+    ws_cf.row_dimensions[39].height = 19
+    ws_cf.cell(39, 1, "Base CapEx % of Revenue").font = F_FORMULA_I; ws_cf.cell(39, 1).border = BDR_CELL
+    ws_cf.cell(39, 2, "%").alignment = AL_CENTER; ws_cf.cell(39, 2).border = BDR_CELL
     for ci in [3, 4, 5, 6]:
         col = get_column_letter(ci)
-        c = ws_cf.cell(38, ci, f"=-{col}18/'Income Statement'!{col}8")
+        c = ws_cf.cell(39, ci, f"=-({col}18+{col}19)/'Income Statement'!{col}8")
         c.font = F_FORMULA_I; c.number_format = FMT_PCT; c.border = BDR_CELL; c.alignment = AL_RIGHT
-    # FY26E 16.2% (~C$2.65B guidance), stepping down toward C$2.75B-C$2.95B (~15.5% -> 13.5% of Rev)
     for pi, ci in enumerate(PROJ_COLS):
         val = [0.162, 0.155, 0.148, 0.142, 0.138, 0.134][pi]
-        c = ws_cf.cell(38, ci, val)
+        c = ws_cf.cell(39, ci, val)
         c.font = F_INPUT; c.fill = FILL_GREY; c.number_format = FMT_PCT; c.border = BDR_CELL; c.alignment = AL_RIGHT
         if ci == 7:
             set_comment(c, "[ASSUMPTION] Anchored to management FY26E CapEx guidance (~C$2.65B) and forward C$2.6B-C$2.8B steady-state envelope (Nov 17, 2026 Scotiabank Conf.).")
@@ -1488,7 +1490,7 @@ def build_workbook(out_path: str, include_task3: bool = True):
 
     # Row 7: Cash (=Cash Flow Statement Ending Cash!)
     write_bs_row(BS_CASH, "Cash and Cash Equivalents", [464, 739, 184, 399],
-                 lambda c, p, i: f"='Cash Flow Statement'!{c}34", is_link=True,
+                 lambda c, p, i: f"='Cash Flow Statement'!{c}35", is_link=True,
                  comment="Ties 1-to-1 to Cash Flow Statement Ending Cash (Q3 2026 10-Q: C$399M).")
     # Row 8: AR (=Revenue * DSO / 365; DSO Row 45)
     write_bs_row(BS_AR, "Accounts Receivable, net", [1887, 1968, 2029, 2245],
@@ -1515,7 +1517,7 @@ def build_workbook(out_path: str, include_task3: bool = True):
                  lambda c, p, i: f"={p}{BS_INVST}", comment="Source: Q3 2026 10-Q (C$533M). Included in DCF equity bridge.")
     # Properties (Net PP&E): Prior + (-CapEx) - (D&A - Intang Amort 80M/yr)
     write_bs_row(BS_PPE, "Properties (Net PP&E)", [51744, 56024, 55323, 57201],
-                 lambda c, p, i: f"={p}{BS_PPE}-'Cash Flow Statement'!{c}18-('Income Statement'!{c}15-80)", is_link=True)
+                 lambda c, p, i: f"={p}{BS_PPE}-'Cash Flow Statement'!{c}18-'Cash Flow Statement'!{c}19-('Income Statement'!{c}15-80)", is_link=True)
     write_bs_row(BS_GW, "Goodwill", [17729, 19350, 18436, 19081],
                  lambda c, p, i: f"={p}{BS_GW}")
     write_bs_row(BS_INTANG, "Intangible Assets", [2974, 3146, 2911, 2947],
@@ -1558,9 +1560,9 @@ def build_workbook(out_path: str, include_task3: bool = True):
                  lambda c, p, i: f"={p}{BS_PENS_L}")
     write_bs_row(BS_OLTL, "Other Long-Term Liabilities", [797, 867, 815, 891],
                  lambda c, p, i: f"={p}{BS_OLTL}")
-    # Long-Term Debt = Prior LT Debt + CF Net Debt Issuance (Row 28)
+    # Long-Term Debt = Prior LT Debt + CF Net Debt Issuance (Row 29)
     write_bs_row(BS_LTDEBT, "Long-Term Debt", [19351, 19804, 19948, 22233],
-                 lambda c, p, i: f"={p}{BS_LTDEBT}+'Cash Flow Statement'!{c}28", is_link=True,
+                 lambda c, p, i: f"={p}{BS_LTDEBT}+'Cash Flow Statement'!{c}29", is_link=True,
                  comment="Q3 2026 10-Q: C$22,233M non-current debt; Total Gross Debt = C$25,846M.")
     # Deferred Income Taxes = Prior DTL + CF Deferred Income Taxes (Row 9)
     write_bs_row(BS_DTL, "Deferred Income Taxes", [11052, 11974, 11829, 12265],
@@ -1577,21 +1579,14 @@ def build_workbook(out_path: str, include_task3: bool = True):
 
     # Section 3: Shareholders' Equity
     add_section_hdr(ws_bs, 30, "3. SHAREHOLDERS' EQUITY & BALANCE CHECK", 12)
-    # Historical Share Capital (computed exact from Total Common Eq - APIC - AOCI - RE):
-    # FY23A: 41492 - 88 - (-618) - 16420 = 25602
-    # FY24A: 47892 - 94 - 2680 - 19429 = 25689
-    # FY25A: 45877 - 105 - 1238 - 19783 = 24751 (matches Q3 26 10-Q BS Share Capital 24,751 EXACT!)
-    # Q3 26A: 24,057 (from Q3 26 10-Q!)
-    # Projected: Share Capital rolls forward with Option Issuance (+CF!27) and Share Repurchases (+CF!26, negative)!
-    # Wait: under Canadian GAAP/US GAAP NCIB cancellation, retired share carrying value reduces Share Capital (~28%) and excess over carrying value reduces Retained Earnings (~72%) — splitting CF!26 as 30% Share Capital & 70% Retained Earnings keeps BOTH lines positive and realistic while preserving 100% exact Equity identity!
     write_bs_row(BS_SHCAP, "Share Capital (Common Shares)", [25602, 25689, 24751, 24057],
-                 lambda c, p, i: f"={p}{BS_SHCAP}+'Cash Flow Statement'!{c}27+0.30*'Cash Flow Statement'!{c}26", is_link=True)
+                 lambda c, p, i: f"={p}{BS_SHCAP}+'Cash Flow Statement'!{c}28+0.30*'Cash Flow Statement'!{c}27", is_link=True)
     write_bs_row(BS_APIC, "Additional Paid-In Capital", [88, 94, 105, 114],
                  lambda c, p, i: f"={p}{BS_APIC}+'Cash Flow Statement'!{c}8", is_link=True)
     write_bs_row(BS_AOCI, "Accumulated Other Comprehensive Income (Loss)", [-618, 2680, 1238, 2366],
                  lambda c, p, i: f"={p}{BS_AOCI}")
     write_bs_row(BS_RE, "Retained Earnings", [16420, 19429, 19783, 19242],
-                 lambda c, p, i: f"={p}{BS_RE}+'Income Statement'!{c}33+'Cash Flow Statement'!{c}25+0.70*'Cash Flow Statement'!{c}26", is_link=True)
+                 lambda c, p, i: f"={p}{BS_RE}+'Income Statement'!{c}33+'Cash Flow Statement'!{c}26+0.70*'Cash Flow Statement'!{c}27", is_link=True)
 
     ws_bs.row_dimensions[BS_COM_EQ].height = 20
     ws_bs.cell(BS_COM_EQ, 1, "Total Controlling Shareholders' Equity").font = F_FORMULA_B
@@ -1679,7 +1674,7 @@ def build_workbook(out_path: str, include_task3: bool = True):
         (26, "GAAP EBITDA", "CAD M", FMT_CURR, "'Income Statement'!{c}21"),
         (27, "GAAP Diluted EPS", "CAD/sh", FMT_EPS, "'Income Statement'!{c}36"),
         (28, "Core Adjusted Diluted EPS", "CAD/sh", FMT_EPS, "'Income Statement'!{c}43"),
-        (29, "Levered Free Cash Flow", "CAD M", FMT_CURR, "'Cash Flow Statement'!{c}21"),
+        (29, "Levered Free Cash Flow", "CAD M", FMT_CURR, "'Cash Flow Statement'!{c}22"),
         (30, "Net Debt / GAAP EBITDA", "x", FMT_MULT, "'Balance Sheet'!{c}43"),
     ]
     src_cols = ["E", "F", "G", "H", "I", "J", "K", "L"]

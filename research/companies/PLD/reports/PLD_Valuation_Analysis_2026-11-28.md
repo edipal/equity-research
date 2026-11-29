@@ -57,7 +57,9 @@ In accordance with institutional REIT steady-state DCF conventions, explicit Con
 | DCF Line Item ($M) | FY2026E | FY2027E | FY2028E | FY2029E | FY2030E |
 |---|---:|---:|---:|---:|---:|
 | Total Consolidated Revenue | $9,556.6 | $10,346.2 | $11,163.0 | $11,982.8 | $12,819.1 |
-| Operating Income incl. Dev Gains (EBIT) | $4,321.7 | $4,890.9 | $5,383.0 | $5,876.2 | $6,383.0 |
+| GAAP Operating Income (IS Row 21) | $4,741.7 | $5,190.9 | $5,683.0 | $6,176.2 | $6,683.0 |
+| Less: Non-Recurring Other Disposition Gains | ($420.0) | ($300.0) | ($300.0) | ($300.0) | ($300.0) |
+| Recurring Core EBIT incl. Dev Gains (DCF Basis) | $4,321.7 | $4,890.9 | $5,383.0 | $5,876.2 | $6,383.0 |
 | Less: Cash Income Taxes (6.0%) | ($259.3) | ($293.5) | ($323.0) | ($352.6) | ($383.0) |
 | **NOPAT** | **$4,062.4** | **$4,597.4** | **$5,060.1** | **$5,523.6** | **$6,000.0** |
 | Plus: Depreciation & Amortization | $2,863.4 | $3,018.4 | $3,142.2 | $3,269.9 | $3,398.3 |

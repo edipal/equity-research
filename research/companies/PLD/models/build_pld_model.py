@@ -466,8 +466,8 @@ for col_i in range(2, 12):
     cl = get_column_letter(col_i)
     put(ws_is, 16, col_i, f"=SUM({cl}11:{cl}15)", F_BLK_B, FMT_CURR, FILL_GREY, B_SUB)
 
-# Row 17: Operating Income before Gains on Real Estate Transactions
-put(ws_is, 17, 1, "Operating Income before Gains on Real Estate Transactions", F_BLK_B, align=AL_L, fill=FILL_LTBLUE, border=B_SUB)
+# Row 17: Property & Strategic Capital Net Operating Profit (Before Gains)
+put(ws_is, 17, 1, "Property & Strategic Capital Net Operating Profit (Before Gains)", F_BLK_B, align=AL_L, fill=FILL_LTBLUE, border=B_SUB)
 put(ws_is, 18, 1, "  Operating Margin ex-Gains (%)", F_BLK_I, align=AL_L)
 for col_i in range(2, 12):
     cl = get_column_letter(col_i)
