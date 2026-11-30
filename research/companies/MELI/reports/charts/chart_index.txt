@@ -1,0 +1,25 @@
+MERCADOLIBRE, INC. (NASDAQ: MELI) — CHART INDEX (TASK 4)
+Generated: 2026-11-28 | Resolution: 300 DPI PNG | Total Charts: 18
+========================================================================================
+Figure 1   | chart_01_stock_price_performance.png                 | MELI 2-Year Stock Price Performance vs. S&P 500 & Nasdaq
+Figure 2   | chart_02_revenue_and_growth.png                      | Consolidated Net Revenues & YoY Growth Trajectory (FY23A–FY31E)
+Figure 3   | chart_03_revenue_by_product_stacked_area.png         | Revenue by Product & Business Vertical Stacked Area (FY23A–FY31E)
+Figure 4   | chart_04_revenue_by_geography_stacked_bar.png        | Revenue by Geographic Segment Stacked Bar (FY23A–FY31E)
+Figure 5   | chart_05_segment_direct_contribution.png             | Geographic Segment Direct Contribution & Margins (9M'25 vs 9M'26)
+Figure 6   | chart_06_gmv_and_take_rate.png                       | Gross Merchandise Volume (GMV) & Implied Commerce Take Rate
+Figure 7   | chart_07_tpv_and_fintech_scale.png                   | Mercado Pago TPV Trajectory & Ecosystem User Scale
+Figure 8   | chart_08_credit_portfolio_composition.png            | Mercado Crédito Gross Portfolio Composition (FY24A–Q3'26A)
+Figure 9   | chart_09_nimal_and_provisions_jcurve.png             | Credit Card J-Curve: Consolidated NIMAL vs. Provisions % of Revenue
+Figure 10  | chart_10_gross_and_ebit_margin_inflection.png        | Gross, Adjusted EBITDA & GAAP EBIT Margin Inflection (FY23A–FY31E)
+Figure 11  | chart_11_opex_operating_leverage.png                 | Operating Expense Leverage Drivers (% of Revenue, FY23A–FY31E)
+Figure 12  | chart_12_gaap_cfo_vs_adjusted_fcf.png                | GAAP CFO vs. MELI Adjusted Free Cash Flow & CapEx (FY23A–FY31E)
+Figure 13  | chart_13_balance_sheet_liquidity_debt_separation.png | Q3 2026 Balance Sheet Separation: Corporate vs. Fintech Ring-Fence
+Figure 14  | chart_14_scenario_comparison_rev_ebit.png            | Bear / Base / Bull Revenue & EBIT Margin Scenarios (FY26E–FY31E)
+Figure 15  | chart_15_eps_compounding_zero_dilution.png           | GAAP Diluted EPS Compounding Across Scenarios (FY23A–FY31E)
+Figure 16  | chart_16_peer_comps_growth_vs_multiple.png           | Peer Benchmarking: Growth vs. EV/Revenue & Forward P/E
+Figure 17  | chart_28_dcf_sensitivity_heatmap.png                 | Base Case DCF Sensitivity Heatmap: WACC vs. Terminal Growth Rate
+Figure 18  | chart_32_valuation_football_field.png                | Valuation Football Field & 12-Month Target Price Reconciliation
+========================================================================================
+Disclosure-Driven Omissions (Per No-Fabrication Rule):
+- Cohort-level buyer retention curves & private funding history omitted (public since 2007; granular annual buyer cohorts not disclosed in 10-K/10-Q).
+- Precedent M&A Transaction multiples omitted (0% target weight; no comparable $75B+ LatAm e-commerce/fintech control transactions).

@@ -1,0 +1,133 @@
+ADOBE INC. (NASDAQ: ADBE) — INITIATING COVERAGE CHART INDEX
+Date: November 28, 2026 | Resolution: 300 DPI PNG
+================================================================================
+Total Charts Generated: 20
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - ADBE 2-Year Stock Price Performance vs. S&P 500 & IGV
+    Section: Page 1 Summary
+    Source:  Yahoo Finance (2026-11-27)
+    Specs:   2747x1448 px @ 300 DPI (393.5 KB)
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Revenue & YoY Growth (FY2023A-FY2031E)
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2687x1448 px @ 300 DPI (241.6 KB)
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Customer Group & Stream (Stacked Area)
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2688x1508 px @ 300 DPI (201.6 KB)
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar)
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2688x1508 px @ 300 DPI (178.2 KB)
+
+05. chart_05_arr_rpo_trajectory.png
+    Title:   Figure 5 - Total Ending ARR & RPO Trajectory
+    Section: Company 101 / KPIs
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2688x1448 px @ 300 DPI (224.5 KB)
+
+06. chart_06_legacy_segments_mix.png
+    Title:   Figure 6 - Historical Legacy Segment Mix (FY2022A-FY2025A)
+    Section: Company 101
+    Source:  FY24 & FY25 10-K
+    Specs:   2450x1388 px @ 300 DPI (166.3 KB)
+
+07. chart_10_gross_and_operating_margins.png
+    Title:   Figure 7 - GAAP & Non-GAAP Margin Trajectory
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2688x1685 px @ 300 DPI (346.8 KB)
+
+08. chart_11_opex_intensity.png
+    Title:   Figure 8 - Operating Expense & SBC Intensity (% Revenue)
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2688x1447 px @ 300 DPI (245.1 KB)
+
+09. chart_12_fcf_and_capital_returns.png
+    Title:   Figure 9 - FCF, Share Repurchases & Share Count Contraction
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 10-Q, Model
+    Specs:   2746x1447 px @ 300 DPI (264.2 KB)
+
+10. chart_13_eps_gaap_vs_nongaap.png
+    Title:   Figure 10 - GAAP vs. Non-GAAP Diluted EPS Progression
+    Section: Financial Performance
+    Source:  FY25 10-K, Q3 Release, Model
+    Specs:   2688x1417 px @ 300 DPI (189.4 KB)
+
+11. chart_14_scenario_revenue_ebit.png
+    Title:   Figure 11 - Bear / Base / Bull Operating Scenarios
+    Section: Scenario Analysis
+    Source:  Model Scenarios Tab
+    Specs:   2866x1418 px @ 300 DPI (308.5 KB)
+
+12. chart_15_tam_breakdown.png
+    Title:   Figure 12 - $293B 2027E TAM Breakdown & Penetration
+    Section: Market Opportunity
+    Source:  Adobe Summit 2024, Q3 Release
+    Specs:   2806x1418 px @ 300 DPI (263.1 KB)
+
+13. chart_16_competitive_positioning.png
+    Title:   Figure 13 - Competitive Positioning (Scale vs. Growth)
+    Section: Competitive Landscape
+    Source:  Yahoo Finance (2026-11-27), TechCrunch
+    Specs:   2686x1477 px @ 300 DPI (281.9 KB)
+
+14. chart_26_debt_maturity_profile.png
+    Title:   Figure 14 - Debt Maturity Profile vs. Cash Liquidity
+    Section: Balance Sheet / Financial Health
+    Source:  Q3 FY26 10-Q Note 14
+    Specs:   2628x1358 px @ 300 DPI (210.3 KB)
+
+15. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 15 - DCF Sensitivity 5x5 Heatmap (WACC vs. g)
+    Section: Valuation Analysis
+    Source:  Model DCF Tab
+    Specs:   2169x1566 px @ 300 DPI (253.8 KB)
+
+16. chart_29_dcf_value_bridge.png
+    Title:   Figure 16 - DCF Value Bridge Waterfall ($B)
+    Section: Valuation Analysis
+    Source:  Model DCF Tab
+    Specs:   2747x1417 px @ 300 DPI (175.6 KB)
+
+17. chart_30_comps_growth_vs_multiple.png
+    Title:   Figure 17 - Peer Comps Scatter (EV/EBITDA vs. EBITDA Margin)
+    Section: Valuation Analysis
+    Source:  Model Comps Tab
+    Specs:   2628x1447 px @ 300 DPI (250.2 KB)
+
+18. chart_31_peer_multiples_comparison.png
+    Title:   Figure 18 - Peer Trading Multiples Bar Chart
+    Section: Valuation Analysis
+    Source:  Model Comps Tab
+    Specs:   2866x1448 px @ 300 DPI (220.3 KB)
+
+19. chart_32_valuation_football_field.png
+    Title:   Figure 19 - Valuation Football Field
+    Section: Valuation Analysis
+    Source:  Model Valuation Summary Tab
+    Specs:   2805x1567 px @ 300 DPI (268.0 KB)
+
+20. chart_33_scenario_target_prices.png
+    Title:   Figure 20 - Scenario Target Prices & Asymmetric Risk/Reward
+    Section: Valuation Analysis
+    Source:  Model Valuation Summary Tab
+    Specs:   2688x1388 px @ 300 DPI (192.9 KB)
+
+================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / LTV-CAC Waterfall: Omitted because Adobe does not disclose
+  customer cohort retention tables or standalone CAC in Form 10-K/10-Q filings.
+- Precedent Transactions Bar Chart: Omitted because ADBE (~$91B market cap) is not an
+  M&A takeover candidate (0% weight assigned to precedent transactions).
+- Street Consensus Target Distribution Histogram: Omitted to avoid fabricating individual
+  broker targets (summary consensus mean $266.91 across 33 analysts cited in prose).

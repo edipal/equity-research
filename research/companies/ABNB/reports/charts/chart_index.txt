@@ -1,0 +1,102 @@
+AIRBNB, INC. (NASDAQ: ABNB) — CHART INDEX (TASK 4)
+Generated: 2026-11-28 | Resolution: 300 DPI PNG | Total Charts: 18
+========================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - ABNB 24-Month Stock Price vs. S&P 500
+    Section: Page 1 Summary
+    Source:  Yahoo Finance (2026-11-27) (324 KB)
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Revenue & YoY Growth
+    Section: Financial Performance
+    Source:  10-K/10-Q & Income Statement tab (278 KB)
+
+03. chart_03_gbv_nights_and_take_rate.png
+    Title:   Figure 3 - GBV, Nights Booked & Implied Take Rate
+    Section: Financial Performance (Core)
+    Source:  Revenue Model tab (334 KB)
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (US vs. International)
+    Section: Financial Performance (Core)
+    Source:  Revenue Model tab (211 KB)
+
+05. chart_05_regional_gbv_and_adr_mix.png
+    Title:   Figure 5 - FY2025 Regional Nights, GBV & ADR Mix
+    Section: Company 101 / Regional
+    Source:  FY2025 10-K Item 7 (224 KB)
+
+06. chart_06_company_milestones_timeline.png
+    Title:   Figure 6 - Company Milestones Timeline (2007-2026)
+    Section: Company 101
+    Source:  SEC Filings (185 KB)
+
+07. chart_07_governance_voting_power.png
+    Title:   Figure 7 - Dual-Class Voting vs. Economic Ownership
+    Section: Governance
+    Source:  2026 DEF 14A (213 KB)
+
+08. chart_10_gross_margin_and_opex_leverage.png
+    Title:   Figure 8 - Gross Margin & OpEx Leverage
+    Section: Financial Performance
+    Source:  Income Statement tab (329 KB)
+
+09. chart_11_gaap_ebit_vs_adj_ebitda_margins.png
+    Title:   Figure 9 - GAAP EBIT vs. Adj EBITDA & SBC Wedge
+    Section: Financial Performance
+    Source:  Income Statement tab (274 KB)
+
+10. chart_12_fcf_vs_sbc_adjusted_fcf.png
+    Title:   Figure 10 - Reported FCF vs. Economic FCF Less SBC
+    Section: Financial Performance
+    Source:  Cash Flow Statement tab (257 KB)
+
+11. chart_13_balance_sheet_cash_vs_customer_float.png
+    Title:   Figure 11 - Corporate Cash vs. Customer Float & Debt
+    Section: Balance Sheet
+    Source:  Balance Sheet tab (194 KB)
+
+12. chart_14_scenarios_revenue_and_ebit.png
+    Title:   Figure 12 - Bear/Base/Bull Scenarios & Targets
+    Section: Scenario Analysis
+    Source:  Scenarios & Valuation Summary tabs (304 KB)
+
+13. chart_15_tam_sam_penetration.png
+    Title:   Figure 13 - Global TAM / SAM & Airbnb Penetration
+    Section: Market Opportunity
+    Source:  Task 1 TAM & Q3 26 10-Q (222 KB)
+
+14. chart_16_capital_allocation_buybacks_shares.png
+    Title:   Figure 14 - Share Repurchases & Diluted Shares
+    Section: Capital Allocation
+    Source:  CF & IS tabs (297 KB)
+
+15. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 15 - DCF 5x5 Sensitivity Heatmap (WACC x g)
+    Section: Valuation (Core)
+    Source:  DCF tab (245 KB)
+
+16. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 16 - DCF Value Bridge Waterfall
+    Section: Valuation
+    Source:  DCF tab (177 KB)
+
+17. chart_30_comps_growth_vs_multiple.png
+    Title:   Figure 17 - Comparable Companies Growth & Multiples
+    Section: Valuation
+    Source:  Comparable Companies tab (222 KB)
+
+18. chart_32_valuation_football_field.png
+    Title:   Figure 18 - Valuation Football Field
+    Section: Valuation (Core)
+    Source:  Valuation Summary tab (295 KB)
+
+========================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Revenue by Product/Segment Stacked Area: Airbnb reports as a single operating and reportable
+  segment under ASC 280 (FY2025 10-K Note 17) and does not disaggregate revenue across Stays,
+  Experiences, Services, or Hotels. Replaced with chart_03_gbv_nights_and_take_rate.png showing
+  primary disclosed marketplace drivers (GBV, Nights & Seats Booked, Implied Take Rate).
+- Customer Cohort Retention / LTV-CAC Charts: Not disclosed in SEC filings; omitted rather than fabricated.
+- Precedent M&A Transactions Chart: Omitted (0% weight) given founder 80.6% voting control and $110B scale.

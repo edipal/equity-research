@@ -1,0 +1,34 @@
+SERVICENOW, INC. (NYSE: NOW) — INITIATING COVERAGE CHART INDEX (2026-11-28)
+==========================================================================
+Total Charts Generated: 22 (All 300 DPI PNG, verified via Pillow)
+Model Source: research/companies/NOW/models/NOW_Financial_Model_2026-11-28.xlsx (recalculated cached values)
+
+GENERATED CHARTS:
+  Figure 01 | chart_01_stock_price_performance.png           | Page 1 Summary                 | 2609x1589px (452 KB) | Yahoo Finance (2026-11-27)
+  Figure 02 | chart_02_revenue_and_growth.png                | Financial Analysis             | 2610x1415px (253 KB) | SEC 10-K/10-Q & Draft Model
+  Figure 03 | chart_03_revenue_by_product_stacked_area.png   | Financial Analysis             | 2610x1417px (195 KB) | SEC 10-K/10-Q & Revenue Model
+  Figure 04 | chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis             | 2610x1415px (178 KB) | SEC 10-K/10-Q & Revenue Model
+  Figure 05 | chart_05_rpo_and_crpo_growth.png               | Company 101 / KPIs             | 2610x1388px (174 KB) | SEC 10-K/10-Q & Revenue Model
+  Figure 06 | chart_06_large_acv_customers_and_renewal.png   | Company 101 / Customers        | 2430x1330px (213 KB) | SEC 10-K/10-Q
+  Figure 07 | chart_07_ma_capital_deployment.png             | Company History / M&A          | 2492x1330px (191 KB) | SEC 10-K & Q3 2026 10-Q Note 5
+  Figure 08 | chart_08_gross_margin_dynamics.png             | Financial Analysis             | 2550x1359px (265 KB) | Income Statement Tab
+  Figure 09 | chart_09_gaap_vs_nongaap_operating_margin.png  | Financial Analysis             | 2610x1417px (262 KB) | Income Statement Tab
+  Figure 10 | chart_10_opex_operating_leverage.png           | Financial Analysis             | 2610x1388px (245 KB) | Income Statement Tab
+  Figure 11 | chart_11_ebitda_margin_trajectory.png          | Financial Analysis             | 2610x1388px (230 KB) | Income Statement Tab
+  Figure 12 | chart_12_fcf_reconciliation_sbc.png            | Financial Analysis             | 2610x1388px (173 KB) | Cash Flow Statement Tab
+  Figure 13 | chart_13_rule_of_50_dashboard.png              | Financial Analysis             | 2549x1359px (240 KB) | IS & CF Tabs
+  Figure 14 | chart_14_balance_sheet_net_debt_shift.png      | Financial Analysis / Balance Sheet | 2610x1387px (216 KB) | Balance Sheet Tab
+  Figure 15 | chart_15_tam_expansion_pillars.png             | Market Opportunity (TAM)       | 2538x1330px (240 KB) | Task 1 TAM Sizing [ASSUMPTION]
+  Figure 16 | chart_16_scenario_revenue_ebit_comparison.png  | Scenario Analysis              | 2789x1359px (331 KB) | Scenarios Tab
+  Figure 17 | chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF                | 2143x1504px (248 KB) | DCF Tab (Live 5x5 Grid)
+  Figure 18 | chart_29_dcf_value_bridge_waterfall.png        | Valuation — DCF                | 2670x1417px (164 KB) | DCF & Balance Sheet Tabs
+  Figure 19 | chart_30_comps_growth_vs_multiple.png          | Valuation — Comps              | 2522x1475px (243 KB) | Comparable Companies Tab
+  Figure 20 | chart_31_peer_multiples_comparison.png         | Valuation — Comps              | 2786x1417px (217 KB) | Comparable Companies Tab
+  Figure 21 | chart_32_valuation_football_field.png          | Valuation Summary              | 2674x1533px (291 KB) | Valuation Summary Tab
+  Figure 22 | chart_33_bear_base_bull_targets.png            | Valuation Summary              | 2490x1358px (179 KB) | Valuation Summary Tab
+
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+  - Revenue by 4 Workflow Areas (Technology / CRM & Industry / Core Business / Creator): Omitted — exact dollar split not disclosed in FY2025 10-K or Q3 2026 10-Q (Chart 03 uses disclosed ASC 606 Subscription vs. Professional Services).
+  - Private Funding Rounds / Cap Table History: Omitted — ServiceNow has been public on NYSE since June 2012.
+  - Granular Customer Logo Churn / Cohort Revenue Tables: Omitted — only >$5M ACV count (680) and 98% gross renewal rate are disclosed in SEC filings (captured in Chart 06).
+  - Street Target Price Distribution: Omitted — paid sell-side consensus distribution feed not connected.

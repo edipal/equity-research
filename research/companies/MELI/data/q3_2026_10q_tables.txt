@@ -1,0 +1,864 @@
+
+--- TABLE #7 [matched: ['total current assets', 'loans receivable', 'loans payable']] (52 rows) ---
+September 30, 2026 | December 31, 2025
+Assets
+Current assets:
+Cash and cash equivalents | 4,162 | 3,670
+Restricted cash and cash equivalents | 14,559 | 9,867
+Short-term investments | 3,213 | 2,629
+Accounts receivable, net | 439 | 369
+Credit card receivables and other means of payments, net | 9,055 | 6,893
+Loans receivable, net of allowances of $ 4,710 and $ 3,057 | 12,451 | 8,855
+Inventories | 1,028 | 570
+Other assets | 1,204 | 720
+Total current assets | 46,111 | 33,573
+Non-current assets:
+Long-term investments | 1,456 | 1,764
+Credit card receivables and other means of payments, net | 145 | 153
+Loans receivable, net of allowances of $ 134 and $ 86 | 589 | 510
+Property and equipment, net | 2,998 | 2,303
+Operating lease right-of-use assets | 2,932 | 2,201
+Goodwill | 172 | 163
+Intangible assets, net | 11 | 33
+Deferred tax assets | 2,402 | 1,541
+Other assets | 438 | 426
+Total non-current assets | 11,143 | 9,094
+Total assets | 57,254 | 42,667
+Liabilities
+Current liabilities:
+Accounts payable and accrued expenses | 6,231 | 4,502
+Funds payable to customers | 17,400 | 13,029
+Amounts payable due to credit and debit card transactions | 5,464 | 3,584
+Salaries and social security payable | 1,034 | 916
+Taxes payable | 1,221 | 1,140
+Loans payable and other financial liabilities | 6,909 | 4,623
+Operating lease liabilities | 599 | 430
+Other liabilities | 564 | 409
+Total current liabilities | 39,422 | 28,633
+Non-current liabilities:
+Amounts payable due to credit and debit card transactions | 165 | 187
+Loans payable and other financial liabilities | 6,281 | 4,570
+Operating lease liabilities | 2,365 | 1,769
+Deferred tax liabilities | 385 | 372
+Other liabilities | 436 | 388
+Total non-current liabilities | 9,632 | 7,286
+Total liabilities | 49,054 | 35,919
+Commitments and contingencies (Note 8)
+Equity
+Common stock, $ 0.001 par value, 110,000,000 shares authorized, 50,696,802 and 50,697,182 shares issued and outstanding | — | —
+Additional paid-in capital | 1,772 | 1,771
+Treasury stock, 226,593 and 225,931 shares | ( 313 ) | ( 312 )
+Retained earnings | 7,140 | 5,809
+Accumulated other comprehensive loss | ( 399 ) | ( 520 )
+Total equity | 8,200 | 6,748
+Total liabilities and equity | 57,254 | 42,667
+
+--- TABLE #9 [matched: ['net revenues and financial income']] (21 rows) ---
+Nine Months Ended September 30, | Three Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Net service revenues and financial income | 25,612 | 17,760 | 9,205 | 6,476
+Net product revenues | 4,152 | 2,374 | 1,545 | 933
+Net revenues and financial income | 29,764 | 20,134 | 10,750 | 7,409
+Cost of net revenues and financial expenses | ( 17,359 ) | ( 11,060 ) | ( 6,366 ) | ( 4,200 )
+Gross profit | 12,405 | 9,074 | 4,384 | 3,209
+Operating expenses:
+Product and technology development | ( 2,173 ) | ( 1,685 ) | ( 745 ) | ( 567 )
+Sales and marketing | ( 3,356 ) | ( 2,183 ) | ( 1,243 ) | ( 833 )
+Provision for doubtful accounts | ( 3,862 ) | ( 2,108 ) | ( 1,342 ) | ( 815 )
+General and administrative | ( 1,044 ) | ( 786 ) | ( 378 ) | ( 270 )
+Total operating expenses | ( 10,435 ) | ( 6,762 ) | ( 3,708 ) | ( 2,485 )
+Income from operations | 1,970 | 2,312 | 676 | 724
+Other income (expenses):
+Interest income and other financial gains, net | 112 | 130 | 55 | 49
+Interest expense and other financial losses | ( 185 ) | ( 110 ) | ( 58 ) | ( 35 )
+Foreign currency losses, net | ( 111 ) | ( 274 ) | ( 72 ) | ( 102 )
+Net income before income tax expense | 1,786 | 2,058 | 601 | 636
+Income tax expense | ( 455 ) | ( 620 ) | ( 153 ) | ( 215 )
+Net income | 1,331 | 1,438 | 448 | 421
+
+--- TABLE #10 [matched: ['diluted']] (8 rows) ---
+Nine Months Ended September 30, | Three Months Ended September 30,
+2026 | 2025 | 2026 | 2025
+Basic earnings per share
+Basic net income available to shareholders per common share | 26.25 | 28.37 | 8.83 | 8.32
+Weighted average of outstanding common shares | 50,697,115 | 50,697,338 | 50,696,994 | 50,697,265
+Diluted earnings per share
+Diluted net income available to shareholders per common share | 26.25 | 28.37 | 8.83 | 8.32
+Weighted average of outstanding common shares | 50,697,234 | 50,697,344 | 50,697,106 | 50,697,284
+
+--- TABLE #14 [matched: ['stock-based']] (14 rows) ---
+Common stock | Additional paid-in capital | Treasury Stock | Retained Earnings | Accumulated other comprehensive loss | Total Equity
+Shares | Amount
+Balance as of December 31, 2025 | 50 | — | 1,771 | ( 312 ) | 5,809 | ( 520 ) | 6,748
+Net income | — | — | — | — | 417 | — | 417
+Other comprehensive income | — | — | — | — | — | 116 | 116
+Balance as of March 31, 2026 | 50 | — | 1,771 | ( 312 ) | 6,226 | ( 404 ) | 7,281
+Stock-based compensation — restricted shares issued | — | — | 1 | — | — | — | 1
+Common Stock repurchased | — | — | — | ( 1 ) | — | — | ( 1 )
+Net income | — | — | — | — | 466 | — | 466
+Other comprehensive income | — | — | — | — | — | 87 | 87
+Balance as of June 30, 2026 | 50 | — | 1,772 | ( 313 ) | 6,692 | ( 317 ) | 7,834
+Net income | — | — | — | — | 448 | — | 448
+Other comprehensive loss | — | — | — | — | — | ( 82 ) | ( 82 )
+Balance as of September 30, 2026 | 50 | — | 1,772 | ( 313 ) | 7,140 | ( 399 ) | 8,200
+
+--- TABLE #15 [matched: ['stock-based']] (14 rows) ---
+Common stock | Additional paid-in capital | Treasury Stock | Retained Earnings | Accumulated other comprehensive loss | Total Equity
+Shares | Amount
+Balance as of December 31, 2024 | 50 | — | 1,770 | ( 311 ) | 3,812 | ( 920 ) | 4,351
+Net income | — | — | — | — | 494 | — | 494
+Other comprehensive income | — | — | — | — | — | 159 | 159
+Balance as of March 31, 2025 | 50 | — | 1,770 | ( 311 ) | 4,306 | ( 761 ) | 5,004
+Net income | — | — | — | — | 523 | — | 523
+Other comprehensive income | — | — | — | — | — | 186 | 186
+Balance as of June 30, 2025 | 50 | — | 1,770 | ( 311 ) | 4,829 | ( 575 ) | 5,713
+Stock-based compensation — restricted shares issued | — | — | 1 | — | — | — | 1
+Common Stock repurchased | — | — | — | ( 1 ) | — | — | ( 1 )
+Net income | — | — | — | — | 421 | — | 421
+Other comprehensive income | — | — | — | — | — | 84 | 84
+Balance as of September 30, 2025 | 50 | — | 1,771 | ( 312 ) | 5,250 | ( 491 ) | 6,218
+
+--- TABLE #17 [matched: ['operating activities', 'loans receivable', 'loans payable']] (44 rows) ---
+Nine Months Ended September 30,
+2026 | 2025
+Cash flows from operations:
+Net income | 1,331 | 1,438
+Adjustments to reconcile net income to net cash provided by operating activities:
+Unrealized foreign currency (gains) losses, net | ( 3 ) | 297
+Depreciation and amortization | 844 | 580
+Accrued interest, financial income and other revenues | ( 1,117 ) | ( 850 )
+Non-cash interest expense and amortization of debt issuance costs and other charges | 286 | 271
+Provision for doubtful accounts | 3,862 | 2,108
+Provision for contingencies | 126 | 71
+Results on derivative instruments | 204 | 96
+Results on digital assets at fair value | — | ( 13 )
+Long term retention program (“LTRP”) accrued compensation | 235 | 252
+Deferred income taxes | ( 794 ) | ( 310 )
+Changes in assets and liabilities:
+Receivables | ( 2,173 ) | ( 1,103 )
+Inventories | ( 444 ) | ( 187 )
+Other assets | ( 434 ) | ( 234 )
+Payables and accrued expenses | 1,612 | 718
+Funds payable to customers | 3,816 | 2,607
+Amounts payable due to credit and debit card transactions | 1,648 | 766
+Other liabilities | ( 33 ) | 256
+Operating lease liabilities | ( 403 ) | ( 276 )
+Interest received from investments | 124 | 420
+Net cash provided by operating activities | 8,687 | 6,907
+Cash flows from investing activities:
+Purchases of investments | ( 10,493 ) | ( 9,883 )
+Proceeds from sale and maturity of investments | 10,340 | 11,242
+Proceeds from settlements of derivative instruments | 28 | 3
+Payments from settlements of derivative instruments | ( 156 ) | ( 38 )
+Changes in loans receivable, net | ( 6,212 ) | ( 4,586 )
+Investments in property and equipment, intangible assets and intangible assets at fair value | ( 1,215 ) | ( 916 )
+Net cash used in investing activities | ( 7,708 ) | ( 4,178 )
+Cash flows from financing activities:
+Proceeds from loans payable and other financial liabilities | 55,676 | 30,703
+Payments on loans payable and other financing liabilities | ( 51,816 ) | ( 29,140 )
+Payments of finance lease liabilities | ( 49 ) | ( 40 )
+Common Stock repurchased | ( 1 ) | ( 1 )
+Net cash provided by financing activities | 3,810 | 1,522
+Effect of exchange rate changes on cash, cash equivalents, restricted cash and cash equivalents | 395 | 249
+Net increase in cash, cash equivalents, restricted cash and cash equivalents | 5,184 | 4,500
+Cash, cash equivalents, restricted cash and cash equivalents, beginning of the period | 13,537 | 4,699
+Cash, cash equivalents, restricted cash and cash equivalents, end of the period | 18,721 | 9,199
+
+--- TABLE #27 [matched: ['securitization', 'restricted cash', 'brazil']] (20 rows) ---
+September 30, 2026 | December 31, 2025
+(In millions)
+Cash in bank accounts and digital wallets | 1,688 | 2,182
+Money market (1) | 1,377 | 856
+Time deposits | 989 | 570
+U.S. government debt securities | 88 | 46
+Foreign government debt securities | 20 | 16
+Total cash and cash equivalents | 4,162 | 3,670
+Securitization transactions (2) | 289 | 387
+Cash in bank accounts (Central Bank of Brazil mandatory guarantee) | 12,430 | 7,865
+Cash in bank accounts (Argentine Central Bank mandatory guarantee) | 354 | 394
+Cash in bank accounts (Mexican National Banking and Securities Commission mandatory guarantee) | 39 | 127
+Time deposits (Mexican National Banking and Securities Commission mandatory guarantee) | 907 | 682
+Cash in bank accounts (Chilean Commission for the Financial Market mandatory guarantee) | 406 | 288
+Time deposits (Chilean Commission for the Financial Market mandatory guarantee) | 45 | 44
+Money market (held for Meli Dólar holders) | 72 | 50
+Cash in bank accounts and digital wallets (held for Meli Dólar holders) | 14 | 12
+Other restricted cash and cash equivalents | 3 | 18
+Total restricted cash and cash equivalents | 14,559 | 9,867
+Total cash, cash equivalents, restricted cash and cash equivalents (3) | 18,721 | 13,537
+
+--- TABLE #29 [matched: ['securitization']] (15 rows) ---
+September 30, 2026 | December 31, 2025
+(In millions)
+U.S. government debt securities | 2,275 | 1,519
+Foreign government debt securities (1) | 237 | 817
+Foreign debt securities (2) | 169 | 146
+Time deposits (3) | 461 | 93
+Corporate debt securities | 71 | 54
+Total short-term investments | 3,213 | 2,629
+U.S. government debt securities | 407 | 463
+Foreign government debt securities (4) (5) | 484 | 836
+Securitization transactions (6) | — | 8
+Corporate debt securities | 429 | 345
+Equity securities at fair value | 79 | 59
+Equity securities held at cost | 57 | 53
+Total long-term investments | 1,456 | 1,764
+
+--- TABLE #31 [matched: ['loans receivable', 'credit card']] (8 rows) ---
+September 30, 2026
+Loans receivable | Allowance for doubtful accounts | Loans receivable, net
+(In millions)
+Merchant | 2,918 | ( 1,111 ) | 1,807
+Consumer | 6,062 | ( 2,112 ) | 3,950
+Credit cards | 8,467 | ( 1,592 ) | 6,875
+Asset-backed | 437 | ( 29 ) | 408
+Total | 17,884 | ( 4,844 ) | 13,040
+
+--- TABLE #32 [matched: ['loans receivable', 'credit card']] (8 rows) ---
+December 31, 2025
+Loans receivable | Allowance for doubtful accounts | Loans receivable, net
+(In millions)
+Merchant | 2,009 | ( 747 ) | 1,262
+Consumer | 4,559 | ( 1,271 ) | 3,288
+Credit cards | 5,656 | ( 1,107 ) | 4,549
+Asset-backed | 284 | ( 18 ) | 266
+Total | 12,508 | ( 3,143 ) | 9,365
+
+--- TABLE #34 [matched: ['credit card']] (8 rows) ---
+September 30, 2026
+Merchant | Consumer | Credit cards | Asset-backed | Total
+(In millions)
+Balance at beginning of year | 747 | 1,271 | 1,107 | 18 | 3,143
+Net charged to Net Income | 878 | 1,720 | 1,171 | 20 | 3,789
+Currency translation adjustments | 24 | 22 | 45 | 1 | 92
+Write-offs (1) | ( 538 ) | ( 901 ) | ( 731 ) | ( 10 ) | ( 2,180 )
+Balance at end of period | 1,111 | 2,112 | 1,592 | 29 | 4,844
+
+--- TABLE #35 [matched: ['credit card']] (8 rows) ---
+September 30, 2025
+Merchant | Consumer | Credit cards | Asset-backed | Total
+(In millions)
+Balance at beginning of year | 417 | 696 | 557 | 8 | 1,678
+Net charged to Net Income | 502 | 847 | 733 | 10 | 2,092
+Currency translation adjustments | 64 | 88 | 111 | 2 | 265
+Write-offs (1) | ( 315 ) | ( 517 ) | ( 369 ) | ( 4 ) | ( 1,205 )
+Balance at end of period | 668 | 1,114 | 1,032 | 16 | 2,830
+
+--- TABLE #40 [matched: ['brazil']] (13 rows) ---
+Nine Months Ended September 30, 2026
+Brazil | Mexico | Argentina | Chile | Colombia | Other countries | Total
+(In millions)
+Balance, beginning of the year | 62 | 44 | 14 | 35 | 6 | 2 | 163
+Business acquisitions | 7 | — | — | — | — | — | 7
+Currency translation adjustments | 3 | — | — | ( 2 ) | 1 | — | 2
+Balance, end of the period | 72 | 44 | 14 | 33 | 7 | 2 | 172
+Year Ended December 31, 2025
+Brazil | Mexico | Argentina | Chile | Colombia | Other countries | Total
+(In millions)
+Balance, beginning of the year | 56 | 39 | 14 | 33 | 5 | 2 | 149
+Currency translation adjustments | 6 | 5 | — | 2 | 1 | — | 14
+Balance, end of the year | 62 | 44 | 14 | 35 | 6 | 2 | 163
+
+--- TABLE #43 [matched: ['net revenues and financial income', 'segment', 'brazil']] (17 rows) ---
+Nine Months Ended September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Net service revenues and financial income | 13,531 | 5,890 | 5,034 | 1,157 | 25,612
+Net product revenues | 2,774 | 852 | 321 | 205 | 4,152
+Net revenues and financial income | 16,305 | 6,742 | 5,355 | 1,362 | 29,764
+Local operating expenses | ( 14,507 ) | ( 5,461 ) | ( 3,428 ) | ( 1,146 ) | ( 24,542 )
+Depreciation and amortization | ( 380 ) | ( 285 ) | ( 84 ) | ( 42 ) | ( 791 )
+Total segment costs | ( 14,887 ) | ( 5,746 ) | ( 3,512 ) | ( 1,188 ) | ( 25,333 )
+Direct contribution | 1,418 | 996 | 1,843 | 174 | 4,431
+Operating expenses and indirect costs of net revenues and financial expenses | ( 2,461 )
+Income from operations | 1,970
+Other income (expenses):
+Interest income and other financial gains, net | 112
+Interest expense and other financial losses | ( 185 )
+Foreign currency losses, net | ( 111 )
+Net income before income tax expense | 1,786
+
+--- TABLE #44 [matched: ['net revenues and financial income', 'segment', 'brazil']] (17 rows) ---
+Nine Months Ended September 30, 2025
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Net service revenues and financial income | 9,006 | 3,878 | 4,130 | 746 | 17,760
+Net product revenues | 1,558 | 501 | 220 | 95 | 2,374
+Net revenues and financial income | 10,564 | 4,379 | 4,350 | 841 | 20,134
+Local operating expenses | ( 8,730 ) | ( 3,417 ) | ( 2,409 ) | ( 690 ) | ( 15,246 )
+Depreciation and amortization | ( 276 ) | ( 172 ) | ( 60 ) | ( 35 ) | ( 543 )
+Total segment costs | ( 9,006 ) | ( 3,589 ) | ( 2,469 ) | ( 725 ) | ( 15,789 )
+Direct contribution | 1,558 | 790 | 1,881 | 116 | 4,345
+Operating expenses and indirect costs of net revenues and financial expenses | ( 2,033 )
+Income from operations | 2,312
+Other income (expenses):
+Interest income and other financial gains, net | 130
+Interest expense and other financial losses | ( 110 )
+Foreign currency losses, net | ( 274 )
+Net income before income tax expense | 2,058
+
+--- TABLE #46 [matched: ['net revenues and financial income', 'segment', 'brazil']] (17 rows) ---
+Three Months Ended September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Net service revenues and financial income | 4,952 | 2,120 | 1,710 | 423 | 9,205
+Net product revenues | 1,049 | 309 | 108 | 79 | 1,545
+Net revenues and financial income | 6,001 | 2,429 | 1,818 | 502 | 10,750
+Local operating expenses | ( 5,384 ) | ( 1,979 ) | ( 1,176 ) | ( 442 ) | ( 8,981 )
+Depreciation and amortization | ( 138 ) | ( 104 ) | ( 29 ) | ( 15 ) | ( 286 )
+Total segment costs | ( 5,522 ) | ( 2,083 ) | ( 1,205 ) | ( 457 ) | ( 9,267 )
+Direct contribution | 479 | 346 | 613 | 45 | 1,483
+Operating expenses and indirect costs of net revenues and financial expenses | ( 807 )
+Income from operations | 676
+Other income (expenses):
+Interest income and other financial gains, net | 55
+Interest expense and other financial losses | ( 58 )
+Foreign currency losses, net | ( 72 )
+Net income before income tax expense | 601
+
+--- TABLE #47 [matched: ['net revenues and financial income', 'segment', 'brazil']] (17 rows) ---
+Three Months Ended September 30, 2025
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Net service revenues and financial income | 3,374 | 1,460 | 1,371 | 271 | 6,476
+Net product revenues | 635 | 191 | 70 | 37 | 933
+Net revenues and financial income | 4,009 | 1,651 | 1,441 | 308 | 7,409
+Local operating expenses | ( 3,439 ) | ( 1,279 ) | ( 848 ) | ( 252 ) | ( 5,818 )
+Depreciation and amortization | ( 95 ) | ( 67 ) | ( 21 ) | ( 13 ) | ( 196 )
+Total segment costs | ( 3,534 ) | ( 1,346 ) | ( 869 ) | ( 265 ) | ( 6,014 )
+Direct contribution | 475 | 305 | 572 | 43 | 1,395
+Operating expenses and indirect costs of net revenues and financial expenses | ( 671 )
+Income from operations | 724
+Other income (expenses):
+Interest income and other financial gains, net | 49
+Interest expense and other financial losses | ( 35 )
+Foreign currency losses, net | ( 102 )
+Net income before income tax expense | 636
+
+--- TABLE #49 [matched: ['net revenues and financial income', 'commerce services', 'brazil']] (12 rows) ---
+Nine Months Ended September 30,
+Brazil | Mexico | Argentina | Other Countries (6) | Total
+2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+(In millions)
+Commerce services (1) | 7,065 | 4,876 | 3,264 | 2,334 | 1,590 | 1,272 | 751 | 505 | 12,670 | 8,987
+Commerce product sales (2) | 2,750 | 1,536 | 834 | 485 | 318 | 217 | 199 | 91 | 4,101 | 2,329
+Total commerce revenues | 9,815 | 6,412 | 4,098 | 2,819 | 1,908 | 1,489 | 950 | 596 | 16,771 | 11,316
+Financial services and income (3) | 2,664 | 1,997 | 1,041 | 599 | 2,156 | 1,938 | 371 | 232 | 6,232 | 4,766
+Credit revenues (4) | 3,802 | 2,133 | 1,585 | 945 | 1,288 | 920 | 35 | 9 | 6,710 | 4,007
+Fintech product sales (5) | 24 | 22 | 18 | 16 | 3 | 3 | 6 | 4 | 51 | 45
+Total fintech revenues | 6,490 | 4,152 | 2,644 | 1,560 | 3,447 | 2,861 | 412 | 245 | 12,993 | 8,818
+Total net revenues and financial income | 16,305 | 10,564 | 6,742 | 4,379 | 5,355 | 4,350 | 1,362 | 841 | 29,764 | 20,134
+
+--- TABLE #50 [matched: ['net revenues and financial income', 'commerce services', 'brazil']] (12 rows) ---
+Three Months Ended September 30,
+Brazil | Mexico | Argentina | Other Countries (6) | Total
+2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+(In millions)
+Commerce services (1) | 2,618 | 1,789 | 1,150 | 864 | 571 | 426 | 274 | 179 | 4,613 | 3,258
+Commerce product sales (2) | 1,041 | 627 | 303 | 185 | 107 | 69 | 77 | 35 | 1,528 | 916
+Total commerce revenues | 3,659 | 2,416 | 1,453 | 1,049 | 678 | 495 | 351 | 214 | 6,141 | 4,174
+Financial services and income (3) | 953 | 746 | 384 | 233 | 701 | 616 | 134 | 88 | 2,172 | 1,683
+Credit revenues (4) | 1,381 | 839 | 586 | 363 | 438 | 329 | 15 | 4 | 2,420 | 1,535
+Fintech product sales (5) | 8 | 8 | 6 | 6 | 1 | 1 | 2 | 2 | 17 | 17
+Total fintech revenues | 2,342 | 1,593 | 976 | 602 | 1,140 | 946 | 151 | 94 | 4,609 | 3,235
+Total net revenues and financial income | 6,001 | 4,009 | 2,429 | 1,651 | 1,818 | 1,441 | 502 | 308 | 10,750 | 7,409
+
+--- TABLE #51 [matched: ['brazil']] (6 rows) ---
+September 30, 2026
+Brazil | Mexico | Argentina | U.S. | Other Countries | Total
+(In millions)
+Property and equipment | 2,124 | 1,728 | 684 | 18 | 297 | 4,851
+Accumulated depreciation | ( 863 ) | ( 540 ) | ( 303 ) | ( 9 ) | ( 138 ) | ( 1,853 )
+Total property and equipment, net | 1,261 | 1,188 | 381 | 9 | 159 | 2,998
+
+--- TABLE #53 [matched: ['brazil']] (6 rows) ---
+December 31, 2025
+Brazil | Mexico | Argentina | U.S. | Other Countries | Total
+(In millions)
+Property and equipment | 1,583 | 1,341 | 552 | 10 | 241 | 3,727
+Accumulated depreciation | ( 644 ) | ( 403 ) | ( 250 ) | ( 8 ) | ( 119 ) | ( 1,424 )
+Total property and equipment, net | 939 | 938 | 302 | 2 | 122 | 2,303
+
+--- TABLE #54 [matched: ['brazil']] (6 rows) ---
+September 30, 2026
+Brazil | Mexico | Argentina | U.S. | Other Countries | Total
+(In millions)
+Right of use asset | 1,706 | 1,632 | 185 | 4 | 246 | 3,773
+Accumulated amortization | ( 376 ) | ( 341 ) | ( 54 ) | ( 2 ) | ( 68 ) | ( 841 )
+Total right of use asset, net | 1,330 | 1,291 | 131 | 2 | 178 | 2,932
+
+--- TABLE #55 [matched: ['brazil']] (6 rows) ---
+December 31, 2025
+Brazil | Mexico | Argentina | U.S. | Other Countries | Total
+(In millions)
+Right of use asset | 1,140 | 1,347 | 153 | 4 | 159 | 2,803
+Accumulated amortization | ( 262 ) | ( 243 ) | ( 44 ) | ( 1 ) | ( 52 ) | ( 602 )
+Total right of use asset, net | 878 | 1,104 | 109 | 3 | 107 | 2,201
+
+--- TABLE #56 [matched: ['brazil']] (6 rows) ---
+September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Goodwill and intangible assets | 95 | 49 | 23 | 75 | 242
+Accumulated amortization | ( 17 ) | ( 5 ) | ( 9 ) | ( 28 ) | ( 59 )
+Total goodwill and intangible assets, net | 78 | 44 | 14 | 47 | 183
+
+--- TABLE #57 [matched: ['brazil']] (6 rows) ---
+December 31, 2025
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Goodwill and intangible assets | 101 | 49 | 23 | 74 | 247
+Accumulated amortization | ( 12 ) | ( 5 ) | ( 8 ) | ( 26 ) | ( 51 )
+Total goodwill and intangible assets, net | 89 | 44 | 15 | 48 | 196
+
+--- TABLE #59 [matched: ['restricted cash']] (25 rows) ---
+Balances as of September 30, 2026 | Quoted Prices in active markets for identical Assets (Level 1) | Significant other observable inputs (Level 2) | Unobservable inputs (Level 3) | Balances as of December 31, 2025 | Quoted Prices in active markets for identical Assets (Level 1) | Significant other observable inputs (Level 2) | Unobservable inputs (Level 3)
+(In millions)
+Cash and Cash Equivalents:
+Money Market | 1,377 | 1,377 | — | — | 856 | 856 | — | —
+U.S. government debt securities (1) | 88 | 88 | — | — | 46 | 46 | — | —
+Foreign government debt securities (1) | 20 | 20 | — | — | 16 | 16 | — | —
+Restricted Cash and Cash Equivalents:
+Money Market (2) | 210 | 210 | — | — | 259 | 259 | — | —
+Foreign government debt securities (1) | — | — | — | — | 14 | 14 | — | —
+Investments:
+U.S. government debt securities (1) | 2,682 | 2,682 | — | — | 1,982 | 1,982 | — | —
+Foreign government debt securities (1) (3) | 721 | 721 | — | — | 1,661 | 1,661 | — | —
+Corporate debt securities | 500 | 500 | — | — | 399 | 399 | — | —
+Equity securities at fair value | 79 | 79 | — | — | 59 | 59 | — | —
+Other Assets:
+Derivative Instruments | 60 | — | 60 | — | 41 | — | 41 | —
+USDC | — | — | — | — | 3 | 3 | — | —
+Total Assets | 5,737 | 5,677 | 60 | — | 5,336 | 5,295 | 41 | —
+Salaries and social security payable:
+Long-term retention program | 113 | — | 113 | — | 176 | — | 176 | —
+Other Liabilities:
+Meli Dólar liability (1) | 72 | — | 72 | — | 61 | — | 61 | —
+Derivative Instruments | 173 | — | 173 | — | 83 | — | 83 | —
+Contingent consideration | 8 | — | — | 8 | 4 | — | — | 4
+Total Liabilities | 366 | — | 358 | 8 | 324 | — | 320 | 4
+
+--- TABLE #64 [matched: ['loans receivable', 'loans payable', 'restricted cash']] (17 rows) ---
+Balances as of September 30, 2026 | Estimated fair value as of September 30, 2026 | Balances as of December 31, 2025 | Estimated fair value as of December 31, 2025
+(In millions)
+Cash and cash equivalents | 2,677 | 2,677 | 2,752 | 2,752
+Restricted cash and cash equivalents | 14,349 | 14,349 | 9,594 | 9,594
+Investments | 630 | 630 | 239 | 239
+Accounts receivables, net | 439 | 439 | 369 | 369
+Credit card receivables and other means of payment, net | 9,200 | 9,200 | 7,046 | 7,046
+Loans receivable, net (1) | 13,040 | 12,962 | 9,365 | 9,166
+Other assets | 199 | 199 | 300 | 300
+Total Assets | 40,534 | 40,456 | 29,665 | 29,466
+Accounts payable and accrued expenses | 6,231 | 6,231 | 4,502 | 4,502
+Funds payable to customers | 17,400 | 17,400 | 13,029 | 13,029
+Amounts payable due to credit and debit card transactions | 5,629 | 5,629 | 3,771 | 3,771
+Salaries and social security payable | 921 | 921 | 740 | 740
+Loans payable and other financial liabilities | 13,074 | 12,947 | 9,063 | 9,014
+Other liabilities | 449 | 449 | 340 | 340
+Total Liabilities | 43,704 | 43,577 | 31,445 | 31,396
+
+--- TABLE #71 [matched: ['loans payable']] (26 rows) ---
+September 30, 2026 | December 31, 2025
+(In millions)
+Loans from banks | 1,690 | 909
+Secured lines of credit | 231 | 239
+Financial Bills and Deposit Certificates | 2,354 | 1,700
+Commercial Notes | 231 | 143
+Finance lease liabilities | 51 | 48
+Collateralized debt | 1,982 | 1,039
+2026 Sustainability Notes | — | 367
+2031 Notes | 4 | 8
+2033 Notes | 8 | 2
+2036 Notes | 2 | —
+Promissory Notes | 325 | 127
+Other lines of credit | 31 | 41
+Current loans payable and other financial liabilities | 6,909 | 4,623
+Loans from banks | 671 | 627
+Secured lines of credit | 2 | 1
+Financial Bills and Deposit Certificates | 765 | 582
+Commercial Notes | 355 | 198
+Finance lease liabilities | 65 | 82
+Collateralized debt | 2,182 | 1,813
+2031 Notes | 533 | 533
+2033 Notes | 734 | 733
+2036 Notes | 972 | —
+Other lines of credit | 2 | 1
+Non-Current loans payable and other financial liabilities | 6,281 | 4,570
+
+--- TABLE #72 [matched: ['brazil']] (9 rows) ---
+Type of instrument | Currency | Interest | Weighted Average Interest Rate | Maturity | September 30, 2026 | December 31, 2025
+(In millions)
+Loans from banks:
+Chilean Subsidiaries | Chilean Pesos | Fixed | 5.40 % | October 2026 - August 2027 | 315 | 246
+Brazilian Subsidiary | Brazilian Reais | Variable | CDI + 0.25 % - 0.39 % | December 2026 - January 2027 | 56 | 51
+Brazilian Subsidiaries (1) | US Dollar | Fixed | 5.01 % | October 2026 - September 2027 | 420 | 332
+Brazilian Subsidiaries (1) | Euros | Fixed | 4.02 % | November 2026 - September 2027 | 246 | 154
+Brazilian Subsidiary | Brazilian Reais | Variable | TJLP + 0.80 % | October 2026 - May 2031 | 18 | 20
+Mexican Subsidiaries | Mexican Pesos | Variable | TIIE + 1.55 % - 2.60 % | October 2026 - March 2030 | 952 | 636
+
+--- TABLE #74 [matched: ['brazil']] (29 rows) ---
+Type of instrument | Currency | Interest | Weighted Average Interest Rate | Maturity | September 30, 2026 | December 31, 2025
+Mexican Subsidiary | Mexican Pesos | Variable | TIIE F + 1.20 % | October 2026 - March 2027 | 166 | —
+Uruguayan Subsidiary | Uruguayan Pesos | Fixed | 5.83 % | October 2026 - February 2027 | 88 | 97
+Argentine Subsidiary | Argentine Pesos | Fixed | 22.45 % | October 2026 - August 2027 | 100 | —
+Secured lines of credit:
+Argentine Subsidiaries (2) | Argentine Pesos | Fixed | 25.37 % | October 2026 | 97 | 100
+Mexican Subsidiary | Mexican Pesos | Fixed | 10.03 % | October 2026 - July 2027 | 6 | 8
+Brazilian Subsidiary | Euros | Fixed | 3.26 % | December 2026 | 130 | 132
+Financial Bills and Deposit Certificates:
+Brazilian Subsidiary | Brazilian Reais | Variable | CDI + 0.21 % - 0.68 % | October 2026 - October 2029 | 2,109 | 894
+Brazilian Subsidiary | Brazilian Reais | Variable | 95.9 % to 125.0 % of CDI | October 2026 - October 2029 | 974 | 1,366
+Brazilian Subsidiary | Brazilian Reais | Fixed | 13.00 % - 15.28 % | October 2026 - October 2029 | 36 | 22
+Commercial Notes:
+Brazilian Subsidiary | Brazilian Reais | Variable | DI + 0.88 % | October 2026 - August 2027 | 71 | 69
+Brazilian Subsidiary | Brazilian Reais | Variable | IPCA + 6.41 % | October 2026 - August 2029 | 149 | 136
+Argentine Subsidiary | Argentine Pesos | Variable | TAMAR + 2.50 % - 4.25 % | August 2026 - August 2027 | 137 | 38
+Argentine Subsidiary | Argentine Pesos | Fixed | 28.00 % | November 2026 | 22 | —
+Argentine Subsidiary | US Dollar | — | — | — | — | 98
+Mexican Subsidiary | Mexican Pesos | Variable | TIIE F + 1.30 % | October 2026 - September 2029 | 58 | —
+Mexican Subsidiary | Mexican Pesos | Fixed | 10.54 % | March 2027 - September 2031 | 149 | —
+Finance lease liabilities | 116 | 130
+Collateralized debt | 4,164 | 2,852
+2026 Sustainability Notes | — | 367
+2031 Notes | US Dollar | Fixed | 3.125 % | January 2027 - January 2031 | 537 | 541
+2033 Notes | US Dollar | Fixed | 4.900 % | January 2027 - January 2033 | 742 | 735
+2036 Notes | US Dollar | Fixed | 5.850 % | March 2027 - September 2036 | 974 | —
+Promissory Notes | Argentine Pesos | Fixed | 26.28 % | October - December 2026 | 325 | 127
+Other lines of credit | 33 | 42
+13,190 | 9,193
+
+--- TABLE #79 [matched: ['segment', 'brazil']] (13 rows) ---
+SPEs | Collateralized debt (In millions) | Interest rate | Currency | Maturity
+Mercado Crédito I Brasil Fundo de Investimento Em Direitos Creditórios Não Padronizados | 98 | CDI + 2.25 % | Brazilian Reais | March 2027
+Mercado Crédito I Brasil Fundo de Investimento Em Direitos Creditórios Não Padronizados | 18 | CDI + 5.25 % | Brazilian Reais | June 2029
+Mercado Crédito Fundo de Investimento Em Direitos Creditórios Não Padronizado | 170 | CDI + 2.50 % | Brazilian Reais | March 2029
+Mercado Crédito II Brasil Fundo De Investimento Em Direitos Creditórios Nao Padronizados | 280 | CDI + 1.75 % | Brazilian Reais | August 2030
+Mercado Crédito II Brasil Fundo De Investimento Em Direitos Creditórios Nao Padronizados | 75 | CDI + 4.75 % | Brazilian Reais | August 2030
+Mercado Crédito Estruturado Fundo De Investimento Em Direitos Creditórios | 12 | CDI + 4.50 % | Brazilian Reais | November 2027
+Seller Fundo De Investimento Em Direitos Creditórios | 20 | CDI + 1.60 % | Brazilian Reais | November 2026
+Seller Fundo De Investimento Em Direitos Creditórios | 306 | CDI + 0.85 % | Brazilian Reais | May 2028
+Seller II Fundo De Investimento Em Direitos Creditórios Segmento Meios De Pagamento De Resp Ltda | 194 | CDI + 0.85 % | Brazilian Reais | July 2027
+Seller III Fundo De Investimento Em Direitos Creditórios Segmento Meios De Pagamento De Resp Ltda | 294 | CDI + 0.65 % | Brazilian Reais | February 2029
+Seller III Fundo De Investimento Em Direitos Creditórios Segmento Meios De Pagamento De Resp Ltda | 434 | CDI + 0.63 % | Brazilian Reais | September 2029
+Mercado Crédito III Brasil FIDC Segmento Financeiro de Responsabilidade Limitada | 77 | CDI + 1.30 % | Brazilian Reais | September 2029
+
+--- TABLE #81 [matched: ['segment', 'brazil']] (20 rows) ---
+SPEs | Collateralized debt (In millions) | Interest rate | Currency | Maturity
+Mercado Crédito III Brasil FIDC Segmento Financeiro de Responsabilidade Limitada | 15 | CDI + 5.50 % | Brazilian Reais | September 2029
+Mercado Crédito XXXIX | 2 | TAMAR rates plus 100 basis points with a min 25 % and a max 50 % | Argentine Pesos | July - October 2026 (1)
+Mercado Crédito XLIV | 18 | TAMAR rates plus 100 basis points with a min 17 % and a max 55 % | Argentine Pesos | December 2026 - February 2027 (1)
+Mercado Crédito XLV | 26 | TAMAR rates plus 100 basis points with a min 17 % and a max 55 % | Argentine Pesos | January - May 2027 (1)
+Mercado Crédito XLVI | 60 | TAMAR rates plus 100 basis points with a min 17 % and a max 50 % | Argentine Pesos | February - May 2027 (1)
+Mercado Crédito XLVII | 59 | TAMAR rates plus 100 basis points with a min 17 % and a max 50 % | Argentine Pesos | March - August 2027 (1)
+Mercado Crédito XLVIII | 65 | TAMAR rates plus 100 basis points with a min 17 % and a max 50 % | Argentine Pesos | April - August 2027 (1)
+Mercado Crédito XLIX | 72 | TAMAR rates plus 100 basis points with a min 17 % and a max 50 % | Argentine Pesos | May - September 2027 (1)
+Mercado Crédito L | 77 | TAMAR rates plus 100 basis points with a min 17 % and a max 45 % | Argentine Pesos | June - October 2027 (1)
+Mercado Crédito LI | 83 | TAMAR rates plus 100 basis points with a min 15 % and a max 45 % | Argentine Pesos | June - September 2027 (1)
+Mercado Crédito LII | 68 | TAMAR rates plus 100 basis points with a min 15 % and a max 45 % | Argentine Pesos | July - November 2027 (1)
+Mercado Crédito LIII | 62 | TAMAR rates plus 100 basis points with a min 15 % and a max 45 % | Argentine Pesos | August - December 2027 (1)
+Mercado Crédito LIV | 79 | TAMAR rates plus 100 basis points with a min 15 % and a max 45 % | Argentine Pesos | September 2027 - January 2028 (1)
+Fideicomiso Irrevocable de Administración y Fuente de Pago F/6203 | 286 | The equilibrium interbank interest rate published by Banco de Mexico in the Diario Oficial plus 2.20 % | Mexican Pesos | February 2031
+Fideicomiso Irrevocable de Administración y Fuente de Pago 6189 | 233 | The equilibrium interbank funding interest rate published by Banco de Mexico in the Diario Oficial plus 1.80 % | Mexican Pesos | August 2029
+Fideicomiso Irrevocable de Administración y Fuente de Pago Número F/6279 | 250 | The equilibrium interbank interest rate published by Banco de Mexico in the Diario Oficial plus 2.50 % | Mexican Pesos | August 2027
+Fideicomiso Irrevocable de Administración y Fuente de Pago F/6191 | 653 | The equilibrium interbank interest rate published by Banco de Mexico in the Diario Oficial plus 2.20 % | Mexican Pesos | June 2027
+Frontal Trust Mercado Pago Créditos Fondo de Inversión | 39 | TAB 30 + 1.60 % | Chilean Pesos | November 2029
+Frontal Trust Mercado Pago Créditos Fondo de Inversión | 6 | TAB 30 + 3.90 % | Chilean Pesos | November 2029
+
+--- TABLE #84 [matched: ['total current assets', 'loans receivable', 'loans payable']] (23 rows) ---
+September 30, 2026 | December 31, 2025
+Assets | (In millions)
+Current assets:
+Cash and cash equivalents | 226 | —
+Restricted cash and cash equivalents (1) | 376 | 422
+Loans receivable, net of allowances | 3,389 | 2,632
+Intercompany receivables | 1,948 | 1,419
+Total current assets | 5,939 | 4,473
+Non-current assets:
+Long-term investments | — | 8
+Loans receivable, net of allowances | 344 | 218
+Total non-current assets | 344 | 226
+Total assets | 6,283 | 4,699
+Liabilities
+Current liabilities:
+Accounts payable and accrued expenses | 2 | —
+Loans payable and other financial liabilities | 1,982 | 1,039
+Intercompany liabilities | 402 | 147
+Total current liabilities | 2,386 | 1,186
+Non-current liabilities:
+Loans payable and other financial liabilities | 2,182 | 1,813
+Total non-current liabilities | 2,182 | 1,813
+Total liabilities | 4,568 | 2,999
+
+--- TABLE #86 [matched: ['loans payable']] (10 rows) ---
+September 30, 2026 | December 31, 2025
+(In millions)
+Operating Leases
+Operating lease right-of-use assets | 2,932 | 2,201
+Operating lease liabilities | 2,964 | 2,199
+Finance Leases
+Property and equipment, at cost | 245 | 257
+Accumulated depreciation | ( 141 ) | ( 126 )
+Property and equipment, net | 104 | 131
+Loans payable and other financial liabilities | 116 | 130
+
+--- TABLE #100 [matched: ['net revenues and financial income', 'brazil']] (6 rows) ---
+Nine Months Ended September 30, | Three Months Ended September 30,
+(% of total consolidated net revenues and financial income) | 2026 | 2025 | 2026 | 2025
+Brazil | 54.8 | % | 52.5 | % | 55.8 | % | 54.1 | %
+Mexico | 22.7 | 21.7 | 22.6 | 22.3
+Argentina | 18.0 | 21.6 | 16.9 | 19.4
+Other Countries | 4.6 | 4.2 | 4.7 | 4.2
+
+--- TABLE #101 [matched: ['net revenues and financial income']] (4 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Net revenues and financial income | 29,764 | 20,134 | 9,630 | 47.8 | % | 10,750 | 7,409 | 3,341 | 45.1 | %
+
+--- TABLE #102 [matched: ['net revenues and financial income', 'brazil']] (23 rows) ---
+Consolidated net revenues and financial income | Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Brazil
+Commerce | 9,815 | 6,412 | 3,403 | 53.1 | % | 3,659 | 2,416 | 1,243 | 51.5 | %
+Fintech | 6,490 | 4,152 | 2,338 | 56.3 | 2,342 | 1,593 | 749 | 47.1
+16,305 | 10,564 | 5,741 | 54.4 | 6,001 | 4,009 | 1,992 | 49.7
+Mexico
+Commerce | 4,098 | 2,819 | 1,279 | 45.4 | 1,453 | 1,049 | 404 | 38.6
+Fintech | 2,644 | 1,560 | 1,084 | 69.5 | 976 | 602 | 374 | 62.0
+6,742 | 4,379 | 2,363 | 54.0 | 2,429 | 1,651 | 778 | 47.1
+Argentina
+Commerce | 1,908 | 1,489 | 419 | 28.1 | 678 | 495 | 183 | 36.9
+Fintech | 3,447 | 2,861 | 586 | 20.5 | 1,140 | 946 | 194 | 20.4
+5,355 | 4,350 | 1,005 | 23.1 | 1,818 | 1,441 | 377 | 26.1
+Other countries
+Commerce | 950 | 596 | 354 | 59.3 | 351 | 214 | 137 | 63.8
+Fintech | 412 | 245 | 167 | 67.8 | 151 | 94 | 57 | 61.5
+1,362 | 841 | 521 | 61.7 | 502 | 308 | 194 | 63.1
+Consolidated
+Commerce | 16,771 | 11,316 | 5,455 | 48.2 | 6,141 | 4,174 | 1,967 | 47.2
+Fintech | 12,993 | 8,818 | 4,175 | 47.4 | 4,609 | 3,235 | 1,374 | 42.5
+Total | 29,764 | 20,134 | 9,630 | 47.8 | % | 10,750 | 7,409 | 3,341 | 45.1 | %
+
+--- TABLE #103 [matched: ['net revenues and financial income']] (9 rows) ---
+Quarter Ended
+March 31, | June 30, | September 30, | December 31,
+(In millions, except percentages)
+2026
+Net revenues and financial income | 8,845 | 10,169 | 10,750 | n/a
+Percent change from prior quarter | 1 | % | 15 | % | 6 | %
+2025
+Net revenues and financial income | 5,935 | 6,790 | 7,409 | 8,759
+Percent change from prior quarter | (2) | % | 14 | % | 9 | % | 18 | %
+
+--- TABLE #104 [matched: ['net revenues and financial income', 'brazil']] (7 rows) ---
+Change from 2025 to 2026
+(% of net revenues and financial income growth in Local Currency) (1) | Nine-month period | Three-month period
+Brazil | 40.9 | % | 41.2 | %
+Mexico | 37.8 | 36.3
+Argentina (2) | 51.2 | 41.9
+Other countries | 51.4 | 54.3
+Total consolidated | 42.9 | % | 40.8 | %
+
+--- TABLE #105 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Cost of net revenues and financial expenses | 17,359 | 11,060 | 6,299 | 57.0% | 6,366 | 4,200 | 2,166 | 51.6%
+As a percentage of net revenues and financial income | 58.3 | % | 54.9% | 59.2% | 56.7%
+
+--- TABLE #106 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Product and technology development | 2,173 | 1,685 | 488 | 29.0% | 745 | 567 | 178 | 31.4%
+As a percentage of net revenues and financial income | 7.3 | % | 8.4 | % | 6.9% | 7.7%
+
+--- TABLE #107 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Sales and marketing | 3,356 | 2,183 | 1,173 | 53.7% | 1,243 | 833 | 410 | 49.1%
+As a percentage of net revenues and financial income | 11.3 | % | 10.8 | % | 11.6 | % | 11.2 | %
+
+--- TABLE #108 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Provision for doubtful accounts | 3,862 | 2,108 | 1,754 | 83.2 | % | 1,342 | 815 | 527 | 64.6 | %
+As a percentage of net revenues and financial income | 13.0 | % | 10.5 | % | 12.5 | % | 11.0 | %
+
+--- TABLE #109 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+General and administrative | 1,044 | 786 | 258 | 32.8% | 378 | 270 | 108 | 40.1%
+As a percentage of net revenues and financial income | 3.5 | % | 3.9 | % | 3.5% | 3.6%
+
+--- TABLE #110 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Other income (expenses), net | (184) | (254) | 70 | 27.3% | (75) | (88) | 13 | 12.6%
+As a percentage of net revenues and financial income | (0.6) | % | (1.3) | % | (0.7) | % | (1.2) | %
+
+--- TABLE #111 [matched: ['net revenues and financial income']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026 | Three Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in % | 2026 | 2025 | in Dollars | in %
+(In millions, except percentages) | (In millions, except percentages)
+Income tax expense | 455 | 620 | (165) | (26.6) | % | 153 | 215 | (62) | (28.9) | %
+As a percentage of net revenues and financial income | 1.5 | % | 3.1 | % | 1.4 | % | 2.9 | %
+
+--- TABLE #113 [matched: ['net revenues and financial income', 'segment', 'brazil']] (7 rows) ---
+Nine Months Ended September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions, except percentages)
+Net revenues and financial income | 16,305 | 6,742 | 5,355 | 1,362 | 29,764
+Total segment costs | (14,887) | (5,746) | (3,512) | (1,188) | (25,333)
+Direct contribution | 1,418 | 996 | 1,843 | 174 | 4,431
+Margin | 8.7 | % | 14.8 | % | 34.4 | % | 12.8 | % | 14.9%
+
+--- TABLE #114 [matched: ['net revenues and financial income', 'segment', 'brazil']] (7 rows) ---
+Nine Months Ended September 30, 2025
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions, except percentages)
+Net revenues and financial income | 10,564 | 4,379 | 4,350 | 841 | 20,134
+Total segment costs | (9,006) | (3,589) | (2,469) | (725) | (15,789)
+Direct contribution | 1,558 | 790 | 1,881 | 116 | 4,345
+Margin | 14.7 | % | 18.0 | % | 43.2 | % | 13.8 | % | 21.6 | %
+
+--- TABLE #115 [matched: ['net revenues and financial income', 'segment', 'brazil']] (12 rows) ---
+Change from the Nine Months Ended September 30, 2025 to September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions, except percentages)
+Net revenues and financial income
+in U.S. Dollars | 5,741 | 2,363 | 1,005 | 521 | 9,630
+in % | 54.4 | % | 54.0% | 23.1 | % | 61.7% | 47.8%
+Total segment costs
+in U.S. Dollars | (5,881) | (2,157) | (1,043) | (463) | (9,544)
+in % | 65.3 | % | 60.1% | 42.3 | % | 63.8% | 60.5%
+Direct contribution
+in U.S. Dollars | (140) | 206 | (38) | 58 | 86
+in % | (8.9) | % | 26.0% | (2.1) | % | 49.1% | 1.9%
+
+--- TABLE #116 [matched: ['net revenues and financial income', 'segment', 'brazil']] (7 rows) ---
+Three Months Ended September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Net revenues and financial income | 6,001 | 2,429 | 1,818 | 502 | 10,750
+Total segment costs | (5,522) | (2,083) | (1,205) | (457) | (9,267)
+Direct contribution | 479 | 346 | 613 | 45 | 1,483
+Margin | 8.0 | % | 14.2 | % | 33.7 | % | 9.1 | % | 13.8 | %
+
+--- TABLE #117 [matched: ['net revenues and financial income', 'segment', 'brazil']] (7 rows) ---
+Three Months Ended September 30, 2025
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions)
+Net revenues and financial income | 4,009 | 1,651 | 1,441 | 308 | 7,409
+Total segment costs | (3,534) | (1,346) | (869) | (265) | (6,014)
+Direct contribution | 475 | 305 | 572 | 43 | 1,395
+Margin | 11.8 | % | 18.5 | % | 39.7 | % | 14.0 | % | 18.8 | %
+
+--- TABLE #118 [matched: ['net revenues and financial income', 'segment', 'brazil']] (12 rows) ---
+Change from the Three Months Ended September 30, 2025 to September 30, 2026
+Brazil | Mexico | Argentina | Other Countries | Total
+(In millions, except percentages)
+Net revenues and financial income
+in U.S. Dollars | 1,992 | 778 | 377 | 194 | 3,341
+in % | 49.7 | % | 47.1% | 26.1 | % | 63.1% | 45.1%
+Total segment costs
+in U.S. Dollars | (1,988) | (737) | (336) | (192) | (3,253)
+in % | 56.3 | % | 54.8% | 38.7 | % | 72.0% | 54.1%
+Direct contribution
+in U.S. Dollars | 4 | 41 | 41 | 2 | 88
+in % | 0.9 | % | 13.3% | 6.9 | % | 7.8% | 6.3%
+
+--- TABLE #119 [matched: ['operating activities', 'restricted cash']] (9 rows) ---
+Nine Months Ended September 30,
+2026 | 2025
+(In millions)
+Net cash provided by (used in):
+Operating activities | 8,687 | 6,907
+Investing activities | (7,708) | (4,178)
+Financing activities | 3,810 | 1,522
+Effect of exchange rate changes on cash, cash equivalents, restricted cash and cash equivalents | 395 | 249
+Net increase in cash, cash equivalents, restricted cash and cash equivalents | 5,184 | 4,500
+
+--- TABLE #120 [matched: ['operating activities']] (5 rows) ---
+Nine Months Ended September 30, | Change from 2025 to 2026
+2026 | 2025 | in Dollars | in %
+(In millions, except percentages)
+Net cash provided by:
+Operating activities | 8,687 | 6,907 | 1,780 | 25.8 | %
+
+--- TABLE #124 [matched: ['net revenues and financial income']] (6 rows) ---
+September 30, 2026
+(In millions)
+Net revenues and financial income (1) | 21,711
+Gross profit (2) | 6,267
+Income from operations (3) | 419
+Net income (4) | 623
+
+--- TABLE #127 [matched: ['loans payable']] (13 rows) ---
+September 30, 2026 | December 31, 2025
+(In millions)
+Current Loans payable and other financial liabilities | 6,909 | 4,623
+Non-current Loans payable and other financial liabilities | 6,281 | 4,570
+Current Operating lease liabilities | 599 | 430
+Non-current Operating lease liabilities | 2,365 | 1,769
+Total debt | 16,154 | 11,392
+Less:
+Cash and cash equivalents (1) | 4,010 | 3,410
+Short-term investments (2) | 2,740 | 1,614
+Long-term investments (3) | 1,376 | 1,686
+Cash and cash equivalents (1) , short-term investments (2) and long-term investments (3) | 8,126 | 6,710
+Net debt | 8,028 | 4,682
+
+--- TABLE #128 [matched: ['net revenues and financial income']] (18 rows) ---
+Nine Months Ended September 30,
+As reported | Percentage Change | FX Neutral Measures | As reported | Percentage Change
+2026 | 2025 | 2026 | 2025
+(In millions, except percentages) | (In millions, except percentages)
+Net revenues and financial income | 29,764 | 20,134 | 47.8 | % | 28,770 | 20,134 | 42.9 | %
+Cost of net revenues and financial expenses | (17,359) | (11,060) | 57.0 | % | (16,638) | (11,060) | 50.4 | %
+Gross profit | 12,405 | 9,074 | 36.7 | % | 12,132 | 9,074 | 33.7 | %
+Operating expenses | (10,435) | (6,762) | 54.3 | % | (10,067) | (6,762) | 48.9 | %
+Income from operations | 1,970 | 2,312 | (14.8) | % | 2,065 | 2,312 | (10.7) | %
+Three Months Ended September 30,
+As reported | Percentage Change | FX Neutral Measures | As reported | Percentage Change
+2026 | 2025 | 2026 | 2025
+(In millions, except percentages) | (In millions, except percentages)
+Net revenues and financial income | 10,750 | 7,409 | 45.1 | % | 10,432 | 7,409 | 40.8 | %
+Cost of net revenues and financial expenses | (6,366) | (4,200) | 51.6 | % | (6,155) | (4,200) | 46.5 | %
+Gross profit | 4,384 | 3,209 | 36.6 | % | 4,277 | 3,209 | 33.3 | %
+Operating expenses | (3,708) | (2,485) | 49.2 | % | (3,583) | (2,485) | 44.2 | %
+Income from operations | 676 | 724 | (6.5) | % | 694 | 724 | (4.0) | %
+
+--- TABLE #129 [matched: ['operating activities', 'loans receivable', 'loans payable']] (18 rows) ---
+Nine Months Ended September 30,
+2026 | 2025
+(In millions)
+Net cash provided by operating activities ("CFO") | 8,687 | 6,907
+Adjustments to reconcile CFO to Adjusted free cash flow (1) | 38 | 70
+Increase in cash and cash equivalents and investments related to customer funds due to regulatory requirements and other restrictions (including management restriction policies) and equity securities held at cost | (3,574) | (2,528)
+Investments in property and equipment and intangible assets | (1,215) | (900)
+Changes in loans receivable, net | (6,212) | (4,586)
+Proceeds from loans payable and other financial liabilities related to our Fintech solutions, net | 2,719 | 1,755
+Adjusted free cash flow | 443 | 718
+Proceeds from (payments on) loans payable and other financial liabilities, related to our Commerce and Corporate activities, net | 974 | (232)
+Other investing and/or financing activities | (11) | (36)
+Effect of exchange rate changes on available cash and investments | 10 | 219
+Net increase in available cash, investments and digital assets | 1,416 | 669
+Available cash, investments and digital assets (2) , at the beginning of the period | 6,710 | 4,603
+Available cash, investments and digital assets (2) , at the end of the period | 8,126 | 5,272
+Net cash used in investing activities | (7,708) | (4,178)
+Net cash provided by financing activities | 3,810 | 1,522
+
+--- TABLE #130 [matched: ['net revenues and financial income']] (8 rows) ---
+(10)% (1) | Actual | 10% (2)
+(In millions)
+Net revenues and financial income | 33,064 | 29,764 | 27,064
+Expenses (3) | (30,734) | (27,794) | (25,389)
+Income from operations | 2,330 | 1,970 | 1,675
+Other income (expenses), net and income tax expense | (691) | (639) | (597)
+Net Income | 1,639 | 1,331 | 1,078
+Total Shareholders’ Equity | 9,046 | 8,200 | 7,292

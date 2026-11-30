@@ -1,0 +1,29 @@
+O'REILLY AUTOMOTIVE, INC. (NASDAQ: ORLY) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Generated Charts: 19
+
+ 1. chart_01_stock_price_performance.png           | Page 1 / Summary           | 2628x1575px (439 KB) | yfinance daily prices (2024-11 to 2026-11-27)
+ 2. chart_02_revenue_and_growth.png                | Financial Analysis         | 2628x1455px (265 KB) | Income Statement tab (FY21A–FY30E)
+ 3. chart_03_revenue_by_product_stacked_area.png   | Company 101 / Revenue Model | 2628x1515px (217 KB) | Revenue Model tab (ASC 606 DIY vs Pro)
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Company 101 / Geography    | 2628x1485px (202 KB) | Revenue Model tab (Primary 10-K/10-Q geographic store counts)
+ 5. chart_05_comp_store_sales_history.png          | Financial Analysis         | 2628x1336px (191 KB) | Revenue Model tab Row 26
+ 6. chart_06_store_openings_and_productivity.png   | Operating Drivers          | 2627x1396px (257 KB) | Revenue Model tab Rows 23 & 25
+ 7. chart_07_gross_margin_trajectory.png           | Profitability              | 2627x1396px (263 KB) | Income Statement tab Rows 8 & 9
+ 8. chart_08_ebit_and_ebitda_margins.png           | Profitability              | 2628x1396px (272 KB) | Income Statement tab Rows 13 & 25
+ 9. chart_09_diluted_eps_and_buybacks.png          | Earnings & Capital Return  | 2628x1426px (247 KB) | Income Statement tab Rows 29 & 30
+10. chart_10_fcf_and_capex_profile.png             | Cash Flow                  | 2688x1426px (170 KB) | Cash Flow Statement tab Rows 12, 15, 26
+11. chart_11_supplier_financing_moat.png           | Balance Sheet & Moat       | 2628x1426px (228 KB) | Balance Sheet tab Rows 9, 20, 42
+12. chart_12_cash_conversion_cycle.png             | Working Capital            | 2628x1366px (206 KB) | Balance Sheet tab Rows 38–41
+13. chart_13_debt_maturity_profile.png             | Credit & Balance Sheet     | 2628x1366px (214 KB) | Q3 2026 Form 10-Q Note 7
+14. chart_14_scenario_comparison.png               | Scenario Analysis          | 2539x1366px (188 KB) | Valuation Summary tab Rows 16–19
+15. chart_15_peer_margins_comparison.png           | Competitive Landscape      | 2628x1396px (187 KB) | Comparable Companies tab Columns K & L
+16. chart_16_peer_multiples_scatter.png            | Valuation — Comps          | 2568x1455px (234 KB) | Comparable Companies tab Columns L & N
+17. chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF            | 2167x1574px (229 KB) | DCF tab Rows 44–49 (Perpetuity Sensitivity)
+18. chart_29_dcf_value_bridge.png                  | Valuation — DCF            | 2628x1426px (154 KB) | DCF tab Rows 27–38 (Value Bridge)
+19. chart_32_valuation_football_field.png          | Valuation Summary          | 2747x1545px (283 KB) | Valuation Summary tab Rows 6–12
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohort Retention / LTV-CAC / ARR Bridges: Not applicable (transaction-based auto parts retail; no subscription cohorts disclosed).
+- Country-Level Dollar Revenue Breakdown: Per FY2025 Form 10-K Note 2, international revenues (Mexico & Canada) are immaterial and not disclosed in dollars; geographic expansion is charted accurately using primary disclosed store counts (chart_04).
+- Precedent M&A Transactions Chart: Excluded (0% target weight); O'Reilly ($85B EV) is an industry consolidator, not a plausible acquisition target.

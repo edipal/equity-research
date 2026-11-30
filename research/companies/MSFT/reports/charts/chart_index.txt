@@ -1,0 +1,59 @@
+MICROSOFT CORPORATION (NASDAQ: MSFT) — INITIATING COVERAGE CHART INDEX
+As of 2026-11-28 | Current Price: $492.85 | 12M Target: $535.00 (Hold)
+All charts rendered at 300 DPI PNG directly from audited MSFT_Financial_Model_2026-11-28.xlsx & primary SEC filings.
+===============================================================================================
+
+chart_01_stock_price_performance.png | Figure 1 - MSFT 24M Stock Price vs. S&P 500 & Nasdaq-100 | Section: Page 1 Summary | 2610x1388px (453 KB)
+    Source: Yahoo Finance closing prices (2024-11-29 to 2026-11-27); company filings & press releases.
+chart_02_revenue_and_growth.png | Figure 2 - Consolidated Revenue & YoY Growth | Section: Financial Performance | 2610x1447px (262 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K; internal Base Case draft model [ASSUMPTION].
+chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Operating Segment (Stacked Area) | Section: Financial Performance | 2610x1447px (225 KB)
+    Source: Microsoft FY2026 Form 10-K (Note 21 legacy 3-segment basis); internal Base Case projections [ASSUMPTION].
+chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Stacked Bar) | Section: Financial Performance | 2610x1447px (191 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K (Note 21); Q1 FY2027 Form 10-Q; internal projections [ASSUMPTION].
+chart_05_q1_fy27_realignment_azure.png | Figure 5 - Q1 FY2027 Disaggregated Revenue & Standalone Azure | Section: Company 101 / Products | 2663x1447px (250 KB)
+    Source: Microsoft Q1 FY2027 Form 10-Q (filed 2026-10-28), Note 16 (September 2026 segment realignment).
+chart_06_product_disaggregation_mix.png | Figure 6 - Product Portfolio Revenue Mix Evolution | Section: Products & Projections | 2730x1447px (180 KB)
+    Source: Microsoft FY2026 Form 10-K (Note 21); internal Base Case draft model [ASSUMPTION].
+chart_07_commercial_rpo_and_openai.png | Figure 7 - Commercial RPO Backlog & OpenAI Exposure | Section: Customers & Risks | 2729x1388px (265 KB)
+    Source: Microsoft FY2026 Form 10-K (Note 1) & Q1 FY2027 Form 10-Q (Notes 1 & 11); Q1 FY27 Earnings Call.
+chart_08_gross_and_operating_margins.png | Figure 8 - Gross, EBITDA & GAAP EBIT Margin Trajectory | Section: Financial Performance | 2610x1448px (264 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K; internal Base Case model [ASSUMPTION].
+chart_09_opex_leverage_trajectory.png | Figure 9 - Operating Expense Leverage Trajectory | Section: Financial Performance | 2610x1389px (192 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K; internal Base Case model [ASSUMPTION].
+chart_10_ai_capex_vs_da_and_fcf.png | Figure 10 - AI CapEx vs. D&A vs. Levered FCF | Section: Financial Performance / CapEx | 2670x1478px (181 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K; internal Base Case model [ASSUMPTION]. Excludes non-cash finance leases.
+chart_11_cfo_and_fcf_conversion.png | Figure 11 - CFO, Levered FCF & FCF Margin Conversion | Section: Financial Performance | 2610x1448px (263 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K; internal Base Case model [ASSUMPTION].
+chart_12_capital_returns_and_balance_sheet.png | Figure 12 - Shareholder Capital Returns (Buybacks & Dividends) | Section: Financial Analysis | 2610x1419px (171 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K; internal Base Case model [ASSUMPTION].
+chart_13_debt_and_lease_maturity.png | Figure 13 - Balance Sheet Debt, Liquidity & Lease Maturities | Section: Financial Analysis / Balance Sheet | 2729x1388px (269 KB)
+    Source: Microsoft Q1 FY2027 Form 10-Q (filed 2026-10-28), Balance Sheet & Note 12 (Leases).
+chart_14_scenarios_revenue_and_ebitda.png | Figure 14 - Bear / Base / Bull Scenario Comparison | Section: Scenario Analysis | 2729x1418px (248 KB)
+    Source: Internal MSFT Financial Model (Scenarios & Valuation Summary tabs) [ASSUMPTION]; Yahoo Finance price 2026-11-27.
+chart_15_cloud_market_share_benchmark.png | Figure 15 - Cloud Market Share & TAM Expansion | Section: Industry & Competition | 2731x1388px (274 KB)
+    Source: Synergy Research Group Q3 CY2026 report (Oct 29, 2026); Gartner/IDC & analyst TAM synthesis [ASSUMPTION].
+chart_16_comps_growth_vs_multiple.png | Figure 16 - Peer EBITDA Margin vs. EV/NTM EBITDA Scatter | Section: Valuation / Comps | 2550x1447px (189 KB)
+    Source: Yahoo Finance closing data (2026-11-27); MSFT internal model (Comparable Companies tab).
+chart_17_comps_multiples_comparison.png | Figure 17 - Peer EV/NTM EBITDA & NTM P/E Comparison | Section: Valuation / Comps | 2729x1418px (213 KB)
+    Source: Yahoo Finance closing market data (2026-11-27); MSFT internal model (Comparable Companies tab).
+chart_28_dcf_sensitivity_heatmap.png | Figure 28 - DCF Sensitivity 5x5 Heatmap (WACC x g) | Section: Valuation / DCF | 2146x1567px (251 KB)
+    Source: Internal MSFT DCF Model (DCF!B79:G84). Color scale centered at current price ($492.85); boxed cell = Base DCF.
+chart_29_dcf_value_bridge_waterfall.png | Figure 29 - DCF Enterprise-to-Equity Bridge Waterfall | Section: Valuation / DCF | 2730x1448px (173 KB)
+    Source: Internal MSFT DCF Model (DCF tab) & Q1 FY2027 Form 10-Q Balance Sheet (as of 2026-09-30).
+chart_32_valuation_football_field.png | Figure 32 - Valuation Football Field | Section: Valuation Summary | 2721x1506px (293 KB)
+    Source: Internal MSFT Valuation Model (Valuation Summary, DCF & Comparable Companies tabs); Yahoo Finance price 2026-11-27.
+chart_18_dcf_exit_multiple_heatmap.png | Figure 18 - DCF Exit-Multiple 5x5 Sensitivity Heatmap | Section: Valuation / DCF | 2143x1508px (251 KB)
+    Source: Internal MSFT DCF Model (DCF!B87:G92). Strict End-of-Year N=5.0 discounting; boxed cell = Base Exit-Multiple DCF.
+chart_19_net_income_and_eps.png | Figure 19 - GAAP Net Income & Diluted EPS Trajectory | Section: Financial Performance | 2610x1417px (210 KB)
+    Source: Microsoft FY2024 & FY2026 Form 10-K (FY26 includes $6.5B OpenAI gain); internal Base Case model [ASSUMPTION].
+chart_20_workforce_and_ownership.png | Figure 20 - Workforce Distribution & Ownership Structure | Section: Company 101 / Governance | 2729x1358px (260 KB)
+    Source: Microsoft FY2026 Form 10-K (Item 1, Human Capital) & 2026 DEF 14A (filed 2026-10-21).
+
+===============================================================================================
+OMITTED CATALOG CHARTS (Disclosed Transparently per No-Fabrication Guardrail):
+- Customer Cohorts / Net Dollar Retention (NDR): Microsoft does not disclose SaaS cohort retention tables or NDR in SEC filings.
+- Historical Precedent M&A Multiples: Excluded (0% weight) because a $3.66T market-cap takeover is not a realistic catalyst.
+- Individual Country Breakdown Beyond U.S.: FY2026 10-K Note 21 & Q1 FY27 10-Q Note 16 disclose only United States vs. Other Countries (no other single country >10%).
+
+TOTAL GENERATED CHARTS: 23 (all 300 DPI PNG verified via Pillow)

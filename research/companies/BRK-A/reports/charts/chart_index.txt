@@ -1,0 +1,49 @@
+BERKSHIRE HATHAWAY INC. (NYSE: BRK-A / BRK-B) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png (2742x1628 px, 425 KB)
+    Section: Page 1 / Executive Summary | Source: Yahoo Finance (Nov 27, 2026) & Q3 2026 Form 10-Q
+02. chart_02_revenue_and_growth.png (2688x1450 px, 259 KB)
+    Section: Financial Performance | Source: Revenue Model tab (FY2022A–FY2031E)
+03. chart_03_revenue_by_product_stacked_area.png (2747x1509 px, 261 KB)
+    Section: Financial Performance (Core Priority) | Source: Revenue Model tab by operating pillar
+04. chart_04_cash_and_investment_portfolio.png (3044x1525 px, 312 KB)
+    Section: Company 101 / Investment Portfolio (Core Priority) | Source: Q3 2026 Form 10-Q & Form 13F-HR
+05. chart_05_operating_vs_gaap_earnings.png (2836x1479 px, 233 KB)
+    Section: Financial Performance | Source: Income Statement tab (GAAP vs Operating Earnings)
+06. chart_06_operating_earnings_by_pillar.png (2747x1509 px, 242 KB)
+    Section: Financial Performance | Source: Income Statement tab pillar operating earnings
+07. chart_07_insurance_float_and_underwriting.png (2688x1420 px, 256 KB)
+    Section: Company 101 / Insurance Pillar | Source: Balance Sheet & Income Statement tabs
+08. chart_08_geico_combined_ratio_trend.png (2569x1390 px, 164 KB)
+    Section: Insurance Analysis | Source: FY2025 10-K & Q3 2026 10-Q GEICO MD&A
+09. chart_09_bnsf_revenue_and_operating_ratio.png (2688x1420 px, 289 KB)
+    Section: BNSF Segment Analysis | Source: Income Statement tab & 2026 Annual Meeting
+10. chart_10_bhe_earnings_and_capex.png (2985x1464 px, 247 KB)
+    Section: BHE & CapEx Analysis | Source: FY2025 10-K Note 26 & Q3 2026 10-Q
+11. chart_11_bvps_and_roe_compounding.png (2687x1420 px, 274 KB)
+    Section: Balance Sheet & Capital Allocation | Source: Balance Sheet & Income Statement tabs
+12. chart_12_cash_flow_and_capital_deployment.png (2747x1479 px, 190 KB)
+    Section: Cash Flow & Capital Allocation | Source: Cash Flow Statement tab
+13. chart_13_debt_structure_recourse_vs_nonrecourse.png (2628x1391 px, 208 KB)
+    Section: Balance Sheet / Credit Strength | Source: Q3 2026 Form 10-Q Note 16
+14. chart_14_peer_valuation_pb_vs_roe.png (2688x1511 px, 208 KB)
+    Section: Comparable Companies Valuation | Source: Comparable Companies tab
+15. chart_15_sotp_two_column_waterfall.png (2985x1509 px, 205 KB)
+    Section: Valuation — SOTP | Source: Valuation Summary tab
+16. chart_28_dcf_sensitivity_heatmap.png (2238x1569 px, 238 KB)
+    Section: Valuation — DCF (Core Priority) | Source: DCF tab live 5×5 sensitivity grid
+17. chart_29_dcf_value_bridge.png (2747x1450 px, 171 KB)
+    Section: Valuation — DCF Bridge | Source: DCF tab rows 28–46
+18. chart_32_valuation_football_field.png (2836x1570 px, 302 KB)
+    Section: Valuation Summary (Core Priority) | Source: Valuation Summary tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- SaaS / Customer Cohort Retention, ARR Bridge, R&D Intensity, and S&M Efficiency charts omitted:
+  Berkshire Hathaway is a diversified insurance, rail, utility, and industrial conglomerate that does not
+  disclose SaaS cohorts or consolidated R&D/S&M splits in SEC Form 10-K/10-Q filings.
+- Revenue by Detailed Country omitted: Berkshire discloses ~80% U.S. workforce/domestic footprint
+  without granular country-by-country consolidated revenue tables; replaced with Investment Fortress &
+  Equity Portfolio composition (chart_04) and Debt Recourse vs. Non-Recourse structure (chart_13).

@@ -1,0 +1,32 @@
+META PLATFORMS, INC. (NASDAQ: META) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Generated Charts: 18
+
+01. chart_01_stock_price_performance.png | 2669x1448 px (391 KB) | Section: Page 1 / Executive Summary | Source: Yahoo Finance 2Y history (2026-11-27) & Valuation Summary
+02. chart_02_revenue_and_growth.png | 2667x1508 px (316 KB) | Section: Financial Performance | Source: Income Statement tab (FY2022A–FY2031E)
+03. chart_03_revenue_by_product_stacked_area.png | 2668x1508 px (244 KB) | Section: Financial Performance (Core Priority) | Source: Revenue Model tab (ASC 280 segments)
+04. chart_04_revenue_by_geography_stacked_bar.png | 2668x1508 px (180 KB) | Section: Financial Performance (Core Priority) | Source: Revenue Model tab (4 disclosed regions)
+05. chart_05_foa_vs_reality_labs_ebit.png | 2668x1508 px (280 KB) | Section: Company 101 / Segment Economics | Source: Income Statement segment memo
+06. chart_06_dap_and_arpp_trajectory.png | 2668x1448 px (274 KB) | Section: Company 101 / Monetization KPIs | Source: Revenue Model tab KPIs
+07. chart_07_ad_impressions_vs_price_per_ad.png | 2669x1448 px (237 KB) | Section: Company 101 / Ad Pricing Power | Source: Revenue Model tab KPIs
+08. chart_08_gross_and_ebit_margin_trajectory.png | 2669x1448 px (342 KB) | Section: Financial Performance / Margins | Source: Income Statement tab
+09. chart_09_opex_and_sbc_intensity.png | 2669x1448 px (316 KB) | Section: Financial Performance / OpEx | Source: Income Statement tab
+10. chart_10_ai_capex_vs_da_and_fcf.png | 2728x1567 px (254 KB) | Section: Financial Performance / Cash Flow | Source: Cash Flow Statement & Income Statement tabs
+11. chart_11_balance_sheet_capital_structure.png | 2668x1448 px (238 KB) | Section: Financial Performance / Balance Sheet | Source: Balance Sheet tab
+12. chart_12_scenario_revenue_and_ebit.png | 2790x1448 px (260 KB) | Section: Scenario Analysis | Source: Scenarios & Valuation Summary tabs
+13. chart_13_peer_ev_ebitda_and_pe_bars.png | 2852x1508 px (226 KB) | Section: Valuation / Trading Comps | Source: Comparable Companies tab
+14. chart_14_peer_growth_vs_multiple_scatter.png | 2669x1508 px (218 KB) | Section: Valuation / Trading Comps | Source: Comparable Companies tab
+15. chart_15_dcf_value_bridge_waterfall.png | 2786x1506 px (203 KB) | Section: Valuation / DCF Bridge | Source: DCF tab
+16. chart_28_dcf_sensitivity_heatmap.png | 2146x1566 px (230 KB) | Section: Valuation / DCF Sensitivity (Core Priority) | Source: DCF tab Table A
+17. chart_29_dcf_exit_multiple_heatmap.png | 2146x1566 px (228 KB) | Section: Valuation / DCF Sensitivity | Source: DCF tab Table B
+18. chart_32_valuation_football_field.png | 2717x1508 px (242 KB) | Section: Valuation / Summary (Core Priority) | Source: Valuation Summary tab
+
+============================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort / Retention / Net Dollar Retention charts: Omitted because Meta Platforms does not
+  disclose advertiser cohort retention or NDR tables in its Form 10-K / Form 10-Q filings.
+- Private Funding Rounds / Precedent M&A Transaction Multiples chart: Omitted because Meta is a
+  $1.62T mega-cap public issuer with 60.8% founder voting control where M&A is not an active catalyst.
+- Individual App DAU/MAU Split (Facebook vs. Instagram vs. WhatsApp vs. Threads): Omitted because
+  Meta consolidated user reporting to Family Daily Active People (DAP) starting FY2024.

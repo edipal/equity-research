@@ -1,0 +1,28 @@
+SPOTIFY TECHNOLOGY S.A. (NYSE: SPOT) — CHART INDEX (TASK 4)
+Generated: 2026-11-28 | Resolution: 300 DPI | Total Charts: 18
+==============================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | 2721x1475 px (389 KB) | Section: Page 1 / Market Performance | Source: Yahoo Finance daily prices through Nov 27, 2026
+02. chart_02_revenue_and_growth.png | 2726x1505 px (290 KB) | Section: Financial Analysis | Source: Income Statement tab (FY22A–FY31E)
+03. chart_03_revenue_by_product_stacked_area.png | 2727x1505 px (215 KB) | Section: Financial Analysis (Priority) | Source: Revenue Model tab — Segment Revenue
+04. chart_04_revenue_by_geography_stacked_bar.png | 2727x1505 px (227 KB) | Section: Financial Analysis (Priority) | Source: Revenue Model tab — Geographic Revenue
+05. chart_05_mau_and_subscriber_scale.png | 2724x1505 px (247 KB) | Section: Company & Growth Drivers | Source: Revenue Model tab — MAUs & Subscribers
+06. chart_06_regional_mau_and_sub_mix.png | 2846x1475 px (269 KB) | Section: Company 101 / Geographic | Source: Q3 2026 Shareholder Deck pp. 14–15
+07. chart_07_premium_arpu_progression.png | 2727x1446 px (264 KB) | Section: Financial Analysis | Source: Revenue Model tab — ARPU
+08. chart_10_gross_margin_by_segment.png | 2729x1505 px (310 KB) | Section: Financial Analysis | Source: Income Statement tab — Segment Gross Margins
+09. chart_11_operating_and_ebitda_margin.png | 2731x1505 px (312 KB) | Section: Financial Analysis | Source: Income Statement tab — EBIT & OpEx Leverage
+10. chart_12_free_cash_flow_inflection.png | 2727x1475 px (254 KB) | Section: Financial Analysis | Source: Cash Flow Statement tab — FCF & Margin
+11. chart_13_balance_sheet_cash_vs_debt.png | 2727x1475 px (216 KB) | Section: Balance Sheet & Capital Allocation | Source: Balance Sheet tab — Liquidity vs Debt
+12. chart_14_bear_base_bull_scenarios.png | 2906x1445 px (331 KB) | Section: Scenario Analysis | Source: Scenarios tab (Bear/Base/Bull)
+13. chart_17_global_streaming_market_share.png | 2648x1386 px (210 KB) | Section: Competitive Landscape | Source: IFPI 2026 & MIDiA / Exploding Topics Oct 2026
+14. chart_28_dcf_sensitivity_heatmap.png | 2370x1624 px (272 KB) | Section: Valuation Analysis (Priority) | Source: DCF tab rows 69–74 live SUMPRODUCT matrix
+15. chart_29_dcf_value_bridge_waterfall.png | 2786x1505 px (183 KB) | Section: Valuation Analysis | Source: DCF tab rows 41–53 value bridge
+16. chart_30_comps_growth_vs_multiple.png | 2667x1505 px (214 KB) | Section: Valuation — Comps | Source: Comparable Companies tab
+17. chart_31_peer_multiples_comparison.png | 2907x1505 px (232 KB) | Section: Valuation — Comps | Source: Comparable Companies tab
+18. chart_32_valuation_football_field.png | 2801x1564 px (297 KB) | Section: Valuation Summary (Priority) | Source: Valuation Summary tab
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — NO FABRICATION RULE):
+- Customer cohort retention / LTV:CAC curves (chart_09, chart_20): Spotify does not disclose numerical subscriber cohort retention tables or unit CAC in Form 20-F or Form 6-K filings.
+- Debt maturity schedule (chart_26): Spotify retired 100% of its US$1.5B Exchangeable Notes in cash on March 15, 2026 and holds €0 financial debt as of September 30, 2026 (only routine office lease liabilities remain).
+- Precedent M&A multiples: Omitted (0% weight) due to 69.3% founder voting control and ~$130B enterprise scale.

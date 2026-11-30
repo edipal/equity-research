@@ -1,0 +1,154 @@
+{
+  "ROST": {
+    "ltd": {
+      "tag": "LongTermDebtNoncurrent",
+      "end": "2026-08-01",
+      "filed": "2026-09-01",
+      "val": 777053000
+    },
+    "std": {
+      "tag": "LongTermDebtCurrent",
+      "end": "2026-08-01",
+      "filed": "2026-09-01",
+      "val": 241459000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "end": "2026-08-01",
+      "filed": "2026-09-01",
+      "val": 4288124000
+    },
+    "sti": null
+  },
+  "BURL": {
+    "ltd": {
+      "tag": "LongTermDebtAndCapitalLeaseObligations",
+      "end": "2026-10-31",
+      "filed": "2026-11-24",
+      "val": 1889522000
+    },
+    "std": {
+      "tag": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+      "end": "2026-10-31",
+      "filed": "2026-11-24",
+      "val": 20157000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "end": "2026-10-31",
+      "filed": "2026-11-24",
+      "val": 395236000
+    },
+    "sti": null
+  },
+  "FIVE": {
+    "ltd": null,
+    "std": null,
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "end": "2026-08-01",
+      "filed": "2026-09-03",
+      "val": 561083000
+    },
+    "sti": {
+      "tag": "ShortTermInvestments",
+      "end": "2026-08-01",
+      "filed": "2026-09-03",
+      "val": 626821000
+    }
+  },
+  "TGT": {
+    "ltd": {
+      "tag": "LongTermDebtAndCapitalLeaseObligations",
+      "end": "2026-10-31",
+      "filed": "2026-11-25",
+      "val": 14187000000
+    },
+    "std": {
+      "tag": "LongTermDebtAndCapitalLeaseObligationsCurrent",
+      "end": "2026-10-31",
+      "filed": "2026-11-25",
+      "val": 1143000000
+    },
+    "cash": {
+      "tag": "CashCashEquivalentsAndShortTermInvestments",
+      "end": "2026-10-31",
+      "filed": "2026-11-25",
+      "val": 4464000000
+    },
+    "sti": {
+      "tag": "ShortTermInvestments",
+      "end": "2026-01-31",
+      "filed": "2026-03-11",
+      "val": 4611000000
+    }
+  },
+  "WMT": {
+    "ltd": {
+      "tag": "LongTermDebtNoncurrent",
+      "end": "2026-07-31",
+      "filed": "2026-08-28",
+      "val": 36462000000
+    },
+    "std": {
+      "tag": "LongTermDebtCurrent",
+      "end": "2026-07-31",
+      "filed": "2026-08-28",
+      "val": 3470000000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "end": "2026-07-31",
+      "filed": "2026-08-28",
+      "val": 11529000000
+    },
+    "sti": null
+  },
+  "COST": {
+    "ltd": {
+      "tag": "LongTermDebtNoncurrent",
+      "end": "2026-08-30",
+      "filed": "2026-10-07",
+      "val": 3914000000
+    },
+    "std": {
+      "tag": "LongTermDebtCurrent",
+      "end": "2026-08-30",
+      "filed": "2026-10-07",
+      "val": 2248000000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "end": "2026-08-30",
+      "filed": "2026-10-07",
+      "val": 20207000000
+    },
+    "sti": {
+      "tag": "ShortTermInvestments",
+      "end": "2026-08-30",
+      "filed": "2026-10-07",
+      "val": 1094000000
+    }
+  },
+  "M": {
+    "ltd": {
+      "tag": "LongTermDebtAndCapitalLeaseObligations",
+      "end": "2026-08-01",
+      "filed": "2026-09-10",
+      "val": 2433000000
+    },
+    "std": {
+      "tag": "DebtCurrent",
+      "end": "2026-08-01",
+      "filed": "2026-09-10",
+      "val": 0
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "end": "2026-08-01",
+      "filed": "2026-09-10",
+      "val": 1294000000
+    },
+    "sti": null
+  }
+}

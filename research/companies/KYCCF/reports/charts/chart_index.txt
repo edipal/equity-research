@@ -1,0 +1,37 @@
+KEYENCE CORPORATION (TSE: 6861.T / OTC: KYCCF) — CHART INDEX & MANIFEST
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Charts Generated: 20
+
+Figure 01 | chart_01_stock_price_performance.png           | 2701x1491px (397.4 KB) | Page 1 / Section 1       | 12-Month Split-Adjusted Stock Price Performance (JPY & USD)
+Figure 02 | chart_02_revenue_and_growth.png                | 2644x1434px (348.3 KB) | Section 4                | Consolidated Net Sales & YoY Growth (FY2023A–FY2031E)
+Figure 03 | chart_03_end_market_industry_mix.png           | 2536x1434px (315.5 KB) | Section 3                | Disclosed End-Market Industry Exposure Mix (1H FY2027A)
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png  | 2701x1462px (235.1 KB) | Section 3 / 4            | Consolidated Revenue by Geography Stacked Bar (FY2023A–FY2031E)
+Figure 05 | chart_05_quarterly_acceleration.png            | 2566x1405px (324.0 KB) | Section 4                | Quarterly Revenue & Operating Margin Inflection (1Q26–2Q27)
+Figure 06 | chart_06_geographic_mix_shift.png              | 2554x1376px (259.6 KB) | Section 3 / 4            | Overseas vs. Japan Revenue Mix Evolution (FY2023A–FY2031E)
+Figure 07 | chart_10_gross_and_operating_margins.png       | 2592x1462px (301.8 KB) | Section 4                | Profitability Margin Profile (FY2023A–FY2031E)
+Figure 08 | chart_11_opex_and_rd_intensity.png             | 2536x1376px (272.4 KB) | Section 4                | SG&A & R&D Intensity (% of Revenue, FY2023A–FY2031E)
+Figure 09 | chart_12_fcf_and_conversion.png                | 2644x1434px (298.7 KB) | Section 4                | Cash Flow Generation & FCF Margin (FY2023A–FY2031E)
+Figure 10 | chart_13_cash_securities_fortress.png          | 2649x1434px (291.4 KB) | Section 4 / 5            | Cash & Investment Securities Hoard (FY2023A–FY2031E)
+Figure 11 | chart_14_scenario_revenue_ebitda.png           | 3020x1376px (422.6 KB) | Section 4 / 5            | Bear / Base / Bull Revenue & EBIT Trajectories (FY2026A–FY2031E)
+Figure 12 | chart_15_tam_growth_opportunity.png            | 2567x1405px (260.3 KB) | Section 3                | Global FA Sensors & Machine Vision TAM (2025E–2031E)
+Figure 13 | chart_16_competitive_margin_benchmark.png      | 2757x1548px (307.5 KB) | Section 3 / 5            | Peer Profitability Margin Benchmark (LTM)
+Figure 14 | chart_18_working_capital_cycle.png             | 2536x1405px (263.4 KB) | Section 4                | Working Capital Days & Cash Conversion Cycle (FY2023A–FY2031E)
+Figure 15 | chart_27_dividend_and_payout.png               | 2558x1376px (309.7 KB) | Section 4 / 5            | Split-Adjusted DPS & Payout Ratio Evolution (FY2023A–FY2031E)
+Figure 16 | chart_28_dcf_sensitivity_heatmap.png           | 2308x1462px (309.8 KB) | Section 5                | DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth Rate)
+Figure 17 | chart_29_dcf_ev_equity_bridge.png              | 2649x1462px (273.5 KB) | Section 5                | DCF EV-to-Equity Value Bridge Waterfall
+Figure 18 | chart_30_comps_margin_vs_multiple.png          | 2626x1491px (334.9 KB) | Section 5                | Peer EBITDA Margin vs. LTM EV/EBITDA Scatter
+Figure 19 | chart_31_peer_valuation_multiples.png          | 2967x1519px (294.8 KB) | Section 5                | Peer Trading Multiples Comparison (EV/EBITDA & Forward P/E)
+Figure 20 | chart_32_valuation_football_field.png          | 2757x1605px (421.8 KB) | Section 5 / Executive Summary | Institutional Valuation Football Field (JPY & USD)
+
+DISCLOSURE-BASED OMISSIONS (PER RESEARCH INTEGRITY GUARDRAILS):
+- Product-Line Revenue Breakdown (Sensors vs. Vision vs. Microscopes vs. Laser Markers): OMITTED.
+  Per Deloitte-audited Annual Reports (FY2024–FY2026), Keyence operates as a single reportable segment
+  (Factory Automation Equipment) and does not disclose revenue or margin splits by product family.
+  Replaced with Chart 03 (Disclosed End-Market Industry Exposure Mix from 1H FY2027 IR Presentation)
+  and Chart 04 (Audited Geographic Revenue Breakdown: Japan, Americas, Asia, Europe & Others).
+- Debt Maturity / Leverage Ratio Charts: OMITTED. Keyence carries ¥0 financial debt across all historical
+  and projected periods (93.7% Equity Ratio as of 2Q FY2027A). Replaced with Chart 13 (Cash & Investment
+  Securities Fortress Hoard exceeding ¥3.21T).
+- Stock-Based Compensation Dilution Charts: OMITTED. Keyence issues zero stock options and zero RSUs
+  (zero SBC expense and flat 1,212.625M split-adjusted share count across all periods).

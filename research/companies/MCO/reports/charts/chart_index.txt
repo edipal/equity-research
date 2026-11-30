@@ -1,0 +1,29 @@
+MOODY'S CORPORATION (NYSE: MCO) — CHART INDEX (TASK 4)
+As of November 28, 2026 | Resolution: 300 DPI | Source: MCO_Financial_Model_2026-11-28.xlsx & SEC Filings
+===============================================================================================
+Total Charts Generated: 19
+
+01. chart_01_stock_price_performance.png           | Page 1 Summary                       | 2747x1736px (496 KB) | Yahoo Finance (Nov 27, 2026)
+02. chart_02_revenue_and_growth.png                | Financial Performance                | 2688x1553px (267 KB) | Income Statement tab
+03. chart_03_revenue_by_product_stacked_area.png   | Financial Performance (Core)         | 2688x1583px (225 KB) | Revenue Model tab
+04. chart_04_revenue_by_geography_stacked_bar.png  | Financial Performance (Core)         | 2688x1583px (191 KB) | Revenue Model tab
+05. chart_05_mis_subsegment_mix.png                | Company 101 / Segment Deep Dive      | 2688x1553px (202 KB) | Revenue Model tab
+06. chart_06_ma_arr_by_lob.png                     | Company 101 / MA SaaS Quality        | 2569x1551px (231 KB) | Q4 2025 & Q3 2026 8-Ks
+07. chart_07_recurring_vs_transactional_mix.png    | Business Model Quality               | 2688x1522px (212 KB) | Revenue Model tab
+08. chart_10_profitability_margins.png             | Financial Performance                | 2688x1551px (289 KB) | Income Statement tab
+09. chart_11_segment_margin_comparison.png         | Financial Performance                | 2509x1490px (199 KB) | FY2025 10-K & Q3 2026 10-Q
+10. chart_12_cfo_and_fcf_progression.png           | Financial Performance                | 2688x1551px (245 KB) | Cash Flow Statement tab
+11. chart_13_capital_allocation.png                | Financial Performance / Capital Allocation | 2688x1551px (247 KB) | Cash Flow & IS tabs
+12. chart_14_scenario_comparison.png               | Scenario Analysis                    | 2806x1534px (269 KB) | Scenarios & Valuation Summary tabs
+13. chart_16_competitive_positioning.png           | Competitive Landscape / Comps        | 2628x1613px (248 KB) | Comparable Companies tab
+14. chart_26_debt_maturity_schedule.png            | Balance Sheet & Credit Profile       | 2688x1492px (193 KB) | Q3 2026 10-Q & Nov 2026 8-K
+15. chart_27_ownership_structure.png               | Governance & Ownership               | 2569x1429px (181 KB) | 2026 DEF 14A
+16. chart_28_dcf_sensitivity_heatmap.png           | Valuation Analysis (Core)            | 2226x1674px (266 KB) | DCF tab sensitivity grid
+17. chart_29_dcf_value_bridge.png                  | Valuation Analysis                   | 2628x1521px (194 KB) | DCF tab
+18. chart_31_peer_valuation_multiples.png          | Valuation Analysis / Comps           | 2806x1565px (191 KB) | Comparable Companies tab
+19. chart_32_valuation_football_field.png          | Valuation Analysis (Core)            | 2747x1675px (277 KB) | Valuation Summary tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Customer Cohort Retention / LTV-CAC Waterfall: Moody's does not disclose vintage-level SaaS cohorts or CAC in SEC filings.
+- Precedent M&A Transactions Multiple Chart: Omitted because M&A is unlikely for MCO (assigned 0% weight in Valuation Summary).
+- Historical 5Y Rolling Multiple Bands: Omitted due to lack of historical consensus NTM EPS feed without subscription terminal.

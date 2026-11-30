@@ -164,3 +164,5 @@ Complete [assets/quality-checklist.md](../assets/quality-checklist.md) before ha
 - [ ] All embedded charts `<= 6.0"` wide with sequential figure numbers and dated source lines
 - [ ] 10–15 key metrics spot-checked against `<TICKER>_Financial_Model_<Date>.xlsx` — exact match
 - [ ] Rendered PDF verified via LibreOffice + `pypdf` with zero broken layout or raw markdown tokens
+- [ ] Full 3-pillar deterministic verification passes across all 5 deliverables (`python3 scripts/verify_coverage.py --ticker <TICKER>`, exit `0`, zero `FAIL`s)
+

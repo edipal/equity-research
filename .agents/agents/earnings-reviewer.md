@@ -50,7 +50,7 @@ Given a ticker and reporting period (e.g., `MSFT Q3 FY26`), deliver staged draft
    - Pull all old-vs.-new estimates, margins, and valuation targets directly from the canonical recalculated workbook (or from `/tmp/<TICKER>_Model_YYYY-MM-DD_audit.xlsx` before deleting it under Path C native-table preservation, or verified primary filings + baseline table in standalone mode) so prose and model match 100%.
 5. **Update the living thesis (`thesis-tracker`):**
    - Log confirming/disconfirming evidence, scorecard status, and catalyst updates in `research/companies/<TICKER>/thesis.md` (if `thesis.md` does not yet exist in standalone mode, note its absence or draft an initial thesis stub if requested).
-6. **Surface for review:** Stage all deliverables as drafts for human analyst sign-off.
+6. **Verify & surface for review:** For covered companies with a coverage model under `research/companies/<TICKER>/`, run `python3 scripts/verify_coverage.py --ticker <TICKER> --pillars historical,market,consistency` (disclosing any `WARN`s such as 8-K-only LTM stubs), and stage all deliverables as drafts for human analyst sign-off.
 
 ## Interactive vs. Subagent Mode (Excel Feature Preservation Gate)
 

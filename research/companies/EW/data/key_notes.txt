@@ -1,0 +1,473 @@
+=== 10k_2025.txt line 1602 [Employees] ===
+0001099800
+ew:EmployeeAndNonemployeeStockOptionsMember
+srt:MinimumMember
+ew:LongTermStockIncentiveCompensationProgramMember
+2025-01-01
+2025-12-31
+0001099800
+ew:EmployeeAndNonemployeeStockOptionsMember
+srt:MaximumMember
+ew:LongTermStockIncentiveCompensationProgramMember
+2025-01-01
+2025-12-31
+0001099800
+ew:LongTermStockIncentiveCompensationProgramMember
+ew:EmployeeAndNonemployeeStockOptionsMember
+2025-01-01
+2025-12-31
+0001099800
+us-gaap:RestrictedStockUnitsRSUMember
+srt:MaximumMember
+ew:LongTermStockIncentiveCompensationProgramMember
+
+=== 10k_2025.txt line 1608 [Employees] ===
+0001099800
+ew:EmployeeAndNonemployeeStockOptionsMember
+srt:MaximumMember
+ew:LongTermStockIncentiveCompensationProgramMember
+2025-01-01
+2025-12-31
+0001099800
+ew:LongTermStockIncentiveCompensationProgramMember
+ew:EmployeeAndNonemployeeStockOptionsMember
+2025-01-01
+2025-12-31
+0001099800
+us-gaap:RestrictedStockUnitsRSUMember
+srt:MaximumMember
+ew:LongTermStockIncentiveCompensationProgramMember
+2025-01-01
+2025-12-31
+0001099800
+ew:LongTermStockIncentiveCompensationProgramMember
+ew:MarketBasedRestrictedStockUnitsMember
+2025-01-01
+
+=== 10k_2025.txt line 9697 [4.300%] ===
+Second Supplemental Indenture, dated as of June 15, 2018, to the Indenture (incorporated by reference to Exhibit 4.2 in Edwards Lifesciences' report on Form 8-K filed on June 15, 2018) ("Second Supplemental Indenture")
+4.5
+Form of Global Note for the 4.300% Senior Notes due 2028 (incorporated by reference to Exhibit A in the Second Supplemental Indenture filed as Exhibit 4.2 in Edwards Lifesciences' report on Form 8-K filed on June 15, 2018)
+10.1
+Five-Year Credit Agreement, dated as of July 15, 2022, among Edwards Lifesciences Corporation and certain of its subsidiaries, as Borrowers, the lenders signatory thereto, and Bank of America, N.A., as Administrative Agent (incorporated by reference to Exhibit 10.1 in Edwards Lifesciences' report on Form 8-K filed on July 21, 2022)
+*10.2
+Edwards Lifesciences Corporation Form of Employment Agreement (incorporated by reference to Exhibit 10.8 in Edwards Lifesciences' report on Form 10-Q for the quarterly period ended March 31, 2003)
+*10.3
+Edwards Lifesciences Corporation Form of Employment Agreement (incorporated by reference to Exhibit 10.3 in Edwards Lifesciences' report on Form 10-K for the fiscal year ended December 31, 2023)
+*10.6
+Edwards Lifesciences Corporation Form of Change-in-Control Severance Agreement (incorporated by reference to Exhibit 10.2 in Edwards Lifesciences' report on Form 10-Q for the quarterly period ended September 30, 2012)
+*10.7
+Edwards Lifesciences Corporation 2018 Edwards Incentive Plan (incorporated by reference to Exhibit 10.7 in Edwards Lifesciences' report on Form 10-K for the fiscal year ended December 31, 2018)
+110
+Table of Contents
+Exhibit No.
+Description
+*10.8
+Edwards Lifesciences Corporation Long-Term Stock Incentive Compensation Program, as amended and restated on February 22, 2024 (incorporated by reference to Exhibit 10.1 in Edwards Lifesciences’ report on Form 10-Q for the quarterly period ended June 30, 2024)
+*10.9
+Edwards Lifesciences Corporation Form of Participant Stock Option Statement and related Long-Term Stock Program Global Nonqualified Stock Option Award Agreement for awards granted prior to May 2015 (incorporated by reference to Exhibit 10.1 in Edwards Lifesciences' report on Form 10-Q for the quarterly period ended March 31, 2011)
+*10.10
+Edwards Lifesciences Corporation Form of Long-Term Stock Incentive Compensation Program Global Nonqualified Stock Option Award Agreement for awards granted beginning May 2015 (incorporated by reference to Exhibit 10.11 in Edwards Lifesciences' report on Form 10-K for the fiscal year ended December 31, 2022)
+*10.11
+Edwards Lifesciences Corporation Form of Long-Term Stock Incentive Compensation Program Global Restricted Stock Unit Award Agreement for awards granted beginning May 2015 (incorporated by reference to Exhibit 10.12 in Edwards Lifesciences' report on Form 10-K for the fiscal year ended December 31, 2022)
+*10.12
+Edwards Lifesciences Corporation Form of Long-Term Stock Incentive Compensation Program Global Performance-Based Restricted Stock Unit Award Agreement for awards granted beginning May 2015 (incorporated by reference to Exhibit 10.13 in Edwards Lifesciences' report on Form 10-K for the fiscal year ended December 31, 2022)
+
+=== 10k_2025.txt line 485 [JenaValve] ===
+2025-12-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+2024-07-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+2024-07-01
+2024-07-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+2025-01-01
+2025-12-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+us-gaap:SubsequentEventMember
+2026-01-01
+2026-01-31
+0001099800
+
+=== 10k_2025.txt line 489 [JenaValve] ===
+2024-07-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+2024-07-01
+2024-07-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+2025-01-01
+2025-12-31
+0001099800
+ew:JenaValveTechnologyIncMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+us-gaap:SubsequentEventMember
+2026-01-01
+2026-01-31
+0001099800
+ew:MedicalDeviceCompanyAugust2022InvestmentMember
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+2022-08-01
+2022-08-31
+
+=== 10k_2025.txt line 623 [Endotronix] ===
+2024-10-01
+0001099800
+ew:EndotronixIncMember
+2024-08-18
+2024-08-18
+0001099800
+ew:EndotronixIncMember
+2024-08-18
+0001099800
+ew:EndotronixIncMember
+2024-08-19
+2024-08-19
+0001099800
+ew:EndotronixIncMember
+2024-01-01
+2024-12-31
+0001099800
+ew:EndotronixIncMember
+2024-08-19
+0001099800
+ew:EndotronixIncMember
+2025-01-01
+
+=== 10k_2025.txt line 627 [Endotronix] ===
+2024-08-18
+0001099800
+ew:EndotronixIncMember
+2024-08-18
+0001099800
+ew:EndotronixIncMember
+2024-08-19
+2024-08-19
+0001099800
+ew:EndotronixIncMember
+2024-01-01
+2024-12-31
+0001099800
+ew:EndotronixIncMember
+2024-08-19
+0001099800
+ew:EndotronixIncMember
+2025-01-01
+2025-12-31
+0001099800
+ew:EndotronixIncMember
+us-gaap:InProcessResearchAndDevelopmentMember
+
+=== 10k_2025.txt line 4670 [Nonvested] ===
+Research and development costs are charged to expense when incurred.
+Earnings per Share
+Basic earnings per share is computed by dividing net income by the weighted-average common shares outstanding during the period. Diluted earnings per share is computed based on the weighted-average common shares outstanding plus the effect of dilutive potential common shares outstanding during the period calculated using the treasury stock method. Dilutive potential common shares include employee equity share options, nonvested shares, and similar equity instruments granted by the Company. Potential common share equivalents have been excluded where their inclusion would be anti-dilutive.
+57
+Table of Contents
+EDWARDS LIFESCIENCES CORPORATION
+NOTES TO CONSOLIDATED FINANCIAL STATEMENTS (Continued)
+The table below presents the computation of basic and diluted earnings per share (in millions, except for per share information):
+Years Ended December 31,
+2025
+2024
+2023
+Net Income for Earnings Per Share Calculations:
+Net income from continuing operations, net of tax
+$
+1,056.0
+$
+1,396.0
+$
+1,220.0
+Less: Net loss attributable to noncontrolling interest
+(
+4.1
+)
+(
+4.9
+)
+
+=== 10k_2025.txt line 7908 [Nonvested] ===
+$
+60.7
+The following table summarizes nonvested restricted stock unit activity during the year ended December 31, 2025 under the Program and the Nonemployee Directors Program (in millions, except per-share amounts):
+Shares
+Weighted-
+Average
+Grant-Date
+Fair Value
+Nonvested as of December 31, 2024
+3.2
+$
+89.16
+Granted
+1.8
+76.61
+Vested
+(
+0.9
+)
+88.97
+Forfeited
+(
+0.6
+)
+86.64
+Nonvested as of December 31, 2025
+3.5
+
+=== 10q_q3_2026.txt line 2047 [220.2] ===
+14,240.5
+Accumulated other comprehensive loss (Note 13)
+(
+220.2
+)
+(
+238.3
+)
+Treasury stock, at cost,
+86.7
+and
+78.0
+shares, respectively
+(
+7,809.2
+)
+(
+7,091.7
+)
+Total Edwards Lifesciences Corporation stockholders' equity
+10,861.1
+10,337.6
+Noncontrolling interest
+100.4
+—
+Total stockholders' equity
+10,961.5
+10,337.6
+
+=== 10q_q3_2026.txt line 2142 [220.2] ===
+10.7
+8.5
+Impairment of intangible and long-lived assets (Note 2)
+220.2
+40.0
+220.2
+40.0
+Other operating income
+(
+13.3
+)
+(
+12.5
+)
+(
+38.5
+)
+(
+52.9
+)
+Operating income, net
+299.1
+307.1
+1,289.9
+1,113.1
+Interest income, net
+(
+36.5
+
+=== 10q_q3_2026.txt line 3103 [Consolidated VIE] ===
+1. BASIS OF PRESENTATION
+The accompanying interim condensed consolidated financial statements and related disclosures have been prepared pursuant to the rules and regulations of the U.S. Securities and Exchange Commission (“SEC”) and should be read in conjunction with the consolidated financial statements and notes included in Edwards Lifesciences' Annual Report on Form 10-K for the year ended December 31, 2025. Certain information and footnote disclosures normally included in financial statements prepared in accordance with generally accepted accounting principles in the United States of America (“GAAP”) have been condensed or omitted. Certain reclassifications have been made to prior period financial statements to conform to classifications used in the current period.
+The condensed consolidated financial statements include the accounts of all wholly-owned subsidiaries and variable interest entities (“VIEs”) for which the Company is the primary beneficiary. The Company attributes the net income or losses of its consolidated VIE to controlling and noncontrolling interests using the hypothetical liquidation at book value method. All intercompany accounts and transactions have been eliminated in consolidation.
+The preparation of financial statements in conformity with GAAP requires management to make estimates and assumptions that affect the amounts reported in the financial statements. Actual results could differ from those estimates.
+In the opinion of management, the unaudited interim condensed consolidated financial statements reflect all adjustments necessary for a fair statement of the results for the interim periods presented. All such adjustments, unless otherwise noted herein, are of a normal, recurring nature. The results of operations for the interim periods are not necessarily indicative of the results of operations to be expected for the full year.
+There have been no material changes to the Company's significant accounting policies from those described in Note 2 to the consolidated financial statements included in the Company's Annual Report on Form 10-K for the year ended December 31, 2025.
+Recently Adopted Accounting Standards
+In July 2025, the Financial Accounting Standards Board (the “FASB”) issued Accounting Standards Update (“ASU”) 2025‑05, which provides a practical expedient for estimating expected credit losses by assuming current conditions as of the balance sheet date remain unchanged when developing forecasts. The Company adopted this guidance effective January 1, 2026 with no material impact on its consolidated financial statements.
+New Accounting Standards Not Yet Adopted
+In September 2025, the FASB issued ASU 2025-07 on derivatives and hedging and revenue from contracts with customers. The amendment provides clarity on application of derivative accounting to certain non-exchange-traded contracts with features based on operations or activities of one of the parties to the contract. The guidance is effective for fiscal years beginning after December 15, 2026, and interim periods within those periods and can be applied on a prospective or modified retrospective basis. Early adoption is permitted. The Company is currently evaluating the impact the guidance will have on its consolidated financial statements.
+In September 2025, the FASB issued ASU 2025-06 on internal-use software related to accounting for internal-use software costs. The amendment in this update improves the operability of the guidance by clarifying the criteria for capitalization, which begins when both of the following occur: (1) management has authorized and committed to funding the software project and (2) it is probable that the project will be completed and the software will be used to perform the function intended. The guidance is effective for fiscal years beginning after December 15, 2027, and interim periods within those periods. Early adoption is permitted. The guidance can be applied on a fully prospective basis, a modified basis for in-process projects, or a full retrospective basis. The Company is currently evaluating the impact the guidance will have on its consolidated financial statements.
+In November 2024, the FASB issued ASU 2024-03 on income statement presentation to require disclosure, in the notes to the financial statements, of disaggregated information about certain costs and expenses, including purchases of inventory, employee compensation, and depreciation and amortization included in each relevant expense caption within continuing operations. The guidance is effective for fiscal years beginning after December
+7
+Table of Contents
+15, 2026, and interim periods beginning after December 15, 2027. The Company is currently evaluating the impact the guidance will have on its consolidated financial statements.
+2. OTHER CONSOLIDATED FINANCIAL STATEMENT DETAILS
+Composition of Certain Financial Statement Captions
+(in millions)
+Components of selected captions in the condensed consolidated balance sheets consisted of the following:
+September 30,
+2026
+December 31,
+2025
+Inventories
+Raw materials
+$
+218.4
+$
+196.6
+Work in process
+230.4
+252.9
+
+=== 10q_q3_2026.txt line 3674 [Consolidated VIE] ===
+6. INVESTMENTS IN VARIABLE INTEREST ENTITIES
+The Company reviews its investments in other entities to determine whether the Company is the primary beneficiary of a VIE. The Company would be the primary beneficiary of the VIE, and would be required to consolidate the VIE, if it has the power to direct the significant activities of the entity and the obligation to absorb losses or receive benefits from the entity that may be significant to the VIE. The Company's maximum loss exposure to VIEs, prior to the exercise of options to acquire the entities, is limited to its investment in the VIEs, which include equity investments, options to acquire, and promissory notes.
+Consolidated VIE
+In May 2026, the Company amended several agreements, including an option agreement with a medical device company (the “Consolidated VIE”), which was previously an unconsolidated VIE of the Company. As a result of the amendments, the Company determined it has become the primary beneficiary of the Consolidated VIE and it has been consolidated in the Company’s condensed consolidated financial statements as of May 2026. See Note 7 for additional information.
+12
+Table of Contents
+Unconsolidated VIEs
+Edwards has relationships with various VIEs that it does not consolidate as Edwards lacks the power to direct the activities that significantly impact the economic success of these entities.
+Since November 2019, the Company has entered into a demand promissory note agreement, a convertible promissory note agreement, a preferred stock purchase agreement, and an option agreement with a privately-held medical device company. As of September 30, 2026, the Company had advanced a total of $
+4.0
+million under the convertible promissory note (included in
+Other Assets
+), invested $
+10.5
+million in the medical device company’s preferred equity securities (included in
+Long-term Investments
+), and had paid an aggregate of $
+10.0
+million under the option agreement and the demand promissory note to the medical device company (included in
+Other Assets
+).
+In December 2024, the Company entered into an option agreement and an amended preferred stock purchase agreement with a medical technology company. The Company had previously made an investment in preferred equity securities of the medical technology company under a prior preferred stock purchase agreement in 2021. As of both September 30, 2026 and December 31, 2025, the Company had invested $
+35.0
+million in the medical technology company's preferred equity securities (included in
+Long-term Investments
+), and advanced $
+16.0
+million under the promissory note agreement (included in
+Other Assets
+). As of December 31, 2025, the Company had invested $
+40.0
+million in the option to acquire the medical technology company. In June 2026, as a result of the Company’s decision to terminate the option agreement, the Company recognized a $
+
+=== 10q_q3_2026.txt line 524 [JenaValve] ===
+0001099800
+us-gaap:VariableInterestEntityNotPrimaryBeneficiaryMember
+ew:JenaValveTechnologyIncMember
+2026-01-01
+2026-01-31
+0001099800
+us-gaap:VariableInterestEntityPrimaryBeneficiaryMember
+ew:MedicalDeviceCompanyMember
+2026-05-21
+0001099800
+us-gaap:VariableInterestEntityPrimaryBeneficiaryMember
+ew:MedicalDeviceCompanyMember
+2026-05-23
+0001099800
+us-gaap:VariableInterestEntityPrimaryBeneficiaryMember
+ew:MedicalDeviceCompanyMember
+2026-01-01
+2026-09-30
+0001099800
+us-gaap:VariableInterestEntityPrimaryBeneficiaryMember
+ew:MedicalDeviceCompanyMember
+us-gaap:StockOptionMember
+2026-05-22
+2026-05-22
+0001099800
+us-gaap:VariableInterestEntityPrimaryBeneficiaryMember
+ew:MedicalDeviceCompanyMember
+
+=== 10q_q3_2026.txt line 3723 [JenaValve] ===
+In January 2026, the Company invested in a convertible promissory note of $
+45.0
+million in JenaValve Technology, Inc. pursuant to an Agreement and Plan of Merger executed in July 2024.
+In addition, Edwards has made equity investments through the NMTC program in limited liability companies that are considered VIEs. For more information, see Note 5.
+7. BUSINESS COMBINATIONS
+VIE Consolidation
+On May 22, 2026 (the “Consolidation Date”), the Company amended several agreements, including an option agreement, with the Consolidated VIE focused on developing therapies for patients with advanced heart failure. The amendments provide the Company with the power to direct its significant activities, specifically the Consolidated VIE’s regulatory process and obligations to absorb losses or receive benefits from the entity. Accordingly, the Company determined it has become the primary beneficiary of this VIE, and it has been consolidated in the Company’s consolidated financial statements as of the Consolidation Date.
+Prior to consolidation, the Company held an option to acquire this VIE with a carrying value of $
+27.5
+million and convertible promissory notes with a carrying value of $
+75.3
+million, inclusive of interest (both included in
+Other Assets
+). The Company also held this VIE’s preferred equity securities with a carrying value of $
+45.8
+million, which were included in
+Long-term Investments
+(together with the option and convertible promissory note, the “previously held interest in the VIE”). Subsequent to the consolidation, the Company has approximately
+26.7
+% ownership of the Consolidated VIE’s outstanding shares.
+The consolidation was accounted for as a business combination. Tangible and intangible assets and liabilities acquired were recorded based on their estimated fair values at the Consolidation Date. The excess of the consideration transferred over the fair value of net assets acquired was recorded to goodwill. The previously held interest in this VIE was remeasured to fair value as of the Consolidation Date using an income approach, and the Company recognized a $
+19.9
+million gain in
+Other non-operating income, net
+during the nine months ended
+13
+Table of Contents
+
+=== 10q_q3_2026.txt line 2180 [163.6] ===
+—
+—
+163.6
+47.1
+Other non-operating income, net (Note 7)
+(
+27.6
+)
+(
+2.7
+)
+(
+115.7
+)
+(
+4.0
+)
+Income from continuing operations before provision for income taxes
+363.2
+348.4
+1,342.0
+1,182.5
+Provision for income taxes
+61.8
+56.1
+418.5
+190.7
+
+=== 10q_q3_2026.txt line 2464 [163.6] ===
+—
+Loss on impairment (Note 6)
+163.6
+47.1
+Other
+(
+1.3
+)
+(
+4.1
+)
+Changes in operating assets and liabilities:
+Accounts and other receivables, net
+(
+148.0
+)
+(
+55.4
+)
+Inventories
+(
+49.7
+)
+39.7
+Accounts payable and accrued liabilities
+(
+156.2
+

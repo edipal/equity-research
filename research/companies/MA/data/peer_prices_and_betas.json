@@ -1,0 +1,47 @@
+{
+  "MA": {
+    "price": 666.96,
+    "date": "2026-11-27",
+    "beta_5y_monthly": 0.714
+  },
+  "V": {
+    "price": 429.56,
+    "date": "2026-11-27",
+    "beta_5y_monthly": 0.739
+  },
+  "AXP": {
+    "price": null,
+    "date": null,
+    "beta_5y_monthly": null
+  },
+  "PYPL": {
+    "price": null,
+    "date": null,
+    "beta_5y_monthly": 1.277
+  },
+  "ADYEY": {
+    "price": 9.62,
+    "date": "2026-11-27",
+    "beta_5y_monthly": 2.361
+  },
+  "FI": {
+    "price": null,
+    "date": null,
+    "beta_5y_monthly": null
+  },
+  "GPN": {
+    "price": null,
+    "date": null,
+    "beta_5y_monthly": null
+  },
+  "FIS": {
+    "price": 28.21,
+    "date": "2026-11-27",
+    "beta_5y_monthly": 0.928
+  },
+  "CPAY": {
+    "price": null,
+    "date": null,
+    "beta_5y_monthly": 0.846
+  }
+}

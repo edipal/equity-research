@@ -1,0 +1,385 @@
+
+================ IS FY22-24 (line 3103) ================
+ 3103: Consolidated Statements of Income
+ 3104: 55
+ 3105: Consolidated Statements of Comprehensive Income
+ 3106: 56
+ 3107: Consolidated Statements of Stockholders' Equity
+ 3108: 57
+ 3109: Consolidated Statements of Cash Flows
+ 3110: 58
+ 3111: Notes to Consolidated Financial Statements
+ 3112: 59
+ 3113: Report of Independent Registered Public Accounting Firm
+ 3114: (
+ 3115: KPMG LLP
+ 3116: ,
+ 3117: Santa Clara, California
+ 3118: ,
+ 3119: PCAOB ID
+ 3120: 185
+ 3121: )
+ 3122: 91
+ 3123: All financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the Consolidated Financial Statements and Notes thereto.
+ 3124: 53
+ 3125: Table of Contents
+ 3126: ADOBE INC.
+ 3127: CONSOLIDATED BALANCE SHEETS
+ 3128: (In millions, except par value)
+ 3129: November 29,
+ 3130: 2024
+ 3131: December 1,
+ 3132: 2023
+ 3133: ASSETS
+ 3134: Current assets:
+ 3135: Cash and cash equivalents
+ 3136: $
+ 3137: 7,613
+ 3138: $
+ 3139: 7,141
+ 3140: Short-term investments
+ 3141: 273
+ 3142: 701
+ 3143: Trade receivables, net of allowances for doubtful accounts of $
+ 3144: 14
+ 3145: and of $
+ 3146: 16
+ 3147: , respectively
+ 3148: 2,072
+ 3149: 2,224
+ 3150: Prepaid expenses and other current assets
+ 3151: 1,274
+ 3152: 1,018
+ 3153: Total current assets
+ 3154: 11,232
+ 3155: 11,084
+ 3156: Property and equipment, net
+ 3157: 1,936
+ 3158: 2,030
+ 3159: Operating lease right-of-use assets, net
+ 3160: 281
+ 3161: 358
+ 3162: Goodwill
+ 3163: 12,788
+ 3164: 12,805
+ 3165: Other intangibles, net
+ 3166: 782
+ 3167: 1,088
+ 3168: Deferred income taxes
+ 3169: 1,657
+ 3170: 1,191
+ 3171: Other assets
+ 3172: 1,554
+ 3173: 1,223
+ 3174: Total assets
+ 3175: $
+ 3176: 30,230
+ 3177: $
+ 3178: 29,779
+ 3179: LIABILITIES AND STOCKHOLDERS’ EQUITY
+ 3180: Current liabilities:
+ 3181: Trade payables
+ 3182: $
+ 3183: 361
+ 3184: $
+ 3185: 314
+ 3186: Accrued expenses
+ 3187: 2,336
+ 3188: 1,942
+ 3189: Debt
+ 3190: 1,499
+ 3191: —
+ 3192: Deferred revenue
+ 3193: 6,131
+ 3194: 5,837
+ 3195: Income taxes payable
+ 3196: 119
+ 3197: 85
+
+================ BS FY23-24 (line 3101) ================
+ 3101: Consolidated Balance Sheets
+ 3102: 54
+ 3103: Consolidated Statements of Income
+ 3104: 55
+ 3105: Consolidated Statements of Comprehensive Income
+ 3106: 56
+ 3107: Consolidated Statements of Stockholders' Equity
+ 3108: 57
+ 3109: Consolidated Statements of Cash Flows
+ 3110: 58
+ 3111: Notes to Consolidated Financial Statements
+ 3112: 59
+ 3113: Report of Independent Registered Public Accounting Firm
+ 3114: (
+ 3115: KPMG LLP
+ 3116: ,
+ 3117: Santa Clara, California
+ 3118: ,
+ 3119: PCAOB ID
+ 3120: 185
+ 3121: )
+ 3122: 91
+ 3123: All financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the Consolidated Financial Statements and Notes thereto.
+ 3124: 53
+ 3125: Table of Contents
+ 3126: ADOBE INC.
+ 3127: CONSOLIDATED BALANCE SHEETS
+ 3128: (In millions, except par value)
+ 3129: November 29,
+ 3130: 2024
+ 3131: December 1,
+ 3132: 2023
+ 3133: ASSETS
+ 3134: Current assets:
+ 3135: Cash and cash equivalents
+ 3136: $
+ 3137: 7,613
+ 3138: $
+ 3139: 7,141
+ 3140: Short-term investments
+ 3141: 273
+ 3142: 701
+ 3143: Trade receivables, net of allowances for doubtful accounts of $
+ 3144: 14
+ 3145: and of $
+ 3146: 16
+ 3147: , respectively
+ 3148: 2,072
+ 3149: 2,224
+ 3150: Prepaid expenses and other current assets
+ 3151: 1,274
+ 3152: 1,018
+ 3153: Total current assets
+ 3154: 11,232
+ 3155: 11,084
+ 3156: Property and equipment, net
+ 3157: 1,936
+ 3158: 2,030
+ 3159: Operating lease right-of-use assets, net
+ 3160: 281
+ 3161: 358
+ 3162: Goodwill
+ 3163: 12,788
+ 3164: 12,805
+ 3165: Other intangibles, net
+ 3166: 782
+ 3167: 1,088
+ 3168: Deferred income taxes
+ 3169: 1,657
+ 3170: 1,191
+ 3171: Other assets
+ 3172: 1,554
+ 3173: 1,223
+ 3174: Total assets
+ 3175: $
+ 3176: 30,230
+ 3177: $
+ 3178: 29,779
+ 3179: LIABILITIES AND STOCKHOLDERS’ EQUITY
+ 3180: Current liabilities:
+ 3181: Trade payables
+ 3182: $
+ 3183: 361
+ 3184: $
+ 3185: 314
+ 3186: Accrued expenses
+ 3187: 2,336
+ 3188: 1,942
+ 3189: Debt
+ 3190: 1,499
+ 3191: —
+ 3192: Deferred revenue
+ 3193: 6,131
+ 3194: 5,837
+ 3195: Income taxes payable
+
+================ CF FY22-24 (line 3109) ================
+ 3109: Consolidated Statements of Cash Flows
+ 3110: 58
+ 3111: Notes to Consolidated Financial Statements
+ 3112: 59
+ 3113: Report of Independent Registered Public Accounting Firm
+ 3114: (
+ 3115: KPMG LLP
+ 3116: ,
+ 3117: Santa Clara, California
+ 3118: ,
+ 3119: PCAOB ID
+ 3120: 185
+ 3121: )
+ 3122: 91
+ 3123: All financial statement schedules have been omitted, since the required information is not applicable or is not present in amounts sufficient to require submission of the schedule, or because the information required is included in the Consolidated Financial Statements and Notes thereto.
+ 3124: 53
+ 3125: Table of Contents
+ 3126: ADOBE INC.
+ 3127: CONSOLIDATED BALANCE SHEETS
+ 3128: (In millions, except par value)
+ 3129: November 29,
+ 3130: 2024
+ 3131: December 1,
+ 3132: 2023
+ 3133: ASSETS
+ 3134: Current assets:
+ 3135: Cash and cash equivalents
+ 3136: $
+ 3137: 7,613
+ 3138: $
+ 3139: 7,141
+ 3140: Short-term investments
+ 3141: 273
+ 3142: 701
+ 3143: Trade receivables, net of allowances for doubtful accounts of $
+ 3144: 14
+ 3145: and of $
+ 3146: 16
+ 3147: , respectively
+ 3148: 2,072
+ 3149: 2,224
+ 3150: Prepaid expenses and other current assets
+ 3151: 1,274
+ 3152: 1,018
+ 3153: Total current assets
+ 3154: 11,232
+ 3155: 11,084
+ 3156: Property and equipment, net
+ 3157: 1,936
+ 3158: 2,030
+ 3159: Operating lease right-of-use assets, net
+ 3160: 281
+ 3161: 358
+ 3162: Goodwill
+ 3163: 12,788
+ 3164: 12,805
+ 3165: Other intangibles, net
+ 3166: 782
+ 3167: 1,088
+ 3168: Deferred income taxes
+ 3169: 1,657
+ 3170: 1,191
+ 3171: Other assets
+ 3172: 1,554
+ 3173: 1,223
+ 3174: Total assets
+ 3175: $
+ 3176: 30,230
+ 3177: $
+ 3178: 29,779
+ 3179: LIABILITIES AND STOCKHOLDERS’ EQUITY
+ 3180: Current liabilities:
+ 3181: Trade payables
+ 3182: $
+ 3183: 361
+ 3184: $
+ 3185: 314
+ 3186: Accrued expenses
+ 3187: 2,336
+ 3188: 1,942
+ 3189: Debt
+ 3190: 1,499
+ 3191: —
+ 3192: Deferred revenue
+ 3193: 6,131
+ 3194: 5,837
+ 3195: Income taxes payable
+ 3196: 119
+ 3197: 85
+ 3198: Operating lease liabilities
+ 3199: 75
+ 3200: 73
+ 3201: Total current liabilities
+ 3202: 10,521
+ 3203: 8,251
+ 3204: Long-term liabilities:
+ 3205: Debt
+ 3206: 4,129
+ 3207: 3,634
+ 3208: Deferred revenue
+ 3209: 128
+ 3210: 113
+ 3211: Income taxes payable
+ 3212: 548
+ 3213: 514
+ 3214: Operating lease liabilities
+ 3215: 353
+ 3216: 373
+ 3217: Other liabilities
+ 3218: 446
+
+================ SEGMENTS FY22-24 (line 1630) ================
+ 1630: operating system developers that integrate digital media document viewers and markup features with their operating systems; and
+ 1631: •
+ 1632: proprietary and open-source web-authoring tools.
+ 1633: We believe competitive factors in our markets include:
+ 1634: •
+ 1635: brand, product features and functionalities;
+ 1636: •
+ 1637: integration with related tools, third-party Apps and workflows;
+ 1638: •
+ 1639: the intuitiveness and visual appeal of user interfaces;
+ 1640: •
+ 1641: demonstrable cost-effective benefits to our customers;
+ 1642: •
+ 1643: pricing;
+ 1644: •
+ 1645: the flexibility of services to match our customers’ evolving demands;
+ 1646: •
+ 1647: the availability, usability and accessibility of our products, services and solutions;
+ 1648: •
+ 1649: success in educating our customers in how to utilize services effectively;
+ 1650: •
+ 1651: the ability to create and use AI models and integrate AI capabilities for digital media creation, generation, collaboration and editing; and
+ 1652: •
+ 1653: responsible and secure data handling and storage protocols.
+ 1654: We attract our customers and users in this segment through our broad and comprehensive array of high-quality products and services, which are powerful, standalone tools that also work well together and complement one another. With Creative Cloud, we believe we compete well with our features and functionality, AI models and capabilities, ease of use, product reliability, value and performance characteristics. For example, with Adobe Firefly, we believe we compete well by offering generative AI models designed to be safe for commercial use and AI capabilities that are natively integrated into our products,
+ 1655: 8
+ 1656: Table of Contents
+ 1657: and with Adobe Express, we believe we compete well by making our creative technologies accessible to a wide audience and enabling easy-to-use, efficient content creation, collaboration and sharing for quick projects. With Adobe Document Cloud, we believe we compete well through our PDF offerings, features and functionalities that are critical tools for millions of business communicators, and our brand.
+ 1658: Digital Experience
+ 1659: Our Digital Experience segment competes in markets that are growing and evolving rapidly and characterized by intense competition. Our Adobe Experience Cloud solutions face competition from:
+ 1660: •
+ 1661: large, established companies, including large enterprise software, AI, internet and database management companies;
+ 1662: •
+ 1663: point product solutions and focused companies;
+ 1664: •
+ 1665: new companies constantly entering the digital experience markets;
+ 1666: •
+ 1667: companies that provide Software-as-a-Service (“SaaS”) solutions to our customers, generally through the web and software that is installed by our customers directly on their servers; and
+ 1668: •
+ 1669: Our customers’ or potential customers’ internally-developed Apps.
+
+================ GEO FY22-24 (line 2017) ================
+ 2017: We derive a large portion of our total revenue from, and have significant operations, outside of the United States. As a multinational corporation, we are subject to a number of risks, including from global adverse economic conditions, that are uncertain and beyond our control and that make forecasting operating results and decisions about future investments difficult, such as:
+ 2018: •
+ 2019: inflation and actions taken by central banks to counter inflation, including increasing interest rates;
+ 2020: •
+ 2021: international and regional economic, political and labor conditions, including any instability or security concerns abroad, such as uncertainty caused by economic sanctions, downturns and recessions, trade disputes, armed conflicts and wars;
+ 2022: •
+ 2023: tax laws (including U.S. taxes on foreign subsidiaries);
+ 2024: •
+ 2025: increased financial accounting and reporting burdens and complexities;
+ 2026: •
+ 2027: changes in, or impositions of, legislative or regulatory requirements, including antitrust and competition regulations;
+ 2028: •
+ 2029: changes in laws governing the free flow of data across international borders;
+ 2030: •
+ 2031: inadequate local infrastructure and difficulties in managing and staffing international operations;
+ 2032: •
+ 2033: costs, potential liability, delays or loss of sales resulting from trade restrictions imposed by the United States and other countries, as well as trade laws, including but not limited to economic sanctions and export controls;
+ 2034: •
+ 2035: costs and delays associated with developing products in multiple languages; and
+ 2036: •
+ 2037: operating in locations with a higher rate of corruption and fraudulent business practices.
+ 2038: Additionally, third parties we do business with and our customers have international operations and are also subject to the above risks. Adverse changes in global economic conditions have in the past resulted and may in the future result in our customers’ and business partners’ insolvency, inability to obtain credit to finance or purchase our products, services and solutions, or a delay in paying or an inability to pay their obligations to us. Other third parties, such as our service providers, suppliers and distributors, may be unable to deliver or be delayed in delivering critical services, products or technologies that we rely on, and our business and reputation may be harmed. Our customers’ spending rate and demand for our products, services and solutions may also be adversely affected by the above risks. If our global sales are reduced, delayed or canceled because of any of the above risks, our revenue may decline.
+ 2039: Further, a disruption in global financial markets could impair our banking partners, on which we rely for operating cash management, capital market transactions and derivative programs. Such disruption could also negatively impact our customers’ ability to pay us due to delays or inability to access their existing cash.
+ 2040: As of November 29, 2024, our investment portfolio consisted of money market funds, corporate debt securities, U.S. Treasury securities, time deposits, U.S. agency securities and asset-backed securities. These investments are subject to credit, liquidity, market, and interest rate risks as well as economic downturns or events that affect global or regional financial markets that may cause the value of our investments to decline, requiring impairment charges, which could adversely affect our financial condition.
+ 2041: Some of our enterprise offerings have extended and complex sales cycles, which may increase our costs and make our sales cycles unpredictable.
+ 2042: As we continue to target enterprise customers for certain of our offerings, including Adobe Experience Cloud in our Digital Experience business and our Enterprise Term License Agreements in our Digital Media business, we may face increased costs, longer sales cycles, greater competition and less predictability in completing our sales. For our enterprise customers, the
+ 2043: 28
+ 2044: Table of Contents
+ 2045: evaluation process may be longer and more involved, and require us to invest more in educating our customers about our products, services and solutions, particularly because the decision to use our products, services and solutions is often an enterprise-wide decision. We are increasingly offering end-to-end solutions that include cross-cloud and generative AI capabilities, which have in the past, and may in the future, increase the complexity of technical or contractual assurances or requirements that we or our customers require as part of the contracting process, leading to extended sales cycles. We may be required to submit more robust proposals, participate in extended proof-of-concept evaluation cycles and engage in more extensive contract negotiations. In addition, our enterprise customers often demand more complex configurations and additional integration services and product features. Adverse macroeconomic conditions have caused, and may continue to cause, additional spend scrutiny and delays in our enterprise customers’ purchasing decisions. Due to these factors, we often must devote greater sales support to certain enterprise customers, which increases our costs and time required to complete a sale, without assurance that potential customers will ultimately purchase our solutions. We also may be required to devote more services resources to implementation, which increases our costs, without assurance that customers receiving these services will renew or renew at the same level. Since the sales cycles for our enterprise offerings are multi-phased and complex, it is often unpredictable when a given sales cycle will close. Our revenue from enterprise customers may be affected by longer-than-expected sales, contract negotiation and implementation cycles, extended collection cycles, potential deferral of revenue and alternative licensing arrangements. Additionally, our enterprise sales pattern has historically been, and is expected to remain, uneven, where a higher percentage of a quarter’s total sales occur during the final weeks of each quarter, which is common in our industry.
+ 2046: If we are unable to recruit and retain key personnel, our business may be harmed, and our hybrid work model may present challenges, which could adversely impact our business.
+ 2047: Much of our future success depends on the continued service, availability and performance of our senior management and highly skilled personnel across all levels of our organization. Our senior management has acquired specialized knowledge and skills with respect to our business, and the loss of any of these individuals could harm our business, especially if we are not successful in developing adequate succession plans. Our efforts to attract, develop, integrate and retain highly skilled employees may be compounded by intensified restrictions on immigration or the availability of work visas. The technology industry has been and may continue to be subject to substantial and continuous competition for talent, particularly with AI and cybersecurity backgrounds, and demand for cutting-edge or unique skill sets may continue to be highly competitive, both of which are heightened with hybrid or remote working arrangements. Our hybrid work environment may also present operational, security and workplace culture challenges, which could negatively affect our ability to execute against our business objectives and retain and recruit personnel. We have experienced, and may continue to experience, higher compensation costs to retain and recruit senior management or highly skilled personnel that may not be offset by innovation, improved productivity or increased sales. We continue to hire personnel in countries where exceptional technical knowledge and other expertise are offered at lower costs, which increases the efficiency of our global workforce structure and reduces our personnel-related expenditures. Nonetheless, as globalization continues, competition for talent in those countries has increased, which may impact our ability to retain these employees and increase our compensation-related expenses.
+ 2048: Risks Related to Laws and Regulations
+ 2049: We are, and may in the future become, subject to litigation, regulatory inquiries and other claims, which could result in an unfavorable outcome and have an adverse effect on our business, financial condition, results of operation and cash flows.
+ 2050: We are, and may in the future become, subject to various legal proceedings (including class action lawsuits), claims, negotiations and regulatory inquiries and additional claims, enforcement actions and inquiries may arise in the future, such as those relating to antitrust, data privacy and security, consumer protection, product liability and the validity or alleged infringement of third-party intellectual property rights, including patent rights, among others. Such activity has increased over time with evolving regulatory landscapes and as our products, services and solutions have become more available to, and used by, more enterprises and consumers. For example, there is an increase in enforcement activity in connection with federal and state consumer protection laws, including some suits which seek civil penalties. Any proceedings, actions, claims or inquiries initiated by or against us, whether successful or not, may be highly time consuming; result in costly litigation, damage awards, consent decrees, injunctive relief or increased costs of business; require us to change our business practices or products; result in negative publicity; require significant amounts of management time; result in the diversion of significant operational resources; or otherwise harm our business and financial results.
+ 2051: Disputes and litigation can be complex and are typically costly and can be disruptive to our business operations by diverting the attention of management and key personnel. For example, third-party intellectual property disputes, including those initiated by patent assertion entities, could subject us to significant liabilities, require us to enter into royalty and licensing arrangements on unfavorable terms, prevent us from offering certain products, services or solutions, subject us to injunctions restricting our sales, cause severe disruptions to our operations or the markets in which we compete, or require us to satisfy

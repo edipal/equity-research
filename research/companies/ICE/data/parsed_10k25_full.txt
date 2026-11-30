@@ -1,0 +1,101 @@
+=== 10K25 TABLE 56 ===
+   As of December 31,
+   2025 | 2024
+   Assets:
+   Current assets:
+   Cash and cash equivalents | 837 | 844
+   Short-term restricted cash and cash equivalents | 748 | 1,142
+   Short-term restricted investments | 629 | 594
+   Cash and cash equivalent margin deposits and guaranty funds | 76,789 | 82,149
+   Invested deposits, delivery contracts receivable and unsettled variation margin | 4,437 | 2,163
+   Customer accounts receivable, net of allowance for doubtful accounts of $ 21 at both December 31, 2025 and 2024 | 1,552 | 1,490
+   Prepaid expenses and other current assets | 786 | 713
+   Total current assets | 85,778 | 89,095
+   Property and equipment, net | 2,691 | 2,153
+   Other non-current assets:
+   Goodwill | 30,646 | 30,595
+   Other intangible assets, net | 15,353 | 16,306
+   Long-term restricted cash and cash equivalents | 240 | 368
+   Long-term restricted investments | 141 | 2
+   Other non-current assets | 2,038 | 909
+   Total other non-current assets | 48,418 | 48,180
+   Total assets | 136,887 | 139,428
+   Liabilities and Equity:
+   Current liabilities:
+   Accounts payable and accrued liabilities | 1,078 | 1,051
+   Section 31 fees payable | — | 316
+   Accrued salaries and benefits | 455 | 438
+   Deferred revenue | 204 | 236
+   Short-term debt | 1,035 | 3,027
+   Margin deposits and guaranty funds | 76,789 | 82,149
+   Invested deposits, delivery contracts payable and unsettled variation margin | 4,437 | 2,163
+   Other current liabilities | 118 | 173
+   Total current liabilities | 84,116 | 89,553
+   Non-current liabilities:
+   Non-current deferred tax liability, net | 3,998 | 3,904
+   Long-term debt | 18,609 | 17,341
+   Accrued employee benefits | 174 | 170
+   Non-current operating lease liability | 635 | 335
+   Other non-current liabilities | 364 | 405
+   Total non-current liabilities | 23,780 | 22,155
+   Total liabilities | 107,896 | 111,708
+   Commitments and contingencies
+   Redeemable non-controlling interest in consolidated subsidiaries | 22 | 22
+=== 10K25 TABLE 58 ===
+   Year Ended December 31,
+   2025 | 2024 | 2023
+   Revenues:
+   Exchanges | 8,120 | 7,441 | 6,355
+   Fixed income and data services | 2,419 | 2,298 | 2,231
+   Mortgage technology | 2,101 | 2,022 | 1,317
+   Total revenues | 12,640 | 11,761 | 9,903
+   Transaction-based expenses:
+   Section 31 fees | 412 | 679 | 293
+   Cash liquidity payments, routing and clearing | 2,297 | 1,803 | 1,622
+   Total revenues, less transaction-based expenses | 9,931 | 9,279 | 7,988
+   Operating expenses:
+   Compensation and benefits | 1,963 | 1,909 | 1,595
+   Professional services | 158 | 154 | 123
+   Acquisition-related transaction and integration costs | 70 | 104 | 269
+   Technology and communication | 870 | 848 | 734
+   Rent and occupancy | 88 | 111 | 92
+   Selling, general and administrative | 293 | 307 | 266
+   Depreciation and amortization | 1,560 | 1,537 | 1,215
+   Total operating expenses | 5,002 | 4,970 | 4,294
+   Operating income | 4,929 | 4,309 | 3,694
+   Other income/(expense):
+   Interest income | 119 | 141 | 319
+   Interest expense | ( 803 ) | ( 910 ) | ( 808 )
+   Other income/(expense), net | 101 | 88 | ( 311 )
+   Total other income/(expense), net | ( 583 ) | ( 681 ) | ( 800 )
+   Income before income tax expense | 4,346 | 3,628 | 2,894
+   Income tax expense | 976 | 826 | 456
+   Net income | 3,370 | 2,802 | 2,438
+   Net income attributable to non-controlling interests | ( 55 ) | ( 48 ) | ( 70 )
+   Net income attributable to Intercontinental Exchange, Inc. | 3,315 | 2,754 | 2,368
+   Earnings per share attributable to Intercontinental Exchange, Inc. common stockholders:
+   Basic | 5.79 | 4.80 | 4.20
+   Diluted | 5.77 | 4.78 | 4.19
+   Weighted average common shares outstanding:
+   Basic | 572 | 573 | 564
+   Diluted | 575 | 576 | 565
+=== 10K25 TABLE 94 ===
+   As of December 31,
+   Options outstanding: | 2025 | 2024 | 2023
+   Number of options exercisable (in thousands) | 1,571 | 1,715 | 2,000
+   Weighted-average exercise price | 95.89 | 85.59 | 74.49
+=== 10K25 TABLE 96 ===
+   Number of Restricted Stock Shares (in thousands) | Weighted Average Grant-Date Fair Value per Share
+   Nonvested at January 1, 2023 | 2,946 | 117.14
+   Granted | 3,561 | 110.96
+   Vested | ( 1,942 ) | 112.39
+   Forfeited | ( 269 ) | 114.88
+   Nonvested at December 31, 2023 | 4,296 | 114.31
+   Granted | 1,761 | 136.03
+   Vested | ( 1,700 ) | 115.50
+   Forfeited | ( 258 ) | 120.94
+   Nonvested at December 31, 2024 | 4,099 | 121.10
+   Granted | 1,480 | 167.54
+   Vested | ( 1,747 ) | 122.74
+   Forfeited | ( 170 ) | 138.08
+   Nonvested at December 31, 2025 | 3,662 | 137.19

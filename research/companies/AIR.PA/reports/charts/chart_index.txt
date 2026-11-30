@@ -1,0 +1,35 @@
+AIRBUS SE (AIR.PA) — INITIATING COVERAGE CHART INDEX (2026-11-28)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 23 (all 300 DPI PNGs)
+==============================================================================
+
+GENERATED CHARTS:
+- chart_01_stock_price_performance.png | Section: Page 1 Summary | Source: Yahoo Finance daily closes (2024-11-27 to 2026-11-27) | Size: 2670x1566px (441 KB)
+- chart_02_revenue_growth.png | Section: Financial Performance | Source: Income Statement tab (FY22A–FY30E) | Size: 2670x1447px (236 KB)
+- chart_03_revenue_by_product_stacked_area.png | Section: Financial Performance (Core Priority) | Source: Revenue Model tab (Segments) | Size: 2670x1506px (192 KB)
+- chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Performance (Core Priority) | Source: Revenue Model tab (Geography) | Size: 2670x1506px (161 KB)
+- chart_05_commercial_deliveries_by_family.png | Section: Company 101 / Operations | Source: Revenue Model tab (Deliveries KPIs) | Size: 2670x1477px (175 KB)
+- chart_06_backlog_duopoly_lead.png | Section: Company 101 / Competitive | Source: Airbus & Boeing 9M 2026 Releases | Size: 2728x1361px (199 KB)
+- chart_07_airbus_vs_boeing_deliveries.png | Section: Competitive Landscape | Source: Airbus, Boeing & COMAC 2022–9M26 filings | Size: 2670x1388px (155 KB)
+- chart_08_gmf_2026_2045_tam.png | Section: Market Opportunity (TAM) | Source: Airbus GMF 2026-2045 Press Release (2026-07-08) | Size: 2464x1348px (213 KB)
+- chart_09_segment_ebit_turnaround.png | Section: Segment Profitability | Source: Airbus Official Press Releases (FY22A–9M26A) | Size: 2670x1447px (162 KB)
+- chart_10_gross_and_ebit_margins.png | Section: Financial Performance | Source: Income Statement tab (Margins) | Size: 2670x1447px (274 KB)
+- chart_11_ebitda_and_margin.png | Section: Financial Performance | Source: Income Statement tab (EBITDA) | Size: 2669x1447px (218 KB)
+- chart_12_free_cash_flow.png | Section: Financial Performance | Source: Cash Flow Statement tab | Size: 2670x1447px (213 KB)
+- chart_13_eps_and_capital_returns.png | Section: Financial Performance | Source: Income Statement & Cash Flow Statement tabs | Size: 2730x1391px (199 KB)
+- chart_14_scenarios_comparison.png | Section: Scenario Analysis | Source: Scenarios & Valuation Summary tabs | Size: 2730x1361px (235 KB)
+- chart_15_net_cash_balance_sheet.png | Section: Balance Sheet & Liquidity | Source: Balance Sheet tab (Treasury Reconciliation) | Size: 2670x1417px (179 KB)
+- chart_16_rd_and_capex_intensity.png | Section: Investment & CapEx | Source: Income Statement & Cash Flow Statement tabs | Size: 2670x1388px (192 KB)
+- chart_17_working_capital_days.png | Section: Working Capital Analysis | Source: Balance Sheet tab (DSO/DIO/DPO) | Size: 2670x1388px (203 KB)
+- chart_27_shareholding_structure.png | Section: Corporate Governance | Source: Airbus FY2025 Board Report & IR Disclosures | Size: 2008x1359px (166 KB)
+- chart_28_dcf_sensitivity_heatmap.png | Section: Valuation Analysis (Core Priority) | Source: DCF tab (5x5 Live SUMPRODUCT Sensitivity) | Size: 2296x1566px (251 KB)
+- chart_29_dcf_value_bridge.png | Section: Valuation Analysis | Source: DCF tab (Equity Value Bridge) | Size: 2730x1447px (155 KB)
+- chart_30_comps_margin_vs_multiple.png | Section: Valuation Analysis | Source: Comparable Companies tab | Size: 2609x1447px (229 KB)
+- chart_31_peer_multiples_comparison.png | Section: Valuation Analysis | Source: Comparable Companies tab | Size: 2805x1450px (271 KB)
+- chart_32_valuation_football_field.png | Section: Valuation Analysis (Core Priority) | Source: Valuation Summary tab (Football Field) | Size: 2720x1506px (242 KB)
+
+DOCUMENTED OMISSIONS (NO-FABRICATION COMPLIANCE):
+- SaaS / Customer Cohort & LTV/CAC charts (catalog chart_19, chart_20): Omitted — Airbus is an industrial aerospace/defence OEM selling multi-year aircraft & defence contracts rather than subscription cohorts.
+- S&M Efficiency chart (catalog chart_24): Omitted — Direct consultative OEM salesforce; S&M is ~1.1% of revenue.
+- Private Funding / Venture Cap Table charts: Omitted — Airbus SE is a mature public European issuer (listed 2000).
+- Consensus Street Target Distribution (catalog chart_35): Omitted — Paid sell-side consensus feed (FactSet/Bloomberg) not connected; avoided fabricating broker target distributions.

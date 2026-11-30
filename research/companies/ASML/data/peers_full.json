@@ -1,0 +1,1108 @@
+{
+  "fx": {
+    "EURUSD=X": 1.0972130298614502,
+    "JPYEUR=X": 0.0057230000384151936,
+    "USDJPY=X": 159.51499938964844
+  },
+  "peers": {
+    "ASML.AS": {
+      "name": "ASML HOLDING",
+      "currency": "EUR",
+      "price": 1198.0,
+      "sharesOutstanding": 385417742,
+      "marketCap": 461730447360,
+      "totalCash": 12735099904,
+      "totalDebt": 1963000064,
+      "enterpriseValue": 448181698560,
+      "totalRevenue": 39473500160,
+      "ebitda": 16181000192,
+      "grossMargins": 0.54337,
+      "operatingMargins": 0.38551998,
+      "ebitdaMargins": 0.40992,
+      "revenueGrowth": 0.552,
+      "trailingEps": 34.98,
+      "forwardEps": 56.43418,
+      "trailingPE": 34.248142,
+      "forwardPE": 21.22827,
+      "beta": 1.333,
+      "enterpriseToRevenue": 11.354,
+      "enterpriseToEbitda": 27.698,
+      "rev_est": {
+        "avg": {
+          "0q": 14817753300,
+          "+1q": 13315536620,
+          "0y": 44493551230,
+          "+1y": 57632607740
+        },
+        "low": {
+          "0q": 14410000000,
+          "+1q": 11623000000,
+          "0y": 43666850000,
+          "+1y": 43586400000
+        },
+        "high": {
+          "0q": 15423422000,
+          "+1q": 14676000000,
+          "0y": 45246230000,
+          "+1y": 61582100530
+        },
+        "numberOfAnalysts": {
+          "0q": 18,
+          "+1q": 13,
+          "0y": 35,
+          "+1y": 37
+        },
+        "yearAgoRevenue": {
+          "0q": 9718100000,
+          "+1q": 8767000000,
+          "0y": 32667300000,
+          "+1y": 44493551230
+        },
+        "growth": {
+          "0q": 0.5248,
+          "+1q": 0.5188,
+          "0y": 0.36200002,
+          "+1y": 0.2953
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 15.38838,
+          "+1q": 12.93818,
+          "0y": 41.38058,
+          "+1y": 56.94492
+        },
+        "low": {
+          "0q": 14.84,
+          "+1q": 10.74,
+          "0y": 37.12,
+          "+1y": 37.43
+        },
+        "high": {
+          "0q": 16.11,
+          "+1q": 14.36545,
+          "0y": 43.77,
+          "+1y": 63.89124
+        },
+        "yearAgoEps": {
+          "0q": 7.34,
+          "+1q": 7.15,
+          "0y": 24.71,
+          "+1y": 41.38058
+        },
+        "numberOfAnalysts": {
+          "0q": 7,
+          "+1q": 8,
+          "0y": 25,
+          "+1y": 27
+        },
+        "growth": {
+          "0q": 1.0965,
+          "+1q": 0.8095,
+          "0y": 0.6746,
+          "+1y": 0.3761
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "ASML": {
+      "name": "ASML Holding N.V. - New York Re",
+      "currency": "USD",
+      "price": 1325.82,
+      "sharesOutstanding": 385417742,
+      "marketCap": 510994513920,
+      "totalCash": 12735099904,
+      "totalDebt": 1963000064,
+      "enterpriseValue": 28207097053184,
+      "totalRevenue": 39473500160,
+      "ebitda": 16181000192,
+      "grossMargins": 0.54337,
+      "operatingMargins": 0.38551998,
+      "ebitdaMargins": 0.40992,
+      "revenueGrowth": 0.552,
+      "trailingEps": 40.64,
+      "forwardEps": 63.39929,
+      "trailingPE": 32.623524,
+      "forwardPE": 20.912222,
+      "beta": 1.333,
+      "enterpriseToRevenue": 714.583,
+      "enterpriseToEbitda": 1743.223,
+      "rev_est": {
+        "avg": {
+          "0q": 14817753300,
+          "+1q": 13315536620,
+          "0y": 44493551230,
+          "+1y": 57632607740
+        },
+        "low": {
+          "0q": 14410000000,
+          "+1q": 11623000000,
+          "0y": 43666850000,
+          "+1y": 43586400000
+        },
+        "high": {
+          "0q": 15423422000,
+          "+1q": 14676000000,
+          "0y": 45246230000,
+          "+1y": 61582100530
+        },
+        "numberOfAnalysts": {
+          "0q": 18,
+          "+1q": 13,
+          "0y": 35,
+          "+1y": 37
+        },
+        "yearAgoRevenue": {
+          "0q": 9718100000,
+          "+1q": 8767000000,
+          "0y": 32667300000,
+          "+1y": 44493551230
+        },
+        "growth": {
+          "0q": 0.5248,
+          "+1q": 0.5188,
+          "0y": 0.36200002,
+          "+1y": 0.2953
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 15.38838,
+          "+1q": 12.93818,
+          "0y": 41.38058,
+          "+1y": 56.94492
+        },
+        "low": {
+          "0q": 14.84,
+          "+1q": 10.74,
+          "0y": 37.12,
+          "+1y": 37.43
+        },
+        "high": {
+          "0q": 16.11,
+          "+1q": 14.36545,
+          "0y": 43.77,
+          "+1y": 63.89124
+        },
+        "yearAgoEps": {
+          "0q": 7.34,
+          "+1q": 7.15,
+          "0y": 24.71,
+          "+1y": 41.38058
+        },
+        "numberOfAnalysts": {
+          "0q": 7,
+          "+1q": 8,
+          "0y": 25,
+          "+1y": 27
+        },
+        "growth": {
+          "0q": 1.0965,
+          "+1q": 0.8095,
+          "0y": 0.6746,
+          "+1y": 0.3761
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "AMAT": {
+      "name": "Applied Materials, Inc.",
+      "currency": "USD",
+      "price": 322.04,
+      "sharesOutstanding": 793597443,
+      "marketCap": 255570132992,
+      "totalCash": 9338999808,
+      "totalDebt": 6531999744,
+      "enterpriseValue": 252570714112,
+      "totalRevenue": 34446000128,
+      "ebitda": 11918999552,
+      "grossMargins": 0.49988,
+      "operatingMargins": 0.32944,
+      "ebitdaMargins": 0.34602,
+      "revenueGrowth": 0.531,
+      "trailingEps": 13.06,
+      "forwardEps": 24.7743,
+      "trailingPE": 24.658499,
+      "forwardPE": 12.998955,
+      "beta": 1.673,
+      "enterpriseToRevenue": 7.332,
+      "enterpriseToEbitda": 21.191,
+      "rev_est": {
+        "avg": {
+          "0q": 11125347500,
+          "+1q": 11654323280,
+          "0y": 47997237700,
+          "+1y": 58176470360
+        },
+        "low": {
+          "0q": 10671000000,
+          "+1q": 11125000000,
+          "0y": 45843820000,
+          "+1y": 52700000000
+        },
+        "high": {
+          "0q": 11470834000,
+          "+1q": 12187347000,
+          "0y": 50952518000,
+          "+1y": 64803700000
+        },
+        "numberOfAnalysts": {
+          "0q": 27,
+          "+1q": 27,
+          "0y": 34,
+          "+1y": 29
+        },
+        "yearAgoRevenue": {
+          "0q": 7012000000,
+          "+1q": 7910000000,
+          "0y": 34446000000,
+          "+1y": 47997237700
+        },
+        "growth": {
+          "0q": 0.5866,
+          "+1q": 0.4734,
+          "0y": 0.3934,
+          "+1y": 0.21209998
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 4.37039,
+          "+1q": 4.64851,
+          "0y": 19.28061,
+          "+1y": 24.7743
+        },
+        "low": {
+          "0q": 4.24,
+          "+1q": 4.43,
+          "0y": 18.3,
+          "+1y": 21.3
+        },
+        "high": {
+          "0q": 4.52,
+          "+1q": 4.89,
+          "0y": 20.77,
+          "+1y": 29.83
+        },
+        "yearAgoEps": {
+          "0q": 2.38,
+          "+1q": 2.86,
+          "0y": 12.89,
+          "+1y": 19.28061
+        },
+        "numberOfAnalysts": {
+          "0q": 28,
+          "+1q": 28,
+          "0y": 35,
+          "+1y": 28
+        },
+        "growth": {
+          "0q": 0.83629996,
+          "+1q": 0.6254,
+          "0y": 0.49580002,
+          "+1y": 0.2849
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "LRCX": {
+      "name": "Lam Research Corporation",
+      "currency": "USD",
+      "price": 192.69,
+      "sharesOutstanding": 1249171000,
+      "marketCap": 240702750720,
+      "totalCash": 7437384192,
+      "totalDebt": 3735443968,
+      "enterpriseValue": 237000818688,
+      "totalRevenue": 26127935488,
+      "ebitda": 10116395008,
+      "grossMargins": 0.51054,
+      "operatingMargins": 0.36951,
+      "ebitdaMargins": 0.38719,
+      "revenueGrowth": 0.544,
+      "trailingEps": 6.71,
+      "forwardEps": 12.2724,
+      "trailingPE": 28.71684,
+      "forwardPE": 15.701086,
+      "beta": 2.01,
+      "enterpriseToRevenue": 9.071,
+      "enterpriseToEbitda": 23.427,
+      "rev_est": {
+        "avg": {
+          "0q": 8643520980,
+          "+1q": 9015155490,
+          "0y": 35393246530,
+          "+1y": 42684682940
+        },
+        "low": {
+          "0q": 8599336530,
+          "+1q": 8714903410,
+          "0y": 34545000000,
+          "+1y": 36487000000
+        },
+        "high": {
+          "0q": 8890000000,
+          "+1q": 9400000000,
+          "0y": 36691000000,
+          "+1y": 49150000000
+        },
+        "numberOfAnalysts": {
+          "0q": 24,
+          "+1q": 24,
+          "0y": 31,
+          "+1y": 28
+        },
+        "yearAgoRevenue": {
+          "0q": 5344791000,
+          "+1q": 5841488000,
+          "0y": 23232690000,
+          "+1y": 35393246530
+        },
+        "growth": {
+          "0q": 0.6172,
+          "+1q": 0.54330003,
+          "0y": 0.5234,
+          "+1y": 0.206
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 2.34941,
+          "+1q": 2.47975,
+          "0y": 9.65557,
+          "+1y": 12.25681
+        },
+        "low": {
+          "0q": 2.326,
+          "+1q": 2.35,
+          "0y": 9.2,
+          "+1y": 10.41
+        },
+        "high": {
+          "0q": 2.55,
+          "+1q": 2.84,
+          "0y": 10.29543,
+          "+1y": 15.12
+        },
+        "yearAgoEps": {
+          "0q": 1.27,
+          "+1q": 1.47,
+          "0y": 5.82,
+          "+1y": 9.65557
+        },
+        "numberOfAnalysts": {
+          "0q": 26,
+          "+1q": 26,
+          "0y": 31,
+          "+1y": 28
+        },
+        "growth": {
+          "0q": 0.8499,
+          "+1q": 0.6869,
+          "0y": 0.65900004,
+          "+1y": 0.2694
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "KLAC": {
+      "name": "KLA Corporation",
+      "currency": "USD",
+      "price": 140.86,
+      "sharesOutstanding": 1302962435,
+      "marketCap": 183535288320,
+      "totalCash": 4741191168,
+      "totalDebt": 5992644096,
+      "enterpriseValue": 184786747392,
+      "totalRevenue": 14505794560,
+      "ebitda": 6579658752,
+      "grossMargins": 0.61465,
+      "operatingMargins": 0.4264,
+      "ebitdaMargins": 0.45359,
+      "revenueGrowth": 0.289,
+      "trailingEps": 4.59,
+      "forwardEps": 7.08928,
+      "trailingPE": 30.688452,
+      "forwardPE": 19.869436,
+      "beta": 1.497,
+      "enterpriseToRevenue": 12.739,
+      "enterpriseToEbitda": 28.085,
+      "rev_est": {
+        "avg": {
+          "0q": 4720182520,
+          "+1q": 4905811870,
+          "0y": 18878302630,
+          "+1y": 22545210410
+        },
+        "low": {
+          "0q": 4500000000,
+          "+1q": 4700000000,
+          "0y": 18100000000,
+          "+1y": 21196790000
+        },
+        "high": {
+          "0q": 4813300000,
+          "+1q": 5050000000,
+          "0y": 19386000000,
+          "+1y": 23941000000
+        },
+        "numberOfAnalysts": {
+          "0q": 20,
+          "+1q": 20,
+          "0y": 24,
+          "+1y": 22
+        },
+        "yearAgoRevenue": {
+          "0q": 3297146000,
+          "+1q": 3415078000,
+          "0y": 13579476000,
+          "+1y": 18878302630
+        },
+        "growth": {
+          "0q": 0.4316,
+          "+1q": 0.4365,
+          "0y": 0.39020002,
+          "+1y": 0.1942
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 1.4492,
+          "+1q": 1.51693,
+          "0y": 5.76922,
+          "+1y": 7.08928
+        },
+        "low": {
+          "0q": 1.38,
+          "+1q": 1.45,
+          "0y": 5.47,
+          "+1y": 6.61
+        },
+        "high": {
+          "0q": 1.49,
+          "+1q": 1.566,
+          "0y": 5.95,
+          "+1y": 7.9
+        },
+        "yearAgoEps": {
+          "0q": 0.885,
+          "+1q": 0.94,
+          "0y": 3.76,
+          "+1y": 5.76922
+        },
+        "numberOfAnalysts": {
+          "0q": 22,
+          "+1q": 22,
+          "0y": 25,
+          "+1y": 23
+        },
+        "growth": {
+          "0q": 0.6375,
+          "+1q": 0.6138,
+          "0y": 0.5344,
+          "+1y": 0.2288
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "8035.T": {
+      "name": "TOKYO ELECTRON",
+      "currency": "JPY",
+      "price": 8220.0,
+      "sharesOutstanding": 2263569790,
+      "marketCap": 18606542815232,
+      "totalCash": 579761995776,
+      "totalDebt": 0,
+      "enterpriseValue": 18026608984064,
+      "totalRevenue": 2931319898112,
+      "ebitda": 920506990592,
+      "grossMargins": 0.46366,
+      "operatingMargins": 0.28266,
+      "ebitdaMargins": 0.31402,
+      "revenueGrowth": 0.484,
+      "trailingEps": 178.17,
+      "forwardEps": 1280.2,
+      "trailingPE": 46.13571,
+      "forwardPE": 6.420872,
+      "beta": 1.355,
+      "enterpriseToRevenue": 6.15,
+      "enterpriseToEbitda": 19.583,
+      "rev_est": {
+        "avg": {
+          "0q": 946180527820,
+          "+1q": 1091297245399,
+          "0y": 3593660858440,
+          "+1y": 4586691811030
+        },
+        "low": {
+          "0q": 876921022590,
+          "+1q": 1039529700000,
+          "0y": 3307669700000,
+          "+1y": 3666000000000
+        },
+        "high": {
+          "0q": 997523200000,
+          "+1q": 1157500000000,
+          "0y": 3750000000000,
+          "+1y": 5082200000000
+        },
+        "numberOfAnalysts": {
+          "0q": 8,
+          "+1q": 8,
+          "0y": 22,
+          "+1y": 23
+        },
+        "yearAgoRevenue": {
+          "0q": 552047000000,
+          "+1q": 711818000000,
+          "0y": 2211510000000,
+          "+1y": 3593660858440
+        },
+        "growth": {
+          "0q": 0.71389997,
+          "+1q": 0.5331,
+          "0y": 0.625,
+          "+1y": 0.27629998
+        },
+        "currency": {
+          "0q": "JPY",
+          "+1q": "JPY",
+          "0y": "JPY",
+          "+1y": "JPY"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 181.73572,
+          "+1q": 126.19952,
+          "0y": 380.65924,
+          "+1y": 533.87006
+        },
+        "low": {
+          "0q": 88.4029,
+          "+1q": 115.46857,
+          "0y": 332.9,
+          "+1y": 385.45
+        },
+        "high": {
+          "0q": 423.8,
+          "+1q": 144.57,
+          "0y": 412.93,
+          "+1y": 652.86
+        },
+        "yearAgoEps": {
+          "0q": 51.718,
+          "+1q": 93.734,
+          "0y": 250.914,
+          "+1y": 380.65924
+        },
+        "numberOfAnalysts": {
+          "0q": 4,
+          "+1q": 3,
+          "0y": 16,
+          "+1y": 21
+        },
+        "growth": {
+          "0q": 2.514,
+          "+1q": 0.3464,
+          "0y": 0.5171,
+          "+1y": 0.4025
+        },
+        "currency": {
+          "0q": "JPY",
+          "+1q": "JPY",
+          "0y": "JPY",
+          "+1y": "JPY"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "ASMI.AS": {
+      "name": null,
+      "currency": null,
+      "price": null,
+      "sharesOutstanding": null,
+      "marketCap": null,
+      "totalCash": null,
+      "totalDebt": null,
+      "enterpriseValue": null,
+      "totalRevenue": null,
+      "ebitda": null,
+      "grossMargins": null,
+      "operatingMargins": null,
+      "ebitdaMargins": null,
+      "revenueGrowth": null,
+      "trailingEps": null,
+      "forwardEps": null,
+      "trailingPE": null,
+      "forwardPE": null,
+      "beta": null,
+      "enterpriseToRevenue": null,
+      "enterpriseToEbitda": null
+    },
+    "BESI.AS": {
+      "name": "BE Semiconductor Industries N.V",
+      "currency": "EUR",
+      "price": 140.4,
+      "sharesOutstanding": 79050402,
+      "marketCap": 11098675200,
+      "totalCash": 591886016,
+      "totalDebt": 355329984,
+      "enterpriseValue": 11106004992,
+      "totalRevenue": 884499008,
+      "ebitda": 370708992,
+      "grossMargins": 0.64721,
+      "operatingMargins": 0.40543,
+      "ebitdaMargins": 0.41911998,
+      "revenueGrowth": 1.135,
+      "trailingEps": 3.63,
+      "forwardEps": 6.53922,
+      "trailingPE": 38.677685,
+      "forwardPE": 21.47045,
+      "beta": 1.361,
+      "enterpriseToRevenue": 12.556,
+      "enterpriseToEbitda": 29.959,
+      "rev_est": {
+        "avg": {
+          "0q": 284677220,
+          "+1q": 307841950,
+          "0y": 1001855000,
+          "+1y": 1340105080
+        },
+        "low": {
+          "0q": 280566000,
+          "+1q": 280566000,
+          "0y": 1001710000,
+          "+1y": 1231551710
+        },
+        "high": {
+          "0q": 293500000,
+          "+1q": 323538000,
+          "0y": 1002000000,
+          "+1y": 1412541250
+        },
+        "numberOfAnalysts": {
+          "0q": 7,
+          "+1q": 4,
+          "0y": 2,
+          "+1y": 20
+        },
+        "yearAgoRevenue": {
+          "0q": 166354000,
+          "+1q": 184879000,
+          "0y": 591331000,
+          "+1y": 1001855000
+        },
+        "growth": {
+          "0q": 0.71129996,
+          "+1q": 0.66510004,
+          "0y": 0.6942,
+          "+1y": 0.3376
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 1.30086,
+          "+1q": 1.4281,
+          "0y": 4.44389,
+          "+1y": 6.53922
+        },
+        "low": {
+          "0q": 1.25895,
+          "+1q": 1.29857,
+          "0y": 3.95,
+          "+1y": 5.66
+        },
+        "high": {
+          "0q": 1.32,
+          "+1q": 1.57,
+          "0y": 4.785,
+          "+1y": 7.17573
+        },
+        "yearAgoEps": {
+          "0q": 0.54,
+          "+1q": 0.65,
+          "0y": 1.66,
+          "+1y": 4.44389
+        },
+        "numberOfAnalysts": {
+          "0q": 6,
+          "+1q": 4,
+          "0y": 20,
+          "+1y": 21
+        },
+        "growth": {
+          "0q": 1.4089999,
+          "+1q": 1.1971,
+          "0y": 1.6769999,
+          "+1y": 0.4715
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "NVMI": {
+      "name": "Nova Ltd.",
+      "currency": "USD",
+      "price": 306.85,
+      "sharesOutstanding": 31806161,
+      "marketCap": 9759720448,
+      "totalCash": 1077318016,
+      "totalDebt": 801998976,
+      "enterpriseValue": 9488954368,
+      "totalRevenue": 1000731008,
+      "ebitda": 325564000,
+      "grossMargins": 0.57378,
+      "operatingMargins": 0.30122998,
+      "ebitdaMargins": 0.32533002,
+      "revenueGrowth": 0.282,
+      "trailingEps": 9.08,
+      "forwardEps": 13.87787,
+      "trailingPE": 33.794052,
+      "forwardPE": 22.110743,
+      "beta": 1.879,
+      "enterpriseToRevenue": 9.482,
+      "enterpriseToEbitda": 29.146,
+      "rev_est": {
+        "avg": {
+          "0q": 308728990,
+          "+1q": 322687210,
+          "0y": 1086214820,
+          "+1y": 1389380790
+        },
+        "low": {
+          "0q": 300000000,
+          "+1q": 310000000,
+          "0y": 1072000000,
+          "+1y": 1310000000
+        },
+        "high": {
+          "0q": 311900000,
+          "+1q": 330000000,
+          "0y": 1090000000,
+          "+1y": 1478600000
+        },
+        "numberOfAnalysts": {
+          "0q": 6,
+          "+1q": 6,
+          "0y": 7,
+          "+1y": 7
+        },
+        "yearAgoRevenue": {
+          "0q": 222624000,
+          "+1q": 235308000,
+          "0y": 880577000,
+          "+1y": 1086214820
+        },
+        "growth": {
+          "0q": 0.3868,
+          "+1q": 0.3713,
+          "0y": 0.2335,
+          "+1y": 0.2791
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 3.1063,
+          "+1q": 3.21916,
+          "0y": 10.79387,
+          "+1y": 13.87787
+        },
+        "low": {
+          "0q": 3.04,
+          "+1q": 3.13,
+          "0y": 10.66,
+          "+1y": 12.996
+        },
+        "high": {
+          "0q": 3.15,
+          "+1q": 3.33,
+          "0y": 10.85,
+          "+1y": 14.72
+        },
+        "yearAgoEps": {
+          "0q": 2.14,
+          "+1q": 2.33,
+          "0y": 8.62,
+          "+1y": 10.79387
+        },
+        "numberOfAnalysts": {
+          "0q": 8,
+          "+1q": 8,
+          "0y": 8,
+          "+1y": 8
+        },
+        "growth": {
+          "0q": 0.45150003,
+          "+1q": 0.3816,
+          "0y": 0.2522,
+          "+1y": 0.2857
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "ONTO": {
+      "name": "Onto Innovation Inc.",
+      "currency": "USD",
+      "price": 178.42,
+      "sharesOutstanding": 49084327,
+      "marketCap": 8757625856,
+      "totalCash": 1251470976,
+      "totalDebt": 1473179008,
+      "enterpriseValue": 8979333120,
+      "totalRevenue": 1311692032,
+      "ebitda": 394230016,
+      "grossMargins": 0.5639,
+      "operatingMargins": 0.22701,
+      "ebitdaMargins": 0.30055,
+      "revenueGrowth": 0.878,
+      "trailingEps": 3.04,
+      "forwardEps": 12.86362,
+      "trailingPE": 58.69079,
+      "forwardPE": 13.870124,
+      "beta": 1.682,
+      "enterpriseToRevenue": 6.846,
+      "enterpriseToEbitda": 22.777,
+      "rev_est": {
+        "avg": {
+          "0q": 392041370,
+          "+1q": 464943510,
+          "0y": 1486521790,
+          "+1y": 2021083840
+        },
+        "low": {
+          "0q": 389516050,
+          "+1q": 446000000,
+          "0y": 1484800000,
+          "+1y": 1935000000
+        },
+        "high": {
+          "0q": 398239000,
+          "+1q": 479389000,
+          "0y": 1500738000,
+          "+1y": 2113971000
+        },
+        "numberOfAnalysts": {
+          "0q": 11,
+          "+1q": 10,
+          "0y": 11,
+          "+1y": 11
+        },
+        "yearAgoRevenue": {
+          "0q": 218193000,
+          "+1q": 291949000,
+          "0y": 1005263000,
+          "+1y": 1486521790
+        },
+        "growth": {
+          "0q": 0.7968,
+          "+1q": 0.5926,
+          "0y": 0.47869998,
+          "+1y": 0.35959998
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "eps_est": {
+        "avg": {
+          "0q": 2.07875,
+          "+1q": 2.8631,
+          "0y": 8.47792,
+          "+1y": 12.86362
+        },
+        "low": {
+          "0q": 1.55,
+          "+1q": 2.72,
+          "0y": 8.39,
+          "+1y": 12.2
+        },
+        "high": {
+          "0q": 2.42,
+          "+1q": 3.03,
+          "0y": 8.65,
+          "+1y": 13.4
+        },
+        "yearAgoEps": {
+          "0q": 0.21,
+          "+1q": 1.26,
+          "0y": 4.94,
+          "+1y": 8.47792
+        },
+        "numberOfAnalysts": {
+          "0q": 8,
+          "+1q": 12,
+          "0y": 12,
+          "+1y": 12
+        },
+        "growth": {
+          "0q": 8.8988,
+          "+1q": 1.2723,
+          "0y": 0.71620005,
+          "+1y": 0.5173
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "ASM.AS": {
+      "name": "ASM International N.V.",
+      "currency": "EUR",
+      "price": 618.6,
+      "sharesOutstanding": 48792435,
+      "marketCap": 30183000064,
+      "totalCash": 1338700032,
+      "totalDebt": 93900000,
+      "enterpriseValue": 28943499264,
+      "totalRevenue": 3723399936,
+      "ebitda": 1291900032,
+      "grossMargins": 0.51884997,
+      "operatingMargins": 0.31238002,
+      "ebitdaMargins": 0.34697,
+      "revenueGrowth": 0.449,
+      "trailingEps": 20.31,
+      "forwardEps": 34.62305,
+      "trailingPE": 30.457903,
+      "forwardPE": 17.866709,
+      "beta": 1.534,
+      "enterpriseToRevenue": 7.773,
+      "enterpriseToEbitda": 22.404
+    }
+  }
+}

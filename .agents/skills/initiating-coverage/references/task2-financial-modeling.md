@@ -110,10 +110,11 @@ Before handing off Task 2, run the LibreOffice recalculation & formula audit gat
 
 ```bash
 python3 scripts/recalc_xlsx.py research/companies/<TICKER>/models/<TICKER>_Financial_Model_<Date>.xlsx 30 --in-place
+python3 scripts/verify_coverage.py --ticker <TICKER> --pillars historical
 ```
 *(Or if staging is needed, write the uncached `openpyxl` output to `/tmp/<TICKER>_Financial_Model_<Date>_staged.xlsx`, run `--output` directly to `research/companies/<TICKER>/models/<TICKER>_Financial_Model_<Date>.xlsx`, and delete the temp file; default mode without flags is non-destructive `--check-only` and does not populate cached values on disk.)*
 
-- **Required result:** Exit code `0`, `"status": "success"`, `"total_errors": 0`, `"uncached_formulas": 0`.
+- **Required result:** Exit code `0`, `"status": "success"`, `"total_errors": 0`, `"uncached_formulas": 0`, and zero historical `FAIL`s in `verify_coverage.py`.
 - If `"status": "errors_found"` or `"error"` (exit `1`), fix every error and re-run.
 - If `"status": "unverified"` (exit `2`, LibreOffice absent), install LibreOffice or disclose clearly that cached values are unverified before proceeding.
 - Confirm Balance Sheet check `= 0` across every period and Revenue by Product `= Revenue by Geography = Income Statement Revenue`.
@@ -130,4 +131,5 @@ python3 scripts/recalc_xlsx.py research/companies/<TICKER>/models/<TICKER>_Finan
 - [ ] 3–5 years of verified historical actuals (+ LTM stub if mid-year) + 5 years of live-formula projections
 - [ ] Zero fabricated segment/geography lines; all estimates tagged `[ASSUMPTION]` with source comments on blue inputs
 - [ ] Balance sheet balances (`0.00` difference) every year; cash ties between CF and BS
-- [ ] `scripts/recalc_xlsx.py` passes with exit `0` (`"status": "success"`)
+- [ ] `scripts/recalc_xlsx.py` passes with exit `0` (`"status": "success"`) and `scripts/verify_coverage.py --ticker <TICKER> --pillars historical` exits `0` (zero `FAIL`s)
+

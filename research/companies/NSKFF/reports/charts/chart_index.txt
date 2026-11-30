@@ -1,0 +1,30 @@
+CHART INDEX — Kongsberg Gruppen ASA (Oslo Børs: KOG.OL / OTC: NSKFF)
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Generated Charts: 20
+
+01. chart_01_stock_price_performance.png | Figure 1 - 2-Year Stock Price Performance vs. Benchmarks | Section: Page 1 Summary | 2629x1388px (402 KB) | Source: Yahoo Finance (2026-11-27)
+02. chart_02_revenue_and_growth.png | Figure 2 - IFRS Consolidated Revenue & Growth | Section: Financial Performance | 2628x1447px (260 KB) | Source: AR 2025, Q3 2026 Report, Draft Model
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Division (Stacked Area) | Section: Financial Performance | 2628x1477px (241 KB) | Source: Q3 2026 Report, Draft Model
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Stacked Bar) | Section: Financial Performance | 2628x1447px (203 KB) | Source: Company Pres. Feb 2026, Draft Model
+05. chart_05_order_backlog_and_book_to_bill.png | Figure 5 - Order Backlog & Book-to-Bill | Section: Company 101 / Backlog | 2627x1447px (225 KB) | Source: Q3 2026 Report, Draft Model
+06. chart_06_backlog_delivery_and_division_mix.png | Figure 6 - Q3 2026 Backlog by Division & Delivery | Section: Company 101 / Backlog | 2747x1397px (241 KB) | Source: Q3 2026 Report pp. 4, 7-9
+07. chart_07_quarterly_momentum_ramp.png | Figure 7 - Quarterly Revenue & EBIT Momentum | Section: Financial Performance | 2688x1388px (223 KB) | Source: Q3 2026 Report p. 11
+08. chart_08_divisional_ebit_margins.png | Figure 8 - Divisional EBIT Margin Profile | Section: Financial Performance | 2628x1389px (180 KB) | Source: Q3 2026 Report pp. 11-12
+09. chart_10_ebitda_and_ebit_margin_trajectory.png | Figure 9 - Consolidated IFRS Margin Trajectory | Section: Financial Performance | 2628x1388px (251 KB) | Source: AR 2025, Q3 2026 Report, Draft Model
+10. chart_11_eps_and_dividend_growth.png | Figure 10 - Diluted Continuing EPS & DPS | Section: Financial Performance | 2628x1388px (191 KB) | Source: AR 2025, Q3 2026 Report, Draft Model
+11. chart_12_fcf_and_capex_cycle.png | Figure 11 - Cash Generation & CapEx Cycle | Section: Financial Performance | 2628x1389px (212 KB) | Source: Draft Model (CF & DCF Tabs)
+12. chart_13_working_capital_and_net_cash.png | Figure 12 - Negative NWC & Net Cash Build | Section: Financial Performance | 2628x1388px (189 KB) | Source: Q3 2026 Report p. 15, Draft Model
+13. chart_14_scenario_comparison_revenue_ebitda.png | Figure 13 - Bear/Base/Bull Scenario Comparison | Section: Scenarios | 2747x1427px (273 KB) | Source: Draft Model (Scenarios & Val Summary)
+14. chart_15_allied_defence_tam_2024_2030.png | Figure 14 - Allied Defence Procurement TAM | Section: Industry & TAM | 2628x1389px (195 KB) | Source: Janes 2025 / Kongsberg Pres. Slide 12
+15. chart_16_patria_associate_growth.png | Figure 15 - Patria (49.9%) Revenue & Profit Share | Section: Company 101 / Associates | 2747x1397px (220 KB) | Source: Q3 2026 Investor Presentation Slide 12
+16. chart_28_dcf_sensitivity_heatmap.png | Figure 16 - DCF 5x5 Sensitivity Heatmap | Section: Valuation Analysis | 2166x1566px (250 KB) | Source: Draft Model (DCF Tab)
+17. chart_29_dcf_value_bridge_waterfall.png | Figure 17 - DCF Enterprise-to-Equity Bridge Waterfall | Section: Valuation Analysis | 2747x1448px (146 KB) | Source: Draft Model (DCF Tab)
+18. chart_30_comps_growth_vs_multiple.png | Figure 18 - Growth vs. NTM EV/EBITDA Scatter | Section: Valuation Analysis | 2628x1447px (236 KB) | Source: Yahoo Finance, Draft Model
+19. chart_31_peer_multiples_comparison.png | Figure 19 - Peer Multiples Horizontal Comparison | Section: Valuation Analysis | 2806x1551px (238 KB) | Source: Yahoo Finance, Draft Model
+20. chart_32_valuation_football_field.png | Figure 20 - Valuation Football Field | Section: Valuation Analysis | 2747x1566px (296 KB) | Source: Draft Model (Valuation Summary Tab)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Sub-regional geographic breakdown (Europe / Americas / Asia): Post-demerger continuing interim IFRS reports disclose only ~20% Norway / ~80% outside Norway; chart_04 models the exact disclosed split rather than fabricating sub-regional series.
+- SaaS/Cohort Retention & Customer Acquisition Cost charts (chart_09, chart_19, chart_20): Not applicable to sovereign defence & aerospace program contracting.
+- Detailed Bond Debt Maturity Tower (chart_26): Post-H1 2026 repayment of KOG09/KOG14 bonds, KONGSBERG has only MNOK 1,000 in long-term bond debt (single bond) vs. MNOK 6,365 cash (net cash); omitted as immaterial.

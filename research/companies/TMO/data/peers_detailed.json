@@ -1,0 +1,1082 @@
+{
+  "TMO": {
+    "name": "Thermo Fisher Scientific Inc",
+    "price": 683.04,
+    "sharesOutstanding": 370515868,
+    "marketCap": 253077159936,
+    "enterpriseValue": 288520142848,
+    "totalDebt": 41370001408,
+    "totalCash": 6061000192,
+    "totalRevenue": 47351001088,
+    "grossProfits": 19537000448,
+    "grossMargins": 0.41259998,
+    "ebitda": 12131999744,
+    "ebitdaMargins": 0.25621,
+    "operatingMargins": 0.19062,
+    "netIncomeToCommon": 7072000000,
+    "freeCashflow": 6441625088,
+    "revenueGrowth": 0.091,
+    "trailingEps": 18.96,
+    "forwardEps": 27.78648,
+    "trailingPE": 36.02532,
+    "forwardPE": 24.581738,
+    "enterpriseToRevenue": 6.093,
+    "enterpriseToEbitda": 23.782,
+    "beta": 0.845,
+    "dividendYield": 0.28,
+    "rev_est": {
+      "avg": {
+        "0q": 12845614090,
+        "+1q": 11742493420,
+        "0y": 48002898460,
+        "+1y": 50520135360
+      },
+      "low": {
+        "0q": 12715000000,
+        "+1q": 11598406000,
+        "0y": 47851000000,
+        "+1y": 50036000000
+      },
+      "high": {
+        "0q": 12987200000,
+        "+1q": 11978000000,
+        "0y": 48224000000,
+        "+1y": 51476116780
+      },
+      "numberOfAnalysts": {
+        "0q": 20,
+        "+1q": 11,
+        "0y": 26,
+        "+1y": 26
+      },
+      "yearAgoRevenue": {
+        "0q": 12215000000,
+        "+1q": 11005000000,
+        "0y": 44556000000,
+        "+1y": 48002898460
+      },
+      "growth": {
+        "0q": 0.051599998,
+        "+1q": 0.067,
+        "0y": 0.0774,
+        "+1y": 0.052399997
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 7.12193,
+        "+1q": 6.05139,
+        "0y": 25.27637,
+        "+1y": 27.77296
+      },
+      "low": {
+        "0q": 7.0,
+        "+1q": 5.64,
+        "0y": 25.15,
+        "+1y": 27.02459
+      },
+      "high": {
+        "0q": 7.26,
+        "+1q": 6.53,
+        "0y": 25.4,
+        "+1y": 29.31
+      },
+      "yearAgoEps": {
+        "0q": 6.57,
+        "+1q": 5.44,
+        "0y": 22.87,
+        "+1y": 25.27637
+      },
+      "numberOfAnalysts": {
+        "0q": 21,
+        "+1q": 13,
+        "0y": 28,
+        "+1y": 28
+      },
+      "growth": {
+        "0q": 0.084,
+        "+1q": 0.112399995,
+        "0y": 0.10520001,
+        "+1y": 0.0988
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "DHR": {
+    "name": "Danaher Corporation",
+    "price": 228.89,
+    "sharesOutstanding": 703530815,
+    "marketCap": 161031176192,
+    "enterpriseValue": 183143170048,
+    "totalDebt": 27782000640,
+    "totalCash": 5681999872,
+    "totalRevenue": 25607999488,
+    "grossProfits": 15201000448,
+    "grossMargins": 0.59360003,
+    "ebitda": 8256000000,
+    "ebitdaMargins": 0.3224,
+    "operatingMargins": 0.2197,
+    "netIncomeToCommon": 4288999936,
+    "freeCashflow": 4746250240,
+    "revenueGrowth": 0.083,
+    "trailingEps": 6.04,
+    "forwardEps": 9.31871,
+    "trailingPE": 37.895695,
+    "forwardPE": 24.562412,
+    "enterpriseToRevenue": 7.152,
+    "enterpriseToEbitda": 22.183,
+    "beta": 0.803,
+    "dividendYield": 0.7,
+    "rev_est": {
+      "avg": {
+        "0q": 7493695140,
+        "+1q": 6633524120,
+        "0y": 26262591410,
+        "+1y": 28272906470
+      },
+      "low": {
+        "0q": 7420000000,
+        "+1q": 6504536000,
+        "0y": 26190000000,
+        "+1y": 27650100000
+      },
+      "high": {
+        "0q": 7538000000,
+        "+1q": 6729000000,
+        "0y": 26308000000,
+        "+1y": 28885000000
+      },
+      "numberOfAnalysts": {
+        "0q": 19,
+        "+1q": 10,
+        "0y": 22,
+        "+1y": 22
+      },
+      "yearAgoRevenue": {
+        "0q": 6838000000,
+        "+1q": 5951000000,
+        "0y": 24568000000,
+        "+1y": 26262591410
+      },
+      "growth": {
+        "0q": 0.0959,
+        "+1q": 0.114700004,
+        "0y": 0.069,
+        "+1y": 0.0765
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 2.47646,
+        "+1q": 2.2404,
+        "0y": 8.59173,
+        "+1y": 9.31871
+      },
+      "low": {
+        "0q": 2.46566,
+        "+1q": 2.15,
+        "0y": 8.57901,
+        "+1y": 9.17
+      },
+      "high": {
+        "0q": 2.5,
+        "+1q": 2.28,
+        "0y": 8.62,
+        "+1y": 9.49
+      },
+      "yearAgoEps": {
+        "0q": 2.23,
+        "+1q": 2.06,
+        "0y": 7.8,
+        "+1y": 8.59173
+      },
+      "numberOfAnalysts": {
+        "0q": 20,
+        "+1q": 13,
+        "0y": 24,
+        "+1y": 24
+      },
+      "growth": {
+        "0q": 0.1105,
+        "+1q": 0.0876,
+        "0y": 0.1015,
+        "+1y": 0.0846
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "A": {
+    "name": "Agilent Technologies, Inc.",
+    "price": 180.05,
+    "sharesOutstanding": 281849415,
+    "marketCap": 50746986496,
+    "enterpriseValue": 52549988352,
+    "totalDebt": 3649999872,
+    "totalCash": 1847000064,
+    "totalRevenue": 7551000064,
+    "grossProfits": 4120000000,
+    "grossMargins": 0.54562,
+    "ebitda": 1978000000,
+    "ebitdaMargins": 0.26195,
+    "operatingMargins": 0.2258,
+    "netIncomeToCommon": 1456999936,
+    "freeCashflow": 1019875008,
+    "revenueGrowth": 0.096,
+    "trailingEps": 5.2,
+    "forwardEps": 7.54969,
+    "trailingPE": 34.625,
+    "forwardPE": 23.848663,
+    "enterpriseToRevenue": 6.959,
+    "enterpriseToEbitda": 26.567,
+    "beta": 1.237,
+    "dividendYield": 0.58,
+    "rev_est": {
+      "avg": {
+        "0q": 1974702310,
+        "+1q": 1963460870,
+        "0y": 8074510310,
+        "+1y": 8628691190
+      },
+      "low": {
+        "0q": 1960300000,
+        "+1q": 1949990000,
+        "0y": 7890000000,
+        "+1y": 8483139999
+      },
+      "high": {
+        "0q": 1987000000,
+        "+1q": 1978456000,
+        "0y": 8141000000,
+        "+1y": 8874950000
+      },
+      "numberOfAnalysts": {
+        "0q": 14,
+        "+1q": 14,
+        "0y": 21,
+        "+1y": 19
+      },
+      "yearAgoRevenue": {
+        "0q": 1798000000,
+        "+1q": 1835000000,
+        "0y": 7551000000,
+        "+1y": 8074510310
+      },
+      "growth": {
+        "0q": 0.0983,
+        "+1q": 0.07,
+        "0y": 0.069299996,
+        "+1y": 0.0686
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 1.55437,
+        "+1q": 1.61015,
+        "0y": 6.71812,
+        "+1y": 7.54969
+      },
+      "low": {
+        "0q": 1.54,
+        "+1q": 1.57,
+        "0y": 6.57,
+        "+1y": 7.41424
+      },
+      "high": {
+        "0q": 1.57,
+        "+1q": 1.65,
+        "0y": 7.03,
+        "+1y": 7.99
+      },
+      "yearAgoEps": {
+        "0q": 1.36,
+        "+1q": 1.49,
+        "0y": 6.34,
+        "+1y": 6.71812
+      },
+      "numberOfAnalysts": {
+        "0q": 15,
+        "+1q": 15,
+        "0y": 22,
+        "+1y": 20
+      },
+      "growth": {
+        "0q": 0.1429,
+        "+1q": 0.0806,
+        "0y": 0.0596,
+        "+1y": 0.1238
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "WAT": {
+    "name": "Waters Corporation",
+    "price": 460.88,
+    "sharesOutstanding": 98285634,
+    "marketCap": 90578468864,
+    "enterpriseValue": 50219884544,
+    "totalDebt": 5514999808,
+    "totalCash": 593000000,
+    "totalRevenue": 5610286080,
+    "grossProfits": 3110464000,
+    "grossMargins": 0.55442,
+    "ebitda": 1758048000,
+    "ebitdaMargins": 0.31336,
+    "operatingMargins": 0.15985,
+    "netIncomeToCommon": 98629000,
+    "freeCashflow": -169077632,
+    "revenueGrowth": 1.209,
+    "trailingEps": 2.42,
+    "forwardEps": 16.5121,
+    "trailingPE": 190.44627,
+    "forwardPE": 27.911654,
+    "enterpriseToRevenue": 8.951,
+    "enterpriseToEbitda": 28.566,
+    "beta": 1.148,
+    "dividendYield": 0.0,
+    "rev_est": {
+      "avg": {
+        "0q": 1812041040,
+        "+1q": 1611474310,
+        "0y": 6490276900,
+        "+1y": 7167069060
+      },
+      "low": {
+        "0q": 1804900000,
+        "+1q": 1531600000,
+        "0y": 6479173530,
+        "+1y": 7051760000
+      },
+      "high": {
+        "0q": 1823000000,
+        "+1q": 1632790920,
+        "0y": 6502000000,
+        "+1y": 7367000000
+      },
+      "numberOfAnalysts": {
+        "0q": 19,
+        "+1q": 11,
+        "0y": 22,
+        "+1y": 23
+      },
+      "yearAgoRevenue": {
+        "0q": 932362000,
+        "+1q": 1267000000,
+        "0y": 3165286000,
+        "+1y": 6490276900
+      },
+      "growth": {
+        "0q": 0.9435,
+        "+1q": 0.2719,
+        "0y": 1.0505,
+        "+1y": 0.1043
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 4.65419,
+        "+1q": 3.20538,
+        "0y": 14.66533,
+        "+1y": 16.5121
+      },
+      "low": {
+        "0q": 4.6,
+        "+1q": 3.0,
+        "0y": 14.60896,
+        "+1y": 16.23
+      },
+      "high": {
+        "0q": 4.758,
+        "+1q": 3.67,
+        "0y": 14.799,
+        "+1y": 16.92
+      },
+      "yearAgoEps": {
+        "0q": 4.53,
+        "+1q": 2.7,
+        "0y": 13.13,
+        "+1y": 14.66533
+      },
+      "numberOfAnalysts": {
+        "0q": 20,
+        "+1q": 13,
+        "0y": 23,
+        "+1y": 24
+      },
+      "growth": {
+        "0q": 0.0274,
+        "+1q": 0.1872,
+        "0y": 0.1169,
+        "+1y": 0.1259
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "MTD": {
+    "name": "Mettler-Toledo International, I",
+    "price": 1680.49,
+    "sharesOutstanding": 19890405,
+    "marketCap": 33425625088,
+    "enterpriseValue": 35397074944,
+    "totalDebt": 2023683968,
+    "totalCash": 52237000,
+    "totalRevenue": 4198469888,
+    "grossProfits": 2483693056,
+    "grossMargins": 0.59157,
+    "ebitda": 1250333056,
+    "ebitdaMargins": 0.29781,
+    "operatingMargins": 0.27818,
+    "netIncomeToCommon": 934070976,
+    "freeCashflow": 678002624,
+    "revenueGrowth": 0.063,
+    "trailingEps": 46.07,
+    "forwardEps": 53.2235,
+    "trailingPE": 36.476883,
+    "forwardPE": 31.574211,
+    "enterpriseToRevenue": 8.431,
+    "enterpriseToEbitda": 28.31,
+    "beta": 1.171,
+    "dividendYield": 0.0,
+    "rev_est": {
+      "avg": {
+        "0q": 1184583450,
+        "+1q": 987219750,
+        "0y": 4263898870,
+        "+1y": 4450850630
+      },
+      "low": {
+        "0q": 1178207000,
+        "+1q": 977206000,
+        "0y": 4230780000,
+        "+1y": 4424604000
+      },
+      "high": {
+        "0q": 1193000000,
+        "+1q": 998300000,
+        "0y": 4282984500,
+        "+1y": 4493000000
+      },
+      "numberOfAnalysts": {
+        "0q": 10,
+        "+1q": 4,
+        "0y": 12,
+        "+1y": 12
+      },
+      "yearAgoRevenue": {
+        "0q": 1129735000,
+        "+1q": 947127000,
+        "0y": 4026399000,
+        "+1y": 4263898870
+      },
+      "growth": {
+        "0q": 0.048499998,
+        "+1q": 0.0423,
+        "0y": 0.059,
+        "+1y": 0.0438
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 14.9035,
+        "+1q": 10.246,
+        "0y": 47.81588,
+        "+1y": 53.2235
+      },
+      "low": {
+        "0q": 14.66062,
+        "+1q": 9.63,
+        "0y": 47.73,
+        "+1y": 52.72
+      },
+      "high": {
+        "0q": 15.0,
+        "+1q": 11.51,
+        "0y": 47.95,
+        "+1y": 54.79
+      },
+      "yearAgoEps": {
+        "0q": 13.36,
+        "+1q": 8.91,
+        "0y": 42.73,
+        "+1y": 47.81588
+      },
+      "numberOfAnalysts": {
+        "0q": 11,
+        "+1q": 5,
+        "0y": 13,
+        "+1y": 13
+      },
+      "growth": {
+        "0q": 0.1155,
+        "+1q": 0.1499,
+        "0y": 0.118999995,
+        "+1y": 0.11310001
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "BIO": {
+    "name": "Bio-Rad Laboratories, Inc.",
+    "price": 362.17,
+    "sharesOutstanding": 21832130,
+    "marketCap": 9739817984,
+    "enterpriseValue": 9438917632,
+    "totalDebt": 1363399936,
+    "totalCash": 1664300032,
+    "totalRevenue": 2592699904,
+    "grossProfits": 1353100032,
+    "grossMargins": 0.52189,
+    "ebitda": 410900000,
+    "ebitdaMargins": 0.15847999,
+    "operatingMargins": 0.094569996,
+    "netIncomeToCommon": 1022899968,
+    "freeCashflow": 271649984,
+    "revenueGrowth": 0.005,
+    "trailingEps": 37.31,
+    "forwardEps": 9.90667,
+    "trailingPE": 9.707049,
+    "forwardPE": 36.5582,
+    "enterpriseToRevenue": 3.641,
+    "enterpriseToEbitda": 22.971,
+    "beta": 1.057,
+    "dividendYield": 0.0,
+    "rev_est": {
+      "avg": {
+        "0q": 688650000,
+        "+1q": 611300000,
+        "0y": 2569278670,
+        "+1y": 2606878670
+      },
+      "low": {
+        "0q": 686700000,
+        "+1q": 611300000,
+        "0y": 2531536000,
+        "+1y": 2531536000
+      },
+      "high": {
+        "0q": 690600000,
+        "+1q": 611300000,
+        "0y": 2590100000,
+        "+1y": 2646900000
+      },
+      "numberOfAnalysts": {
+        "0q": 2,
+        "+1q": 1,
+        "0y": 3,
+        "+1y": 3
+      },
+      "yearAgoRevenue": {
+        "0q": 693200000,
+        "+1q": 592100000,
+        "0y": 2583200000,
+        "+1y": 2569278670
+      },
+      "growth": {
+        "0q": -0.0066000004,
+        "+1q": 0.0324,
+        "0y": -0.0054,
+        "+1y": 0.0146
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 2.83,
+        "+1q": 2.83,
+        "0y": 9.60667,
+        "+1y": 9.90667
+      },
+      "low": {
+        "0q": 2.73,
+        "+1q": 2.83,
+        "0y": 8.85,
+        "+1y": 8.75
+      },
+      "high": {
+        "0q": 2.93,
+        "+1q": 2.83,
+        "0y": 10.09,
+        "+1y": 10.6
+      },
+      "yearAgoEps": {
+        "0q": 2.51,
+        "+1q": 1.89,
+        "0y": 9.92,
+        "+1y": 9.60667
+      },
+      "numberOfAnalysts": {
+        "0q": 2,
+        "+1q": 1,
+        "0y": 3,
+        "+1y": 3
+      },
+      "growth": {
+        "0q": 0.1275,
+        "+1q": 0.49740002,
+        "0y": -0.031600002,
+        "+1y": 0.0312
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "RVTY": {
+    "name": "Revvity, Inc.",
+    "price": 151.27,
+    "sharesOutstanding": 111638757,
+    "marketCap": 16887596032,
+    "enterpriseValue": 19059828736,
+    "totalDebt": 2765031936,
+    "totalCash": 592798976,
+    "totalRevenue": 2941761024,
+    "grossProfits": 1644759040,
+    "grossMargins": 0.55911,
+    "ebitda": 903257984,
+    "ebitdaMargins": 0.30705,
+    "operatingMargins": 0.16662,
+    "netIncomeToCommon": 252766000,
+    "freeCashflow": 632513472,
+    "revenueGrowth": 0.043,
+    "trailingEps": 2.25,
+    "forwardEps": 5.95638,
+    "trailingPE": 67.23111,
+    "forwardPE": 25.3963,
+    "enterpriseToRevenue": 6.479,
+    "enterpriseToEbitda": 21.101,
+    "beta": 1.086,
+    "dividendYield": 0.19,
+    "rev_est": {
+      "avg": {
+        "0q": 761875300,
+        "+1q": 724918330,
+        "0y": 2871755240,
+        "+1y": 3035405560
+      },
+      "low": {
+        "0q": 754582450,
+        "+1q": 710280000,
+        "0y": 2852096330,
+        "+1y": 2993341000
+      },
+      "high": {
+        "0q": 803085000,
+        "+1q": 735000000,
+        "0y": 2972790000,
+        "+1y": 3112123000
+      },
+      "numberOfAnalysts": {
+        "0q": 16,
+        "+1q": 9,
+        "0y": 17,
+        "+1y": 17
+      },
+      "yearAgoRevenue": {
+        "0q": 772056000,
+        "+1q": 711118000,
+        "0y": 2856051000,
+        "+1y": 2871755240
+      },
+      "growth": {
+        "0q": -0.013200001,
+        "+1q": 0.0194,
+        "0y": 0.0055,
+        "+1y": 0.056999996
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 1.61784,
+        "+1q": 1.26745,
+        "0y": 5.43598,
+        "+1y": 5.95638
+      },
+      "low": {
+        "0q": 1.59,
+        "+1q": 1.14,
+        "0y": 5.35663,
+        "+1y": 5.8
+      },
+      "high": {
+        "0q": 1.79,
+        "+1q": 1.41,
+        "0y": 5.64,
+        "+1y": 6.1
+      },
+      "yearAgoEps": {
+        "0q": 1.7,
+        "+1q": 1.06,
+        "0y": 5.06,
+        "+1y": 5.43598
+      },
+      "numberOfAnalysts": {
+        "0q": 17,
+        "+1q": 11,
+        "0y": 17,
+        "+1y": 18
+      },
+      "growth": {
+        "0q": -0.048299998,
+        "+1q": 0.19569999,
+        "0y": 0.0743,
+        "+1y": 0.095699996
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "AVTR": {
+    "name": "Avantor, Inc.",
+    "price": 14.66,
+    "sharesOutstanding": 677615769,
+    "marketCap": 9933846528,
+    "enterpriseValue": 13153347584,
+    "totalDebt": 3683800064,
+    "totalCash": 464300000,
+    "totalRevenue": 6635599872,
+    "grossProfits": 2096400000,
+    "grossMargins": 0.31593,
+    "ebitda": 947600000,
+    "ebitdaMargins": 0.14281,
+    "operatingMargins": 0.079629995,
+    "netIncomeToCommon": 337200000,
+    "freeCashflow": 440875008,
+    "revenueGrowth": 0.046,
+    "trailingEps": 0.49,
+    "forwardEps": 0.88696,
+    "trailingPE": 29.918367,
+    "forwardPE": 16.528366,
+    "enterpriseToRevenue": 1.982,
+    "enterpriseToEbitda": 13.881,
+    "beta": 0.949,
+    "dividendYield": 0.0,
+    "rev_est": {
+      "avg": {
+        "0q": 1698319050,
+        "+1q": 1627593710,
+        "0y": 6670271720,
+        "+1y": 6859953960
+      },
+      "low": {
+        "0q": 1686000000,
+        "+1q": 1612000000,
+        "0y": 6658000000,
+        "+1y": 6810000000
+      },
+      "high": {
+        "0q": 1710000000,
+        "+1q": 1667656000,
+        "0y": 6682000000,
+        "+1y": 6960000000
+      },
+      "numberOfAnalysts": {
+        "0q": 14,
+        "+1q": 7,
+        "0y": 14,
+        "+1y": 14
+      },
+      "yearAgoRevenue": {
+        "0q": 1663600000,
+        "+1q": 1581400000,
+        "0y": 6552200000,
+        "+1y": 6670271720
+      },
+      "growth": {
+        "0q": 0.0209,
+        "+1q": 0.0292,
+        "0y": 0.018,
+        "+1y": 0.028399998
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 0.22275,
+        "+1q": 0.19143,
+        "0y": 0.81689,
+        "+1y": 0.88696
+      },
+      "low": {
+        "0q": 0.21396,
+        "+1q": 0.18,
+        "0y": 0.80917,
+        "+1y": 0.86
+      },
+      "high": {
+        "0q": 0.23,
+        "+1q": 0.2,
+        "0y": 0.83,
+        "+1y": 0.93
+      },
+      "yearAgoEps": {
+        "0q": 0.22,
+        "+1q": 0.17,
+        "0y": 0.9,
+        "+1y": 0.81689
+      },
+      "numberOfAnalysts": {
+        "0q": 15,
+        "+1q": 9,
+        "0y": 15,
+        "+1y": 15
+      },
+      "growth": {
+        "0q": 0.0125,
+        "+1q": 0.1261,
+        "0y": -0.0923,
+        "+1y": 0.0858
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  },
+  "ILMN": {
+    "name": "Illumina, Inc.",
+    "price": 205.74,
+    "sharesOutstanding": 151200000,
+    "marketCap": 31107889152,
+    "enterpriseValue": 32083888128,
+    "totalDebt": 2312999936,
+    "totalCash": 1336999936,
+    "totalRevenue": 4538999808,
+    "grossProfits": 3072000000,
+    "grossMargins": 0.6768,
+    "ebitda": 1142000000,
+    "ebitdaMargins": 0.2516,
+    "operatingMargins": 0.19057,
+    "netIncomeToCommon": 895000000,
+    "freeCashflow": 859000000,
+    "revenueGrowth": 0.042,
+    "trailingEps": 5.81,
+    "forwardEps": 6.18268,
+    "trailingPE": 35.41136,
+    "forwardPE": 33.276833,
+    "enterpriseToRevenue": 7.068,
+    "enterpriseToEbitda": 28.094,
+    "beta": 1.451,
+    "dividendYield": 0.0,
+    "rev_est": {
+      "avg": {
+        "0q": 1227637610,
+        "+1q": 1162626220,
+        "0y": 4630172860,
+        "+1y": 4958897350
+      },
+      "low": {
+        "0q": 1220499380,
+        "+1q": 1136300000,
+        "0y": 4599499380,
+        "+1y": 4916000000
+      },
+      "high": {
+        "0q": 1234000000,
+        "+1q": 1188000000,
+        "0y": 4653000000,
+        "+1y": 5044690950
+      },
+      "numberOfAnalysts": {
+        "0q": 17,
+        "+1q": 9,
+        "0y": 19,
+        "+1y": 16
+      },
+      "yearAgoRevenue": {
+        "0q": 1159000000,
+        "+1q": 1091000000,
+        "0y": 4343000000,
+        "+1y": 4630172860
+      },
+      "growth": {
+        "0q": 0.0592,
+        "+1q": 0.0657,
+        "0y": 0.0661,
+        "+1y": 0.071
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      }
+    },
+    "eps_est": {
+      "avg": {
+        "0q": 1.52928,
+        "+1q": 1.35043,
+        "0y": 5.48114,
+        "+1y": 6.18268
+      },
+      "low": {
+        "0q": 1.51,
+        "+1q": 1.28253,
+        "0y": 5.4,
+        "+1y": 5.834
+      },
+      "high": {
+        "0q": 1.56383,
+        "+1q": 1.53,
+        "0y": 5.64233,
+        "+1y": 6.62
+      },
+      "yearAgoEps": {
+        "0q": 1.35,
+        "+1q": 1.15,
+        "0y": 4.84,
+        "+1y": 5.48114
+      },
+      "numberOfAnalysts": {
+        "0q": 18,
+        "+1q": 13,
+        "0y": 20,
+        "+1y": 21
+      },
+      "growth": {
+        "0q": 0.1328,
+        "+1q": 0.1743,
+        "0y": 0.1325,
+        "+1y": 0.128
+      },
+      "currency": {
+        "0q": "USD",
+        "+1q": "USD",
+        "0y": "USD",
+        "+1y": "USD"
+      },
+      "methodology": {
+        "0q": "normalized",
+        "+1q": "normalized",
+        "0y": "normalized",
+        "+1y": "normalized"
+      }
+    }
+  }
+}

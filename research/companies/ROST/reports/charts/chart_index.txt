@@ -1,0 +1,129 @@
+ROSS STORES, INC. (ROST) — CHART INDEX (TASK 4 DELIVERABLE)
+Generated: 2026-11-28 | Resolution: 300 DPI | Total Generated Charts: 20
+============================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 — ROST 24-Month Share Price & Relative Performance
+    Section: Page 1 Summary
+    Source:  Yahoo Finance (2026-11-27)
+    QA:      2819x1746 px, 469.1 KB — VERIFIED
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 — Consolidated Net Sales & YoY Growth
+    Section: Financial Performance
+    Source:  SEC 10-K & Financial Model
+    QA:      2730x1508 px, 297.4 KB — VERIFIED
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 — Revenue by Merchandise Category (Stacked Area)
+    Section: Financial Performance (Core)
+    Source:  FY2025 10-K & Revenue Model
+    QA:      2790x1567 px, 260.2 KB — VERIFIED
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 — Geographic Store Footprint by Region (Stacked Bar)
+    Section: Financial Performance (Core)
+    Source:  FY2025 10-K Item 2 & Q3 FY26 Call
+    QA:      2659x1567 px, 212.7 KB — VERIFIED
+
+05. chart_05_store_expansion_runway.png
+    Title:   Figure 5 — Store Expansion Trajectory vs. 3,600 Target
+    Section: Company 101 & Growth
+    Source:  SEC 10-K & Revenue Model
+    QA:      2730x1508 px, 225.1 KB — VERIFIED
+
+06. chart_06_comp_store_sales_stack.png
+    Title:   Figure 6 — Comparable Store Sales Growth Trajectory
+    Section: Financial Performance
+    Source:  SEC Filings & Revenue Model
+    QA:      2730x1449 px, 237.9 KB — VERIFIED
+
+07. chart_07_gross_margin_trajectory.png
+    Title:   Figure 7 — GAAP vs. Normalized Gross Margin
+    Section: Financial Performance
+    Source:  Income Statement Tab
+    QA:      2729x1449 px, 268.5 KB — VERIFIED
+
+08. chart_08_operating_and_ebitda_margins.png
+    Title:   Figure 8 — Operating & Adjusted EBITDA Margin Evolution
+    Section: Financial Performance
+    Source:  Income Statement Tab
+    QA:      2729x1478 px, 332.3 KB — VERIFIED
+
+09. chart_09_eps_gaap_vs_adjusted.png
+    Title:   Figure 9 — GAAP vs. Adjusted Diluted EPS Trajectory
+    Section: Financial Performance
+    Source:  Income Statement Tab
+    QA:      2730x1478 px, 234.5 KB — VERIFIED
+
+10. chart_10_fcf_and_conversion.png
+    Title:   Figure 10 — CFO, CapEx & Levered Free Cash Flow
+    Section: Financial Performance
+    Source:  Cash Flow Statement Tab
+    QA:      2728x1508 px, 244.1 KB — VERIFIED
+
+11. chart_11_capital_allocation_returns.png
+    Title:   Figure 11 — Capital Allocation & Shareholder Returns
+    Section: Financial Performance
+    Source:  Cash Flow Statement Tab
+    QA:      2728x1478 px, 242.2 KB — VERIFIED
+
+12. chart_12_working_capital_ap_leverage.png
+    Title:   Figure 12 — Working Capital Efficiency & AP Leverage
+    Section: Financial Performance
+    Source:  Balance Sheet Tab
+    QA:      2730x1448 px, 251.1 KB — VERIFIED
+
+13. chart_13_balance_sheet_net_cash.png
+    Title:   Figure 13 — Net Cash Balance Sheet & Debt Maturity Schedule
+    Section: Financial Performance
+    Source:  Balance Sheet & 10-K Note D
+    QA:      3030x1462 px, 280.2 KB — VERIFIED
+
+14. chart_14_scenario_comparison_rev_ebit.png
+    Title:   Figure 14 — Bear / Base / Bull Operating Trajectories
+    Section: Scenario Analysis
+    Source:  Scenarios Tab
+    QA:      3030x1462 px, 344.4 KB — VERIFIED
+
+15. chart_15_tam_and_offprice_share.png
+    Title:   Figure 15 — U.S. Off-Price TAM & Market Share
+    Section: Industry & Market Opportunity
+    Source:  SEC Filings & Market Sizing
+    QA:      2781x1462 px, 280.5 KB — VERIFIED
+
+16. chart_16_peer_growth_vs_margin.png
+    Title:   Figure 16 — Peer Growth vs. EBITDA Margin Positioning
+    Section: Competitive Landscape
+    Source:  Comparable Companies Tab
+    QA:      2670x1566 px, 244.9 KB — VERIFIED
+
+17. chart_17_peer_multiples_comparison.png
+    Title:   Figure 17 — Peer Valuation Multiples (EV/EBITDA & P/E)
+    Section: Valuation Analysis
+    Source:  Comparable Companies Tab
+    QA:      3029x1522 px, 218.2 KB — VERIFIED
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 — DCF Sensitivity 2-Way Heatmap (WACC x g)
+    Section: Valuation Analysis (Core)
+    Source:  DCF Tab
+    QA:      2251x1626 px, 256.4 KB — VERIFIED
+
+19. chart_29_dcf_ev_equity_bridge.png
+    Title:   Figure 29 — DCF Enterprise-to-Equity Value Bridge
+    Section: Valuation Analysis
+    Source:  DCF Tab
+    QA:      2790x1507 px, 165.5 KB — VERIFIED
+
+20. chart_32_valuation_football_field.png
+    Title:   Figure 32 — Valuation Football Field
+    Section: Valuation Analysis (Core)
+    Source:  Valuation Summary Tab
+    QA:      2859x1627 px, 285.9 KB — VERIFIED
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / ARR / SaaS Unit Economics (chart_19, chart_20): Not applicable — ROST is a brick-and-mortar off-price retailer without subscription cohorts or disclosed customer-level retention.
+- R&D Intensity (chart_23): Not disclosed — ROST does not report R&D expense separately in GAAP filings.
+- Precedent M&A Transactions Chart: Omitted — No recent directly comparable public off-price control transactions; M&A is not an active catalyst (0% weight).
+- Banner-Level P&L Split (Ross vs. dd's DISCOUNTS revenue/EBITDA): Not disclosed — Under ASC 280, Ross aggregates both banners into a single reportable segment (FY2025 10-K Note A).

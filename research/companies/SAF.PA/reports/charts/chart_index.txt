@@ -1,0 +1,48 @@
+SAFRAN SA (SAF.PA) — INITIATING COVERAGE CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Source Model: SAF_Financial_Model_2026-11-28.xlsx
+============================================================================================
+Fig #   Filename                                       Dimensions     Placement
+--------------------------------------------------------------------------------------------
+Fig 01  chart_01_stock_price_performance.png           2668x1530    Section 1 / Page 1 Tearsheet
+        Title: 24-Month Share Price Performance & 12-Month Target Price
+Fig 02  chart_02_revenue_growth_trajectory.png         2821x1530    Section 4: Financial Analysis
+        Title: Adjusted Revenue Trajectory & YoY Growth (FY22A–FY30E)
+Fig 03  chart_03_revenue_by_product_stacked_area.png   2715x1558    Section 3: Business Overview
+        Title: Adjusted Revenue by Operating Division (Stacked Area, FY22A–FY30E)
+Fig 04  chart_04_revenue_by_geography_stacked_bar.png  2668x1558    Section 3: Business Overview
+        Title: Adjusted Revenue by Geographic Region (Stacked Bar, FY22A–FY30E)
+Fig 05  chart_05_propulsion_aftermarket_mix.png        2687x1502    Section 3: Segment Deep-Dive
+        Title: Aerospace Propulsion Services Mix & EBIT Margin Expansion (FY22A–H1 26A)
+Fig 06  chart_06_program_deliveries_kpi.png            2794x1502    Section 3: Segment Deep-Dive
+        Title: LEAP Narrowbody & Rafale M88 Engine Delivery Trajectory (FY22A–FY30E)
+Fig 07  chart_10_margin_expansion_trends.png           2668x1530    Section 4: Financial Analysis
+        Title: Consolidated Adjusted Margin Expansion Trends (FY22A–FY30E)
+Fig 08  chart_11_segment_ebit_margins.png              2588x1530    Section 4: Financial Analysis
+        Title: Divisional Recurring EBIT Margins (FY22A–H1 26A)
+Fig 09  chart_12_free_cash_flow_conversion.png         2840x1530    Section 4: Cash Flow & Balance Sheet
+        Title: Free Cash Flow Generation & FCF/EBIT Conversion (FY22A–FY30E)
+Fig 10  chart_13_balance_sheet_net_cash.png            2668x1530    Section 4: Cash Flow & Balance Sheet
+        Title: Cash, Gross Debt & Net Cash Trajectory (FY22A–FY30E)
+Fig 11  chart_14_scenario_comparison_revenue_ebit.png  2855x1569    Section 4: Scenario Analysis
+        Title: Bear / Base / Bull Revenue & EBIT Scenarios (FY26E–FY30E)
+Fig 12  chart_15_capital_allocation_returns.png        2668x1530    Section 4: Cash Flow & Capital Allocation
+        Title: Capital Allocation: CapEx, Dividends, Buybacks & M&A (FY22A–FY30E)
+Fig 13  chart_16_rd_investment_intensity.png           2663x1474    Section 3: Technology & Moat
+        Title: R&D Investment Intensity & Self-Funded R&D (FY22A–FY25A)
+Fig 14  chart_28_dcf_sensitivity_heatmap.png           2415x1696    Section 5: Valuation Analysis
+        Title: DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth Rate)
+Fig 15  chart_29_dcf_value_bridge_waterfall.png        2668x1558    Section 5: Valuation Analysis
+        Title: DCF Enterprise-to-Equity Value Bridge Waterfall
+Fig 16  chart_30_comps_growth_vs_multiple.png          2620x1585    Section 5: Comparable Companies
+        Title: Peer Valuation Positioning: 3Y Revenue CAGR vs. EV/EBITDA
+Fig 17  chart_31_peer_multiples_comparison.png         2935x1601    Section 5: Comparable Companies
+        Title: Peer Multiples Comparison: EV/EBITDA & Forward P/E
+Fig 18  chart_32_valuation_football_field.png          2959x1752    Section 5: Valuation Summary
+        Title: Valuation Football Field Across All Methodologies
+Fig 19  chart_33_scenario_implied_prices.png           2668x1530    Section 5: Scenario Valuation
+        Title: Scenario Implied Prices & Risk/Reward Asymmetry (Bear/Base/Bull)
+
+Omitted Optional Catalog Charts & Rationale:
+- chart_07..09 (Quarterly seasonal bridge / SaaS cohorts): Not applicable to long-cycle aerospace OEM; H1/9M 2026 actuals covered in tables.
+- chart_17..27 (Leverage covenants / credit spreads / M&A precedents): Safran is net cash (S&P 'A' Stable) and M&A takeover is precluded by 11.2% French State ownership.
+Total Publication-Grade PNGs Generated & Verified: 19

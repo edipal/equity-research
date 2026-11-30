@@ -1,0 +1,34 @@
+THE CHARLES SCHWAB CORPORATION (NYSE / TXSE: SCHW) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+============================================================================================
+Total Charts Generated: 19
+
+GENERATED CHARTS:
+  01. chart_01_stock_price_performance.png           | Page 1 Summary               | 2429x1328px (289.4 KB) | Yahoo Finance (2026-11-27)
+  02. chart_02_revenue_and_growth.png                | Financial Performance        | 2670x1447px (267.0 KB) | 10-Ks / Q3 2026 10-Q / Model
+  03. chart_03_revenue_by_stream_stacked_area.png    | Financial Performance (Core) | 2669x1506px (281.6 KB) | Revenue Model / 10-Ks
+  04. chart_04_client_assets_and_core_nna.png        | Operating Drivers (Core)     | 2670x1507px (295.0 KB) | Revenue Model / 10-Ks
+  05. chart_05_segment_revenue_split.png             | Company 101 / Segments       | 2670x1447px (261.4 KB) | Revenue Model / 10-K Note 24
+  06. chart_06_nim_and_fhlb_paydown.png              | Broker-Bank Balance Sheet    | 2669x1477px (301.4 KB) | Revenue Model / BS
+  07. chart_07_earning_asset_mix_shift.png           | Balance Sheet Mix            | 2729x1447px (205.7 KB) | Balance Sheet / Fall Update
+  08. chart_08_bda_maturity_repricing_ladder.png     | Revenue Drivers / BDA        | 2549x1389px (238.7 KB) | Fall Business Update Slide 34
+  09. chart_09_margins_and_cost_efficiency.png       | Profitability & Margins      | 2670x1448px (304.3 KB) | Income Statement / 10-Ks
+  10. chart_10_gaap_vs_adjusted_eps.png              | Earnings Trajectory          | 2670x1447px (208.6 KB) | Income Statement
+  11. chart_11_aoci_tbvps_rotce.png                  | Capital & Balance Sheet      | 2669x1478px (302.6 KB) | Balance Sheet / IS
+  12. chart_12_capital_return_and_t1lr.png           | Capital Allocation           | 2669x1448px (284.7 KB) | Cash Flow / Balance Sheet
+  13. chart_13_macro_revenue_sensitivities.png       | Risk & Macro Sensitivities   | 2553x1328px (251.3 KB) | Fall Business Update Slide 31
+  14. chart_14_scenario_comparison.png               | Scenario Analysis            | 2730x1361px (205.7 KB) | Scenarios / Valuation Summary
+  15. chart_15_peer_margin_vs_pe_scatter.png         | Comparable Companies         | 2610x1508px (249.0 KB) | Comparable Companies Tab
+  16. chart_16_peer_multiples_bar.png                | Comparable Companies         | 2792x1420px (197.7 KB) | Comparable Companies Tab
+  17. chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF (Core)       | 2197x1565px (230.7 KB) | DCF Tab 5x5 Sensitivity
+  18. chart_29_dcf_value_bridge_waterfall.png        | Valuation — DCF Bridge       | 2669x1417px (164.8 KB) | DCF Tab
+  19. chart_32_valuation_football_field.png          | Valuation Summary (Core)     | 2708x1566px (284.4 KB) | Valuation Summary Tab
+
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION POLICY):
+  - Revenue by Geography (catalog chart_04_revenue_by_geography): OMITTED. Per SCHW FY2025 Form 10-K Note 24,
+    substantially all (>95%) of Schwab's revenues and assets are U.S. domestic; international revenue is not
+    disaggregated. Replaced as Core Priority chart_04 by Total Client Assets & Core NNA (SCHW's #1 operating driver).
+  - Working Capital DSO/DIO/DPO & Industrial EV/EBITDA Comps: OMITTED / ADAPTED. Industrial working-capital and
+    EV/EBITDA ratios are economically non-meaningful for a chartered broker-bank; replaced with NIM/FHLB paydown,
+    Earning Asset Mix Shift, TD Bank BDA Repricing Ladder, AOCI/TBVPS/ROTCE, Capital Return/T1LR, and P/E & P/TBV.
+  - Customer Cohort Retention & Private Funding Rounds: OMITTED. Not disclosed in public SEC filings.

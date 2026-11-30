@@ -1,0 +1,31 @@
+VEEVA SYSTEMS INC. (NYSE: VEEV) — INITIATING COVERAGE CHART INDEX
+Generated: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Charts Generated: 18
+====================================================================================================
+
+Figure 1   | chart_01_stock_price_performance.png           | Page 1 Summary                 | VEEV 24-Month Stock Price & Relative Performance vs. S&P 500 and IGV
+Figure 2   | chart_02_revenue_and_growth.png                | Financial Performance          | Total Revenue & YoY Growth Trajectory (FY23A–FY31E)
+Figure 3   | chart_03_revenue_by_product_stacked_area.png   | Core Priority / Revenue Model  | Revenue by Product Area & Delivery Model (Stacked Area, FY23A–FY31E)
+Figure 4   | chart_04_revenue_by_geography_stacked_bar.png  | Core Priority / Revenue Model  | Revenue by Geographic Region (Stacked Bar, FY23A–FY31E)
+Figure 5   | chart_05_subscription_crossover.png            | Company 101 / Growth Drivers   | R&D & Quality vs. Commercial Subscription Crossover (FY23A–FY31E)
+Figure 6   | chart_06_tam_and_penetration.png               | Market Opportunity             | Expanded $30B+ TAM & Implied Penetration Runway
+Figure 7   | chart_07_vault_crm_vs_salesforce.png           | Competitive Landscape          | Top-20 Global Biopharma CRM Competitive Scorecard (Vault CRM vs. Salesforce)
+Figure 8   | chart_10_gross_margin_expansion.png            | Financial Performance          | GAAP Gross Margin Expansion Across Revenue Streams (FY23A–FY31E)
+Figure 9   | chart_11_opex_and_operating_leverage.png       | Financial Performance          | Operating Expense Ratio & SBC Discipline (FY23A–FY31E)
+Figure 10  | chart_12_gaap_vs_nongaap_margins.png           | Financial Performance          | GAAP vs. Non-GAAP Operating Margin Bridge (FY23A–FY31E)
+Figure 11  | chart_13_fcf_and_rule_of_40.png                | Cash Flow Analysis             | Levered Free Cash Flow & Rule of 40 Profile (FY23A–FY31E)
+Figure 12  | chart_14_cash_hoard_and_buybacks.png           | Balance Sheet & Capital Allocation | Cash & Short-Term Investments vs. Share Repurchases (FY23A–FY31E)
+Figure 13  | chart_15_eps_trajectory.png                    | Financial Performance          | GAAP vs. Non-GAAP Diluted EPS Trajectory (FY23A–FY31E)
+Figure 14  | chart_16_scenario_comparison.png               | Scenario Analysis              | Bear / Base / Bull Scenario Analysis (FY31E Revenue & Implied Price)
+Figure 15  | chart_20_peer_ev_ebitda_vs_growth.png          | Comparable Companies           | Peer Positioning Scatter: NTM EV/EBITDA vs. Revenue Growth
+Figure 16  | chart_21_peer_multiples_comparison.png         | Comparable Companies           | Trading Multiples Benchmark (NTM EV/EBITDA & Forward P/E)
+Figure 17  | chart_28_dcf_sensitivity_heatmap.png           | Core Priority / Valuation      | DCF Sensitivity 2-Way Heatmaps (Perpetuity Growth & Exit Multiple)
+Figure 18  | chart_32_valuation_football_field.png          | Core Priority / Valuation      | Valuation Football Field Summary ($249.00 Target vs. $271.60 Current)
+
+====================================================================================================
+DOCUMENTED DISCLOSURE-DRIVEN OMISSIONS (Per No-Fabrication Rule):
+- Customer Cohort Retention Waterfall / Vintage NDR: Omitted — Veeva ceased disclosing annual subscription
+  revenue retention rate in recent Form 10-K filings (historical 121%-124% FY19-FY21 cited in prose).
+- Private Funding Rounds / Cap Table History: Omitted — Public company since October 2013 NYSE IPO.
+- Precedent M&A Transaction Chart: Omitted — Near-term M&A unlikely given $44B+ market cap, PBC charter,
+  and 9.4% founder-CEO ownership; qualitative Medidata cross-check retained in valuation narrative.

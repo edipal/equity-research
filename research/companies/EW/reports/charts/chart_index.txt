@@ -1,0 +1,34 @@
+EDWARDS LIFESCIENCES CORPORATION (NYSE: EW) — CHART INDEX
+Date: 2026-11-28 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 21
+
+#    Filename                                       Section                            Size (KB)  Resolution
+-----------------------------------------------------------------------------------------------
+1    chart_01_stock_price_performance.png           Page 1 / Executive Summary           404.4 KB  2729x1683  | EW 24M Stock Price, SMAs & Key Catalysts [yfinance (2026-11-27) & SEC Filings]
+2    chart_02_revenue_and_growth.png                Financial Performance                303.2 KB  2668x1505  | Continuing Operations Revenue & YoY Growth [EW_Financial_Model (Income Statement)]
+3    chart_03_revenue_by_product_stacked_area.png   Financial Performance / Revenue Model   274.6 KB  2667x1564  | Revenue by Product Group (Stacked Area) [EW_Financial_Model (Revenue Model)]
+4    chart_04_revenue_by_geography_stacked_bar.png  Financial Performance / Revenue Model   242.0 KB  2667x1564  | Revenue by Geography (Stacked Bar) [EW_Financial_Model (Revenue Model)]
+5    chart_05_tmtt_growth_trajectory.png            Company 101 / Growth Drivers         219.0 KB  2668x1475  | TMTT Growth Trajectory vs. $2B 2030 Target [EW_Financial_Model (Revenue Model)]
+6    chart_06_quarterly_momentum_2025_2026.png      Financial Performance                232.7 KB  2789x1445  | 9M 2026 Product & Regional Growth Momentum [Q3 2026 10-Q & Release]
+7    chart_10_gross_and_operating_margins.png       Financial Performance / Profitability   380.0 KB  2669x1683  | Gross Margin & GAAP vs. Adjusted Operating Margin [EW_Financial_Model (Income Statement)]
+8    chart_11_ebitda_and_eps_growth.png             Financial Performance / Profitability   315.6 KB  2667x1505  | GAAP EBITDA & Diluted EPS Trajectory [EW_Financial_Model (Income Statement)]
+9    chart_12_free_cash_flow_and_conversion.png     Financial Performance / Cash Flow    319.2 KB  2668x1505  | CFO, Free Cash Flow & FCF Margin [EW_Financial_Model (Cash Flow Statement)]
+10   chart_14_scenario_revenue_and_ebit.png         Scenario Analysis                    233.9 KB  2789x1475  | Bear / Base / Bull Scale & Implied Prices [EW_Financial_Model (Scenarios & Val Summary)]
+11   chart_15_structural_heart_tam.png              Company 101 / Market Opportunity     220.3 KB  2609x1446  | Global Structural Heart TAM Expansion (2026E vs 2030E) [Task 1 TAM Model [ASSUMPTION]]
+12   chart_23_rd_and_sga_intensity.png              Financial Performance / Operating Leverage   243.7 KB  2670x1475  | R&D, SG&A & SBC Intensity (% of Sales) [EW_Financial_Model (Income Statement)]
+13   chart_25_balance_sheet_and_working_capital.png Balance Sheet & Capital Allocation   268.8 KB  2789x1475  | Net Cash Liquidity & Share Repurchases [EW_Financial_Model (BS & CF)]
+14   chart_28_dcf_sensitivity_heatmap.png           Valuation Analysis (DCF)             241.4 KB  2199x1622  | 5x5 DCF Sensitivity Heatmap (WACC vs Terminal g) [EW_Financial_Model (DCF)]
+15   chart_29_dcf_value_bridge_waterfall.png        Valuation Analysis (DCF)             169.8 KB  2728x1505  | DCF Enterprise-to-Equity Value Bridge Waterfall [EW_Financial_Model (DCF)]
+16   chart_30_comps_growth_vs_multiple.png          Valuation Analysis (Comps)           254.6 KB  2610x1563  | Growth vs. EV/EBITDA Peer Scatter [EW_Financial_Model (Comparable Companies)]
+17   chart_31_peer_multiples_comparison.png         Valuation Analysis (Comps)           244.6 KB  2788x1505  | MedTech Peer Multiples Bar Chart [EW_Financial_Model (Comparable Companies)]
+18   chart_32_valuation_football_field.png          Valuation Summary                    265.8 KB  2745x1564  | Valuation Football Field [EW_Financial_Model (Valuation Summary)]
+19   chart_33_exit_multiple_sensitivity_heatmap.png Valuation Analysis (DCF Cross-Check)   244.2 KB  2200x1622  | 5x5 Exit Multiple Sensitivity Heatmap [EW_Financial_Model (DCF)]
+20   chart_34_ownership_and_capitalization.png      Governance & Capital Structure       216.8 KB  2636x1445  | Ownership & Gross Capitalization Profile [2026 DEF 14A & WACC Tab]
+21   chart_35_portfolio_mix_evolution.png           Company 101 / Portfolio Mix          193.7 KB  2550x1414  | Revenue Mix Diversification (FY22A-FY31E) [EW_Financial_Model (Revenue Model)]
+
+OMITTED CATALOG CHARTS (NO-FABRICATION GUARDRAIL):
+- Customer Cohort / LTV-CAC / NRR Charts: Omitted — Edwards is a procedure-driven MedTech device manufacturer; SaaS cohorts and per-hospital LTV/CAC are not disclosed in SEC filings.
+- Detailed Private Funding History: Omitted — Edwards has been NYSE-listed since April 2000.
+- Debt Maturity Ladder Bar Chart: Omitted as standalone chart — Edwards carries only a single $600M 4.300% Senior Note due June 2028 (undrawn $750M revolver refreshed Nov 19, 2026), documented in Balance Sheet & text.
+- Sub-Country Revenue Splits Beyond US/Europe/Japan/RoW: Omitted — ASC 280 10-K Note 21 reports exactly these 4 regions.

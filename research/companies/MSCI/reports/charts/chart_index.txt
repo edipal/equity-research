@@ -1,0 +1,24 @@
+MSCI Inc. (NYSE: MSCI) — Chart Index (Task 4 Deliverables)
+Report Date: November 28, 2026 | Resolution: 300 DPI PNG
+All financial data reconciled to MSCI_Financial_Model_2026-11-28.xlsx
+================================================================================
+chart_01_stock_price_performance.png | 2629x1422px | Figure 1: MSCI 3-Year Stock Price Performance vs. S&P 500 (Dec 2023 – Nov 2026)
+chart_02_revenue_and_growth.png | 2704x1422px | Figure 2: Consolidated Operating Revenues ($M) & YoY Growth (%) (FY2022A–FY2031E)
+chart_03_revenue_by_segment.png | 2511x1422px | Figure 3: Revenue by Operating Segment Stacked Area (FY2022A–FY2031E)
+chart_04_revenue_by_geography.png | 2566x1422px | Figure 4: Geographic Revenue Disaggregation (Americas, EMEA, Asia & Australia)
+chart_05_revenue_type_mix.png | 2636x1423px | Figure 5: Revenue Composition — Recurring Subscriptions vs. Asset-Based Fees (%)
+chart_06_company_milestones.png | 2757x1277px | Figure 6: MSCI Strategic Evolution & Landmark M&A Timeline (1969–2026)
+chart_07_retention_and_run_rate.png | 2781x1368px | Figure 7: Q3 2026 Run Rate ($M) & Retention Rate (%) by Operating Segment
+chart_08_etf_aum_and_bps_fee.png | 3041x1395px | Figure 8: Equity ETF AUM Linked to MSCI ($B) & Average Fee Realization (bps)
+chart_10_profitability_margins.png | 2847x1395px | Figure 9: Gross, GAAP EBITDA & GAAP Operating Margin Trajectory (FY2022A–FY2031E)
+chart_11_segment_ebitda_margins.png | 2828x1341px | Figure 10: Segment Adjusted EBITDA Margin Comparison (FY2025A vs. 9M 2026A)
+chart_12_fcf_and_conversion.png | 2732x1395px | Figure 11: Operating Cash Flow, Free Cash Flow ($M) & FCF Margin (%) (FY2022A–FY2031E)
+chart_13_capital_allocation.png | 2650x1395px | Figure 12: Capital Allocation Mix ($M) & Diluted Share Count Contraction
+chart_14_scenario_revenue_eps.png | 2905x1425px | Figure 13: Bear / Base / Bull Scenario Projections — Revenue & GAAP Diluted EPS
+chart_15_tam_penetration.png | 2998x1341px | Figure 14: Total Addressable Market (TAM) & MSCI Penetration Across Core Franchises
+chart_16_competitive_positioning.png | 2801x1476px | Figure 15: Competitive Positioning Matrix — LTM Revenue Growth vs. EBITDA Margin
+chart_26_debt_maturity_wall.png | 2817x1314px | Figure 16: Debt Maturity Profile & Coupon Structure ($6,760M Principal, 2027–2036)
+chart_28_dcf_sensitivity_heatmap.png | 3060x1488px | Figure 17: 5x5 DCF Valuation Sensitivity Heatmaps (WACC vs. Terminal g & Exit Multiple)
+chart_29_dcf_ev_equity_bridge.png | 2736x1395px | Figure 18: 10-Year Blended DCF Enterprise-to-Equity Value Waterfall Bridge
+chart_31_peer_valuation_multiples.png | 2916x1488px | Figure 19: Peer Group Valuation Multiples — LTM EV/EBITDA & Forward P/E
+chart_32_valuation_football_field.png | 3388x1476px | Figure 20: Valuation Football Field Summary Across Intrinsic & Relative Methodologies

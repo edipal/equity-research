@@ -1,0 +1,112 @@
+ASML HOLDING N.V. (ASML.AS / NASDAQ: ASML) — CHART INDEX
+As-of Date: 2026-11-28 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Generated Charts: 20 PNGs
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - ASML.AS 2-Year Stock Price Performance
+    Section: Executive Summary / Page 1
+    Source:  Yahoo Finance (2026-11-27)
+    Specs:   2732x1453px, 395.8 KB
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Total Net Sales & YoY Growth
+    Section: Financial Analysis
+    Source:  FY2025 20-F & Model
+    Specs:   2577x1453px, 266.1 KB
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Technology & IBM (Stacked Area)
+    Section: Products & Revenue Model
+    Source:  FY2025 20-F & Revenue Model
+    Specs:   2516x1507px, 226.3 KB
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar)
+    Section: Customers & Geographic Mix
+    Source:  FY2025 20-F & Revenue Model
+    Specs:   2516x1507px, 184.8 KB
+05. chart_05_system_units_and_asp.png
+    Title:   Figure 5 - Core Lithography Units & EUV ASP
+    Section: Revenue Model & Capacity
+    Source:  FY2025 20-F & Revenue Model
+    Specs:   2598x1453px, 238.8 KB
+06. chart_06_quarterly_momentum_2025_2026.png
+    Title:   Figure 6 - Quarterly Revenue & Gross Margin Inflection
+    Section: Recent Performance
+    Source:  Q3 2026 Form 6-K
+    Specs:   2524x1398px, 236.7 KB
+07. chart_07_end_use_logic_vs_memory.png
+    Title:   Figure 7 - End-Use Mix (Logic vs. Memory)
+    Section: Customers & End Markets
+    Source:  FY2025 20-F & H1 2026 Interim
+    Specs:   2329x1371px, 208.3 KB
+08. chart_08_gross_margin_trajectory.png
+    Title:   Figure 8 - Gross, EBITDA & EBIT Margin Expansion
+    Section: Profitability Analysis
+    Source:  FY2025 20-F & Income Statement
+    Specs:   2463x1425px, 277.2 KB
+09. chart_09_ebitda_and_eps_growth.png
+    Title:   Figure 9 - GAAP EBITDA & Diluted EPS Growth
+    Section: Earnings Power
+    Source:  FY2025 20-F & Income Statement
+    Specs:   2601x1425px, 233.0 KB
+10. chart_10_fcf_and_capital_returns.png
+    Title:   Figure 10 - FCF & Shareholder Capital Returns
+    Section: Cash Flow & Capital Allocation
+    Source:  FY2025 20-F & Cash Flow Statement
+    Specs:   2463x1425px, 165.2 KB
+11. chart_11_rd_and_capex_intensity.png
+    Title:   Figure 11 - R&D & CapEx Investment Intensity
+    Section: Reinvestment & Moat
+    Source:  FY2025 20-F & Model
+    Specs:   2609x1398px, 224.2 KB
+12. chart_12_balance_sheet_net_cash_and_prepayments.png
+    Title:   Figure 12 - Balance Sheet Cash, Prepayments & Gross Debt
+    Section: Balance Sheet & Liquidity
+    Source:  FY2025 20-F & Balance Sheet
+    Specs:   2463x1425px, 165.3 KB
+13. chart_13_debt_maturity_profile.png
+    Title:   Figure 13 - Contractual Eurobond Debt Maturities
+    Section: Credit & Capital Structure
+    Source:  FY2025 20-F Note 16 & Q3 2026 6-K
+    Specs:   2356x1344px, 188.0 KB
+14. chart_14_scenario_comparison.png
+    Title:   Figure 14 - Bear/Base/Bull Scenario Projections
+    Section: Scenario Analysis
+    Source:  Model Scenarios Tab (Case 1/2/3)
+    Specs:   2800x1499px, 354.0 KB
+15. chart_15_peer_comps_multiples.png
+    Title:   Figure 15 - Peer Trading Multiples (EV/EBITDA & NTM P/E)
+    Section: Comparable Companies
+    Source:  Yahoo Finance (2026-11-27) & Comps Tab
+    Specs:   2863x1563px, 246.1 KB
+16. chart_16_peer_margin_vs_multiple.png
+    Title:   Figure 16 - Peer EBIT Margin vs. EV/EBITDA Scatter
+    Section: Comparable Companies
+    Source:  Yahoo Finance (2026-11-27) & Comps Tab
+    Specs:   2356x1452px, 197.6 KB
+17. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 - DCF Two-Way Sensitivity Heatmaps
+    Section: DCF Valuation
+    Source:  Model DCF Tab (Live SUMPRODUCT)
+    Specs:   3160x1595px, 374.2 KB
+18. chart_29_dcf_value_bridge.png
+    Title:   Figure 29 - DCF Enterprise-to-Equity Value Bridge
+    Section: DCF Valuation
+    Source:  Model DCF Tab
+    Specs:   2516x1425px, 153.8 KB
+19. chart_32_valuation_football_field.png
+    Title:   Figure 32 - Valuation Football Field
+    Section: Valuation Reconciliation
+    Source:  Model Valuation Summary Tab
+    Specs:   2831x1628px, 300.8 KB
+20. chart_33_scenario_target_prices.png
+    Title:   Figure 33 - Scenario Target Prices (EUR & USD)
+    Section: Valuation Summary
+    Source:  Model Valuation Summary Tab
+    Specs:   2463x1398px, 215.7 KB
+
+===============================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Quarterly Net Bookings (2026): Omitted for 2026 because ASML formally ceased publishing quarterly net bookings effective Q1 2026 (transitioning to annual backlog disclosure).
+- SaaS Customer Cohorts / CAC / NDR (chart_19/20): Not applicable to semiconductor capital equipment manufacturer.
+- Precedent M&A Transactions Chart: Omitted because M&A control takeover of €460B sovereign European monopoly ASML is inapplicable (0% weight).
+- Sell-Side Street Target Distribution (chart_35): Omitted due to lack of institutional Bloomberg/FactSet broker-by-broker distribution feed.

@@ -1,0 +1,29 @@
+ALPHABET INC. (NASDAQ: GOOGL) — CHART INDEX (300 DPI PNGs)
+Generated: 2026-11-28 | Source Model: GOOGL_Financial_Model_2026-11-28.xlsx
+================================================================================
+
+GENERATED CHARTS:
+- chart_01_stock_price_performance.png | 2729x1625 px (346.2 KB) | Section: Page 1 / Executive Summary | Source: Yahoo Finance (Nov 27, 2026)
+- chart_02_revenue_growth_trajectory.png | 2730x1447 px (277.1 KB) | Section: Financial Analysis | Source: Income Statement tab
+- chart_03_revenue_by_product_stacked_area.png | 2730x1506 px (267.0 KB) | Section: Financial Analysis (Core Priority) | Source: Revenue Model tab
+- chart_04_revenue_by_geography_stacked_bar.png | 2730x1506 px (231.7 KB) | Section: Financial Analysis (Core Priority) | Source: Revenue Model tab
+- chart_05_google_cloud_margin_inflection.png | 2730x1447 px (278.1 KB) | Section: Company 101 / Segment Deep-Dive | Source: Revenue Model tab
+- chart_06_cloud_backlog_rpo.png | 2370x1328 px (198.6 KB) | Section: Company 101 / Cloud Visibility | Source: Q3 2026 Form 10-Q Note 2
+- chart_07_segment_ebit_bridge.png | 2730x1506 px (208.3 KB) | Section: Financial Analysis | Source: Revenue Model tab
+- chart_08_waymo_and_tam.png | 2849x1388 px (239.3 KB) | Section: Company 101 / Market Opportunity | Source: Task 1 Research Document
+- chart_10_profitability_margins.png | 2730x1447 px (312.0 KB) | Section: Financial Analysis | Source: Income Statement tab
+- chart_11_opex_and_sbc_intensity.png | 2729x1388 px (252.2 KB) | Section: Financial Analysis | Source: Income Statement tab
+- chart_12_ai_capex_vs_fcf.png | 2790x1506 px (215.2 KB) | Section: Financial Analysis / Cash Flow | Source: Cash Flow Statement tab
+- chart_13_balance_sheet_liquidity_debt.png | 2790x1447 px (188.2 KB) | Section: Financial Analysis / Balance Sheet | Source: Balance Sheet tab
+- chart_14_capital_allocation_buybacks.png | 2730x1388 px (240.4 KB) | Section: Financial Analysis / Capital Allocation | Source: Cash Flow Statement tab
+- chart_15_scenario_comparison.png | 2849x1418 px (303.1 KB) | Section: Scenario Analysis | Source: Scenarios & Valuation Summary tabs
+- chart_28_dcf_sensitivity_heatmap.png | 2299x1565 px (263.7 KB) | Section: Valuation Analysis (Core Priority) | Source: DCF tab
+- chart_29_dcf_value_bridge.png | 2850x1477 px (174.2 KB) | Section: Valuation Analysis | Source: DCF tab
+- chart_30_peer_multiples_comparison.png | 2911x1448 px (220.5 KB) | Section: Valuation Analysis / Comps | Source: Comparable Companies tab
+- chart_31_sotp_valuation_breakdown.png | 2730x1388 px (188.9 KB) | Section: Valuation Analysis / SOTP | Source: Valuation Summary tab
+- chart_32_valuation_football_field.png | 2788x1567 px (263.9 KB) | Section: Valuation Analysis (Core Priority) | Source: Valuation Summary tab
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer cohort retention / LTV-CAC / NRR charts: Alphabet does not disclose enterprise customer cohort retention or SaaS NRR tables in its Form 10-K or Form 10-Q filings.
+- Historical 5Y forward P/E time-series chart: Verified daily historical consensus forward EPS time series is subscription-gated (FactSet/Bloomberg).
+- Precedent M&A transactions chart: Excluded as Alphabet's ~$3.4T mega-cap scale makes control-premium M&A comps non-applicable.
