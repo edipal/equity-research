@@ -29,7 +29,7 @@ For the full file-by-file provenance and Apache-2.0 §4(b) modification log, see
 ## Quickstart
 
 ### Prerequisites
-- **Python 3.12** (tested in CI; required for modeling, charting, document assembly, and validation scripts)
+- **Python 3.12 recommended** (tested in CI; required for modeling, charting, document assembly, and validation scripts — on macOS, prefer Homebrew/python.org over Apple's older system Python 3.9)
 - **LibreOffice** (`soffice`) — required for Excel formula recalculation (`scripts/recalc_xlsx.py`), LibreOffice integration tests, and `.docx`/`.pptx` PDF rendering (`sudo apt-get install libreoffice` on Ubuntu/Debian or `brew install --cask libreoffice` on macOS)
 - **Poppler** (`pdftoppm`, optional) — used for visual PNG slide/page checks on generated `.pptx`/`.docx` deliverables (`sudo apt-get install poppler-utils` on Ubuntu/Debian or `brew install poppler` on macOS)
 
@@ -37,7 +37,7 @@ For the full file-by-file provenance and Apache-2.0 §4(b) modification log, see
 1. **Open this repository in Google Antigravity** (App, CLI `agy`, or IDE extension). Antigravity automatically discovers `AGENTS.md`, `.agents/rules/`, `.agents/skills/`, and `.agents/agents/` — no manual installation required.
 2. **Install Python dependencies** *(can only be skipped if you want Markdown-only drafts with no Python scripts and no `.xlsx`/`.docx`/`.pptx`/chart output)*:
    ```bash
-   python3 -m venv .venv
+   python3 -m venv .venv   # use python3.12 if your default python3 is older (e.g., macOS 3.9)
    source .venv/bin/activate
    pip install -r requirements.txt
    ```
