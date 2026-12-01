@@ -6,7 +6,7 @@ This harness works **out of the box with zero paid subscriptions** using public 
 
 ### SEC EDGAR (Primary Source for US Equities)
 - Company filings (`10-K`, `10-Q`, `8-K`, `DEF 14A`, `20-F`) and XBRL structured financials (`https://data.sec.gov/api/xbrl/companyfacts/CIK##########.json`) are freely accessible via HTTP.
-- SEC requires a descriptive `User-Agent` header (e.g., `YourName your.email@example.com`). Set `SEC_EDGAR_USER_AGENT` in your local `.env` (gitignored) when scripting automated EDGAR pulls.
+- SEC requires a descriptive `User-Agent` header (e.g., `YourName your.email@example.com`). Export `SEC_EDGAR_USER_AGENT` in your shell environment (`export SEC_EDGAR_USER_AGENT="YourName your.email@example.com"`) before running `scripts/verify_coverage.py` or other EDGAR scripts (`scripts/validators/sec_client.py` reads directly from `os.environ` and does not auto-load `.env`).
 
 ### Market & Pricing Data
 - Use Python (`yfinance`, `pandas`, `requests`) or verified financial web sources for current share prices, historical price charts, beta inputs, and dividend history.

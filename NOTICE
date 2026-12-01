@@ -23,16 +23,24 @@ modification notices referencing their upstream path at commit 3e32c22.
    - Workspace root guidance & modular Antigravity rules: `AGENTS.md`,
      `.agents/rules/research-integrity.md`, `.agents/rules/financial-modeling.md`,
      `.agents/rules/research-outputs.md`
-   - Automation, deterministic verification, skeleton generator & test suite:
+   - Automation, deterministic verification, CI, skeleton generator & test suite:
      * `scripts/verify_coverage.py` and `scripts/validators/*`
      * `scripts/recalc_xlsx.py`
      * `scripts/xlsx_scan.py`
      * `scripts/validate_harness.py`
      * `.agents/skills/dcf-model/scripts/build_dcf_skeleton.py`
      * `tests/test_scripts.py` and `tests/test_verify_coverage.py`
-   - Documentation, opt-in connector templates & initiating coverage library:
+     * `.github/workflows/validate.yml` and `requirements.txt`
+   - Documentation, opt-in connector templates & authored research outputs:
      * `README.md`, `docs/data-sources.md`, `config/mcp_config.example.json`,
-       `research/README.md`, and coverage deliverables under `research/`
+       `research/README.md`
+     * Authored research deliverables under `research/`: `thesis.md`, `models/`,
+       `notes/`, `reports/` (including generated charts), master summaries, and
+       `research/_audit/` reports.
+     * Carve-out: Third-party primary source documents, issuer PDFs, filings,
+       transcripts, and vendor market snapshots cached under
+       `research/companies/*/data/` are NOT licensed under Apache-2.0 and remain
+       subject to their respective owners' rights and terms.
 
 3. Summary of Substantive Modifications for Google Antigravity:
    - Antigravity Schema & Orchestration: Reorganized skills into native

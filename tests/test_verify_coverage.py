@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -599,6 +600,8 @@ class TestVerifyCoverageOffline(unittest.TestCase):
     def test_real_repo_nvda_offline_smoke(self) -> None:
         nvda_dir = ROOT / "research" / "companies" / "NVDA"
         if not nvda_dir.is_dir():
+            if os.environ.get("REQUIRE_FULL_TEST_SUITE", "").strip().lower() in ("1", "true", "yes"):
+                self.fail("REQUIRE_FULL_TEST_SUITE=1 requires research/companies/NVDA smoke fixture")
             self.skipTest("NVDA coverage directory not present")
         # Offline with historical+consistency passes using committed companyfacts.json
         proc = subprocess.run(
