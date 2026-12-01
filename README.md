@@ -99,38 +99,38 @@ equity-research/
 Every folder in `.agents/skills/` is both **semantically discovered** by Antigravity and directly callable via `/<skill-name>` (grouped identically to [`AGENTS.md`](AGENTS.md)):
 
 ### Single-Name Coverage & Earnings (7)
-| Slash Command | Purpose |
-|---|---|
-| `/initiating-coverage` | 5-task institutional initiation draft workflow (company research, 5-tab model, 4-tab valuation, charts where disclosed, DOCX report assembly) with templates and quality checklists |
-| `/earnings-preview` | Pre-earnings setup with verified consensus benchmarks, KPIs to watch, and bull/base/bear stock reaction scenarios |
-| `/earnings-analysis` | Fast-turnaround post-earnings update draft (timeliness check, strict pre-print consensus variance, call read, revised estimates, thesis impact) |
-| `/model-update` | Roll an existing coverage model forward with new quarterly actuals, guidance, and assumption changes |
-| `/thesis-tracker` | Maintain a living investment thesis with pillars, bull/base/bear cases, and disconfirming evidence checks |
-| `/catalyst-calendar` | Track upcoming earnings dates (`Confirmed` / `Projected [ASSUMPTION]`), investor days, launches, regulatory milestones, and macro prints |
-| `/morning-note` | Concise 7am-style morning meeting draft summarizing overnight developments and actionable ideas |
+| Slash Command | Purpose | Example Prompt |
+|---|---|---|
+| `/initiating-coverage` | 5-task institutional initiation draft workflow (company research, 5-tab model, 4-tab valuation, charts where disclosed, DOCX report assembly) with templates and quality checklists | *"Run `/initiating-coverage` for `COST` and verify with `verify_coverage.py` before staging."* |
+| `/earnings-preview` | Pre-earnings setup with verified consensus benchmarks, KPIs to watch, and bull/base/bear stock reaction scenarios | *"Run `/earnings-preview` for `MSFT` ahead of next week's quarterly release."* |
+| `/earnings-analysis` | Fast-turnaround post-earnings update draft (timeliness check, strict pre-print consensus variance, call read, revised estimates, thesis impact) | *"Run `/earnings-analysis` on `NVDA` Q3 FY26 results and earnings call transcript."* |
+| `/model-update` | Roll an existing coverage model forward with new quarterly actuals, guidance, and assumption changes | *"Run `/model-update` for `AAPL` with Q4 actuals and updated FY26 guidance."* |
+| `/thesis-tracker` | Maintain a living investment thesis with pillars, bull/base/bear cases, and disconfirming evidence checks | *"Run `/thesis-tracker` on `ADBE` — stress-test the bull case and check disconfirming triggers."* |
+| `/catalyst-calendar` | Track upcoming earnings dates (`Confirmed` / `Projected [ASSUMPTION]`), investor days, launches, regulatory milestones, and macro prints | *"Run `/catalyst-calendar` to build a 90-day event calendar across my coverage universe."* |
+| `/morning-note` | Concise 7am-style morning meeting draft summarizing overnight developments and actionable ideas | *"Write today's `/morning-note` summarizing overnight news and this week's key prints."* |
 
 ### Sector, Competitive & Idea Sourcing (3)
-| Slash Command | Purpose |
-|---|---|
-| `/sector-overview` | Comprehensive industry primer (market sizing, value chain, structural drivers, and thematic trends) |
-| `/competitive-analysis` | Competitive landscape reports & decks, positioning matrices, competitor deep-dives, and moat synthesis |
-| `/idea-generation` | Quantitative stock screens (SEC EDGAR XBRL, `yfinance`, Form 4, FINRA short interest) and thematic sweeps (`5–10` candidates) |
+| Slash Command | Purpose | Example Prompt |
+|---|---|---|
+| `/sector-overview` | Comprehensive industry primer (market sizing, value chain, structural drivers, and thematic trends) | *"Run `/sector-overview` on Aerospace & Defense covering TAM, value chain, and top public names."* |
+| `/competitive-analysis` | Competitive landscape reports & decks, positioning matrices, competitor deep-dives, and moat synthesis | *"Run `/competitive-analysis` on Cloud Observability comparing `DDOG`, `DT`, and `ESTC`."* |
+| `/idea-generation` | Quantitative stock screens (SEC EDGAR XBRL, `yfinance`, Form 4, FINRA short interest) and thematic sweeps (`5–10` candidates) | *"Run `/idea-generation` to screen mid-cap Healthcare stocks with `>15%` ROIC and `<15x` EV/EBITDA."* |
 
 ### Valuation, Modeling & Unit Economics (4)
-| Slash Command | Purpose |
-|---|---|
-| `/comps-analysis` | Comparable company trading multiples (full EV, LTM/NTM calendarized `EV/Rev`, `EV/EBITDA`, `P/E`, `"NM"` guards) with Max/75th/Median/25th/Min statistics |
-| `/dcf-model` | Institutional 2-sheet DCF model (gross-capitalization `E + D + P` WACC, Bear/Base/Bull `INDEX` blocks, mid-year FCF & `N - 0.5` perpetuity TV, end-of-year exit-multiple TV, `IF(WACC<=g,"NM",...)` `SUMPRODUCT` 5×5 live sensitivities) + `build_dcf_skeleton.py` & `validate_dcf.py` |
-| `/three-statement-model` | Scratch-built or template-populated integrated Income Statement, Balance Sheet, and Cash Flow model (ASC 740 NOL/DTA, revolver sweep, equity roll-forwards) |
-| `/unit-economics` | Public-equity & SaaS recurring-revenue unit economics (ARR/billings bridge, cohorts/proxies, lagged CAC, NDR/GRR, LTV/CAC, Rule of 40) |
+| Slash Command | Purpose | Example Prompt |
+|---|---|---|
+| `/comps-analysis` | Comparable company trading multiples (full EV, LTM/NTM calendarized `EV/Rev`, `EV/EBITDA`, `P/E`, `"NM"` guards) with Max/75th/Median/25th/Min statistics | *"Run `/comps-analysis` for large-cap payments networks (`V`, `MA`, `ADYEN.AS`, `PYPL`)."* |
+| `/dcf-model` | Institutional 2-sheet DCF model (gross-capitalization `E + D + P` WACC, Bear/Base/Bull `INDEX` blocks, mid-year FCF & `N - 0.5` perpetuity TV, end-of-year exit-multiple TV, `IF(WACC<=g,"NM",...)` `SUMPRODUCT` 5×5 live sensitivities) + `build_dcf_skeleton.py` & `validate_dcf.py` | *"Build a `/dcf-model` for `MSFT` with a 5×5 sensitivity table on WACC and terminal growth."* |
+| `/three-statement-model` | Scratch-built or template-populated integrated Income Statement, Balance Sheet, and Cash Flow model (ASC 740 NOL/DTA, revolver sweep, equity roll-forwards) | *"Build a `/three-statement-model` from scratch for `ISRG` using its latest 10-K and 10-Q."* |
+| `/unit-economics` | Public-equity & SaaS recurring-revenue unit economics (ARR/billings bridge, cohorts/proxies, lagged CAC, NDR/GRR, LTV/CAC, Rule of 40) | *"Run `/unit-economics` on `NOW` to evaluate net retention, CAC payback, SBC, and Rule of 40."* |
 
 ### Quality Assurance & Deliverable Authoring (4)
-| Slash Command | Purpose |
-|---|---|
-| `/audit-xls` | Read-only spreadsheet & model audit (non-destructive `recalc_xlsx.py` default / `--check-only`, balance checks, cash tie-out, hardcode detection) |
-| `/clean-data-xls` | Clean and normalize raw spreadsheet exports (text-stored numbers, mixed dates, duplicates, errors) |
-| `/xlsx-author` | Programmatic institutional `.xlsx` creation via `openpyxl` + automated LibreOffice formula verification |
-| `/pptx-author` | Programmatic `.pptx` research & pitch deck creation via `python-pptx` + visual PDF/PNG verification |
+| Slash Command | Purpose | Example Prompt |
+|---|---|---|
+| `/audit-xls` | Read-only spreadsheet & model audit (non-destructive `recalc_xlsx.py` default / `--check-only`, balance checks, cash tie-out, hardcode detection) | *"Run `/audit-xls` on `research/companies/MSFT/models/` and verify zero formula errors."* |
+| `/clean-data-xls` | Clean and normalize raw spreadsheet exports (text-stored numbers, mixed dates, duplicates, errors) | *"Run `/clean-data-xls` on `raw_financials.xlsx` to standardize dates and text-stored numbers."* |
+| `/xlsx-author` | Programmatic institutional `.xlsx` creation via `openpyxl` + automated LibreOffice formula verification | *"Use `/xlsx-author` to build a multi-factor portfolio ranking workbook with live formulas."* |
+| `/pptx-author` | Programmatic `.pptx` research & pitch deck creation via `python-pptx` + visual PDF/PNG verification | *"Use `/pptx-author` to create a 10-slide initiation pitch deck for `NVDA` with model-linked charts."* |
 
 ### Upstream Slash-Command Mapping (`anthropics/financial-services`)
 If you are migrating from Anthropic's upstream Claude plugin commands, use the Antigravity skill equivalents:
@@ -154,10 +154,12 @@ If you are migrating from Anthropic's upstream Claude plugin commands, use the A
 
 Select any agent as your primary session agent (`/agents` in CLI, `agy --agent <name>`, or in the Antigravity App) or let the main agent delegate tracks in parallel:
 
-- **`equity-analyst`** — Lead equity analyst for initiating coverage, thesis tracking, catalyst monitoring, and coordinating subagents *(original to this repo)*.
-- **`earnings-reviewer`** — End-to-end earnings cycle processor (variance read → `model-update` → `audit-xls` → `earnings-analysis` / `morning-note` → `thesis-tracker`).
-- **`market-researcher`** — Sector & thematic researcher (`sector-overview` → `competitive-analysis` → `comps-analysis` → `idea-generation` shortlisting `3–5` high-conviction ideas from `5–10` candidates → optional `pptx-author`).
-- **`model-builder`** — Institutional modeler (`three-statement-model`, `dcf-model`, `comps-analysis`, `unit-economics`, `xlsx-author` → `audit-xls`, with human review checkpoint).
+| Custom Agent | End-to-End Pipeline | Example Prompt |
+|---|---|---|
+| **`equity-analyst`** | Lead equity analyst for initiating coverage, thesis tracking, catalyst monitoring, and coordinating subagents *(original to this repo)* | *"Use `equity-analyst` to run a quarterly thesis and catalyst review across `MSFT`, `NVDA`, and `GOOGL`."* |
+| **`earnings-reviewer`** | End-to-end earnings cycle processor (variance read → `model-update` → `audit-xls` → `earnings-analysis` / `morning-note` → `thesis-tracker`) | *"Use `earnings-reviewer` to process `NVDA`'s latest earnings release end-to-end and update `thesis.md`."* |
+| **`market-researcher`** | Sector & thematic researcher (`sector-overview` → `competitive-analysis` → `comps-analysis` → `idea-generation` shortlisting `3–5` high-conviction ideas from `5–10` candidates → optional `pptx-author`) | *"Use `market-researcher` to research Medical Devices & Diagnostics and shortlist the top 3 investment ideas."* |
+| **`model-builder`** | Institutional modeler (`three-statement-model`, `dcf-model`, `comps-analysis`, `unit-economics`, `xlsx-author` → `audit-xls`, with human review checkpoint) | *"Use `model-builder` to build an integrated 3-statement + DCF workbook for `COST` and run `/audit-xls`."* |
 
 ---
 
