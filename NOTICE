@@ -23,14 +23,17 @@ modification notices referencing their upstream path at commit 3e32c22.
    - Workspace root guidance & modular Antigravity rules: `AGENTS.md`,
      `.agents/rules/research-integrity.md`, `.agents/rules/financial-modeling.md`,
      `.agents/rules/research-outputs.md`
-   - Automation, validation, skeleton generator & regression test suite:
+   - Automation, deterministic verification, CI, skeleton generator & test suite:
+     * `scripts/verify_coverage.py` and `scripts/validators/*`
      * `scripts/recalc_xlsx.py`
      * `scripts/xlsx_scan.py`
      * `scripts/validate_harness.py`
      * `.agents/skills/dcf-model/scripts/build_dcf_skeleton.py`
-     * `tests/test_scripts.py`
-   - Documentation & opt-in connector templates: `README.md`,
-     `docs/data-sources.md`, `config/mcp_config.example.json`, `research/README.md`
+     * `tests/test_scripts.py` and `tests/test_verify_coverage.py`
+     * `.github/workflows/validate.yml` and `requirements.txt`
+   - Documentation & opt-in connector templates:
+     * `README.md`, `docs/data-sources.md`, `config/mcp_config.example.json`,
+       `research/README.md`
 
 3. Summary of Substantive Modifications for Google Antigravity:
    - Antigravity Schema & Orchestration: Reorganized skills into native

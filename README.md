@@ -1,18 +1,46 @@
 # Equity Research AI Harness for Google Antigravity
 
-An institutional-grade **Google Antigravity** AI harness for public equity research, financial modeling, sector & competitive analysis, and ongoing coverage management — extracted and adapted from [`anthropics/financial-services`](https://github.com/anthropics/financial-services) (`@3e32c22`, Apache-2.0) into native Antigravity **Rules**, **Skills** (auto-discovered + `/<skill>` slash commands), and **Custom Agents**.
+An institutional-grade **Google Antigravity** AI harness — paired with a **deterministic 3-pillar financial accuracy validation engine** — for public equity research, financial modeling, sector & competitive analysis, and ongoing coverage management.
+
+This repository started from [`anthropics/financial-services`](https://github.com/anthropics/financial-services) (`@3e32c22`, Apache-2.0) and has been substantially re-architected, hardened, and expanded for Google Antigravity and standalone public-equity workflows.
+
+---
+
+## How This Repo Differs from `anthropics/financial-services`
+
+While the initial 18 skill blueprints and 3 specialist agent patterns were extracted from `anthropics/financial-services@3e32c22`, this repository is no longer a simple port. Here is what changed and what was built from scratch:
+
+| Dimension | `anthropics/financial-services` (`@3e32c22`) | `edipal/equity-research` (This Repo) |
+|---|---|---|
+| **Target Platform** | Claude Cowork plugins, Claude Code marketplace, Claude Managed Agents (`agent.yaml`), and Microsoft 365 add-in tooling | Native **Google Antigravity** workspace (`AGENTS.md`, trigger-scoped `.agents/rules/`, `.agents/skills/`, `.agents/agents/`) — zero manual plugin install |
+| **Domain Scope** | Broad multi-vertical FSI suite (IB, PE, equity research, fund admin, GL recon, KYC/ops, wealth advisory, partner plugins) | Focused, end-to-end **public equity research** harness (equity research + core financial modeling + public-equity unit economics) |
+| **Agents & Orchestration** | 10 vertical/ops agents; no dedicated equity-coverage lead coordinator; separate plugin-bundled skill copies | **4 tightly integrated agents** sharing one canonical skill tree, including an original **`equity-analyst`** lead coordinator, single-revision post-earnings flow (`model-update` → `audit-xls` → note), and interactive/subagent review checkpoints |
+| **Rules & Guardrails** | Plugin hooks & per-skill prompts; no always-on trigger-scoped rule layer | **3 modular trigger-scoped rules** (`always_on` research integrity, anti-prompt-injection & verification gate; `model_decision` financial modeling standards; `glob` output standards) |
+| **Data Sources** | Centered on paid institutional MCP connectors (`financial-analysis/.mcp.json`, LSEG, S&P Global) | **Free public-data-first** (SEC EDGAR XBRL, official filings/releases, `yfinance`) with institutional MCP connectors strictly opt-in ([`docs/data-sources.md`](docs/data-sources.md)) |
+| **Modeling & Valuation Rigor** | Baseline DCF (`Net Debt / EV` WACC weights), template-first 3-statement, PE-oriented unit economics, Office JS/GUI authoring | **Institutional methodology fixes**: 3-tranche gross-debt WACC (`E+D+P`), mid-year UFCF & perpetuity TV vs. EOY exit-multiple discounting, strict GAAP SBC expensing, ASC 740 NOL/DTA & ASC 842 lease guards, sector-specific methodologies (banks/insurers/HoldCos/Up-C), scratch-build 3-statement, public-equity unit economics |
+| **Deliverable Authoring** | Claude / Cowork / Office JS GUI workflows | **Programmatic Python pipeline** (`openpyxl`, `python-docx`, `python-pptx`, `matplotlib`, `seaborn`, `pypdf`) + headless LibreOffice PDF/PNG visual verification |
+| **Formula & Accuracy QA** | Basic `validate_dcf.py`; no LibreOffice recalculator, no OOXML safety scanner, no ground-truth verifier | **Full deterministic QA stack**: `recalc_xlsx.py` + `xlsx_scan.py` (non-destructive audit, What-If Data Table & lossy-feature guardrails, `--strip-data-tables` throwaway mode), `build_dcf_skeleton.py`, hardened `validate_dcf.py`, `validate_harness.py`, and **3-pillar `verify_coverage.py`** (SEC EDGAR XBRL + `yfinance` market data + cross-artifact/accounting invariants + issuer registry) |
+| **Automated Tests & CI** | Plugin manifest/secret checks | Comprehensive `unittest` & real-LibreOffice integration suite (`tests/test_scripts.py`, `tests/test_verify_coverage.py`) running in GitHub Actions CI with `REQUIRE_FULL_TEST_SUITE=1` |
+
+For the full file-by-file provenance and Apache-2.0 §4(b) modification log, see [`NOTICE`](NOTICE).
+
+---
 
 ## Quickstart
 
 1. **Open this repository in Google Antigravity** (App, CLI `agy`, or IDE extension). Antigravity automatically discovers `AGENTS.md`, `.agents/rules/`, `.agents/skills/`, and `.agents/agents/` — no manual installation required.
-2. *(Optional)* **Install Python dependencies** for Excel modeling, charts, and Word/PowerPoint assembly:
+2. *(Optional)* **Install Python dependencies** for Excel modeling, charts, Word/PowerPoint assembly, and coverage verification:
    ```bash
    python3 -m venv .venv
    source .venv/bin/activate
    pip install -r requirements.txt
    ```
-3. *(Optional)* **Configure institutional MCP connectors** (FactSet, S&P Global, Daloopa, LSEG, etc.) — see [`docs/data-sources.md`](docs/data-sources.md). The harness works out of the box with free public sources (SEC EDGAR, earnings releases, web research, and local/Drive files).
-4. **Start researching** by typing a natural prompt or invoking any skill directly as a slash command (e.g., `/sector-overview AI networking`, `/competitive-analysis Cloud Observability`, `/dcf-model MSFT`, `/earnings-analysis NVDA Q3 FY26`), or switch to a specialist agent via `/agents` (or `agy --agent equity-analyst`).
+3. **Export your SEC EDGAR User-Agent** *(required by SEC fair-access policy for automated EDGAR pulls and default online `verify_coverage.py` runs; without it, default live SEC verification returns `UNVERIFIED` / exit `2` unless `--no-verify-sec-live` or `--offline` is passed)*:
+   ```bash
+   export SEC_EDGAR_USER_AGENT="YourName your.email@example.com"
+   ```
+4. *(Optional)* **Configure institutional MCP connectors** (FactSet, S&P Global, Daloopa, LSEG, etc.) — see [`docs/data-sources.md`](docs/data-sources.md). The harness works out of the box with free public sources (SEC EDGAR, earnings releases, `yfinance`, web research, and local/Drive files).
+5. **Start researching** by typing a natural prompt or invoking any skill directly as a slash command (e.g., `/sector-overview AI networking`, `/competitive-analysis Cloud Observability`, `/dcf-model MSFT`, `/earnings-analysis NVDA Q3 FY26`), or switch to a specialist agent via `/agents` (or `agy --agent equity-analyst`).
 
 ---
 
@@ -21,9 +49,12 @@ An institutional-grade **Google Antigravity** AI harness for public equity resea
 ```text
 equity-research/
 ├── AGENTS.md                        # Always-on workspace operating guide & canonical file naming
+├── .github/
+│   └── workflows/
+│       └── validate.yml             # GitHub Actions CI (harness schema + LibreOffice + test suite)
 ├── .agents/
 │   ├── rules/                       # Modular Antigravity rules (trigger-scoped)
-│   │   ├── research-integrity.md    # always_on: anti-prompt-injection, citations, drafts-only
+│   │   ├── research-integrity.md    # always_on: anti-prompt-injection, citations, drafts-only, verify gate
 │   │   ├── financial-modeling.md    # model_decision: Excel formulas, palette, QA gates
 │   │   └── research-outputs.md      # glob (research/**/*): directory & formatting standards
 │   ├── agents/                      # 4 custom agents (primary or background subagents)
@@ -37,13 +68,18 @@ equity-research/
 ├── docs/
 │   └── data-sources.md              # Public filings (SEC EDGAR) & optional MCP setup
 ├── scripts/
+│   ├── verify_coverage.py           # 3-pillar deterministic coverage accuracy verification CLI
+│   ├── validators/                  # SEC XBRL, yfinance market, cross-artifact & issuer registry engine
 │   ├── recalc_xlsx.py               # LibreOffice Excel formula recalculation & error scan
-│   ├── xlsx_scan.py                 # Shared low-memory read_only=True Excel formula scanner
+│   ├── xlsx_scan.py                 # Shared low-memory read_only=True OOXML & formula scanner
 │   └── validate_harness.py          # Automated Antigravity harness schema validator
 ├── tests/
-│   └── test_scripts.py              # Automated regression test suite
-└── research/                        # Structured workspace for your coverage deliverables
+│   ├── test_scripts.py              # Harness, OOXML, LibreOffice & DCF integration tests
+│   └── test_verify_coverage.py      # Deterministic coverage-validator & regression tests
+└── research/                        # Local research staging workspace (or mount a separate coverage repo)
 ```
+
+> **Keeping coverage in a separate repository (recommended):** Store generated models, reports, theses, and primary-source `data/` files in a separate (typically private) coverage repository rather than inside this harness repo. Point [`scripts/verify_coverage.py`](scripts/verify_coverage.py) at it via `--companies-root <path>/companies` or `EQUITY_RESEARCH_COMPANIES_DIR=<path>/companies` (or symlink it as `research/`). See [`research/README.md`](research/README.md).
 
 ---
 
@@ -107,38 +143,53 @@ If you are migrating from Anthropic's upstream Claude plugin commands, use the A
 
 Select any agent as your primary session agent (`/agents` in CLI, `agy --agent <name>`, or in the Antigravity App) or let the main agent delegate tracks in parallel:
 
-- **`equity-analyst`** — Lead equity analyst for initiating coverage, thesis tracking, catalyst monitoring, and coordinating subagents.
+- **`equity-analyst`** — Lead equity analyst for initiating coverage, thesis tracking, catalyst monitoring, and coordinating subagents *(original to this repo)*.
 - **`earnings-reviewer`** — End-to-end earnings cycle processor (variance read → `model-update` → `audit-xls` → `earnings-analysis` / `morning-note` → `thesis-tracker`).
 - **`market-researcher`** — Sector & thematic researcher (`sector-overview` → `competitive-analysis` → `comps-analysis` → `idea-generation` shortlisting `3–5` high-conviction ideas from `5–10` candidates → optional `pptx-author`).
 - **`model-builder`** — Institutional modeler (`three-statement-model`, `dcf-model`, `comps-analysis`, `unit-economics`, `xlsx-author` → `audit-xls`, with human review checkpoint).
 
 ---
 
-## Validation & Maintenance
+## Validation, Accuracy Auditing & Maintenance
 
-Run the built-in validator after editing any rule, skill, or custom agent:
+Run the built-in harness validator after editing any rule, skill, or custom agent:
 
 ```bash
 python3 scripts/validate_harness.py
 ```
 
-Recalculate and audit Excel models for formula errors (`recalc_xlsx.py` is **non-destructive by default** / `--check-only`; pass `--in-place` on newly Python-generated `.xlsx` files or `--output <PATH>` to write recalculated cached values to disk before running `validate_dcf.py`):
+Run the 3-pillar deterministic coverage accuracy verifier against live SEC EDGAR + market data (or offline for local historical/consistency checks):
 
 ```bash
-# Non-destructive read-only audit of an untouched workbook:
-python3 scripts/recalc_xlsx.py research/companies/MSFT/models/MSFT_DCF_2026-03-15.xlsx
+# Live 3-pillar verification for one ticker (requires SEC_EDGAR_USER_AGENT):
+python3 scripts/verify_coverage.py --ticker MSFT
 
-# Recalculate a newly openpyxl-generated workbook in place so cached values are populated on disk:
-python3 scripts/recalc_xlsx.py research/companies/MSFT/models/MSFT_DCF_2026-03-15.xlsx 30 --in-place
-python3 .agents/skills/dcf-model/scripts/validate_dcf.py research/companies/MSFT/models/MSFT_DCF_2026-03-15.xlsx
+# Point at a separate coverage repository (or set EQUITY_RESEARCH_COMPANIES_DIR):
+python3 scripts/verify_coverage.py --companies-root ../equity-research-coverage/companies --all
+
+# Offline SEC-filer historical + cross-artifact consistency check (no network):
+python3 scripts/verify_coverage.py --ticker MSFT --pillars historical,consistency --offline
 ```
 
-Run the automated test suite:
+Recalculate and audit Excel models for formula errors (`recalc_xlsx.py` is **non-destructive by default** / `--check-only`; pass `--in-place` only on newly Python-generated `.xlsx` files or `--output <PATH>` to write recalculated cached values to a separate copy before running `validate_dcf.py`):
+
+```bash
+# Non-destructive read-only audit of an existing workbook:
+python3 scripts/recalc_xlsx.py research/companies/<TICKER>/models/<TICKER>_Financial_Model_YYYY-MM-DD.xlsx
+
+# Recalculate a newly openpyxl-generated workbook in place so cached values are populated on disk:
+python3 scripts/recalc_xlsx.py research/companies/<TICKER>/models/<TICKER>_Financial_Model_YYYY-MM-DD.xlsx 30 --in-place
+python3 .agents/skills/dcf-model/scripts/validate_dcf.py research/companies/<TICKER>/models/<TICKER>_Financial_Model_YYYY-MM-DD.xlsx
+```
+
+Run the automated test suite (harness, OOXML, real LibreOffice recalculation, DCF validation, and coverage verification):
 
 ```bash
 python3 -m unittest discover -s tests -v
 ```
 
+---
+
 ## License & Attribution
 
-Licensed under the **Apache License 2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)). Adapted from [`anthropics/financial-services`](https://github.com/anthropics/financial-services) (`@3e32c22`) for Google Antigravity.
+Licensed under the **Apache License 2.0** (see [`LICENSE`](LICENSE) and [`NOTICE`](NOTICE)). Originally adapted from [`anthropics/financial-services`](https://github.com/anthropics/financial-services) (`@3e32c22`) and substantially expanded for Google Antigravity and deterministic financial verification.

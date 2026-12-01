@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import json
+import os
 import sys
 from pathlib import Path
 from typing import Any
@@ -118,6 +119,15 @@ def build_parser() -> argparse.ArgumentParser:
         type=Path,
         default=None,
         help="Override company directory path (valid with a single --ticker).",
+    )
+    parser.add_argument(
+        "--companies-root",
+        type=Path,
+        default=None,
+        help=(
+            "Override root directory containing <TICKER>/ coverage folders "
+            "(defaults to $EQUITY_RESEARCH_COMPANIES_DIR or research/companies/)."
+        ),
     )
     parser.add_argument(
         "--pillars",
@@ -367,11 +377,22 @@ def main(argv: list[str] | None = None) -> int:
 
     if args.company_dir is not None and (args.all or not args.ticker or len(args.ticker) != 1):
         parser.error("--company-dir can only be used with a single --ticker.")
+    if args.companies_root is not None and args.company_dir is not None:
+        parser.error("--companies-root cannot be combined with --company-dir.")
     if args.verify_sec_live is True and args.offline:
         parser.error("--verify-sec-live cannot be combined with --offline.")
     effective_verify_sec_live = (not args.offline) if args.verify_sec_live is None else bool(args.verify_sec_live)
 
-    companies_root = REPO_ROOT / "research" / "companies"
+    env_companies_dir = os.environ.get("EQUITY_RESEARCH_COMPANIES_DIR", "").strip()
+    if args.companies_root is not None:
+        companies_root = args.companies_root.expanduser().resolve()
+        display_root = companies_root.parent
+    elif env_companies_dir:
+        companies_root = Path(env_companies_dir).expanduser().resolve()
+        display_root = companies_root.parent
+    else:
+        companies_root = REPO_ROOT / "research" / "companies"
+        display_root = REPO_ROOT
     targets: list[tuple[str, Path]] = []
     if args.all:
         for t in discover_all_tickers(companies_root):
@@ -419,7 +440,7 @@ def main(argv: list[str] | None = None) -> int:
                 tolerance_pct=args.tolerance,
                 allow_unrecalculated=args.allow_unrecalculated,
                 verify_sec_live=effective_verify_sec_live,
-                repo_root=REPO_ROOT,
+                repo_root=display_root,
             )
         except Exception as exc:  # Defensive: never crash a batch audit
             rep = CompanyReport(ticker=t, error_message=f"Unhandled error: {type(exc).__name__}: {exc}")

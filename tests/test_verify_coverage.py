@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import os
 import subprocess
 import sys
 import tempfile
@@ -596,52 +597,79 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             self.assertEqual(by_id.get("MKT.ADR_PARITY"), Severity.PASS)
             self.assertEqual(by_id.get("MKT.RF"), Severity.PASS)
 
-    def test_real_repo_nvda_offline_smoke(self) -> None:
-        nvda_dir = ROOT / "research" / "companies" / "NVDA"
-        if not nvda_dir.is_dir():
-            self.skipTest("NVDA coverage directory not present")
-        # Offline with historical+consistency passes using committed companyfacts.json
-        proc = subprocess.run(
-            [
-                sys.executable,
-                str(SCRIPTS_DIR / "verify_coverage.py"),
-                "--ticker",
-                "NVDA",
-                "--pillars",
-                "historical,consistency",
-                "--offline",
-                "--json",
-            ],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        self.assertEqual(proc.returncode, 0, msg=proc.stdout + proc.stderr)
-        payload = json.loads(proc.stdout)
-        self.assertIn(payload["status"], ("PASS", "PASS_WITH_WARNINGS"))
-        self.assertEqual(payload["summary"]["fail"], 0)
-        # NVDA LTM Q3 FY27 stub post-dates latest Q2 FY27 10-Q -> must emit WARN
-        nvda_checks = {c["id"]: c["severity"] for c in payload["companies"][0]["checks"]}
-        self.assertEqual(nvda_checks.get("HIST.LTM.LTM_Q3_FY27"), "WARN")
-        self.assertEqual(nvda_checks.get("INV.FCF_MATH"), "PASS")
-        self.assertEqual(nvda_checks.get("INV.EV_BRIDGE"), "PASS")
+    def test_cli_offline_smoke_and_companies_root(self) -> None:
+        """CLI subprocess smoke test covering --companies-root, EQUITY_RESEARCH_COMPANIES_DIR, and --offline exit codes."""
+        with tempfile.TemporaryDirectory() as td:
+            companies_root = Path(td) / "companies"
+            companies_root.mkdir()
+            _create_synthetic_company(companies_root, "ACME")
 
-        # Offline with all 3 pillars ignores external disk cache -> market skipped -> UNVERIFIED (exit 2)
-        proc_all = subprocess.run(
-            [
-                sys.executable,
-                str(SCRIPTS_DIR / "verify_coverage.py"),
-                "--ticker",
-                "NVDA",
-                "--offline",
-                "--json",
-            ],
-            capture_output=True,
-            text=True,
-            check=False,
-        )
-        self.assertEqual(proc_all.returncode, 2, msg=proc_all.stdout + proc_all.stderr)
-        self.assertEqual(json.loads(proc_all.stdout)["status"], "UNVERIFIED")
+            # Offline with historical+consistency passes using local companyfacts.json via --companies-root
+            proc = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--companies-root",
+                    str(companies_root),
+                    "--ticker",
+                    "ACME",
+                    "--pillars",
+                    "historical,consistency",
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc.returncode, 0, msg=proc.stdout + proc.stderr)
+            payload = json.loads(proc.stdout)
+            self.assertIn(payload["status"], ("PASS", "PASS_WITH_WARNINGS"))
+            self.assertEqual(payload["summary"]["fail"], 0)
+            acme_checks = {c["id"]: c["severity"] for c in payload["companies"][0]["checks"]}
+            self.assertEqual(acme_checks.get("INV.FCF_MATH"), "PASS")
+            self.assertEqual(acme_checks.get("INV.EV_BRIDGE"), "PASS")
+
+            # Offline with all 3 pillars -> market skipped -> UNVERIFIED (exit 2)
+            proc_all = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--companies-root",
+                    str(companies_root),
+                    "--ticker",
+                    "ACME",
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            self.assertEqual(proc_all.returncode, 2, msg=proc_all.stdout + proc_all.stderr)
+            self.assertEqual(json.loads(proc_all.stdout)["status"], "UNVERIFIED")
+
+            # EQUITY_RESEARCH_COMPANIES_DIR env var works with --all
+            env = dict(os.environ)
+            env["EQUITY_RESEARCH_COMPANIES_DIR"] = str(companies_root)
+            proc_env = subprocess.run(
+                [
+                    sys.executable,
+                    str(SCRIPTS_DIR / "verify_coverage.py"),
+                    "--all",
+                    "--pillars",
+                    "historical,consistency",
+                    "--offline",
+                    "--json",
+                ],
+                capture_output=True,
+                text=True,
+                env=env,
+                check=False,
+            )
+            self.assertEqual(proc_env.returncode, 0, msg=proc_env.stdout + proc_env.stderr)
+            env_payload = json.loads(proc_env.stdout)
+            self.assertEqual([c["ticker"] for c in env_payload["companies"]], ["ACME"])
 
     def test_gaap_non_gaap_memo_banner_does_not_downgrade_gaap_fail(self) -> None:
         """BLOCKING #1 regression: 'GAAP & Non-GAAP Memo' banner must NOT downgrade GAAP Revenue/Assets/CFO FAILs."""
