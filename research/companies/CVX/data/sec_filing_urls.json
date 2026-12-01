@@ -1,0 +1,14 @@
+{
+  "fy2025_10k": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000078/cvx-20251231.htm",
+  "q3_2026_10q": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000200/cvx-20260930.htm",
+  "q2_2026_10q": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000167/cvx-20260630.htm",
+  "q1_2026_10q": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000113/cvx-20260331.htm",
+  "def14a_2026": "https://www.sec.gov/Archives/edgar/data/93410/000119312526145617/d77994ddef14a.htm",
+  "hess_close_20250718_8k": "https://www.sec.gov/Archives/edgar/data/93410/000095014225001949/eh250652625_8k.htm",
+  "capex_20251205_8k": "https://www.sec.gov/Archives/edgar/data/93410/000009341025000122/cvx-20251203.htm",
+  "q3_2026_earn_8k": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/cvx-20261030.htm",
+  "oct_2026_8k": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000192/cvx-20261006.htm",
+  "q3_2026_earn_exhibit_a09302026ex9918-k.htm.txt": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000196/a09302026ex9918-k.htm",
+  "q4_2025_earn_exhibit_a12312025ex9918-k.htm.txt": "https://www.sec.gov/Archives/edgar/data/93410/000009341026000019/a12312025ex9918-k.htm",
+  "hess_close_exhibit_eh250652625_ex9901.htm.txt": "https://www.sec.gov/Archives/edgar/data/93410/000095014225001949/eh250652625_ex9901.htm"
+}

@@ -1,0 +1,31 @@
+CBRE GROUP, INC. (NYSE: CBRE) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+============================================================================================
+Total Charts Generated: 20 (Includes all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+
+ 1. chart_01_stock_price_performance_5y.png        | Page 1 Tear Sheet          | 5-Year Stock Price vs. S&P 500 & Target Price
+ 2. chart_02_revenue_and_growth_trajectory.png     | Financial Projections      | GAAP Revenue vs. Net Revenue & Growth (FY22A–FY30E)
+ 3. chart_03_revenue_by_product_stacked_area.png   | Revenue Model              | Revenue by Operating Segment — Stacked Area (Core Priority)
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Revenue Model              | Revenue by Geography — Stacked Bar (Core Priority)
+ 5. chart_05_resilient_vs_transactional_mix.png    | Business Model             | Resilient vs. Transactional Mix & 9M26 Growth by Business Line
+ 6. chart_06_critical_infrastructure_growth.png    | Growth Drivers             | Critical Infrastructure & Enterprise Infrastructure Services Growth
+ 7. chart_07_pass_through_vs_net_revenue_margins.png | Accounting & Margins       | Pass-Through Mix & Gross vs. Net Revenue Margins
+ 8. chart_08_segment_operating_profit_mix.png      | Segment Analysis           | Segment Operating Profit Progression (FY23A–9M26A)
+ 9. chart_09_ebit_ebitda_margin_expansion.png      | Financial Projections      | GAAP EBIT, GAAP EBITDA & Core EBITDA Expansion
+10. chart_10_gaap_vs_core_eps_trajectory.png       | Financial Projections      | GAAP vs. Core EPS Compounding & Diluted Share Count
+11. chart_11_fcf_and_capital_allocation.png        | Cash Flow & Capital Allocation | Free Cash Flow & Capital Allocation (Buybacks, M&A, CapEx)
+12. chart_12_corporate_debt_vs_warehouse_lines.png | Balance Sheet & Credit     | Corporate Debt vs. Excluded Warehouse/Leases & Net Leverage
+13. chart_13_debt_maturity_profile.png             | Balance Sheet & Credit     | Pro Forma Debt Maturity Profile (BBB+)
+14. chart_14_rei_aum_and_dev_pipeline.png          | Segment Analysis           | REI $155.5B AUM Breakdown & Real Estate Disposition Gains
+15. chart_15_interest_rate_vs_cbre_price.png       | Macro & Industry           | CBRE Share Price vs. US 10-Year Treasury Yield
+16. chart_16_peer_ev_ebitda_comparison.png         | Comparable Companies       | Peer Valuation Comparison: EV / LTM EBITDA
+17. chart_17_peer_fwd_pe_and_margin_scatter.png    | Comparable Companies       | Peer Forward P/E vs. EBITDA Margin Positioning
+18. chart_18_dcf_ufcf_and_ev_bridge.png            | Valuation Analysis         | DCF Enterprise-to-Equity Valuation Bridge Waterfall
+19. chart_28_dcf_sensitivity_heatmap.png           | Valuation Analysis         | DCF Sensitivity 2-Way Heatmap: WACC × Terminal Growth (Core Priority)
+20. chart_32_valuation_football_field.png          | Valuation Summary          | Valuation Football Field (Core Priority)
+
+Omitted Non-Disclosed Charts (Per No-Fabrication Rule):
+- Customer cohort retention / ARR / NRR charts: Omitted (CBRE is a CRE & infrastructure services firm and does not disclose SaaS-style cohorts or ARR in Form 10-K/10-Q).
+- Private funding round / venture valuation charts: Omitted (CBRE is a mature S&P 500 public company listed on NYSE since 2004).
+- Precedent M&A transactions multiples chart: Omitted (CBRE is an industry consolidator rather than a takeover target; 0% precedent M&A weight).

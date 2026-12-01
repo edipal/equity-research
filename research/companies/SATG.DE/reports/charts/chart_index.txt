@@ -1,0 +1,87 @@
+SARTORIUS AG (SATG.DE | XETRA: SRT.DE / SRT3.DE) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+============================================================================================
+Total Charts Generated: 20 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+Omitted Undisclosed Charts: Private customer cohort retention, SKU-level unit pricing, and quarterly FY2025-2026 order intake (order intake disclosure discontinued by Sartorius AG starting FY2025).
+============================================================================================
+
+01. chart_01_stock_performance_3y.png
+    Title : 3-Year Indexed Share Performance: SRT.DE vs. SRT3.DE vs. DIM.PA vs. DAX
+    Source: Yahoo Finance (yfinance) daily closes through Nov 27, 2026
+
+02. chart_02_dual_class_spread.png
+    Title : Dual-Class Share Price Dislocation: SRT.DE Ordinary vs. SRT3.DE Preference (3-Year History)
+    Source: Yahoo Finance (yfinance) daily closes through Nov 27, 2026; Sartorius AR 2025
+
+03. chart_03_revenue_by_division.png
+    Title : Revenue by Operating Division (Bioprocess Solutions vs. Lab Products & Services, FY2021A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; SATG.DE Financial Model (Base Case)
+
+04. chart_04_revenue_by_geography.png
+    Title : Revenue Breakdown by Geographic Region (EMEA, Americas, Asia/Pacific, FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; SATG.DE Financial Model (Base Case)
+
+05. chart_05_revenue_growth_trajectory.png
+    Title : Annual Reported Revenue Growth Trajectory vs. CMD Mid-Term Target (FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; CMD 2026; SATG.DE Financial Model
+
+06. chart_06_divisional_ebitda_margins.png
+    Title : Divisional Underlying EBITDA Margin Trajectory (BPS, LPS, Group, FY2021A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; SATG.DE Financial Model (Base Case)
+
+07. chart_07_statutory_vs_underlying_ebitda.png
+    Title : Statutory IFRS EBITDA vs. Underlying EBITDA & Extraordinary Items Compression (FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; SATG.DE Financial Model (Base Case)
+
+08. chart_08_gross_and_ebit_margins.png
+    Title : Statutory IFRS Gross, EBIT, and Parent Net Profit Margins (FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; SATG.DE Financial Model (Base Case)
+
+09. chart_09_recurring_and_lifecycle_mix.png
+    Title : Business Model Quality: ~80% Recurring Mix & Commercial Drug Lifecycle Split
+    Source: Sartorius Capital Markets Day 2026 Presentation (March 17, 2026, pp. 14–15)
+
+10. chart_10_capex_normalization_fcf.png
+    Title : CapEx Ratio Normalization & Operating FCF / UFCF Inflection (FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; CMD 2026; SATG.DE Financial Model (Base Case)
+
+11. chart_11_net_debt_deleveraging.png
+    Title : Net Debt (€M) and Net Debt / Underlying EBITDA Deleveraging Path (FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; 9M 2026 XLSX; SATG.DE Financial Model (Base Case)
+
+12. chart_12_debt_maturity_profile.png
+    Title : Debt Maturity Schedule by Instrument & Undrawn Liquidity Cushion (€800M RCF)
+    Source: Sartorius Capital Markets Day 2026 (p. 37) & Annual Report 2025 Note 32
+
+13. chart_13_eps_progression.png
+    Title : Statutory IFRS vs. Underlying Diluted EPS Progression (Ordinary Share €, FY2022A–FY2030E)
+    Source: Sartorius Annual Reports 2023–2025; SATG.DE Financial Model (Base Case)
+
+14. chart_14_scenario_revenue_ebitda.png
+    Title : Bear, Base, and Bull Scenario Trajectories: Revenue and Underlying EBITDA (FY2025A–FY2030E)
+    Source: SATG.DE Financial Model (Scenarios Case 1 / Case 2 / Case 3)
+
+15. chart_15_ev_nci_bridge.png
+    Title : Consolidated Enterprise Value & Market-Value DIM.PA NCI Bridge (€ Billions)
+    Source: Sartorius 9M 2026 XLSX; Yahoo Finance (Nov 27, 2026); SATG.DE Financial Model
+
+16. chart_16_sotp_holdco_waterfall.png
+    Title : HoldCo Sum-of-the-Parts (SOTP) NAV Bridge per Share vs. SRT.DE and SRT3.DE
+    Source: Sartorius 9M 2026 XLSX; Yahoo Finance (Nov 27, 2026); SATG.DE Financial Model
+
+17. chart_17_peer_ev_ebitda_vs_margin.png
+    Title : Peer Positioning Scatter: EV / EBITDA Multiple vs. EBITDA Margin %
+    Source: Yahoo Finance (yfinance) Nov 27/30, 2026; SATG.DE Financial Model
+
+18. chart_18_peer_multiples_comparison.png
+    Title : Relative Valuation Comparison: EV / EBITDA and Forward P/E vs. Global Peers
+    Source: Yahoo Finance (yfinance) Nov 27/30, 2026; SATG.DE Financial Model
+
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title : Two-Way DCF Sensitivity Heatmaps: WACC vs. Exit Multiple & WACC vs. Terminal Growth (g)
+    Source: SATG.DE Financial Model (DCF Live SUMPRODUCT Sensitivity Tables, Base Case)
+
+20. chart_32_valuation_football_field.png
+    Title : Institutional Valuation Football Field Summary vs. SRT.DE (€225.50) & SRT3.DE (€288.00)
+    Source: SATG.DE Financial Model (DCF, Comps, SOTP); Yahoo Finance 52-Week Trading Range

@@ -1,0 +1,27 @@
+CHUBB LIMITED (NYSE: CB) — CHART INDEX & VERIFICATION MANIFEST
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($381.02) | Target: $429 (HOLD)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 20 (All 300 DPI PNGs; 100% Primary SEC / Model / yfinance Sourced)
+================================================================================================
+01. chart_01_stock_price_performance.png           | 5-Year Share Price & Relative Performance (CB vs. S&P 500 & KIE)
+02. chart_02_consolidated_npw_npe_trajectory.png   | Consolidated NPW & NPE Trajectory ($B & YoY Growth %)
+03. chart_03_revenue_by_segment.png                | [CORE] Net Premiums Written by 6 Segments (Stacked Area)
+04. chart_04_revenue_by_geography.png              | [CORE] Net Premiums Earned by Geography (Stacked Bar)
+05. chart_05_segment_combined_ratios.png           | P&C Segment Combined Ratios vs. CAY ex-CAT (FY25A vs. 9M26A)
+06. chart_06_pc_combined_ratio_waterfall.png       | Disaggregated P&C Combined Ratio Decomposition (FY23A–FY31E)
+07. chart_07_cat_and_ppd_history.png               | Pre-Tax CAT Losses vs. Favorable Reserve Releases (PPD)
+08. chart_08_pc_underwriting_income.png            | P&C Underwriting Income ($B) & Margin (%)
+09. chart_09_life_insurance_growth_engine.png      | Chubb Life Insurance NPW Growth & Mix Expansion
+10. chart_10_investment_portfolio_mix.png          | $175.5B Invested Assets & $125.8B AFS Fixed-Income Breakdown
+11. chart_11_nii_and_yield_rollup.png              | GAAP & Adjusted NII ($B) vs. Fixed-Income Book Yield Roll-Up
+12. chart_12_insurance_float_compounding.png       | Total Invested Assets vs. Net Insurance Float ($B)
+13. chart_13_earnings_and_eps_bridge.png           | GAAP Net Income, Core Operating Income & Core Diluted EPS
+14. chart_14_roe_and_rote_trajectory.png           | GAAP ROE, Core ROE & Core ROTE vs. Cost of Equity (Ke)
+15. chart_15_bvps_tbvps_aoci_compounding.png       | BVPS, TBVPS & TBVPS ex-AOCI Compounding Trajectory
+16. chart_16_capital_return_and_shares.png         | Dividends, Share Repurchases & Diluted Share Count Shrinkage
+17. chart_17_peer_ptbv_vs_rote_regression.png      | Peer P/TBV vs. ROTE Regression Analysis
+18. chart_18_peer_valuation_multiples.png          | Peer Forward P/E & P/TBV Multiples Benchmarking
+19. chart_28_dcf_sensitivity_heatmap.png           | [CORE] Excess-Capital Equity DDM 5x5 Sensitivity Heatmap (Ke vs. g)
+20. chart_32_valuation_football_field.png          | [CORE] Multi-Methodology Valuation Football Field
+================================================================================================
+Omitted Undisclosed Charts (No-Fabrication Rule): Policyholder retention cohorts, internal sub-line pricing triangles, and private M&A deal multiples (not primary catalyst) omitted per initiating-coverage guardrails.

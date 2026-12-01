@@ -1,0 +1,130 @@
+APTARGROUP, INC. (NYSE: ATR) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 20
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - 24-Month Share Price & Relative Performance
+    Section: Page 1 / Executive Summary
+    Source:  yfinance through 2026-11-27
+    Specs:   2728x1683 px @ 300 DPI (459.4 KB)
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Net Sales & YoY Growth
+    Section: Financial Analysis
+    Source:  10-K/10-Q & Financial Model
+    Specs:   2729x1505 px @ 300 DPI (299.7 KB)
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Operating Segment (Stacked Area) [CORE]
+    Section: Financial Analysis / Segments
+    Source:  10-K Note 18 & Revenue Model
+    Specs:   2729x1564 px @ 300 DPI (250.6 KB)
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar) [CORE]
+    Section: Financial Analysis / Geography
+    Source:  10-K Note 18 & Revenue Model
+    Specs:   2729x1564 px @ 300 DPI (196.5 KB)
+
+05. chart_05_segment_ebitda_mix.png
+    Title:   Figure 5 - Segment Adjusted EBITDA Mix & Pharma Share
+    Section: Segment Profitability
+    Source:  10-K Note 18 & Revenue Model
+    Specs:   2729x1535 px @ 300 DPI (270.8 KB)
+
+06. chart_06_segment_ebitda_margins.png
+    Title:   Figure 6 - Segment & Consolidated Adjusted EBITDA Margins
+    Section: Segment Profitability
+    Source:  10-K Note 18 & Revenue Model
+    Specs:   2730x1505 px @ 300 DPI (308.2 KB)
+
+07. chart_07_pharma_core_growth_drivers.png
+    Title:   Figure 7 - Aptar Pharma Sub-Division Core Sales Growth
+    Section: Pharma Deep-Dive
+    Source:  FY25 10-K & Q3 2026 10-Q
+    Specs:   2715x1505 px @ 300 DPI (257.9 KB)
+
+08. chart_08_gross_and_ebit_margins.png
+    Title:   Figure 8 - Consolidated Margin Expansion Trajectory
+    Section: Financial Analysis
+    Source:  Income Statement Tab
+    Specs:   2730x1505 px @ 300 DPI (294.6 KB)
+
+09. chart_09_capex_normalization_and_fcf.png
+    Title:   Figure 9 - CapEx Normalization & FCF Inflection
+    Section: Cash Flow & Capital Intensity
+    Source:  Cash Flow Statement Tab
+    Specs:   2729x1505 px @ 300 DPI (284.1 KB)
+
+10. chart_10_eps_and_dividend_streak.png
+    Title:   Figure 10 - Diluted EPS & Dividend Growth Streak
+    Section: Earnings & Capital Return
+    Source:  Income Statement Tab
+    Specs:   2729x1505 px @ 300 DPI (257.2 KB)
+
+11. chart_11_capital_allocation_returns.png
+    Title:   Figure 11 - Capital Allocation & Shareholder Returns
+    Section: Capital Allocation
+    Source:  Cash Flow Statement Tab
+    Specs:   2729x1505 px @ 300 DPI (194.0 KB)
+
+12. chart_12_leverage_and_debt_maturity.png
+    Title:   Figure 12 - Leverage Trajectory & Debt Maturities
+    Section: Balance Sheet & Credit
+    Source:  Balance Sheet Tab & 10-K Note 7
+    Specs:   2831x1445 px @ 300 DPI (290.4 KB)
+
+13. chart_13_working_capital_efficiency.png
+    Title:   Figure 13 - Working Capital Cycle Efficiency
+    Section: Balance Sheet & Working Capital
+    Source:  Balance Sheet & IS Tabs
+    Specs:   2730x1476 px @ 300 DPI (260.0 KB)
+
+14. chart_14_bear_base_bull_scenarios.png
+    Title:   Figure 14 - Bear / Base / Bull Scenario Trajectories
+    Section: Scenario Analysis
+    Source:  Scenarios Tab
+    Specs:   2849x1475 px @ 300 DPI (401.2 KB)
+
+15. chart_15_tam_sam_opportunity.png
+    Title:   Figure 15 - Serviceable Addressable Market (SAM) vs. Aptar Share
+    Section: Market Opportunity (TAM)
+    Source:  Task 1 Research [ASSUMPTION]
+    Specs:   2777x1476 px @ 300 DPI (262.8 KB)
+
+16. chart_16_sotp_valuation_bridge.png
+    Title:   Figure 16 - Sum-of-the-Parts (SOTP) Valuation Bridge
+    Section: Valuation Analysis / SOTP
+    Source:  Valuation Summary Tab
+    Specs:   2819x1534 px @ 300 DPI (219.3 KB)
+
+17. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 17 - DCF 5x5 Sensitivity Heatmap (WACC vs g) [CORE]
+    Section: Valuation Analysis / DCF
+    Source:  DCF Tab (Live SUMPRODUCT)
+    Specs:   2317x1623 px @ 300 DPI (256.9 KB)
+
+18. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 18 - DCF Enterprise-to-Equity Value Bridge
+    Section: Valuation Analysis / DCF
+    Source:  DCF Tab
+    Specs:   2849x1505 px @ 300 DPI (169.5 KB)
+
+19. chart_30_comps_margin_vs_multiple.png
+    Title:   Figure 19 - Peer EBITDA Margin vs. EV/EBITDA Scatter
+    Section: Comparable Companies
+    Source:  Comparable Companies Tab
+    Specs:   2729x1564 px @ 300 DPI (267.3 KB)
+
+20. chart_32_valuation_football_field.png
+    Title:   Figure 20 - Valuation Football Field Summary [CORE]
+    Section: Valuation Summary
+    Source:  Valuation Summary Tab
+    Specs:   2801x1623 px @ 300 DPI (293.1 KB)
+
+===============================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — NO FABRICATION POLICY):
+- Customer Cohort Retention / ARR / SaaS Unit Economics (chart_19/20): Not applicable; AptarGroup is a B2B healthcare drug-delivery & specialty dispensing manufacturer, not a subscription SaaS issuer.
+- Divisional Dollar Revenue Inside Aptar Pharma: Form 10-K reports sub-division percentage growth rates (Rx, CHC, Injectables, Active Material Science) rather than audited dollar splits; charted verified YoY core growth rates in chart_07 instead of fabricating dollar series.
+- Precedent M&A Multiples Chart: Precedent M&A carries 0% weight (no active strategic review / takeover catalyst).

@@ -1,0 +1,100 @@
+MORGAN STANLEY (NYSE: MS) — INITIATING COVERAGE CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($170.88) | Total Charts Generated: 23 (300 DPI PNG)
+===============================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title: 3-Year Stock Price Performance vs. Benchmarks
+    Description: MS share price vs. $195 target, 52W high, S&P 500, XLF, and daily volume.
+
+02. chart_02_total_revenue_trajectory.png
+    Title: Consolidated Net Revenue Trajectory
+    Description: 10-year GAAP net revenue bars ($B) and YoY growth overlay.
+
+03. chart_03_revenue_by_segment_stacked_area.png
+    Title: Revenue by Segment (Stacked Area)
+    Description: Core priority chart showing WM, IS, and IM revenue compounding and structural mix shift.
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title: Revenue by Geography (Stacked Bar)
+    Description: Core priority chart of Americas, Asia, and EMEA revenue trajectory.
+
+05. chart_05_client_assets_10t_and_nna.png
+    Title: $10T+ Client Assets & Annual NNA
+    Description: WM Client Assets + IM AUM stacked bars ($T) with WM NNA ($B) overlay.
+
+06. chart_06_wm_fee_based_and_margin.png
+    Title: WM Fee-Based Assets & Pre-Tax Margin
+    Description: Fee-based client asset growth ($T) paired with WM pre-tax margin trajectory vs. 30% target.
+
+07. chart_07_wm_revenue_composition.png
+    Title: WM Revenue Composition
+    Description: Stacked bar breakdown of WM Asset Management, NII, and Transactional revenues.
+
+08. chart_08_institutional_securities_engine.png
+    Title: Institutional Securities Revenue Engine
+    Description: Grouped bar chart of Equities, Fixed Income, and Investment Banking revenues.
+
+09. chart_09_investment_banking_recovery.png
+    Title: Investment Banking Cyclical Recovery
+    Description: Stacked bar of M&A Advisory, Equity Underwriting, and Fixed Income Underwriting.
+
+10. chart_10_im_aum_and_margin.png
+    Title: Investment Management AUM & Margin
+    Description: IM total AUM ($B) and pre-tax margin expansion trajectory.
+
+11. chart_11_operating_efficiency_and_comp.png
+    Title: Operating Efficiency & Comp Ratio
+    Description: Efficiency ratio, GAAP compensation ratio, and pre-tax margin progression.
+
+12. chart_12_gaap_net_income_and_eps.png
+    Title: GAAP Common Earnings & Diluted EPS
+    Description: Common net income ($B) and GAAP diluted EPS ($/sh) trajectory.
+
+13. chart_13_balance_sheet_deposits_loans_credit.png
+    Title: Deposits, Loans & Credit Provision Rate
+    Description: Bank deposits vs. total loans ($B) with credit provision rate (bps).
+
+14. chart_14_cet1_rwa_and_regulatory_buffer.png
+    Title: CET1 Ratio, RWA & Regulatory Buffer
+    Description: Standardized RWA ($B) and CET1 ratio vs. 11.8% Fed requirement and 14.0% target.
+
+15. chart_15_rotce_and_tbvps_compounding.png
+    Title: ROTCE & TBVPS Compounding
+    Description: Ending TBVPS ($/sh) and ROTCE (%) vs. management's 20% target.
+
+16. chart_16_capital_return_dividends_buybacks.png
+    Title: Capital Return: Dividends & Buybacks
+    Description: Annual common dividends + share repurchases ($B) and total payout ratio (%).
+
+17. chart_17_scenario_comparison_bear_base_bull.png
+    Title: Bear / Base / Bull Scenario Comparison
+    Description: Side-by-side comparison of implied share prices and FY2027E GAAP EPS across all 3 cases.
+
+18. chart_18_peer_forward_pe_comparison.png
+    Title: Peer Forward P/E Comparison
+    Description: Horizontal bar ranking of NTM/FY27E P/E multiples across IB, wealth, and asset manager peers.
+
+19. chart_19_peer_ptbv_vs_rotce_regression.png
+    Title: Peer P/TBV vs. ROTCE Regression
+    Description: OLS scatter regression (R² = 94.4%) positioning Morgan Stanley vs. 8 IB/wealth peers.
+
+20. chart_20_sotp_valuation_bridge.png
+    Title: Sum-of-the-Parts Valuation Bridge
+    Description: Waterfall bridge decomposing SOTP value across WM, IM, IS, Preferred/NCI, and Excess CET1.
+
+21. chart_21_ddm_vs_residual_income_bridge.png
+    Title: DDM vs. Residual Income Bridge
+    Description: Present value decomposition comparing Excess-Capital DDM, Residual Income, and Market Cap.
+
+22. chart_28_dcf_sensitivity_heatmap.png
+    Title: DDM Sensitivity 2-Way Heatmap
+    Description: Core priority 5x5 sensitivity heatmap (Ke vs. g) formatted as $xx.xx floats.
+
+23. chart_32_valuation_football_field.png
+    Title: Valuation Football Field
+    Description: Core priority football field comparing all 6 valuation methodologies and 52-week range vs. $170.88 & $195.00.
+
+OMITTED NON-DISCLOSED CHARTS (Per No-Fabrication Guardrail):
+- Private funding rounds / startup cap-table charts: Not applicable to 91-year-old public G-SIB bank.
+- SaaS customer cohort / ARR waterfall charts: Not applicable to bank/wealth reporting; replaced with Wealth Management Client Assets, NNA, Fee-Based Penetration, CET1/RWA, ROTCE/TBVPS, and SOTP charts.

@@ -1,0 +1,30 @@
+CHEVRON CORPORATION (NYSE: CVX) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Latest Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 20
+===============================================================================================
+01. chart_01_stock_performance.png             | 3-Year Indexed Price Performance: CVX vs. XLE & S&P 500 [yfinance (2026-11-27)]
+02. chart_02_brent_realizations.png            | Benchmark Dated Brent & CVX Liquids Realizations (FY2021A–FY2030E) [CVX 10-K/10-Q & Model]
+03. chart_03_revenue_by_segment.png            | Total Revenues & Other Income by Segment (Core Priority Chart) [CVX 10-K Note 14 & Model]
+04. chart_04_revenue_by_geography.png          | External Operating Revenues by Geography: U.S. vs. International (Core Priority Chart) [CVX 10-K Note 14 & Model]
+05. chart_05_production_ramp.png               | Worldwide Net Oil-Equivalent Production Ramp by Source (kboe/d) [CVX 10-K & Model]
+06. chart_06_proved_reserves.png               | Net Proved Reserves Composition & Hess Addition (Billion BOE) [CVX FY2025 10-K Table V]
+07. chart_07_ebitda_margin.png                 | GAAP EBITDA ($B) and EBITDA Margin (%) Trajectory [CVX 10-K & Model]
+08. chart_08_earnings_eps.png                  | Net Income ($B) and Diluted EPS ($/sh) Through the Cycle [CVX 10-K & Model]
+09. chart_09_fcf_capex.png                     | Operating Cash Flow, Capital Expenditures, and Free Cash Flow ($B) [CVX 10-K & Model]
+10. chart_10_capital_returns.png               | Shareholder Capital Returns (Dividends & Buybacks) vs. Free Cash Flow [CVX 10-K/10-Q & Model]
+11. chart_11_balance_sheet_leverage.png        | Gross Debt, Unrestricted Cash, Net Debt & Net Debt Ratio [CVX 10-K/10-Q & Model]
+12. chart_12_equity_affiliates_tco.png         | Equity Affiliate Income & Post-FGP Cash Distribution Inflection (TCO Harvest) [CVX 10-K Note 15 & Model]
+13. chart_13_segment_earnings_mix.png          | Segment After-Tax Earnings: Upstream vs. Downstream (FY23–9M 2026A) [CVX 10-K & Q3'26 8-K]
+14. chart_14_refining_capacity.png             | Global Refining Operable Capacity Footprint & California Exposure [CVX FY2025 10-K Item 1]
+15. chart_15_cost_reduction_trajectory.png     | Structural Cost Transformation: Consolidated OpEx & Unit Cost per BOE [CVX 10-K & Model]
+16. chart_16_peer_ev_ebitda_scatter.png        | Peer Comps Scatter: LTM EV/EBITDA vs. EBITDA Margin [yfinance & Comps Tab]
+17. chart_17_peer_pe_divyield.png              | Peer Comparison: Forward P/E Multiple vs. Annualized Dividend Yield [yfinance & Comps Tab]
+18. chart_18_dcf_ev_bridge.png                 | DCF Valuation Waterfall: Implied Enterprise Value to Equity Value Bridge [DCF Tab & Q3'26 10-Q]
+19. chart_28_dcf_sensitivity_heatmap.png       | DCF 2-Way Sensitivity Heatmap: WACC vs. Terminal Growth (Core Priority Chart) [DCF Tab 5x5 Matrix]
+20. chart_32_valuation_football_field.png      | Valuation Football Field & Scenario Range vs. Current & Target Price (Core Priority Chart) [Valuation Summary Tab]
+===============================================================================================
+Omitted Charts (No-Fabrication Compliance):
+- Undisclosed customer cohorts / retention / churn metrics: Not applicable to integrated oil & gas.
+- Private funding rounds / venture cap table: Not applicable (NYSE-listed since 1926).
+- Precedent M&A transaction multiples grid: Omitted as primary valuation (Hess acquisition PPA disclosed in text).

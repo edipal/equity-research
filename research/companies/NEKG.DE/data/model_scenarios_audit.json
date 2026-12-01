@@ -1,0 +1,224 @@
+{
+  "Bear": {
+    "case_id": 1,
+    "bs_checks_max_abs": 0,
+    "cf_checks_max_abs": 0,
+    "geo_checks_max_abs": 0,
+    "sens_center_check": 0,
+    "rev": [
+      1391.84,
+      1619.49,
+      1750.21,
+      1872.23,
+      1990.22
+    ],
+    "ebitda": [
+      405.02,
+      503.66,
+      567.07,
+      621.58,
+      674.69
+    ],
+    "ebitda_m": [
+      0.291,
+      0.311,
+      0.324,
+      0.332,
+      0.339
+    ],
+    "ifrs_eps": [
+      1.55,
+      1.65,
+      2.08,
+      2.49,
+      2.87
+    ],
+    "adj_eps": [
+      2.14,
+      2.27,
+      2.68,
+      3.04,
+      3.39
+    ],
+    "fcf": [
+      313.01,
+      474.43,
+      494.22,
+      539.64,
+      586.68
+    ],
+    "fcf_ex_lease": [
+      292.04,
+      453.93,
+      473.22,
+      518.14,
+      564.68
+    ],
+    "ufcf": [
+      294.3,
+      453.22,
+      461.71,
+      495.4,
+      530.2
+    ],
+    "dcf_perp_price": 48.96,
+    "dcf_exit_price": 57.27,
+    "comps_ebitda_low": 53.01,
+    "comps_ebitda_base": 68.51,
+    "comps_ebitda_high": 82.78,
+    "blended_raw": 56.78,
+    "target_rounded": 57,
+    "implied_return": 0.0206,
+    "rating": "HOLD",
+    "economic_nci": 1287.61,
+    "current_ev": 8147.73
+  },
+  "Base": {
+    "case_id": 2,
+    "bs_checks_max_abs": 0,
+    "cf_checks_max_abs": 0,
+    "geo_checks_max_abs": 0,
+    "sens_center_check": 0,
+    "rev": [
+      1427.78,
+      1746.68,
+      1975.72,
+      2209.26,
+      2439.36
+    ],
+    "ebitda": [
+      442.61,
+      585.14,
+      691.5,
+      799.75,
+      907.44
+    ],
+    "ebitda_m": [
+      0.31,
+      0.335,
+      0.35,
+      0.362,
+      0.372
+    ],
+    "ifrs_eps": [
+      1.79,
+      2.1,
+      2.76,
+      3.46,
+      4.16
+    ],
+    "adj_eps": [
+      2.39,
+      2.73,
+      3.36,
+      4.02,
+      4.68
+    ],
+    "fcf": [
+      379.98,
+      586.08,
+      632.74,
+      724.43,
+      813.77
+    ],
+    "fcf_ex_lease": [
+      359.01,
+      565.58,
+      611.74,
+      702.93,
+      791.77
+    ],
+    "ufcf": [
+      361.37,
+      563.96,
+      597.78,
+      675.95,
+      750.67
+    ],
+    "dcf_perp_price": 77.9,
+    "dcf_exit_price": 90.07,
+    "comps_ebitda_low": 61.99,
+    "comps_ebitda_base": 80.0,
+    "comps_ebitda_high": 96.58,
+    "blended_raw": 78.74,
+    "target_rounded": 79,
+    "implied_return": 0.4145,
+    "rating": "BUY",
+    "economic_nci": 1515.31,
+    "current_ev": 8375.43
+  },
+  "Bull": {
+    "case_id": 3,
+    "bs_checks_max_abs": 0,
+    "cf_checks_max_abs": 0,
+    "geo_checks_max_abs": 0,
+    "sens_center_check": 0,
+    "rev": [
+      1452.2,
+      1842.69,
+      2153.01,
+      2481.79,
+      2819.43
+    ],
+    "ebitda": [
+      466.16,
+      652.31,
+      811.69,
+      977.83,
+      1150.33
+    ],
+    "ebitda_m": [
+      0.321,
+      0.354,
+      0.377,
+      0.394,
+      0.408
+    ],
+    "ifrs_eps": [
+      1.96,
+      2.48,
+      3.45,
+      4.47,
+      5.54
+    ],
+    "adj_eps": [
+      2.55,
+      3.12,
+      4.05,
+      5.03,
+      6.07
+    ],
+    "fcf": [
+      423.02,
+      681.68,
+      765.21,
+      908.08,
+      1053.54
+    ],
+    "fcf_ex_lease": [
+      402.05,
+      661.18,
+      744.21,
+      886.58,
+      1031.54
+    ],
+    "ufcf": [
+      404.51,
+      659.0,
+      728.31,
+      855.91,
+      984.31
+    ],
+    "dcf_perp_price": 113.39,
+    "dcf_exit_price": 129.47,
+    "comps_ebitda_low": 69.49,
+    "comps_ebitda_base": 89.55,
+    "comps_ebitda_high": 108.04,
+    "blended_raw": 103.85,
+    "target_rounded": 104,
+    "implied_return": 0.8621,
+    "rating": "BUY",
+    "economic_nci": 1693.11,
+    "current_ev": 8553.23
+  }
+}

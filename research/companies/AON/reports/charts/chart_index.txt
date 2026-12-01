@@ -1,0 +1,51 @@
+AON PLC (NYSE: AON) — CHART INDEX (TASK 4 DELIVERABLES)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+===============================================================================================
+Total Charts Generated: 20 (Includes all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+
+Figure 01 | chart_01_stock_price_vs_sp500.png             | Aon plc 2-Year Stock Price Performance vs. S&P 500
+          Section: Page 1 / Executive Summary | Source: Yahoo Finance (2026-11-27), Aon Form 8-K filings
+Figure 02 | chart_02_peer_relative_performance.png        | 2-Year Relative Stock Performance vs. Insurance Broker Peers
+          Section: Competitive Landscape | Source: Yahoo Finance (2026-11-27)
+Figure 03 | chart_03_revenue_by_product_stacked_area.png  | Revenue by Solution Line (FY2021A–FY2031E, Stacked Area)
+          Section: Company Overview / Revenue Model | Source: Aon FY2023/FY2025 10-K, Q3 2026 10-Q, internal draft model
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | Revenue by Geographic Region (FY2021A–FY2031E, Stacked Bar)
+          Section: Customers & Go-to-Market / Revenue Model | Source: Aon FY2023/FY2025 10-K, Q3 2026 10-Q, internal draft model
+Figure 05 | chart_05_organic_revenue_growth_by_line.png   | Organic Revenue Growth by Solution Line (FY2022–Q3 2026)
+          Section: Products & Capabilities | Source: Aon FY2023/FY2025 10-K, Q3 2026 10-Q
+Figure 06 | chart_06_total_revenue_and_growth.png         | Consolidated Revenue & YoY Growth Trajectory (FY2021A–FY2031E)
+          Section: Financial Analysis | Source: Aon 10-K filings, internal draft model
+Figure 07 | chart_07_risk_vs_human_capital_margins.png    | Segment Operating Margins: Risk Capital vs. Human Capital
+          Section: Financial Analysis | Source: Aon FY2025 10-K, Q3 2026 Earnings Release
+Figure 08 | chart_08_gaap_vs_nongaap_margin_bridge.png    | Consolidated Margin Evolution: GAAP EBIT, Adjusted OI & GAAP EBITDA
+          Section: Financial Analysis | Source: Aon 10-K/10-Q filings, internal draft model
+Figure 09 | chart_09_gaap_to_adjusted_eps_bridge.png      | GAAP vs. Non-GAAP Adjusted Diluted EPS (FY2021A–FY2031E)
+          Section: Financial Analysis | Source: Aon 10-K/ERs, internal draft model
+Figure 10 | chart_10_opex_structure_evolution.png         | Operating Expense Decomposition (% of Revenue, FY2021A–FY2031E)
+          Section: Projection Assumptions | Source: Aon 10-K filings, internal draft model
+Figure 11 | chart_11_fiduciary_float_and_income.png       | Fiduciary Assets vs. Corporate Cash & Fiduciary Investment Income
+          Section: Balance Sheet & Accounting | Source: Aon 10-K/10-Q filings, internal draft model
+Figure 12 | chart_12_fcf_and_conversion.png               | Operating Cash Flow, Free Cash Flow & FCF Margin (FY2021A–FY2031E)
+          Section: Financial Analysis | Source: Aon 10-K/10-Q, internal draft model
+Figure 13 | chart_13_capital_allocation_waterfall.png     | Capital Allocation Priorities: Dividends, Buybacks & Deleveraging
+          Section: Capital Allocation | Source: Aon 10-K/10-Q, internal draft model
+Figure 14 | chart_14_post_usi_deleveraging_path.png       | Post-USI Deleveraging Trajectory & Covenant Cushion (FY2022A–FY2031E)
+          Section: Balance Sheet & Credit | Source: Aon 10-K/10-Q, Form 8-K (2026-09-22), internal draft model
+Figure 15 | chart_15_scenario_revenue_and_ebitda.png      | Bear / Base / Bull Scenario Trajectories (Revenue & GAAP EBITDA)
+          Section: Scenario Analysis | Source: Internal draft model (Scenarios tab)
+Figure 16 | chart_16_wacc_and_capital_structure.png       | Post-USI Gross Capital Structure & WACC Build (7.78%)
+          Section: Valuation — DCF | Source: Yahoo Finance (2026-11-27), Aon Form 8-K, internal draft model
+Figure 17 | chart_17_dcf_valuation_waterfall.png          | Base Case DCF Enterprise-to-Equity Valuation Bridge
+          Section: Valuation — DCF | Source: Internal draft model (DCF tab)
+Figure 18 | chart_28_dcf_sensitivity_heatmap.png          | DCF Sensitivity 2-Way Heatmap (WACC × Terminal Growth g)
+          Section: Valuation — DCF Sensitivity | Source: Internal draft model (DCF tab)
+Figure 19 | chart_29_peer_multiples_comparison.png        | Global Insurance Broker Peer Multiples Benchmarking (FY27E EV/EBITDA & Fwd P/E)
+          Section: Valuation — Comparable Companies | Source: Yahoo Finance (2026-11-27), internal draft model
+Figure 20 | chart_32_valuation_football_field.png         | Valuation Football Field ($ / Share)
+          Section: Valuation Summary | Source: Internal draft model (Valuation Summary tab), Yahoo Finance (2026-11-27)
+
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION RULE):
+- Customer cohort retention / LTV-CAC / SaaS ARR bridge charts omitted: Aon plc is an insurance broker
+  (SIC 6411) and does not report SaaS ARR, CAC payback, or cohort net dollar retention in SEC filings.
+- Private funding / cap-table charts omitted: Aon plc is a publicly listed NYSE company (CIK 0000315293).

@@ -1,0 +1,25 @@
+AIR PRODUCTS AND CHEMICALS, INC. (NYSE: APD) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 20 (all 4 Core Priority charts included: chart_03, chart_04, chart_28, chart_32)
+Disclosure-Driven Omissions: SaaS/cohort charts (ARR, NDR, CAC) and quarterly customer counts omitted as not applicable/disclosed for industrial gases.
+-----------------------------------------------------------------------------------------------
+01. chart_01_stock_performance_24m.png               | Figure 1 - APD 24-Month Stock Price Performance vs. S&P 500 & XLB | Source: Yahoo Finance (2026-11-27)
+02. chart_02_revenue_and_growth.png                  | Figure 2 - Consolidated Revenue & YoY Growth (FY22A-FY31E) | Source: APD 10-K filings & Base Case model
+03. chart_03_revenue_by_product_stacked_area.png     | Figure 3 - Revenue by Reportable Segment (Stacked Area, FY22A-FY31E) | Source: APD 10-K Note 24 & model
+04. chart_04_revenue_by_geography_stacked_bar.png    | Figure 4 - Revenue by Geography (Stacked Bar, FY22A-FY31E) | Source: APD 10-K Note 24 & model
+05. chart_05_supply_mode_mix.png                     | Figure 5 - Revenue by Supply Mode (On-site vs. Merchant vs. Equipment) | Source: APD 10-K Note 5 & model
+06. chart_06_segment_operating_margins.png           | Figure 6 - Regional Segment Operating Margins (FY22A-FY31E) | Source: APD 10-K Note 24 & model
+07. chart_07_margin_expansion_trajectory.png         | Figure 7 - Consolidated Profitability Margin Expansion (FY22A-FY31E) | Source: APD 10-K & model
+08. chart_08_gaap_vs_adjusted_oi_bridge.png          | Figure 8 - GAAP vs. Adjusted Operating Income & Project Exit Reset (FY22A-FY27E) | Source: APD FY26 10-K Note 4
+09. chart_09_equity_affiliates_income_and_dividends.png | Figure 9 - Equity Affiliates Income & Cash Dividends Received (FY22A-FY31E) | Source: APD FY26 10-K Note 8 & model
+10. chart_10_capex_to_fcf_inflection.png             | Figure 10 - CapEx Normalization & Free Cash Flow Inflection (FY22A-FY31E) | Source: APD 10-K & model
+11. chart_11_dividend_aristocrat_coverage.png        | Figure 11 - Dividend Per Share Growth & Organic FCF Dividend Coverage | Source: APD FY26 10-K & model
+12. chart_12_eps_trajectory_and_guidance.png         | Figure 12 - Adjusted Diluted EPS Trajectory vs. FY27 Guidance (FY22A-FY31E) | Source: APD Q4 FY26 ER & model
+13. chart_13_capitalized_interest_cliff.png          | Figure 13 - Gross Interest Incurred vs. Capitalized Interest & P&L Expense | Source: APD FY26 10-K Note 15 & model
+14. chart_14_debt_maturity_and_deleveraging.png      | Figure 14 - Principal Debt Maturity Schedule & Net Leverage Deleveraging | Source: APD FY26 10-K Note 15 & model
+15. chart_15_scenario_revenue_and_fcf.png            | Figure 15 - Bear / Base / Bull Revenue & FCF Pathways (FY26A-FY31E) | Source: Audited model Scenarios tab
+16. chart_16_peer_ev_ebitda_benchmarking.png         | Figure 16 - Peer Benchmarking: LTM EV/EBITDA vs. EBITDA Margin | Source: Yahoo Finance (2026-11-27) & model
+17. chart_17_peer_forward_pe_comparison.png          | Figure 17 - Forward P/E Benchmarking Across Industrial Gases & Specialty Peers | Source: Yahoo Finance (2026-11-27) & model
+18. chart_28_dcf_sensitivity_heatmap.png             | Figure 18 - DCF Perpetuity Growth 5x5 Sensitivity Heatmap (WACC x Terminal g) | Source: Audited model DCF tab
+19. chart_29_dcf_exit_sensitivity_heatmap.png        | Figure 19 - DCF Exit Multiple 5x5 Sensitivity Heatmap (WACC x Exit EV/EBITDA) | Source: Audited model DCF tab
+20. chart_32_valuation_football_field.png            | Figure 20 - Valuation Football Field Summary (DCF, Comps, Precedents & 52W Range) | Source: Audited model Valuation Summary tab

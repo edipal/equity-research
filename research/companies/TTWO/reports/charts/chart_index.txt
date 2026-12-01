@@ -1,0 +1,29 @@
+TAKE-TWO INTERACTIVE SOFTWARE, INC. (NASDAQ: TTWO) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI | Total Charts Generated: 20
+================================================================================
+
+01. chart_01_stock_price_performance.png | Section: Page 1 Tearsheet | 24M TTWO Share Price vs. S&P 500 & $212 Target | Source: Yahoo Finance (2026-11-27) | 2668x1446px (424.1 KB)
+02. chart_02_revenue_and_net_bookings_growth.png | Section: Financial Analysis | GAAP Revenue vs. Net Bookings & Growth | Source: SEC 10-K & Draft Model | 2728x1505px (282.9 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Section: Financial Analysis [CORE] | Revenue by Platform (Stacked Area) | Source: SEC 10-K Note 2 & Model | 2728x1535px (237.1 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Analysis [CORE] | Revenue by Geography (Stacked Bar) | Source: SEC 10-K Note 19 & Model | 2728x1505px (187.7 KB)
+05. chart_05_rcs_vs_full_game_mix.png | Section: Company & Products | RCS vs. Full Game Revenue Mix | Source: SEC 10-K Note 2 & Model | 2728x1505px (244.6 KB)
+06. chart_06_digital_vs_physical_shift.png | Section: Customers & GTM | Digital Online vs. Physical Distribution | Source: SEC 10-K Note 2 & Model | 2668x1446px (233.2 KB)
+07. chart_07_deferred_revenue_cycle.png | Section: Financial Analysis | Deferred Revenue Surge & Unwind Cycle | Source: SEC 10-K & Draft Model | 2665x1475px (274.0 KB)
+08. chart_08_capitalized_software_cycle.png | Section: Financial Analysis | Capitalized Software Dev Asset & Amortization | Source: SEC 10-K Note 7 & Model | 2726x1505px (308.4 KB)
+09. chart_09_acquired_intangibles_rolloff.png | Section: Financial Analysis | Acquired Intangibles Roll-Off vs. Gross Margin | Source: SEC 10-K Note 8 & Model | 2668x1475px (271.9 KB)
+10. chart_10_gross_and_ebit_margins.png | Section: Financial Analysis | Gross, EBITDA & GAAP EBIT Margin Trajectory | Source: SEC 10-K & Draft Model | 2864x1505px (305.0 KB)
+11. chart_11_opex_leverage_profile.png | Section: Projection Assumptions | OpEx Leverage as % of Revenue | Source: SEC 10-K & Draft Model | 2670x1475px (302.4 KB)
+12. chart_12_fcf_and_cash_conversion.png | Section: Financial Analysis | CFO, CapEx & Levered FCF Trajectory | Source: SEC 10-K & Draft Model | 2748x1505px (206.6 KB)
+13. chart_13_balance_sheet_deleveraging.png | Section: Financial Analysis | Cash vs. Gross Debt & Net Cash Inflection | Source: SEC 10-K & Draft Model | 2756x1505px (232.3 KB)
+14. chart_14_scenario_comparison_rev_ebitda.png | Section: Scenario Analysis | Bear / Base / Bull FY31E Financials & Implied Value | Source: Audited Draft Model | 2848x1475px (289.5 KB)
+15. chart_15_global_gaming_tam_evolution.png | Section: Industry & TAM | Global Video Game TAM by Platform | Source: Newzoo / Industry [ASSUMPTION] | 2668x1475px (185.7 KB)
+16. chart_16_debt_maturity_tower.png | Section: Financial Analysis | Debt Maturity Schedule vs. Liquidity | Source: Q2 FY27 10-Q Note 10 | 2668x1416px (218.2 KB)
+17. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation Analysis [CORE] | DCF 5x5 Sensitivity Heatmap (WACC x g) | Source: Audited DCF Tab | 2246x1621px (273.3 KB)
+18. chart_29_dcf_value_bridge_waterfall.png | Section: Valuation Analysis | DCF Enterprise-to-Equity Bridge Waterfall | Source: Audited DCF Tab | 2786x1505px (182.2 KB)
+19. chart_30_comps_ev_ebitda_vs_margin.png | Section: Valuation Analysis | Peer EV/EBITDA & EV/Revenue Multiples | Source: Yahoo Finance & Comps Tab | 2910x1505px (257.6 KB)
+20. chart_32_valuation_football_field.png | Section: Valuation Analysis [CORE] | Valuation Football Field (Current $230.22 vs. Target $212.00) | Source: Audited Valuation Summary | 2785x1564px (260.5 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / LTV-CAC Curves: Take-Two does not disclose player cohort retention curves or Zynga studio-level CAC/LTV in SEC 10-K/10-Q filings; omitted rather than fabricated.
+- Label-Level P&L Margins (Rockstar vs. 2K vs. Zynga): Take-Two reports a single consolidated operating segment under ASC 280 without label-level operating income; omitted rather than fabricated.
+- Private Funding History: Public company since April 1997 IPO; not applicable.

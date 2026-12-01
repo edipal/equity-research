@@ -1,0 +1,32 @@
+KINSALE CAPITAL GROUP, INC. (NYSE: KNSL) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+===============================================================================================
+
+chart_01_stock_price_performance.png                 | KNSL 5-Year Stock Price & Relative Performance vs. KIE & S&P 500
+chart_02_gwp_nwp_nep_trajectory.png                  | GWP, NWP & NEP Growth Trajectory with Net Retention Ratio (FY21A–FY31E)
+chart_03_gwp_by_bucket.png                           | [CORE] Gross Written Premiums by Underwriting Bucket (FY23A–FY31E)
+chart_04_gwp_by_state_geography.png                  | [CORE] U.S. Geographic GWP Distribution by State (FY23A–FY25A)
+chart_05_commercial_property_vs_casualty_divergence.png | 9M 2026 Underwriting Division YoY Growth Divergence
+chart_06_quarterly_gwp_nwp_combined_ratio.png        | Quarterly Progression (Q1 2025 – Q3 2026): GWP, NWP & Combined Ratio
+chart_07_combined_ratio_decomposition.png            | Combined Ratio Decomposition: CAY ex-CAT, CAT, PPD & Expense Ratio (FY21A–FY31E)
+chart_08_expense_ratio_moat_vs_peers.png             | KNSL Expense Ratio Structural Advantage vs. Commercial & E&S Peers
+chart_09_float_investment_portfolio_nii.png          | Invested Assets Compounding, Net Investment Income & Portfolio Yield (FY21A–FY31E)
+chart_10_investment_portfolio_mix_q3_2026.png        | Q3 2026 Investment Portfolio Asset Allocation ($5.49B)
+chart_11_underwriting_income_vs_nii_mix.png          | Pre-Tax Operating Earnings Mix: Underwriting Income vs. NII (FY21A–FY31E)
+chart_12_gaap_vs_operating_eps_roe.png               | Diluted Operating & GAAP EPS vs. Operating ROE (FY21A–FY31E)
+chart_13_bvps_tbvps_compounding.png                  | BVPS Compounding & AFS Fixed-Income AOCI Pull-to-Par (FY21A–FY31E)
+chart_14_capital_allocation_buyback_inflection.png   | Capital Return Inflection: Buybacks, Dividends & Operating Cash Flow (FY21A–FY31E)
+chart_15_wholesale_broker_concentration.png          | FY2025 Wholesale Broker Concentration & Underwriting Submission Funnel
+chart_16_reinsurance_tower_retention.png             | Capitalization Cushion (NWP/Equity) & Top Reinsurer Credit Profile
+chart_17_peer_pbv_vs_roe_regression.png              | Specialty P&C Peer P/BV vs. ROE OLS Regression & KNSL Positioning
+chart_18_peer_forward_pe_benchmark.png               | Specialty P&C Peer Forward P/E Multiple Benchmarking
+chart_28_dcf_sensitivity_heatmap.png                 | [CORE] Excess-Capital Equity DDM 5x5 Two-Way Sensitivity Heatmap (Ke vs. g)
+chart_32_valuation_football_field.png                | [CORE] Multi-Methodology Valuation Football Field
+
+===============================================================================================
+OMITTED NON-DISCLOSED CHARTS (NO-FABRICATION COMPLIANCE):
+- Customer/Policy Cohort Retention Curves & LTV/CAC: Not disclosed in SEC 10-K/10-Q filings (P&C insurer).
+- International / Non-U.S. Revenue Mix: Omitted — Kinsale operates 100% in U.S. (50 states + DC/PR/USVI).
+- Precedent M&A Deal Comps: Omitted — Pure-play organic E&S compounder; M&A is not an active catalyst.
+Total Charts Generated: 20 PNG files at 300 DPI.

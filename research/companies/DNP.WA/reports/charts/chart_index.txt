@@ -1,0 +1,102 @@
+CHART INDEX — Dino Polska S.A. (WSE: DNP.WA)
+Initiating Coverage Draft — 2026-11-30
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Resolution: 300 DPI PNG (all charts sized <= 6.0" in DOCX report)
+Total Charts Generated: 20
+
+================================================================================
+SECTION A: STOCK PERFORMANCE & NETWORK / REVENUE DRIVERS
+================================================================================
+Figure 1  | chart_01_stock_price_performance.png
+            Title: Dino Polska (WSE: DNP.WA) — 2-Year Share Price Performance vs. MSCI Poland (EPOL)
+            Source: Yahoo Finance (split-adjusted through 2026-11-27), internal draft target (PLN 38.50)
+
+Figure 2  | chart_02_store_rollout_and_area.png
+            Title: Dino Polska Store Network Expansion & Total Selling Area (2016–2030E)
+            Source: Dino Polska Q3 2026 & FY2025 Presentations, Audited FS; FY26E–30E [ASSUMPTION]
+
+Figure 3  | chart_03_revenue_by_product_stacked_area.png  [CORE PRIORITY]
+            Title: Consolidated Sales Revenue by Product Category (FY2022A–FY2030E)
+            Source: Dino Polska FY2023–FY2025 & Q3 2026 Presentations (Fresh / Other Food / Non-Food); FY26E–30E [ASSUMPTION]
+
+Figure 4  | chart_04_revenue_by_geography_stacked_bar.png   [CORE PRIORITY]
+            Title: Disclosed Revenue by Geography & Operating Segment (FY2022A–FY2030E)
+            Source: Dino Polska FY2025 Consolidated FS Note 5 (IFRS 8: >99% Poland domestic retail + eZebra.pl); FY26E–30E [ASSUMPTION]
+
+Figure 5  | chart_05_lfl_vs_polish_food_cpi.png
+            Title: Dino Polska Like-for-Like (LfL) Sales Growth vs. Polish Food & Headline Inflation
+            Source: Dino Polska Q3 2026 & FY2025 Presentations; Statistics Poland (GUS)
+
+Figure 6  | chart_06_regional_store_density_poland.png
+            Title: Poland Regional Store Density by Voivodeship — Structural White-Space Runway
+            Source: Dino Polska Q3 2026 Results Presentation (p.4, as of 30 Sep 2026); equilibrium TAM [ASSUMPTION]
+
+================================================================================
+SECTION B: FINANCIAL PERFORMANCE, MARGINS & CASH FLOWS
+================================================================================
+Figure 7  | chart_07_revenue_and_growth.png
+            Title: Dino Polska Consolidated Sales Revenue & YoY Growth (FY2022A–FY2030E)
+            Source: Dino Polska FY2023–FY2025 Audited Consolidated FS (EU-IFRS); FY26E–30E [ASSUMPTION]
+
+Figure 8  | chart_08_gross_and_ebitda_margins.png
+            Title: Profitability Trajectory: Gross Margin, EBITDA Margin & EBIT Margin (FY2022A–FY2030E)
+            Source: Dino Polska FY2023–FY2025 Audited Consolidated FS (EU-IFRS); FY26E–30E [ASSUMPTION]
+
+Figure 9  | chart_09_ebitda_margin_cost_drivers.png
+            Title: Dino Operating Cost Intensity & Poland Statutory Minimum Wage Deceleration
+            Source: Dino Polska Consolidated FS Notes; Polish Council of Ministers statutory wage decrees (2022–2027E)
+
+Figure 10 | chart_10_net_income_and_eps.png
+            Title: Parent Net Profit & Post-Split Diluted EPS Trajectory (FY2022A–FY2030E)
+            Source: Dino Polska Consolidated FS (restated on 980.40M post-split shares); FY26E–30E [ASSUMPTION]
+
+Figure 11 | chart_11_capex_growth_vs_maintenance.png
+            Title: Capital Expenditure Mix (Growth vs. Maintenance) & CapEx Intensity (FY2022A–FY2030E)
+            Source: Dino Polska Consolidated Cash Flow Statements; Maintenance/Growth split & FY26E–30E [ASSUMPTION]
+
+Figure 12 | chart_12_fcf_inflection_and_cfo.png
+            Title: Cash Flow Generation & Free Cash Flow Inflection (FY2022A–FY2030E)
+            Source: Dino Polska Consolidated Cash Flow Statements (EU-IFRS); FY26E–30E [ASSUMPTION]
+
+Figure 13 | chart_13_working_capital_flywheel.png
+            Title: Negative Working Capital Flywheel: DIO, DSO, DPO & Cash Conversion Cycle
+            Source: Dino Polska Consolidated Balance Sheets (incl. reverse factoring payables); FY26E–30E [ASSUMPTION]
+
+Figure 14 | chart_14_balance_sheet_net_debt_ppe.png
+            Title: Freehold Real Estate Moat (Net PP&E) & De-Leveraging / Net Cash Accumulation
+            Source: Dino Polska Consolidated Balance Sheets (>90%–95% freehold stores); FY26E–30E [ASSUMPTION]
+
+Figure 15 | chart_15_solar_pv_esg_rollout.png
+            Title: Rooftop Solar PV Deployment: Cost Hedge & ESG Leadership (FY2022A–FY2030E)
+            Source: Dino Polska FY2023–FY2025 & Q3 2026 Presentations (3,189 PV stores / 131 MW at Q3 2026); FY26E–30E [ASSUMPTION]
+
+Figure 16 | chart_16_roic_and_roe_profile.png
+            Title: Capital Efficiency: ROIC vs. PLN WACC Spread & ROE Trajectory (FY2022A–FY2030E)
+            Source: Dino Polska Consolidated FS; NOPAT / Invested Capital & PLN WACC (9.71%) from internal draft model [ASSUMPTION]
+
+================================================================================
+SECTION C: PEER BENCHMARKING & VALUATION
+================================================================================
+Figure 17 | chart_17_peer_growth_vs_ebitda_margin.png
+            Title: Peer Operating Quality: LTM Revenue Growth vs. EBITDA Margin
+            Source: Yahoo Finance peer LTM financials (2026-11-27); Dino Polska Q3 2026 Report
+
+Figure 18 | chart_18_peer_valuation_multiples.png
+            Title: Peer Valuation Multiples — EV/EBITDA & Forward P/E Benchmarking
+            Source: Yahoo Finance market data (2026-11-27); Dino Polska FY27E metrics [ASSUMPTION]
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png          [CORE PRIORITY]
+            Title: Perpetuity DCF 5x5 Sensitivity Matrix — PLN WACC vs. Terminal Growth (g)
+            Source: Audited DCF model (DNP.WA_Financial_Model_2026-11-30.xlsx, DCF tab rows 61–66) [ASSUMPTION]
+
+Figure 20 | chart_32_valuation_football_field.png         [CORE PRIORITY]
+            Title: Dino Polska (WSE: DNP.WA) — Multi-Methodology Valuation Football Field
+            Source: Audited Valuation Summary tab (DNP.WA_Financial_Model_2026-11-30.xlsx); Yahoo Finance 52W range
+
+================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (PER NO-FABRICATION GUARDRAIL)
+================================================================================
+- SaaS/Subscription Cohort, ARR, NDR/GRR, LTV/CAC charts: Not applicable to bricks-and-mortar food retail.
+- Store-Vintage Maturity Curves (Year 1/2/3 store ramp): Dino Polska does not disclose disaggregated cohort-level revenue ramps in IFRS filings; omitted rather than fabricated.
+- SBC Dilution / Share Buyback Charts: Dino Polska has zero stock-based compensation (no ESOP), zero share buybacks, and zero dividends (100% organic reinvestment); omitted as redundant.
+- Precedent M&A Multiples Chart: Not applicable as primary valuation methodology (founder owns 51.16%, no M&A catalyst); omitted per valuation framework.

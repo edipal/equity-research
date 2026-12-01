@@ -1,0 +1,163 @@
+{
+  "BEI.DE": {
+    "close_asof_27": [
+      "2026-11-27",
+      82.73999786376953
+    ],
+    "currency": "EUR",
+    "financialCurrency": "EUR",
+    "marketCap": 17951737856,
+    "enterpriseValue": 15320328192,
+    "sharesOutstanding": 218072613,
+    "beta": 0.455,
+    "trailingPE": 19.144186,
+    "forwardPE": 20.681337,
+    "totalRevenue": 9616000000,
+    "ebitda": 1580000000,
+    "totalDebt": 110000000,
+    "totalCash": 2841999872,
+    "grossMargins": 0.57133996,
+    "operatingMargins": 0.13613,
+    "ebitdaMargins": 0.16431,
+    "revenueGrowth": -0.045,
+    "shortName": "BEIERSDORF AG                 I"
+  },
+  "BN.PA": {
+    "close_asof_27": [
+      "2026-11-27",
+      68.77999877929688
+    ],
+    "currency": "EUR",
+    "financialCurrency": "EUR",
+    "marketCap": 44146307072,
+    "enterpriseValue": 53414023168,
+    "sharesOutstanding": 644095494,
+    "beta": 0.156,
+    "trailingPE": 22.695364,
+    "forwardPE": 16.314892,
+    "totalRevenue": 27481999360,
+    "ebitda": 4511000064,
+    "totalDebt": 17426999296,
+    "totalCash": 8338999808,
+    "grossMargins": 0.50036,
+    "operatingMargins": 0.13503,
+    "ebitdaMargins": 0.16414,
+    "revenueGrowth": 0.014,
+    "shortName": "DANONE"
+  },
+  "CHD": {
+    "close_asof_27": [
+      "2026-11-27",
+      112.62000274658203
+    ],
+    "currency": "USD",
+    "financialCurrency": "USD",
+    "marketCap": 26581929984,
+    "enterpriseValue": 28508930048,
+    "sharesOutstanding": 236032052,
+    "beta": 0.45,
+    "trailingPE": 34.75926,
+    "forwardPE": 27.777779,
+    "totalRevenue": 6245600256,
+    "ebitda": 1391100032,
+    "totalDebt": 2373900032,
+    "totalCash": 446900000,
+    "grossMargins": 0.45728,
+    "operatingMargins": 0.18581,
+    "ebitdaMargins": 0.22273001,
+    "revenueGrowth": 0.01,
+    "shortName": "Church & Dwight Company, Inc."
+  },
+  "MDLZ": {
+    "close_asof_27": [
+      "2026-11-27",
+      67.7699966430664
+    ],
+    "currency": "USD",
+    "financialCurrency": "USD",
+    "marketCap": 85785862144,
+    "enterpriseValue": 106542866432,
+    "sharesOutstanding": 1265838379,
+    "beta": 0.356,
+    "trailingPE": 21.378548,
+    "forwardPE": 20.150692,
+    "totalRevenue": 39898001408,
+    "ebitda": 7203999744,
+    "totalDebt": 22333999104,
+    "totalCash": 1628000000,
+    "grossMargins": 0.3426,
+    "operatingMargins": 0.14567,
+    "ebitdaMargins": 0.18056,
+    "revenueGrowth": 0.023,
+    "shortName": "Mondelez International, Inc."
+  },
+  "HINDUNILVR.NS": {
+    "close_asof_27": [
+      "2026-11-27",
+      2117.199951171875
+    ],
+    "currency": "INR",
+    "financialCurrency": "INR",
+    "marketCap": 5043867615232,
+    "enterpriseValue": 4897871233024,
+    "sharesOutstanding": 2349591262,
+    "beta": 0.314,
+    "trailingPE": 47.662075,
+    "forwardPE": 40.23675,
+    "totalRevenue": 683590025216,
+    "ebitda": 150860005376,
+    "totalDebt": 16720000000,
+    "totalCash": 98060001280,
+    "grossMargins": 0.49351,
+    "operatingMargins": 0.20812,
+    "ebitdaMargins": 0.22069,
+    "revenueGrowth": 0.122,
+    "shortName": "HINDUSTAN UNILEVER LTD."
+  },
+  "CHFUSD=X": {
+    "close_asof_27": [
+      "2026-11-27",
+      1.1983222961425781
+    ],
+    "currency": "USD",
+    "financialCurrency": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalDebt": null,
+    "totalCash": null,
+    "grossMargins": null,
+    "operatingMargins": null,
+    "ebitdaMargins": null,
+    "revenueGrowth": null,
+    "shortName": "CHF/USD"
+  },
+  "INR=X": {
+    "close_asof_27": [
+      "2026-11-27",
+      92.44989776611328
+    ],
+    "currency": "INR",
+    "financialCurrency": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalDebt": null,
+    "totalCash": null,
+    "grossMargins": null,
+    "operatingMargins": null,
+    "ebitdaMargins": null,
+    "revenueGrowth": null,
+    "shortName": "USD/INR"
+  }
+}
