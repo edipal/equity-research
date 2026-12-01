@@ -1,0 +1,16 @@
+{
+  "ticker": "TRP",
+  "company_name": "TC Energy Corporation",
+  "primary_listing": "TRP",
+  "trading_currency": "USD",
+  "reporting_currency": "CAD",
+  "adr_ticker": "TRP.TO",
+  "secondary_currency": "CAD",
+  "adr_ratio": 1.0,
+  "fx_pair": "CAD=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Canada 10Y GoC",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "fiscal_year_end": "1231"
+}

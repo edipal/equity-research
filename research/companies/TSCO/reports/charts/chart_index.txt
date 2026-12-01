@@ -1,0 +1,32 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+TRACTOR SUPPLY COMPANY (NASDAQ: TSCO) — CHART INDEX (20 CHARTS @ 300 DPI)
+Report Date: 2026-11-30 | Market Close: 2026-11-27
+============================================================================================
+
+GENERATED CHARTS:
+Figure 01 | chart_01_stock_price_performance.png           | 2727x1417px ( 385.2 KB) | Page 1 Tear Sheet | Source: Yahoo Finance (2026-11-27), TSCO Financial Model
+Figure 02 | chart_02_revenue_and_growth.png                | 2668x1475px ( 276.2 KB) | Financial Performance | Source: TSCO Income Statement Tab
+Figure 03 | chart_03_revenue_by_product_stacked_area.png   | 2728x1533px ( 239.9 KB) | Revenue & Segment Mix (Core Priority) | Source: TSCO Revenue Model Tab
+Figure 04 | chart_04_store_footprint_tam_runway.png        | 2670x1475px ( 243.9 KB) | Company 101 / Store Expansion | Source: TSCO Revenue Model Tab (100% US geo noted)
+Figure 05 | chart_05_comp_sales_decomposition.png          | 2669x1446px ( 253.5 KB) | Revenue Drivers & Comps | Source: TSCO Revenue Model Tab
+Figure 06 | chart_06_neighbors_club_loyalty.png            | 2610x1417px ( 220.7 KB) | Customers & Moat | Source: TSCO Revenue Model Tab & Company Releases
+Figure 07 | chart_07_gross_and_ebit_margins.png            | 2669x1752px ( 324.5 KB) | Profitability & Margins | Source: TSCO Income Statement Tab
+Figure 08 | chart_08_ebitda_and_eps_growth.png             | 2668x1475px ( 271.3 KB) | Earnings Power | Source: TSCO Income Statement Tab
+Figure 09 | chart_09_fcf_and_capex_intensity.png           | 2763x1475px ( 209.3 KB) | Cash Flow & CapEx | Source: TSCO Cash Flow Statement Tab
+Figure 10 | chart_10_working_capital_efficiency.png        | 2641x1417px ( 261.5 KB) | Working Capital | Source: TSCO Balance Sheet Tab
+Figure 11 | chart_11_debt_and_lease_structure.png          | 2769x1475px ( 265.0 KB) | Balance Sheet & Leases | Source: TSCO Balance Sheet Tab
+Figure 12 | chart_12_capital_allocation_waterfall.png      | 2729x1475px ( 204.3 KB) | Capital Allocation | Source: TSCO Cash Flow Statement Tab
+Figure 13 | chart_13_debt_maturity_schedule.png            | 2730x1417px ( 212.0 KB) | Debt & Liquidity | Source: TSCO Q3 FY2026 Form 10-Q Note 5
+Figure 14 | chart_14_scenario_revenue_ebit.png             | 2849x1404px ( 261.3 KB) | Scenario Analysis | Source: TSCO Scenarios & Valuation Summary Tabs
+Figure 15 | chart_15_tam_market_share.png                  | 2853x1404px ( 293.6 KB) | Market Opportunity (TAM) | Source: TSCO Investor Day & DEF 14A
+Figure 16 | chart_16_peer_operating_benchmark.png          | 2844x1446px ( 196.7 KB) | Competitive Benchmarking | Source: TSCO Comparable Companies Tab
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png           | 2472x1591px ( 256.3 KB) | DCF Valuation (Core Priority) | Source: TSCO DCF Tab
+Figure 18 | chart_29_dcf_value_bridge.png                  | 2729x1475px ( 185.2 KB) | DCF Valuation Bridge | Source: TSCO DCF Tab
+Figure 19 | chart_30_comps_peer_multiples.png              | 2850x1462px ( 237.2 KB) | Comparable Companies Valuation | Source: TSCO Comparable Companies Tab
+Figure 20 | chart_32_valuation_football_field.png          | 2978x1591px ( 331.2 KB) | Valuation Summary (Core Priority) | Source: TSCO Valuation Summary Tab
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_04_revenue_by_geography_stacked_bar.png: Omitted because TSCO generates 100% of net sales in the United States (FY2025 Form 10-K Note 13); replaced with Figure 4 Store Footprint Rollout vs. 3,200 U.S. Store TAM.
+- Customer cohort / LTV-CAC / R&D intensity charts: Omitted because TSCO is a brick-and-mortar/omnichannel specialty retailer that does not report SaaS cohort retention or R&D expense.
+
+Total Charts Verified: 20 PNGs at 300 DPI.

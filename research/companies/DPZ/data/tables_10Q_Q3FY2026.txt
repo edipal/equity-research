@@ -1,0 +1,400 @@
+
+--- TABLE #4 (50 rows) ---
+(In thousands) | September 6, 2026 | December 28, 2025
+Assets
+Current assets:
+Cash and cash equivalents | $ | 229,035 | $ | 125,675
+Restricted cash and cash equivalents | 167,958 | 216,110
+Accounts receivable, net | 286,489 | 315,958
+Inventories | 89,535 | 79,189
+Prepaid expenses and other | 45,775 | 39,767
+Advertising fund assets, restricted | 97,983 | 117,502
+Total current assets | 916,775 | 894,201
+Property, plant and equipment:
+Land and buildings | 174,501 | 105,559
+Leasehold and other improvements | 186,562 | 193,673
+Equipment | 386,709 | 413,303
+Construction in progress | 35,110 | 46,184
+782,882 | 758,719
+Accumulated depreciation and amortization | ( 407,467 | ) | ( 434,697 | )
+Property, plant and equipment, net | 375,415 | 324,022
+Other assets:
+Operating lease right-of-use assets | 225,213 | 219,485
+Goodwill | 7,870 | 10,726
+Capitalized software, net | 163,513 | 159,256
+Investment in DPC Dash | 15,175 | 36,070
+Deferred income tax assets, net | 9,941 | 22,101
+Other assets | 52,471 | 50,598
+Total other assets | 474,183 | 498,236
+Total assets | $ | 1,766,373 | $ | 1,716,459
+Liabilities and stockholders’ deficit
+Current liabilities:
+Current portion of long-term debt | $ | 1,326,786 | $ | 6,131
+Accounts payable | 132,253 | 135,029
+Operating lease liabilities | 46,150 | 47,553
+Insurance reserves | 25,822 | 26,169
+Dividends payable | 67,553 | 2,714
+Advertising fund liabilities | 96,639 | 115,412
+Other accrued liabilities | 184,247 | 208,613
+Total current liabilities | 1,879,450 | 541,621
+Long-term liabilities:
+Long-term debt, less current portion | 3,559,118 | 4,810,683
+Operating lease liabilities | 189,769 | 183,917
+Insurance reserves | 36,419 | 32,959
+Other accrued liabilities | 56,715 | 48,421
+Total long-term liabilities | 3,842,021 | 5,075,980
+Stockholders’ deficit:
+Common stock | 329 | 336
+Additional paid-in capital | 377 | 1,910
+Retained deficit | ( 3,950,373 | ) | ( 3,898,622 | )
+Accumulated other comprehensive loss | ( 5,431 | ) | ( 4,766 | )
+Total stockholders’ deficit | ( 3,955,098 | ) | ( 3,901,142 | )
+Total liabilities and stockholders’ deficit | $ | 1,766,373 | $ | 1,716,459
+
+--- TABLE #5 (29 rows) ---
+Fiscal Quarter Ended | Three Fiscal Quarters Ended
+September 6, | September 7, | September 6, | September 7,
+(In thousands, except per-share data) | 2026 | 2025 | 2026 | 2025
+Revenues:
+U.S. Company-owned stores | $ | 61,432 | $ | 82,749 | $ | 225,359 | $ | 266,803
+U.S. franchise royalties and fees | 165,638 | 157,155 | 487,817 | 464,416
+Supply chain | 746,154 | 696,959 | 2,176,835 | 2,053,945
+International franchise royalties and fees | 83,700 | 78,549 | 246,502 | 231,272
+U.S. franchise advertising | 128,674 | 131,642 | 394,106 | 387,818
+Total revenues | 1,185,598 | 1,147,054 | 3,530,619 | 3,404,254
+Cost of sales:
+U.S. Company-owned stores | 54,090 | 69,258 | 198,653 | 224,242
+Supply chain | 655,129 | 617,894 | 1,912,847 | 1,815,993
+Total cost of sales | 709,219 | 687,152 | 2,111,500 | 2,040,235
+Gross margin | 476,379 | 459,902 | 1,419,119 | 1,364,019
+General and administrative | 105,726 | 105,092 | 332,505 | 321,777
+U.S. franchise advertising | 128,674 | 131,642 | 394,106 | 387,818
+Refranchising loss (gain) | 206 | — | ( 3,881 | ) | ( 3,883 | )
+Gain on sale of assets | — | — | ( 7,780 | ) | —
+Income from operations | 241,773 | 223,168 | 704,169 | 658,307
+Other (expense) income | ( 2,539 | ) | ( 3,017 | ) | ( 20,895 | ) | 5,036
+Interest income | 2,067 | 4,060 | 6,182 | 11,834
+Interest expense | ( 46,227 | ) | ( 45,012 | ) | ( 138,511 | ) | ( 135,245 | )
+Income before provision for income taxes | 195,074 | 179,199 | 550,945 | 539,932
+Provision for income taxes | 42,895 | 39,880 | 123,205 | 119,871
+Net income | $ | 152,179 | $ | 139,319 | $ | 427,740 | $ | 420,061
+Earnings per share:
+Common stock – basic | $ | 4.61 | $ | 4.11 | $ | 12.85 | $ | 12.31
+Common stock – diluted | $ | 4.60 | $ | 4.08 | $ | 12.80 | $ | 12.22
+
+--- TABLE #7 (44 rows) ---
+Three Fiscal Quarters Ended
+September 6, | September 7,
+(In thousands) | 2026 | 2025
+Cash flows from operating activities:
+Net income | $ | 427,740 | $ | 420,061
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 61,501 | 61,128
+Refranchising gain | ( 3,881 | ) | ( 3,883 | )
+Gain on sale of assets | ( 7,780 | ) | —
+Loss on disposal of assets | 1,181 | 703
+Amortization of debt issuance costs | 4,455 | 3,768
+Provision for deferred income taxes | 12,009 | 9,255
+Non-cash equity-based compensation expense | 30,843 | 31,681
+Excess tax benefits from equity-based compensation | ( 1,026 | ) | ( 2,751 | )
+Provision (benefit) for losses on accounts and notes receivable | 418 | ( 49 | )
+Unrealized and realized loss (gain) on investments | 20,895 | ( 5,036 | )
+Changes in operating assets and liabilities | ( 5,126 | ) | 10,242
+Changes in advertising fund assets and liabilities, restricted | ( 20,628 | ) | 27,137
+Net cash provided by operating activities | 520,601 | 552,256
+Cash flows from investing activities:
+Capital expenditures | ( 60,829 | ) | ( 56,667 | )
+Proceeds from sale of assets | 27,623 | 8,458
+Sale of investments | — | 44,085
+Other | ( 961 | ) | ( 1,939 | )
+Net cash used in investing activities | ( 34,167 | ) | ( 6,063 | )
+Cash flows from financing activities:
+Proceeds from issuance of long-term debt | — | 1,000,000
+Repayments of long-term debt and finance lease obligations | ( 4,097 | ) | ( 1,147,773 | )
+Proceeds from exercise of stock options | 9,205 | 12,882
+Purchases of common stock | ( 308,239 | ) | ( 277,698 | )
+Tax payments for restricted stock upon vesting | ( 14,204 | ) | ( 10,862 | )
+Payments of common stock dividends and equivalents | ( 134,331 | ) | ( 119,503 | )
+Cash paid for financing costs | — | ( 15,287 | )
+Net cash used in financing activities | ( 451,666 | ) | ( 558,241 | )
+Effect of exchange rate changes on cash | ( 338 | ) | 1,487
+Change in cash and cash equivalents, restricted cash and cash equivalents | 34,430 | ( 10,561 | )
+Cash and cash equivalents, beginning of period | 125,675 | 186,126
+Restricted cash and cash equivalents, beginning of period | 216,110 | 195,370
+Cash and cash equivalents included in advertising fund assets, restricted, beginning of period | 92,200 | 80,928
+Cash and cash equivalents, restricted cash and cash equivalents and cash and cash equivalents included in advertising fund assets, restricted, beginning of period | 433,985 | 462,424
+Cash and cash equivalents, end of period | 229,035 | 139,728
+Restricted cash and cash equivalents, end of period | 167,958 | 202,501
+Cash and cash equivalents included in advertising fund assets, restricted, end of period | 71,422 | 109,634
+Cash and cash equivalents, restricted cash and cash equivalents and cash and cash equivalents included in advertising fund assets, restricted, end of period | $ | 468,415 | $ | 451,863
+
+--- TABLE #8 (17 rows) ---
+Fiscal Quarter Ended September 6, 2026
+U.S. Stores | Supply Chain | International Franchise | Total
+U.S. Company-owned stores | $ | 61,432 | $ | — | $ | — | $ | 61,432
+U.S. franchise royalties and fees | 165,638 | — | — | 165,638
+Supply chain | — | 764,781 | — | 764,781
+Supply chain – intersegment revenues | — | ( 18,627 | ) | — | ( 18,627 | )
+International franchise royalties and fees | — | — | 83,700 | 83,700
+U.S. franchise advertising | 128,674 | — | — | 128,674
+Segment revenues | $ | 355,744 | $ | 746,154 | $ | 83,700 | $ | 1,185,598
+Cost of sales – food | 18,624 | 525,015 | — | 543,639
+Cost of sales – labor | 19,330 | 62,382 | — | 81,712
+Cost of sales – other (1) | 16,137 | 67,731 | — | 83,868
+U.S. franchise advertising | 128,674 | — | — | 128,674
+General and administrative (2) | 35,241 | 18,489 | 11,960 | 65,690
+Segment Adjusted Income from Operations | $ | 137,738 | $ | 72,537 | $ | 71,740 | $ | 282,015
+Segment capital expenditures (3) | $ | 871 | $ | 9,296 | $ | 24 | $ | 10,191
+Segment depreciation and amortization (4) | $ | 1,750 | $ | 11,101 | $ | 12 | $ | 12,863
+
+--- TABLE #9 (17 rows) ---
+Three Fiscal Quarters Ended September 6, 2026
+U.S. Stores | Supply Chain | International Franchise | Total
+U.S. Company-owned stores | $ | 225,359 | $ | — | $ | — | $ | 225,359
+U.S. franchise royalties and fees | 487,817 | — | — | 487,817
+Supply chain | — | 2,246,054 | — | 2,246,054
+Supply chain – intersegment revenues | — | ( 69,219 | ) | — | ( 69,219 | )
+International franchise royalties and fees | — | — | 246,502 | 246,502
+U.S. franchise advertising | 394,106 | — | — | 394,106
+Segment revenues | $ | 1,107,282 | $ | 2,176,835 | $ | 246,502 | $ | 3,530,619
+Cost of sales – food | 68,342 | 1,527,841 | — | 1,596,183
+Cost of sales – labor | 71,870 | 190,275 | — | 262,145
+Cost of sales – other (1) | 58,441 | 194,731 | — | 253,172
+U.S. franchise advertising | 394,106 | — | — | 394,106
+General and administrative (2) | 110,203 | 49,577 | 36,940 | 196,720
+Segment Adjusted Income from Operations | $ | 404,320 | $ | 214,411 | $ | 209,562 | $ | 828,293
+Segment capital expenditures (3) | $ | 5,850 | $ | 24,451 | $ | 24 | $ | 30,325
+Segment depreciation and amortization (4) | $ | 6,479 | $ | 31,820 | $ | 49 | $ | 38,348
+
+--- TABLE #10 (17 rows) ---
+Fiscal Quarter Ended September 7, 2025
+U.S. Stores | Supply Chain | International Franchise | Total
+U.S. Company-owned stores | $ | 82,749 | $ | — | $ | — | $ | 82,749
+U.S. franchise royalties and fees | 157,155 | — | — | 157,155
+Supply chain | — | 722,597 | — | 722,597
+Supply chain – intersegment revenues | — | ( 25,638 | ) | — | ( 25,638 | )
+International franchise royalties and fees | — | — | 78,549 | 78,549
+U.S. franchise advertising | 131,642 | — | — | 131,642
+Segment revenues | $ | 371,546 | $ | 696,959 | $ | 78,549 | $ | 1,147,054
+Cost of sales – food | 24,613 | 495,249 | — | 519,862
+Cost of sales – labor | 25,541 | 61,887 | — | 87,428
+Cost of sales – other (1) | 19,104 | 60,758 | — | 79,862
+U.S. franchise advertising | 131,642 | — | — | 131,642
+General and administrative (2) | 37,010 | 18,402 | 11,266 | 66,678
+Segment Adjusted Income from Operations | $ | 133,636 | $ | 60,663 | $ | 67,283 | $ | 261,582
+Segment capital expenditures (3) | $ | 2,629 | $ | 8,248 | $ | 139 | $ | 11,016
+Segment depreciation and amortization (4) | $ | 2,588 | $ | 9,503 | $ | 14 | $ | 12,105
+
+--- TABLE #11 (17 rows) ---
+Three Fiscal Quarters Ended September 7, 2025
+U.S. Stores | Supply Chain | International Franchise | Total
+U.S. Company-owned stores | $ | 266,803 | $ | — | $ | — | $ | 266,803
+U.S. franchise royalties and fees | 464,416 | — | — | 464,416
+Supply chain | — | 2,135,164 | — | 2,135,164
+Supply chain – intersegment revenues | — | ( 81,219 | ) | — | ( 81,219 | )
+International franchise royalties and fees | — | — | 231,272 | 231,272
+U.S. franchise advertising | 387,818 | — | — | 387,818
+Segment revenues | $ | 1,119,037 | $ | 2,053,945 | $ | 231,272 | $ | 3,404,254
+Cost of sales – food | 79,103 | 1,454,349 | — | 1,533,452
+Cost of sales – labor | 82,353 | 183,793 | — | 266,146
+Cost of sales – other (1) | 62,786 | 177,851 | — | 240,637
+U.S. franchise advertising | 387,818 | — | — | 387,818
+General and administrative (2) | 113,205 | 49,025 | 34,875 | 197,105
+Segment Adjusted Income from Operations | $ | 393,772 | $ | 188,927 | $ | 196,397 | $ | 779,096
+Segment capital expenditures (3) | $ | 5,588 | $ | 22,834 | $ | 139 | $ | 28,561
+Segment depreciation and amortization (4) | $ | 8,144 | $ | 28,169 | $ | 125 | $ | 36,438
+
+--- TABLE #15 (11 rows) ---
+Fiscal Quarter Ended | Three Fiscal Quarters Ended
+September 6, 2026 | September 7, 2025 | September 6, 2026 | September 7, 2025
+Segment Adjusted Income from Operations | $ | 282,015 | $ | 261,582 | $ | 828,293 | $ | 779,096
+General and administrative – unallocated (1) | ( 40,036 | ) | ( 38,414 | ) | ( 135,785 | ) | ( 124,672 | )
+Refranchising (loss) gain | ( 206 | ) | — | 3,881 | 3,883
+Gain on sale of assets | — | — | 7,780 | —
+Income from operations | 241,773 | 223,168 | 704,169 | 658,307
+Other (expense) income | ( 2,539 | ) | ( 3,017 | ) | ( 20,895 | ) | 5,036
+Interest income | 2,067 | 4,060 | 6,182 | 11,834
+Interest expense | ( 46,227 | ) | ( 45,012 | ) | ( 138,511 | ) | ( 135,245 | )
+Income before provision for income taxes | $ | 195,074 | $ | 179,199 | $ | 550,945 | $ | 539,932
+
+--- TABLE #18 (8 rows) ---
+Fiscal Quarter Ended | Three Fiscal Quarters Ended
+September 6, | September 7, | September 6, | September 7,
+2026 | 2025 | 2026 | 2025
+Anti-dilutive shares underlying stock-based awards
+Stock options | 250,330 | 85,428 | 250,330 | 89,147
+Restricted stock units | 61,024 | 2,360 | 61,810 | 2,360
+Performance condition not met
+Performance-based restricted stock units | 44,102 | 41,957 | 44,102 | 41,957
+
+--- TABLE #19 (14 rows) ---
+Accumulated
+Additional | Other
+Common Stock | Paid-in | Retained | Comprehensive
+Shares | Amount | Capital | Deficit | Loss
+Balance at June 14, 2026 | 33,068,845 | $ | 331 | $ | 841 | $ | ( 3,977,546 | ) | $ | ( 6,057 | )
+Net income | — | — | — | 152,179 | —
+Dividends declared on common stock and equivalents ($ 1.99 per share) | — | — | — | ( 65,729 | ) | —
+Issuance and cancellation of stock awards, net | 15,656 | — | — | — | —
+Tax payments for restricted stock upon vesting | ( 4,289 | ) | — | ( 1,341 | ) | — | —
+Purchases of common stock | ( 216,282 | ) | ( 2 | ) | ( 15,047 | ) | ( 59,277 | ) | —
+Exercise of stock options | 30,803 | — | 6,227 | — | —
+Non-cash equity-based compensation expense | — | — | 9,697 | — | —
+Currency translation adjustment | — | — | — | — | 626
+Balance at September 6, 2026 | 32,894,733 | $ | 329 | $ | 377 | $ | ( 3,950,373 | ) | $ | ( 5,431 | )
+
+--- TABLE #20 (14 rows) ---
+Accumulated
+Additional | Other
+Common Stock | Paid-in | Retained | Comprehensive
+Shares | Amount | Capital | Deficit | Loss
+Balance at December 28, 2025 | 33,627,992 | $ | 336 | $ | 1,910 | $ | ( 3,898,622 | ) | $ | ( 4,766 | )
+Net income | — | — | — | 427,740 | —
+Dividends declared on common stock and equivalents ($ 5.97 per share) | — | — | — | ( 199,169 | ) | —
+Issuance and cancellation of stock awards, net | 108,524 | 1 | — | — | —
+Tax payments for restricted stock upon vesting | ( 36,789 | ) | — | ( 1,646 | ) | ( 12,558 | ) | —
+Purchases of common stock | ( 848,503 | ) | ( 8 | ) | ( 39,935 | ) | ( 267,764 | ) | —
+Exercise of stock options | 43,509 | — | 9,205 | — | —
+Non-cash equity-based compensation expense | — | — | 30,843 | — | —
+Currency translation adjustment | — | — | — | — | ( 665 | )
+Balance at September 6, 2026 | 32,894,733 | $ | 329 | $ | 377 | $ | ( 3,950,373 | ) | $ | ( 5,431 | )
+
+--- TABLE #21 (14 rows) ---
+Accumulated
+Additional | Other
+Common Stock | Paid-in | Retained | Comprehensive
+Shares | Amount | Capital | Deficit | Loss
+Balance at June 15, 2025 | 33,937,222 | $ | 339 | $ | 843 | $ | ( 3,971,182 | ) | $ | ( 4,627 | )
+Net income | — | — | — | 139,319 | —
+Dividends declared on common stock and equivalents ($ 1.74 per share) | — | — | — | ( 59,184 | ) | —
+Issuance and cancellation of stock awards, net | 17,498 | 1 | — | — | —
+Tax payments for restricted stock upon vesting | ( 5,287 | ) | — | ( 2,390 | ) | — | —
+Purchases of common stock | ( 165,778 | ) | ( 2 | ) | ( 8,722 | ) | ( 66,624 | ) | —
+Exercise of stock options | 1,490 | — | 563 | — | —
+Non-cash equity-based compensation expense | — | — | 10,325 | — | —
+Currency translation adjustment | — | — | — | — | ( 618 | )
+Balance at September 7, 2025 | 33,785,145 | $ | 338 | $ | 619 | $ | ( 3,957,671 | ) | $ | ( 5,245 | )
+
+--- TABLE #22 (14 rows) ---
+Accumulated
+Additional | Other
+Common Stock | Paid-in | Retained | Comprehensive
+Shares | Amount | Capital | Deficit | Loss
+Balance at December 29, 2024 | 34,281,927 | $ | 343 | $ | 1,272 | $ | ( 3,956,474 | ) | $ | ( 7,432 | )
+Net income | — | — | — | 420,061 | —
+Dividends declared on common stock and equivalents ($ 5.22 per share) | — | — | — | ( 178,441 | ) | —
+Issuance and cancellation of stock awards, net | 75,668 | 1 | — | — | —
+Tax payments for restricted stock upon vesting | ( 24,590 | ) | — | ( 10,862 | ) | — | —
+Purchases of common stock | ( 596,754 | ) | ( 6 | ) | ( 34,354 | ) | ( 242,817 | ) | —
+Exercise of stock options | 48,894 | — | 12,882 | — | —
+Non-cash equity-based compensation expense | — | — | 31,681 | — | —
+Currency translation adjustment | — | — | — | — | 2,187
+Balance at September 7, 2025 | 33,785,145 | $ | 338 | $ | 619 | $ | ( 3,957,671 | ) | $ | ( 5,245 | )
+
+--- TABLE #23 (9 rows) ---
+At September 6, 2026
+Fair Value Estimated Using
+Carrying | Level 1 | Level 2 | Level 3
+Amount | Inputs | Inputs | Inputs
+Cash equivalents | $ | 101,988 | $ | 101,988 | $ | — | $ | —
+Restricted cash equivalents | 113,493 | 113,493 | — | —
+Investments in marketable securities | 28,079 | 28,079 | — | —
+Advertising fund cash equivalents, restricted | 57,259 | 57,259 | — | —
+Investment in DPC Dash | 15,175 | 15,175 | — | —
+
+--- TABLE #24 (9 rows) ---
+At December 28, 2025
+Fair Value Estimated Using
+Carrying | Level 1 | Level 2 | Level 3
+Amount | Inputs | Inputs | Inputs
+Cash equivalents | $ | 54,306 | $ | 54,306 | $ | — | $ | —
+Restricted cash equivalents | 146,517 | 146,517 | — | —
+Investments in marketable securities | 24,971 | 24,971 | — | —
+Advertising fund cash equivalents, restricted | 65,604 | 65,604 | — | —
+Investment in DPC Dash | 36,070 | 36,070 | — | —
+
+--- TABLE #28 (9 rows) ---
+September 6, 2026 | December 28, 2025
+Land and buildings | $ | 149,087 | $ | 80,457
+Equipment | 3,151 | 4,225
+Finance lease assets | 152,238 | 84,682
+Accumulated depreciation and amortization | ( 36,613 | ) | ( 32,908 | )
+Finance lease assets, net | $ | 115,625 | $ | 51,774
+Current portion of long-term debt | $ | 7,681 | $ | 6,017
+Long-term debt , less current portion | 118,932 | 55,991
+Total principal payable on finance leases | $ | 126,613 | $ | 62,008
+
+--- TABLE #30 (5 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+Global retail sales:
+U.S. stores | $ | 2,368.6 | $ | 2,320.4 | $ | 7,052.3 | $ | 6,896.8
+International stores | 2,471.8 | 2,375.8 | 7,377.8 | 6,933.5
+Total | $ | 4,840.4 | $ | 4,696.2 | $ | 14,430.1 | $ | 13,830.3
+
+--- TABLE #32 (5 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+U.S. Company-owned stores | + 1.0% | + 3.4% | + 2.5% | + 1.0%
+U.S. franchise stores | + 0.3% | + 5.3% | + 0.4% | + 2.7%
+U.S. stores | + 0.3% | + 5.2% | + 0.4% | + 2.7%
+International stores (excluding foreign currency impact) | + 0.2% | + 1.7% | (0.1)% | + 2.5%
+
+--- TABLE #34 (23 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+Revenues:
+U.S. Company-owned stores | $ | 61.4 | $ | 82.7 | $ | 225.4 | $ | 266.8
+U.S. franchise royalties and fees | 165.6 | 157.2 | 487.8 | 464.4
+Supply chain | 746.2 | 697.0 | 2,176.8 | 2,053.9
+International franchise royalties and fees | 83.7 | 78.5 | 246.5 | 231.3
+U.S. franchise advertising | 128.7 | 131.6 | 394.1 | 387.8
+Total revenues | 1,185.6 | 100.0 | % | 1,147.1 | 100.0 | % | 3,530.6 | 100.0 | % | 3,404.3 | 100.0 | %
+Cost of sales:
+U.S. Company-owned stores | 54.1 | 69.3 | 198.7 | 224.2
+Supply chain | 655.1 | 617.9 | 1,912.8 | 1,816.0
+Total cost of sales | 709.2 | 59.8 | % | 687.2 | 59.9 | % | 2,111.5 | 59.8 | % | 2,040.2 | 59.9 | %
+Gross margin | 476.4 | 40.2 | % | 459.9 | 40.1 | % | 1,419.1 | 40.2 | % | 1,364.0 | 40.1 | %
+General and administrative | 105.7 | 8.9 | % | 105.1 | 9.1 | % | 332.5 | 9.4 | % | 321.8 | 9.5 | %
+U.S. franchise advertising | 128.7 | 10.9 | % | 131.6 | 11.5 | % | 394.1 | 11.2 | % | 387.8 | 11.4 | %
+Refranchising loss (gain) | 0.2 | 0.0 | % | — | — | (3.9 | ) | (0.1 | )% | (3.9 | ) | (0.1 | )%
+Gain on sale of assets | — | — | — | — | (7.8 | ) | (0.2 | )% | — | —
+Income from operations | 241.8 | 20.4 | % | 223.2 | 19.5 | % | 704.2 | 19.9 | % | 658.3 | 19.3 | %
+Other (expense) income | (2.5 | ) | (0.2 | )% | (3.0 | ) | (0.3 | )% | (20.9 | ) | (0.6 | )% | 5.0 | 0.2 | %
+Interest expense, net | (44.2 | ) | (3.7 | )% | (41.0 | ) | (3.6 | )% | (132.3 | ) | (3.7 | )% | (123.4 | ) | (3.6 | )%
+Income before provision for income taxes | 195.1 | 16.5 | % | 179.2 | 15.6 | % | 550.9 | 15.6 | % | 539.9 | 15.9 | %
+Provision for income taxes | 42.9 | 3.7 | % | 39.9 | 3.5 | % | 123.2 | 3.5 | % | 119.9 | 3.6 | %
+Net income | $ | 152.2 | 12.8 | % | $ | 139.3 | 12.1 | % | $ | 427.7 | 12.1 | % | $ | 420.1 | 12.3 | %
+
+--- TABLE #35 (7 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+U.S. Company-owned stores | $ | 61.4 | 5.2 | % | $ | 82.7 | 7.2 | % | $ | 225.4 | 6.4 | % | $ | 266.8 | 7.8 | %
+U.S. franchise royalties and fees | 165.6 | 14.0 | % | 157.2 | 13.7 | % | 487.8 | 13.8 | % | 464.4 | 13.7 | %
+Supply chain | 746.2 | 62.9 | % | 697.0 | 60.8 | % | 2,176.8 | 61.6 | % | 2,053.9 | 60.3 | %
+International franchise royalties and fees | 83.7 | 7.1 | % | 78.5 | 6.8 | % | 246.5 | 7.0 | % | 231.3 | 6.8 | %
+U.S. franchise advertising | 128.7 | 10.8 | % | 131.6 | 11.5 | % | 394.1 | 11.2 | % | 387.8 | 11.4 | %
+Total revenues | $ | 1,185.6 | 100.0 | % | $ | 1,147.1 | 100.0 | % | $ | 3,530.6 | 100.0 | % | $ | 3,404.3 | 100.0 | %
+
+--- TABLE #36 (5 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+U.S. Company-owned stores | $ | 61.4 | 17.3 | % | $ | 82.7 | 22.3 | % | $ | 225.4 | 20.4 | % | $ | 266.8 | 23.8 | %
+U.S. franchise royalties and fees | 165.6 | 46.5 | % | 157.2 | 42.3 | % | 487.8 | 44.0 | % | 464.4 | 41.5 | %
+U.S. franchise advertising | 128.7 | 36.2 | % | 131.6 | 35.4 | % | 394.1 | 35.6 | % | 387.8 | 34.7 | %
+Total U.S. stores revenues | $ | 355.7 | 100.0 | % | $ | 371.5 | 100.0 | % | $ | 1,107.3 | 100.0 | % | $ | 1,119.0 | 100.0 | %
+
+--- TABLE #39 (4 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+Revenues | $ | 746.2 | 100.0 | % | $ | 697.0 | 100.0 | % | $ | 2,176.8 | 100.0 | % | $ | 2,053.9 | 100.0 | %
+Cost of sales | 655.1 | 87.8 | % | 617.9 | 88.7 | % | 1,912.8 | 87.9 | % | 1,816.0 | 88.4 | %
+Supply chain gross margin | $ | 91.1 | 12.2 | % | $ | 79.1 | 11.3 | % | $ | 264.0 | 12.1 | % | $ | 238.0 | 11.6 | %
+
+--- TABLE #40 (4 rows) ---
+Third Quarter of 2026 | Third Quarter of 2025 | Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+U.S. stores | $ | 137.7 | $ | 133.6 | $ | 404.3 | $ | 393.8
+Supply chain | 72.5 | 60.7 | 214.4 | 188.9
+International franchise | 71.7 | 67.3 | 209.6 | 196.4
+
+--- TABLE #41 (6 rows) ---
+Three Fiscal Quarters of 2026 | Three Fiscal Quarters of 2025
+Net cash provided by operating activities | $ | 520.6 | $ | 552.3
+Net cash used in investing activities | (34.2 | ) | (6.1 | )
+Net cash used in financing activities | (451.7 | ) | (558.2 | )
+Effect of exchange rate changes on cash | (0.3 | ) | 1.5
+Change in cash and cash equivalents, restricted cash and cash equivalents | $ | 34.4 | $ | (10.6 | )

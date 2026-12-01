@@ -1,0 +1,149 @@
+DOMINO'S PIZZA, INC. (NASDAQ: DPZ) — CHART INDEX
+Report Date: 2026-11-30 | Market Close Reference: 2026-11-27 | Resolution: 300 DPI
+Total Generated Charts: 23
+========================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - DPZ 24-Month Share Price & Relative Performance
+    Section: Page 1 / Executive Summary
+    Size:    2729x1627 px (407.5 KB, 300 DPI)
+    Source:  Source: Yahoo Finance market data through Nov 27, 2026 close.
+
+02. chart_02_revenue_growth_trajectory.png
+    Title:   Figure 2 - Consolidated Revenue & YoY Growth
+    Section: Financial Analysis
+    Size:    2668x1478 px (238.3 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Segment & Stream (Stacked Area)
+    Section: Financial Analysis
+    Size:    2669x1538 px (222.3 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar)
+    Section: Financial Analysis
+    Size:    2669x1508 px (181.3 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+05. chart_05_global_store_footprint.png
+    Title:   Figure 5 - Global Store Footprint Evolution
+    Section: Company Overview
+    Size:    2669x1478 px (179.0 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+06. chart_06_same_store_sales_trends.png
+    Title:   Figure 6 - U.S. & International Same-Store Sales Trends
+    Section: Business & Growth Drivers
+    Size:    2668x1419 px (192.2 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+07. chart_07_segment_profitability_mix.png
+    Title:   Figure 7 - FY2025A Segment Income & Margin Profile
+    Section: Business Model
+    Size:    2548x1419 px (239.4 KB, 300 DPI)
+    Source:  FY2025 Form 10-K Note 11
+
+08. chart_08_us_pizza_market_share.png
+    Title:   Figure 8 - U.S. QSR Pizza Market Share by Channel
+    Section: Industry & Competitive
+    Size:    2587x1359 px (190.4 KB, 300 DPI)
+    Source:  FY2025 10-K / Circana CREST
+
+09. chart_10_gross_margin_progression.png
+    Title:   Figure 9 - Gross Margin & Ex-Ad Operating Margin
+    Section: Financial Analysis
+    Size:    2669x1419 px (231.4 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+10. chart_11_ebit_ebitda_margins.png
+    Title:   Figure 10 - GAAP EBIT, EBITDA & Margin Expansion
+    Section: Financial Analysis
+    Size:    2668x1478 px (241.6 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+11. chart_12_free_cash_flow_generation.png
+    Title:   Figure 11 - Operating Cash Flow & Levered FCF Generation
+    Section: Financial Analysis
+    Size:    2668x1449 px (238.5 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+12. chart_13_capital_return_and_eps.png
+    Title:   Figure 12 - Capital Return & Diluted EPS Trajectory
+    Section: Capital Allocation
+    Size:    2668x1478 px (231.7 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+13. chart_14_scenario_operating_outcomes.png
+    Title:   Figure 13 - Bear / Base / Bull Operating Outcomes
+    Section: Scenario Analysis
+    Size:    2789x1388 px (224.0 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+14. chart_15_tam_sam_som_funnel.png
+    Title:   Figure 14 - QSR Pizza TAM / SAM / SOM Funnel
+    Section: Market Opportunity
+    Size:    2669x1358 px (203.1 KB, 300 DPI)
+    Source:  10-K / Circana / Q3 8-K
+
+15. chart_16_competitive_positioning_matrix.png
+    Title:   Figure 15 - Competitive Positioning (Growth vs. Margin)
+    Section: Competitive Landscape
+    Size:    2655x1508 px (185.0 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+16. chart_25_leverage_and_deleveraging.png
+    Title:   Figure 16 - Securitized Debt & Deleveraging Path
+    Section: Balance Sheet & Credit
+    Size:    2669x1419 px (256.3 KB, 300 DPI)
+    Source:  Source: DPZ SEC Filings (FY2025 10-K, Q3 FY2026 10-Q) & Analyst Model [ASSUMPTION for E periods].
+
+17. chart_26_debt_maturity_wall.png
+    Title:   Figure 17 - Securitized Debt Maturity Wall (ARDs)
+    Section: Balance Sheet & Credit
+    Size:    2737x1417 px (217.1 KB, 300 DPI)
+    Source:  Q3 FY2026 10-Q Note 5/6
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 18 - DCF Sensitivity 5x5 Heatmap (WACC x g)
+    Section: Valuation Analysis
+    Size:    2340x1566 px (253.3 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+19. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 19 - DCF Value Bridge Waterfall
+    Section: Valuation Analysis
+    Size:    2669x1449 px (169.0 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+20. chart_30_comps_margin_vs_multiple.png
+    Title:   Figure 20 - Comps Margin vs. EV/EBITDA Scatter
+    Section: Valuation Analysis
+    Size:    2669x1478 px (181.2 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+21. chart_31_peer_multiples_bar.png
+    Title:   Figure 21 - Peer Trading Multiples Comparison
+    Section: Valuation Analysis
+    Size:    2851x1478 px (225.9 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+22. chart_32_valuation_football_field.png
+    Title:   Figure 22 - Valuation Football Field
+    Section: Valuation Analysis
+    Size:    2926x1567 px (257.8 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+23. chart_33_scenario_implied_prices.png
+    Title:   Figure 23 - Bear / Base / Bull Implied Share Prices
+    Section: Valuation Analysis
+    Size:    2609x1389 px (190.5 KB, 300 DPI)
+    Source:  Source: DPZ Financial Model (2026-11-30), SEC Filings & Yahoo Finance (Nov 27, 2026).
+
+========================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- chart_09 (Customer Cohort Retention): DPZ does not disclose individual consumer cohort retention curves in SEC filings.
+- chart_19 / chart_20 (SaaS CAC / LTV Unit Economics): Not applicable to franchised QSR restaurant model.
+- chart_23 (R&D Intensity): DPZ does not separately report an R&D line item on its GAAP Income Statement.
+- chart_35 (Street Target Distribution): Individual sell-side broker target distribution not available via primary SEC filings.

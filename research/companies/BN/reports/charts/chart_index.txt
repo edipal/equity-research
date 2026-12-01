@@ -1,0 +1,33 @@
+BROOKFIELD CORPORATION (NYSE: BN) — INSTITUTIONAL CHART INDEX (TASK 4)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 22 (All 4 Core Priority Charts Included: chart_03, chart_04, chart_28, chart_32)
+===============================================================================================
+Fig  | Filename                                     | Title                                                   | Source
+-----------------------------------------------------------------------------------------------
+Fig 01 | chart_01_stock_price_performance.png         | 3-Year Relative Stock Price Performance (BN vs. BAM, S&P 500, XLF) | yfinance (2026-11-27)
+Fig 02 | chart_02_stock_52w_trading_range.png         | 52-Week Trading Range, Moving Averages & 12M Target Price | yfinance & BN Model (2026-11-27)
+Fig 03 | chart_03_revenue_by_product_stacked_area.png | Consolidated IFRS Revenue by Operating Segment (Stacked Area) | FY22–25 40-F & BN Model
+Fig 04 | chart_04_revenue_by_geography_stacked_bar.png | Consolidated IFRS Revenue by Geography (Stacked Bar)    | FY22–25 40-F & BN Model
+Fig 05 | chart_05_de_growth_by_pillar.png             | Deconsolidated Economic Distributable Earnings by Pillar (FY22A–FY31E) | 40-F, Q3'26 Supp. & BN Model
+Fig 06 | chart_06_de_per_share_bridge.png             | Economic DE vs. Management Reported DE per Diluted Share | BN Financial Model
+Fig 07 | chart_07_bam_fbc_composition.png             | BAM Fee-Bearing Capital ($681.8B) by Strategy & Duration | Q3 2026 6-K p. 36
+Fig 08 | chart_08_bam_fre_scaling.png                 | BAM Fee-Bearing Capital & Fee-Related Earnings Trajectory | Q3'26 Supp. & BN Model
+Fig 09 | chart_09_carried_interest_engine.png         | Carried Interest Engine: Accumulated Unrealized vs. Realized Ramp | Q3'26 Supp. & BN Model
+Fig 10 | chart_10_bws_insurance_scaling.png           | Wealth Solutions (BWS) Insurance Assets & Distributable Earnings | Q3'26 6-K, IR Day & BN Model
+Fig 11 | chart_11_bpg_real_estate_portfolio.png       | BPG Real Estate Disaggregation & Tiered Institutional Haircuts | Q3'26 Supp. & BN Model
+Fig 12 | chart_12_recourse_vs_nonrecourse_debt.png    | Consolidated Recourse vs. Non-Recourse Debt & Corporate Maturity Wall | Q3 2026 6-K & Supplemental
+Fig 13 | chart_13_deployable_capital_liquidity.png    | Group-Wide Deployable Capital & Core Liquidity ($206.6B) | Q3 2026 Supplemental p. 9
+Fig 14 | chart_14_ifrs_vs_economic_earnings.png       | IFRS Net Income to Economic Distributable Earnings Bridge (LTM Q3'26) | Q3'26 Supp. & BN Model
+Fig 15 | chart_15_capital_allocation_buybacks.png     | Capital Returned to Common Shareholders & Diluted Share Count | Q3 2026 Supplemental pp. 5, 29
+Fig 16 | chart_16_sotp_waterfall_nav.png              | Institutional SOTP Valuation Waterfall Bridge ($/share) | BN Financial Model (SOTP)
+Fig 17 | chart_17_plan_value_vs_inst_sotp.png         | Management Live Plan Value vs. Institutional SOTP vs. Market Price | BN Financial Model
+Fig 18 | chart_18_holdco_discount_sensitivity.png     | HoldCo / Conglomerate Discount Sensitivity Analysis     | BN Financial Model
+Fig 19 | chart_19_scenario_comparison_de.png          | Bear / Base / Bull Economic DE Trajectory vs. 2026 Investor Day Target | BN Model & 2026 IR Day
+Fig 20 | chart_20_peer_comps_multiples.png            | Alt-Manager & HoldCo Peer Forward P/E (NTM P/DE) Comparison | yfinance & BN Model
+Fig 21 | chart_28_dcf_sensitivity_heatmap.png         | DCF 5×5 Sensitivity Heatmap (Cost of Equity Ke vs. Terminal Growth g) | BN Financial Model (DCF)
+Fig 22 | chart_32_valuation_football_field.png        | Valuation Football Field Horizontal Summary Chart       | BN Financial Model
+
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- SaaS/Customer Cohort Retention & LTV/CAC charts: Not applicable to diversified alternative asset manager / insurer / real-asset holding company.
+- Precedent M&A Transaction Multiples chart: Omitted (0% valuation weight; BN is an acquirer, not a realistic near-term takeover target).
+- Quarterly Sub-Asset-Class Real Estate Tenant Concentration: Not disaggregated in Form 40-F/6-K; Super Core/Core Plus/Value Add equity & occupancy charted in chart_11.

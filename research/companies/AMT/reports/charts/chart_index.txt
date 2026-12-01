@@ -1,0 +1,154 @@
+AMERICAN TOWER CORPORATION (NYSE: AMT) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close Anchor: 2026-11-27 ($184.93)
+Total Generated Charts: 23 (All 300 DPI PNGs, Verified via Pillow)
+Core Priority Charts Included: chart_03, chart_04, chart_28, chart_32
+============================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - AMT 24-Month Stock Price & Relative Performance vs. S&P 500
+    Section: Page 1 Summary
+    Specs:   2452x1607 px | 419.8 KB | DPI=300
+    Source:  Yahoo Finance (yfinance) daily close data through November 27, 2026; internal draft target price [ASSUMPTION].
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Revenue ($M) & YoY Growth Trajectory (FY2023A–FY2031E)
+    Section: Financial Performance
+    Specs:   2692x1491 px | 330.2 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K (filed Feb 24, 2026), Q3 2026 Form 10-Q, internal draft model (Income Statement tab) [ASSUMPTION].
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Reporting Segment / Product (Stacked Area, FY2023A–FY2031E)
+    Section: Financial Performance (Core Priority)
+    Specs:   2752x1549 px | 340.7 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K (Note 19), Q3 2026 Form 10-Q (Note 14), internal draft model (Revenue Model tab) [ASSUMPTION].
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar, FY2023A–FY2031E)
+    Section: Financial Performance (Core Priority)
+    Specs:   2938x1578 px | 280.8 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K (Note 19), Q3 2026 Form 10-Q (Note 14), internal draft model (Revenue Model tab) [ASSUMPTION].
+
+05. chart_05_global_site_footprint.png
+    Title:   Figure 5 - Global Site Footprint & Revenue Density by Region
+    Section: Company 101
+    Specs:   2813x1433 px | 288.2 KB | DPI=300
+    Source:  AMT Q3 2026 Form 10-Q (Note 14, p. 28) & FY2025 Form 10-K (Note 19). *Includes 226 Canada sites pending Q4 2026 sale.
+
+06. chart_06_strategic_milestones_timeline.png
+    Title:   Figure 6 - 30-Year Corporate Evolution & 2024–2026 Portfolio Reset Timeline
+    Section: Company 101
+    Specs:   2793x1277 px | 200.1 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, Q3 2026 Form 10-Q, 2026 DEF 14A, and Nov 23, 2026 Form 8-K (DISH settlement).
+
+07. chart_08_segment_margin_comparison.png
+    Title:   Figure 7 - Segment Operating Profit ($M) & Margin Benchmarking
+    Section: Company 101 / Segment Economics
+    Specs:   3112x1492 px | 323.3 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K (Note 19), Q3 2026 Form 10-Q, internal draft model (Revenue Model tab) [ASSUMPTION].
+
+08. chart_09_customer_concentration.png
+    Title:   Figure 8 - Customer Concentration (Consolidated Top 4 & Regional Anchor Share)
+    Section: Company 101 / Customers
+    Specs:   2897x1433 px | 275.3 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K (Item 1, p. 2 & Item 2, p. 24; filed Feb 24, 2026).
+
+09. chart_10_gross_and_ebit_margins.png
+    Title:   Figure 9 - GAAP vs. Non-GAAP Profitability Margin Evolution (FY2023A–FY2031E)
+    Section: Financial Performance
+    Specs:   2754x1491 px | 327.4 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model (Income Statement tab) [ASSUMPTION]. GAAP vs. Non-GAAP explicitly separated.
+
+10. chart_11_affo_and_dividend_trajectory.png
+    Title:   Figure 10 - Attributable AFFO/Share, Dividend/Share & Payout Ratio
+    Section: Financial Performance
+    Specs:   2959x1491 px | 349.9 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, Q3 2026 Earnings Release, internal draft model (REIT & AFFO Schedule tab) [ASSUMPTION].
+
+11. chart_12_free_cash_flow_and_capex.png
+    Title:   Figure 11 - Levered Free Cash Flow & CapEx Disaggregation
+    Section: Financial Performance
+    Specs:   3077x1492 px | 400.0 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, Q3 2026 Earnings Release, internal draft model (Cash Flow & REIT/AFFO tabs) [ASSUMPTION].
+
+12. chart_13_coresite_growth_engine.png
+    Title:   Figure 12 - CoreSite Data Centers Trajectory & Stonepeak 36% NCI Split
+    Section: Financial Performance / CoreSite
+    Specs:   2897x1491 px | 370.5 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, Q3 2026 Form 10-Q (Note 10: Aug 8, 2026 Stonepeak conversion to 36%), internal draft model [ASSUMPTION].
+
+13. chart_14_scenario_comparison.png
+    Title:   Figure 13 - Bear / Base / Bull Scenario Financial Trajectories
+    Section: Scenario Analysis
+    Specs:   2872x1492 px | 436.5 KB | DPI=300
+    Source:  Internal draft model (Scenarios & Valuation Summary tabs; live LibreOffice-verified across Case 1/2/3) [ASSUMPTION].
+
+14. chart_15_rate_sensitivity_tnx_vs_amt.png
+    Title:   Figure 14 - Interest Rate Duration: AMT Share Price vs. 10Y Treasury Yield (12M)
+    Section: Macro / Industry Drivers
+    Specs:   2752x1462 px | 475.8 KB | DPI=300
+    Source:  Yahoo Finance (yfinance) daily close data for AMT & ^TNX through November 27, 2026; internal DCF sensitivity analysis.
+
+15. chart_16_leverage_and_coverage.png
+    Title:   Figure 15 - Balance Sheet Deleveraging & Interest Coverage (FY2023A–FY2031E)
+    Section: Financial Position / Credit
+    Specs:   2772x1462 px | 336.9 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model (Balance Sheet tab) [ASSUMPTION].
+
+16. chart_26_debt_maturity_wall.png
+    Title:   Figure 16 - Long-Term Debt Maturity Schedule & 2027–2028 Refinancing Wall
+    Section: Financial Position / Credit
+    Specs:   2751x1462 px | 238.3 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K (Item 7, Material Cash Requirements & Item 7A; filed Feb 24, 2026); Nov 13 & Nov 25, 2026 Form 8-Ks.
+
+17. chart_27_capital_allocation_and_ownership.png
+    Title:   Figure 17 - Capital Allocation Framework & Ownership Structure
+    Section: Capital Allocation / Governance
+    Specs:   2936x1492 px | 341.2 KB | DPI=300
+    Source:  AMT FY2025 Form 10-K, 2026 DEF 14A (p. 78; filed Apr 8, 2026), Q3 2026 Earnings Release, internal draft model [ASSUMPTION].
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 18 - DCF Perpetuity Sensitivity 5x5 Heatmap (WACC vs. Terminal g)
+    Section: Valuation Analysis (Core Priority)
+    Specs:   2668x1606 px | 254.6 KB | DPI=300
+    Source:  Internal draft model (DCF tab, Rows 54–59; WACC 8.01%, g 3.00%, SBC expensed, MV NCI $11.31B) [ASSUMPTION].
+
+19. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 19 - DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Specs:   2841x1547 px | 284.4 KB | DPI=300
+    Source:  Internal draft model (DCF tab; WACC 8.01%, g 3.00%, 465.45M diluted shares, Q3 2026A debt/cash) [ASSUMPTION].
+
+20. chart_30_comps_margin_vs_multiple_scatter.png
+    Title:   Figure 20 - Comparable Companies Positioning (EBITDA Margin vs. EV/EBITDA)
+    Section: Valuation Analysis
+    Specs:   3048x1520 px | 226.0 KB | DPI=300
+    Source:  Yahoo Finance (Nov 27, 2026), peer Q3 2026 releases, internal draft model (Comparable Companies tab; AMT on MV-NCI EV).
+
+21. chart_31_peer_multiples_comparison.png
+    Title:   Figure 21 - Peer Trading Multiples Benchmarking (EV/EBITDA & P/AFFO)
+    Section: Valuation Analysis
+    Specs:   2867x1521 px | 250.3 KB | DPI=300
+    Source:  Yahoo Finance (Nov 27, 2026), company Q3 2026 earnings releases, internal draft model (Comparable Companies tab).
+
+22. chart_32_valuation_football_field.png
+    Title:   Figure 22 - Valuation Football Field & 12-Month Target Price ($200.00)
+    Section: Valuation Analysis (Core Priority)
+    Specs:   3199x1549 px | 396.1 KB | DPI=300
+    Source:  Internal draft model (Valuation Summary tab; 4-method blend, 465.45M diluted shares) [ASSUMPTION]; Yahoo Finance 52W range.
+
+23. chart_33_sotp_nav_and_scenarios.png
+    Title:   Figure 23 - SOTP NAV Breakdown & Bear/Base/Bull Target Price Distribution
+    Section: Valuation Analysis
+    Specs:   2929x1521 px | 362.0 KB | DPI=300
+    Source:  Internal draft model (Valuation Summary tab; FY27E Segment Operating Profit & MV NCI $11.31B) [ASSUMPTION].
+
+============================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- chart_07 (Org Chart): Executive bios & board structure covered in text/table from 2026 DEF 14A; full internal reporting hierarchy not disclosed.
+- chart_17 (Global Market Share Pie): Independent tower market share across fragmented private/carrier-owned global portfolios is not disclosed in primary SEC filings.
+- chart_19 / chart_20 (SaaS Customer Acquisition / Cohort Unit Economics): Not applicable to a global macro tower & colocation REIT (replaced with REIT-native AFFO, CoreSite, and CapEx charts).
+- chart_23 / chart_24 (R&D Intensity & S&M Efficiency): AMT is a REIT with zero disclosed R&D or S&M line items on its GAAP Income Statement.
+- chart_25 (Working Capital DIO/DSO/DPO): AMT carries zero inventory (DIO N/A) and ~22-day AR collection; replaced with Balance Sheet Deleveraging & Debt Maturity Wall.
+- chart_34 (Historical Valuation Multiples Series): Multi-year historical consensus NTM AFFO series requires Bloomberg/FactSet subscription feed (not available in free public feeds).
+- chart_35 (Wall Street Consensus Price Target Distribution): Paid sell-side consensus target distribution feed not connected; omitted per no-fabrication rule.

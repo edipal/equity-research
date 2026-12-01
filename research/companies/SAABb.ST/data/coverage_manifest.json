@@ -1,0 +1,17 @@
+{
+  "ticker": "SAABb.ST",
+  "company_name": "Saab AB (publ)",
+  "primary_listing": "SAAB-B.ST",
+  "exchange": "Nasdaq Stockholm",
+  "isin": "SE0021921269",
+  "trading_currency": "SEK",
+  "reporting_currency": "SEK",
+  "accounting_standard": "IFRS",
+  "fiscal_year_end": "1231",
+  "as_of_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "fx_pair": "USDSEK=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Sweden 10Y Government Bond",
+  "notes": "Non-SEC Swedish defense & security prime reporting IFRS in SEK on Nasdaq Stockholm (SAAB-B.ST, post-May 2024 4:1 split). Declarative market/currency metadata only."
+}

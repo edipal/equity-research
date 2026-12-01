@@ -1,0 +1,11 @@
+{
+  "ticker": "DPZ",
+  "company_name": "Domino's Pizza, Inc.",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "HOLD",
+    "current_price": 358.30,
+    "target_price": 407.00
+  }
+}

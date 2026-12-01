@@ -1,0 +1,26 @@
+SALESFORCE, INC. (NYSE: CRM) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Valuation Date: 2026-11-27 ($198.21) | 12M Target: $252.00 (BUY)
+Total Charts Generated: 20 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+Omission Log (No-Fabrication Rule): Undisclosed SaaS cohort retention curves, private funding rounds, and customer-size ACV buckets are omitted because Salesforce does not report quantitative cohort tables in Form 10-K/10-Q filings.
+================================================================================================
+
+01. chart_01_stock_price_performance.png           | Figure 1: 2-Year Share Price vs. S&P 500 & 12M Target ($252.00) [Page 1 Tear Sheet / Executive Summary]
+02. chart_02_total_revenue_and_growth.png          | Total Revenue ($B) & YoY Growth % (FY23A–FY31E) [Financial Projections]
+03. chart_03_revenue_by_product_stacked_area.png   | CORE PRIORITY: Revenue by Cloud Offering Stacked Area (FY23A–FY31E) [Business / Revenue Model]
+04. chart_04_revenue_by_geography_stacked_bar.png  | CORE PRIORITY: Revenue by Geography Stacked Bar (FY23A–FY31E) [Geographic Mix]
+05. chart_05_cloud_mix_shift_ai_pivot.png          | AI & Data Mix Shift vs. Core Seat Clouds (FY23A–FY31E) [Investment Thesis / AI Pivot]
+06. chart_06_rpo_and_crpo_backlog.png              | Current & Total Remaining Performance Obligation (RPO/cRPO) [Revenue Visibility]
+07. chart_07_gross_profit_and_margin.png           | GAAP Gross Profit ($B) & Gross Margin % (FY23A–FY31E) [Profitability]
+08. chart_08_opex_structure_leverage.png           | GAAP Operating Expense % of Revenue Structure & Leverage [Operating Leverage]
+09. chart_09_gaap_vs_nongaap_margin_bridge.png     | GAAP vs. Non-GAAP Operating Margin & SBC Burden [Earnings Quality / SBC Rigor]
+10. chart_10_ebitda_and_ebit_trajectory.png        | GAAP EBITDA & GAAP EBIT Expansion (FY23A–FY31E) [Profitability]
+11. chart_11_eps_gaap_vs_nongaap.png               | GAAP vs. Non-GAAP Diluted EPS Trajectory (FY24A–FY31E) [Earnings / Share Accretion]
+12. chart_12_fcf_vs_sbc_adjusted_fcf.png           | Levered FCF vs. SBC-Adjusted Economic FCF & SBC Burden [Cash Flow Quality]
+13. chart_13_capital_allocation_waterfall.png      | Cumulative Capital Allocation Breakdown (FY23A–H1 FY27A) [Capital Allocation]
+14. chart_14_debt_maturity_and_deleveraging.png    | Gross Debt, Cash & Net Debt/EBITDA Deleveraging Path [Balance Sheet & Credit]
+15. chart_15_share_count_compression.png           | Weighted-Average Diluted Share Count Trajectory (FY23A–FY31E) [Capital Return / EPS Torque]
+16. chart_16_scenario_comparison_rev_ebit.png      | Bear / Base / Bull Revenue & GAAP EBIT Margin Trajectories [Scenario Analysis]
+17. chart_17_peer_rule_of_40_vs_multiple.png       | Enterprise Software Peers: Rule of 40 vs. EV/NTM EBITDA [Comparable Companies]
+18. chart_18_peer_valuation_multiples.png          | Peer Multiples Comparison: EV/NTM EBITDA & Forward P/E [Comparable Companies]
+19. chart_28_dcf_sensitivity_heatmap.png           | CORE PRIORITY: 5×5 DCF Sensitivity Heatmap (WACC × Terminal g) [Valuation Sensitivity]
+20. chart_32_valuation_football_field.png          | CORE PRIORITY: Multi-Methodology Valuation Football Field [Valuation Summary]

@@ -1,0 +1,17 @@
+{
+  "ticker": "VRT",
+  "company_name": "Vertiv Holdings Co",
+  "exchange": "NYSE",
+  "cik": "0001674101",
+  "sec_filer": true,
+  "is_financial_or_reit": false,
+  "is_otc_only": false,
+  "report_date": "2026-11-30",
+  "valuation_date": "2026-11-27",
+  "currency": "USD",
+  "headline_metrics": {
+    "rating": "HOLD",
+    "current_price": 178.71,
+    "target_price": 169.0
+  }
+}

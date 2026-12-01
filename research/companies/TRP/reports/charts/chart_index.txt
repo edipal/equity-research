@@ -1,0 +1,28 @@
+TC ENERGY CORPORATION (NYSE: TRP | TSX: TRP.TO) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 20 (including all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+==========================================================================================
+01 | chart_01_stock_price_performance.png       | Figure 1: NYSE: TRP 2Y Price vs S&P 500 & AMLP (Page 1)
+02 | chart_02_dual_listing_usdcad.png           | Figure 2: Dual-Listing Parity (TSX: TRP.TO vs NYSE: TRP) & USD/CAD
+03 | chart_03_revenue_by_product_stacked_area.png | Figure 3 [CORE]: Continuing Operations Revenue by Segment (FY23A–FY30E)
+04 | chart_04_revenue_by_geography_stacked_bar.png| Figure 4 [CORE]: Revenue by Geography (FY23A–FY30E)
+05 | chart_05_comparable_ebitda_by_segment.png  | Figure 5: Non-GAAP Comparable EBITDA by Segment & Guidance (FY23A–FY30E)
+06 | chart_06_segment_asset_mix.png             | Figure 6: Continuing Operations Total Assets by Segment (FY2025A)
+07 | chart_07_ebit_ebitda_margins.png           | Figure 7: Comparable EBITDA & GAAP Operating Margin Trajectory
+08 | chart_08_equity_income_and_distributions.png| Figure 8: Equity-Method Affiliates Earnings vs Cash Distributions
+09 | chart_09_cfo_capex_fcf.png                 | Figure 9: CFO, Gross Capital Spending & Levered FCF (FY23A–FY30E)
+10 | chart_10_secured_capital_program.png       | Figure 10: C$24.7B Secured Capital Program Breakdown (Q3 2026A)
+11 | chart_11_deleveraging_debt_ebitda.png      | Figure 11: Adjusted Debt / Adjusted Comparable EBITDA vs 4.75x Ceiling
+12 | chart_12_capital_structure_stack.png       | Figure 12: Multi-Tranche Enterprise Value Bridge (Q3 2026A)
+13 | chart_13_dividend_and_eps_coverage.png     | Figure 13: Comparable EPS vs Common Dividend & Payout Coverage
+14 | chart_14_operating_flows_by_region.png     | Figure 14: Q3 2026 Daily Pipeline Throughput by Region (55.0 Bcf/d)
+15 | chart_15_peer_ev_ebitda_comparison.png     | Figure 15: Peer Relative Valuation — EV / LTM EBITDA (8 Peers)
+16 | chart_16_peer_div_yield_vs_ev_ebitda.png   | Figure 16: Peer Map — EV / LTM EBITDA vs Dividend Yield
+17 | chart_17_ufcf_bridge_dcf.png               | Figure 17: DCF Explicit UFCF & Steady-State Terminal Normalization
+18 | chart_18_scenario_comparison.png           | Figure 18: Bear / Base / Bull Implied Share Price & FY30E EBITDA
+19 | chart_28_dcf_sensitivity_heatmap.png       | Figure 19 [CORE]: 5x5 DCF Perpetuity Sensitivity Heatmap (WACC vs g)
+20 | chart_32_valuation_football_field.png      | Figure 20 [CORE]: Multi-Methodology Valuation Football Field
+==========================================================================================
+OMISSIONS LOG (No-Fabrication Rule):
+- SaaS cohort/ARR/NRR, unit pricing/ASP, and private funding charts omitted as not applicable to regulated pipeline/nuclear infrastructure.
+- Precedent M&A deal multiple scatter omitted (0% weight; no comparable mega-cap Canadian/U.S. pipeline take-privates).

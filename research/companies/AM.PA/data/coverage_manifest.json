@@ -1,0 +1,26 @@
+{
+  "ticker": "AM.PA",
+  "company_name": "Dassault Aviation S.A.",
+  "report_date": "2026-11-30",
+  "valuation_date": "2026-11-27",
+  "trading_currency": "EUR",
+  "reporting_currency": "EUR",
+  "headline_metrics": {
+    "rating": "BUY",
+    "current_price": 306.40,
+    "target_price": 377.00,
+    "target_price_raw": 376.81,
+    "implied_return": 0.2304,
+    "implied_total_return": 0.2460,
+    "week52_low": 264.20,
+    "week52_high": 361.80,
+    "wacc": 0.0891,
+    "terminal_growth": 0.0250,
+    "market_cap_eur_m": 23374.3,
+    "headline_core_ev_eur_m": 2335.7,
+    "advance_adjusted_core_ev_eur_m": 8994.7,
+    "thales_stake_net_eur_m": 11132.2,
+    "available_cash_eur_m": 10099.0,
+    "net_customer_advance_float_eur_m": 6659.0
+  }
+}

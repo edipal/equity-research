@@ -1,0 +1,121 @@
+PEPSICO, INC. (NASDAQ: PEP) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 22
+============================================================================================
+
+01. chart_01_stock_price_performance.png (428.9 KB)
+    Title:   24-Month Indexed Price Performance
+    Section: Page 1 Summary
+    Source:  Yahoo Finance (2026-11-27)
+
+02. chart_02_revenue_and_growth.png (268.6 KB)
+    Title:   Consolidated Revenue & YoY Growth
+    Section: Financial Analysis
+    Source:  PEP 10-K/10-Q & Financial Model
+
+03. chart_03_revenue_by_product_stacked_area.png (224.2 KB)
+    Title:   Revenue by Reportable GAAP Segment (Stacked Area)
+    Section: Financial Analysis (Core ⭐)
+    Source:  PEP 10-K Note 1 & Revenue Model
+
+04. chart_04_revenue_by_geography_stacked_bar.png (258.1 KB)
+    Title:   Revenue by Geography & International Mix Shift
+    Section: Financial Analysis (Core ⭐)
+    Source:  PEP 10-K Note 1 & Revenue Model
+
+05. chart_05_segment_margin_comparison.png (221.9 KB)
+    Title:   Segment GAAP Operating Margin Comparison
+    Section: Company & Segment Analysis
+    Source:  PEP 10-K & Q3 2026 10-Q
+
+06. chart_06_q3_2026_organic_volume_vs_price.png (245.2 KB)
+    Title:   9M FY2026 Organic Growth: Volume vs Pricing
+    Section: Company & Segment Analysis
+    Source:  Q3 FY2026 10-Q Table 64
+
+07. chart_07_beverages_vs_convenient_foods_mix.png (184.9 KB)
+    Title:   Dual-Engine Foods vs Beverages Portfolio Mix
+    Section: Company Overview
+    Source:  FY2025 10-K Note 1 Table 42
+
+08. chart_08_gross_margin_trajectory.png (208.8 KB)
+    Title:   Gross Profit & Gross Margin Trajectory
+    Section: Financial Analysis
+    Source:  PEP 10-K & Income Statement
+
+09. chart_09_ebit_ebitda_margins.png (291.4 KB)
+    Title:   GAAP EBIT & EBITDA Margin Trajectory
+    Section: Financial Analysis
+    Source:  PEP 10-K & Income Statement
+
+10. chart_10_eps_and_dividend_king.png (215.7 KB)
+    Title:   GAAP EPS, Core EPS & Dividend Per Share
+    Section: Financial Analysis
+    Source:  PEP 10-K & Income Statement
+
+11. chart_11_fcf_and_capex_normalization.png (280.7 KB)
+    Title:   FCF Inflection, CapEx Normalization & Dividend Coverage
+    Section: Cash Flow & Capital Allocation
+    Source:  PEP 10-K & Cash Flow Statement
+
+12. chart_12_cash_returns_allocation.png (191.8 KB)
+    Title:   Capital Allocation (Dividends, Buybacks, CapEx)
+    Section: Cash Flow & Capital Allocation
+    Source:  PEP 10-K & Cash Flow Statement
+
+13. chart_13_working_capital_cycle.png (194.7 KB)
+    Title:   Working Capital Days & Negative Cash Conversion Cycle
+    Section: Balance Sheet & Liquidity
+    Source:  PEP 10-K & Balance Sheet
+
+14. chart_14_debt_maturity_schedule.png (288.3 KB)
+    Title:   Debt Maturity Schedule & Net Leverage
+    Section: Balance Sheet & Liquidity
+    Source:  FY2025 10-K Note 8 & Balance Sheet
+
+15. chart_15_scenario_revenue_ebit.png (317.3 KB)
+    Title:   Bear / Base / Bull Scenario Valuation & Drivers
+    Section: Scenario Analysis
+    Source:  PEP Model Scenarios Tab
+
+16. chart_16_competitive_margin_vs_growth.png (201.7 KB)
+    Title:   Competitive Gross & EBITDA Margin Benchmark
+    Section: Competitive Landscape
+    Source:  Comparable Companies Tab
+
+17. chart_17_wacc_and_capital_structure.png (250.3 KB)
+    Title:   Gross-Cap WACC Build & Capital Structure
+    Section: Valuation Analysis
+    Source:  PEP Model WACC Tab
+
+18. chart_28_dcf_sensitivity_heatmap.png (251.0 KB)
+    Title:   DCF Sensitivity 5x5 Heatmap (WACC x g)
+    Section: Valuation Analysis (Core ⭐)
+    Source:  PEP Model DCF Sensitivity
+
+19. chart_29_dcf_value_bridge_waterfall.png (171.5 KB)
+    Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Source:  PEP Model DCF Tab
+
+20. chart_30_comps_growth_vs_multiple.png (198.1 KB)
+    Title:   Peer Valuation Scatter: EBITDA Margin vs EV/EBITDA
+    Section: Valuation Analysis
+    Source:  Comparable Companies Tab
+
+21. chart_31_peer_multiples_comparison.png (243.7 KB)
+    Title:   Peer Multiples Bar Chart (EV/EBITDA & Fwd P/E)
+    Section: Valuation Analysis
+    Source:  Comparable Companies Tab
+
+22. chart_32_valuation_football_field.png (273.8 KB)
+    Title:   Valuation Football Field Summary
+    Section: Valuation Analysis (Core ⭐)
+    Source:  PEP Model Valuation Summary
+
+============================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort / LTV-CAC / ARR charts: Not applicable to CPG beverages & convenient foods.
+- Private funding rounds / cap table charts: Public mega-cap issuer since 1919/1965.
+- Precedent M&A transactions multiples chart: Assigned 0% weight (takeover implausible at $235B EV).
+- Sub-brand retail velocity share charts: Exact Nielsen/Circana SKU-level shares are not disclosed in SEC filings.

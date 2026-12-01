@@ -1,0 +1,110 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+NOVARTIS AG (NYSE: NVS / SIX: NOVN.SW) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Total Charts Generated: 20 (300 DPI PNG)
+===============================================================================================
+
+Figure  1 | chart_01_stock_price_performance.png
+          Title:   Novartis AG (NYSE: NVS) 24-Month Stock Price & Relative Performance vs. S&P 500 and XLV
+          Section: Page 1 Tear Sheet
+          Source:  Yahoo Finance (2024-11-27 to 2026-11-27 close), internal draft model.
+
+Figure  2 | chart_02_revenue_trajectory_growth.png
+          Title:   Novartis AG Consolidated Net Sales ($B) & YoY Growth Trajectory (FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2025 Form 20-F (filed 2026-02-04), Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+
+Figure  3 | chart_03_revenue_by_product_stacked_area.png
+          Title:   Novartis AG Net Sales by Therapeutic Area & Established Brands (Stacked Area, FY23A–FY30E)
+          Section: Company 101 / Revenue Model
+          Source:  Novartis FY2025 Form 20-F Note 4, Q3 2026 Form 6-K Note 9 (2026 Reclassified Basis), internal draft model [ASSUMPTION].
+
+Figure  4 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:   Novartis AG Net Sales by Geographic Region (Stacked Bar, FY23A–FY30E)
+          Section: Company 101 / Revenue Model
+          Source:  Novartis FY2025 Form 20-F Note 4, Q3 2026 Form 6-K Note 9, internal draft model [ASSUMPTION].
+
+Figure  5 | chart_05_priority_brands_vs_peak_guidance.png
+          Title:   Nine De-Risked Priority Franchises vs. FY2030E Base Model and Upgraded Nov 2026 Peak Guidance
+          Section: Products & Pipeline
+          Source:  Novartis Form 6-K (2026-11-19 Meet Novartis Management; *upgraded peak guidance), Q3 2026 6-K, draft model [ASSUMPTION].
+
+Figure  6 | chart_06_loe_cliff_replacement_bridge.png
+          Title:   Novartis AG FY2025A–FY2030E Patent Cliff Erosion vs. Growth Brand Replacement Waterfall ($B)
+          Section: Investment Thesis
+          Source:  Novartis FY2025 Form 20-F Note 4, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+
+Figure  7 | chart_07_top_growth_brands_trajectory.png
+          Title:   Top Six In-Market Growth Franchises Multi-Year Trajectory (FY23A–FY30E)
+          Section: Products & Pipeline
+          Source:  Novartis FY2025 Form 20-F Note 4, Q3 2026 Form 6-K Note 9, internal draft model [ASSUMPTION].
+
+Figure  8 | chart_08_gross_and_operating_margins.png
+          Title:   Novartis AG Gross, IFRS EBITDA, Non-IFRS Core Operating, and Statutory IFRS Operating Margins (FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2025 Form 20-F, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+
+Figure  9 | chart_09_opex_intensity_leverage.png
+          Title:   Operating Expense Intensity: SG&A, IFRS R&D, and Embedded SBC (% of Net Sales, FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2025 Form 20-F, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+
+Figure 10 | chart_10_ifrs_vs_core_eps_trajectory.png
+          Title:   Statutory IFRS Diluted EPS vs. Non-IFRS Core Diluted EPS & USD Dividend per Share (FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2025 Form 20-F Note 7, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+
+Figure 11 | chart_11_fcf_and_conversion_profile.png
+          Title:   Operating Cash Flow, Novartis Non-IFRS Free Cash Flow & Adjusted FCF Trajectory (FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2025 Form 20-F, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+
+Figure 12 | chart_12_capital_allocation_2023_2026.png
+          Title:   Novartis AG Capital Allocation Mix: Dividends, Buybacks, Organic CapEx/Intangibles & M&A (FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2025 Form 20-F, Q3 2026 Form 6-K Note 3, internal draft model [ASSUMPTION].
+
+Figure 13 | chart_13_balance_sheet_deleveraging.png
+          Title:   Gross Debt, Net Debt, Liquidity ($B) & Net Debt / Core EBITDA Trajectory (FY23A–FY30E)
+          Section: Financial Analysis
+          Source:  Novartis FY2024/FY2025 Form 20-F, Q3 2026 Form 6-K (p. 51), internal draft model [ASSUMPTION].
+
+Figure 14 | chart_14_scenario_revenue_and_core_ebit.png
+          Title:   Bear / Base / Bull Scenario Revenue Trajectory & Implied Share Price Distribution
+          Section: Scenario Analysis
+          Source:  Audited 3-case Excel recalculations (Scenarios!Case = 1/2/3), internal draft model [ASSUMPTION].
+
+Figure 15 | chart_15_peer_margin_vs_growth_scatter.png
+          Title:   Global Large-Cap Biopharma Competitive Positioning: EBITDA Margin vs. Revenue Growth
+          Section: Competitive Landscape
+          Source:  Yahoo Finance (2026-11-27 close), Novartis Q3 2026 Form 6-K, internal draft model.
+
+Figure 16 | chart_16_peer_ev_ebitda_comparison.png
+          Title:   Trading Comparables: LTM EV / EBITDA Multiples Across 10 Global Biopharma Peers vs. NVS
+          Section: Valuation Analysis
+          Source:  Yahoo Finance (2026-11-27 close), Novartis Q3 2026 Form 6-K, internal draft model.
+
+Figure 17 | chart_17_peer_forward_pe_and_yield.png
+          Title:   Trading Comparables: Forward P/E (NTM) and Dividend Yield Across Global Biopharma Peers
+          Section: Valuation Analysis
+          Source:  Yahoo Finance (2026-11-27 close), Novartis FY2025/FY2026E dividend policy, internal draft model.
+
+Figure 18 | chart_18_dcf_ufcf_and_ev_bridge.png
+          Title:   DCF Valuation Build: 5-Year Explicit UFCF Discounting & Enterprise-to-Equity Value Bridge
+          Section: Valuation Analysis
+          Source:  Internal draft model (NVS_Financial_Model_2026-11-30.xlsx, DCF tab; *Net Debt + NCI − Associates) [ASSUMPTION].
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png
+          Title:   DCF 2-Way Sensitivity Heatmap: Implied Share Price Across WACC (6.61%–8.61%) & Terminal Growth g (1.50%–3.50%)
+          Section: Valuation Analysis
+          Source:  Live-formula 5×5 sensitivity grid (NVS_Financial_Model_2026-11-30.xlsx, DCF!C50:G54) [ASSUMPTION].
+
+Figure 20 | chart_32_valuation_football_field.png
+          Title:   Novartis AG Valuation Football Field: DCF, Trading Comps, Scenario & 52-Week Trading Ranges
+          Section: Valuation Analysis
+          Source:  NVS_Financial_Model_2026-11-30.xlsx (Valuation Summary tab), Yahoo Finance (2026-11-27) [ASSUMPTION].
+
+===============================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- SaaS/subscription cohort retention & LTV/CAC charts: Not applicable to prescription pharmaceuticals.
+- Precedent M&A multiples scatter chart: Omitted from PT weighting (0% weight; Novartis $292B Mkt Cap is an acquirer, not a takeover target).
+- Sub-country patient-level script cohorts: Not disclosed in Form 20-F / Form 6-K filings; omitted per no-fabrication guardrail.

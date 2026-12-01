@@ -1,0 +1,53 @@
+DASSAULT AVIATION S.A. (Euronext Paris: AM.PA) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+Total Generated Charts: 20
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png | Section: Page 1 Summary | 2673x1449 px (261 KB)
+    Description: 24M AM.PA share price vs. €377.00 12M Target Price (Yahoo Finance through 2026-11-27)
+ 2. chart_02_revenue_and_growth.png | Section: Financial Performance | 2673x1508 px (310 KB)
+    Description: Consolidated IFRS revenue (€B) & YoY growth trajectory FY22A–FY30E
+ 3. chart_03_revenue_by_product_stacked_area.png | Section: Financial Performance [CORE] | 2674x1508 px (253 KB)
+    Description: Revenue by activity (Defense Export, Defense France, Falcon) stacked area
+ 4. chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Performance [CORE] | 2774x1508 px (276 KB)
+    Description: Revenue by geography (Export vs. France) stacked bar with Export % overlay
+ 5. chart_05_aircraft_deliveries_ramp.png | Section: Company 101 / Ops | 2674x1508 px (191 KB)
+    Description: Rafale (Export/France) and Falcon annual aircraft delivery ramp FY22A–FY30E
+ 6. chart_06_order_intake_and_backlog.png | Section: Company 101 / Ops | 2672x1508 px (297 KB)
+    Description: Order intake vs. IFRS 15 ending backlog trajectory FY22A–FY30E
+ 7. chart_07_backlog_composition_h1_2026.png | Section: Company 101 / Ops | 2733x1391 px (281 KB)
+    Description: €45.4B H1 2026 firm backlog mix (208 Rafales + 83 Falcons) & Note 24 maturity schedule
+ 8. chart_08_shareholder_ownership_governance.png | Section: Management & Governance | 2556x1359 px (202 KB)
+    Description: Share capital vs. voting rights ownership structure (GIMD, Float, Airbus)
+ 9. chart_10_gross_and_ebit_margin_bridge.png | Section: Financial Performance | 2791x1508 px (295 KB)
+    Description: Core Gross, EBITDA, and EBIT margin progression FY22A–FY30E (ex-Thales)
+10. chart_11_rd_intensity_and_operating_leverage.png | Section: Financial Performance | 2674x1478 px (321 KB)
+    Description: Self-financed R&D tapering post-Falcon 10X maiden flight vs. Core EBIT margin
+11. chart_12_fcf_and_nwc_advance_unwind.png | Section: Financial Performance | 2674x1508 px (236 KB)
+    Description: CFO, explicit customer-advance ΔNWC unwind, and Levered FCF FY22A–FY30E
+12. chart_13_available_cash_vs_customer_advance_float.png | Section: Balance Sheet / Float | 3075x1478 px (206 KB)
+    Description: Decomposition of €10.1B cash into €6.66B customer-advance float & €3.46B surplus cash
+13. chart_14_scenario_revenue_and_ebit.png | Section: Scenario Analysis | 2786x1420 px (389 KB)
+    Description: Bear/Base/Bull Revenue and Core EBIT trajectories FY26E–FY30E
+14. chart_15_thales_book_vs_mtm_and_earnings_mix.png | Section: Thales / SOTP Analysis | 2792x1420 px (295 KB)
+    Description: Thales 26.59% stake Book vs. MTM valuation & Core vs. Thales IFRS Net Income mix
+15. chart_16_eps_ifrs_vs_adjusted.png | Section: Financial Performance | 2969x1478 px (221 KB)
+    Description: Explicit GAAP/IFRS vs. Adjusted Non-IFRS Diluted EPS & DPS reconciliation
+16. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation [CORE] | 2315x1567 px (252 KB)
+    Description: 5x5 live-formula DCF sensitivity heatmap (WACC x Terminal g, €/share)
+17. chart_29_sotp_and_dcf_value_bridge_waterfall.png | Section: Valuation | 2733x1508 px (202 KB)
+    Description: Per-share DCF equity bridge waterfall (Core EV + Net Thales + Cash - Advance Reserve - Debt)
+18. chart_30_comps_margin_vs_multiple_scatter.png | Section: Valuation / Comps | 2674x1567 px (232 KB)
+    Description: EBITDA Margin vs. EV/EBITDA scatter across 9 peers & AM.PA (Headline vs. Adv-Adj)
+19. chart_31_peer_ev_ebitda_comparison.png | Section: Valuation / Comps | 2733x1478 px (203 KB)
+    Description: Ranked LTM EV/EBITDA and Forward P/E comparison across 9 peers and AM.PA
+20. chart_32_valuation_football_field.png | Section: Valuation [CORE] | 3135x1508 px (275 KB)
+    Description: Valuation Football Field showing DCF, SOTP, Exit Multiple, Scenarios, 52W, Spot & €377 Target
+
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohorts / SaaS ARR / Churn / CAC: Not applicable (aerospace & defense prime contractor).
+- Quarterly Sub-Geographic Revenue Split (Country-by-Country): Dassault Note 15 discloses France vs. Export only (with >5% country flags for US, Egypt, Indonesia, India).
+- Debt Maturity Schedule Chart: Omitted as Dassault Aviation carries €0M bank/bond debt (€185M IFRS 16 leases + €16M locked-in profit-sharing only).
+- Street Analyst Target Distribution: Omitted due to absence of licensed Bloomberg/FactSet consensus distribution feed.

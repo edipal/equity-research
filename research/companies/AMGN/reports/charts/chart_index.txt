@@ -1,0 +1,94 @@
+AMGEN INC. (NASDAQ: AMGN) — CHART INDEX (TASK 4 DELIVERABLE)
+Generated: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI | Total Charts: 21
+================================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_1y.png
+    Section : Page 1 Summary
+    Caption : Figure 1 — AMGN 12-Month Share Price Performance vs. Moving Averages & 12M Target
+    Source  : Yahoo Finance (daily closes through 2026-11-27) & Analyst Estimates [ASSUMPTION]. (2728x1446px, 279 KB)
+02. chart_02_relative_performance_1y.png
+    Section : Page 1 / Market
+    Caption : Figure 2 — 12-Month Relative Stock Performance (Rebased to 100)
+    Source  : Yahoo Finance daily closing prices through 2026-11-27. (2730x1446px, 433 KB)
+03. chart_03_revenue_by_product_stacked_area.png
+    Section : Financial Analysis (Core ⭐)
+    Caption : Figure 3 — Revenue by Commercial Pillar & Pipeline (Stacked Area, FY2023A–FY2030E)
+    Source  : FY2025 10-K Note 3, Q3 2026 10-Q Note 3 & AMGN Financial Model [ASSUMPTION]. (2818x1564px, 257 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Section : Financial Analysis (Core ⭐)
+    Caption : Figure 4 — Revenue by Geography: U.S. vs. ROW (Stacked Bar, FY2023A–FY2030E)
+    Source  : FY2025 10-K Note 3, Q3 2026 10-Q Note 3 & AMGN Financial Model [ASSUMPTION]. (2728x1505px, 194 KB)
+05. chart_05_growth_engines_vs_loe_bridge.png
+    Section : Company 101 / Products
+    Caption : Figure 5 — Core Growth Engines & Pipeline vs. LOE/IRA Erosion (FY2025A–FY2030E)
+    Source  : FY2025 10-K Note 3 & AMGN Financial Model (Base Case) [ASSUMPTION]. (2728x1505px, 218 KB)
+06. chart_06_q3_2026_product_growth_bars.png
+    Section : Company 101 / Products
+    Caption : Figure 6 — Q3 2026 YoY Product Sales Growth & Revenue Scale
+    Source  : Amgen Inc. Q3 2026 Earnings Release (2026-11-03) & Q3 2026 Form 10-Q Note 3. (2737x1742px, 282 KB)
+07. chart_07_quarterly_inflection_2025_2026.png
+    Section : Financial Performance
+    Caption : Figure 7 — Quarterly Revenue & GAAP Operating Margin Inflection (Q1 2025 – Q3 2026)
+    Source  : Amgen Inc. FY2025 Form 10-K & Q1–Q3 2026 Form 10-Q SEC filings. (2668x1444px, 230 KB)
+08. chart_08_revenue_and_growth_trajectory.png
+    Section : Financial Projections
+    Caption : Figure 8 — Consolidated Total Revenue & YoY Growth (FY2021A–FY2030E)
+    Source  : SEC XBRL FY2021–FY2025 10-Ks & AMGN Financial Model (Base Case) [ASSUMPTION]. (2788x1505px, 286 KB)
+09. chart_09_margin_expansion_convergence.png
+    Section : Financial Projections
+    Caption : Figure 9 — Profitability Margins: Gross, GAAP EBIT, GAAP EBITDA & Non-GAAP Operating
+    Source  : FY2025 10-K, Q3 2026 10-Q Note 8 & AMGN Financial Model [ASSUMPTION]. (2790x1504px, 329 KB)
+10. chart_10_intangible_amort_stepdown.png
+    Section : Financial Projections
+    Caption : Figure 10 — Acquired Intangible Amortization Schedule & GAAP vs. Non-GAAP EPS
+    Source  : Q3 2026 Form 10-Q Note 8 Schedule & AMGN Financial Model [ASSUMPTION]. (3015x1445px, 277 KB)
+11. chart_11_rd_and_sbc_intensity.png
+    Section : Financial Analysis
+    Caption : Figure 11 — R&D Expense ($B & % of Revenue) and Stock-Based Compensation Intensity
+    Source  : FY2025 10-K, Q3 2026 10-Q & AMGN Financial Model [ASSUMPTION]. (2728x1444px, 248 KB)
+12. chart_12_fcf_and_conversion.png
+    Section : Cash Flow Analysis
+    Caption : Figure 12 — Operating Cash Flow, Capital Expenditures & Levered Free Cash Flow
+    Source  : FY2025 10-K, Q3 2026 10-Q & AMGN Financial Model [ASSUMPTION]. (2788x1504px, 255 KB)
+13. chart_13_deleveraging_and_debt_profile.png
+    Section : Balance Sheet & Credit
+    Caption : Figure 13 — Post-Horizon Balance Sheet Repair: Debt, Cash & Net Leverage
+    Source  : FY2025 10-K, Q3 2026 10-Q Note 9 & AMGN Financial Model [ASSUMPTION]. (2788x1504px, 275 KB)
+14. chart_14_debt_maturity_wall.png
+    Section : Balance Sheet & Credit
+    Caption : Figure 14 — Senior Note Maturity Wall ($55.8B Principal, Q3 2026 10-Q Note 9)
+    Source  : Amgen Inc. Q3 2026 Form 10-Q, Note 9 (Financing Arrangements, as of 2026-09-30). (2789x1415px, 187 KB)
+15. chart_15_capital_allocation_waterfall.png
+    Section : Cash Flow & Capital Allocation
+    Caption : Figure 15 — Capital Allocation: Dividends, Buybacks & Net Debt Paydown (FY21A–FY30E)
+    Source  : FY2025 10-K, Q3 2026 10-Q & AMGN Financial Model (Base Case) [ASSUMPTION]. (2788x1474px, 218 KB)
+16. chart_16_comps_growth_vs_multiple.png
+    Section : Valuation — Comparable Companies
+    Caption : Figure 16 — Peer Benchmarking: EBITDA Margin vs. EV/LTM EBITDA (9 Peers + AMGN)
+    Source  : Yahoo Finance (2026-11-27/30) & AMGN Financial Model (Comparable Companies tab). (2703x1505px, 215 KB)
+17. chart_17_peer_forward_pe_and_ev_ebitda.png
+    Section : Valuation — Comparable Companies
+    Caption : Figure 17 — Peer Multiples: Forward P/E & EV/LTM EBITDA vs. Peer Medians
+    Source  : Yahoo Finance (2026-11-27/30) & AMGN Financial Model (Comparable Companies tab). (3030x1505px, 234 KB)
+18. chart_28_dcf_sensitivity_heatmap.png
+    Section : Valuation — DCF (Core ⭐)
+    Caption : Figure 28 — DCF Perpetuity 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth g)
+    Source  : AMGN Financial Model (DCF Tab, Live SUMPRODUCT Grid; EOY t=5.0) [ASSUMPTION]. (2362x1623px, 256 KB)
+19. chart_29_dcf_exit_mult_heatmap.png
+    Section : Valuation — DCF
+    Caption : Figure 29 — DCF Exit Multiple 5x5 Sensitivity Heatmap (WACC vs. Exit EV/EBITDA)
+    Source  : AMGN Financial Model (DCF Tab, Live SUMPRODUCT Grid; EOY t=5.0) [ASSUMPTION]. (2395x1623px, 265 KB)
+20. chart_30_scenario_and_irs_payoff.png
+    Section : Valuation — Scenarios & Risks
+    Caption : Figure 30 — Bear/Base/Bull Payoff Profile & IRS Tax Court Sensitivity
+    Source  : AMGN Financial Model (Scenarios & Valuation Summary tabs) & Q3 2026 10-Q Note 4 [ASSUMPTION]. (3005x1475px, 315 KB)
+21. chart_32_valuation_football_field.png
+    Section : Valuation Summary (Core ⭐)
+    Caption : Figure 32 — Valuation Football Field Across DCF, Trading Comps & Market References
+    Source  : AMGN Financial Model (Valuation Summary Tab) & Yahoo Finance (2026-11-27) [ASSUMPTION]. (2860x1564px, 314 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / ARR / LTV-CAC Charts: Not applicable / not disclosed — Amgen is a commercial biopharmaceutical company selling biologics through three pharmaceutical wholesalers (77% of gross sales) rather than a subscription SaaS business.
+- Precedent M&A Football Field Bar: Omitted from weighted valuation (0% weight) because Amgen ($260B market cap) is a strategic acquirer rather than a takeover target.
+- Private Funding / Venture Round Timeline: Not applicable — Amgen has been publicly traded on NASDAQ since 1983.
