@@ -1,0 +1,96 @@
+CLOUDFLARE, INC. (NYSE: NET) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 21 (All 4 Core Priority Charts Included)
+==========================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title: Stock Price Performance & Relative Indexing
+    Notes: 2-year NET price vs $135 Target Price and indexed performance vs S&P 500 and IGV.
+
+02. chart_02_revenue_trajectory_growth.png
+    Title: Revenue Trajectory & YoY Growth
+    Notes: FY22A-FY30E revenue ($M) bars and YoY growth (%) line with forecast shading.
+
+03. chart_03_revenue_by_customer_tier_stacked_area.png
+    Title: Revenue by Customer Tier (Stacked Area)
+    Notes: CORE PRIORITY CHART: Large Enterprise (>$100K) vs Self-Serve/SMB stacked area FY22A-FY30E.
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title: Revenue by Geography (Stacked Bar)
+    Notes: CORE PRIORITY CHART: US, EMEA, APAC, Other geographic revenue stacked bar FY22A-FY30E.
+
+05. chart_05_large_customers_dbnr.png
+    Title: Large Customers & DBNR
+    Notes: Large enterprise customer count (>$100K) bars and Dollar-Based Net Retention (%) line.
+
+06. chart_06_rpo_crpo_growth.png
+    Title: RPO & Current RPO Trajectory
+    Notes: Current RPO and Non-Current RPO backlog ($M) through Q3 26A and FY30E.
+
+07. chart_07_gross_margin_compression_recovery.png
+    Title: GAAP Gross Margin Trajectory
+    Notes: GAAP gross margin trend highlighting 610 bps compression from FY24A to Q3 26A and modeled recovery.
+
+08. chart_08_opex_leverage_breakdown.png
+    Title: GAAP Operating Expense Leverage
+    Notes: Stacked GAAP S&M, R&D, G&A, and Restructuring % of revenue FY22A-FY30E.
+
+09. chart_09_gaap_vs_nongaap_ebit_bridge.png
+    Title: GAAP vs Non-GAAP Operating Margin & SBC
+    Notes: Side-by-side GAAP EBIT margin, Non-GAAP EBIT margin, and SBC % of revenue FY22A-FY30E.
+
+10. chart_10_sbc_dilution_analysis.png
+    Title: SBC Expense vs GAAP Operating Income
+    Notes: Grouped bar comparison of SBC ($M) vs GAAP Operating Income ($M) FY22A-FY30E.
+
+11. chart_11_cfo_capex_fcf.png
+    Title: CFO, Total CapEx & Free Cash Flow
+    Notes: Grouped CFO, Total CapEx, and Company-Defined FCF ($M) with FCF Margin (%) line.
+
+12. chart_12_capex_intensity_breakdown.png
+    Title: Network CapEx & Capitalized Software
+    Notes: Stacked PP&E CapEx and Capitalized Software ($M) with total CapEx % of revenue.
+
+13. chart_13_balance_sheet_liquidity_debt.png
+    Title: Balance Sheet Liquidity & Debt Maturity Wall
+    Notes: Q3 26A Cash/STI vs Convertible Debt and 2030/2031 maturity wall with Capped Call caps.
+
+14. chart_14_scenario_revenue_paths.png
+    Title: Scenario Revenue Trajectories
+    Notes: Bear, Base, and Bull 5-year revenue trajectories FY25A-FY30E.
+
+15. chart_15_scenario_gaap_ebit_margins.png
+    Title: Scenario GAAP Operating Margins
+    Notes: Bear, Base, and Bull GAAP operating margin expansion FY25A-FY30E with SBC expensed.
+
+16. chart_16_peer_ev_ntm_revenue.png
+    Title: Peer EV / NTM Revenue Comparison
+    Notes: Horizontal bar comparison of NET (28.2x) vs 9 cybersecurity/edge-cloud peers and 10.1x median.
+
+17. chart_17_peer_rule_of_40_scatter.png
+    Title: Rule of 40 vs EV/NTM Revenue Scatter
+    Notes: Regression scatter proving NET's extreme valuation premium relative to Rule of 40 peers.
+
+18. chart_18_dcf_ufcf_waterfall.png
+    Title: DCF Enterprise-to-Equity Bridge
+    Notes: Side-by-side Perpetuity DCF ($29.11) and Exit Multiple DCF ($102.28) enterprise-to-equity bridges.
+
+19. chart_19_reverse_dcf_gap.png
+    Title: Reverse DCF Expectations Gap
+    Notes: Model Bear/Base/Bull FY30E Revenue & GAAP EBITDA vs Market-Implied requirements at $296.79.
+
+20. chart_28_dcf_sensitivity_heatmap.png
+    Title: DCF Dual 5x5 Sensitivity Heatmaps
+    Notes: CORE PRIORITY CHART: 5x5 WACC x Terminal g and 5x5 WACC x Exit Multiple heatmaps (float $0.00 formatting).
+
+21. chart_32_valuation_football_field.png
+    Title: Valuation Football Field
+    Notes: CORE PRIORITY CHART: Horizontal valuation range comparison with $135.00 Target and $296.79 Current Price markers.
+
+==========================================================================================
+OMISSIONS LOG (NO-FABRICATION POLICY):
+- Standalone Act 1 / Act 2 / Act 3 / Act 4 product-line dollar revenue breakdown omitted because
+  Cloudflare reports a single operating segment under ASC 280 without product-line revenue disaggregation
+  in SEC Forms 10-K/10-Q. Replaced with disclosed Customer Tier (chart_03) and Geography (chart_04) builds.
+- Precedent M&A Transaction Multiples chart omitted because co-founders control 52.4% voting power
+  (plus June 2026 Class C Split approval), making hostile M&A non-actionable (0% valuation weight).

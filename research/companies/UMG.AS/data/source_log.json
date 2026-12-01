@@ -1,0 +1,93 @@
+{
+  "ticker": "UMG.AS",
+  "company_name": "Universal Music Group N.V.",
+  "exchange": "Euronext Amsterdam",
+  "reporting_standard": "IFRS (EU-endorsed)",
+  "currency": "EUR",
+  "sec_filer": false,
+  "report_date": "2026-11-30",
+  "valuation_date": "2026-11-27",
+  "market_snapshot": {
+    "close_price_eur": 17.44,
+    "week_52_low_eur": 13.92,
+    "week_52_high_eur": 22.64,
+    "eur_usd_fx": 1.0972,
+    "usd_jpy_fx": 159.28,
+    "germany_10y_bund_yield_pct": 3.27,
+    "us_10y_treasury_yield_pct": 4.94,
+    "yfinance_beta_5y": 0.761,
+    "basic_shares_outstanding_m": 1798.2,
+    "rsu_psu_dilutive_shares_m": 15.0,
+    "pso_options_m": 9.235,
+    "pso_waep_eur": 20.61,
+    "tsm_diluted_shares_m": 1813.2
+  },
+  "primary_sources": [
+    {
+      "id": "UMG_AR2025",
+      "title": "Universal Music Group N.V. Annual Report 2025 (Audited IFRS)",
+      "date": "2026-03-26",
+      "url": "https://assets.ctfassets.net/e66ejtqbaazg/7HObJrt5UDQfjjfKYN454B/201bf057190c5ed4ee185b04a34ec095/UMG_2025_Annual_Report.pdf"
+    },
+    {
+      "id": "UMG_AR2024",
+      "title": "Universal Music Group N.V. Annual Report 2024 (Audited IFRS)",
+      "date": "2025-03-21",
+      "url": "https://assets.ctfassets.net/e66ejtqbaazg/3lVdyJmpf8DQTPMRcxChSQ/80752d027f61e3846f4b5e2a5a62a958/UMG_2024_Annual_Report.pdf"
+    },
+    {
+      "id": "UMG_H1_2026",
+      "title": "Universal Music Group N.V. Half Year Results 2026 — Interim Financial Review & Unaudited Condensed Consolidated Interim Financial Statements (as of June 30, 2026)",
+      "date": "2026-07-30",
+      "url": "https://assets.ctfassets.net/e66ejtqbaazg/28XlANhOkocrrvfg9RwMd2/6bc5080380a37c8f3d0d9843ee5a084a/UMG_Half_Year_Results_2026.pdf"
+    },
+    {
+      "id": "UMG_Q3_2026_PR",
+      "title": "Universal Music Group N.V. Reports Financial Results for the Third Quarter and Nine Months Ended September 30, 2026",
+      "date": "2026-10-29",
+      "url": "https://www.prnewswire.com/news-releases/universal-music-group-nv-reports-financial-results-for-the-third-quarter-and-nine-months-ended-september-30-2026-302924002.html"
+    },
+    {
+      "id": "UMG_FY25_PR",
+      "title": "Universal Music Group N.V. Reports Financial Results for the Fourth Quarter and Full Year Ended December 31, 2025",
+      "date": "2026-03-05",
+      "url": "https://www.prnewswire.com/news-releases/universal-music-group-nv-reports-financial-results-for-the-fourth-quarter-and-full-year-ended-december-31-2025-302705513.html"
+    },
+    {
+      "id": "UMG_FY23_PR",
+      "title": "Universal Music Group N.V. Reports Financial Results for the Fourth Quarter and Full Year Ended December 31, 2023",
+      "date": "2024-02-28",
+      "url": "https://assets.ctfassets.net/e66ejtqbaazg/1psEFHkZbqpN6GxbUUYhPL/eae1981f98c7c682e5d09a2b324e1df0/UMG_4Q___FY23_Press_Release.pdf"
+    },
+    {
+      "id": "UMG_SHAREHOLDERS",
+      "title": "Universal Music Group N.V. Major Shareholders Registry (UMG Investor Relations)",
+      "date": "2026-11-03",
+      "url": "https://investors.universalmusic.com/share-information/major-shareholders"
+    },
+    {
+      "id": "UMG_PERSHING_REJECT",
+      "title": "Universal Music Group N.V. Board of Directors Declines Unsolicited Pershing Square Proposal",
+      "date": "2026-05-29",
+      "url": "https://www.prnewswire.com/news-releases/universal-music-group-nv-board-of-directors-declines-unsolicited-pershing-square-proposal-302785944.html"
+    },
+    {
+      "id": "SP_GLOBAL_RATING",
+      "title": "S&P Global Ratings Research Update: Universal Music Group N.V. Affirmed 'A'",
+      "date": "2026-11-18",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3662839"
+    },
+    {
+      "id": "BUND_10Y",
+      "title": "Germany 10-Year Government Bond Yield (3.27% on November 27, 2026)",
+      "date": "2026-11-27",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    },
+    {
+      "id": "YFINANCE_LIVE",
+      "title": "Yahoo Finance (yfinance) Market & Peer Data Snapshot (UMG.AS, EURUSD=X, JPY=X, WMG, SPOT, SONY, LYV, NFLX, DIS, RBLX, SIRI)",
+      "date": "2026-11-27",
+      "url": "https://finance.yahoo.com/quote/UMG.AS/"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+GENERAL DYNAMICS CORPORATION (NYSE: GD) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Generated Charts: 22
+================================================================================================
+Filename                                         | Section                    | Title
+------------------------------------------------------------------------------------------------
+chart_01_stock_price_performance.png             | Page 1 Summary             | Figure 1 - GD 24-Month Stock Price Performance vs. S&P 500 [2933x1332, 363 KB] — Source: Yahoo Finance (2026-11-27)
+chart_02_revenue_and_growth.png                  | Financial Analysis         | Figure 2 - Consolidated Revenue & YoY Growth (FY22A-FY30E) [2688x1450, 298 KB] — Source: SEC 10-K / Draft Model
+chart_03_revenue_by_product_stacked_area.png     | Financial Analysis (CORE)  | Figure 3 - Revenue by Operating Segment (Stacked Area) [2747x1510, 216 KB] — Source: SEC 10-K Note O / Revenue Model
+chart_04_revenue_by_geography_stacked_bar.png    | Financial Analysis (CORE)  | Figure 4 - Revenue by Geography (Stacked Bar) [2747x1510, 227 KB] — Source: SEC 10-K Note O / Revenue Model
+chart_05_backlog_and_ecv_evolution.png           | Company 101 / Thesis       | Figure 5 - Record $220.3B Backlog & $270.7B ECV Surge by Segment [2688x1510, 239 KB] — Source: GD Q3 2026 ER Exhibit H
+chart_06_segment_operating_margins.png           | Financial Analysis         | Figure 6 - Segment Operating Margin Trajectories (FY22A-FY30E) [2688x1450, 258 KB] — Source: SEC 10-K / Revenue Model
+chart_07_gulfstream_deliveries_and_aero_margin.png | Company 101 / Aerospace    | Figure 7 - Gulfstream Deliveries & Aerospace Margin Inflection [2688x1451, 275 KB] — Source: GD ERs / Draft Model
+chart_08_revenue_by_customer_and_contract.png    | Company 101 / Customers    | Figure 8 - Revenue Mix by Customer & Contract Type [2705x1403, 234 KB] — Source: GD Q3 2026 Form 10-Q Note B
+chart_09_ebit_ebitda_margins.png                 | Financial Analysis         | Figure 9 - Consolidated Margin Progression (Gross, EBITDA, EBIT, Net) [2688x1450, 261 KB] — Source: Income Statement Tab
+chart_10_diluted_eps_and_dps.png                 | Financial Analysis         | Figure 10 - GAAP Diluted EPS & Dividend Aristocrat DPS [2688x1451, 255 KB] — Source: Income Statement Tab
+chart_11_fcf_and_conversion.png                  | Financial Analysis         | Figure 11 - CFO, CapEx, FCF & Net Income Conversion [2747x1480, 252 KB] — Source: Cash Flow Statement Tab
+chart_12_capex_and_rd_intensity.png              | Financial Analysis         | Figure 12 - Shipyard CapEx Intensity vs. R&D Intensity [2641x1362, 234 KB] — Source: CF & IS Tabs
+chart_13_balance_sheet_deleveraging.png          | Financial Analysis         | Figure 13 - Gross Debt, Cash & Net Debt/EBITDA Deleveraging [2805x1450, 268 KB] — Source: Balance Sheet Tab
+chart_14_debt_maturity_ladder.png                | Financial Analysis         | Figure 14 - Fixed-Rate Debt Maturity Schedule (2027-2050) [2732x1332, 190 KB] — Source: GD Q3 2026 Form 10-Q Note H
+chart_15_scenario_comparison.png                 | Scenario Analysis          | Figure 15 - Bear / Base / Bull Operating Outputs (FY30E) [2800x1343, 182 KB] — Source: Scenarios Tab
+chart_16_roic_and_roe_profile.png                | Financial Analysis         | Figure 16 - ROIC & ROE Progression vs. 8.25% WACC [2628x1362, 218 KB] — Source: Balance Sheet & WACC Tabs
+chart_28_dcf_sensitivity_heatmap.png             | Valuation Analysis (CORE)  | Figure 17 - DCF 5x5 Sensitivity Heatmap (WACC x Terminal g) [2382x1570, 261 KB] — Source: DCF Tab (Live SUMPRODUCT)
+chart_29_dcf_value_bridge_waterfall.png          | Valuation Analysis         | Figure 18 - DCF Enterprise-to-Equity Value Bridge Waterfall [2688x1451, 165 KB] — Source: DCF Tab
+chart_30_peer_multiples_comparison.png           | Valuation Analysis         | Figure 19 - Peer Trading Multiples Bar Chart (EV/EBITDA & Fwd P/E) [2866x1464, 217 KB] — Source: Comparable Companies Tab
+chart_31_peer_margin_vs_multiple_scatter.png     | Valuation Analysis         | Figure 20 - Peer Scatter: LTM EBITDA Margin vs. EV/EBITDA [2665x1451, 219 KB] — Source: Comparable Companies Tab
+chart_32_valuation_football_field.png            | Valuation Analysis (CORE)  | Figure 21 - Valuation Football Field ($363.36 Current vs. $377 PT) [2985x1510, 261 KB] — Source: Valuation Summary Tab
+chart_33_scenario_implied_prices.png             | Valuation Analysis         | Figure 22 - Bear / Base / Bull & Prob-Weighted Implied Share Prices [2628x1391, 183 KB] — Source: Valuation Summary Tab
+
+================================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort retention / ARR / LTV-CAC charts: Not applicable to Aerospace & Defense prime contractor (no SaaS cohort disclosures in Form 10-K).
+- Precedent M&A multiples bar chart: Omitted — no controlling M&A catalyst modeled (major defense prime consolidation constrained by DoW antitrust policy).
+- Historical 10Y daily NTM P/E multiple band: Omitted — paid consensus historical time-series feed (FactSet/Bloomberg) unavailable; 24M price performance vs. S&P 500 shown in Figure 1.

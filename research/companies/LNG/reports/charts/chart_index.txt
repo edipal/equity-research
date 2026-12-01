@@ -1,0 +1,30 @@
+CHENIERE ENERGY, INC. (NYSE: LNG) — CHART INDEX (300 DPI PNG)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+================================================================================================
+Total Charts Generated: 20
+
+01. chart_01_stock_price_performance.png | 2729x1625px (450 KB) | Section: Page 1 / Executive Summary | 2-Year Stock Price & Relative Performance vs. S&P 500 and XLE | Source: Yahoo Finance (2026-11-27)
+02. chart_02_revenue_and_growth.png | 2668x1507px (286 KB) | Section: Financial Analysis | Consolidated Revenue & YoY Growth Trajectory | Source: SEC 10-K/10-Q & Model
+03. chart_03_revenue_by_product_stacked_area.png | 2669x1507px (242 KB) | Section: Core Priority / Revenue Model | Core Revenue by Contract Stream (Stacked Area) | Source: 10-K/10-Q & Revenue Model
+04. chart_04_revenue_by_geography_stacked_bar.png | 2669x1507px (175 KB) | Section: Core Priority / Revenue Model | Revenue by Geography (Stacked Bar) | Source: FY2025 10-K Note 20 & Model
+05. chart_05_liquefaction_capacity_roadmap.png | 2730x1447px (178 KB) | Section: Company Overview / Growth | Liquefaction Capacity Buildout & Permitting Runway | Source: Q3 2026 8-K
+06. chart_06_lng_volumes_and_cargoes.png | 2668x1507px (241 KB) | Section: Revenue Model / KPIs | LNG Volumes Recognized (TBtu) & Exported Cargoes | Source: 10-K/10-Q & Revenue Model
+07. chart_07_realized_lng_pricing_spread.png | 2668x1447px (281 KB) | Section: Pricing & Contract Mix | Realized LT SPA vs. CMI Spot Pricing ($/MMBtu) | Source: 10-K/10-Q & Revenue Model
+08. chart_08_gaap_vs_adjusted_ebitda.png | 2669x1507px (198 KB) | Section: Profitability / Accounting | GAAP EBITDA vs. Consolidated Adjusted EBITDA & NPNS Convergence | Source: 10-K/8-K & Income Statement
+09. chart_09_ebitda_and_operating_margins.png | 2702x1447px (292 KB) | Section: Financial Analysis | Adjusted EBITDA & Normalized Operating Margin Trajectory | Source: Income Statement
+10. chart_10_net_income_and_diluted_eps.png | 2668x1477px (267 KB) | Section: Financial Analysis | GAAP Net Income Attributable to Cheniere & Diluted EPS | Source: Income Statement
+11. chart_11_cfo_capex_and_fcf_harvest.png | 2669x1507px (224 KB) | Section: Cash Flow & CapEx | Operating Cash Flow, Maintenance vs. Growth CapEx & FCF Harvest | Source: Cash Flow Statement
+12. chart_12_capital_allocation_shareholder_returns.png | 2668x1507px (253 KB) | Section: Capital Allocation | Share Repurchases, Dividends, NCI Distributions & Share Shrinkage | Source: Cash Flow & Income Statement
+13. chart_13_debt_maturity_and_leverage.png | 2839x1418px (292 KB) | Section: Balance Sheet & Credit | Debt Maturity Ladder & Net Leverage Trajectory | Source: Q3 2026 10-Q & Balance Sheet
+14. chart_14_scenario_ebitda_and_fcf_comparison.png | 2850x1448px (284 KB) | Section: Scenario Analysis | Bear / Base / Bull Adjusted EBITDA & Cumulative FCF | Source: Scenarios Tab
+15. chart_15_global_lng_market_supply_demand.png | 2695x1447px (186 KB) | Section: Industry & TAM | Global LNG Demand Trajectory & Cheniere Capacity Share | Source: Shell LNG Outlook & Q3 26 8-K
+16. chart_28_dcf_sensitivity_heatmap.png | 2281x1565px (273 KB) | Section: Core Priority / DCF Valuation | 5×5 DCF Sensitivity Heatmap (WACC × Terminal Growth g) | Source: DCF Tab
+17. chart_29_dcf_enterprise_to_equity_bridge.png | 2819x1477px (192 KB) | Section: DCF Valuation | DCF Enterprise-to-Equity Value Waterfall Bridge | Source: DCF Tab
+18. chart_30_cqp_nci_and_sotp_bridge.png | 2841x1478px (281 KB) | Section: NCI & SOTP Structural Analysis | CQP Market vs. Book NCI & Proportionate SOTP Per-Share Build | Source: Valuation Summary Tab
+19. chart_31_peer_comps_ev_ebitda_benchmark.png | 2810x1477px (227 KB) | Section: Comparable Companies | Peer EV / LTM EBITDA & Margin Benchmark | Source: Comparable Companies Tab
+20. chart_32_valuation_football_field.png | 2947x1566px (269 KB) | Section: Core Priority / Valuation Summary | Valuation Football Field ($/share) | Source: Valuation Summary Tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- SaaS / Consumer Unit Economics (ARR, Cohort Retention, CAC/LTV, R&D Intensity, S&M Efficiency): Not applicable to LNG liquefaction infrastructure.
+- Precedent M&A Transactions Valuation Bar: Omitted as primary valuation lens because no comparable $100B+ pure-play U.S. LNG export corporate buyout exists and M&A is not an active thesis catalyst.
+- Wall Street Consensus Target Distribution: Omitted because live third-party sell-side consensus distribution feed is not connected; valuation is strictly primary-filing and model-driven.

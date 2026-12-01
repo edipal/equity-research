@@ -1,0 +1,31 @@
+ARM HOLDINGS PLC (NASDAQ: ARM) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($171.55) | Target: $102.00 (SELL)
+Resolution: 300 DPI PNG | Font: Calibri | Source: ARM_Financial_Model_2026-11-30.xlsx & Primary Filings
+===============================================================================================
+Total Charts Generated: 20 (includes all 4 Core Priority charts: chart_03, chart_04, chart_28, chart_32)
+
+01. chart_01_stock_price_performance.png                     | Page 1 Tear Sheet          | Figure 1: Post-IPO Stock Price Performance vs. S&P 500 & SOX
+02. chart_02_total_revenue_growth.png                        | Financial Projections      | Consolidated Revenue & YoY Growth Trajectory (FY22A–FY31E)
+03. chart_03_revenue_by_product_stacked_area.png             | Revenue Model              | CORE PRIORITY: Revenue by Offering (Stacked Area, FY24A–FY31E)
+04. chart_04_revenue_by_geography_stacked_bar.png            | Revenue Model              | CORE PRIORITY: Revenue by Geography (Stacked Bar, FY24A–FY31E)
+05. chart_05_quarterly_revenue_progression.png               | Operating Momentum         | Quarterly Revenue Mix & ACV Progression (Q1 FY26A–Q3 FY27E)
+06. chart_06_related_party_concentration.png                 | Governance & Revenue Quality | Related-Party Revenue Concentration & SoftBank Contract Assets
+07. chart_07_gross_margin_mix_bridge.png                     | Margin Analysis            | Structural Gross Margin Dilution from Arm AGI CPU Mix Shift
+08. chart_08_opex_and_rd_intensity.png                       | Cost Structure             | GAAP R&D & SG&A Investment vs. Operating Leverage (FY22A–FY31E)
+09. chart_09_gaap_vs_nongaap_margin_gap.png                  | Profitability Quality      | GAAP vs. Non-GAAP Operating Margin & SBC Spread (FY22A–FY31E)
+10. chart_10_sbc_and_tax_withholding_cash_drain.png          | Earnings & Cash Quality    | SBC Expense vs. Cash Tax Withholding Outflows (FY24A–FY31E)
+11. chart_11_ebitda_and_net_income_trajectory.png            | Profitability              | GAAP EBITDA & GAAP Net Income Trajectory (FY22A–FY31E)
+12. chart_12_eps_gaap_vs_nongaap.png                         | Earnings Per Share         | GAAP vs. Non-GAAP Diluted EPS Trajectory (FY22A–FY31E)
+13. chart_13_cash_flow_and_capex_ramp.png                    | Cash Flow Analysis         | Operating Cash Flow, CapEx Ramp & SBC-Expensed DCF UFCF
+14. chart_14_balance_sheet_liquidity_and_contract_assets.png | Balance Sheet              | Net-Cash Liquidity Build vs. Receivables & Contract Assets
+15. chart_15_hyperscaler_share_and_ownership.png             | Moat & Governance          | Hyperscaler Server Share Inflection & SoftBank Ownership/Pledge
+16. chart_16_scenario_comparison.png                         | Scenario Analysis          | Bear / Base / Bull Scenario Valuation Comparison
+17. chart_17_peer_comps_ev_rev_vs_growth.png                 | Comparable Companies       | Peer Comps: EV/LTM Revenue vs. YoY Revenue Growth
+18. chart_18_peer_comps_margins_and_ebitda_mult.png          | Comparable Companies       | Peer Comps: EV/LTM GAAP EBITDA & EBITDA Margin
+19. chart_28_dcf_sensitivity_heatmap.png                     | Valuation Sensitivity      | CORE PRIORITY: Dual 5×5 DCF Sensitivity Heatmaps (WACC × g & Exit Mult)
+20. chart_32_valuation_football_field.png                    | Valuation Synthesis        | CORE PRIORITY: Valuation Football Field Summary
+
+Omitted Non-Disclosed Series (No-Fabrication Compliance):
+- Quarterly RPO & ATA/AFA License Count trends: Discontinued by Arm management beginning Q1 FY2027 (Q2 FY27 Shareholder Letter footnote 3).
+- Customer-level / End-market exact dollar splits (Smartphone vs. Cloud vs. Auto): Arm operates as a single reporting segment under ASC 280 and does not disclose exact end-market dollar revenue in Form 20-F.
+- Precedent M&A Transactions chart: Omitted (0% valuation weight; 86.4% SoftBank control & regulatory history make takeover implausible).

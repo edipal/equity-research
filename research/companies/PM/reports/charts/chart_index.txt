@@ -1,0 +1,30 @@
+PHILIP MORRIS INTERNATIONAL INC. (NYSE: PM) — CHART INDEX
+Report Date: 2026-11-30 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 20 (All 300 DPI PNG, verified with Pillow)
+
+=== GENERATED CHARTS ===
+01. chart_01_stock_price_performance.png | 2607x1389 px (356.2 KB) | Section: Page 1 Tearsheet | Source: Yahoo Finance daily closes through 2026-11-27
+02. chart_02_revenue_and_growth.png | 2668x1508 px (239.5 KB) | Section: Financial Analysis | Source: PMI FY21A-FY25A 10-K filings; FY26E-FY30E model [ASSUMPTION]
+03. chart_03_revenue_by_product_stacked_area.png | 2815x1567 px (222.9 KB) | Section: Core Priority — Revenue Model | Source: PMI 10-K Note 11 / Q3 26 10-Q Note 8; FY26E-FY30E model [ASSUMPTION]
+04. chart_04_revenue_by_geography_stacked_bar.png | 2728x1567 px (142.0 KB) | Section: Core Priority — Revenue Model | Source: PMI 10-K Note 11 geographic disclosures; FY26E-FY30E model [ASSUMPTION]
+05. chart_05_sfb_mix_trajectory.png | 2611x1449 px (251.1 KB) | Section: Investment Thesis / Company 101 | Source: PMI 10-K / Q3 26 10-Q / CAGNY 2026; model [ASSUMPTION]
+06. chart_06_shipment_volumes_mix.png | 2670x1508 px (189.2 KB) | Section: Company 101 / Products | Source: PMI FY25 10-K Item 7 & Q3 26 Release; model [ASSUMPTION]
+07. chart_07_zyn_pouch_volume.png | 2819x1449 px (152.1 KB) | Section: Company 101 / U.S. Growth | Source: PMI FY25 10-K Item 7 (879.6M cans); model [ASSUMPTION]
+08. chart_08_gross_margin_progression.png | 2669x1508 px (243.5 KB) | Section: Financial Analysis | Source: PMI 10-K & Q3 26 10-Q; Base Case model [ASSUMPTION]
+09. chart_09_ebit_ebitda_margins.png | 2740x1449 px (283.1 KB) | Section: Financial Analysis | Source: PMI 10-K; Base Case model (SBC strictly expensed) [ASSUMPTION]
+10. chart_10_eps_gaap_vs_adj.png | 2794x1508 px (185.7 KB) | Section: Financial Analysis | Source: PMI 10-K & Q3 26 Release (GAAP vs Non-GAAP separated); model [ASSUMPTION]
+11. chart_11_fcf_and_dividend_coverage.png | 2706x1508 px (239.3 KB) | Section: Cash Flow & Capital Allocation | Source: PMI 10-K / Q3 26 10-Q; Base Case model [ASSUMPTION]
+12. chart_12_deleveraging_net_debt_ebitda.png | 2908x1478 px (250.4 KB) | Section: Balance Sheet & Credit | Source: PMI 10-K / Q3 26 10-Q; Base Case model [ASSUMPTION]
+13. chart_13_debt_maturity_schedule.png | 2800x1419 px (162.1 KB) | Section: Balance Sheet & Credit | Source: PMI FY25 10-K Note 6 & Q3 26 10-Q Note 11
+14. chart_14_working_capital_cycle.png | 2610x1419 px (190.2 KB) | Section: Financial Analysis | Source: PMI 10-K Balance Sheets; Base Case model [ASSUMPTION]
+15. chart_15_scenario_comparison.png | 2605x1449 px (195.4 KB) | Section: Scenario Analysis | Source: Verified 3-Case Excel Model (Case=1 Bear, Case=2 Base, Case=3 Bull)
+16. chart_16_global_tobacco_tam.png | 2849x1359 px (226.5 KB) | Section: Industry & Competitive Landscape | Source: Future Market Insights (Oct 2026) & 2026 peer corporate filings
+17. chart_28_dcf_sensitivity_heatmap.png | 2539x1627 px (250.7 KB) | Section: Core Priority — Valuation DCF | Source: PM_Financial_Model_2026-11-30.xlsx (DCF!C52:G56 live SUMPRODUCT table)
+18. chart_29_dcf_value_bridge.png | 2730x1508 px (171.9 KB) | Section: Valuation — DCF Bridge | Source: PM_Financial_Model_2026-11-30.xlsx (DCF tab, Q3 2026A BS bridge)
+19. chart_30_comps_growth_vs_multiple.png | 2690x1508 px (213.3 KB) | Section: Valuation — Trading Comps | Source: PM_Financial_Model_2026-11-30.xlsx (Comparable Companies tab, 2026-11-27)
+20. chart_32_valuation_football_field.png | 2786x1627 px (303.7 KB) | Section: Core Priority — Valuation Summary | Source: PM_Financial_Model_2026-11-30.xlsx (Valuation Summary tab)
+
+=== OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE) ===
+- Customer Cohort Retention / LTV-CAC Waterfall: Omitted because PMI sells primarily through indirect wholesale/convenience retail channels and does not disclose consumer-level cohort retention or CAC in SEC Form 10-K/10-Q filings.
+- Historical Multi-Year P/E & EV/EBITDA Daily Bands: Omitted to avoid synthesizing unverified historical daily consensus forward EPS series without a connected institutional consensus terminal feed.
+- Sell-Side Street Price Target Distribution: Omitted because live institutional consensus target feeds (FactSet/Bloomberg/Visible Alpha) are not connected in this environment.

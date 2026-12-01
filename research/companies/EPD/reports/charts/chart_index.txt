@@ -1,0 +1,30 @@
+ENTERPRISE PRODUCTS PARTNERS L.P. (NYSE: EPD) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI | Total Generated Charts: 20
+==========================================================================================
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png | Page 1 Summary | Figure 1 - EPD 24-Month Stock Price Performance vs. AMLP & S&P 500 | Source: Yahoo Finance (2026-11-27) | 2542x1297px (353 KB)
+ 2. chart_02_revenue_and_gom_trajectory.png | Financial Analysis | Figure 2 - GAAP Revenue vs. Total Segment GOM (FY2023A-FY2030E) | Source: EPD 10-K/10-Q & Draft Model | 2608x1444px (227 KB)
+ 3. chart_03_gom_by_segment_stacked_area.png | Financial Analysis | Figure 3 - Gross Operating Margin (GOM) by Segment (Stacked Area) | Source: EPD 10-K Note 10 & Draft Model | 2669x1504px (219 KB)
+ 4. chart_04_revenue_by_segment_stacked_bar.png | Financial Analysis | Figure 4 - Consolidated Revenue by Segment (Stacked Bar; 100% U.S.) | Source: EPD 10-K Note 9 & Draft Model | 2669x1504px (175 KB)
+ 5. chart_05_revenue_type_mix.png | Company 101 / Business Model | Figure 5 - Fee-Based Midstream Services vs. Commodity Product Sales | Source: EPD 10-K/10-Q Note 9 & Model | 2608x1385px (202 KB)
+ 6. chart_06_physical_volumes_ramp.png | Company 101 / Operations | Figure 6 - Pipeline & Gulf Coast Marine Export Volume Ramp | Source: EPD 8-K Ex. B & Draft Model | 2610x1385px (225 KB)
+ 7. chart_07_ebit_and_adj_ebitda_bridge.png | Financial Analysis | Figure 7 - GAAP EBIT vs. Non-GAAP Adjusted EBITDA (FY2023A-FY2030E) | Source: EPD Filings & Draft Model | 2609x1385px (164 KB)
+ 8. chart_08_diluted_epu_and_opdcf_per_unit.png | Financial Analysis | Figure 8 - Operational DCF, GAAP Diluted EPU & Distribution per Unit | Source: EPD Filings & Draft Model | 2610x1385px (244 KB)
+ 9. chart_09_capex_inflection_and_fcf_harvest.png | Investment Thesis / Cash Flow | Figure 9 - Growth/Sustaining CapEx Step-Down & GAAP FCF Harvest | Source: EPD Filings & Draft Model | 2669x1474px (189 KB)
+10. chart_10_opdcf_and_distribution_coverage.png | Cash Flow / MLP Metrics | Figure 10 - Operational DCF, Retained Cash Flow & Distribution Coverage | Source: EPD Filings & Draft Model | 2609x1444px (215 KB)
+11. chart_11_capital_allocation_waterfall.png | Capital Allocation | Figure 11 - Cash Distributions & Common Unit Buybacks (FY2023A-FY2030E) | Source: EPD Filings & Draft Model | 2609x1385px (205 KB)
+12. chart_12_net_leverage_and_interest_coverage.png | Balance Sheet / Credit | Figure 12 - Net Debt/Adjusted EBITDA & Interest Coverage Trajectory | Source: EPD Filings & Draft Model | 2609x1385px (219 KB)
+13. chart_13_debt_maturity_schedule.png | Balance Sheet / Credit | Figure 13 - Scheduled Debt Maturities ($33.7B Principal; 16.6-Yr Avg) | Source: EPD Q3 2026 10-Q & Nov 2026 8-K | 2641x1385px (174 KB)
+14. chart_14_project_backlog_timeline.png | Growth Drivers / Backlog | Figure 14 - $6.3B Organic Growth Capital Backlog Startup Schedule | Source: EPD Q3 2026 10-Q (p. 60) | 2965x1444px (232 KB)
+15. chart_15_scenario_comparison_ebitda_fcf.png | Scenario Analysis | Figure 15 - Bear / Base / Bull FY2030E EBITDA, OpDCF & FCF Comparison | Source: EPD Draft Financial Model | 2549x1385px (152 KB)
+16. chart_16_peer_ev_ebitda_benchmark.png | Valuation / Comps | Figure 16 - Midstream Peer EV / LTM EBITDA Multiple Benchmark | Source: Yahoo Finance & Model Comps | 2610x1415px (152 KB)
+17. chart_17_peer_yield_vs_multiple_scatter.png | Valuation / Comps | Figure 17 - Midstream Yield vs. EV/EBITDA Valuation Scatter | Source: Yahoo Finance & Model Comps | 2551x1444px (167 KB)
+18. chart_18_dcf_value_bridge_waterfall.png | Valuation / DCF | Figure 18 - DCF Enterprise-to-Equity Value Bridge Waterfall | Source: EPD Draft DCF Tab | 2729x1444px (163 KB)
+19. chart_28_dcf_sensitivity_heatmap.png | Valuation / DCF | Figure 19 - DCF Sensitivity 5x5 Heatmap (WACC vs. Terminal Growth g) | Source: EPD Draft DCF Tab | 2171x1563px (247 KB)
+20. chart_32_valuation_football_field.png | Valuation Summary | Figure 20 - Valuation Football Field (Current $36.28 vs. Target $42.50) | Source: EPD Draft Valuation Summary | 2701x1504px (256 KB)
+
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- Geographic Revenue Breakdown Chart: Omitted because FY2025 Form 10-K Note 10 (p. F-41) explicitly discloses that 100% of EPD's plants, pipelines, and fixed assets are located in the U.S. and substantially all consolidated revenues are earned domestically. Replaced with chart_04 (Segment Revenue Stacked Bar) and chart_05 (ASC 606 Midstream Services vs. Product Sales Disaggregation).
+- SaaS / Customer Cohort / R&D Charts: Not applicable to midstream energy infrastructure partnerships (zero R&D line; no customer cohort disclosures).
+- Precedent M&A Chart: Omitted as standalone weighting target (0% weight; M&A is not an active catalyst given 32.5% Duncan/EPCO control).

@@ -1,0 +1,93 @@
+BLACKSTONE INC. (NYSE: BX) — CHART INDEX (300 DPI PNG SUITE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($121.96) | Target: $128 (HOLD)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+===============================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title : Blackstone Inc. (NYSE: BX) — 24-Month Share Price vs. S&P 500 & XLF
+          Source: Yahoo Finance (yfinance) daily closes through November 27, 2026; internal draft target.
+
+Figure 02 | chart_02_total_aum_trajectory.png
+          Title : Blackstone Total AUM & Fee-Earning AUM Trajectory (FY2021A–FY2031E)
+          Source: Blackstone FY2025 10-K, Q3 2026 Earnings Release, and internal Base Case model [ASSUMPTION].
+
+Figure 03 | chart_03_segment_aum_stacked_area.png
+          Title : Total Assets Under Management (AUM) by Operating Segment (FY2021A–FY2031E)
+          Source: Blackstone FY2025 10-K, Q4 2022/2023/2025 & Q3 2026 Releases, and internal Base Case model [ASSUMPTION].
+
+Figure 04 | chart_04_segment_fee_rates_mix.png
+          Title : Blackstone Management Fee Mix by Segment & Annualized Base Fee Rates
+          Source: Blackstone FY2025 10-K (p. 84) & Base Case model [ASSUMPTION]. (Note: 10-K does not disclose geographic revenue splits.)
+
+Figure 05 | chart_05_perpetual_capital_flywheel.png
+          Title : Perpetual Capital Flywheel — AUM ($B) & Share of Total AUM (FY2021A–FY2031E)
+          Source: Blackstone Q3 2026 & Q4 2025 Releases ($562.3B Q3'26 Perpetual AUM; 47.4% of FEAUM) & Base Case model [ASSUMPTION].
+
+Figure 06 | chart_06_inflows_deployment_realizations.png
+          Title : Q3 2026 LTM Capital Velocity — Inflows, Deployment & Realizations by Segment
+          Source: Blackstone Q3 2026 Earnings Release (Form 8-K Ex. 99.1, filed October 22, 2026), p. 5.
+
+Figure 07 | chart_07_fre_and_margin_trajectory.png
+          Title : Fee-Related Earnings (FRE) Growth & Operating Margin (FY2021A–FY2031E)
+          Source: Blackstone SEC filings (FY21A–FY25A) and internal Base Case model [ASSUMPTION].
+
+Figure 08 | chart_08_segment_fre_composition.png
+          Title : 9M 2026 YTD vs. 9M 2025 YTD Fee-Related Earnings (FRE) by Segment
+          Source: Blackstone Q3 2026 Earnings Release (Form 8-K Ex. 99.1, filed October 22, 2026), pp. 10–13.
+
+Figure 09 | chart_09_headline_de_vs_sbc_econ_de.png
+          Title : Earnings Quality — Headline DE vs. Strictly SBC-Expensed Economic DE
+          Source: Blackstone SEC 10-K/8-K Equity-Based Compensation reconciliations & Base Case DCF model [ASSUMPTION].
+
+Figure 10 | chart_10_napr_backlog_by_strategy.png
+          Title : Stored Carry Energy — Q3 2026 Net Accrued Performance Revenues ($7,263M / $5.84/sh)
+          Source: Blackstone Q3 2026 Earnings Release (Form 8-K Ex. 99.1, filed October 22, 2026), p. 18.
+
+Figure 11 | chart_11_fund_performance_benchmarking.png
+          Title : Q3 2026 LTM Investment Performance Across Flagship Strategies
+          Source: Blackstone Q3 2026 Earnings Release (p. 4). Net returns: Private Credit +3.9%, Liquid Credit +3.2%, Abs. Return +11.5%.
+
+Figure 12 | chart_12_private_wealth_platforms.png
+          Title : Selected Perpetual Capital Flagships — Q3 2026 AUM & Inception Net Returns
+          Source: Blackstone Q3 2026 Earnings Release (p. 21). BIP shown at fee-paying $81.0B ($91.9B incl. co-invest); BCRED gross AUM ($41.1B NAV).
+
+Figure 13 | chart_13_gaap_vs_nongaap_reconciliation.png
+          Title : Q3 2026 LTM Earnings Bridge — GAAP Net Income to Headline DE to SBC-Expensed Economic DE
+          Source: Blackstone Q3 2026 Earnings Release (p. 27 GAAP-to-Non-GAAP Reconciliation) & internal Economic DE adjustment.
+
+Figure 14 | chart_14_deconsolidated_balance_sheet.png
+          Title : Q3 2026 Deconsolidated Corporate Balance Sheet Bridge (Excludes Fund VIEs)
+          Source: Blackstone Q3 2026 Earnings Release (pp. 17 & 31); 25% realization tax haircut on NAPR [ASSUMPTION].
+
+Figure 15 | chart_15_debt_maturity_profile.png
+          Title : Pro Forma Corporate Senior Notes Maturity Ladder (A+/A+ Rated)
+          Source: Blackstone FY2025 10-K (Senior Notes Schedule) & Nov 2, 2026 Form 8-K ($1.1B 5.65%/5.90% Senior Notes). Excludes VIE debt.
+
+Figure 16 | chart_16_variable_dividend_capital_return.png
+          Title : Variable Dividend Trajectory (~85% Payout) & Total DE Share Count (FY2021A–FY2031E)
+          Source: Blackstone SEC 8-K/10-K dividend & share summaries and internal Base Case model [ASSUMPTION].
+
+Figure 17 | chart_17_peer_valuation_multiples.png
+          Title : Alternative Asset Manager Peer Valuation — P / FY2027E Distributable Earnings (DE)
+          Source: Yahoo Finance (2026-11-27 closes & consensus FY27E DE/ANI); BX at 17.1x internal Base Case ($7.14/sh; 16.6x cons.).
+
+Figure 18 | chart_18_peer_scale_margin_scatter.png
+          Title : Peer Positioning — FRE Operating Margin vs. P/FY2027E DE (Bubble Size = Q3'26 AUM)
+          Source: Peer Q3 2026 SEC Earnings Releases & Yahoo Finance market data as of November 27, 2026.
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png
+          Title : Equity DCF Sensitivity Heatmap (SBC Strictly Expensed) — Ke vs. Terminal Growth (g)
+          Source: Internal draft model BX_Financial_Model_2026-11-30.xlsx (DCF!A55:F60); Base Ke=11.44%, g=4.50%, Spot=$121.96.
+
+Figure 20 | chart_32_valuation_football_field.png
+          Title : Blackstone Inc. (NYSE: BX) — Multi-Methodology Valuation Football Field
+          Source: Internal draft model BX_Financial_Model_2026-11-30.xlsx (Valuation Summary & DCF tabs) and yfinance (2026-11-27).
+
+===============================================================================================
+DISCLOSURE & NO-FABRICATION NOTES:
+- Geographic revenue chart omitted as standalone geography split: Blackstone Inc. does not
+  disclose GAAP revenue breakdown by geographic region in its FY2025 Form 10-K or Q3 2026
+  Form 10-Q; per the no-fabrication rule, chart_04 presents disclosed Segment Management
+  Fees and FY2025 Annualized Base Management Fee Rates (bps) instead.
+- Private cohort / customer-level retention charts omitted (not disclosed in primary filings).
+- Total publication-grade 300 DPI PNG charts generated: 20

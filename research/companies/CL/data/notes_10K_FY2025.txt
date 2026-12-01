@@ -1,0 +1,1096 @@
+
+========== PRODUCT_CATEGORIES (0 hits) ==========
+
+========== WALMART_CONCENTRATION (5 hits) ==========
+us-gaap:SettledLitigationMember
+us-gaap:SubsequentEventMember
+2026-02-01
+2026-02-23
+0000021665
+us-gaap:SalesRevenueNetMember
+2025-12-31
+0000021665
+cl:WalmartIncMember
+us-gaap:CustomerConcentrationRiskMember
+us-gaap:SalesRevenueNetMember
+2025-01-01
+2025-12-31
+0000021665
+cl:WalmartIncMember
+us-gaap:CustomerConcentrationRiskMember
+us-gaap:SalesRevenueNetMember
+2024-01-01
+2024-12-31
+0000021665
+cl:WalmartIncMember
+us-gaap:CustomerConcentrationRiskMember
+us-gaap:SalesRevenueNetMember
+2023-01-01
+2023-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+cl:ERISAMember
+us-gaap:OperatingIncomeLossMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+us-gaap:OperatingIncomeLossMember
+cl:GlobalProductivityInitiativeMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+us-gaap:OperatingIncomeLossMember
+cl:GlobalProductivityInitiativeMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+us-gaap:OperatingIncomeLossMember
+2023-01-01
+2023-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:NorthAmericaMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:LatinAmericaMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:EuropeMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:AsiaPacificMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+cl:AfricaEurasiaMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+cl:PetNutritionMember
+2025-01-01
+2025-12-31
+0000021665
+country:US
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+country:US
+cl:PetNutritionMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:NorthAmericaMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:LatinAmericaMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:EuropeMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021
+--- END HIT ---
+r
+2025-12-31
+0000021665
+cl:WalmartIncMember
+us-gaap:CustomerConcentrationRiskMember
+us-gaap:SalesRevenueNetMember
+2025-01-01
+2025-12-31
+0000021665
+cl:WalmartIncMember
+us-gaap:CustomerConcentrationRiskMember
+us-gaap:SalesRevenueNetMember
+2024-01-01
+2024-12-31
+0000021665
+cl:WalmartIncMember
+us-gaap:CustomerConcentrationRiskMember
+us-gaap:SalesRevenueNetMember
+2023-01-01
+2023-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+cl:ERISAMember
+us-gaap:OperatingIncomeLossMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+us-gaap:OperatingIncomeLossMember
+cl:GlobalProductivityInitiativeMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+us-gaap:OperatingIncomeLossMember
+cl:GlobalProductivityInitiativeMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:CorporateNonSegmentMember
+us-gaap:OperatingIncomeLossMember
+2023-01-01
+2023-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:NorthAmericaMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:LatinAmericaMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:EuropeMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:AsiaPacificMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+cl:AfricaEurasiaMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+cl:PetNutritionMember
+2025-01-01
+2025-12-31
+0000021665
+country:US
+cl:OralPersonalAndHomeCareMember
+2025-01-01
+2025-12-31
+0000021665
+country:US
+cl:PetNutritionMember
+2025-01-01
+2025-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:NorthAmericaMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:LatinAmericaMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:EuropeMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021665
+us-gaap:OperatingSegmentsMember
+srt:AsiaPacificMember
+cl:OralPersonalAndHomeCareMember
+2024-01-01
+2024-12-31
+0000021665
+--- END HIT ---
+
+========== EMPLOYEES_AND_COUNTRIES (1 hits) ==========
+ources Officer, with oversight from the Personnel and Organization Committee of our Board of Directors (the “Board”). As of December 31, 2025, we had approximately 33,600 employees based in over 100 countries. Approximately two-thirds of our revenues are generated from markets outside the United States and over 84% of our employees are located outside the United States. Approximately 33% of our employees are based in Asia Pacific, 31% are based in Latin America, 17% are based in North America, 15% are based in Europe and 4% are based in Africa/Eurasia. Our global workforce covers a broad range of functions, from manufacturing employees to management personnel and certain of our employees are represented by unions or works councils.
+3
+Colgate-Palmolive’s Culture and Core Values
+Colgate-Palmolive’s purpose is to reimagine a healthier future for all people, their pets and our planet. We believe Colgate-Palmolive people are crucial to our ongoing business success and aim to recruit, develop and retain strong talent with diverse backgrounds and perspectives. Evolving our high-impact, inclusive culture – where all Colgate-Palmolive people can reach their full potential – is a key focus of our 2030 business strategy.
+As the owner of the world’s most penetrated brand, our business success relies on our ability to market our brands to consumers around the world. As a truly global company, with employees in over 100 countries, it is important that our employees reflect the communities in which we live and work. We believe having a workforce that can speak to our consumers in an authentic manner enables us to increase our household penetration, an important part of our business strategy. We are committed to fostering a sense of belonging that embodies our purpose and values, which are essential to how we drive innovation and growth. We celebrate differences, emphasize the importance of inclusion and belonging for everyone and value the contributions of all Colgate-Palmolive people. At Colgate-Palmolive, we are proud of our collaborative spirit - what we call The Power of WE.
+Colgate-Palmolive people, working around the world, share a commitment to our three corporate values - We are Caring, We are Inclusive and We are Courageous. By encouraging Colgate-Palmolive people to be more caring, inclusive and courageous every day, our goal is to create a he
+--- END HIT ---
+
+========== IMPAIRMENT_2025 (13 hits) ==========
+ecurities and sale of other assets
+1
+6
+Indirect tax payments (refunds)
+37
+27
+Other, net
+11
+19
+Total Other (income) expense, net, non-GAAP
+$
+107
+$
+105
+Goodwill and Intangible Assets Impairment Charges
+Given lower than expected category growth rates and weaker than expected performance, particularly in China, in the fourth quarter of 2025 the Company lowered its outlook for the skin health reporting unit, primarily Filorga. The Company concluded that the changes in circumstances in this reporting unit triggered the need for an interim impairment review of its goodwill and long-lived assets which consist primarily of trademarks and customer relationships. As a result of the interim impairment test, the Company concluded that the carrying value of the Filorga trademark and customer relationships exceeded their estimated fair values and recorded impairment charges of $244 and $93, respectively, reducing their combined carrying values to an immaterial amount as of December 31, 2025. After adjusting the carrying values of the Filorga trademark and customer relationship intangible assets, the Company completed a quantitative impairment test for goodwill and recorded a goodwill impairment charge of $582 in the skin health reporting unit, reducing the carrying value of goodwill to $51 as of December 31, 2025. The Company is taking the appropriate actions to improve performance and continues to believe in the growth prospects of the business. See Note 5, Goodwill and Other Intangible Assets to the Consolidated Financial Statements for further information.
+32
+(Dollars in Millions Except Per Share Amounts)
+Operating Profit
+Operating profit decreased 23% to $3,306 in 2025 from $4,268 in 2024. Operating profit in 2025 included goodwill and intangible assets impairment charges, charges resulting from the ERISA litigation matter and acquisition-related costs. Operating profit in 2025 and 2024 included charges resulting from the Restructuring programs. Excluding these items in both periods, as applicable, Operating profit was $4,347 in 2025 versus $4,353 in 2024 primarily due to an increase in Gross profit, more than offset by an increase in Selling, general and administrative expenses.
+Operating profit margin was 16.2% in 2025, a decrease of 500 bps compared to 21.2% in 2024. Excluding the items described above in both periods, as applicable, Operating profit margin
+--- END HIT ---
+ns Except Per Share Amounts)
+Operating Profit
+Operating profit decreased 23% to $3,306 in 2025 from $4,268 in 2024. Operating profit in 2025 included goodwill and intangible assets impairment charges, charges resulting from the ERISA litigation matter and acquisition-related costs. Operating profit in 2025 and 2024 included charges resulting from the Restructuring programs. Excluding these items in both periods, as applicable, Operating profit was $4,347 in 2025 versus $4,353 in 2024 primarily due to an increase in Gross profit, more than offset by an increase in Selling, general and administrative expenses.
+Operating profit margin was 16.2% in 2025, a decrease of 500 bps compared to 21.2% in 2024. Excluding the items described above in both periods, as applicable, Operating profit margin was 21.3% in 2025, a decrease of 40 bps from 21.7% in 2024, primarily due to a decrease in Gross profit (50 bps), partially offset by a decrease in Selling, general and administrative expenses (10 bps), both as a percentage of Net sales.
+2025
+2024
+% Change
+Operating profit, GAAP
+$
+3,306
+$
+4,268
+(23)
+%
+Goodwill and intangible assets impairment charges
+919
+—
+ERISA litigation matter
+99
+—
+Restructuring programs
+13
+85
+Acquisition-related costs
+9
+—
+Operating profit, non-GAAP
+$
+4,347
+$
+4,353
+—
+%
+Note: Table may not sum due to rounding.
+2025
+2024
+Basis Point Change
+Operating profit margin, GAAP
+16.2
+%
+21.2
+%
+(500)
+Goodwill and intangible assets impairment charges
+4.5
+%
+—
+ERISA litigation matter
+0.5
+%
+—
+Restructuring programs
+0.1
+%
+0.5
+%
+Acquisition-related costs
+—
+%
+—
+%
+Operating profit margin, non-GAAP
+21.3
+%
+21.7
+%
+(40)
+Non-Service Related Postretirement Costs
+Non-service related postretirement costs were $55 in 2025 compared to $87 in 2024. In 2025, Non-service related postretirement costs included a net benefit resulting from the ERISA litigation matter reflecting the additional charge and increase in pension liability recorded following the adverse court decision in the quarter ended March 31, 2025, which was more than offset by a reclassification of the plaintiffs’ attorneys’ fees and costs that will be paid by the Company from Non-service related postretirement costs to Selling, general and administrative expenses following the court’s approval of the settlement agreement. Excluding the ERISA litigation matter in 2025, Non-service related postretirement costs were $
+--- END HIT ---
+
+========== ACQUISITIONS_2025 (10 hits) ==========
+tional needs. Hill’s Prescription Diet is a range of therapeutic pet foods to help nutritionally support dogs and cats in different stages of health. Prime100 is a leading fresh pet food brand sold to pet specialty and other retailers in Australia. Sales of Pet Nutrition products accounted for 23% of our total worldwide Net sales in 2025.
+For more information regarding our worldwide Net sales by product category, refer to Note 1, Nature of Operations and Note 14, Segment Information to the Consolidated Financial Statements.
+For additional information regarding market share data, see
+“
+Market Share Information
+”
+in Part II, Item 7 of this report.
+1
+Distribution; Raw Materials; Competition; Trademarks and Patents
+Our Oral, Personal and Home Care products are sold to a variety of retailers, wholesalers and distributors worldwide. Pet Nutrition products are sold by authorized pet supply retailers, veterinarians and eCommerce retailers. Certain of our products are also sold direct-to-consumer. Our sales to Walmart, Inc. and its affiliates represented approximately 11% of our Net sales in 2025. No other customer represented more than 10% of our Net sales in 2025. We support our products with advertising, promotion and other marketing (with increasing emphasis on digital) to build awareness and trial of our products. Our products are marketed by a direct sales force at individual operating subsidiaries or business units and by distributors or brokers.
+The majority of raw and packaging materials used in our products is purchased from other companies and is available from several sources. No single raw or packaging material represents, and no single supplier provides, a significant portion of our total material requirements. We do, however, purchase certain key raw and packaging materials from single-source suppliers or a limited number of suppliers. For certain materials, new suppliers may have to be qualified under industry, governmental and/or Colgate-Palmolive standards (including those relating to responsible sourcing), which can require additional investment and/or take a significant period of time. Raw and packaging material commodities, such as resins, essential oils, tropical oils, pulp, tallow, corn, poultry and soybeans, are subject to market price variations. For further information regarding the impact of changes
+--- END HIT ---
+tex, Sanex, Softsoap, Speed Stick, Ajax, Axion, Fabuloso, Murphy, Soupline and Suavitel, as well as Hill’s Science Diet, Hill’s Prescription Diet and Prime100. Our rights in these trademarks endure for as long as they are used and/or registered. Although we actively develop and maintain a portfolio of patents, no single patent is considered significant to the business as a whole.
+2
+Government Regulations
+As a global company, we are subject to extensive governmental regulations, including environmental rules and regulations, in the United States and abroad. The most significant government regulations that impact our business are discussed below. We are also subject to laws and regulations relating to sustainability, labor and employment practices, AI and taxation. It is our policy and practice to comply with all government regulations applicable to our business. In 2025, compliance with these regulations did not have, and we do not expect such compliance in the future to have, a material adverse effect on our capital expenditures, earnings or competitive position. For further discussion of how global legal and regulatory requirements may impact our business, see Part I, Item 1A, “Risk Factors.”
+Product Development
+: Legal and regulatory requirements apply to most aspects of our products, including their development, ingredients, formulation, manufacture, packaging, labeling, storage, transportation, distribution, export, import, advertising, sale and environmental impact. U.S. federal authorities, including the U.S. Food and Drug Administration, the Federal Trade Commission, the Consumer Product Safety Commission, the Occupational, Safety and Health Administration and the Environmental Protection Agency, regulate different aspects of our business, along with parallel authorities at the state and local levels and comparable authorities overseas.
+Anti-Corruption, Anti-Bribery, Commercial Bribery and Competition
+: We are subject to anti-corruption laws and regulations, including the U.S. Foreign Corrupt Practices Act and other laws that generally prohibit the making or offering of improper payments to foreign government officials and political figures for the purpose of obtaining or retaining business or to gain an unfair business advantage, and laws that prohibit commercial bribery. In addition, our selling practices ar
+--- END HIT ---
+
+========== STRATEGIC_GROWTH_PRODUCTIVITY (36 hits) ==========
+executing organizational change, including management transitions at leadership levels of the Company, succession plans for senior management and the Strategic Growth and Productivity Program, is critical to our business success. While we follow a disciplined, ongoing succession planning process and have succession plans in place for senior management and other key executives, these do not guarantee that the services of qualified senior executives will continue to be available to us at particular moments in time. Further, changes in immigration laws and government policies and practices and developments in trade relations have made, in certain circumstances, and may continue to make it more difficult for us to recruit or relocate highly skilled technical, professional and management personnel to meet our business needs. We continue to embed new ways of working to adapt to a rapidly changing world, drive innovation and operational efficiency and adopt and leverage technologies such as AI. If we do not (or are perceived not to) successfully implement these initiatives and/or upskill our employees, our ability to recruit, attract and retain talent may be adversely impacted.
+We have pursued and may continue to pursue acquisitions and divestitures, which could adversely impact our business.
+We have pursued and may continue to pursue acquisitions of brands, businesses, assets or technologies from third parties. Acquisitions and their pursuit have involved, and can involve, numerous potential risks, including:
+•
+realizing the full extent of the expected benefits or synergies as a result of a transaction, within the anticipated time frame, or at all;
+10
+•
+successfully integrating the operations, technologies, services, products and systems of the acquired brands, assets or businesses in an effective, timely and cost-efficient manner;
+•
+receiving necessary consents, clearances and approvals in connection with a transaction;
+•
+diverting management’s attention from other business priorities;
+•
+successfully operating in new lines of business, channels of distribution or markets;
+•
+achieving distribution expansion related to products, categories and markets;
+•
+retaining key employees, partners, suppliers and customers of the acquired business;
+•
+conforming standards, controls, procedures and policies of the acquired business with our own;
+•
+developing or launchi
+--- END HIT ---
+ibution, or otherwise manage the exposure through sourcing strategies, productivity initiatives, including our funding-the-growth initiatives and the Strategic Growth and Productivity Program, and the limited use of commodity hedging contracts. These actions may not, however, fully offset these higher costs and our business, results of operations, cash flows and financial condition have been and may continue to be adversely impacted.
+12
+In addition, even if we are able to increase the prices of our products in response to commodity and other cost increases, we may not be able to sustain the price increases. If such price increases are sustained, they may negatively impact our sales volume, which can in turn negatively impact our margins and profitability. If competitors do not adjust their prices or if consumers decide not to pay higher prices and forego purchasing certain of our products or switch to “private label” or lower-priced product offerings, sales declines, a deterioration in our profitability and loss of market share may occur which could adversely affect our business, results of operations, cash flows and financial condition. See “Our business results are impacted by our ability to manage disruptions in our global supply chain and/or key office facilities” above for additional information.
+There is no guarantee that our ongoing efforts to reduce costs will be successful.
+One way that we generate funds needed to support the growth of our business is through our continuous, Company-wide initiatives to lower costs and increase effective asset utilization, which we refer to as our funding-the-growth initiatives. These initiatives are designed to reduce costs associated with direct materials, indirect expenses, distribution and logistics, and advertising and promotional materials, among other things. The achievement of our funding-the-growth goals depends on our ability to successfully identify and realize additional savings opportunities. Events and circumstances, such as financial or strategic difficulties, delays and unexpected costs may occur that could result in our not realizing any or all of the anticipated benefits or our not realizing the anticipated benefits on our expected timetable. If we are unable to realize the anticipated savings of our funding-the-growth initiatives, our ability to fund other initiatives and achieve our profi
+--- END HIT ---
+
+========== DEBT_MATURITIES (1 hits) ==========
+ to refinance such obligations on a long-term basis, including, if necessary, by utilizing its available lines of credit.
+Excluding commercial paper, scheduled maturities of long-term debt and finance leases outstanding as of December 31, 2025 were as follows:
+Years Ended December 31,
+2026
+$
+1,115
+2027
+523
+2028
+615
+2029
+591
+2030
+500
+Thereafter
+4,495
+Total
+$
+7,839
+The Company’s debt issuances and redemptions support its capital structure strategy objectives of funding its business and growth initiatives while minimizing its risk-adjusted cost of capital. During the year ended December 31, 2024, the Company redeemed at maturity $
+500
+of
+ten-year
+Medium-Term Notes with a fixed coupon rate of
+3.25
+%. During the year ended December 31, 2025, the Company redeemed at maturity $
+130
+of
+30
+-year Medium-Term Notes with a fixed coupon rate of
+7.60
+% and $
+500
+of
+three-year
+Senior Notes with a fixed coupon of
+3.10
+%. These redemptions were financed with commercial paper borrowings.
+In April 2025, the Company issued $
+500
+of
+five-year
+Senior Notes at a fixed coupon rate of
+4.20
+%. In November 2025, the Company issued €
+600
+of
+10
+-year Senior Notes at a fixed coupon rate of
+3.25
+%.
+86
+COLGATE-PALMOLIVE COMPANY
+Notes to Consolidated Financial Statements (continued)
+(Dollars in Millions Except Share and Per Share Amounts)
+At December 31, 2025, the Company had access to unused domestic and foreign lines of credit of $
+3,641
+(including under the facility discussed below) and could also issue long-term debt pursuant to an effective shelf registration statement. In November 2022, the Company entered into an amended and restated $
+3,000
+five-year
+revolving credit facility with a syndicate of banks for a
+five-year
+term expiring November 2027, which replaced, on substantially similar terms, the Company’s $
+3,000
+revolving credit facility that was scheduled to expire in August 2026. The term of the revolving credit facility was subsequently extended by one year in each of November 2023, November 2024 and November 2025. The expiration date of the revolving credit facility is now November 2030. The credit facility serves as a backstop for the Company's commercial paper program. Commitment fees related to the credit facility are not material.
+Certain agreements with respect to the Company’s bank borrowings contain financial and other covenants as well as cross-default prov
+--- END HIT ---
+
+========== STOCK_COMP_OPTIONS_RSU (4 hits) ==========
+cember 31, 2025:
+(a)
+(b)
+(c)
+Plan Category
+Number of securities to be issued upon exercise of outstanding options, warrants and rights
+(in thousands)
+Weighted-average exercise price of outstanding options, warrants and rights
+Number of securities remaining available for future issuance under equity compensation plans (excluding securities reflected in column (a))
+(in thousands)
+Equity compensation plans approved by security holders
+15,607
+(1)
+$
+80.25
+(2)
+24,155
+(3)
+Equity compensation plans not approved by security holders
+Not applicable
+Not applicable
+Not applicable
+Total
+15,607
+$
+80.25
+24,155
+(1)
+Consists of 12,619 stock options outstanding, 2,058 restricted stock units awarded but not yet vested and 930 performance-based restricted stock units outstanding under the Company’s 2019 Incentive Compensation Plan, as more fully described in Note 8, Capital Stock and Stock-Based Compensation Plans to the Consolidated Financial Statements.
+(2)
+Includes the weighted-average exercise price of stock options outstanding of $79, restricted stock units of $88 and performance-based restricted stock units of $80.
+(3)
+Amount includes all of the securities available for future issuances in the form of options, restricted stock units and performance-based awards under the Company’s 2019 Incentive Compensation Plan.
+ITEM 13. CERTAIN RELATIONSHIPS AND RELATED TRANSACTIONS AND DIRECTOR INDEPENDENCE
+Information required by this Item 13 will be included under the headings “Governance – Certain Relationships and Related Transactions” and “Governance – Director Independence” in the 2026 Proxy Statement and is incorporated herein by reference.
+ITEM 14. PRINCIPAL ACCOUNTANT FEES AND SERVICES
+Information required by this Item 14 will be included under the heading “Proposal 2 – Ratification of Selection of Independent Registered Public Accounting Firm” in the 2026 Proxy Statement and is incorporated herein by reference.
+60
+PART IV
+ITEM 15. EXHIBITS AND FINANCIAL STATEMENT SCHEDULES
+(a)
+Financial Statements and Financial Statement Schedules
+See “Index to Financial Statements.”
+(b)
+Exhibits:
+61
+Exhibit No.
+Description
+3-A
+Restated Certificate of Incorporation, as amended. (Registrant hereby incorporates by reference Exhibit 3-A to its Quarterly Report on Form 10-Q for the quarter ended June 30, 2008, File No. 1-644.)
+3-B
+Colgate-Palmolive Company By-laws, Amended and 
+--- END HIT ---
+y compensation plans not approved by security holders
+Not applicable
+Not applicable
+Not applicable
+Total
+15,607
+$
+80.25
+24,155
+(1)
+Consists of 12,619 stock options outstanding, 2,058 restricted stock units awarded but not yet vested and 930 performance-based restricted stock units outstanding under the Company’s 2019 Incentive Compensation Plan, as more fully described in Note 8, Capital Stock and Stock-Based Compensation Plans to the Consolidated Financial Statements.
+(2)
+Includes the weighted-average exercise price of stock options outstanding of $79, restricted stock units of $88 and performance-based restricted stock units of $80.
+(3)
+Amount includes all of the securities available for future issuances in the form of options, restricted stock units and performance-based awards under the Company’s 2019 Incentive Compensation Plan.
+ITEM 13. CERTAIN RELATIONSHIPS AND RELATED TRANSACTIONS AND DIRECTOR INDEPENDENCE
+Information required by this Item 13 will be included under the headings “Governance – Certain Relationships and Related Transactions” and “Governance – Director Independence” in the 2026 Proxy Statement and is incorporated herein by reference.
+ITEM 14. PRINCIPAL ACCOUNTANT FEES AND SERVICES
+Information required by this Item 14 will be included under the heading “Proposal 2 – Ratification of Selection of Independent Registered Public Accounting Firm” in the 2026 Proxy Statement and is incorporated herein by reference.
+60
+PART IV
+ITEM 15. EXHIBITS AND FINANCIAL STATEMENT SCHEDULES
+(a)
+Financial Statements and Financial Statement Schedules
+See “Index to Financial Statements.”
+(b)
+Exhibits:
+61
+Exhibit No.
+Description
+3-A
+Restated Certificate of Incorporation, as amended. (Registrant hereby incorporates by reference Exhibit 3-A to its Quarterly Report on Form 10-Q for the quarter ended June 30, 2008, File No. 1-644.)
+3-B
+Colgate-Palmolive Company By-laws, Amended and Restated as of January 12, 2023. (Registrant hereby incorporates by reference Exhibit 3.01 to its Current Report on Form 8-K filed on January 12, 2023, File No. 1-644.)
+4
+a)
+Description of Securities of the Registrant**
+b)
+Indenture, dated as of November 15, 1992, between the Company and The Bank of New York Mellon (formerly known as The Bank of New York) as Trustee. (Registrant hereby incorporates by reference Exhibit 4.1 to its Registration Statement on Form S-3 
+--- END HIT ---
+
+========== EPS_TABLE_DILUTED (1 hits) ==========
+ts.
+108
+COLGATE-PALMOLIVE COMPANY
+Notes to Consolidated Financial Statements (continued)
+(Dollars in Millions Except Share and Per Share Amounts)
+12.
+Earnings Per Share
+For the years ended December 31, 2025, 2024 and 2023, earnings per share were as follows:
+2025
+2024
+2023
+Net income attributable to Colgate-Palmolive Company
+Shares
+(millions)
+Per
+Share
+Net income attributable to Colgate-Palmolive Company
+Shares
+(millions)
+Per
+Share
+Net income attributable to Colgate-Palmolive Company
+Shares
+(millions)
+Per
+Share
+Basic EPS
+$
+2,132
+808.7
+$
+2.64
+$
+2,889
+819.1
+$
+3.53
+$
+2,300
+827.4
+$
+2.78
+Stock options and restricted stock units
+2.4
+4.1
+1.8
+Diluted EPS
+$
+2,132
+811.1
+$
+2.63
+$
+2,889
+823.2
+$
+3.51
+$
+2,300
+829.2
+$
+2.77
+Basic earnings per common share is computed by dividing net income available for common stockholders by the weighted-average number of shares of common stock outstanding for the period.
+Diluted earnings per common share is computed using the treasury stock method on the basis of the weighted-average number of shares of common stock plus the dilutive effect of potential common shares outstanding during the period. Dilutive potential common shares include outstanding stock options and restricted stock units.
+For the years ended December 31, 2025, 2024 and 2023, the average number of stock options that were anti-dilutive and not included in diluted earnings per share calculations were
+1,076,140
+,
+295,968
+and
+13,719,286
+, respectively. For the years ended December 31, 2025, 2024 and 2023, the average number of restricted stock units that were anti-dilutive and not included in diluted earnings per share calculations were
+1,459
+,
+100,191
+and
+1,183
+, respectively.
+109
+COLGATE-PALMOLIVE COMPANY
+Notes to Consolidated Financial Statements (continued)
+(Dollars in Millions Except Share and Per Share Amounts)
+13.
+Commitments and Contingencies
+As of December 31, 2025, the Company has various contractual commitments for future multi-year purchases of raw, packaging and other materials and services totaling approximately $
+637
+.
+As a global company serving consumers in more than
+200
+countries and territories, the Company is routinely subject to a wide variety of legal proceedings. These include disputes relating to intellectual property, contracts, product liability, marketing, advertising, foreign exchange controls, antitrust and trade regulatio
+--- END HIT ---
+
+========== TAX_RATE_RECON (0 hits) ==========
+
+========== ADVERTISING_AND_RD (10 hits) ==========
+present to the Board on cybersecurity.
+21
+ITEM 2. PROPERTIES
+We own or lease approximately 325 properties, which include manufacturing, distribution, research and development and office facilities worldwide. Our corporate headquarters is located in a leased property at 300 Park Avenue, New York, New York.
+In the United States, we operate in approximately 85 properties, of which 17 are owned. Major U.S. manufacturing and warehousing facilities used by the Oral, Personal and Home Care product segment of our business are located in Ohio, South Carolina and Tennessee. The Pet Nutrition segment has major manufacturing and warehousing facilities in Indiana, Kansas, Kentucky, Ohio and Oklahoma.
+Outside the United States, we operate in approximately 240 properties, of which 59 are owned, in over 80 countries. Major overseas manufacturing and warehousing facilities used by the Oral, Personal and Home Care product segment of our business are located in Australia, Brazil, China, Colombia, France, Greece, Guatemala, India, Italy, Mexico, Poland, South Africa, Thailand, Türkiye and Vietnam. The Pet Nutrition segment has major manufacturing and warehousing facilities in Australia, Czech Republic, Italy and the Netherlands.
+The primary research and development center for Oral Care and Personal Care products is located in New Jersey, the primary research and development center for Home Care products is located in Mexico and the primary research and development center for Pet Nutrition products is located in Kansas. Our global data center is also located in New Jersey.
+We have shared business service centers in India, Mexico and Poland, which are located in leased properties.
+All of the facilities we operate are well maintained and adequate for the purpose for which they are intended.
+22
+ITEM 3. LEGAL PROCEEDINGS
+For information regarding legal proceedings, refer to Note 13, Commitments and Contingencies to the Consolidated Financial Statements included in Part IV, Item 15 of this report.
+ITEM 4. MINE SAFETY DISCLOSURES
+Not applicable.
+23
+PART II
+ITEM 5. MARKET FOR REGISTRANT’S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES
+For information regarding the market for the Company’s common stock, including stock price performance graphs, refer to “Market Information” included in Part IV, Item 15 of this report. For i
+--- END HIT ---
+am. The Pet Nutrition segment has major manufacturing and warehousing facilities in Australia, Czech Republic, Italy and the Netherlands.
+The primary research and development center for Oral Care and Personal Care products is located in New Jersey, the primary research and development center for Home Care products is located in Mexico and the primary research and development center for Pet Nutrition products is located in Kansas. Our global data center is also located in New Jersey.
+We have shared business service centers in India, Mexico and Poland, which are located in leased properties.
+All of the facilities we operate are well maintained and adequate for the purpose for which they are intended.
+22
+ITEM 3. LEGAL PROCEEDINGS
+For information regarding legal proceedings, refer to Note 13, Commitments and Contingencies to the Consolidated Financial Statements included in Part IV, Item 15 of this report.
+ITEM 4. MINE SAFETY DISCLOSURES
+Not applicable.
+23
+PART II
+ITEM 5. MARKET FOR REGISTRANT’S COMMON EQUITY, RELATED STOCKHOLDER MATTERS AND ISSUER PURCHASES OF EQUITY SECURITIES
+For information regarding the market for the Company’s common stock, including stock price performance graphs, refer to “Market Information” included in Part IV, Item 15 of this report. For information regarding the securities authorized for issuance under our equity compensation plans, refer to “Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters” included in Part III, Item 12 of this report.
+As of December 31, 2025, the number of common shareholders of record was 14,704.
+Issuer Purchases of Equity Securities
+On March 20, 2025, the Board authorized the repurchase of shares of the Company’s common stock having an aggregate purchase price of up to $5 billion under a new share repurchase program (the “2025 Program”), which replaced a previously authorized share repurchase program. The Board also has authorized share repurchases on an ongoing basis to fulfill certain requirements of the Company’s compensation and benefit programs. The shares are repurchased from time to time in open market or privately negotiated transactions at the Company’s discretion, subject to market conditions, customary blackout periods and other factors.
+The following table shows the share repurchase activity for the three months in the quarter end
+--- END HIT ---
+
+========== NONCONTROLLING_INDIA (16 hits) ==========
+a diluted basis increased 3% to $3.69 in 2025 from $3.60 in 2024.
+2025
+Income Before Income Taxes
+Provision For Income Taxes
+(1)
+Net Income Including Noncontrolling Interests
+Less: Income Attributable To Noncontrolling Interests
+Net Income Attributable to Colgate-Palmolive Company
+Diluted Earnings Per Share
+(2)
+As Reported GAAP
+$
+3,059
+$
+798
+$
+2,261
+$
+129
+$
+2,132
+$
+2.63
+Goodwill and intangible assets impairment charges
+919
+125
+794
+—
+794
+0.98
+ERISA litigation matter
+65
+12
+53
+—
+53
+0.06
+Restructuring programs
+13
+2
+11
+—
+11
+0.01
+Acquisition-related costs
+9
+2
+7
+—
+7
+0.01
+Non-GAAP
+$
+4,065
+$
+940
+$
+3,125
+$
+129
+$
+2,996
+$
+3.69
+Note: Table may not sum due to rounding.
+2024
+Income Before Income Taxes
+Provision For Income Taxes
+(1)
+Net Income Including Noncontrolling Interests
+Less: Income Attributable To Noncontrolling Interests
+Net Income Attributable to Colgate-Palmolive Company
+Diluted Earnings Per Share
+(2)
+As Reported GAAP
+$
+3,956
+$
+907
+$
+3,049
+$
+160
+$
+2,889
+$
+3.51
+Restructuring programs
+85
+12
+73
+—
+73
+0.09
+Non-GAAP
+$
+4,041
+$
+919
+$
+3,122
+$
+160
+$
+2,962
+$
+3.60
+(1)
+The income tax effect on non-GAAP items is calculated based upon the tax laws and statutory income tax rates applicable in the tax jurisdiction(s) of the underlying non-GAAP adjustment.
+(2)
+The impact of non-GAAP adjustments on diluted earnings per share may not necessarily equal the difference between “GAAP” and “non-GAAP” as a result of rounding.
+36
+(Dollars in Millions Except Per Share Amounts)
+Segment Results
+The Company markets its products in over 200 countries and territories throughout the world in two product segments: Oral, Personal and Home Care; and Pet Nutrition. The Company uses Operating profit as a measure of the operating segment performance because it excludes the impact of corporate-driven decisions related to interest expense and income taxes.
+Oral, Personal and Home Care
+North America
+2025
+2024
+% Change
+Net sales
+$
+4,045
+$
+4,113
+(1.6)
+%
+Operating profit
+$
+784
+$
+839
+(7)
+%
+% of Net sales
+19.4
+%
+20.4
+%
+(100)
+bps
+Net sales in North America decreased 1.6% in 2025 to $4,045, driven by volume declines of 1.4%, net selling price decreases of 0.2% and negative foreign exchange of 0.1%. Organic sales in North America decreased 1.6% in 2025. The organic sales decline was driven by the United States.
+The decrease in organic sales in North America in 2025 versus 2024 was due t
+--- END HIT ---
+60 in 2024.
+2025
+Income Before Income Taxes
+Provision For Income Taxes
+(1)
+Net Income Including Noncontrolling Interests
+Less: Income Attributable To Noncontrolling Interests
+Net Income Attributable to Colgate-Palmolive Company
+Diluted Earnings Per Share
+(2)
+As Reported GAAP
+$
+3,059
+$
+798
+$
+2,261
+$
+129
+$
+2,132
+$
+2.63
+Goodwill and intangible assets impairment charges
+919
+125
+794
+—
+794
+0.98
+ERISA litigation matter
+65
+12
+53
+—
+53
+0.06
+Restructuring programs
+13
+2
+11
+—
+11
+0.01
+Acquisition-related costs
+9
+2
+7
+—
+7
+0.01
+Non-GAAP
+$
+4,065
+$
+940
+$
+3,125
+$
+129
+$
+2,996
+$
+3.69
+Note: Table may not sum due to rounding.
+2024
+Income Before Income Taxes
+Provision For Income Taxes
+(1)
+Net Income Including Noncontrolling Interests
+Less: Income Attributable To Noncontrolling Interests
+Net Income Attributable to Colgate-Palmolive Company
+Diluted Earnings Per Share
+(2)
+As Reported GAAP
+$
+3,956
+$
+907
+$
+3,049
+$
+160
+$
+2,889
+$
+3.51
+Restructuring programs
+85
+12
+73
+—
+73
+0.09
+Non-GAAP
+$
+4,041
+$
+919
+$
+3,122
+$
+160
+$
+2,962
+$
+3.60
+(1)
+The income tax effect on non-GAAP items is calculated based upon the tax laws and statutory income tax rates applicable in the tax jurisdiction(s) of the underlying non-GAAP adjustment.
+(2)
+The impact of non-GAAP adjustments on diluted earnings per share may not necessarily equal the difference between “GAAP” and “non-GAAP” as a result of rounding.
+36
+(Dollars in Millions Except Per Share Amounts)
+Segment Results
+The Company markets its products in over 200 countries and territories throughout the world in two product segments: Oral, Personal and Home Care; and Pet Nutrition. The Company uses Operating profit as a measure of the operating segment performance because it excludes the impact of corporate-driven decisions related to interest expense and income taxes.
+Oral, Personal and Home Care
+North America
+2025
+2024
+% Change
+Net sales
+$
+4,045
+$
+4,113
+(1.6)
+%
+Operating profit
+$
+784
+$
+839
+(7)
+%
+% of Net sales
+19.4
+%
+20.4
+%
+(100)
+bps
+Net sales in North America decreased 1.6% in 2025 to $4,045, driven by volume declines of 1.4%, net selling price decreases of 0.2% and negative foreign exchange of 0.1%. Organic sales in North America decreased 1.6% in 2025. The organic sales decline was driven by the United States.
+The decrease in organic sales in North America in 2025 versus 2024 was due to decreases in Personal Care and Home Care organic sal
+--- END HIT ---
+
+========== LEASES (1 hits) ==========
+ssets and liabilities for operating leases were as follows:
+2025
+2024
+Other assets
+$
+531
+$
+529
+Other accruals
+118
+107
+Other liabilities
+448
+456
+Total operating lease liabilities
+$
+566
+$
+563
+Lease liabilities for operating leases as of December 31, 2025 were as follows:
+2026
+$
+140
+2027
+125
+2028
+100
+2029
+72
+2030
+60
+Thereafter
+163
+Total lease commitments
+$
+660
+Less: Interest
+(
+94
+)
+Present value of lease liabilities
+$
+566
+The components of the Company’s operating lease cost for the twelve months ended December 31, 2025 and 2024 were as follows:
+2025
+2024
+Operating lease cost
+$
+152
+$
+144
+Short-term lease cost
+1
+3
+Variable lease cost
+17
+19
+Sublease Income
+(
+1
+)
+(
+2
+)
+Total lease cost
+$
+169
+$
+164
+Short-term lease cost represents the Company’s cost with respect to leases with a duration of 12 months or less and is not reflected on the Company’s Consolidated Balance Sheets. Variable lease costs are comprised of costs, such as the Company’s proportionate share of actual costs for utilities, common area maintenance, property taxes and insurance, that are not included in the lease liability and are recognized in the period in which they are incurred.
+117
+COLGATE-PALMOLIVE COMPANY
+Notes to Consolidated Financial Statements (continued)
+(Dollars in Millions Except Share and Per Share Amounts)
+Supplemental cash flow information related to operating leases for the twelve months ended December 31, 2025 and 2024 was as follows:
+▪
+Payments against amounts included in the measurement of lease liabilities: $
+151
+and $
+132
+, respectively
+▪
+Lease assets obtained in exchange for lease liabilities: $
+95
+and $
+141
+, respectively.
+As of December 31, 2025 and 2024, the weighted-average remaining lease term for operating leases was
+seven years
+for both periods, and the weighted-average discount rate for operating leases was
+4.8
+% and
+4.4
+%, respectively.
+There were no material operating leases that the Company had entered into or that were yet to commence as of December 31, 2025.
+16.
+Supplier Finance Program
+The Company has agreements to provide supplier finance programs which facilitate participating suppliers’ ability to finance payment obligations of the Company with designated third-party financial institutions. Participating suppliers may, at their sole discretion, elect to finance one or more payment obligations of the Company prior to their scheduled due da
+--- END HIT ---
+
+========== EXEC_OFFICERS_10K (0 hits) ==========

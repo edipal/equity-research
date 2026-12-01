@@ -1,0 +1,94 @@
+CONSTELLATION ENERGY CORPORATION (NASDAQ: CEG) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($238.10) | Target: $277 (BUY, +16.3%)
+Total Charts: 21 PNG files at 300 DPI
+================================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title : 1-Year Share Price Performance vs. S&P 500 & XLU
+    Source: Yahoo Finance market data through 2026-11-27
+
+02. chart_03_revenue_by_segment.png
+    Title : Operating Revenues by Reportable Segment (FY23A–FY30E)
+    Source: CEG FY2025 10-K, Q3 2026 10-Q Note 5, Analyst Model [ASSUMPTION]
+
+03. chart_04_revenue_by_geography.png
+    Title : Geographic & ISO/RTO Revenue Footprint (FY23A–FY30E)
+    Source: CEG FY2025 10-K & Q3 2026 10-Q Note 5, Analyst Model [ASSUMPTION]
+
+04. chart_05_rnf_and_margin_trajectory.png
+    Title : RNF, GAAP EBIT & Margin Expansion (FY23A–FY30E)
+    Source: CEG SEC Filings & Analyst Model [ASSUMPTION]
+
+05. chart_06_ebitda_gaap_vs_adjusted.png
+    Title : GAAP vs. Adjusted EBITDA Trajectory (FY23A–FY30E)
+    Source: CEG SEC Filings & Analyst Model [ASSUMPTION]
+
+06. chart_07_eps_gaap_vs_adjusted.png
+    Title : GAAP vs. Adjusted Operating EPS (FY23A–FY30E)
+    Source: CEG FY2025 10-K, Q3 2026 8-K Guidance, Analyst Model [ASSUMPTION]
+
+07. chart_08_cash_flow_and_fcfbg.png
+    Title : CFO, CapEx, GAAP FCF & FCFBG (FY25A–FY30E)
+    Source: CEG FY2025 10-K, Q3 2026 10-Q, Analyst Model [ASSUMPTION]
+
+08. chart_09_fleet_capacity_transformation.png
+    Title : Generation Fleet Capacity Bridge (31.7 GW → 57.6 GW)
+    Source: CEG FY2025 10-K, Q3 2026 10-Q/8-K, Nov 25 2026 Press Release
+
+09. chart_10_generation_mix_twh.png
+    Title : Electric Supply Mix by Source (TWh)
+    Source: CEG FY2025 10-K, Q3 2026 8-K Statistics, Analyst Model [ASSUMPTION]
+
+10. chart_11_hyperscaler_ppa_pipeline.png
+    Title : Disclosed Hyperscaler & Large-Load PPAs (MW)
+    Source: CEG Press Releases & Form 8-K/10-Q Filings (2024–Nov 2026)
+
+11. chart_12_pjm_capacity_auction_surge.png
+    Title : PJM Capacity Auction Clearing Prices (2022/23–2028/29)
+    Source: PJM Interconnection BRA Official Reports (through July 14, 2026)
+
+12. chart_13_contracted_nuclear_ramp.png
+    Title : Contracted Clean Baseload Nuclear Ramp (2025A–2032E)
+    Source: CEG Q3 2026 Earnings Disclosures (60 TWh by 2029, 91 TWh / 45% by 2032) & Analyst Model
+
+13. chart_14_section_45u_payoff_profile.png
+    Title : IRA Section 45U Nuclear PTC Asymmetric Payoff Profile
+    Source: CEG FY2025 10-K Note 6, Q3 2026 10-Q Note 6, OBBBA (July 2025)
+
+14. chart_15_leverage_and_deleveraging.png
+    Title : Gross Debt, Net Debt & Net Leverage Trajectory
+    Source: CEG FY2025 10-K, Q3 2026 10-Q, Analyst Model [ASSUMPTION]
+
+15. chart_16_capital_allocation_share_count.png
+    Title : Share Repurchases, Dividends & Share Count
+    Source: CEG SEC Filings & Analyst Model [ASSUMPTION]
+
+16. chart_17_peer_valuation_ev_ebitda.png
+    Title : Peer EV / EBITDA Trading Multiples
+    Source: Yahoo Finance & SEC Filings as of 2026-11-27; Analyst Model
+
+17. chart_18_peer_valuation_fwd_pe.png
+    Title : Peer Forward P/E Multiples Comparison
+    Source: Yahoo Finance Consensus & Analyst Model as of 2026-11-27
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title : DCF Sensitivity 2-Way Heatmap (WACC × Terminal Growth)
+    Source: Analyst DCF Model (Live SUMPRODUCT 5×5 Grid, Center = $253.70)
+
+19. chart_29_dcf_exit_mult_heatmap.png
+    Title : DCF Exit Multiple Sensitivity Heatmap (WACC × Exit Multiple)
+    Source: Analyst DCF Model (Live SUMPRODUCT 5×5 Grid, Center = $289.29)
+
+20. chart_31_scenario_bear_base_bull.png
+    Title : Bear / Base / Bull Scenario Valuation Comparison
+    Source: Analyst Financial Model (Scenarios Case 1/2/3 Audited)
+
+21. chart_32_valuation_football_field.png
+    Title : Valuation Football Field Summary
+    Source: Analyst Financial Model (Valuation Summary Tab, Base Case)
+
+Omitted Non-Disclosed Charts (No-Fabrication Compliance):
+- SaaS / customer cohort retention, churn, ARR/NDR, and private VC funding round charts are omitted
+  because Constellation Energy is a public independent power producer (IPP) / nuclear utility.
+- Unit-level merchant realized price curves by individual reactor are omitted as non-disclosed proprietary data.

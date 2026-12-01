@@ -1,0 +1,132 @@
+IBERDROLA, S.A. (BME: IBE.MC | TICKER: IBE) — INITIATING COVERAGE CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Currency: EUR (€)
+Total Charts Generated: 20 (All 300 DPI PNG, Programmatically Synced to IBE_Financial_Model_2026-11-30.xlsx)
+==============================================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:      1-Year Share Price Performance vs. IBEX 35 & Euro Stoxx 50
+    Section:    Page 1 Tear Sheet (Figure 1)
+    Dimensions: 8.2 x 4.7 in (300 DPI)
+    Source:     Yahoo Finance (2026-11-27)
+
+02. chart_02_total_revenue_and_growth.png
+    Title:      Consolidated Revenue & YoY Growth (FY22A–FY30E)
+    Section:    Financial Analysis
+    Dimensions: 8.4 x 4.8 in (300 DPI)
+    Source:     Iberdrola IFRS Filings & Analyst Model
+
+03. chart_03_revenue_by_segment_stacked_area.png
+    Title:      Revenue by Operating Segment Stacked Area (Priority #1)
+    Section:    Company Overview / Financial Analysis
+    Dimensions: 8.6 x 5.0 in (300 DPI)
+    Source:     Iberdrola IFRS & Analyst Model
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:      Revenue by Geography Stacked Bar (Priority #2)
+    Section:    Company Overview / Financial Analysis
+    Dimensions: 8.6 x 5.0 in (300 DPI)
+    Source:     Iberdrola IFRS & Analyst Model
+
+05. chart_05_rab_growth_by_geography.png
+    Title:      Regulated Asset Base (RAB) Growth by Geography
+    Section:    Investment Thesis / Financial Analysis
+    Dimensions: 8.6 x 5.0 in (300 DPI)
+    Source:     Iberdrola IR & Analyst Model
+
+06. chart_06_segment_ebitda_mix_shift.png
+    Title:      Segment Adjusted EBITDA & Regulated Share Shift
+    Section:    Financial Analysis
+    Dimensions: 8.6 x 4.9 in (300 DPI)
+    Source:     Iberdrola IR & Analyst Model
+
+07. chart_07_ebitda_ebit_margin_trajectory.png
+    Title:      Gross, Adjusted EBITDA & Recurring EBIT Margins
+    Section:    Financial Analysis
+    Dimensions: 8.4 x 4.7 in (300 DPI)
+    Source:     Iberdrola IFRS & Analyst Model
+
+08. chart_08_net_profit_and_eps_bridge.png
+    Title:      Adjusted Net Profit & Diluted EPS (Post-Hybrid Coupons)
+    Section:    Financial Analysis
+    Dimensions: 8.4 x 4.8 in (300 DPI)
+    Source:     Iberdrola IR & Analyst Model
+
+09. chart_09_dividend_and_payout_trajectory.png
+    Title:      Dividend Per Share & Payout Ratio Trajectory
+    Section:    Financial Analysis
+    Dimensions: 8.4 x 4.7 in (300 DPI)
+    Source:     Iberdrola IR & Analyst Model
+
+10. chart_10_capex_and_cfo_intensity.png
+    Title:      Operating Cash Flow, CapEx & Free Cash Flow
+    Section:    Financial Analysis
+    Dimensions: 8.6 x 4.8 in (300 DPI)
+    Source:     Iberdrola IFRS & Analyst Model
+
+11. chart_11_credit_metrics_bbb_plus.png
+    Title:      Credit Leverage & FFO/Net Debt vs. S&P BBB+ Floor
+    Section:    Financial Analysis / Risk
+    Dimensions: 8.4 x 4.8 in (300 DPI)
+    Source:     S&P Global Ratings & Analyst Model
+
+12. chart_12_capital_structure_and_hybrids.png
+    Title:      3-Tranche WACC Capitalization & Enterprise Value Bridge
+    Section:    Valuation Analysis (WACC)
+    Dimensions: 9.2 x 4.6 in (300 DPI)
+    Source:     Iberdrola Q3 2026 & Analyst Model
+
+13. chart_13_debt_currency_and_profile.png
+    Title:      9M 2026 Net Debt Currency Mix & Liquidity Structure
+    Section:    Risk & Balance Sheet Analysis
+    Dimensions: 9.0 x 4.5 in (300 DPI)
+    Source:     Iberdrola Fixed Income Strategy (Oct 2026)
+
+14. chart_14_scenario_ebitda_rab_comparison.png
+    Title:      Bear / Base / Bull Scenario Comparison (EBITDA, RAB, Value)
+    Section:    Valuation Analysis (Scenarios)
+    Dimensions: 9.2 x 4.4 in (300 DPI)
+    Source:     Analyst Financial Model
+
+15. chart_15_peer_ev_ebitda_comparison.png
+    Title:      Peer EV / EBITDA Benchmarking with Quartiles
+    Section:    Valuation Analysis (Comps)
+    Dimensions: 8.8 x 4.9 in (300 DPI)
+    Source:     Yahoo Finance & Analyst Model
+
+16. chart_16_peer_fwd_pe_vs_margin_scatter.png
+    Title:      Forward P/E vs. EBITDA Margin Peer Positioning Scatter
+    Section:    Valuation Analysis (Comps)
+    Dimensions: 8.6 x 4.9 in (300 DPI)
+    Source:     Yahoo Finance & Analyst Model
+
+17. chart_17_sotp_ev_rab_breakdown.png
+    Title:      Sum-of-the-Parts (SOTP) EV/RAB & Power Valuation Bridge
+    Section:    Valuation Analysis (SOTP)
+    Dimensions: 8.8 x 4.9 in (300 DPI)
+    Source:     Analyst Financial Model
+
+18. chart_18_ufcf_and_pv_waterfall.png
+    Title:      Explicit 5-Year UFCF & Perpetuity DCF Value Bridge
+    Section:    Valuation Analysis (DCF)
+    Dimensions: 9.2 x 4.6 in (300 DPI)
+    Source:     Analyst Financial Model
+
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title:      5×5 Perpetuity DCF Sensitivity Heatmap (Priority #3)
+    Section:    Valuation Analysis (DCF Sensitivity)
+    Dimensions: 8.2 x 5.1 in (300 DPI)
+    Source:     Analyst Financial Model
+
+20. chart_32_valuation_football_field.png
+    Title:      Multi-Methodology Valuation Football Field (Priority #4)
+    Section:    Valuation Analysis (Summary)
+    Dimensions: 9.0 x 5.2 in (300 DPI)
+    Source:     Analyst Financial Model
+
+==============================================================================================================
+OMITTED NON-APPLICABLE CHARTS (DISCLOSED PER RESEARCH INTEGRITY PROTOCOL):
+- SaaS/Subscription Cohort Retention, ARR Bridges, LTV/CAC, and Rule of 40 charts are intentionally omitted as
+  Iberdrola, S.A. is a regulated electricity networks and renewable power utility rather than a software issuer.
+- Detailed intra-year debt maturity bars by individual year beyond 2026-2031+ were summarized via verified
+  9M 2026 Fixed Income Strategy metrics (64% maturing 2031+, €23.0B liquidity, ~80% fixed rate, currency mix).

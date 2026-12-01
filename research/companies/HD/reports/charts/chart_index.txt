@@ -1,0 +1,34 @@
+THE HOME DEPOT, INC. (NYSE: HD) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+============================================================================================
+Total Charts Generated: 22 (Target Range: 18–22; includes all 4 Core Priority Charts)
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Figure 1 — 2-Year Stock Price & Relative Performance vs. LOW & S&P 500 | Section: Page 1 Summary | Source: yfinance (2026-11-27) | 2733x1328px (393.4 KB)
+02. chart_02_revenue_and_growth.png | Figure 2 — Consolidated Net Sales ($B) & YoY Growth (FY21A–FY30E) | Section: Financial Performance | Source: HD 10-K / Model IS | 2732x1507px (275.3 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 — Revenue by Major Product Line & SRS Segment (Stacked Area) [CORE] | Section: Financial Performance | Source: HD 10-K Note 2 / Revenue Model | 2733x1566px (191.4 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 — Revenue by Geography (Stacked Bar) [CORE] | Section: Financial Performance | Source: HD 10-K Note 2 / Revenue Model | 2733x1507px (192.5 KB)
+05. chart_05_srs_pro_scaling.png | Figure 5 — SRS / GMS / Mingledorff's Pro Distribution Scaling | Section: Company 101 & Pro Strategy | Source: HD 10-K / Q3 10-Q / Model | 2733x1477px (248.8 KB)
+06. chart_06_merchandising_departments_fy25.png | Figure 6 — FY2025 Merchandising Department Revenue Breakdown | Section: Company 101 & Products | Source: HD FY25 10-K Note 2 | 2843x1745px (312.7 KB)
+07. chart_07_comp_sales_decomposition.png | Figure 7 — Comparable Sales Decomposition (Transactions vs. Ticket) | Section: Housing Cycle & KPIs | Source: HD 10-K / Q3 10-Q / Model | 2822x1508px (256.4 KB)
+08. chart_08_store_footprint_productivity.png | Figure 8 — Retail Stores, SRS Branches & Sales per Store | Section: Company 101 & Operations | Source: HD 10-K / Revenue Model | 2732x1508px (242.0 KB)
+09. chart_09_tam_market_share.png | Figure 9 — North American TAM & HD Penetration (~16.3%) | Section: Market Opportunity | Source: HD Filings / [ASSUMPTION] | 2775x1478px (234.3 KB)
+10. chart_10_gross_margin_trajectory.png | Figure 10 — Gross Profit & Gross Margin Trajectory | Section: Financial Performance | Source: HD 10-K / Income Statement | 2734x1478px (235.8 KB)
+11. chart_11_ebit_ebitda_margins.png | Figure 11 — GAAP EBIT, Adjusted EBIT & EBITDA Margins | Section: Financial Performance | Source: HD 10-K / Income Statement | 2733x1478px (341.0 KB)
+12. chart_12_free_cash_flow_conversion.png | Figure 12 — CFO, CapEx, Free Cash Flow & FCF Margin | Section: Financial Performance | Source: HD 10-K / Cash Flow Statement | 2733x1508px (236.5 KB)
+13. chart_13_eps_dividend_growth.png | Figure 13 — GAAP EPS, Adjusted EPS & Dividend Growth | Section: Financial Performance | Source: HD 10-K / Income Statement | 2733x1478px (251.1 KB)
+14. chart_14_bear_base_bull_revenue_ebit.png | Figure 14 — Bear / Base / Bull Revenue & Implied Share Prices | Section: Scenario Analysis | Source: Model Scenarios / Val Summary | 2851x1448px (307.9 KB)
+15. chart_15_capital_allocation_deleveraging.png | Figure 15 — Deleveraging to 2.0x Target & Buyback Resumption | Section: Capital Allocation | Source: HD 10-K / BS & CF Tabs | 2733x1508px (264.3 KB)
+16. chart_16_debt_maturity_wall.png | Figure 16 — Senior Notes Maturity Schedule | Section: Balance Sheet & Credit | Source: HD FY25 10-K Note 5 | 2674x1389px (157.2 KB)
+17. chart_17_working_capital_cycle.png | Figure 17 — Working Capital Cycle (DSO/DIO/DPO/CCC) | Section: Financial Performance | Source: HD 10-K / Balance Sheet | 2733x1448px (253.1 KB)
+18. chart_28_dcf_sensitivity_heatmap.png | Figure 18 — DCF 5×5 Sensitivity Heatmap (WACC vs. g) [CORE] | Section: Valuation Analysis | Source: Model DCF Tab | 2432x1567px (285.0 KB)
+19. chart_29_dcf_ev_equity_bridge.png | Figure 19 — DCF Enterprise-to-Equity Bridge Waterfall | Section: Valuation Analysis | Source: Model DCF Tab | 2792x1508px (191.9 KB)
+20. chart_30_comps_margin_vs_multiple.png | Figure 20 — Peer Operating Margin vs. EV/EBITDA Scatter | Section: Valuation Analysis | Source: Model Comparable Companies | 2749x1508px (204.5 KB)
+21. chart_31_peer_multiples_comparison.png | Figure 21 — Peer EV/EBITDA & Forward P/E Multiples Bar Chart | Section: Valuation Analysis | Source: Model Comparable Companies | 2851x1508px (198.4 KB)
+22. chart_32_valuation_football_field.png | Figure 22 — Valuation Football Field Summary [CORE] | Section: Valuation Analysis | Source: Model Valuation Summary | 2888x1566px (301.3 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / ARR / LTV-CAC charts: Omitted — Home Depot is a transaction-based retail & wholesale building products distributor (not a SaaS/subscription issuer) and does not disclose customer cohorts.
+- Private Funding / Venture History charts: Omitted — HD has been a public NYSE-listed company since 1981.
+- Street Consensus Price Target Distribution: Omitted — No third-party institutional consensus feed (FactSet/Bloomberg) connected; valuation relies strictly on primary filings, audited model outputs, and live yfinance peer data.
