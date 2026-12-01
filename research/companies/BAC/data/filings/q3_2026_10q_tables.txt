@@ -1,0 +1,967 @@
+
+### 10-Q TABLE 1 (matched ('consumer banking', 'global wealth', 'global banking', 'global markets')) ###
+Item 2. Management’s Discussion and Analysis of Financial Condition and Results of Operations
+Executive Summary | 3
+Recent Developments | 3
+Financial Highlights | 4
+Supplemental Financial Data | 6
+Business Segment Operations | 10
+Consumer Banking | 10
+Global Wealth & Investment Management | 12
+Global Banking | 14
+Global Markets | 16
+All Other | 18
+Managing Risk | 19
+Capital Management | 19
+Liquidity Risk | 24
+Credit Risk Management | 27
+Consumer Portfolio Credit Risk Management | 27
+Commercial Portfolio Credit Risk Management | 32
+Non-U.S. Portfolio | 38
+Allowance for Credit Losses | 39
+Market Risk Management | 41
+Trading Risk Management | 41
+Interest Rate Risk Management for the Banking Book | 43
+Mortgage Banking Risk Management | 45
+Critical Accounting Estimates | 45
+Current Accounting Developments | 45
+Non-GAAP Reconciliations | 46
+Item 3. Quantitative and Qualitative Disclosures about Market Risk | 46
+Item 4. Controls and Procedures | 46
+
+### 10-Q TABLE 2 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Table 1 | Summary Income Statement and Selected Financial Data
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions, except per share information) | 2026 | 2025 | 2026 | 2025
+Income statement
+Net interest income | 16,449 | 15,233 | 48,191 | 44,346
+Noninterest income | 13,509 | 13,807 | 43,597 | 40,384
+Total revenue, net of interest expense | 29,958 | 29,040 | 91,788 | 84,730
+Provision for credit losses | 1,269 | 1,295 | 3,972 | 4,367
+Noninterest expense | 19,722 | 17,337 | 56,880 | 52,290
+Income before income taxes | 8,967 | 10,408 | 30,936 | 28,073
+Income tax expense | 2,034 | 2,076 | 6,345 | 5,211
+Net income | 6,933 | 8,332 | 24,591 | 22,862
+Preferred stock dividends and other | 392 | 429 | 1,147 | 1,126
+Net income applicable to common shareholders | 6,541 | 7,903 | 23,444 | 21,736
+Per common share information
+Earnings | 0.93 | 1.06 | 3.28 | 2.87
+Diluted earnings | 0.91 | 1.04 | 3.23 | 2.84
+Dividends paid | 0.32 | 0.28 | 0.88 | 0.80
+Performance ratios
+Return on average assets (1) | 0.79 | 0.96 | 0.94 | 0.90
+Return on average common shareholders’ equity (1) | 9.41 | 11.40 | 11.35 | 10.63
+Return on average tangible common shareholders’ equity (1, 2) | 12.60 | 15.29 | 15.20 | 14.30
+Efficiency ratio (1) | 65.83 | 59.70 | 61.97 | 61.71
+September 30 2026 | December 31 2025
+Balance sheet
+Total loans and leases | 1,251,260 | 1,185,700
+Total assets | 3,427,704 | 3,411,738
+Total deposits | 2,038,758 | 2,018,729
+Total liabilities | 3,130,955 | 3,108,495
+Total common shareholders’ equity | 271,753 | 277,251
+Total shareholders’ equity | 296,749 | 303,243
+
+### 10-Q TABLE 3 (matched ('noninterest expense', 'compensation and benefits', 'information processing')) ###
+Table 3 | Noninterest Expense
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025
+Compensation and benefits | 10,969 | 10,523 | 33,290 | 31,744
+Information processing and communications | 2,008 | 1,827 | 5,950 | 5,540
+Occupancy and equipment | 1,967 | 1,872 | 5,781 | 5,564
+Product delivery and transaction related | 1,170 | 1,025 | 3,623 | 2,913
+Professional fees | 606 | 606 | 1,762 | 1,898
+Marketing | 669 | 572 | 1,938 | 1,641
+Other general operating | 2,333 | 912 | 4,536 | 2,990
+Total noninterest expense | 19,722 | 17,337 | 56,880 | 52,290
+
+### 10-Q TABLE 4 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Table 5 | Selected Financial Data
+Nine Months Ended September 30
+2026 Quarters | 2025 Quarters
+(In millions, except per share information) | Third | Second | First | Fourth | Third | 2026 | 2025
+Income statement
+Net interest income | 16,449 | 15,997 | 15,745 | 15,750 | 15,233 | 48,191 | 44,346
+Noninterest income | 13,509 | 15,561 | 14,527 | 12,617 | 13,807 | 43,597 | 40,384
+Total revenue, net of interest expense | 29,958 | 31,558 | 30,272 | 28,367 | 29,040 | 91,788 | 84,730
+Provision for credit losses | 1,269 | 1,366 | 1,337 | 1,308 | 1,295 | 3,972 | 4,367
+Noninterest expense | 19,722 | 18,627 | 18,531 | 17,437 | 17,337 | 56,880 | 52,290
+Income before income taxes | 8,967 | 11,565 | 10,404 | 9,622 | 10,408 | 30,936 | 28,073
+Income tax expense | 2,034 | 2,491 | 1,820 | 1,975 | 2,076 | 6,345 | 5,211
+Net income | 6,933 | 9,074 | 8,584 | 7,647 | 8,332 | 24,591 | 22,862
+Net income applicable to common shareholders | 6,541 | 8,748 | 8,155 | 7,319 | 7,903 | 23,444 | 21,736
+Average common shares issued and outstanding | 7,052.5 | 7,151.2 | 7,256.1 | 7,364.9 | 7,466.0 | 7,152.7 | 7,574.5
+Average diluted common shares issued and outstanding | 7,222.2 | 7,294.2 | 7,417.5 | 7,546.9 | 7,627.1 | 7,312.5 | 7,724.7
+Performance ratios
+Return on average assets (1) | 0.79 | 1.03 | 0.99 | 0.89 | 0.96 | 0.94 | 0.90
+Four-quarter trailing return on average assets (2) | 0.92 | 0.97 | 0.92 | 0.89 | 0.88 | n/a | n/a
+Return on average common shareholders’ equity (1) | 9.41 | 12.71 | 11.95 | 10.45 | 11.40 | 11.35 | 10.63
+Return on average tangible common shareholders’ equity (1, 3) | 12.60 | 17.03 | 16.00 | 13.97 | 15.29 | 15.20 | 14.30
+Return on average shareholders’ equity (1) | 9.14 | 12.09 | 11.51 | 9.98 | 11.01 | 10.91 | 10.30
+Total ending equity to total ending assets | 8.66 | 8.60 | 8.60 | 8.89 | 8.89 | 8.66 | 8.89
+Common equity ratio (1) | 7.93 | 7.89 | 7.88 | 8.13 | 8.12 | 7.93 | 8.12
+Total average equity to total average assets | 8.67 | 8.52 | 8.61 | 8.86 | 8.75 | 8.60 | 8.71
+Dividend payout (1) | 34.35 | 22.77 | 24.82 | 28.02 | 26.31 | 26.71 | 27.75
+Per common share data
+Earnings | 0.93 | 1.22 | 1.12 | 0.99 | 1.06 | 3.28 | 2.87
+Diluted earnings | 0.91 | 1.21 | 1.11 | 0.98 | 1.04 | 3.23 | 2.84
+Dividends paid | 0.32 | 0.28 | 0.28 | 0.28 | 0.28 | 0.88 | 0.80
+Book value (1) | 39.26 | 39.34 | 38.66 | 38.44 | 37.72 | 39.26 | 37.72
+Tangible book value (3) | 29.14 | 29.37 | 28.84 | 28.73 | 28.16 | 29.14 | 28.16
+Market capitalization | 376,802 | 399,884 | 347,583 | 396,686 | 378,125 | 376,802 | 378,125
+Average balance sheet
+Total loans and leases | 1,226,018 | 1,216,519 | 1,189,528 | 1,170,895 | 1,153,035
+Total assets | 3,471,861 | 3,531,568 | 3,512,490 | 3,427,791 | 3,433,447
+Total deposits | 2,022,083 | 2,022,950 | 2,016,929 | 2,012,523 | 1,991,434
+Long-term debt | 247,313 | 256,197 | 253,997 | 245,470 | 247,425
+Common shareholders’ equity | 275,885 | 275,988 | 276,753 | 277,881 | 275,149
+Total shareholders’ equity | 300,881 | 300,984 | 302,501 | 303,873 | 300,381
+Asset quality
+Allowance for credit losses (4) | 14,184 | 14,264 | 14,309 | 14,380 | 14,361
+Nonperforming loans, leases and foreclosed properties (5) | 5,649 | 5,870 | 5,933 | 5,905 | 5,470
+Allowance for loan and lease losses as a percentage of total loans and leases outstanding (5) | 1.04 | 1.08 | 1.09 | 1.12 | 1.14
+Allowance for loan and lease losses as a percentage of total nonperforming loans and leases (5) | 235 | 228 | 225 | 228 | 248
+Net charge-offs | 1,349 | 1,412 | 1,409 | 1,287 | 1,367
+Annualized net charge-offs as a percentage of average loans and leases outstanding (5) | 0.44 | 0.47 | 0.48 | 0.44 | 0.47
+Capital ratios at period end (6)
+Common equity tier 1 capital | 10.9 | 11.2 | 11.2 | 11.4 | 11.6
+Tier 1 capital | 12.3 | 12.6 | 12.6 | 12.8 | 13.1
+Total capital | 14.2 | 14.7 | 14.5 | 14.7 | 15.0
+Tier 1 leverage | 6.6 | 6.6 | 6.5 | 6.8 | 6.8
+Supplementary leverage ratio | 5.5 | 5.5 | 5.5 | 5.7 | 5.8
+Tangible common equity (1, 3) | 6.0 | 6.0 | 6.0 | 6.2 | 6.2
+Total loss-absorbing capacity and long-term debt metrics
+Total loss-absorbing capacity to risk-weighted assets | 25.3 | 26.3 | 26.1 | 26.3 | 27.0
+Total loss-absorbing capacity to supplementary leverage exposure | 11.3 | 11.4 | 11.3 | 11.7 | 11.9
+Eligible long-term debt to risk-weighted assets | 12.2 | 12.8 | 12.6 | 12.7 | 13.1
+Eligible long-term debt to supplementary leverage exposure | 5.5 | 5.6 | 5.5 | 5.7 | 5.8
+
+### 10-Q TABLE 5 (matched ('interest-bearing deposits with the federal reserve', 'debt securities', 'total assets')) ###
+Table 6 | Quarterly Average Balances and Interest Rates - FTE Basis
+Average Balance | Interest Income/ Expense (1) | Yield/ Rate | Average Balance | Interest Income/ Expense (1) | Yield/ Rate
+(Dollars in millions) | Third Quarter 2026 | Third Quarter 2025
+Earning assets
+Interest-bearing deposits with the Federal Reserve, non-U.S. central banks and other banks | 230,507 | 2,080 | 3.58 | 264,233 | 2,698 | 4.05
+Time deposits placed and other short-term investments | 12,164 | 90 | 2.93 | 9,716 | 88 | 3.59
+Federal funds sold and securities borrowed or purchased under agreements to resell | 362,890 | 4,214 | 4.61 | 316,603 | 3,802 | 4.76
+Trading account assets | 237,502 | 3,193 | 5.34 | 239,048 | 3,222 | 5.35
+Debt securities | 861,088 | 5,956 | 2.75 | 932,588 | 6,975 | 2.97
+Loans and leases (2)
+Residential mortgage | 236,433 | 2,153 | 3.64 | 235,301 | 2,070 | 3.52
+Home equity | 27,370 | 385 | 5.58 | 26,413 | 390 | 5.86
+Credit card | 105,802 | 2,914 | 10.93 | 100,966 | 2,932 | 11.52
+Direct/Indirect and other consumer | 118,423 | 1,531 | 5.13 | 110,127 | 1,525 | 5.49
+Total consumer | 488,028 | 6,983 | 5.69 | 472,807 | 6,917 | 5.82
+U.S. commercial | 485,010 | 6,281 | 5.14 | 443,274 | 5,953 | 5.33
+Non-U.S. commercial | 164,025 | 2,033 | 4.92 | 154,458 | 2,121 | 5.45
+Commercial real estate (3) | 73,346 | 1,038 | 5.62 | 66,494 | 1,044 | 6.23
+Commercial lease financing | 15,609 | 201 | 5.13 | 16,002 | 216 | 5.37
+Total commercial | 737,990 | 9,553 | 5.14 | 680,228 | 9,334 | 5.45
+Total loans and leases | 1,226,018 | 16,536 | 5.36 | 1,153,035 | 16,251 | 5.60
+Other earning assets | 128,190 | 2,349 | 7.27 | 124,965 | 2,484 | 7.89
+Total earning assets | 3,058,359 | 34,418 | 4.47 | 3,040,188 | 35,520 | 4.64
+Cash and due from banks | 26,266 | 24,963
+Other assets, less allowance for loan and lease losses | 387,236 | 368,296
+Total assets | 3,471,861 | 3,433,447
+Interest-bearing liabilities
+U.S. interest-bearing deposits
+Demand and money market deposits | 1,103,073 | 5,198 | 1.87 | 1,095,931 | 6,063 | 2.19
+Time and savings deposits | 249,651 | 1,662 | 2.64 | 257,475 | 1,941 | 2.99
+Total U.S. interest-bearing deposits | 1,352,724 | 6,860 | 2.01 | 1,353,406 | 8,004 | 2.35
+Non-U.S. interest-bearing deposits | 132,664 | 745 | 2.23 | 125,309 | 928 | 2.94
+Total interest-bearing deposits | 1,485,388 | 7,605 | 2.03 | 1,478,715 | 8,932 | 2.40
+Federal funds purchased and securities loaned or sold under agreements to repurchase | 337,187 | 4,092 | 4.81 | 392,431 | 4,800 | 4.85
+Short-term borrowings and other interest-bearing liabilities | 204,194 | 2,239 | 4.35 | 178,368 | 2,372 | 5.28
+Trading account liabilities | 60,534 | 797 | 5.22 | 52,452 | 672 | 5.08
+Long-term debt | 247,313 | 3,075 | 4.95 | 247,425 | 3,357 | 5.40
+Total interest-bearing liabilities | 2,334,616 | 17,808 | 3.03 | 2,349,391 | 20,133 | 3.40
+Noninterest-bearing sources
+Noninterest-bearing deposits | 536,695 | 512,719
+Other liabilities (4) | 299,669 | 270,956
+Shareholders’ equity | 300,881 | 300,381
+Total liabilities and shareholders’ equity | 3,471,861 | 3,433,447
+Net interest spread | 1.44 | 1.24
+Impact of noninterest-bearing sources | 0.72 | 0.77
+Net interest income/yield on earning assets (5) | 16,610 | 2.16 | 15,387 | 2.01
+
+### 10-Q TABLE 6 (matched ('interest-bearing deposits with the federal reserve', 'debt securities', 'total assets')) ###
+Table 7 | Year-to-Date Average Balances and Interest Rates - FTE Basis
+Average Balance | Interest Income/ Expense (1) | Yield/ Rate | Average Balance | Interest Income/ Expense (1) | Yield/ Rate
+Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025
+Earning assets
+Interest-bearing deposits with the Federal Reserve, non-U.S. central banks and other banks | 243,063 | 6,382 | 3.51 | 270,333 | 8,351 | 4.13
+Time deposits placed and other short-term investments | 11,497 | 260 | 3.02 | 9,776 | 269 | 3.67
+Federal funds sold and securities borrowed or purchased under agreements to resell | 360,886 | 12,256 | 4.54 | 330,629 | 11,670 | 4.72
+Trading account assets | 245,360 | 9,522 | 5.19 | 234,950 | 9,337 | 5.31
+Debt securities | 885,403 | 18,314 | 2.75 | 929,833 | 20,693 | 2.96
+Loans and leases (2)
+Residential mortgage | 236,238 | 6,343 | 3.58 | 233,047 | 6,017 | 3.44
+Home equity | 27,119 | 1,107 | 5.46 | 26,153 | 1,135 | 5.80
+Credit card | 104,187 | 8,530 | 10.95 | 100,387 | 8,616 | 11.48
+Direct/Indirect and other consumer | 116,363 | 4,468 | 5.13 | 108,655 | 4,441 | 5.46
+Total consumer | 483,907 | 20,448 | 5.65 | 468,242 | 20,209 | 5.77
+U.S. commercial | 477,942 | 18,091 | 5.06 | 427,532 | 17,089 | 5.34
+Non-U.S. commercial | 162,224 | 5,824 | 4.80 | 147,509 | 6,195 | 5.62
+Commercial real estate (3) | 70,835 | 2,986 | 5.64 | 66,034 | 3,087 | 6.25
+Commercial lease financing | 15,914 | 634 | 5.32 | 15,976 | 645 | 5.39
+Total commercial | 726,915 | 27,535 | 5.06 | 657,051 | 27,016 | 5.50
+Total loans and leases | 1,210,822 | 47,983 | 5.30 | 1,125,293 | 47,225 | 5.61
+Other earning assets | 131,172 | 7,217 | 7.36 | 118,534 | 7,204 | 8.13
+Total earning assets | 3,088,203 | 101,934 | 4.41 | 3,019,348 | 104,749 | 4.64
+Cash and due from banks | 26,266 | 24,486
+Other assets, less allowance for loan and lease losses | 390,689 | 360,721
+Total assets | 3,505,158 | 3,404,555
+Interest-bearing liabilities
+U.S. interest-bearing deposits
+Demand and money market deposits | 1,107,182 | 15,180 | 1.83 | 1,081,175 | 17,329 | 2.14
+Time and savings deposits | 251,862 | 5,012 | 2.66 | 259,796 | 6,057 | 3.12
+Total U.S. interest-bearing deposits | 1,359,044 | 20,192 | 1.99 | 1,340,971 | 23,386 | 2.33
+Non-U.S. interest-bearing deposits | 129,496 | 2,086 | 2.15 | 121,352 | 2,859 | 3.15
+Total interest-bearing deposits | 1,488,540 | 22,278 | 2.00 | 1,462,323 | 26,245 | 2.40
+Federal funds purchased and securities loaned or sold under agreements to repurchase | 358,042 | 12,514 | 4.67 | 397,419 | 14,375 | 4.84
+Short-term borrowings and other interest-bearing liabilities | 210,382 | 6,934 | 4.41 | 173,935 | 7,195 | 5.53
+Trading account liabilities | 56,857 | 2,298 | 5.40 | 53,307 | 2,055 | 5.15
+Long-term debt | 252,478 | 9,233 | 4.89 | 245,878 | 10,089 | 5.48
+Total interest-bearing liabilities | 2,366,299 | 53,257 | 3.01 | 2,332,862 | 59,959 | 3.44
+Noninterest-bearing sources
+Noninterest-bearing deposits | 532,132 | 512,307
+Other liabilities (4) | 305,278 | 262,731
+Shareholders’ equity | 301,449 | 296,655
+Total liabilities and shareholders’ equity | 3,505,158 | 3,404,555
+Net interest spread | 1.40 | 1.20
+Impact of noninterest-bearing sources | 0.70 | 0.78
+Net interest income/yield on earning assets (5) | 48,677 | 2.10 | 44,790 | 1.98
+
+### 10-Q TABLE 7 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Net interest income | 9,431 | 8,988 | 5 | 27,630 | 26,219 | 5
+Noninterest income:
+Card income | 1,332 | 1,403 | (5) | 3,951 | 4,115 | (4)
+Service charges | 641 | 645 | (1) | 1,918 | 1,890 | 1
+All other income | 168 | 130 | 29 | 458 | 248 | 85
+Total noninterest income | 2,141 | 2,178 | (2) | 6,327 | 6,253 | 1
+Total revenue, net of interest expense | 11,572 | 11,166 | 4 | 33,957 | 32,472 | 5
+Provision for credit losses | 1,045 | 1,009 | 4 | 3,337 | 3,583 | (7)
+Noninterest expense | 5,833 | 5,575 | 5 | 17,471 | 16,968 | 3
+Income before income taxes | 4,694 | 4,582 | 2 | 13,149 | 11,921 | 10
+Income tax expense | 1,173 | 1,145 | 2 | 3,287 | 2,980 | 10
+Net income | 3,521 | 3,437 | 2 | 9,862 | 8,941 | 10
+Effective tax rate | 25.0 | 25.0 | 25.0 | 25.0
+Net interest yield | 3.76 | 3.59 | 3.70 | 3.53
+Efficiency ratio | 50.40 | 49.92 | 51.45 | 52.25
+Return on average allocated capital | 31 | 31 | 29 | 27
+Balance Sheet
+Three Months Ended September 30 | Nine Months Ended September 30
+Average | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Total loans and leases | 320,953 | 320,297 | — | 321,387 | 318,178 | 1
+Total earning assets | 994,343 | 992,007 | — | 997,864 | 993,484 | —
+Total assets | 1,032,792 | 1,029,529 | — | 1,036,245 | 1,030,874 | 1
+Total deposits | 948,635 | 947,414 | — | 952,126 | 948,983 | —
+Allocated capital | 45,500 | 44,000 | 3 | 45,500 | 44,000 | 3
+Period end | September 30 2026 | December 31 2025 | % Change
+Total loans and leases | 321,968 | 325,871 | (1)
+Total earning assets | 994,547 | 998,969 | —
+Total assets | 1,034,324 | 1,039,346 | —
+Total deposits | 949,142 | 956,265 | (1)
+
+### 10-Q TABLE 8 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Net interest income | 1,963 | 1,800 | 9 | 5,713 | 5,327 | 7
+Noninterest income:
+Investment and brokerage services | 4,956 | 4,334 | 14 | 14,420 | 12,456 | 16
+All other income | 199 | 178 | 12 | 568 | 482 | 18
+Total noninterest income | 5,155 | 4,512 | 14 | 14,988 | 12,938 | 16
+Total revenue, net of interest expense | 7,118 | 6,312 | 13 | 20,701 | 18,265 | 13
+Provision for credit losses | 17 | 4 | n/m | 30 | 38 | (21)
+Noninterest expense | 5,048 | 4,622 | 9 | 14,962 | 13,874 | 8
+Income before income taxes | 2,053 | 1,686 | 22 | 5,709 | 4,353 | 31
+Income tax expense | 513 | 421 | 22 | 1,427 | 1,088 | 31
+Net income | 1,540 | 1,265 | 22 | 4,282 | 3,265 | 31
+Effective tax rate | 25.0 | 25.0 | 25.0 | 25.0
+Net interest yield | 2.49 | 2.33 | 2.42 | 2.30
+Efficiency ratio | 70.91 | 73.22 | 72.27 | 75.96
+Return on average allocated capital | 28 | 26 | 26 | 22
+Balance Sheet
+Three Months Ended September 30 | Nine Months Ended September 30
+Average | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Total loans and leases | 278,642 | 245,523 | 13 | 270,410 | 238,457 | 13
+Total earning assets | 312,385 | 306,384 | 2 | 314,976 | 309,882 | 2
+Total assets | 326,364 | 320,484 | 2 | 329,461 | 323,735 | 2
+Total deposits | 278,937 | 276,534 | 1 | 282,341 | 279,883 | 1
+Allocated capital | 22,250 | 19,750 | 13 | 22,250 | 19,750 | 13
+Period end | September 30 2026 | December 31 2025 | % Change
+Total loans and leases | 283,377 | 261,303 | 8
+Total earning assets | 315,159 | 320,899 | (2)
+Total assets | 328,816 | 335,495 | (2)
+Total deposits | 279,723 | 289,854 | (3)
+
+### 10-Q TABLE 9 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Net interest income | 3,259 | 3,141 | 4 | 9,687 | 9,373 | 3
+Noninterest income:
+Service charges | 930 | 863 | 8 | 2,766 | 2,553 | 8
+Investment banking fees | 971 | 1,155 | (16) | 3,172 | 2,769 | 15
+All other income | 1,045 | 1,030 | 1 | 3,103 | 3,175 | (2)
+Total noninterest income | 2,946 | 3,048 | (3) | 9,041 | 8,497 | 6
+Total revenue, net of interest expense | 6,205 | 6,189 | — | 18,728 | 17,870 | 5
+Provision for credit losses | 210 | 269 | (22) | 610 | 700 | (13)
+Noninterest expense | 3,250 | 3,044 | 7 | 9,672 | 9,298 | 4
+Income before income taxes | 2,745 | 2,876 | (5) | 8,446 | 7,872 | 7
+Income tax expense | 755 | 791 | (5) | 2,323 | 2,165 | 7
+Net income | 1,990 | 2,085 | (5) | 6,123 | 5,707 | 7
+Effective tax rate | 27.5 | 27.5 | 27.5 | 27.5
+Net interest yield | 1.83 | 1.87 | 1.87 | 1.97
+Efficiency ratio | 52.36 | 49.16 | 51.64 | 52.03
+Return on average allocated capital | 15 | 16 | 15 | 15
+Balance Sheet
+Three Months Ended September 30 | Nine Months Ended September 30
+Average | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Total loans and leases | 418,883 | 388,482 | 8 | 409,825 | 385,062 | 6
+Total earning assets | 704,930 | 665,143 | 6 | 693,506 | 637,605 | 9
+Total assets | 769,684 | 730,206 | 5 | 758,056 | 702,678 | 8
+Total deposits | 668,588 | 631,560 | 6 | 656,090 | 603,591 | 9
+Allocated capital | 54,250 | 50,750 | 7 | 54,250 | 50,750 | 7
+Period end | September 30 2026 | December 31 2025 | % Change
+Total loans and leases | 428,146 | 388,998 | 10
+Total earning assets | 719,228 | 671,354 | 7
+Total assets | 784,081 | 734,710 | 7
+Total deposits | 683,867 | 641,211 | 7
+
+### 10-Q TABLE 10 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Net interest income | 2,008 | 1,484 | 35 | 5,780 | 3,940 | 47
+Noninterest income:
+Investment and brokerage services | 683 | 614 | 11 | 2,172 | 1,883 | 15
+Investment banking fees | 767 | 834 | (8) | 2,494 | 2,181 | 14
+Market making and similar activities | 2,554 | 3,141 | (19) | 10,697 | 10,063 | 6
+All other income | (145) | 152 | n/m | (145) | 725 | (120)
+Total noninterest income | 3,859 | 4,741 | (19) | 15,218 | 14,852 | 2
+Total revenue, net of interest expense | 5,867 | 6,225 | (6) | 20,998 | 18,792 | 12
+Provision for credit losses | 3 | 9 | (67) | 19 | 59 | (68)
+Noninterest expense | 4,195 | 3,895 | 8 | 13,049 | 11,512 | 13
+Income before income taxes | 1,669 | 2,321 | (28) | 7,930 | 7,221 | 10
+Income tax expense | 434 | 673 | (36) | 2,062 | 2,094 | (2)
+Net income | 1,235 | 1,648 | (25) | 5,868 | 5,127 | 14
+Effective tax rate | 26.0 | 29.0 | 26.0 | 29.0
+Efficiency ratio | 71.51 | 62.58 | 62.15 | 61.26
+Return on average allocated capital | 9 | 13 | 15 | 14
+Balance Sheet | Three Months Ended September 30 | Nine Months Ended September 30
+Average | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Trading-related assets:
+Trading account securities | 361,207 | 361,610 | — | 373,323 | 350,777 | 6
+Reverse repurchases | 164,491 | 138,908 | 18 | 163,240 | 150,511 | 8
+Securities borrowed | 152,239 | 135,615 | 12 | 150,829 | 139,764 | 8
+Derivative assets | 51,401 | 40,488 | 27 | 48,023 | 40,737 | 18
+Total trading-related assets | 729,338 | 676,621 | 8 | 735,415 | 681,789 | 8
+Total loans and leases | 200,645 | 190,994 | 5 | 202,290 | 175,777 | 15
+Total earning assets | 869,392 | 813,197 | 7 | 876,507 | 802,377 | 9
+Total assets | 1,091,797 | 1,024,300 | 7 | 1,104,606 | 1,005,714 | 10
+Total deposits | 38,309 | 37,588 | 2 | 38,725 | 38,141 | 2
+Allocated capital | 53,500 | 49,000 | 9 | 53,500 | 49,000 | 9
+Period end | September 30 2026 | December 31 2025 | % Change
+Total trading-related assets | 681,904 | 670,949 | 2
+Total loans and leases | 210,590 | 202,733 | 4
+Total earning assets | 825,364 | 814,196 | 1
+Total assets | 1,052,335 | 1,032,858 | 2
+Total deposits | 38,449 | 40,614 | (5)
+
+### 10-Q TABLE 11 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Net interest income | (51) | (26) | 96 | (133) | (69) | 93
+Noninterest income (loss) | (592) | (672) | (12) | (1,977) | (2,156) | (8)
+Total revenue, net of interest expense | (643) | (698) | (8) | (2,110) | (2,225) | (5)
+Provision for credit losses | (6) | 4 | n/m | (24) | (13) | 85
+Noninterest expense | 1,396 | 201 | n/m | 1,726 | 638 | n/m
+Loss before income taxes | (2,033) | (903) | 125 | (3,812) | (2,850) | 34
+Income tax benefit | (680) | (800) | (15) | (2,268) | (2,672) | (15)
+Net loss | (1,353) | (103) | n/m | (1,544) | (178) | n/m
+Balance Sheet
+Three Months Ended September 30 | Nine Months Ended September 30
+Average | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+Total loans and leases | 6,895 | 7,739 | (11) | 6,910 | 7,819 | (12)
+Total assets (1) | 251,224 | 328,928 | (24) | 276,790 | 341,554 | (19)
+Total deposits | 87,614 | 98,338 | (11) | 91,390 | 104,032 | (12)
+Period end | September 30 2026 | December 31 2025 | % Change
+Total loans and leases | 7,179 | 6,795 | 6
+Total assets (1) | 228,148 | 269,329 | (15)
+Total deposits | 87,577 | 90,785 | (4)
+
+### 10-Q TABLE 12 (matched ('common equity tier 1 capital', 'risk-weighted assets')) ###
+Table 8 | Bank of America Corporation Regulatory Capital under Basel 3
+Standardized Approach | Advanced Approaches | Regulatory Minimum (1)
+(Dollars in millions, except as noted) | September 30, 2026
+Risk-based capital metrics:
+Common equity tier 1 capital | 198,407 | 198,407
+Tier 1 capital | 223,370 | 223,370
+Total capital (2) | 259,252 | 248,434
+Risk-weighted assets (in billions) | 1,821 | 1,648
+Common equity tier 1 capital ratio | 10.9 | 12.0 | 10.0
+Tier 1 capital ratio | 12.3 | 13.6 | 11.5
+Total capital ratio | 14.2 | 15.1 | 13.5
+Leverage-based metrics:
+Adjusted quarterly average assets (in billions) (3) | 3,392 | 3,392
+Tier 1 leverage ratio | 6.6 | 6.6 | 4.0
+Supplementary leverage exposure (in billions) | 4,084
+Supplementary leverage ratio | 5.5 | 3.75
+December 31, 2025
+Risk-based capital metrics:
+Common equity tier 1 capital | 201,410 | 201,410
+Tier 1 capital | 227,382 | 227,382
+Total capital (2) | 261,232 | 250,347
+Risk-weighted assets (in billions) | 1,773 | 1,570
+Common equity tier 1 capital ratio | 11.4 | 12.8 | 10.0
+Tier 1 capital ratio | 12.8 | 14.5 | 11.5
+Total capital ratio | 14.7 | 15.9 | 13.5
+Leverage-based metrics:
+Adjusted quarterly average assets (in billions) (3) | 3,348 | 3,348
+Tier 1 leverage ratio | 6.8 | 6.8 | 4.0
+Supplementary leverage exposure (in billions) | 3,986
+Supplementary leverage ratio | 5.7 | 5.0
+
+### 10-Q TABLE 13 (matched ('common equity tier 1 capital', 'risk-weighted assets')) ###
+Table 11 | Bank of America, N.A. Regulatory Capital under Basel 3
+Standardized Approach | Advanced Approaches | Regulatory Minimum (1)
+(Dollars in millions, except as noted) | September 30, 2026
+Risk-based capital metrics:
+Common equity tier 1 capital | 183,952 | 183,952
+Tier 1 capital | 183,952 | 183,952
+Total capital (2) | 199,552 | 188,980
+Risk-weighted assets (in billions) | 1,568 | 1,295
+Common equity tier 1 capital ratio | 11.7 | 14.2 | 7.0
+Tier 1 capital ratio | 11.7 | 14.2 | 8.5
+Total capital ratio | 12.7 | 14.6 | 10.5
+Leverage-based metrics:
+Adjusted quarterly average assets (in billions) (3) | 2,600 | 2,600
+Tier 1 leverage ratio | 7.1 | 7.1 | 5.0
+Supplementary leverage exposure (in billions) | 3,157
+Supplementary leverage ratio | 5.8 | 3.75
+December 31, 2025
+Risk-based capital metrics:
+Common equity tier 1 capital | 190,831 | 190,831
+Tier 1 capital | 190,831 | 190,831
+Total capital (2) | 206,640 | 196,006
+Risk-weighted assets (in billions) | 1,530 | 1,227
+Common equity tier 1 capital ratio | 12.5 | 15.6 | 7.0
+Tier 1 capital ratio | 12.5 | 15.6 | 8.5
+Total capital ratio | 13.5 | 16.0 | 10.5
+Leverage-based metrics:
+Adjusted quarterly average assets (in billions) (3) | 2,592 | 2,592
+Tier 1 leverage ratio | 7.4 | 7.4 | 5.0
+Supplementary leverage exposure (in billions) | 3,101
+Supplementary leverage ratio | 6.2 | 6.0
+
+### 10-Q TABLE 14 (matched ('credit card', 'net charge-offs')) ###
+Table 18 | Consumer Net Charge-offs and Related Ratios
+Net Charge-offs (1) | Net Charge-off Ratios (1)
+Three Months Ended September 30 | Nine Months Ended September 30 | Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Residential mortgage | — | (1) | 6 | 1 | — | — | — | —
+Home equity | (5) | (11) | (18) | (33) | (0.08) | (0.17) | (0.09) | (0.17)
+Credit card | 859 | 880 | 2,702 | 2,835 | 3.22 | 3.46 | 3.47 | 3.78
+Direct/Indirect consumer | 61 | 55 | 191 | 172 | 0.20 | 0.20 | 0.22 | 0.21
+Other consumer | 82 | 55 | 215 | 181 | n/m | n/m | n/m | n/m
+Total | 997 | 978 | 3,096 | 3,156 | 0.81 | 0.82 | 0.86 | 0.90
+
+### 10-Q TABLE 15 (matched ('credit card', 'net charge-offs')) ###
+Table 23 | Credit Card State Concentrations
+Outstandings | Past Due 90 Days or More | Net Charge-offs
+September 30 2026 | December 31 2025 | September 30 2026 | December 31 2025 | Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025
+California | 17,752 | 17,664 | 215 | 241 | 162 | 167 | 496 | 546
+Florida | 11,295 | 11,169 | 170 | 192 | 121 | 124 | 384 | 391
+Texas | 9,569 | 9,403 | 126 | 142 | 85 | 87 | 275 | 280
+Washington | 6,036 | 5,853 | 45 | 47 | 30 | 31 | 92 | 94
+New York | 5,888 | 5,822 | 70 | 80 | 51 | 53 | 160 | 171
+Other | 56,802 | 56,116 | 585 | 649 | 410 | 418 | 1,295 | 1,353
+Total credit card portfolio | 107,342 | 106,027 | 1,211 | 1,351 | 859 | 880 | 2,702 | 2,835
+
+### 10-Q TABLE 16 (matched ('commercial real estate', 'office')) ###
+Table 30 | Outstanding Commercial Real Estate Loans
+(Dollars in millions) | September 30 2026 | December 31 2025
+By Geographic Region
+Northeast | 16,274 | 17,044
+California | 14,839 | 13,916
+Southwest | 11,240 | 8,412
+Southeast | 6,404 | 6,958
+Florida | 6,147 | 5,167
+Midwest | 3,897 | 2,862
+Midsouth | 3,757 | 2,962
+Illinois | 2,920 | 2,513
+Northwest | 1,607 | 1,451
+Non-U.S. | 6,253 | 6,021
+Other | 1,884 | 1,442
+Total outstanding commercial real estate loans | 75,222 | 68,748
+By Property Type
+Non-residential
+Industrial / Warehouse | 14,176 | 13,031
+Multi-family rental | 12,061 | 10,986
+Office | 10,908 | 12,447
+Shopping centers / Retail | 9,562 | 6,947
+Hotel / Motels | 4,895 | 4,629
+Multi-use | 2,366 | 2,509
+Other | 19,745 | 17,295
+Total non-residential | 73,713 | 67,844
+Residential | 1,509 | 904
+Total outstanding commercial real estate loans | 75,222 | 68,748
+
+### 10-Q TABLE 17 (matched ('credit card', 'net charge-offs')) ###
+Table 37 | Allowance for Credit Losses
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025
+Allowance for loan and lease losses, beginning of period | 13,114 | 13,291 | 13,203 | 13,240
+Loans and leases charged off
+Residential mortgage | (7) | (6) | (25) | (18)
+Home equity | (9) | (3) | (23) | (11)
+Credit card | (1,097) | (1,083) | (3,391) | (3,409)
+Direct/Indirect consumer | (90) | (88) | (283) | (274)
+Other consumer | (87) | (59) | (230) | (195)
+Total consumer charge-offs | (1,290) | (1,239) | (3,952) | (3,907)
+U.S. commercial (1) | (233) | (326) | (878) | (868)
+Non-U.S. commercial | (37) | — | (98) | (8)
+Commercial real estate | (107) | (135) | (201) | (471)
+Commercial lease financing | — | (1) | (15) | (4)
+Total commercial charge-offs | (377) | (462) | (1,192) | (1,351)
+Total loans and leases charged off | (1,667) | (1,701) | (5,144) | (5,258)
+Recoveries of loans and leases previously charged off
+Residential mortgage | 7 | 7 | 19 | 17
+Home equity | 14 | 14 | 41 | 44
+Credit card | 238 | 203 | 689 | 574
+Direct/Indirect consumer | 29 | 33 | 92 | 102
+Other consumer | 5 | 4 | 15 | 14
+Total consumer recoveries | 293 | 261 | 856 | 751
+U.S. commercial (2) | 21 | 57 | 74 | 133
+Non-U.S. commercial | 1 | — | 2 | 1
+Commercial real estate | 2 | 15 | 38 | 26
+Commercial lease financing | 1 | 1 | 4 | 3
+Total commercial recoveries | 25 | 73 | 118 | 163
+Total recoveries of loans and leases previously charged off | 318 | 334 | 974 | 914
+Net charge-offs | (1,349) | (1,367) | (4,170) | (4,344)
+Provision for loan and lease losses | 1,240 | 1,328 | 3,970 | 4,354
+Other | — | — | 2 | 2
+Allowance for loan and lease losses, September 30 | 13,005 | 13,252 | 13,005 | 13,252
+Reserve for unfunded lending commitments, beginning of period | 1,150 | 1,143 | 1,177 | 1,096
+Provision for unfunded lending commitments | 29 | (33) | 2 | 13
+Other | — | (1) | — | —
+Reserve for unfunded lending commitments, September 30 | 1,179 | 1,109 | 1,179 | 1,109
+Allowance for credit losses, September 30 | 14,184 | 14,361 | 14,184 | 14,361
+Loan and allowance ratios (3) :
+Loans and leases outstanding at September 30 | 1,247,919 | 1,159,206 | 1,247,919 | 1,159,206
+Allowance for loan and lease losses as a percentage of total loans and leases outstanding at September 30 | 1.04 | 1.14 | 1.04 | 1.14
+Consumer allowance for loan and lease losses as a percentage of total consumer loans and leases outstanding at September 30 | 1.66 | 1.78 | 1.66 | 1.78
+Commercial allowance for loan and lease losses as a percentage of total commercial loans and leases outstanding at September 30 | 0.64 | 0.70 | 0.64 | 0.70
+Average loans and leases outstanding | 1,222,860 | 1,146,430 | 1,207,359 | 1,119,173
+Annualized net charge-offs as a percentage of average loans and leases outstanding | 0.44 | 0.47 | 0.46 | 0.52
+Allowance for loan and lease losses as a percentage of total nonperforming loans and leases at September 30 | 235 | 248 | 235 | 248
+Ratio of the allowance for loan and lease losses at September 30 to annualized net charge-offs | 2.43 | 2.44 | 2.33 | 2.28
+Amounts included in allowance for loan and lease losses for loans and leases that are excluded from nonperforming loans and leases at September 30 (4) | 8,317 | 8,549 | 8,317 | 8,549
+Allowance for loan and lease losses as a percentage of total nonperforming loans and leases, excluding the allowance for loan and lease losses for loans and leases that are excluded from nonperforming loans and leases at September 30 (4) | 85 | 88 | 85 | 88
+
+### 10-Q TABLE 18 (matched ('parallel shift', '100 bps')) ###
+Table 41 | Estimated Banking Book Net Interest Income Sensitivity to Curve Changes
+Short Rate (bps) | Long Rate (bps)
+(Dollars in billions) | September 30 2026 | December 31 2025
+Parallel Shifts
++100 bps instantaneous shift | +100 | +100 | 1.4 | 0.7
+-100 bps instantaneous shift | -100 | -100 | (1.9) | (2.0)
++200 bps instantaneous shift | +200 | +200 | 2.5 | 0.8
+-200 bps instantaneous shift | -200 | -200 | (5.2) | (4.9)
+Flatteners
+Short-end instantaneous change | +100 | — | 1.3 | 0.5
+Long-end instantaneous change | — | -100 | (0.2) | (0.3)
+Steepeners
+Short-end instantaneous change | -100 | — | (1.7) | (1.7)
+Long-end instantaneous change | — | +100 | 0.1 | 0.3
+
+### 10-Q TABLE 19 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Consolidated Statement of Income
+Three Months Ended September 30 | Nine Months Ended September 30
+(In millions, except per share information) | 2026 | 2025 | 2026 | 2025
+Net interest income
+Interest income | 34,257 | 35,366 | 101,448 | 104,305
+Interest expense | 17,808 | 20,133 | 53,257 | 59,959
+Net interest income | 16,449 | 15,233 | 48,191 | 44,346
+Noninterest income
+Fees and commissions | 10,797 | 10,337 | 32,426 | 29,221
+Market making and similar activities | 2,360 | 3,203 | 10,174 | 9,940
+Other income (loss) | 352 | 267 | 997 | 1,223
+Total noninterest income | 13,509 | 13,807 | 43,597 | 40,384
+Total revenue, net of interest expense | 29,958 | 29,040 | 91,788 | 84,730
+Provision for credit losses | 1,269 | 1,295 | 3,972 | 4,367
+Noninterest expense
+Compensation and benefits | 10,969 | 10,523 | 33,290 | 31,744
+Information processing and communications | 2,008 | 1,827 | 5,950 | 5,540
+Occupancy and equipment | 1,967 | 1,872 | 5,781 | 5,564
+Product delivery and transaction related | 1,170 | 1,025 | 3,623 | 2,913
+Professional fees | 606 | 606 | 1,762 | 1,898
+Marketing | 669 | 572 | 1,938 | 1,641
+Other general operating | 2,333 | 912 | 4,536 | 2,990
+Total noninterest expense | 19,722 | 17,337 | 56,880 | 52,290
+Income before income taxes | 8,967 | 10,408 | 30,936 | 28,073
+Income tax expense | 2,034 | 2,076 | 6,345 | 5,211
+Net income | 6,933 | 8,332 | 24,591 | 22,862
+Preferred stock dividends and other | 392 | 429 | 1,147 | 1,126
+Net income applicable to common shareholders | 6,541 | 7,903 | 23,444 | 21,736
+Per common share information
+Earnings | 0.93 | 1.06 | 3.28 | 2.87
+Diluted earnings | 0.91 | 1.04 | 3.23 | 2.84
+Average common shares issued and outstanding | 7,052.5 | 7,466.0 | 7,152.7 | 7,574.5
+Average diluted common shares issued and outstanding | 7,222.2 | 7,627.1 | 7,312.5 | 7,724.7
+
+### 10-Q TABLE 20 (matched ('interest-bearing deposits with the federal reserve', 'debt securities', 'total assets')) ###
+Consolidated Balance Sheet
+(Dollars in millions) | September 30 2026 | December 31 2025
+Assets
+Cash and due from banks | 26,907 | 28,595
+Interest-bearing deposits with the Federal Reserve, non-U.S. central banks and other banks | 222,736 | 203,250
+Cash and cash equivalents | 249,643 | 231,845
+Time deposits placed and other short-term investments | 8,638 | 7,474
+Federal funds sold and securities borrowed or purchased under agreements to resell (includes $ 217,522 and $ 185,491 measured at fair value) | 347,125 | 316,578
+Trading account assets (includes $ 161,758 and $ 185,869 pledged as collateral) | 332,475 | 366,954
+Derivative assets | 53,148 | 40,881
+Debt securities:
+Carried at fair value | 345,636 | 402,975
+Held-to-maturity, at amortized cost (fair value $ 392,513 and $ 442,430 ) | 496,398 | 522,660
+Total debt securities | 842,034 | 925,635
+Loans and leases (includes $ 3,341 and $ 3,498 measured at fair value) | 1,251,260 | 1,185,700
+Allowance for loan and lease losses | ( 13,005 ) | ( 13,203 )
+Loans and leases, net of allowance | 1,238,255 | 1,172,497
+Premises and equipment, net | 13,906 | 12,516
+Goodwill | 69,021 | 69,021
+Loans held-for-sale (includes $ 3,914 and $ 2,271 measured at fair value) | 8,102 | 5,165
+Customer and other receivables | 91,685 | 98,186
+Other assets (includes $ 6,469 and $ 9,058 measured at fair value) | 173,672 | 164,986
+Total assets | 3,427,704 | 3,411,738
+Liabilities
+Deposits in U.S. offices:
+Noninterest-bearing | 534,129 | 517,834
+Interest-bearing (includes $ 2,144 and $ 1,223 measured at fair value) | 1,357,525 | 1,361,177
+Deposits in non-U.S. offices:
+Noninterest-bearing | 14,545 | 14,216
+Interest-bearing | 132,559 | 125,502
+Total deposits | 2,038,758 | 2,018,729
+Federal funds purchased and securities loaned or sold under agreements to repurchase (includes $ 196,662 and $ 223,067 measured at fair value) | 315,418 | 344,716
+Trading account liabilities | 109,805 | 105,996
+Derivative liabilities | 49,246 | 42,076
+Short-term borrowings (includes $ 14,044 and $ 8,051 measured at fair value) | 62,230 | 48,088
+Accrued expenses and other liabilities (includes $ 5,581 and $ 8,996 measured at fair value and $ 1,179 and $ 1,177 of reserve for unfunded lending commitments) | 236,811 | 231,074
+Long-term debt (includes $ 85,033 and $ 72,591 measured at fair value) | 318,687 | 317,816
+Total liabilities | 3,130,955 | 3,108,495
+Commitments and contingencies (Note 6 – Securitizations and Other Variable Interest Entities and Note 10 – Commitments and Contingencies )
+Shareholders’ equity
+Preferred stock, $ 0.01 par value; authorized – 100,000,000 shares; issued and outstanding – 3,950,961 and 3,991,164 shares | 24,996 | 25,992
+Common stock and additional paid-in capital, $ 0.01 par value; authorized – 12,800,000,000 shares; issued and outstanding – 6,922,695,323 and 7,212,464,345 shares | 8,210 | 26,084
+Retained earnings | 278,813 | 261,693
+Accumulated other comprehensive income (loss) | ( 15,270 ) | ( 10,526 )
+Total shareholders’ equity | 296,749 | 303,243
+Total liabilities and shareholders’ equity | 3,427,704 | 3,411,738
+Assets of consolidated variable interest entities included in total assets above (isolated to settle the liabilities of the variable interest entities)
+Trading account assets | 7,600 | 7,139
+Loans and leases | 17,330 | 17,875
+Allowance for loan and lease losses | ( 849 ) | ( 871 )
+Loans and leases, net of allowance | 16,481 | 17,004
+All other assets | 1,079 | 709
+Total assets of consolidated variable interest entities | 25,160 | 24,852
+Liabilities of consolidated variable interest entities included in total liabilities above
+Short-term borrowings (include s $ 0 and $ 0 of non-recourse short-term borrowings) | 7,272 | 5,779
+Long-term debt (include s $ 7,343 and $ 6,847 of non-recourse debt) | 7,343 | 6,847
+All other liabilities (includes $ 19 and $ 18 of non-recourse liabilities) | 19 | 18
+Total liabilities of consolidated variable interest entities | 14,634 | 12,644
+
+### 10-Q TABLE 21 (matched ('held-to-maturity', 'amortized cost', 'fair value')) ###
+Debt Securities
+Amortized Cost | Gross Unrealized Gains | Gross Unrealized Losses | Fair Value | Amortized Cost | Gross Unrealized Gains | Gross Unrealized Losses | Fair Value
+(Dollars in millions) | September 30, 2026 | December 31, 2025
+Available-for-sale debt securities
+Mortgage-backed securities:
+Agency | 39,186 | 23 | ( 1,964 ) | 37,245 | 34,240 | 80 | ( 1,179 ) | 33,141
+Agency-collateralized mortgage obligations | 16,265 | 1 | ( 302 ) | 15,964 | 19,304 | 27 | ( 132 ) | 19,199
+Commercial | 43,318 | 126 | ( 928 ) | 42,516 | 38,688 | 191 | ( 385 ) | 38,494
+Non-agency residential (1) | 75 | 1 | ( 28 ) | 48 | 273 | 55 | ( 56 ) | 272
+Total mortgage-backed securities | 98,844 | 151 | ( 3,222 ) | 95,773 | 92,505 | 353 | ( 1,752 ) | 91,106
+U.S. Treasury and government agencies | 175,017 | 71 | ( 1,439 ) | 173,649 | 250,065 | 390 | ( 621 ) | 249,834
+Non-U.S. securities | 46,315 | 19 | ( 66 ) | 46,268 | 31,765 | 20 | ( 18 ) | 31,767
+Other taxable securities | 6,235 | 2 | ( 88 ) | 6,149 | 6,328 | 12 | ( 36 ) | 6,304
+Tax-exempt securities | 7,216 | 7 | ( 248 ) | 6,975 | 7,948 | 15 | ( 176 ) | 7,787
+Total available-for-sale debt securities | 333,627 | 250 | ( 5,063 ) | 328,814 | 388,611 | 790 | ( 2,603 ) | 386,798
+Other debt securities carried at fair value (2) | 16,922 | 73 | ( 173 ) | 16,822 | 16,066 | 200 | ( 89 ) | 16,177
+Total debt securities carried at fair value | 350,549 | 323 | ( 5,236 ) | 345,636 | 404,677 | 990 | ( 2,692 ) | 402,975
+Held-to-maturity debt securities
+Agency mortgage-backed securities | 370,073 | — | ( 87,397 ) | 282,676 | 395,415 | — | ( 67,309 ) | 328,106
+U.S. Treasury and government agencies | 121,273 | — | ( 15,621 ) | 105,652 | 121,242 | — | ( 12,225 ) | 109,017
+Other taxable securities | 5,080 | 1 | ( 896 ) | 4,185 | 6,028 | 2 | ( 723 ) | 5,307
+Total held-to-maturity debt securities | 496,426 | 1 | ( 103,914 ) | 392,513 | 522,685 | 2 | ( 80,257 ) | 442,430
+Total debt securities (3,4) | 846,975 | 324 | ( 109,150 ) | 738,149 | 927,362 | 992 | ( 82,949 ) | 845,405
+
+### 10-Q TABLE 22 (matched ('held-to-maturity', 'amortized cost', 'fair value')) ###
+Maturities of Debt Securities Carried at Fair Value and Held-to-maturity Debt Securities
+Due in One Year or Less | Due after One Year through Five Years | Due after Five Years through Ten Years | Due after Ten Years | Total
+(Dollars in millions) | Amount | Yield (1) | Amount | Yield (1) | Amount | Yield (1) | Amount | Yield (1) | Amount | Yield (1)
+Amortized cost of debt securities carried at fair value
+Mortgage-backed securities:
+Agency | — | — | 3 | 2.98 | 5 | 4.58 | 39,183 | 4.69 | 39,191 | 4.69
+Agency-collateralized mortgage obligations | — | — | — | — | 1 | 0.82 | 16,264 | 5.55 | 16,265 | 5.55
+Commercial | 153 | 3.20 | 23,945 | 4.12 | 17,402 | 4.47 | 1,831 | 3.69 | 43,331 | 4.24
+Non-agency residential | — | — | — | — | 1 | 11.18 | 314 | 13.21 | 315 | 13.21
+Total mortgage-backed securities | 153 | 3.20 | 23,948 | 4.12 | 17,409 | 4.47 | 57,592 | 4.95 | 99,102 | 4.66
+U.S. Treasury and government agencies | 29,748 | 3.96 | 140,309 | 3.67 | 9,279 | 4.08 | 29 | 4.01 | 179,365 | 3.74
+Non-U.S. securities | 28,594 | 2.94 | 12,792 | 3.29 | 7,852 | 4.60 | 9,393 | 4.19 | 58,631 | 3.44
+Other taxable securities | 634 | 5.12 | 4,590 | 4.55 | 308 | 4.08 | 703 | 4.05 | 6,235 | 4.53
+Tax-exempt securities | 400 | 3.23 | 2,402 | 4.13 | 787 | 3.64 | 3,627 | 4.19 | 7,216 | 4.06
+Total amortized cost of debt securities carried at fair value | 59,529 | 3.47 | 184,041 | 3.73 | 35,635 | 4.37 | 71,344 | 4.80 | 350,549 | 3.97
+Amortized cost of HTM debt securities
+Agency mortgage-backed securities | — | — | 1 | 2.12 | 42 | 2.74 | 370,030 | 2.12 | 370,073 | 2.12
+U.S. Treasury and government agencies | 4,102 | 1.69 | 117,171 | 1.22 | — | — | — | — | 121,273 | 1.24
+Other taxable securities | 76 | 1.68 | 261 | 2.83 | 219 | 2.43 | 4,524 | 2.53 | 5,080 | 2.53
+Total amortized cost of HTM debt securities | 4,178 | 1.69 | 117,433 | 1.22 | 261 | 2.48 | 374,554 | 2.12 | 496,426 | 1.91
+Debt securities carried at fair value
+Mortgage-backed securities:
+Agency | — | 3 | 5 | 37,242 | 37,250
+Agency-collateralized mortgage obligations | — | — | 1 | 15,963 | 15,964
+Commercial | 154 | 23,459 | 17,290 | 1,625 | 42,528
+Non-agency residential | — | — | 1 | 199 | 200
+Total mortgage-backed securities | 154 | 23,462 | 17,297 | 55,029 | 95,942
+U.S. Treasury and government agencies | 29,697 | 139,200 | 9,068 | 26 | 177,991
+Non-U.S. securities | 28,561 | 12,765 | 7,851 | 9,399 | 58,576
+Other taxable securities | 634 | 4,550 | 288 | 680 | 6,152
+Tax-exempt securities | 397 | 2,382 | 745 | 3,451 | 6,975
+Total debt securities carried at fair value | 59,443 | 182,359 | 35,249 | 68,585 | 345,636
+Fair value of HTM debt securities
+Agency mortgage-backed securities | — | 1 | 37 | 282,638 | 282,676
+U.S. Treasury and government agencies | 4,067 | 101,585 | — | — | 105,652
+Other taxable securities | 75 | 253 | 169 | 3,688 | 4,185
+Total fair value of HTM debt securities | 4,142 | 101,839 | 206 | 286,326 | 392,513
+
+### 10-Q TABLE 23 (matched ('credit card', 'net charge-offs')) ###
+Consumer Real Estate | Credit Card and Other Consumer | Commercial | Total
+(Dollars in millions) | Three Months Ended September 30, 2026
+Allowance for loan and lease losses, July 1 | 441 | 7,805 | 4,868 | 13,114
+Loans and leases charged off | ( 16 ) | ( 1,274 ) | ( 377 ) | ( 1,667 )
+Recoveries of loans and leases previously charged off | 21 | 272 | 25 | 318
+Net charge-offs | 5 | ( 1,002 ) | ( 352 ) | ( 1,349 )
+Provision for loan and lease losses | ( 4 ) | 925 | 319 | 1,240
+Other | ( 1 ) | 1 | — | —
+Allowance for loan and lease losses, September 30 | 441 | 7,729 | 4,835 | 13,005
+Reserve for unfunded lending commitments, July 1 | 70 | — | 1,080 | 1,150
+Provision for unfunded lending commitments | 2 | — | 27 | 29
+Reserve for unfunded lending commitments, September 30 | 72 | — | 1,107 | 1,179
+Allowance for credit losses, September 30 | 513 | 7,729 | 5,942 | 14,184
+Three Months Ended September 30, 2025
+Allowance for loan and lease losses, July 1 | 346 | 8,232 | 4,713 | 13,291
+Loans and leases charged off | ( 9 ) | ( 1,230 ) | ( 462 ) | ( 1,701 )
+Recoveries of loans and leases previously charged off | 21 | 240 | 73 | 334
+Net charge-offs | 12 | ( 990 ) | ( 389 ) | ( 1,367 )
+Provision for loan and lease losses | 50 | 803 | 475 | 1,328
+Other | — | ( 1 ) | 1 | —
+Allowance for loan and lease losses, September 30 | 408 | 8,044 | 4,800 | 13,252
+Reserve for unfunded lending commitments, July 1 | 58 | — | 1,085 | 1,143
+Provision for unfunded lending commitments | 6 | — | ( 39 ) | ( 33 )
+Other | — | — | ( 1 ) | ( 1 )
+Reserve for unfunded lending commitments, September 30 | 64 | — | 1,045 | 1,109
+Allowance for credit losses, September 30 | 472 | 8,044 | 5,845 | 14,361
+(Dollars in millions) | Nine Months Ended September 30, 2026
+Allowance for loan and lease losses, January 1 | 416 | 7,964 | 4,823 | 13,203
+Loans and leases charged off | ( 48 ) | ( 3,904 ) | ( 1,192 ) | ( 5,144 )
+Recoveries of loans and leases previously charged off | 60 | 796 | 118 | 974
+Net charge-offs | 12 | ( 3,108 ) | ( 1,074 ) | ( 4,170 )
+Provision for loan and lease losses | 15 | 2,870 | 1,085 | 3,970
+Other | ( 2 ) | 3 | 1 | 2
+Allowance for loan and lease losses, September 30 | 441 | 7,729 | 4,835 | 13,005
+Reserve for unfunded lending commitments, January 1 | 62 | — | 1,115 | 1,177
+Provision for unfunded lending commitments | 10 | — | ( 8 ) | 2
+Reserve for unfunded lending commitments, September 30 | 72 | — | 1,107 | 1,179
+Allowance for credit losses, September 30 | 513 | 7,729 | 5,942 | 14,184
+Nine Months Ended September 30, 2025
+Allowance for loan and lease losses, January 1 | 293 | 8,277 | 4,670 | 13,240
+Loans and leases charged off | ( 29 ) | ( 3,878 ) | ( 1,351 ) | ( 5,258 )
+Recoveries of loans and leases previously charged off | 61 | 690 | 163 | 914
+Net charge-offs | 32 | ( 3,188 ) | ( 1,188 ) | ( 4,344 )
+Provision for loan and lease losses | 79 | 2,957 | 1,318 | 4,354
+Other | 4 | ( 2 ) | — | 2
+Allowance for loan and lease losses, September 30 | 408 | 8,044 | 4,800 | 13,252
+Reserve for unfunded lending commitments, January 1 | 57 | — | 1,039 | 1,096
+Provision for unfunded lending commitments | 7 | — | 6 | 13
+Reserve for unfunded lending commitments, September 30 | 64 | — | 1,045 | 1,109
+Allowance for credit losses, September 30 | 472 | 8,044 | 5,845 | 14,361
+
+### 10-Q TABLE 24 (matched ('consumer banking', 'global wealth', 'global banking', 'global markets')) ###
+Goodwill
+(Dollars in millions) | September 30 2026 | December 31 2025
+Consumer Banking | 30,137 | 30,137
+Global Wealth & Investment Management | 9,677 | 9,677
+Global Banking | 24,026 | 24,026
+Global Markets | 5,181 | 5,181
+Total goodwill | 69,021 | 69,021
+
+### 10-Q TABLE 25 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Results of Business Segments and All Other (1)
+At and for the three months ended September 30 | Total Corporation (2) | Consumer Banking | Global Wealth & Investment Management
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Net interest income | 16,610 | 15,387 | 9,431 | 8,988 | 1,963 | 1,800
+Noninterest income | 13,509 | 13,807 | 2,141 | 2,178 | 5,155 | 4,512
+Total revenue, net of interest expense | 30,119 | 29,194 | 11,572 | 11,166 | 7,118 | 6,312
+Provision for credit losses | 1,269 | 1,295 | 1,045 | 1,009 | 17 | 4
+Noninterest expense
+Compensation and benefits (3) | 10,969 | 10,523 | 1,550 | 1,535 | 3,363 | 2,969
+Other noninterest expense | 8,753 | 6,814 | 4,283 | 4,040 | 1,685 | 1,653
+Total noninterest expense | 19,722 | 17,337 | 5,833 | 5,575 | 5,048 | 4,622
+Income before income taxes | 9,128 | 10,562 | 4,694 | 4,582 | 2,053 | 1,686
+Income tax expense | 2,195 | 2,230 | 1,173 | 1,145 | 513 | 421
+Net income | 6,933 | 8,332 | 3,521 | 3,437 | 1,540 | 1,265
+Period-end total assets | 3,427,704 | 3,403,149 | 1,034,324 | 1,032,826 | 328,816 | 325,605
+Global Banking | Global Markets | All Other
+2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Net interest income | 3,259 | 3,141 | 2,008 | 1,484 | ( 51 ) | ( 26 )
+Noninterest income | 2,946 | 3,048 | 3,859 | 4,741 | ( 592 ) | ( 672 )
+Total revenue, net of interest expense | 6,205 | 6,189 | 5,867 | 6,225 | ( 643 ) | ( 698 )
+Provision for credit losses | 210 | 269 | 3 | 9 | ( 6 ) | 4
+Noninterest expense
+Compensation and benefits (3) | 1,194 | 1,153 | 1,005 | 985 | — | —
+Other noninterest expense | 2,056 | 1,891 | 3,190 | 2,910 | 1,396 | 201
+Total noninterest expense | 3,250 | 3,044 | 4,195 | 3,895 | 1,396 | 201
+Income (loss) before income taxes | 2,745 | 2,876 | 1,669 | 2,321 | ( 2,033 ) | ( 903 )
+Income tax expense (benefit) | 755 | 791 | 434 | 673 | ( 680 ) | ( 800 )
+Net income (loss) | 1,990 | 2,085 | 1,235 | 1,648 | ( 1,353 ) | ( 103 )
+Period-end total assets | 784,081 | 737,640 | 1,052,335 | 997,908 | 228,148 | 309,170
+
+### 10-Q TABLE 26 (matched ('net interest income', 'noninterest income', 'total revenue, net of interest expense', 'noninterest expense')) ###
+Results of Business Segments and All Other (1)
+At and for the nine months ended September 30 | Total Corporation (2) | Consumer Banking | Global Wealth & Investment Management
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Net interest income | 48,677 | 44,790 | 27,630 | 26,219 | 5,713 | 5,327
+Noninterest income | 43,597 | 40,384 | 6,327 | 6,253 | 14,988 | 12,938
+Total revenue, net of interest expense | 92,274 | 85,174 | 33,957 | 32,472 | 20,701 | 18,265
+Provision for credit losses | 3,972 | 4,367 | 3,337 | 3,583 | 30 | 38
+Noninterest expense
+Compensation and benefits (3) | 33,290 | 31,744 | 4,691 | 4,619 | 9,892 | 8,967
+Other noninterest expense | 23,590 | 20,546 | 12,780 | 12,349 | 5,070 | 4,907
+Total noninterest expense | 56,880 | 52,290 | 17,471 | 16,968 | 14,962 | 13,874
+Income before income taxes | 31,422 | 28,517 | 13,149 | 11,921 | 5,709 | 4,353
+Income tax expense | 6,831 | 5,655 | 3,287 | 2,980 | 1,427 | 1,088
+Net income | 24,591 | 22,862 | 9,862 | 8,941 | 4,282 | 3,265
+Period-end total assets | 3,427,704 | 3,403,149 | 1,034,324 | 1,032,826 | 328,816 | 325,605
+Global Banking | Global Markets | All Other
+2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Net interest income | 9,687 | 9,373 | 5,780 | 3,940 | ( 133 ) | ( 69 )
+Noninterest income | 9,041 | 8,497 | 15,218 | 14,852 | ( 1,977 ) | ( 2,156 )
+Total revenue, net of interest expense | 18,728 | 17,870 | 20,998 | 18,792 | ( 2,110 ) | ( 2,225 )
+Provision for credit losses | 610 | 700 | 19 | 59 | ( 24 ) | ( 13 )
+Noninterest expense
+Compensation and benefits (3) | 3,579 | 3,532 | 3,224 | 2,980 | — | —
+Other noninterest expense | 6,093 | 5,766 | 9,825 | 8,532 | 1,726 | 638
+Total noninterest expense | 9,672 | 9,298 | 13,049 | 11,512 | 1,726 | 638
+Income (loss) before income taxes | 8,446 | 7,872 | 7,930 | 7,221 | ( 3,812 ) | ( 2,850 )
+Income tax expense (benefit) | 2,323 | 2,165 | 2,062 | 2,094 | ( 2,268 ) | ( 2,672 )
+Net income (loss) | 6,123 | 5,707 | 5,868 | 5,127 | ( 1,544 ) | ( 178 )
+Period-end total assets | 784,081 | 737,640 | 1,052,335 | 997,908 | 228,148 | 309,170
+
+### 10-Q TABLE 27 (matched ('consumer banking', 'global wealth', 'global banking', 'global markets')) ###
+Noninterest Income by Business Segment and All Other
+Total Corporation | Consumer Banking | Global Wealth & Investment Management
+Three Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Fees and commissions:
+Card income
+Interchange fees | 894 | 990 | 689 | 785 | ( 19 ) | ( 12 )
+Other card income | 667 | 639 | 643 | 618 | 19 | 18
+Total card income | 1,561 | 1,629 | 1,332 | 1,403 | — | 6
+Service charges
+Deposit-related fees | 1,322 | 1,267 | 641 | 645 | 13 | 10
+Lending-related fees | 354 | 365 | — | — | 18 | 20
+Total service charges | 1,676 | 1,632 | 641 | 645 | 31 | 30
+Investment and brokerage services
+Asset management fees | 4,630 | 3,972 | 83 | 64 | 4,550 | 3,911
+Brokerage fees | 1,131 | 1,091 | 25 | 30 | 406 | 423
+Total investment and brokerage services | 5,761 | 5,063 | 108 | 94 | 4,956 | 4,334
+Investment banking fees
+Underwriting income | 981 | 992 | — | — | 84 | 63
+Syndication fees | 347 | 438 | — | — | — | —
+Financial advisory services | 471 | 583 | — | — | 2 | 2
+Total investment banking fees | 1,799 | 2,013 | — | — | 86 | 65
+Total fees and commissions | 10,797 | 10,337 | 2,081 | 2,142 | 5,073 | 4,435
+Market making and similar activities | 2,360 | 3,203 | 7 | 5 | 33 | 31
+Other income (loss) | 352 | 267 | 53 | 31 | 49 | 46
+Total noninterest income | 13,509 | 13,807 | 2,141 | 2,178 | 5,155 | 4,512
+Global Banking | Global Markets | All Other
+Three Months Ended September 30
+2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Fees and commissions:
+Card income
+Interchange fees | 207 | 200 | 17 | 17 | — | —
+Other card income | 5 | 4 | — | — | — | ( 1 )
+Total card income | 212 | 204 | 17 | 17 | — | ( 1 )
+Service charges
+Deposit-related fees | 653 | 597 | 15 | 14 | — | 1
+Lending-related fees | 277 | 266 | 59 | 79 | — | —
+Total service charges | 930 | 863 | 74 | 93 | — | 1
+Investment and brokerage services
+Asset management fees | — | — | — | — | ( 3 ) | ( 3 )
+Brokerage fees | 17 | 24 | 683 | 614 | — | —
+Total investment and brokerage services | 17 | 24 | 683 | 614 | ( 3 ) | ( 3 )
+Investment banking fees
+Underwriting income | 363 | 398 | 559 | 572 | ( 25 ) | ( 41 )
+Syndication fees | 186 | 221 | 160 | 217 | 1 | —
+Financial advisory services | 422 | 536 | 48 | 45 | ( 1 ) | —
+Total investment banking fees | 971 | 1,155 | 767 | 834 | ( 25 ) | ( 41 )
+Total fees and commissions | 2,130 | 2,246 | 1,541 | 1,558 | ( 28 ) | ( 44 )
+Market making and similar activities | 69 | 73 | 2,554 | 3,141 | ( 303 ) | ( 47 )
+Other income (loss) | 747 | 729 | ( 236 ) | 42 | ( 261 ) | ( 581 )
+Total noninterest income | 2,946 | 3,048 | 3,859 | 4,741 | ( 592 ) | ( 672 )
+
+### 10-Q TABLE 28 (matched ('consumer banking', 'global wealth', 'global banking', 'global markets')) ###
+Noninterest Income by Business Segment and All Other
+Total Corporation | Consumer Banking | Global Wealth & Investment Management
+Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Fees and commissions:
+Card income
+Interchange fees | 2,706 | 2,942 | 2,087 | 2,316 | ( 47 ) | ( 25 )
+Other card income | 1,931 | 1,851 | 1,864 | 1,799 | 54 | 51
+Total card income | 4,637 | 4,793 | 3,951 | 4,115 | 7 | 26
+Service charges
+Deposit-related fees | 3,964 | 3,760 | 1,918 | 1,890 | 41 | 35
+Lending-related fees | 1,092 | 1,048 | — | — | 52 | 50
+Total service charges | 5,056 | 4,808 | 1,918 | 1,890 | 93 | 85
+Investment and brokerage services
+Asset management fees | 13,369 | 11,408 | 235 | 177 | 13,144 | 11,241
+Brokerage fees | 3,586 | 3,248 | 81 | 85 | 1,276 | 1,215
+Total investment and brokerage services | 16,955 | 14,656 | 316 | 262 | 14,420 | 12,456
+Investment banking fees
+Underwriting income | 3,152 | 2,568 | — | — | 251 | 197
+Syndication fees | 1,044 | 1,096 | — | — | — | —
+Financial advisory services | 1,582 | 1,300 | — | — | 5 | 2
+Total investment banking fees | 5,778 | 4,964 | — | — | 256 | 199
+Total fees and commissions | 32,426 | 29,221 | 6,185 | 6,267 | 14,776 | 12,766
+Market making and similar activities | 10,174 | 9,940 | 21 | 19 | 96 | 93
+Other income (loss) | 997 | 1,223 | 121 | ( 33 ) | 116 | 79
+Total noninterest income | 43,597 | 40,384 | 6,327 | 6,253 | 14,988 | 12,938
+Global Banking | Global Markets | All Other
+Nine Months Ended September 30
+2026 | 2025 | 2026 | 2025 | 2026 | 2025
+Fees and commissions:
+Card income
+Interchange fees | 617 | 601 | 49 | 50 | — | —
+Other card income | 13 | 12 | — | — | — | ( 11 )
+Total card income | 630 | 613 | 49 | 50 | — | ( 11 )
+Service charges
+Deposit-related fees | 1,958 | 1,786 | 44 | 45 | 3 | 4
+Lending-related fees | 808 | 767 | 232 | 231 | — | —
+Total service charges | 2,766 | 2,553 | 276 | 276 | 3 | 4
+Investment and brokerage services
+Asset management fees | — | — | — | — | ( 10 ) | ( 10 )
+Brokerage fees | 57 | 65 | 2,172 | 1,883 | — | —
+Total investment and brokerage services | 57 | 65 | 2,172 | 1,883 | ( 10 ) | ( 10 )
+Investment banking fees
+Underwriting income | 1,191 | 1,042 | 1,854 | 1,514 | ( 144 ) | ( 185 )
+Syndication fees | 545 | 561 | 498 | 535 | 1 | —
+Financial advisory services | 1,436 | 1,166 | 142 | 132 | ( 1 ) | —
+Total investment banking fees | 3,172 | 2,769 | 2,494 | 2,181 | ( 144 ) | ( 185 )
+Total fees and commissions | 6,625 | 6,000 | 4,991 | 4,390 | ( 151 ) | ( 202 )
+Market making and similar activities | 209 | 207 | 10,697 | 10,063 | ( 849 ) | ( 442 )
+Other income (loss) | 2,207 | 2,290 | ( 470 ) | 399 | ( 977 ) | ( 1,512 )
+Total noninterest income | 9,041 | 8,497 | 15,218 | 14,852 | ( 1,977 ) | ( 2,156 )

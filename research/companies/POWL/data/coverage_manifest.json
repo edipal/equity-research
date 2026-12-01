@@ -1,0 +1,15 @@
+{
+  "ticker": "POWL",
+  "company_name": "Powell Industries, Inc.",
+  "valuation_date": "2026-11-30",
+  "current_price": 164.56,
+  "target_price": 162.00,
+  "rating": "HOLD",
+  "currency": "USD",
+  "fiscal_year_end_month": 9,
+  "wacc": 0.1109,
+  "terminal_growth": 0.0275,
+  "diluted_shares_millions": 36.664,
+  "market_cap_millions": 6033.5,
+  "enterprise_value_millions": 5172.7
+}

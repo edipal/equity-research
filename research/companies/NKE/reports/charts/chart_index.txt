@@ -1,0 +1,35 @@
+NIKE, Inc. (NYSE: NKE) — Institutional Chart Index (300 DPI PNGs)
+Date: 2026-11-30 | Market Anchor: 2026-11-27 ($37.32/sh) | Target: $38.00 (Hold)
+Source Model: research/companies/NKE/models/NKE_Financial_Model_2026-11-30.xlsx
+============================================================================================
+Total Generated Charts: 24
+
+01. chart_01_stock_price_performance.png                 | Page 1 Summary                 | 2727x1627px (379 KB) | Yahoo Finance 24M daily prices through 2026-11-27
+02. chart_02_revenue_and_growth.png                      | Financial Performance          | 2668x1508px (299 KB) | Income Statement tab (FY22A-FY31E)
+03. chart_03_revenue_by_product_stacked_area.png         | Financial Performance (CORE)   | 2669x1567px (202 KB) | Revenue Model tab (Product Disaggregation)
+04. chart_04_revenue_by_geography_stacked_bar.png        | Financial Performance (CORE)   | 2722x1567px (186 KB) | Revenue Model tab (Geographic Segments)
+05. chart_05_channel_mix_wholesale_vs_direct.png         | Customers & GTM                | 2669x1508px (234 KB) | Revenue Model tab (Channel Mix)
+06. chart_06_segment_ebit_margin_trends.png              | Financial Performance          | 2670x1508px (319 KB) | Revenue Model tab (Segment EBIT Margins)
+07. chart_07_greater_china_trajectory.png                | Financial Performance          | 2726x1449px (174 KB) | Revenue Model tab (Greater China)
+08. chart_08_gross_margin_trajectory.png                 | Financial Performance          | 2670x1449px (298 KB) | Income Statement tab (Gross Margin)
+09. chart_09_sga_demand_creation_vs_overhead.png         | Financial Performance          | 2700x1448px (220 KB) | Income Statement tab (SG&A Mix)
+10. chart_10_ebit_and_ebitda_margins.png                 | Financial Performance          | 2670x1449px (334 KB) | Income Statement tab (Margins)
+11. chart_11_eps_gaap_vs_adjusted.png                    | Financial Performance          | 2670x1449px (177 KB) | Income Statement tab (GAAP vs. Adj EPS)
+12. chart_12_fcf_and_dividend_coverage.png               | Cash Flow & Capital Allocation | 2669x1448px (238 KB) | Cash Flow Statement tab (FCF & Dividend Coverage)
+13. chart_13_working_capital_cycle.png                   | Balance Sheet & Working Capital | 2724x1447px (258 KB) | Balance Sheet tab (DSO/DIO/DPO)
+14. chart_14_scenarios_revenue_ebit.png                  | Scenario Analysis              | 2780x1418px (342 KB) | Scenarios tab (Bear/Base/Bull)
+15. chart_15_footwear_apparel_sourcing_concentration.png | Company 101 / Tariff Risk      | 2809x1401px (257 KB) | FY2026 Form 10-K Item 1 (p. 3)
+16. chart_16_tam_and_full_stride_bridge.png              | Market Opportunity (TAM)       | 2783x1461px (264 KB) | Investor Day 8-K & Revenue Model
+17. chart_17_debt_maturity_profile.png                   | Balance Sheet & Credit         | 2729x1388px (195 KB) | FY2026 Form 10-K Note 6
+18. chart_18_capital_allocation_shift.png                | Cash Flow & Capital Allocation | 2669x1388px (190 KB) | Cash Flow Statement tab
+19. chart_19_competitive_margin_growth_matrix.png        | Competitive Landscape          | 2608x1508px (180 KB) | Comparable Companies tab
+20. chart_20_peer_ebitda_and_pe_multiples.png            | Valuation — Comps              | 2792x1508px (212 KB) | Comparable Companies tab
+21. chart_21_comps_growth_vs_ev_ebitda.png               | Valuation — Comps              | 2593x1448px (175 KB) | Comparable Companies tab
+22. chart_28_dcf_sensitivity_heatmap.png                 | Valuation — DCF (CORE)         | 2145x1567px (249 KB) | DCF tab (5×5 Live Sensitivity Table)
+23. chart_29_dcf_value_bridge_waterfall.png              | Valuation — DCF                | 2729x1449px (156 KB) | DCF tab (Equity Bridge)
+24. chart_32_valuation_football_field.png                | Valuation Summary (CORE)       | 2825x1627px (298 KB) | Valuation Summary tab (Football Field)
+
+Omitted Optional Catalog Charts (No-Fabrication Compliance):
+- Customer Acquisition / Cohort Retention / Unit Economics: Not disclosed in NIKE Form 10-K/10-Q filings (apparel/footwear retailer, non-SaaS).
+- Historical Forward P/E Band Multi-Year Series: Paid consensus history feed unavailable; substituted with full 9-peer USD-normalized current valuation benchmarks (Figures 19-21).
+- Sell-Side Analyst Target Distribution Histogram: Individual broker target list unavailable without paid FactSet/Bloomberg feed (consensus mean $36.50 / 38 analysts cited in text from yfinance).

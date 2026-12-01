@@ -1,0 +1,322 @@
+{
+  "OKTA": {
+    "name": "Okta, Inc.",
+    "price_2026_11_27": 207.46,
+    "marketCap": 37796282368,
+    "enterpriseValue": 35536297984,
+    "totalCash": 2299000064,
+    "totalDebt": 53000000,
+    "sharesOutstanding": 167139757,
+    "impliedSharesOutstanding": 174820928,
+    "ltmRevenue": 3072999936,
+    "ltmEbitda": 321000000,
+    "grossMargin": 0.78132004,
+    "ebitdaMargin": 0.10446,
+    "operatingMargin": 0.076799996,
+    "revenueGrowth": 0.106,
+    "freeCashflow": 1037625024,
+    "operatingCashflow": 987000000,
+    "forwardPE": 49.38046,
+    "trailingPE": 130.24097,
+    "forwardEps": 4.37825,
+    "evToRevenue": 11.564,
+    "evToEbitda": 110.705,
+    "beta": 0.72,
+    "rev_est": {
+      "0y": 3223983780.0,
+      "+1y": 3550286910.0
+    },
+    "eps_est": {
+      "0y": 3.92945,
+      "+1y": 4.3813
+    }
+  },
+  "CRWD": {
+    "name": "CrowdStrike Holdings, Inc.",
+    "price_2026_11_27": 217.2,
+    "marketCap": 242437537792,
+    "enterpriseValue": 237935312896,
+    "totalCash": 5366650880,
+    "totalDebt": 823556992,
+    "sharesOutstanding": 1030596521,
+    "impliedSharesOutstanding": 1030596521,
+    "ltmRevenue": 5745319936,
+    "ltmEbitda": 191855008,
+    "grossMargin": 0.75394,
+    "ebitdaMargin": 0.03339,
+    "operatingMargin": -0.012560001,
+    "revenueGrowth": 0.283,
+    "freeCashflow": 2082280704,
+    "operatingCashflow": 2284250112,
+    "forwardPE": 142.15273,
+    "trailingPE": 1809.5386,
+    "forwardEps": 1.65484,
+    "evToRevenue": 41.414,
+    "evToEbitda": 1240.183,
+    "beta": 1.15,
+    "rev_est": {
+      "0y": 6083179790.0,
+      "+1y": 7529337240.0
+    },
+    "eps_est": {
+      "0y": 1.28336,
+      "+1y": 1.65484
+    }
+  },
+  "GEN": {
+    "name": "Gen Digital Inc.",
+    "price_2026_11_27": 30.47,
+    "marketCap": 17798283264,
+    "enterpriseValue": 25337214976,
+    "totalCash": 583000000,
+    "totalDebt": 8115999744,
+    "sharesOutstanding": 593276080,
+    "impliedSharesOutstanding": 593276080,
+    "ltmRevenue": 5228000256,
+    "ltmEbitda": 2496999936,
+    "grossMargin": 0.77410007,
+    "ebitdaMargin": 0.47762,
+    "operatingMargin": 0.43229,
+    "revenueGrowth": 0.122,
+    "freeCashflow": 1811250048,
+    "operatingCashflow": 1780000000,
+    "forwardPE": 8.989141,
+    "trailingPE": 15.0753765,
+    "forwardEps": 3.33736,
+    "evToRevenue": 4.846,
+    "evToEbitda": 10.147,
+    "beta": 1.237,
+    "rev_est": {
+      "0y": 5482751010.0,
+      "+1y": 5856205280.0
+    },
+    "eps_est": {
+      "0y": 2.95703,
+      "+1y": 3.33736
+    }
+  },
+  "DUOL": {
+    "name": "Duolingo, Inc.",
+    "price_2026_11_27": 155.34,
+    "marketCap": 7158356992,
+    "enterpriseValue": 5868672512,
+    "totalCash": 1373901056,
+    "totalDebt": 84216000,
+    "sharesOutstanding": 40779003,
+    "impliedSharesOutstanding": 47178260,
+    "ltmRevenue": 1182296064,
+    "ltmEbitda": 166504000,
+    "grossMargin": 0.72810996,
+    "ebitdaMargin": 0.14083,
+    "operatingMargin": 0.12685001,
+    "revenueGrowth": 0.137,
+    "freeCashflow": 313434240,
+    "operatingCashflow": 435752992,
+    "forwardPE": 19.681551,
+    "trailingPE": 49.58497,
+    "forwardEps": 7.70925,
+    "evToRevenue": 4.964,
+    "evToEbitda": 35.246,
+    "beta": 1.02,
+    "rev_est": {
+      "0y": 1221888680.0,
+      "+1y": 1396071100.0
+    },
+    "eps_est": {
+      "0y": 6.62925,
+      "+1y": 7.70925
+    }
+  },
+  "NFLX": {
+    "name": "Netflix, Inc.",
+    "price_2026_11_27": 60.93,
+    "marketCap": 252867559424,
+    "enterpriseValue": 262174392320,
+    "totalCash": 8222952960,
+    "totalDebt": 17529788416,
+    "sharesOutstanding": 4106325903,
+    "impliedSharesOutstanding": 4106325903,
+    "ltmRevenue": 49734631424,
+    "ltmEbitda": 15957057536,
+    "grossMargin": 0.50685,
+    "ebitdaMargin": 0.32084,
+    "operatingMargin": 0.31296,
+    "revenueGrowth": 0.118,
+    "freeCashflow": 25475807232,
+    "operatingCashflow": 12307938304,
+    "forwardPE": 16.339289,
+    "trailingPE": 17.34648,
+    "forwardEps": 3.76883,
+    "evToRevenue": 5.271,
+    "evToEbitda": 16.43,
+    "beta": 1.606,
+    "rev_est": {
+      "0y": 51125797830.0,
+      "+1y": 56582170240.0
+    },
+    "eps_est": {
+      "0y": 3.57206,
+      "+1y": 3.76427
+    }
+  },
+  "SPOT": {
+    "name": "Spotify Technology S.A.",
+    "price_2026_11_27": 620.38,
+    "marketCap": 127949873152,
+    "enterpriseValue": 121318875136,
+    "totalCash": 7082999808,
+    "totalDebt": 452000000,
+    "sharesOutstanding": 205525454,
+    "impliedSharesOutstanding": 205525454,
+    "ltmRevenue": 18809999360,
+    "ltmEbitda": 2767000064,
+    "grossMargin": 0.33115003,
+    "ebitdaMargin": 0.1471,
+    "operatingMargin": 0.14583,
+    "revenueGrowth": 0.163,
+    "freeCashflow": 1424499968,
+    "operatingCashflow": 3248000000,
+    "forwardPE": 36.372566,
+    "trailingPE": 37.707447,
+    "forwardEps": 17.115921,
+    "evToRevenue": 6.45,
+    "evToEbitda": 43.845,
+    "beta": 1.464,
+    "rev_est": {
+      "0y": 19507991240.0,
+      "+1y": 22424720140.0
+    },
+    "eps_est": {
+      "0y": 11.8587,
+      "+1y": 15.23555
+    }
+  },
+  "ABNB": {
+    "name": "Airbnb, Inc.",
+    "price_2026_11_27": 179.16,
+    "marketCap": 106285752320,
+    "enterpriseValue": 94572142592,
+    "totalCash": 12590000128,
+    "totalDebt": 2515000064,
+    "sharesOutstanding": 424579862,
+    "impliedSharesOutstanding": 596742197,
+    "ltmRevenue": 13932999680,
+    "ltmEbitda": 3148999936,
+    "grossMargin": 0.83119005,
+    "ebitdaMargin": 0.22601,
+    "operatingMargin": 0.22493,
+    "revenueGrowth": 0.189,
+    "freeCashflow": 3249999872,
+    "operatingCashflow": 5011999744,
+    "forwardPE": 28.00868,
+    "trailingPE": 32.091892,
+    "forwardEps": 6.3591,
+    "evToRevenue": 6.788,
+    "evToEbitda": 30.032,
+    "beta": 1.272,
+    "rev_est": {
+      "0y": 14416847970.0,
+      "+1y": 16187676670.0
+    },
+    "eps_est": {
+      "0y": 5.58082,
+      "+1y": 6.39231
+    }
+  },
+  "BKNG": {
+    "name": "Booking Holdings Inc. Common St",
+    "price_2026_11_27": 150.39,
+    "marketCap": 111480815616,
+    "enterpriseValue": 116985815040,
+    "totalCash": 15813999616,
+    "totalDebt": 21319000064,
+    "sharesOutstanding": 743701257,
+    "impliedSharesOutstanding": 743701257,
+    "ltmRevenue": 28125999104,
+    "ltmEbitda": 9831999488,
+    "grossMargin": 0.87179,
+    "ebitdaMargin": 0.34957,
+    "operatingMargin": 0.32845002,
+    "revenueGrowth": -0.013,
+    "freeCashflow": 7609124864,
+    "operatingCashflow": 9560999936,
+    "forwardPE": 12.251876,
+    "trailingPE": 16.222944,
+    "forwardEps": 12.23486,
+    "evToRevenue": 4.159,
+    "evToEbitda": 11.898,
+    "beta": 1.153,
+    "rev_est": {
+      "0y": 28495206830.0,
+      "+1y": 31504983100.0
+    },
+    "eps_est": {
+      "0y": 10.41507,
+      "+1y": 12.23486
+    }
+  },
+  "GDDY": {
+    "name": "GoDaddy Inc.",
+    "price_2026_11_27": 103.07,
+    "marketCap": 12526464000,
+    "enterpriseValue": 15203563520,
+    "totalCash": 1164899968,
+    "totalDebt": 3841999872,
+    "sharesOutstanding": 121274701,
+    "impliedSharesOutstanding": 121274701,
+    "ltmRevenue": 5180599808,
+    "ltmEbitda": 1426599936,
+    "grossMargin": 0.63747,
+    "ebitdaMargin": 0.27537,
+    "operatingMargin": 0.26051,
+    "revenueGrowth": 0.06,
+    "freeCashflow": 1213387520,
+    "operatingCashflow": 1772300032,
+    "forwardPE": 9.193592,
+    "trailingPE": 14.207703,
+    "forwardEps": 11.235,
+    "evToRevenue": 2.935,
+    "evToEbitda": 10.657,
+    "beta": 0.941,
+    "rev_est": {
+      "0y": 5256373180.0,
+      "+1y": 5529386150.0
+    },
+    "eps_est": {
+      "0y": 7.55441,
+      "+1y": 9.24603
+    }
+  },
+  "TRIP": {
+    "name": "TripAdvisor, Inc.",
+    "price_2026_11_27": 7.33,
+    "marketCap": 939171456,
+    "enterpriseValue": 1133059456,
+    "totalCash": 706800000,
+    "totalDebt": 889000000,
+    "sharesOutstanding": 116378127,
+    "impliedSharesOutstanding": 116378127,
+    "ltmRevenue": 1775800064,
+    "ltmEbitda": 75600000,
+    "grossMargin": 0.6423,
+    "ebitdaMargin": 0.04257,
+    "operatingMargin": 0.02737,
+    "revenueGrowth": -0.111,
+    "freeCashflow": -228150000,
+    "operatingCashflow": 31200000,
+    "forwardPE": 10.349338,
+    "trailingPE": null,
+    "forwardEps": 0.77976,
+    "evToRevenue": 0.638,
+    "evToEbitda": 14.988,
+    "beta": 0.846,
+    "rev_est": {
+      "0y": 1539416300.0,
+      "+1y": 1501351550.0
+    },
+    "eps_est": {
+      "0y": 0.53175,
+      "+1y": 0.77976
+    }
+  }
+}

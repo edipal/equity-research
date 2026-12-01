@@ -1,0 +1,758 @@
+{
+  "meta": {
+    "ticker_watchlist": "MTLNr",
+    "ticker_lse": "MTLN.L",
+    "ticker_ase": "MTLN.AT",
+    "as_of_date": "2026-11-30",
+    "spot_price": 42.16,
+    "basic_shares_m": 142.086,
+    "diluted_shares_m": 142.549,
+    "mkt_cap_eur_m": 6009.9,
+    "gross_debt_eur_m": 5213.1,
+    "nci_eur_m": 99.7,
+    "cash_unrestricted_eur_m": 2591.9,
+    "assoc_inv_eur_m": 21.3,
+    "current_ev_eur_m": 8709.5
+  },
+  "wacc": {
+    "rf": 0.0355,
+    "beta": 1.38,
+    "erp": 0.06,
+    "ke": 0.1183,
+    "kd": 0.055,
+    "tax": 0.22,
+    "kd_after_tax": 0.0429,
+    "we": 0.5355,
+    "wd": 0.4645,
+    "wacc": 0.0833
+  },
+  "dcf": {
+    "g": 0.0225,
+    "exit_mult": 7.5,
+    "pv_explicit": 2657.2,
+    "undisc_tv_perp": 12430.7,
+    "pv_tv_perp": 8673.0,
+    "ev_perp": 11330.2,
+    "tv_pct_perp": 0.7655,
+    "implied_exit_x": 6.81,
+    "eq_val_perp": 8630.6,
+    "px_perp": 60.54,
+    "upside_perp": 0.4361,
+    "undisc_tv_exit": 13688.2,
+    "pv_tv_exit": 9175.9,
+    "ev_exit": 11833.1,
+    "tv_pct_exit": 0.7754,
+    "implied_g_exit": 0.0278,
+    "eq_val_exit": 9133.5,
+    "px_exit": 64.07,
+    "upside_exit": 0.5198,
+    "ufcf": {
+      "FY2026E": 850.0,
+      "FY2027E": 456.5,
+      "FY2028E": 547.2,
+      "FY2029E": 624.6,
+      "FY2030E": 738.9
+    },
+    "pv_ufcf": {
+      "FY2026E": 816.7,
+      "FY2027E": 404.9,
+      "FY2028E": 448.0,
+      "FY2029E": 472.1,
+      "FY2030E": 515.5
+    },
+    "sens_wacc_g_headers_g": [
+      0.0175,
+      0.02,
+      0.0225,
+      0.025,
+      0.0275
+    ],
+    "sens_wacc_g_headers_w": [
+      0.0733,
+      0.0783,
+      0.0833,
+      0.0883,
+      0.0933
+    ],
+    "sens_wacc_g": [
+      [
+        68.89,
+        72.29,
+        76.03,
+        80.16,
+        84.74
+      ],
+      [
+        61.72,
+        64.53,
+        67.59,
+        70.94,
+        74.62
+      ],
+      [
+        55.64,
+        58.0,
+        60.54,
+        63.31,
+        66.32
+      ],
+      [
+        50.43,
+        52.42,
+        54.57,
+        56.89,
+        59.39
+      ],
+      [
+        45.91,
+        47.62,
+        49.44,
+        51.41,
+        53.52
+      ]
+    ],
+    "sens_wacc_m_headers_m": [
+      6.5,
+      7,
+      7.5,
+      8,
+      8.5
+    ],
+    "sens_wacc_m": [
+      [
+        58.54,
+        63.04,
+        67.53,
+        72.03,
+        76.52
+      ],
+      [
+        57.0,
+        61.39,
+        65.78,
+        70.17,
+        74.56
+      ],
+      [
+        55.49,
+        59.78,
+        64.07,
+        68.36,
+        72.66
+      ],
+      [
+        54.02,
+        58.22,
+        62.41,
+        66.61,
+        70.8
+      ],
+      [
+        52.6,
+        56.7,
+        60.79,
+        64.89,
+        68.99
+      ]
+    ]
+  },
+  "sotp": {
+    "segments": [
+      {
+        "name": "Fully Integrated Energy Utility (CCGTs, Protergia, LNG)",
+        "fy27_ebitda": 499.0,
+        "mult_lo": 6.5,
+        "mult_base": 7.5,
+        "mult_hi": 8.5,
+        "ev_lo": 3243.3,
+        "ev_base": 3742.3,
+        "ev_hi": 4241.3
+      },
+      {
+        "name": "M Energy Transition Platform (M Renewables & BESS)",
+        "fy27_ebitda": 321.0,
+        "mult_lo": 7.5,
+        "mult_base": 9,
+        "mult_hi": 10.5,
+        "ev_lo": 2407.6,
+        "ev_base": 2889.1,
+        "ev_hi": 3370.6
+      },
+      {
+        "name": "Metals Sector (Aluminium + Gallium/CRM + Defence M Tech)",
+        "fy27_ebitda": 375.7,
+        "mult_lo": 6.5,
+        "mult_base": 7.5,
+        "mult_hi": 8.5,
+        "ev_lo": 2441.9,
+        "ev_base": 2817.6,
+        "ev_hi": 3193.3
+      },
+      {
+        "name": "Infrastructure & Concessions (METKA Group \u2014 IPO Candidate)",
+        "fy27_ebitda": 163.0,
+        "mult_lo": 5.5,
+        "mult_base": 6.5,
+        "mult_hi": 7.5,
+        "ev_lo": 896.5,
+        "ev_base": 1059.5,
+        "ev_hi": 1222.6
+      },
+      {
+        "name": "Unallocated Corporate Overhead",
+        "fy27_ebitda": -25,
+        "mult_lo": 7.5,
+        "mult_base": 7.5,
+        "mult_hi": 7.5,
+        "ev_lo": -187.5,
+        "ev_base": -187.5,
+        "ev_hi": -187.5
+      }
+    ],
+    "tot_ev": [
+      8801.8,
+      10321.0,
+      11840.2
+    ],
+    "blended_mult": [
+      6.6,
+      7.74,
+      8.88
+    ],
+    "eq_val": [
+      6102.2,
+      7621.4,
+      9140.6
+    ],
+    "px": [
+      42.81,
+      53.47,
+      64.12
+    ]
+  },
+  "comps": {
+    "peers": [
+      {
+        "name": "Norsk Hydro ASA",
+        "ticker": "NHY.OL",
+        "subsector": "Integrated Energy + Aluminum",
+        "mkt_cap": 12314,
+        "ev": 14483,
+        "rev": 19274,
+        "ebitda": 3019,
+        "ebitda_m": 0.1566,
+        "rev_g": 0.031,
+        "ev_rev": 0.75,
+        "ev_ebitda": 4.8,
+        "fwd_pe": 9
+      },
+      {
+        "name": "Alcoa Corporation",
+        "ticker": "AA",
+        "subsector": "Primary Aluminum / Alumina",
+        "mkt_cap": 8836,
+        "ev": 9212,
+        "rev": 13131,
+        "ebitda": 2624,
+        "ebitda_m": 0.1998,
+        "rev_g": 0.237,
+        "ev_rev": 0.7,
+        "ev_ebitda": 3.51,
+        "fwd_pe": 7.3
+      },
+      {
+        "name": "Century Aluminum Co.",
+        "ticker": "CENX",
+        "subsector": "Primary Aluminum Smelting",
+        "mkt_cap": 2909,
+        "ev": 2817,
+        "rev": 2753,
+        "ebitda": 651,
+        "ebitda_m": 0.2365,
+        "rev_g": 0.52,
+        "ev_rev": 1.02,
+        "ev_ebitda": 4.33,
+        "fwd_pe": 3
+      },
+      {
+        "name": "Public Power Corp. (PPC)",
+        "ticker": "PPC.AT",
+        "subsector": "Greek/SEE Integrated Utility",
+        "mkt_cap": 12980,
+        "ev": 18190,
+        "rev": 9700,
+        "ebitda": 1940,
+        "ebitda_m": 0.2,
+        "rev_g": 0.038,
+        "ev_rev": 1.88,
+        "ev_ebitda": 9.38,
+        "fwd_pe": 14.8
+      },
+      {
+        "name": "Enel S.p.A.",
+        "ticker": "ENEL.MI",
+        "subsector": "European Integrated Utility",
+        "mkt_cap": 95910,
+        "ev": 198620,
+        "rev": 84710,
+        "ebitda": 21120,
+        "ebitda_m": 0.2493,
+        "rev_g": 0.276,
+        "ev_rev": 2.34,
+        "ev_ebitda": 9.4,
+        "fwd_pe": 12.6
+      },
+      {
+        "name": "ENGIE S.A.",
+        "ticker": "ENGI.PA",
+        "subsector": "Flexible Gas, LNG & RES",
+        "mkt_cap": 64180,
+        "ev": 127710,
+        "rev": 70580,
+        "ebitda": 13460,
+        "ebitda_m": 0.1907,
+        "rev_g": -0.036,
+        "ev_rev": 1.81,
+        "ev_ebitda": 9.49,
+        "fwd_pe": 11.7
+      },
+      {
+        "name": "RWE AG",
+        "ticker": "RWE.DE",
+        "subsector": "Flexible Power & Global RES",
+        "mkt_cap": 45190,
+        "ev": 64470,
+        "rev": 16880,
+        "ebitda": 6050,
+        "ebitda_m": 0.3584,
+        "rev_g": 0.186,
+        "ev_rev": 3.82,
+        "ev_ebitda": 10.66,
+        "fwd_pe": 16.9
+      },
+      {
+        "name": "Iberdrola S.A.",
+        "ticker": "IBE.MC",
+        "subsector": "Regulated Grids & RES",
+        "mkt_cap": 156060,
+        "ev": 221930,
+        "rev": 46080,
+        "ebitda": 14490,
+        "ebitda_m": 0.3145,
+        "rev_g": 0.159,
+        "ev_rev": 4.82,
+        "ev_ebitda": 15.32,
+        "fwd_pe": 21.1
+      },
+      {
+        "name": "EDP Renov\u00e1veis S.A.",
+        "ticker": "EDPR.LS",
+        "subsector": "Pure-Play RES + Asset Rot.",
+        "mkt_cap": 14200,
+        "ev": 25420,
+        "rev": 2220,
+        "ebitda": 1080,
+        "ebitda_m": 0.4865,
+        "rev_g": 0.127,
+        "ev_rev": 11.45,
+        "ev_ebitda": 23.54,
+        "fwd_pe": 26.3
+      }
+    ],
+    "stats": {
+      "Maximum": {
+        "ebitda_m": 0.4865,
+        "rev_g": 0.52,
+        "ev_rev": 11.45,
+        "ev_ebitda": 23.54,
+        "fwd_pe": 26.3
+      },
+      "75th Percentile": {
+        "ebitda_m": 0.3145,
+        "rev_g": 0.237,
+        "ev_rev": 3.82,
+        "ev_ebitda": 10.66,
+        "fwd_pe": 16.9
+      },
+      "Median (9-Peer Blended)": {
+        "ebitda_m": 0.2365,
+        "rev_g": 0.159,
+        "ev_rev": 1.88,
+        "ev_ebitda": 9.4,
+        "fwd_pe": 12.6
+      },
+      "25th Percentile": {
+        "ebitda_m": 0.1998,
+        "rev_g": 0.038,
+        "ev_rev": 1.02,
+        "ev_ebitda": 4.8,
+        "fwd_pe": 9
+      },
+      "Minimum": {
+        "ebitda_m": 0.1566,
+        "rev_g": -0.036,
+        "ev_rev": 0.7,
+        "ev_ebitda": 3.51,
+        "fwd_pe": 3
+      },
+      "Sub-Group Median: Aluminum / Metals Peers (NHY, AA, CENX)": {
+        "ebitda_m": 0.1998,
+        "rev_g": 0.237,
+        "ev_rev": 0.75,
+        "ev_ebitda": 4.33,
+        "fwd_pe": 7.3
+      },
+      "Sub-Group Median: European Energy & Renewables Peers (6 Peers)": {
+        "ebitda_m": 0.2819,
+        "rev_g": 0.143,
+        "ev_rev": 3.08,
+        "ev_ebitda": 10.07,
+        "fwd_pe": 15.85
+      }
+    },
+    "mtln_fy26_ev_ebitda": 8.04,
+    "mtln_fy27_ev_ebitda": 6.53,
+    "mtln_fy26_pe": 11.05,
+    "mtln_fy27_pe": 8.23,
+    "implied_ev_ebitda_px": [
+      46.59,
+      55.95,
+      65.31
+    ],
+    "implied_pe_px": [
+      49.19,
+      54.32,
+      59.44
+    ],
+    "implied_blended_px": [
+      47.89,
+      55.13,
+      62.37
+    ],
+    "applied_ev_ebitda_mults": [
+      7.0,
+      8.0,
+      9.0
+    ],
+    "applied_pe_mults": [
+      9.6,
+      10.6,
+      11.6
+    ]
+  },
+  "valuation_summary": {
+    "rating": "Buy",
+    "spot_price": 42.16,
+    "target_raw": 56.71,
+    "target_rounded": 57,
+    "implied_return": 0.352,
+    "football_field": [
+      {
+        "method": "DCF Analysis \u2014 Perpetuity Growth (Primary)",
+        "low": 52.42,
+        "base": 60.54,
+        "high": 70.94,
+        "weight": 0.4
+      },
+      {
+        "method": "Sum-of-the-Parts (SOTP \u2014 FY2027E Segment EBITDA)",
+        "low": 42.81,
+        "base": 53.47,
+        "high": 64.12,
+        "weight": 0.35
+      },
+      {
+        "method": "Trading Comparables (FY2027E EV/EBITDA & P/E)",
+        "low": 47.89,
+        "base": 55.13,
+        "high": 62.37,
+        "weight": 0.25
+      },
+      {
+        "method": "DCF Analysis \u2014 Exit Multiple Cross-Check (0% Weight)",
+        "low": 58.22,
+        "base": 64.07,
+        "high": 70.17,
+        "weight": 0
+      },
+      {
+        "method": "52-Week Trading Range (Market Reference \u2014 0% Weight)",
+        "low": 30.5,
+        "base": 42.16,
+        "high": 55,
+        "weight": 0
+      }
+    ],
+    "prob_weighted_px": 55.55,
+    "prob_weighted_ret": 0.3176,
+    "bear_target": 36,
+    "base_target": 57,
+    "bull_target": 76,
+    "checks": [
+      [
+        "Balance Sheet Check (Max Abs Diff Across FY21A\u2013FY30E = 0.00)",
+        0,
+        "PASS"
+      ],
+      [
+        "Cash Flow Tie-Out Check (Max Abs Diff CF vs BS Cash = 0.00)",
+        0,
+        "PASS"
+      ],
+      [
+        "Geographic vs. Segment Revenue Check (Max Abs Diff = 0.00)",
+        0,
+        "PASS"
+      ],
+      [
+        "Segment vs. Consolidated EBITDA Check (Max Abs Diff = 0.00)",
+        0,
+        "PASS"
+      ],
+      [
+        "Gross-Cap WACC Weights Sum Check (= 100.00%)",
+        1,
+        "PASS"
+      ],
+      [
+        "DCF Sensitivity Center Cell Tie-Out (E68 - B59 = 0.00)",
+        0,
+        "PASS"
+      ]
+    ]
+  },
+  "statements": {
+    "rev": {
+      "FY2021A": 2664.1,
+      "FY2022A": 6306.5,
+      "FY2023A": 5491.7,
+      "FY2024A": 5683,
+      "FY2025A": 7107,
+      "LTM H1 26A": 7486.3,
+      "FY2026E": 8280.7,
+      "FY2027E": 8952.4,
+      "FY2028E": 9709.0,
+      "FY2029E": 10309.9,
+      "FY2030E": 10760.4
+    },
+    "gp": {
+      "FY2021A": 365.2,
+      "FY2022A": 964.3,
+      "FY2023A": 981.1,
+      "FY2024A": 1019.2,
+      "FY2025A": 465.3,
+      "LTM H1 26A": 612.9,
+      "FY2026E": 944.0,
+      "FY2027E": 1190.7,
+      "FY2028E": 1388.4,
+      "FY2029E": 1525.9,
+      "FY2030E": 1624.8
+    },
+    "ebit": {
+      "FY2021A": 278.6,
+      "FY2022A": 733,
+      "FY2023A": 900.2,
+      "FY2024A": 917.3,
+      "FY2025A": 562.7,
+      "LTM H1 26A": 641.0,
+      "FY2026E": 852.9,
+      "FY2027E": 1083.2,
+      "FY2028E": 1271.9,
+      "FY2029E": 1412.5,
+      "FY2030E": 1506.5
+    },
+    "ebitda": {
+      "FY2021A": 358.5,
+      "FY2022A": 822.2,
+      "FY2023A": 1013.6,
+      "FY2024A": 1080.1,
+      "FY2025A": 752.9,
+      "LTM H1 26A": 857.2,
+      "FY2026E": 1083.0,
+      "FY2027E": 1333.7,
+      "FY2028E": 1544.2,
+      "FY2029E": 1707.7,
+      "FY2030E": 1825.1
+    },
+    "eatam": {
+      "FY2021A": 162.2,
+      "FY2022A": 466,
+      "FY2023A": 623.2,
+      "FY2024A": 614.6,
+      "FY2025A": 314.5,
+      "LTM H1 26A": 373.5,
+      "FY2026E": 544.0,
+      "FY2027E": 722.2,
+      "FY2028E": 868.8,
+      "FY2029E": 975.8,
+      "FY2030E": 1052.6
+    },
+    "eps_dil": {
+      "FY2021A": 1.19,
+      "FY2022A": 3.41,
+      "FY2023A": 4.44,
+      "FY2024A": 4.32,
+      "FY2025A": 2.2,
+      "LTM H1 26A": 2.62,
+      "FY2026E": 3.82,
+      "FY2027E": 5.12,
+      "FY2028E": 6.23,
+      "FY2029E": 7.06,
+      "FY2030E": 7.69
+    },
+    "dps": {
+      "FY2021A": 0.42,
+      "FY2022A": 1.24,
+      "FY2023A": 1.55,
+      "FY2024A": 1.53,
+      "FY2025A": 1,
+      "LTM H1 26A": 1,
+      "FY2026E": 1,
+      "FY2027E": 1.36,
+      "FY2028E": 1.82,
+      "FY2029E": 2.21,
+      "FY2030E": 2.5
+    },
+    "cfo": {
+      "FY2021A": 220,
+      "FY2022A": 888.7,
+      "FY2023A": 156,
+      "FY2024A": 409,
+      "FY2025A": 445.9,
+      "LTM H1 26A": 1169.4,
+      "FY2026E": 1262.1,
+      "FY2027E": 928.4,
+      "FY2028E": 1065.3,
+      "FY2029E": 1176.7,
+      "FY2030E": 1313.7
+    },
+    "capex": {
+      "FY2021A": -380,
+      "FY2022A": -715.7,
+      "FY2023A": -1054.3,
+      "FY2024A": -801.3,
+      "FY2025A": -687.5,
+      "LTM H1 26A": -301,
+      "FY2026E": -538.2,
+      "FY2027E": -581.9,
+      "FY2028E": -621.4,
+      "FY2029E": -649.5,
+      "FY2030E": -667.1
+    },
+    "lfcf": {
+      "FY2021A": -160,
+      "FY2022A": 173,
+      "FY2023A": -898.3,
+      "FY2024A": -392.3,
+      "FY2025A": -241.6,
+      "LTM H1 26A": 868.4,
+      "FY2026E": 723.9,
+      "FY2027E": 346.5,
+      "FY2028E": 443.9,
+      "FY2029E": 527.2,
+      "FY2030E": 646.5
+    },
+    "cash": {
+      "FY2021A": 602.7,
+      "FY2022A": 1059.9,
+      "FY2023A": 919.9,
+      "FY2024A": 1381.8,
+      "FY2025A": 1753,
+      "H1 2026A": 2591.9,
+      "FY2026E": 2084.7,
+      "FY2027E": 1938.6,
+      "FY2028E": 1876.8,
+      "FY2029E": 1846.0,
+      "FY2030E": 1897.2
+    },
+    "gross_debt": {
+      "FY2021A": 1355.3,
+      "FY2022A": 1712.8,
+      "FY2023A": 2630.1,
+      "FY2024A": 4047.2,
+      "FY2025A": 4873.4,
+      "H1 2026A": 5213.1,
+      "FY2026E": 4723.4,
+      "FY2027E": 4573.4,
+      "FY2028E": 4473.4,
+      "FY2029E": 4373.4,
+      "FY2030E": 4273.4
+    },
+    "net_debt": {
+      "FY2021A": 752.6,
+      "FY2022A": 652.9,
+      "FY2023A": 1710.2,
+      "FY2024A": 2665.4,
+      "FY2025A": 3120.4,
+      "H1 2026A": 2621.2,
+      "FY2026E": 2638.7,
+      "FY2027E": 2634.8,
+      "FY2028E": 2596.6,
+      "FY2029E": 2527.4,
+      "FY2030E": 2376.2
+    },
+    "adj_net_debt": {
+      "FY2021A": 563.6,
+      "FY2022A": 373.9,
+      "FY2023A": 1098.2,
+      "FY2024A": 1864.4,
+      "FY2025A": 2100,
+      "H1 2026A": 1372,
+      "FY2026E": 1714.7,
+      "FY2027E": 1737.2,
+      "FY2028E": 1734.2,
+      "FY2029E": 1700.2,
+      "FY2030E": 1584.2
+    },
+    "adj_lev": {
+      "FY2021A": 1.57,
+      "FY2022A": 0.45,
+      "FY2023A": 1.08,
+      "FY2024A": 1.73,
+      "FY2025A": 2.79,
+      "H1 2026A": 1.6,
+      "FY2026E": 1.58,
+      "FY2027E": 1.3,
+      "FY2028E": 1.12,
+      "FY2029E": 1.0,
+      "FY2030E": 0.87
+    },
+    "tot_eq": {
+      "FY2021A": 1620.9,
+      "FY2022A": 2221,
+      "FY2023A": 2667,
+      "FY2024A": 3092.7,
+      "FY2025A": 3107.8,
+      "H1 2026A": 3274,
+      "FY2026E": 3484.5,
+      "FY2027E": 3944.2,
+      "FY2028E": 4492.0,
+      "FY2029E": 5098.2,
+      "FY2030E": 5746.2
+    },
+    "rev_energy": {
+      "null": 8130.6
+    },
+    "rev_metals": {
+      "null": 1639.0
+    },
+    "rev_infra": {
+      "null": 990.8
+    },
+    "eb_util": {
+      "null": 605.2
+    },
+    "eb_metp": {
+      "null": 428.8
+    },
+    "eb_metals": {
+      "null": 655.6
+    },
+    "eb_infra": {
+      "null": 163.5
+    },
+    "eb_corp": {
+      "null": -28
+    }
+  }
+}

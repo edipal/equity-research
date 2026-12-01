@@ -1,0 +1,31 @@
+POWELL INDUSTRIES, INC. (NASDAQ: POWL) — CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Generated Charts: 22
+==============================================================================
+
+01. chart_01_stock_price_performance.png           | Figure 1: POWL 2-Year Split-Adjusted Stock Price vs. S&P 500 & XLI with $162.00 Target
+02. chart_02_revenue_trajectory_growth.png         | Consolidated Revenue ($M) & YoY Growth % (FY2022A–FY2031E Base Case)
+03. chart_03_revenue_by_product_stacked_area.png   | [CORE] Revenue by End Market Sector — Stacked Area (FY2022A–FY2031E)
+04. chart_04_revenue_by_geography_stacked_bar.png  | [CORE] Revenue by Geography — Stacked Bar (FY2022A–FY2031E)
+05. chart_05_end_market_mix_shift.png              | End-Market Revenue & Backlog Structural Mix Shift (FY22A -> FY26A -> Backlog -> FY31E)
+06. chart_06_bookings_backlog_book_to_bill.png     | Bookings, Ending Backlog ($M) & Book-to-Bill Ratio (FY2022A–FY2031E)
+07. chart_07_quarterly_revenue_gm_momentum.png     | Quarterly Revenue ($M) & Gross Margin % Momentum (Q1 FY2025–Q4 FY2026)
+08. chart_08_gross_margin_normalization.png        | Gross Margin Expansion & Bear/Base/Bull Normalization (FY2022A–FY2031E)
+09. chart_09_ebit_ebitda_margins.png               | GAAP EBIT, GAAP EBITDA ($M) & Margin Profile (FY2022A–FY2031E)
+10. chart_10_opex_operating_leverage.png           | Operating Expense Discipline: SG&A % & R&D % of Revenue (FY2022A–FY2031E)
+11. chart_11_net_income_diluted_eps.png            | GAAP Net Income ($M) & Split-Adjusted Diluted EPS ($/sh) (FY2022A–FY2031E)
+12. chart_12_cash_flow_fcf_conversion.png          | Operating Cash Flow, CapEx & Levered FCF ($M) (FY2022A–FY2031E)
+13. chart_13_customer_advances_cash_bridge.png     | Cash & ST Investments vs. Contract Liabilities (Customer Advances) & Bear Unwind Stress
+14. chart_14_working_capital_efficiency.png        | Working Capital Days (DSO, DIO, DPO) & Contract Liabilities % of Revenue
+15. chart_15_balance_sheet_cash_fortress.png       | Zero-Debt Balance Sheet Fortress: Total Assets, Equity & Cash Growth (FY2022A–FY2031E)
+16. chart_16_roic_roe_returns.png                  | Return on Equity (ROE) & Return on Assets (ROA) Trajectory (FY2022A–FY2031E)
+17. chart_17_scenario_revenue_ebitda_comparison.png | Bear vs. Base vs. Bull Revenue & GAAP EBITDA Trajectories (FY2026A–FY2031E)
+18. chart_18_peer_margin_growth_scatter.png        | Peer Positioning Scatter: Revenue Growth % vs. EBITDA Margin % (10 Peers + POWL)
+19. chart_19_peer_ev_ebitda_multiples.png          | Comparable Companies EV / EBITDA Multiples vs. POWL LTM & FY2027E
+20. chart_20_peer_forward_pe_multiples.png         | Comparable Companies Forward P/E Multiples vs. POWL Model FY2027E
+21. chart_28_dcf_sensitivity_heatmap.png           | [CORE] DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth Rate g)
+22. chart_32_valuation_football_field.png          | [CORE] Valuation Football Field — Multi-Methodology Implied Price Ranges
+
+Omitted Charts (No-Fabrication Rule):
+- SaaS / Customer Cohort Retention / ARR Charts: Not applicable (engineered-to-order industrial equipment).
+- Precedent M&A Multiples Chart: Omitted as standalone M&A is unlikely (19.1% founding-family stake; 0% valuation weight).
+- Service vs. Product Margin Split: Omitted (not separately disaggregated in Powell Form 10-K filings [UNSOURCED]).

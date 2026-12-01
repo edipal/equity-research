@@ -1,0 +1,3847 @@
+
+================================================================================
+SECTION: Item 1 Business Overview & Employees & Locations
+================================================================================
+(Found 56 matches for /Human Capital|full-time|employees|Capital One Caf/)
+
+--- Match @131876 ---
+A.Member
+2024-12-31
+0000927628
+cof:CapitalOneBankUSAN.A.Member
+2025-12-31
+0000927628
+us-gaap:StockCompensationPlanMember
+2025-01-01
+2025-12-31
+0000927628
+us-gaap:StockCompensationPlanMember
+2024-01-01
+2024-12-31
+0000927628
+us-gaap:StockCompensationPlanMember
+2023-01-01
+2023-12-31
+0000927628
+us-gaap:EmployeeStockOptionMember
+2025-01-01
+2025-12-31
+0000927628
+us-gaap:EmployeeStockOptionMember
+2023-01-01
+2023-12-31
+0000927628
+us-gaap:EmployeeStockOptionMember
+2024-01-01
+2024-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:CashSettledUnitsMember
+2025-01-01
+2025-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:CashSettledUnitsMember
+2024-01-01
+2024-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:CashSettledUnitsMember
+2023-01-01
+2023-12-31
+0000927628
+cof:AssociateStockPurchasePlanMember
+2025-01-01
+2025-12-31
+0000927628
+cof:AssociateStockPurchasePlanMember
+2024-01-01
+2024-12-31
+0000927628
+cof:AssociateStockPurchasePlanMember
+2023-01-01
+2023-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+us-gaap:RestrictedStockUnitsRSUMember
+2025-01-01
+2025-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:PerformanceShareUnitsMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PerformanceShareUnitsMember
+srt:MinimumMember
+cof:StockIncentivePlan2004Member
+2025-01-01
+2025-12-31
+0000927628
+cof:PerformanceShareUnitsMember
+srt:MaximumMember
+cof:StockIncentivePlan2004Member
+2025-01-01
+2025-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+us-gaap:RestrictedStockUnitsRSUMember
+2024-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:PerformanceShareUnitsMember
+2024-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+us-gaap:RestrictedStockUnitsRSUMember
+2025-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:PerformanceShareUnitsMember
+2025-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+us-gaap:RestrictedStockUnitsRSUMember
+2024-01-01
+2024-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+us-gaap:RestrictedStockUnitsRSUMember
+2023-01-01
+2023-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:PerformanceShareUnitsMember
+2024-01-01
+2024-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+cof:PerformanceShareUnitsMember
+2023-01-01
+2023-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+2025-01-01
+2025-12-31
+0000927628
+cof:StockIncentivePlan2004Member
+us-gaap:EmployeeStockOptionMember
+2025-01-01
+2025-12-31
+0000927628
+cof:AssociateSavingsPlanMember
+2025-12-31
+0000927628
+cof:DiscoverPensionPlanMember
+us-gaap:PensionPlansDefinedBenefitMember
+2025-12-31
+0000927628
+us-gaap:FairValueInputsLevel2Member
+2025-12-31
+0000927628
+us-gaap:FairValueInputsLevel2Member
+2024-12-31
+0000927628
+us-gaap:OverfundedPlanMember
+2025-12-31
+0000927628
+us-gaap:OverfundedPlanMember
+2024-12-31
+0000927628
+us-gaap:UnderfundedPlanMember
+2025-12-31
+0000927628
+us-gaap:UnderfundedPlanMember
+2024-12-31
+0000927628
+us-gaap:StateAndLocalJurisdictionMember
+2025-12-31
+0000927628
+us-gaap:StateAndLocalJurisdictionMember
+2024-12-31
+0000927628
+us-gaap:ForeignCountryMember
+2025-12-31
+0000927628
+us-gaap:ForeignCountryMember
+2024-12-31
+0000927628
+cof:RevaluationOfStateAttributesMember
+2025-01-01
+2025-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2022-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2022-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2022-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2023-01-01
+2023-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2023-01-01
+2023-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2023-01-01
+2023-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2023-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2023-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2023-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2024-01-01
+2024-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2024-01-01
+2024-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2024-01-01
+2024-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2024-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2024-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2024-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2025-01-01
+2025-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2025-01-01
+2025-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2025-01-01
+2025-12-31
+0000927628
+cof:GrossUnrecognizedTaxBenefitsMember
+2025-12-31
+0000927628
+cof:AccruedInterestAndPenaltiesMember
+2025-12-31
+0000927628
+cof:GrossTaxInterestAndPenaltiesMember
+2025-12-31
+0000927628
+us-gaap:USTreasurySecuritiesMember
+us-gaap:FairValueMeasurementsRecurringMember
+us-gaap:FairValueInputsLevel1Member
+2025-12-31
+0000927628
+us-gaap:USTreasurySecuritiesMember
+us-gaap:FairValueMeasurementsRecurringMember
+us-gaap:FairValueInputsLevel2Member
+2025-12-31
+0000927628
+us-gaap:USTreasurySecuritiesMember
+us-gaap:FairV
+
+--- Match @175905 ---
+BY REFERENCE
+1.
+Portions of the Proxy Statement for the annual meeting of stockholders to be held on May 08, 2026, are incorporated by reference into Part III.
+TABLE OF CONTENTS
+Page
+PART I
+4
+Item 1.
+Business
+4
+Overview
+4
+Operations and Business Segments
+7
+Competition
+8
+Supervision and Regulation
+8
+Human Capital Resources
+19
+Technology and Intellectual Property
+19
+Forward-Looking Statements
+20
+Item 1A.
+Risk Factors
+22
+Item 1B.
+Unresolved Staff Comments
+52
+Item 1C.
+Cybersecurity
+52
+Item 2.
+Properties
+54
+Item 3.
+Legal Proceedings
+55
+Item 4.
+Mine Safety Disclosures
+55
+PART II
+56
+Item 5.
+Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities
+56
+Item 6.
+[Reserved]
+59
+Item 7.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)
+59
+Selected Financial Data
+60
+Executive Summary
+63
+Consolidated Results of Operations
+64
+Consolidated Balance Sheets Analysis
+70
+Off-Balance Sheet Arrangements
+74
+Business Segment Financial Performance
+75
+Critical Accounting Policies and Estimates
+86
+Accounting Changes and Developments
+91
+Capital Management
+92
+Risk Management
+98
+Credit Risk Profile
+104
+Liquidity Risk Profile
+117
+Market Risk Profile
+122
+Supplemental Tables
+127
+Glossary and Acronyms
+129
+Item 7A.
+Quantitative and Qualitative Disclosures about Market Risk
+138
+Item 8.
+Financial Statements and Supplementary Data
+139
+Consolidated Statements of Income
+145
+Consolidated Statements of Comprehensive Income
+146
+Consolidated Balance Sheets
+147
+1
+Capital One Financial Corporation (COF)
+Consolidated Statements of Changes in Stockholders’ Equity
+148
+Consolidated Statements of Cash Flows
+149
+Notes to Consolidated Financial Statements
+151
+Note 1—Summary of Significant Accounting Policies
+151
+Note 2—Business Combinations
+and
+Discontinued Operations
+166
+Note 3—Investment Securities
+172
+Note 4—Loans
+175
+Note 5—Allowance for Credit Losses and Reserve for Unfunded Lending Commitments
+191
+Note 6—Variable Interest Entities and Securitizations
+195
+Note 7—Goodwill and Other Intangible Assets
+199
+Note 8—Premises, Equipment and Leases
+202
+Note 9—Deposits and Borrowings
+204
+Note 10—Derivative Instruments and Hedging Activities
+206
+Note 11—Stockholders’ Equity
+215
+Note 12—Regulatory and Capital Adequacy
+218
+Note 13—Earnings Per Common Share
+220
+Note 14—Stock-Based Compensation Plans
+221
+Note 15—Employee Benefit Plans
+223
+Note 16—Income Taxes
+224
+Note 17—Fair Value Measurement
+228
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and
+
+--- Match @249951 ---
+ are also subject to regulations covering their business operations, including sales and trading practices, public and private offerings, publication of research reports, use and safekeeping of client funds and securities, capital structure, record-keeping and the conduct of directors, officers and employees.
+Climate-related Developments
+Climate change and the risks it may pose to financial institutions are areas of focus by various legislative bodies and regulators. In the future, new laws, regulations or guidance may be issued, or other regulatory or supervisory actions may be taken in this area by regulatory agencies. For more information, please see “Item 1A. Risk Factors” under the heading “
+Climate change manifesting as physical or transition risks could adversely affect our businesses, operations and customers and result in increased costs.
+”
+18
+Capital One Financial Corporation (COF)
+Table of Contents
+HUMAN CAPITAL RESOURCES
+Our human capital practices are designed to develop a collaborative work environment while rewarding employees based on the merit of their work. We prioritize employee recruitment, development, recognition and retention. As of December 31, 2025, Capital One had approximately 76,300 employees worldwide, whom we refer to as “associates.” The following disclosures provide information on our human capital resources, including certain human capital objectives and measures that we focus on in managing our business.
+Governance of Human Capital
+Our Board of Directors oversees our human capital management, including strategies, policies and practices, and is assisted by our Board’s Compensation Committee and Governance and Nominating Committee. Our Executive Committee, a committee of senior management which includes our Chief Human Resources Officer, advises, assists and makes recommendations to our Chief Executive Officer (“CEO”) and Board of Directors on human capital matters such as human resource practices and programs, including general employee benefits and compensation programs.
+Hiring, Developing and Retaining
+We employ a comprehensive people strategy that includes significant investments in recruiting and associate development in order to attract and retain top talent from all backgrounds. We recruit through a variety of channels, including professional partnerships, job fairs, online platforms and on-campus recruiting, among others. Investment in associate training and professional development is important to maintaining our talent competitiveness. Our internal enterprise learning and development team blends multiple approaches to learning to support associate development across lines of business, levels and roles, including online and live classroom training. In addition to formal programming provided by learning professionals, including regulatory compliance, role-specific topics and others, our peer-to-peer learning strategy allows associates to be both learners and teachers, further enhancing a culture of learning. We also focus on cultivating talent with leadership development courses, cohort-based programs, network building and coaching, open to all associates.
+On a quarterly basis, we review our ability to attract and retain talent. Each line of business and staff group reviews hiring, tenure and attrition metrics as part of this assessment, and they implement risk mitigation plans when needed.
+Compensation and Wellness
+We appreciate the importance of a competitive total compensation package to attract and retain great talent. Our benefits, including competitive parental leave, on-site health centers, company contributions to associates’ 401(k) plans, educational assistance and other health, wellness and financial benefits are designed to support our associates’ wellbeing inside and outside of the workplace. Furthermore, pay equity is an important element of our pay philosophy. We evaluate base pay and incentive pay for all of our associates globally, at least annually. We review groups of associates in similar roles, adjusting for factors that appropriately explain differences in pay such as job location and experience.
+Communication and Connection
+We communicate with our associates regularly to better understand their perspectives. To assess and improve associate retention and engagement, the Company surveys associates on a periodic basis with the assistance of third-party consultants and takes actions to address various areas of associate concern. We encourage full participation and use the results to effect change and promote transparency.
+TECHNOLOGY AND INTELLECTUAL PROPERTY
+Technology/Systems
+We leverage information and technology to achieve our business objectives and to develop and deliver products and services. A key part of our strategic focus is the development and use of 
+
+--- Match @264663 ---
+products, services or financial condition;
+•
+our ability to protect our intellectual property rights;
+•
+the success of our marketing efforts in attracting and retaining customers;
+•
+our risk management strategies;
+•
+our ability to attract, develop, retain and motivate key senior leaders and skilled employees;
+•
+our ability to manage risks from catastrophic events;
+•
+climate change manifesting as physical or transition risks;
+•
+our assumptions or estimates in our financial statements;
+•
+the soundness of other financial institutions and other third parties, actual or perceived; and
+•
+other risk factors identified from time to time in our public disclosures, including in the reports that we file with the SEC.
+Item 1A. Risk Factors
+The following discussion sets forth what management currently believes could be the material risks and uncertainties that could impact our businesses, results of operations and financial condition. The events and consequences discussed in these risk factors could, in circumstances we may not be able to accurately predict, recognize or control, have a material adverse effect on our business, growth, reputation, prospects, financial condition, operating results, cash flows, liquidity and stock price. These risk factors do not identify all risks that we face; our operations could also be affected by factors, events or uncertainties that are not presently known to us or that we currently do not consider to present significant risks to our operations. In addition, the global economic and political climate may amplify many of these risks.
+Summary of Risk Factors
+The following is a summary of the Risk Factors disclosure in this Item 1A. This summary does not address all of the risks that we face. Additional discussion of the risks summarized in this risk factor summary, and other risks that we face, can be found below and should be carefully considered, together with other information in this Form 10-K and our other filings with the SEC, before making an investment decision regarding our securities.
+•
+We may not be able to successfully integrate our businesses associated with the Transaction, or such integration may be more difficult, time-consuming or costly than expected.
+•
+We will continue to incur substantial expenses related to the integration of Discover, and the expenses may be greater than anticipated due to factors, some or all of which may be outside our control.
+22
+Capital One Financial Corporation (COF)
+Table of Contents
+•
+We may fail to realize all of the anticipated benefits of the Transaction, or those benefits may take longer to realize than expected due to factors that may be outside our control.
+•
+The integration of Discover may have an adverse effect on our business and results of operations due to the diversion of a substantial portion of the time and attention of our management team as well as potential employee attrition.
+•
+Changes and instability in the macroeconomic environment could disrupt capital markets, reduce consumer and business activity and weaken the labor market, all of which could impact borrowers’ ability to service their debt obligations and adversely impact our financial results.
+•
+Fluctuations in interest rates could adversely affect our business, results of operations and financial condition.
+•
+We may not be able to maintain adequate sources of funding and liquidity to operate our business.
+•
+We may experience increases in delinquencies and credit losses, or we may incorrectly estimate expected losses, which could result in inadequate reserves.
+•
+We may not be able to maintain adequate capital or liquidity levels or may become subject to revised capital or liquidity requirements, which could have a negative impact on our financial results and our ability to return capital to our stockholders.
+•
+Limitations on our ability to receive dividends from our subsidiaries could affect our liquidity and ability to pay dividends and repurchase our common stock.
+•
+A downgrade in our credit ratings could significantly impact our liquidity, funding costs and access to the capital markets.
+•
+We face risks related to our operational, technological and organizational infrastructure.
+•
+A cyber-attack or other security incident on us or third parties (including their supply chains) with which we conduct business, including an incident that results in the theft, loss, manipulation or misuse of information (including personal information), or the disabling of systems and access to information critical to business operations, may result in increased costs, reductions in revenue, reputational damage, legal exposure and business disruptions.
+•
+We face risks resulting from the extensive use of models and data, as well as from our evolving use of AI.
+•
+Risks of external fraud exceeding ou
+
+================================================================================
+SECTION: Discover Acquisition Accounting & Synergies
+================================================================================
+(Found 31 matches for /On May 18, 2025|May 2025|Discover acquisition|PCD loans|non-PCD/)
+
+--- Match @181558 ---
+ products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a global payments network of licensees, which are generally financial institutions, that issue Diners Club-branded charge cards and/or provide card acceptance services. We also have agreements with a number of financial institutions, financial technology firms, networks and other commercial service providers (collectively, “Network Partners”) for the provision of card issuing, payments processing and related services on the Global Payment Network.
+We also offer credit card products and certain other services outside of the U.S. principally through Capital One (Europe) plc (“COEP”), an indirect subsidiary of CONA organized and located in the United Kingdom (“U.K.”), and through a branch of CONA in Canada. Both COEP and our Canadian branch of CONA have the authority to provide credit card loans. In addition, we offer Global Payment Network services globally.
+Business Developments
+We regularly explore and evaluate opportunities to acquire financial products and services as well as financial assets, including credit card and other loan portfolios, and enter into strategic partnerships as part of our growth strategy. We also explore opportunities to acquire technology companies and related assets to improve our information technology infrastructure and to deliver on our digital strategy. We may issue equity or debt to fund our acquisitions. In addition, we regularly consider the potential disposition of certain of our assets, branches, partnership agreements or lines of business.
+4
+Capital One Financial Corporation (COF)
+Table of Contents
+Discover Acquisition
+On February 19, 2024, the Company entered into an agreement and plan of merger (the “Merger Agreement”), by and among Capital One, Discover, a Delaware corporation and Vega Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of the Company (“Merger Sub”). On May 18, 2025, the Company closed the acquisition of Discover, pursuant to which (a) Merger Sub merged with and into Discover, with Discover as the surviving entity in the merger (the “Merger”); (b) immediately following the Merger, Discover, as the surviving entity, merged with and into Capital One, with Capital One as the surviving entity in the second-step merger (the “Second Step Merger”); and (c) immediately following the Second Step Merger, Discover Bank, a Delaware-chartered and wholly owned subsidiary of Discover, merged with and into CONA, with CONA as the surviving entity in the merger (the “CONA Bank Merger,” and collectively with the Merger and the Second Step Merger, the “Transaction”). The Transaction enables the Company to leverage its newly acquired networks, customer base, technology, and data ecosystem to drive value for merchants, consumers and small businesses. The Company has substantially completed the reissuance of legacy Capital One customer debit cards onto the Global Payment Network.
+Upon closing, each share of common stock of Discover outstanding immediately prior to the effective time of the Merger, other than certain shares held by Discover or Capital One, was converted into the right to receive 1.0192 shares of common stock of Capital One. Holders of Disco
+
+--- Match @225800 ---
+ required to submit an interim update to its resolution plan upon a joint determination of the Federal Reserve and the FDIC, or following material mergers or acquisitions or fundamental changes to the Company’s resolution strategy. As a result of the Transaction, the Federal Reserve and the FDIC in May 2025 required the Company to file an interim update to its resolution plan by October 1, 2025 and extended the Company’s deadline for the next full resolution submission from October 1, 2025 to July 1, 2026. Following review of a plan, the Federal Reserve and FDIC may jointly determine that a resolution plan is not credible or would not facilitate an orderly resolution under the U.S. Bankruptcy Code. If the Company were to fail to adequately address deficiencies jointly identified by the Federal Reserve and FDIC in a timely manner, it may be subject to more stringent capital, leverage, or liquidity requirements, or restrictions on growth, activities, or operations.
+In addition, the Bank, as an insured depository institution, is required by FDIC regulation to submit its own resolution plan to the FDIC. In June 2024, the FDIC issued a final rule amending the resolution plan submission requirements applicable to insured depository institutions with $50 billion or more in total assets, including the Bank. Under the final rule, the Bank is required to submit to the FDIC full resolution plans every three years and interim targeted information between full resolution plan submissions. In addition, under the final rule, the Bank’s resolution plan submissions are subject to more detailed content requirements and a credibility standard for the FDIC’s evaluation of resolution plans, which is enforceable against the Bank.
+In addition, the OCC has enforceable guidelines that require banks with assets of $100 billion or more, including the Bank, to develop recovery plans detailing the actions they would take to remain a going concern when they experience considerable financial or non-financial risks but have not deteriorated to the point that resolution is imminent. In October 2025, the OCC proposed to rescind these recovery planning guidelines in their entirety. If adopted as proposed, the Bank would no longer be subject to the guidelines.
+Long-Term Debt and Clean Holding Company Proposal
+The Federal Banking Agencies have proposed a rule that would require banking organizations with $100 billion or more in total assets, including the Company, to comply with certain long-term debt requirements and so called “clean holding company” requirements that are designed to improve the resolvability of covered organizations (“LTD Proposal”). If adopted as proposed, the LTD Proposal would require the Company and the Bank to each maintain a minimum outstanding eligible long-term debt amount of no less than the greatest of (i) 6% of total risk-weighted assets, (ii) 2.5% of total leverage exposure and (iii) 3.5% of average total consolidated assets. To qualify as eligible long-term debt, a debt instrument would be required to meet the requirements currently applicable under the rules that apply to U.S. G-SIBs, as well as certain additional requirements. Additionally, the clean holding company requirements included in the LTD Proposal would limit or prohibit the Company from entering into certain transactions that could impede its orderly resolution. It is uncertain when or if a final rule will be adopted, and if so, whether and to what extent it will differ from the LTD Proposal. As a result, the timing and content of any final rule, and the potential effects of any final rule on the Company and the Bank, remain uncertain.
+Source of Strength
+The Federal Reserve’s Regulation Y requires a BHC to serve as a source of financial and managerial strength to its subsidiary banks (this is known as the “source of strength doctrine”). In addition, the Dodd-Frank Act requires a BHC to serve as a source of financial strength to its subsidiary banks and further requires the Federal Banking Agencies to jointly adopt rules implementing this requirement. The Federal Banking Agencies have yet to propose rules as required by the Dodd-Frank Act, but they may do so in the future.
+FDIC Orderly Liquidation Authority
+The Dodd-Frank Act provides the FDIC with liquidation authority that may be used to liquidate non-bank financial companies and BHCs if the Treasury Secretary, in consultation with the President and based on the recommendation of the Federal Reserve and other appropriate Federal Banking Agencies, determines that doing so is necessary, among other criteria, to mitigate serious adverse effects on U.S. financial stability. Upon such a determination, the FDIC would be appointed receiver and must liquidate a company in a way that mitigates significant risks to financial stability and minimizes moral hazard. The costs of a liquidation of a company would be borne by shareholders and unsecured creditors and then, if necessary, by risk-
+14
+Capital One Financial Corporation (COF)
+Table of Contents
+based assessments on large financial companies. The FDIC has issued rules implementing certain provisions of its liquidation authority.
+FDIC Deposit Insurance Assessments
+The Bank, as an insured depository institution, is a member of the Deposit Insurance Fund (“DIF”) maintained by the FDIC. Through the DIF, the FDIC insures the deposits of insured depository institutions up to prescribed limits for each depositor. The FDIC sets a Designated Reserve Ratio (“DRR”) for the DIF. To maintain the DIF, member institutions may be assessed an insurance premium, and the FDIC may take action to increase insurance premiums if the DRR falls below its required level.
+The FDIC, as required under the Federal Deposit Insurance Act, established a plan in September 2020, to 
+
+--- Match @459354 ---
+mary.”
+Total Company Performance
+•
+Earnings:
+Our net income decreased by $2.3 billion to $2.5 billion in the year ended 2025 compared to 2024 primarily driven by:
+◦
+Higher provision for credit losses primarily driven by the initial allowance for credit losses for non-purchased credit deteriorated (“non-PCD”) loans acquired in the Transaction.
+◦
+Higher non-interest expense primarily driven by
+impacts from the Transaction, including integration expenses,
+as well as continued investments in technology and higher marketing spend
+.
+These drivers were partially offset by:
+◦
+Higher net interest income primarily driven by higher loan balances, including the impacts of the Transaction, and lower rates paid on deposits.
+◦
+Higher non-interest income primarily driven by growth in our credit card portfolio and the impacts of acquiring the Global Payment Network, both as a result of the Transaction.
+•
+Loans Held for Investment:
+◦
+Loans held for investment increased by $125.8 billion to $453.6 billion as of December 31, 2025 compared to December 31, 2024 primarily driven by growth in our credit card loan portfolio, including the impact of the Transaction, as well as growth in our auto loan portfolio. The Transaction contributed $108.2 billion of loans held for investment as of the Closing Date.
+◦
+Average loans held for investment increased by $79.3 billion to $396.7 billion in the year ended 2025 compared to 2024 primarily driven by growth in our credit card loan portfolio, including the impact of the Transaction, as well as growth in our auto loan portfolio.
+•
+Net Charge-Off and Delinquency Metrics:
+◦
+Our net charge-off rate decreased by 9 bps to 3.30% in 2025 compared to 2024.
+◦
+Our 30+ day delinquency rate decreased by 39 bps to 3.59% as of December 31, 2025 from December 31, 2024.
+63
+Capital One Financial Corporation (COF)
+Table of Contents
+•
+Allowance for Credit Losses:
+Our allowance for credit losses increased by $7.2 billion to $23.4 billion as of December 31, 2025 compared to December 31, 2024 primarily driven by the initial allowance for credit losses acquired in the Transaction. Our allowance coverage ratio increased by 20 bps to 5.16% as of December 31, 2025 compared to December 31, 2024 primarily driven by a higher concentration of credit card loans, which carry comparatively higher coverage than our auto and commercial loan portfolios.
+CONSOLIDATED RESULTS OF OPERATIONS
+The section below provides a comparative discussion of our consolidated financial performance for 2025, 2024 and 2023. We provide a discussion of our business segment results in the following section, “Business Segment Financial Performance.” This section should be read together with our “Executive Summary,” where we discuss trends and other factors that we expect will affect our future results of operations.
+Net Interest Income
+Net interest income represents the difference between interest income, including certain fees, earned on our interest-earning assets and the interest expense incurred on our interest-bearing liabilities. Our interest-earning assets include loans, investment securities and other interest-earning assets, while our interest-bearing liabilities include interest-bearing deposits, securitized debt obligations, senior and subordinated notes, other borrowings and other interest-bearing liabilities. Generally, we include in interest income any past due fees, net of reversals, on loans that we deem collectible. Our net interest margin represents the difference between the yield on our interest-earning assets and the cost of our interest-bearing liabilities, including the notional impact of non-interest-bearing funding and excluding discontinued operations. We expect net interest income and our net interest margin to fluctuate based on changes in interest rates and changes in the amount and composition of our interest-earning assets and interest-bearing liabilities. Loans, other assets and liabilities associated with discontinued operations, and their related income and expense, are excluded from the net interest margin calculation.
+64
+Capital One Financial Corporation (COF)
+Table of Contents
+Table 1 below presents the average outstanding balance, interest income earned, interest expense incurred and average yield for 2025, 2024 and 2023 for each major category of our interest-earning assets and interest-bearing liabilities. Nonperforming loans are included in the average loan balances below.
+Table 1: Average Balances, Net Interest Income and Net Interest Margin
+Year Ended December 31,
+2025
+2024
+2023
+(Dollars in millions)
+Average
+Balance
+Interest Income/
+Expense
+Average Yield/
+Rate
+(1)
+Average
+Balance
+Interest Income/
+Expense
+Average Yield/
+Rate
+(1)
+Average
+Balance
+Interest Income/
+Expense
+Average Yield/
+Rate
+(1)
+Assets:
+Interest-earning assets:
+Loans:
+(2)
+Credit card
+$
+227,309
+$
+40,813
+17.95
+%
+$
+153,115
+$
+29,226
+19.09
+%
+$
+141,675
+$
+26,267
+18.54
+%
+Consumer banking
+81,225
+7,604
+9.36
+75,974
+6,612
+8.70
+77,514
+6,041
+7.79
+Commercial banking
+(3)
+88,685
+5,585
+6.30
+89,007
+6,301
+7.08
+92,984
+6,363
+6.84
+Other
+(4)
+—
+(981)
+**
+—
+(1,245)
+**
+—
+(1,261)
+**
+Total loans, including loans held for sale
+397,219
+53,021
+13.35
+318,096
+40,894
+12.86
+312,173
+37,410
+11.98
+Investment securities
+94,810
+3,218
+3.39
+90,250
+2,873
+3.18
+89,105
+2,550
+2.86
+Cash equivalents and other interest-earning assets
+54,656
+2,457
+4.50
+45,135
+2,267
+5.02
+39,960
+1,978
+4.95
+Total interest-earning assets
+546,685
+58,696
+10.74
+453,481
+46,034
+10.15
+441,238
+41,938
+9.50
+Cash and due from banks
+4,588
+3,793
+3,869
+Allowance for credit losses
+(20,800)
+(15,968)
+(14,290)
+Premises and equipment, net
+5,099
+4,409
+4,373
+Other assets
+57,733
+34,736
+32,617
+Assets of discontinued operations
+4,231
+—
+—
+Total assets
+$
+597,536
+$
+480,451
+$
+467,807
+Liabilities and stockholders’ equity:
+Interest-beari
+
+--- Match @472306 ---
+We recorded a provision for credit losses of $20.7 billion in 2025, $11.7 billion in 2024 and $10.4 billion in 2023.
+Our provision for credit losses increased by $8.9 billion to $20.7 billion in 2025 as compared to 2024 primarily driven by the initial allowance for credit losses of $8.8 billion for non-PCD loans acquired in the Transaction.
+We provide additional information on the provision for credit losses and changes in the allowance for credit losses within “Credit Risk Profile” and “Item 8. Financial Statements and Supplementary Data—Note 5—Allowance for Credit Losses and Reserve for Unfunded Lending Commitments.” For information on the allowance methodology, see “Item 8. Financial Statements and Supplementary Data—Note 1—Summary of Significant Accounting Policies.”
+68
+Capital One Financial Corporation (COF)
+Table of Contents
+Non-Interest Expense
+Table 4 displays the components of non-interest expense for 2025, 2024 and 2023.
+Table 4: Non-Interest Expense
+Year Ended December 31,
+(Dollars in millions)
+2025
+2024
+2023
+Operating expense:
+Salaries and associate benefits
+(1)
+$
+12,471
+$
+9,398
+$
+9,302
+Occupancy and equipment
+3,166
+2,366
+2,160
+Professional services
+2,424
+1,610
+1,268
+Communications and data processing
+1,770
+1,462
+1,383
+Amortization of intangibles
+1,326
+77
+82
+Other non-interest expense:
+Bankcard, regulatory and other fee assessments
+490
+304
+548
+Collections
+730
+366
+353
+Other
+2,237
+1,341
+1,211
+Total other non-interest expense
+3,457
+2,011
+2,112
+Total operating expense
+$
+24,614
+$
+16,924
+$
+16,307
+Marketing
+5,884
+4,562
+4,009
+Total non-interest expense
+$
+30,498
+$
+21,486
+$
+20,316
+_________
+(1)
+Includes expenses of $105 million, $94 million and $86 million related to our deferred compensation plan investments for 2025, 2024 and 2023, respectively. These amounts have corresponding offsets from investments in other non-interest income.
+Non-interest expense increased by $9.0 billion to $30.5 billion in the year ended 2025 compared to 2024 primarily driven by impacts from the Transaction, including integration expenses,
+as well as continued investments in technology and higher marketing spend
+.
+For the years ended December 31, 2025 and 2024, we have incurred $1.1 billion and $234 million, respectively, of integration expenses related to the Transaction, primarily driven by salaries, associate benefits and professional services, which are included within operating expense in our consolidated statements of income.
+69
+Capital One Financial Corporation (COF)
+Table of Contents
+Income Taxes
+We recorded an income tax expense of $193 million (8.5% effective income tax rate), $1.2 billion (19.7% effective income tax rate) and $1.2 billion (19.2% effective income tax rate) in 2025, 2024 and 2023, respectively. Our effective tax rate on income from continuing operations varies between periods due, in part, to the impact of changes in pre-tax income and changes in tax credits, tax-exempt income and non-deductible expenses relative to our pre-tax earnings.
+We recorded a discrete tax
+benefit of $123 million
+in
+2025
+, a
+discrete tax benefit of $27 million in 2024 and a discrete tax expense of $6 million in 2023
+. The discrete tax benefit in 2025 was primarily due to a State of California law change that resulted in a $128 million benefit.
+We provide additional information on items affecting our income taxes and effective tax rate in “Item 8. Financial Statements and Supplementary Data—Note 16—Income Taxes.”
+Income
+from Discontinued Operations, Net of Tax
+Income from discontinued operations consists of results from the discontinued Discover Home Loan business acquired as a part of the Transaction. Income from discontinued operations, net of tax, was $365 million in 2025 primarily driven by a $483 million pre-tax gain on the sale of the Discover Home Loans Business in the fourth quarter of 2025. See “Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information.
+CONSOLIDATED BALANCE SHEETS ANALYSIS
+Total assets increased by $178.9 billion to $669.0 billion as of December 31, 2025 from December 31, 2024 primarily driven by the Transaction and growth in our credit card and auto loan portfolios. The Transaction contributed $168.6 billion in identifiable assets as of the Closing Date. See “Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for more information.
+Total liabilities increased by $126 billion to $555.4 billion as of December 31, 2025 from December 31, 2024. The Transaction contributed $130.2 billion in identifiable liabilities as of the Closing Date, partially offset by maturities and paydowns of securitized debt obligations and senior and subordinated notes.
+Stockholders’ equity increased by $52.8 billion to $113.6 billion as of December 31, 2025 from December 31, 2024 primarily driven by reissuance of treasury stock of $50.6 billion related to the Transaction.
+The following is a discussion of material changes in the major components of our assets and liabilities during 2025. Period-end balance sheet amounts may vary from average balance sheet amounts due to the Transaction, timing of normal balance sheet management activities that are intended to support our capital and liquidity positions, our market risk profile and the needs of our customers.
+Investment Securities
+Our investment securities portfolio consists of the following: U.S. government-sponsored enterprise or agency (“GSE” or “Agency”) and non-agency residential mortgage-backed securities (“RMBS”), agency commercial mortgage-backed securities (“CMBS”), U.S. Treasury securities and other securities. Agency securities include securities guaranteed by the Government National Mortgage Association (“Ginnie Mae”) and secur
+
+================================================================================
+SECTION: Consolidated Statements of Income FY23-FY25
+================================================================================
+(Found 0 matches for /Consolidated Statements of Income\s*\(Dollars in millions/)
+
+================================================================================
+SECTION: Consolidated Balance Sheets FY24-FY25
+================================================================================
+(Found 1 matches for /Consolidated Balance Sheets\s*\(Dollars in millions/)
+
+--- Match @696080 ---
+ts.
+146
+Capital One Financial Corporation (COF)
+Table of Contents
+CAPITAL ONE FINANCIAL CORPORATION
+CONSOLIDATED BALANCE SHEETS
+(Dollars in millions, except per share-related data)
+December 31, 2025
+December 31, 2024
+Assets:
+Cash and cash equivalents:
+Cash and due from banks
+$
+3,031
+$
+3,028
+Interest-bearing deposits and other short-term investments
+54,403
+40,202
+Total cash and cash equivalents
+57,434
+43,230
+Restricted cash for securitization investors
+4,659
+441
+Securities available for sale (amortized cost basis of $
+97.7
+billion and $
+93.0
+billion and allowance for credit losses of $
+3
+million and $
+4
+million as of December 31, 2025 and 2024, respectively)
+91,051
+83,013
+Loans held for investment:
+Unsecuritized loans held for investment
+425,665
+298,241
+Loans held in consolidated trusts
+27,957
+29,534
+Total loans held for investment
+453,622
+327,775
+Allowance for credit losses
+(
+23,409
+)
+(
+16,258
+)
+Net loans held for investment
+430,213
+311,517
+Loans held for sale ($
+755
+million and $
+87
+million carried at fair value as of December 31, 2025 and 2024, respectively)
+760
+202
+Premises and equipment, net
+5,602
+4,511
+Interest receivable
+3,492
+2,532
+Goodwill
+28,509
+15,059
+Other intangible assets
+16,578
+233
+Other assets
+30,711
+29,406
+Total assets
+$
+669,009
+$
+490,144
+Liabilities:
+Interest payable
+$
+844
+$
+666
+Deposits:
+Non-interest-bearing deposits
+27,385
+26,122
+Interest-bearing deposits
+448,386
+336,585
+Total deposits
+475,771
+362,707
+Securitized debt obligations
+12,853
+14,264
+Other debt:
+Federal funds purchased and securities loaned or sold under agreements to repurchase
+587
+562
+Senior and subordinated notes
+36,001
+30,696
+Other borrowings
+1,559
+29
+Total other debt
+38,147
+31,287
+Other liabilities
+27,778
+20,436
+Total liabilities
+555,393
+429,360
+Commitments, contingencies and guarantees (see Note 19)
+Stockholders’ equity:
+Preferred stock (par value $
+0.01
+per share;
+50,000,000
+shares authorized;
+4,980,700
+and
+4,975,000
+shares issued and outstanding as of December 31, 2025 and 2024, respectively)
+0
+0
+Common stock (par value $
+0.01
+per share;
+1,000,000,000
+shares authorized;
+708,546,381
+and
+702,224,674
+shares issued as of December 31, 2025 and 2024, respectively;
+625,102,271
+and
+381,230,343
+shares outstanding as of December 31, 2025 and 2024, respectively)
+7
+7
+Additional paid-in capital, net
+64,031
+36,428
+Retained earnings
+65,192
+64,505
+Accumulated other comprehensive loss
+(
+5,468
+)
+(
+9,286
+)
+Treasury stock, at cost (par value $
+0.01
+per share;
+83,444,110
+and
+320,994,331
+shares as of December 31, 2025 and 2024, respectively)
+(
+10,146
+)
+(
+30,870
+)
+Total stockholders’ equity
+113,616
+60,784
+Total liabilities and stockholders’ equity
+$
+669,009
+$
+490,144
+See Notes to Consolidated Financial Statements.
+147
+Capital One Financial Corporation (COF)
+Table of Contents
+CAPITAL ONE FINANCIAL CORPORATION
+CONSOLIDATED STATEMENTS OF CHANGES IN STOCKHOLDERS’ EQUITY
+(Dollars in millions)
+Preferred Stock
+Common Stock
+Additional
+Paid-In
+Capital
+Retained Earnings
+Accumulated
+Other
+Comprehensive
+Income (Loss)
+Treasury
+Stock
+Total
+Stockholders’
+Equity
+Shares
+Amount
+Shares
+Amount
+Balance as of December 31, 2022
+4,975,000
+$
+0
+690,334,422
+$
+7
+$
+34,725
+$
+57,184
+$
+(
+9,916
+)
+$
+(
+29,418
+)
+$
+52,582
+Cumulative effects of accounting standards adoption
+(1)(3)
+37
+37
+Comprehensive income
+4,887
+1,648
+6,535
+Dividends—common stock
+(2)
+39,420
+0
+4
+(
+935
+)
+(
+931
+)
+Dividends—preferred stock
+(
+228
+)
+(
+228
+)
+Purchases of treasury stock
+(
+718
+)
+(
+718
+)
+Issuances of common stock and restricted stock, net of forfeitures
+5,731,927
+0
+299
+299
+Exercises of stock options
+136,899
+0
+10
+10
+Compensation expense for restricted stock units
+503
+503
+Balance as of December 31, 2023
+4,975,000
+$
+0
+696,242,668
+$
+7
+$
+35,541
+$
+60,945
+$
+(
+8,268
+)
+$
+(
+30,136
+)
+$
+58,089
+Cumulative effects of accounting standards adoption
+(4)
+(
+25
+)
+(
+25
+)
+Comprehensive income (loss)
+4,750
+(
+1,018
+)
+3,732
+Dividends—common stock
+(2)
+38,319
+0
+5
+(
+937
+)
+(
+932
+)
+Dividends—preferred stock
+(
+228
+)
+(
+228
+)
+Purchases of treasury stock
+(
+734
+)
+(
+734
+)
+Issuances of common stock and restricted stock, net of forfeitures
+5,767,946
+0
+323
+323
+Exercises of stock options
+175,741
+0
+4
+4
+Compensation expense for restricted stock units
+555
+555
+Balance as of December 31, 2024
+4,975,000
+$
+0
+702,224,674
+$
+7
+$
+36,428
+$
+64,505
+$
+(
+9,286
+)
+$
+(
+30,870
+)
+$
+60,784
+Comprehensive income
+2,453
+3,818
+6,271
+Dividends—common stock
+(2)
+20,623
+0
+4
+(
+1,520
+)
+(
+1,516
+)
+Dividends—preferred stock
+(
+252
+)
+(
+252
+)
+Purchases of treasury stock
+(
+4,099
+)
+(
+4,099
+)
+Issuances of common stock and restricted stock, net of forfeitures
+6,170,041
+0
+400
+400
+Reissuance of treasury stock related to the Transaction
+0
+0
+25,763
+24,823
+50,586
+Issuances of preferred stock related to the Transaction
+10,700
+0
+1,068
+1,068
+Redemptions of preferred stock
+(
+5,000
+)
+0
+(
+506
+)
+6
+(
+500
+)
+Exercises of stock options
+131,043
+0
+9
+9
+Compensation expense for restricted stock units
+743
+743
+Purchase price allocation for restricted stock awards related to the Transaction
+122
+122
+Balance as of December 31, 2025
+4,980,700
+$
+0
+708,546,381
+$
+7
+$
+64,031
+$
+65,192
+$
+(
+5,468
+)
+$
+(
+10,146
+)
+$
+113,616
+__________
+(1)
+Impact from the adoption of ASU 2022-02,
+Financial Instruments - Credit Losses (Topic 326): Troubled Debt Restructurings (“TDR”) and Vintage Disclosures
+as of January 1, 2023.
+(2)
+We declared dividends per share on our common stock of $
+0.80
+in the fourth quarter of 2025 and $
+0.60
+per share for the first three quarters of 2025 and each quarter of 2024 and 2023.
+(3)
+We have equity method investments in certain non-public entities which adopted ASU 2019-10,
+Financial Instruments - Credit Losses (Topic 326), Derivatives and H
+
+================================================================================
+SECTION: Segment Financial Data FY23-FY25
+================================================================================
+(Found 41 matches for /Business Segments\s+We maintain|Segment Results|Credit Card\s+Consumer Banking/)
+
+--- Match @179429 ---
+d Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a global payments network of licensees, which are generally financial institutions, that issue Diners Club-branded charge cards and/or provide card acceptance services. We also have agreements with a number of financial institutions, financial technology firms, networks and other commercial service providers (collectively, “Network Partners”) for the provision of card issuing, payments processing and related services on the Global Payment Network.
+We also offer credit card products and certain other services outside of the U.S. principally through Capital One (Europe) plc (“COEP”), an indirect subsidiary of CONA organized and located in the United Kingdom (“U.K.”), and through a branch of CONA in Canada. Both COEP and our Canadian branch of CONA have the authority to provide credit card loans. In addition, we offer Global Payment Network services globally.
+Business Developments
+We regularly explore and evaluate opportunities to acquire financial products and services as well as financial assets, including credit card and other loan portfolios, and enter into strategic partnerships as part of our growth strategy. We also explore opportunities to acquire technology companies and related assets to improve our information technology infrastructure and to deliver on our digital strategy. We may issue equity or debt to fund our acquisitions. In addition, we regularly consider the potential disposition of certain of our assets, branches, partnership agreements or lines of business.
+4
+Capital One Financial Corporation (COF)
+T
+
+--- Match @461624 ---
+lios.
+CONSOLIDATED RESULTS OF OPERATIONS
+The section below provides a comparative discussion of our consolidated financial performance for 2025, 2024 and 2023. We provide a discussion of our business segment results in the following section, “Business Segment Financial Performance.” This section should be read together with our “Executive Summary,” where we discuss trends and other factors that we expect will affect our future results of operations.
+Net Interest Income
+Net interest income represents the difference between interest income, including certain fees, earned on our interest-earning assets and the interest expense incurred on our interest-bearing liabilities. Our interest-earning assets include loans, investment securities and other interest-earning assets, while our interest-bearing liabilities include interest-bearing deposits, securitized debt obligations, senior and subordinated notes, other borrowings and other interest-bearing liabilities. Generally, we include in interest income any past due fees, net of reversals, on loans that we deem collectible. Our net interest margin represents the difference between the yield on our interest-earning assets and the cost of our interest-bearing liabilities, including the notional impact of non-interest-bearing funding and excluding discontinued operations. We expect net interest income and our net interest margin to fluctuate based on changes in interest rates and changes in the amount and composition of our interest-earning assets and interest-bearing liabilities. Loans, other assets and liabilities associated with discontinued operations, and their related income and expense, are excluded from the net interest margin calculation.
+64
+Capital One Financial Corporation (COF)
+Table of Contents
+Table 1 below presents the average outstanding balance, interest income earned, interest expense incurred and average yield for 2025, 2024 and 2023 for each major category of our interest-earning assets and interest-bearing liabilities. Nonperforming loans are included in the average loan balances below.
+Table 1: Average Balances, Net Interest Income and Net Interest Margin
+Year Ended December 31,
+2025
+2024
+2023
+(Dollars in millions)
+Average
+Balance
+Interest Income/
+Expense
+Average Yield/
+Rate
+(1)
+Average
+Balance
+Interest Income/
+Expense
+Average Yield/
+Rate
+(1)
+Average
+Balance
+Interest Income/
+Expense
+Average Yield/
+Rate
+(1)
+Assets:
+Interest-earning assets:
+Loans:
+(2)
+Credit card
+$
+227,309
+$
+40,813
+17.95
+%
+$
+153,115
+$
+29,226
+19.09
+%
+$
+141,675
+$
+26,267
+18.54
+%
+Consumer banking
+81,225
+7,604
+9.36
+75,974
+6,612
+8.70
+77,514
+6,041
+7.79
+Commercial banking
+(3)
+88,685
+5,585
+6.30
+89,007
+6,301
+7.08
+92,984
+6,363
+6.84
+Other
+(4)
+—
+(981)
+**
+—
+(1,245)
+**
+—
+(1,261)
+**
+Total loans, including loans held for sale
+397,219
+53,021
+13.35
+318,096
+40,894
+12.86
+312,173
+37,410
+11.98
+Investment securities
+94,810
+3,218
+3.39
+90,250
+2,873
+3.18
+89,105
+2,550
+2.86
+Cash equivalents and other interest-earning assets
+54,656
+2,457
+4.50
+45,135
+2,267
+5.02
+39,960
+1,978
+4.95
+Total interest-earning assets
+546,685
+58,696
+10.74
+453,481
+46,034
+10.15
+441,238
+41,938
+9.50
+Cash and due from banks
+4,588
+3,793
+3,869
+Allowance for credit losses
+(20,800)
+(15,968)
+(14,290)
+Premises and equipment, net
+5,099
+4,409
+4,373
+Other assets
+57,733
+34,736
+32,617
+Assets of discontinued operations
+4,231
+—
+—
+Total assets
+$
+597,536
+$
+480,451
+$
+467,807
+Liabilities and stockholders’ equity:
+Interest-bearing liabilities:
+Interest-bearing deposits
+$
+402,209
+$
+12,925
+3.21%
+$
+324,297
+$
+11,493
+3.54
+%
+$
+313,737
+$
+9,489
+3.02%
+Securitized debt obligations
+13,088
+660
+5.04
+16,507
+958
+5.80
+17,675
+959
+5.42
+Senior and subordinated notes
+34,017
+2,172
+6.39
+31,529
+2,333
+7.40
+31,109
+2,204
+7.08
+Other borrowings and interest-bearing liabilities
+(5)
+3,016
+61
+2.02
+2,424
+42
+1.71
+2,394
+45
+1.89
+Total interest-bearing liabilities
+452,330
+15,818
+3.50
+374,757
+14,826
+3.96
+364,915
+12,697
+3.48
+Non-interest-bearing deposits
+27,411
+26,871
+29,817
+Other liabilities
+23,235
+19,024
+17,880
+Liabilities of discontinued operations
+18
+—
+—
+Total liabilities
+502,994
+420,652
+412,612
+Stockholders’ equity
+94,542
+59,799
+55,195
+Total liabilities and stockholders’ equity
+$
+597,536
+$
+480,451
+$
+467,807
+Net interest income/spread
+$
+42,878
+7.24
+$
+31,208
+6.20
+$
+29,241
+6.03
+Impact of non-interest-bearing funding
+0.60
+0.68
+0.60
+Net interest margin
+7.84%
+6.88%
+6.63%
+__________
+(1)
+Average yield is calculated based on interest income for the period divided by average loans during the period. Average yield is calculated using whole dollar values for average balances and interest income/expense.
+(2)
+Past due fees, net of reversals, included in interest income totaled approximately $2.6 billion in 2025, $2.3 billion in 2024 and $2.2 billion in 2023.
+(3)
+Some of our commercial investments generate tax-exempt income, tax credits or other tax benefits. Accordingly, we present our Commercial Banking
+65
+Capital One Financial Corporation (COF)
+Table of Contents
+revenue and yields on a taxable-equivalent basis, calculated using the federal statutory tax rate of 21% and state taxes where applicable, with offsetting reductions to the Other category. Taxable-equivalent adjustments included in the interest income and yield computations for our commercial loans totaled approximately $80 million in 2025, $79 million in 2024 and $74 million in 2023, with corresponding reductions to the Other category.
+(4)
+Interest income/expense in the Other category represents the impact of hedge accounting on our loan portfolios and the offsetting reduction of the taxable-equivalent adjustments of our commercial loans as described above.
+(5)
+Includes amounts related to entities that provide capital to low-income and rural communities of $2.1 billion, $2.0 billion and $1.8 billion in 2025, 2024 and 2023, respectively. Related interest expense was $31 million, $31 million and $32 million for 2025, 2024 and 2023, respectively.
+** Not meaningful.
+Net interest income increased by $11.7 billion to $42.9 billion in 2025 compared to 2024 primarily driven by higher loan balances, including the impacts of the Transaction, and lower rates paid on deposits.
+Net interest margin increased by 96 bps to 7.84% in 2025 compared to 2024
+
+--- Match @487043 ---
+saction.
+The results related to the acquired Home Loan business have been reflected as discontinued operations. As such, the related results have been excluded from continuing operations and business segment results.
+The results of our individual businesses, which we report on a continuing operations basis, reflect the manner in which management evaluates performance and makes decisions about funding our operations and allocating resources. We may periodically change our business segments or reclassify business segment results based on modifications to our management reporting methodologies and changes in organizational alignment. Our business segment results are intended to reflect each segment as if it were a stand-alone business. We use an internal management and reporting process to derive our business segment results. Our internal management and reporting process employs various allocation methodologies, including funds transfer pricing, to assign certain balance sheet assets, deposits and other liabilities and their related revenues and expenses directly or indirectly attributable to each business. Total interest income and non-interest income are directly attributable to the segment in which they are reported. The net interest income of each segment reflects the results of our funds transfer pricing process, which is primarily based on a matched funding concept that takes into consideration market interest rates. Our funds transfer pricing process is managed by our centralized Corporate Treasury group and provides a funds credit for sources of funds, such as deposits generated by our Consumer Banking and Commercial Banking businesses, and a charge for the use of funds by each business. The allocation is unique to each business and is based on the composition of assets and liabilities. The funds transfer pricing process considers the interest rate and liquidity risk characteristics of assets and liabilities and off-balance sheet products. Periodically, the methodology and assumptions utilized in the funds transfer pricing process are adjusted to reflect economic conditions and other factors, which may impact the allocation of net interest income to the businesses. We regularly assess the assumptions, methodologies and reporting classifications used for segment reporting, which may result in the implementation of refinements or changes in future periods.
+We refer to the business segment results derived from our internal management accounting and reporting process as our “managed” presentation, which differs in some cases from our reported results prepared based on U.S. GAAP. There is no comprehensive authoritative body of guidance for management accounting equivalent to U.S. GAAP; therefore, the managed presentation of our business segment results may not be comparable to similar information provided by other financial services companies. In addition, our individual business segment results should not be used as a substitute for comparable results determined in accordance with U.S. GAAP.
+We summarize our business segment results for the years ended December 31, 2025, 2024 and 2023 and provide a comparative discussion of these results for 2025 and 2024, as well as changes in our financial condition and credit performance metrics as of December 31, 2025 compared to December 31, 2024. We provide a reconciliation of our total business segment results to our reported consolidated results in “Item 8. Financial Statements and Supplementary Data—Note 18—Business Segments and Revenue from Contracts with Customers.”
+75
+Capital One Financial Corporation (COF)
+Table of Contents
+Business Segment Financial Performance
+Table 7 summarizes our business segment results, which we report based on total net revenue (loss) and net income (loss) from continuing operations, for the years ended December 31, 2025, 2024 and 2023. We provide information on the allocation methodologies used to derive our business segment results in “Item 8. Financial Statements and Supplementary Data—Note 18—Business Segments and Revenue from Contracts with Customers.”
+Table
+7
+: Business Segment Results
+Year Ended December 31,
+2025
+2024
+2023
+Total Net
+Revenue (Loss)
+(1)
+Net Income
+(Loss)
+(2)
+Total Net
+Revenue (Loss)
+(1)
+Net Income
+(Loss)
+(2)
+Total Net
+Revenue (Loss)
+(1)
+Net Income
+(Loss)
+(2)
+(Dollars in millions)
+Amount
+% of
+Total
+Amount
+% of
+Total
+Amount
+% of
+Total
+Amount
+% of
+Total
+Amount
+% of
+Total
+Amount
+% of
+Total
+Credit Card
+$
+39,560
+74%
+$
+645
+31%
+$
+28,164
+72%
+$
+3,292
+69%
+$
+25,669
+70%
+$
+3,457
+71%
+Consumer Banking
+10,433
+19
+1,225
+59
+8,718
+22
+1,460
+31
+9,302
+25
+2,258
+46
+Commercial Banking
+(3)
+3,655
+7
+1,043
+50
+3,601
+9
+1,209
+25
+3,520
+10
+691
+14
+Other
+(3)
+(214)
+—
+(825)
+(40)
+(1,371)
+(3)
+(1,214)
+(25)
+(1,704)
+(5)
+(1,519)
+(31)
+Total
+$
+53,434
+100%
+$
+2,088
+100%
+$
+39,112
+100%
+$
+4,747
+100%
+$
+36,787
+100%
+$
+4,887
+100%
+__________
+(1)
+Total net revenue (loss) consists of net interest income and non-interest income.
+(2)
+Net income (loss) for our business segments and the Other category is based on income (loss) from continuing operations, net of tax.
+(3)
+Some of our commercial investments generate tax-exempt income, tax credits or other tax benefits. Accordingly, we present our Commercial Banking revenue and yields on a taxable-equivalent basis, calculated using the federal statutory tax rate of 21% and state taxes where applicable, with offsetting reductions to the Other category.
+76
+Capital One Financial Corporation (COF)
+Table of Contents
+Credit Card Business
+The primary sources of revenue for our Credit Card business are net interest income, net discount and interchange income and fees collected from customers. Expenses primarily consist of operating costs, the provision for credit losses and marketing expenses.
+Our Credit Card business genera
+ted income from continuing operations, net of tax, of
+$645 million
+, $3.3 billion and $3.5 billion in 2025
+, 2024 and 2023, respectively.
+Table 8 summarizes the financial results of our Credit Card business and displays selected key metrics for the periods indicated.
+Table 8: Credit Card Business Results
+Year Ended December 31,
+Change
+(Dollars in millions, except as noted)
+2025
+2024
+2023
+2025 vs. 2024
+2024 vs
+
+--- Match @604697 ---
+or 2025 and 2024, and details by portfolio for the provision for credit losses, charge-offs and recoveries.
+Table 26: Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+Credit Card
+Consumer Banking
+(Dollars in millions)
+Domestic Card
+Personal Loans
+International Card Businesses
+Total Credit Card
+Auto
+Retail Banking
+Total Consumer Banking
+Commercial Banking
+Total
+Allowance for credit losses:
+Balance as of December 31, 2023
+$
+11,261
+N/A
+$
+448
+$
+11,709
+$
+2,002
+$
+40
+$
+2,042
+$
+1,545
+$
+15,296
+Charge-offs
+(10,246)
+N/A
+(511)
+(10,757)
+(2,674)
+(84)
+(2,758)
+(234)
+(13,749)
+Recoveries
+(1)
+1,612
+N/A
+158
+1,770
+1,146
+19
+1,165
+66
+3,001
+Net charge-offs
+(8,634)
+N/A
+(353)
+(8,987)
+(1,528)
+(65)
+(1,593)
+(168)
+(10,748)
+Provision for credit losses
+9,867
+N/A
+405
+10,272
+1,385
+50
+1,435
+23
+11,730
+Allowance build (release) for credit losses
+1,233
+N/A
+52
+1,285
+(143)
+(15)
+(158)
+(145)
+982
+Other changes
+(2)
+—
+N/A
+(20)
+(20)
+—
+—
+—
+—
+(20)
+Balance as of December 31, 2024
+12,494
+N/A
+480
+12,974
+1,859
+25
+1,884
+1,400
+16,258
+Reserve for unfunded lending commitments:
+Balance as of December 31, 2023
+—
+N/A
+—
+—
+—
+—
+—
+158
+158
+Provision (benefit) for losses on unfunded lending commitments
+—
+N/A
+—
+—
+—
+—
+—
+(15)
+(15)
+Balance as of December 31, 2024
+—
+N/A
+—
+—
+—
+—
+—
+143
+143
+Combined allowance and reserve as of December 31, 2024
+$
+12,494
+N/A
+$
+480
+$
+12,974
+$
+1,859
+$
+25
+$
+1,884
+$
+1,543
+$
+16,401
+Allowance for credit losses:
+Balance as of December 31, 2024
+$
+12,494
+—
+$
+480
+$
+12,974
+$
+1,859
+$
+25
+$
+1,884
+$
+1,400
+$
+16,258
+Charge-offs
+(3)
+(14,366)
+$
+(305)
+(545)
+(15,216)
+(2,582)
+(80)
+(2,662)
+(288)
+(18,166)
+Recoveries
+(1)
+3,395
+73
+177
+3,645
+1,348
+20
+1,368
+51
+5,064
+Net charge-offs
+(10,971)
+(232)
+(368)
+(11,571)
+(1,234)
+(60)
+(1,294)
+(237)
+(13,102)
+Initial allowance for purchased credit deteriorated loans
+2,722
+148
+—
+2,870
+—
+—
+—
+—
+2,870
+Benefit from expected recoveries of charged off loans
+(4)
+(3,135)
+(170)
+—
+(3,305)
+—
+—
+—
+—
+(3,305)
+Provision for credit losses
+(5)
+17,701
+985
+380
+19,066
+1,244
+58
+1,302
+288
+20,656
+Allowance build (release) for credit losses
+6,317
+731
+12
+7,060
+10
+(2)
+8
+51
+7,119
+Other changes
+(2)
+—
+—
+32
+32
+—
+—
+—
+—
+32
+Balance as of December 31, 2025
+18,811
+731
+524
+20,066
+1,869
+23
+1,892
+1,451
+23,409
+Reserve for unfunded lending commitments:
+Balance as of December 31, 2024
+—
+—
+—
+—
+—
+—
+—
+143
+143
+Provision (benefit) for losses on unfunded lending commitments
+—
+—
+—
+—
+—
+—
+—
+(1)
+(1)
+Balance as of December 31, 2025
+—
+—
+—
+—
+—
+—
+—
+142
+142
+Combined allowance and reserve as of December 31, 2025
+$
+18,811
+$
+731
+$
+524
+$
+20,066
+$
+1,869
+$
+23
+$
+1,892
+$
+1,593
+$
+23,551
+__________
+(1)
+The amount and timing of recoveries are impacted by our collection strategies, which are based on customer behavior and risk profile and include direct customer communications, repossession of collateral, the periodic sale of charged off loans as well as additional strategies, such as litigation.
+(2)
+Primarily represents foreign currency translation adjustments for the year ended December 31, 2025 and 2024.
+(3)
+Charge-offs exclude $19.4 billion of Discover loans acquired in the second quarter of 2025 that were fully charged-off, with expected recoveries of $3.3 billion included as a benefit to the allowance for credit losses.
+(4)
+Represents contractual rights to collect on recoveries of acquired Discover loans that are charged off.
+(5)
+The provision for credit losses includes the initial allowance for credit losses of $8.8 billion for non-PCD loans acquired in the Transaction.
+116
+Capital One Financial Corporation (COF)
+Table of Contents
+Allowance Coverage Ratios for Specified Loan Category
+O
+ur allowance for credit losses increased by $7.2 billion to $23.4 billion as of December 31, 2025 compared to 2024 and our allowance coverage ratio increased by 20 bps to 5.16% as of December 31, 2025 compared to 2024.
+The ratio of the allowance for credit losses divided by total nonperforming loans held for investment of $1.8 billion and $2.0 billion as of December 31, 2025 and 2024, respectively, increased by 472% to 1,287% as of December 31, 2025 from 815% as of December 31, 2024. Excluding the impact of the allowance for credit losses related to Domestic Card of $18.8 billion and $12.5 billion as of December 31, 2025 and 2024, respectively, this ratio increased by 64% to 253% as of December 31, 2025 from 189% as of December 31, 2024. The increase in the ratio for the allowance for credit losses divided by total nonperforming loans was driven by an increase in total allowance and a decrease in total nonperforming loans.
+LIQUIDITY RISK PROFILE
+We manage our funding and liquidity risk in an integrated manner in support of the current and future cash flow needs of our business. We maintained liquidity reserv
+es of
+$144 billion
+and $123.8 billion as of December 31, 2025 and
+2024
+, respectively, as shown in Table 27 below. Included in liquidity reserv
+es are cash and cash equivalents, investment securities and FHLB borrowing capacity secured by loans.
+As of December 31, 2025, we had available issuance capacity of $39.0 billion under shelf registrations associated with our credit card and auto loan securitization programs. We also maintain a shelf registration that enables us to issue an indeterminate amount of senior or subordinated debt securities, preferred stock, depositary shares, common stock, purchase contracts, warrants and units. Our ability to issue under each shelf registration is subject to market conditions.
+Finally,
+as of December 31, 2025, we had access to available contingent liquidity source
+s totaling
+$108.9 billion
+through the prepositioning of collateral, including a portion of the investment securities included in the liquidity reserves amount in the following table, at th
+e Federal Reserve Discount Window, the Standing Repo Facility, FHLB and the Fixed Income Clearing Corporation - Government Securities Division (“FICC - GSD”).
+As of December 31, 2025 and 2024, our funding sources t
+otaled
+$526.8 billion
+and $408.3 billion, resp
+ectively,
+primarily composed of consumer deposits, as sh
+own in “Consolidated Balance Sheets Analysis—
+Table 6:
+Funding Sources Composition.”
+Our liquidity reserves, borrowing capacity, contingent liquidity sources and total funding sources are 
+
+================================================================================
+SECTION: Geographic Revenue Breakdown (US / Canada / UK)
+================================================================================
+(Found 130 matches for /United Kingdom|Canada|Geographic|International Card/)
+
+--- Match @10764 ---
+dentialMortgageBackedSecuritiesMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CommercialMortgageBackedSecuritiesAgencyMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancialAssetPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancialAssetPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancialAssetPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancialAssetPastDueMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancialAssetPastDueMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+us-gaap:FinancingReceivables60To89DaysPastDue
+
+--- Match @17383 ---
+00927628
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+us-gaap:FinancialAssetPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:FinancialAssetPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:FinancialAssetPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:FinancialAssetPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+us-gaap:FinancialAssetPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+us-gaap:FinancialAssetPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentM
+
+--- Match @23381 ---
+00927628
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:FinancialAssetPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2024-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2024-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+us-gaap:FinancingReceivables30To59DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+us-gaap:FinancingReceivables60To89DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansPortfolioSegmentMember
+2025-12-31
+0000927628
+cof:FICOScoreGreaterThan660Member
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2025-12-31
+0000927628
+cof:FICOScore621To660Member
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2025-12-31
+0000927628
+cof:FICOScoreLessThan620Member
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2025-12-31
+0000927628
+cof:FICOScoreGreaterThan660Member
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2024-12-31
+0000927628
+cof:FICOScore621To660Member
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2024-12-31
+0000927628
+cof:FICOScoreLessThan620Member
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanMember
+2024-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+cof:RetailBankingMember
+cof:FinancialAssetCurrentAndLessThan30DaysPastDueMember
+2024-12-31
+0000927628
+us-gaap:CommercialPortfolioSegmentMember
+cof:CommercialAndMultifamilyRealEstateMember
+us-gaap:PassMember
+2025-12-31
+0000927628
+us-gaap:CommercialPortfolioSegmentMember
+us-gaap:PerformingFinancingReceivableMember
+cof:CommercialAndMultifamilyRealEstateMember
+us-gaap:CriticizedMember
+2025-12-31
+0000927628
+us-gaap:CommercialPortfolioSegmentMember
+us-gaap:NonperformingFinancingReceivableMember
+cof:CommercialAndMultifamilyRealEstateMember
+us-gaap:CriticizedMember
+2025-12-31
+0000927628
+us-gaap:CommercialPortfolioSegmentMember
+cof:CommercialAndIndustrialMember
+us-gaap:PassMember
+2025-12-31
+0000927628
+us-gaap:CommercialPortfolioSegmentMember
+us-gaap:PerformingFinancingReceivableMember
+cof:CommercialAndIndustrialMember
+us-gaap:CriticizedMember
+2025-12-31
+0000927628
+us-gaap:Commerci
+
+--- Match @65786 ---
+00927628
+us-gaap:FinancingReceivablesEqualToGreaterThan90DaysPastDueMember
+2023-12-31
+0000927628
+us-gaap:FinancialAssetPastDueMember
+2023-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:ContractualInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:ExtendedMaturityMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:ExtendedMaturityAndInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+cof:OtherModificationsMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionDomesticMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:ContractualInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:ExtendedMaturityMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:ExtendedMaturityAndInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+cof:OtherModificationsMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:PersonalLoansMember
+cof:CreditCardPortfolioSegmentMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:ContractualInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:ExtendedMaturityMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:ExtendedMaturityAndInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+cof:OtherModificationsMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:GeographicDistributionForeignMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:ContractualInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:ExtendedMaturityMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:ExtendedMaturityAndInterestRateReductionMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+cof:OtherModificationsMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+cof:CreditCardPortfolioSegmentMember
+us-gaap:EntityLoanModificationProgramMember
+2025-01-01
+2025-12-31
+0000927628
+us-gaap:ConsumerPortfolioSegmentMember
+us-gaap:AutomobileLoanM
+
+================================================================================
+SECTION: Capital Ratios / CET1 / RWA FY24-FY25
+================================================================================
+(Found 45 matches for /Common Equity Tier 1|Risk-weighted assets|Tangible common equity/)
+
+--- Match @205048 ---
+ to prompt corrective action (“PCA”) capital regulations, as described below.
+9
+Capital One Financial Corporation (COF)
+Table of Contents
+Under the Basel III Capital Rules, we must maintain a minimum common equity Tier 1 (“CET1”) capital ratio of 4.5%, a Tier 1 capital ratio of 6.0% and a total capital ratio of 8.0%, in each case in relation to risk-weighted assets. In addition, we must maintain a minimum leverage ratio of 4.0% and a minimum supplementary leverage ratio of 3.0%. We are also subject to the capital conservation buffer requirement and countercyclical capital buffer requirement, each as described below. Our capital and leverage ratios are calculated based on the Basel III standardized approach framework.
+We have elected to exclude certain elements of accumulated other comprehensive income (“AOCI”) from our regulatory capital as permitted for a Category III institution. See “Basel III Finalization Proposal” below for information on the recognition of AOCI in regulatory capital under the proposed changes to the Basel III Capital Rules.
+Global systemically important banks (“G-SIBs”) that are based in the U.S. are subject to an additional CET1 capital requirement known as the “G-SIB Surcharge.” We are not a G-SIB based on the most recent available data and thus we are not subject to a G-SIB Surcharge.
+Capital Buffer Requirements
+The Basel III Capital Rules require banking institutions to maintain a capital conservation buffer, composed of CET1 capital, above the regulatory minimum ratios. Under the Federal Reserve’s stress capital buffer rule (“Stress Capital Buffer Rule”), the Company’s “standardized approach capital conservation buffer” includes its stress capital buffer requirement (as described below), any G-SIB Surcharge (which is not applicable to us) and the countercyclical capital buffer requirement (which is currently set at 0%). Any determination to increase the countercyclical capital buffer applicable to the Company generally would be effective twelve months after the announcement of such an increase, unless the Federal Reserve sets an earlier effective date.
+The Company’s stress capital buffer requirement is recalibrated every year based on the Company’s supervisory stress test results unless otherwise determined by the Federal Reserve, as discussed below. In particular, the Company’s stress capital buffer requirement equals, subject to a floor of 2.5%, the sum of (i) the difference between the Company’s starting CET1 capital ratio and its lowest projected CET1 capital ratio under the severely adverse scenario of the Federal Reserve’s supervisory stress test plus (ii) the ratio of the Company’s projected four quarters of common stock dividends (for the fourth to seventh quarters of the planning horizon) to the projected risk-weighted assets for the quarter in which the Company’s projected CET1 capital ratio reaches its minimum under the supervisory stress test.
+Based on the Company’s 2025 supervisory stress test results, the Company’s stress capital buffer requirement for the period beginning on October 1, 2025 through September 30, 2026 is 4.5%. On February 4, 2026, the Federal Reserve notified all participating firms, including the Company, that because the Stress Testing Transparency Proposal (defined below) remains subject to public comment, the Federal Reserve is maintaining stress capital buffer requirements for all such firms at their current levels. Consequently, absent further action from the Federal Reserve, the Company’s stress capital buffer requirement will remain at 4.5% until September 30, 2027. Accordingly, the Company’s minimum capital requirements plus the standardized approach capital conservation buffer for CET1 capital, Tier 1 capital and total capital ratios under the stress capital buffer framework are 9.0%, 10.5% and 12.5%, respectively, for the period from October 1, 2025 through September 30, 2027.
+The Stress Capital Buffer Rule does not apply to the Bank. Pursuant to the OCC’s capital regulations, which are only applicable to the Bank, the capital conservation buffer for the Bank continues to be fixed at 2.5%. The Bank is also subject to the countercyclical capital buffer requirement (which is currently set at 0%). Any determination to increase the countercyclical capital buffer applicable to the Bank generally would be effective twelve months after the announcement of such an increase, unless the OCC sets an earlier effective date. Accordingly, the Bank’s minimum capital requirements plus its capital conservation buffer for CET1 capital, Tier 1 capital and total capital ratios are 7.0%, 8.5% and 10.5%, respectively. See “Part II—Item 7. MD&A—Capital Management” and “Part II—Item 8. F
+
+--- Match @211841 ---
+al assets of $100 billion or more and their subsidiary depository institutions, including the Company and the Bank.
+The Basel III Finalization Proposal would introduce a new framework for calculating risk-weighted assets (“Expanded Risk-Based Approach”). An institution subject to the proposal would be required to calculate its risk-weighted assets under both the Expanded Risk-Based Approach and the existing Basel III standardized approach and, for each risk-based capital ratio, would be bound by the calculation that produces the lower ratio. All capital buffer requirements, including the stress capital buffer requirement, would apply regardless of whether the Expanded Risk-Based Approach or the existing Basel III standardized approach produces the lower ratio. The proposal would also replace the existing approach for calculating market risk with a new approach based on both internal models and standardized methodologies.
+The Basel III Finalization Proposal would also make certain changes to the calculation of regulatory capital for Category III and IV institutions. Under the proposal, these institutions would be required to begin recognizing certain elements of AOCI in CET1 capital, including unrealized gains and losses on available for sale securities. The proposal would also generally reduce the threshold above which these institutions must deduct certain assets from their CET1 capital, including certain deferred tax assets, mortgage servicing assets and investments in unconsolidated financial institutions.
+The Basel III Finalization Proposal includes a three-year transition period over which risk-weighted assets calculated under the Expanded Risk-Based Approach and the recognition of AOCI in CET1 capital would be phased in.
+The Federal Banking Agencies have indicated an intent to repropose the Basel III Finalization Proposal. It is uncertain if and when a reproposal will be issued, and if so, whether and to what extent it will differ from the original Basel III Finalization Proposal. As a result, the timing and content of any final rule, and the potential effects of any final rule on the Company and the Bank, remain uncertain.
+FDICIA and Prompt Corrective Action
+The Federal Deposit Insurance Corporation Improvement Act of 1991 (“FDICIA”) requires the Federal Banking Agencies to take PCA for banks that do not meet minimum capital requirements. FDICIA establishes five capital ratio levels: well capitalized; adequately capitalized; undercapitalized; significantly undercapitalized; and critically undercapitalized. The three undercapitalized categories are based upon the amount by which a bank falls below the ratios applicable to an adequately capitalized institution. The capital categories relate to FDICIA’s PCA provisions, and such capital categories may not constitute an accurate representation of the Bank’s overall financial condition or prospects.
+For an insured depository institution to be well capitalized, it must maintain a total risk-based capital ratio of 10% or more; a Tier 1 capital ratio of 8% or more; a CET1 capital ratio of 6.5% or more; and a leverage ratio of 5% or more. An adequately capitalized depository institution must maintain a total risk-based capital ratio of 8% or more; a Tier 1 capital ratio of 6% or more; a CET1 capital ratio of 4.5% or more; a leverage ratio of 4% or more; and, for Category III and certain other institutions, a supplementary leverage ratio of 3% or more. The PCA provisions also authorize the Federal Banking Agencies to reclassify a bank’s capital category or take other action against banks that are determined to be in an unsafe or unsound condition or to have engaged in unsafe or unsound banking practices.
+11
+Capital One Financial Corporation (COF)
+Table of Contents
+Capital Planning and Stress Testing
+Under the Federal Reserve’s capital plan rule, a covered company, such as the Company, must submit a capital plan to the Federal Reserve on an annual basis that contains a description of all planned capital actions, including dividends or stock repurchases, over a nine-quarter planning horizon beginning with the first quarter of the calendar year the capital plan is submitted.
+Pursuant to the capital plan rule, the Company must file its capital plan with the Federal Reserve by April 5 of each year (unless the Federal Reserve designates a later date), using data as of the end of the prior calendar year. The Federal Reserve will release the results of the supervisory stress test and notify the Company of its preliminary stress capital buffer requirement by June 30 of that year, and final stress capital buffer requirement by August 31 of that year. The Company’s final stress capital buffer requ
+
+--- Match @228362 ---
+. If adopted as proposed, the LTD Proposal would require the Company and the Bank to each maintain a minimum outstanding eligible long-term debt amount of no less than the greatest of (i) 6% of total risk-weighted assets, (ii) 2.5% of total leverage exposure and (iii) 3.5% of average total consolidated assets. To qualify as eligible long-term debt, a debt instrument would be required to meet the requirements currently applicable under the rules that apply to U.S. G-SIBs, as well as certain additional requirements. Additionally, the clean holding company requirements included in the LTD Proposal would limit or prohibit the Company from entering into certain transactions that could impede its orderly resolution. It is uncertain when or if a final rule will be adopted, and if so, whether and to what extent it will differ from the LTD Proposal. As a result, the timing and content of any final rule, and the potential effects of any final rule on the Company and the Bank, remain uncertain.
+Source of Strength
+The Federal Reserve’s Regulation Y requires a BHC to serve as a source of financial and managerial strength to its subsidiary banks (this is known as the “source of strength doctrine”). In addition, the Dodd-Frank Act requires a BHC to serve as a source of financial strength to its subsidiary banks and further requires the Federal Banking Agencies to jointly adopt rules implementing this requirement. The Federal Banking Agencies have yet to propose rules as required by the Dodd-Frank Act, but they may do so in the future.
+FDIC Orderly Liquidation Authority
+The Dodd-Frank Act provides the FDIC with liquidation authority that may be used to liquidate non-bank financial companies and BHCs if the Treasury Secretary, in consultation with the President and based on the recommendation of the Federal Reserve and other appropriate Federal Banking Agencies, determines that doing so is necessary, among other criteria, to mitigate serious adverse effects on U.S. financial stability. Upon such a determination, the FDIC would be appointed receiver and must liquidate a company in a way that mitigates significant risks to financial stability and minimizes moral hazard. The costs of a liquidation of a company would be borne by shareholders and unsecured creditors and then, if necessary, by risk-
+14
+Capital One Financial Corporation (COF)
+Table of Contents
+based assessments on large financial companies. The FDIC has issued rules implementing certain provisions of its liquidation authority.
+FDIC Deposit Insurance Assessments
+The Bank, as an insured depository institution, is a member of the Deposit Insurance Fund (“DIF”) maintained by the FDIC. Through the DIF, the FDIC insures the deposits of insured depository institutions up to prescribed limits for each depositor. The FDIC sets a Designated Reserve Ratio (“DRR”) for the DIF. To maintain the DIF, member institutions may be assessed an insurance premium, and the FDIC may take action to increase insurance premiums if the DRR falls below its required level.
+The FDIC, as required under the Federal Deposit Insurance Act, established a plan in September 2020, to restore the DIF reserve ratio to meet or exceed 1.35 percent within eight years. On October 18, 2022, the FDIC finalized a rule that increases the initial base deposit insurance assessment rate schedules by 2 basis points (“bps”) for all insured depository institutions to improve the likelihood that the DIF reserve ratio reaches 1.35 percent by the statutory deadline of September 30, 2028. The rule took effect in January 2023 and this increase was reflected in the Bank’s first quarterly assessment in 2023.
+On November 16, 2023, the FDIC finalized a rule to implement a special assessment to recover the loss to the DIF arising from the protection of uninsured depositors in connection with the systemic risk determination announced on March 12, 2023, following the closures of Silicon Valley Bank and Signature Bank. The special assessment base is equal to an insured depository institution’s estimated uninsured deposits reported on its Consolidated Reports of Condition and Income as of December 31, 2022 (“2022 Call Report”), adjusted to exclude the first $5 billion of uninsured deposits. On December 16, 2025, the FDIC issued an interim final rule providing that the FDIC will collect the special assessment over an initial seven quarters of the collection period, which began in the second quarter of 2024, at a quarterly rate of 3.36 basis points and reduce the rate at which the special assessment will be collected in the eighth collection quarter, which will have an invoice payment date of March 30, 2026, to 2.97 basis points. Under the interim final rule,
+
+--- Match @452815 ---
+
+25
+Return on average assets
+(5)
+0.35
+0.99
+1.04
+(64)
+(5)
+Return on average tangible assets
+(6)
+0.37
+1.02
+1.08
+(65)
+(6)
+Return on average common equity
+(7)
+2.03
+8.08
+9.10
+(605)
+(102)
+Return on average tangible common equity
+(8)
+3.16
+11.18
+13.04
+(802)
+(186)
+Equity-to-assets ratio
+(9)
+15.82
+12.45
+11.80
+337
+65
+Efficiency ratio
+(10)
+57.08
+54.93
+55.23
+215
+(30)
+Operating efficiency ratio
+(11)
+46.06
+43.27
+44.33
+279
+(106)
+Effective income tax rate from continuing operations
+8.5
+19.7
+19.2
+(1,120)
+50
+Net charge-offs
+$
+13,102
+$
+10,748
+$
+8,414
+22%
+28%
+Net charge-off rate
+3.30
+%
+3.39
+%
+2.70
+%
+(9)
+bps
+69
+bps
+December 31,
+Change
+(Dollars in millions, except as noted)
+2025
+2024
+2023
+2025 vs. 2024
+2024 vs. 2023
+Balance sheet (period-end)
+Loans held for investment
+$
+453,622
+$
+327,775
+$
+320,472
+38%
+2%
+Interest-earning assets
+613,750
+463,058
+449,701
+33
+3
+Total assets
+669,009
+490,144
+478,464
+36
+2
+Interest-bearing deposits
+448,386
+336,585
+320,389
+33
+5
+Total deposits
+475,771
+362,707
+348,413
+31
+4
+Borrowings
+51,000
+45,551
+49,856
+12
+(9)
+Common equity
+108,209
+55,938
+53,244
+93
+5
+Total stockholders’ equity
+113,616
+60,784
+58,089
+87
+5
+Credit quality metrics
+Allowance for credit losses
+$
+23,409
+$
+16,258
+$
+15,296
+44%
+6%
+Allowance coverage ratio
+5.16
+%
+4.96
+%
+4.77
+%
+20bps
+19bps
+30+ day performing delinquency rate
+3.41
+3.69
+3.71
+(28)
+(2)
+30+ day delinquency rate
+3.59
+3.98
+3.99
+(39)
+(1)
+61
+Capital One Financial Corporation (COF)
+Table of Contents
+December 31,
+Change
+(Dollars in millions, except as noted)
+2025
+2024
+2023
+2025 vs. 2024
+2024 vs. 2023
+Capital ratios
+Common equity Tier 1 capital
+(12)
+14.3
+%
+13.5
+%
+12.9
+%
+80bps
+60bps
+Tier 1 capital
+(12)
+15.3
+14.8
+14.2
+50
+60
+Total capital
+(12)
+17.2
+16.4
+16.0
+80
+40
+Tier 1 leverage
+(12)
+12.5
+11.6
+11.2
+90
+40
+Tangible common equity (“TCE”)
+(13)
+10.7
+8.6
+8.2
+210
+39
+Supplementary leverage
+(12)
+10.6
+9.9
+9.6
+70
+30
+Other
+Employees (period end, in thousands)
+76.3
+52.6
+52.0
+45%
+1%
+__________
+(1)
+Tangible book value per common share is a non-GAAP measure calculated based on TCE divided by common shares outstanding. See “Supplemental Table—Table B—Reconciliation of Non-GAAP Measures” for additional information on non-GAAP measures.
+(2)
+Common dividend payout ratio is calculated based on dividends per common share for the period divided by basic earnings per common share for the period.
+(3)
+Global Payment Network volume includes transactions processed on the Discover Network, PULSE Network, Diners Club and Network Partners.
+(4)
+Total net revenue margin is calculated based on total net revenue for the period divided by average interest-earning assets for the period.
+(5)
+Return on average assets is calculated based on net income (loss) less income (loss) from discontinued operations, net of tax, for the period divided by average total assets for the period.
+(6)
+Return on average tangible assets is a non-GAAP measure calculated based on net income (loss) less income (loss) from discontinued operations, net of tax, for the period divided by average tangible assets for the period. See “Supplemental Table—Table B—Reconciliation of Non-GAAP Measures” for additional information on non-GAAP measures.
+(7)
+Return on average common equity is calculated based on net income (loss) available to common stockholders less income (loss) from discontinued operations, net of tax, for the period, divided by average common equity. Our calculation of return on average common equity may not be comparable to similarly-titled measures reported by other companies.
+(8)
+Return on average tangible common equity is a non-GAAP measure calculated based on net income (loss) available to common stockholders less income (loss) from discontinued operations, net of tax, for the period, divided by average TCE. Our calculation of return on average TCE may not be comparable to similarly-titled measures reported by other companies. See “Supplemental Table—Table B—Reconciliation of Non-GAAP Measures” for additional information on non-GAAP measures.
+(9)
+Equity-to-assets ratio is calculated based on average stockholders’ equity for the period divided by average total assets for the period.
+(10)
+Efficiency ratio is calculated based on total non-interest expense for the period divided by total net revenue for the period.
+(11)
+Operating efficiency ratio is calculated based on operating expense for the period divided by total net revenue for the period.
+(12)
+Capital ratios are calculated based on the Basel III standardized approach framework. See “Capital Management” for additional information.
+(13)
+TCE ratio is a non-GAAP measure calculated based on TCE divided by tangible assets. See “Supplemental Table—Table B—Reconciliation of Non-GAAP Measures” for the calculation of this measure and re
+
+================================================================================
+SECTION: Preferred Stock Schedule FY25
+================================================================================
+(Found 108 matches for /Series I|Series J|Series K|Series L|Series M|Series N|Series O|Preferred Stock/)
+
+--- Match @171791 ---
+change on Which Registered
+Common Stock (par value $.01 per share)
+COF
+New York Stock Exchange
+Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series I
+COF PRI
+New York Stock Exchange
+Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series J
+COF PRJ
+New York Stock Exchange
+Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series K
+COF PRK
+New York Stock Exchange
+Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series L
+COF PRL
+New York Stock Exchange
+Depositary Shares, Each Representing a 1/40th Interest in a Share of Fixed Rate Non-Cumulative Perpetual Preferred Stock, Series N
+COF PRN
+New York Stock Exchange
+1.650% Senior Notes Due 2029
+COF29
+New York Stock Exchange
+Securities registered pursuant to section 12(g) of the Act: None
+____________________________________
+Indicate by check mark if the registrant is a well-known seasoned issuer, as defined in Rule 405 of the Securities Act.
+Yes
+☒
+No
+☐
+Indicate by check mark if the registrant is not required to file reports pursuant to Section 13 or Section 15(d) of the Act. Yes ☐
+No
+☒
+Indicate by check mark whether the registrant (1) has filed all reports required to be filed by Section 13 or 15(d) of the Securities Exchange Act of 1934 during the preceding 12 months (or for such shorter period that the registrant was required to file such reports), and (2) has been subject to such filing requirements for the past 90 days.
+Yes
+☒ No ☐
+Indicate by check mark whether the registrant has submitted electronically every Interactive Data File required to be submitted pursuant to Rule 405 of Regulation S-T (§232.405 of this chapter) during the preceding 12 months (or for such shorter period that the registrant was required to submit such files).
+Yes
+☒ No ☐
+Indicate by check mark whether the registrant is a large accelerated filer, an accelerated filer, a non-accelerated filer, a smaller reporting company, or an emerging growth company. See the definitions of “large accelerated filer,” “accelerated filer,” “smaller reporting company,” and “emerging growth company” in Rule 12b-2 of the Exchange Act.
+Large accelerated filer
+☒
+Accelerated filer
+☐
+Non-accelerated filer
+☐
+Smaller reporting company
+☐
+Emerging growth company
+☐
+If an emerging growth company, indicate by check mark if the registrant has elected not to use the extended transition period for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐
+Indicate by check mark whether the registrant has filed a report on and attestation to its management’s assessment of the effectiveness of its internal control over financial reporting under Section 404(b) of the Sarbanes-Oxley Act (15 U.S.C.7262(b)) by the registered public accounting firm that prepared or issued its audit report.
+☒
+If securities are registered pursuant to Section 12(b) of the Act, indicate by check mark whether the financial statements of the registrant included in the filing reflect the correction of an error to previously issued financial statements.
+☐
+Indicate by check mark whether any of those error corrections are restatements that required a recovery analysis of incentive-based compensation received by any of the registrant’s executive officers during the relevant recovery period pursuant to §240.10D-1(b).
+☐
+Indicate by check mark whether the registrant is a shell company (as defined in Rule 12b-2 of the Exchange Act). Yes
+☐
+No
+☒
+The aggregate market value of the voting and non-voting stock held by non-affiliates of the registrant as of the close of business on June 30, 2025 was approximately $
+135.2
+billion. As of January 31, 2026, there were
+621,931,593
+shares of the registrant’s Common Stock outstanding.
+DOCUMENTS INCORPORATED BY REFERENCE
+1.
+Portions of the Proxy Statement for the annual meeting of stockholders to be held on May 08, 2026, are incorporated by reference into Part III.
+TABLE OF CONTENTS
+Page
+PART I
+4
+Item 1.
+B
+
+--- Match @179748 ---
+Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access
+
+--- Match @187245 ---
+apital One. Holders of Discover common stock received cash in lieu of fractional shares. At the effective time of the Second Step Merger, each share of Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series C, of Discover, and each share of 6.125% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series D, of Discover, in each case outstanding immediately prior to the effective time of the Second Step Merger, was converted into the right to receive a share of newly created Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series O or 6.125% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series P of Capital One.
+As of the Closing Date, the fair value of purchase consideration transferred was $51.8 billion. The fair value of total identifiable assets acquired was $168.6 billion, which included $108.2 billion of loans held for investment. The fair value of deposits assumed was $106.9 billion. Our results of operations for the year ended December 31, 2025 reflect the activity of Discover’s acquired business operations for the period since the Closing Date. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information.
+On November 24, 2025, we completed the sale of the Discover Home Loan Business. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information.
+Agreement to Acquire Brex
+On January 22, 2026, Capital One Financial Corporation entered into an Agreement and Plan of Merger and Reorganization (the “Brex Merger Agreement”) with Brex Inc., a Delaware corporation (“Brex”), and certain other parties thereto, pursuant to which, upon the terms and subject to the conditions set forth therein, the Company will acquire Brex (the “Brex Transaction”). The completion of the Brex Transaction is subject to the satisfaction of customary closing conditions, including clearance under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended.
+Pursuant to the terms and subject to the conditions set forth in the Brex Merger Agreement, the Company will acquire the outstanding equity of Brex for $5.15 billion in aggregate consideration, subject to certain adjustments described in the Brex Merger Agreement, consisting of approximately $2.58 billion in cash and approximately 10.6 million shares of common stock of Capital One.
+5
+Capital One Financial Corporation (COF)
+Table of Contents
+Additional Information
+Our common stock trades on the New York Stock Exchange (“NYSE”) under the symbol “COF” and is included in the Standard & Poor’s (“S&P”) 100 Index. We maintain a website at www.capitalone.com. Documents available under “Governance & Leadership” in the Investor Relations section of our website include:
+•
+our Certificate of Incorporation, Bylaws, Corporate Governance Guidelines and Code of Conduct; and
+•
+charters for the Audit, Compensation, Governance and Nominating and Risk Committees of the Board of Directors.
+These documents also are available in print to any stockholder who requests a copy. We intend to disclose any future amendments to, or waivers from, our Code of Conduct on the website following the date of any such amendment or waiver.
+In addition, we make available free of charge through our website all of our U.S. Securities and Exchange Commission (“SEC”) filings, including our Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act, as soon as reasonably practicable after electronically filing or furnishing such material to the SEC at www.sec.gov. We also routinely post financial and other information, which could be deemed to be material to investors, on our investor relations website. The content of any of our websites referred to in this Report is not incorporated by reference into this Report or any other filings with the SEC.
+6
+Capital One Financial Corporation (COF)
+Table of Contents
+OPERATIONS AND BUSINESS SEGMENTS
+Our consolidated total net revenues are derived pri
+
+--- Match @308472 ---
+limitation, the Bank and our broker-dealer subsidiaries. Dividends to us from these direct and indirect subsidiaries have represented a major source of funds for us to pay dividends on our common and preferred stock, repurchase our common stock, make payments on corporate debt securities and meet other obligations. These capital distributions may be limited by law, regulation or supervisory policy. There are various federal law limitations on the extent to which the Bank can finance or otherwise supply funds to us through dividends and loans. These limitations include minimum regulatory capital and capital buffer requirements, federal banking law requirements concerning the payment of dividends out of net profits or surplus, and Sections 23A and 23B of the Federal Reserve Act and Regulation W governing transactions between an insured depository institution and its affiliates, as well as general federal regulatory oversight to prevent unsafe or unsound practices. Our broker-dealer subsidiaries are also subject to laws and regulations, including net capital requirements, that may limit their ability to pay dividends or make other distributions to us. If our subsidiaries’ earnings are not sufficient to make dividend payments to us while maintaining adequate capital levels, our liquidity may be affected and we may not be able to make dividend payments to our common or preferred stockholders, repurchase our common stock, make payments on outstanding corporate debt securities or meet other obligations, each and any of which could have a material adverse impact on our results of operations, our financial position or the perception of our financial health. The frequency and size of any future dividends to our stockholders and our stock repurchases will depend upon any applicable regulatory requirements and our results of operations, financial condition, capital levels, cash requirements, future prospects, regulatory review and other factors as further described in “Part I—Item 1. Business—Supervision and Regulation.”
+A downgrade in our credit ratings could significantly impact our liquidity, funding costs and access to the capital markets.
+Our credit ratings are based on a number of factors, including financial strength, as well as factors not within our control, such as conditions affecting the financial services industry generally, the macroeconomic environment and changes made by rating agencies to their methodologies or ratings criteria. There can be no assurance we will be able to maintain our current ratings and outlooks. Our ratings could be downgraded at any time and without any notice by any of the rating agencies, which could, among other things, adversely affect our ability to borrow funds, increase our funding cost, increase our cost of capital, limit the number of investors or counterparties willing to do business with or lend to us, adversely limit our ability to access the capital markets and result in additional collateral requirements under certain of our existing agreements, all of which could have a negative impact on our results of operations.
+31
+Capital One Financial Corporation (COF)
+Table of Contents
+Operational Risk
+We face risks related to our operational, technological and organizational infrastructure.
+Our ability to retain and attract customers depends on our ability to develop, operate and adapt our technology and organizational infrastructure in a rapidly changing environment. In addition, we must accurately process, record and monitor an increasingly large number of complex transactions. Digital technology, cloud-based services, data and software development are deeply embedded into our business model and how we work.
+Similar to other large corporations in our industry, we are exposed to operational risk that can manifest itself in many ways, such as errors in execution, inadequate processes, inaccurate models, faulty or disabled technological infrastructure, malicious disruption and fraud by employees or persons outside of our company, whether through attacks on Capital One directly, or on our third-party service providers or customers. In addition, the increased use of near real-time money movement solutions and 
+
+================================================================================
+SECTION: Risk Factors Summary
+================================================================================
+(Found 15 matches for /Item 1A\.\s*Risk Factors/)
+
+--- Match @176002 ---
+
+8
+Human Capital Resources
+19
+Technology and Intellectual Property
+19
+Forward-Looking Statements
+20
+Item 1A.
+Risk Factors
+22
+Item 1B.
+Unresolved Staff Comments
+52
+Item 1C.
+Cybersecurity
+52
+Item 2.
+Properties
+54
+Item 3.
+Legal Proceedings
+55
+Item 4.
+Mine Safety Disclosures
+55
+PART II
+56
+Item 5.
+Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities
+56
+Item 6.
+[Reserved]
+59
+Item 7.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)
+59
+Selected Financial Data
+60
+Executive Summary
+63
+Consolidated Results of Operations
+64
+Consolidated Balance Sheets Analysis
+70
+Off-Balance Sheet Arrangements
+74
+Business Segment Financial Performance
+75
+Critical Accounting Policies and Estimates
+86
+Accounting Changes and Developments
+91
+Capital Management
+92
+Risk Management
+98
+Credit Risk Profile
+104
+Liquidity Risk Profile
+117
+Market Risk Profile
+122
+Supplemental Tables
+127
+Glossary and Acronyms
+129
+Item 7A.
+Quantitative and Qualitative Disclosures about Market Risk
+138
+Item 8.
+Financial Statements and Supplementary Data
+139
+Consolidated Statements of Income
+145
+Consolidated Statements of Comprehensive Income
+146
+Consolidated Balance Sheets
+147
+1
+Capital One Financial Corporation (COF)
+Consolidated Statements of Changes in Stockholders’ Equity
+148
+Consolidated Statements of Cash Flows
+149
+Notes to Consolidated Financial Statements
+151
+Note 1—Summary of Significant Accounting Policies
+151
+Note 2—Business Combinations
+and
+Discontinued Operations
+166
+Note 3—Investment Securities
+172
+Note 4—Loans
+175
+Note 5—Allowance for Credit Losses and Reserve for Unfunded Lending Commitments
+191
+Note 6—Variable Interest Entities and Securitizations
+195
+Note 7—Goodwill and Other Intangible Assets
+199
+Note 8—Premises, Equipment and Leases
+202
+Note 9—Deposits and Borrowings
+204
+Note 10—Derivative Instruments and Hedging Activities
+206
+Note 11—Stockholders’ Equity
+215
+Note 12—Regulatory and Capital Adequacy
+218
+Note 13—Earnings Per Common Share
+220
+Note 14—Stock-Based Compensation Plans
+221
+Note 15—Employee Benefit Plans
+223
+Note 16—Income Taxes
+224
+Note 17—Fair Value Measurement
+228
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annua
+
+--- Match @197975 ---
+er economic environment. For a discussion of the risks related to our competitive environment, see “Item 1A. Risk Factors.”
+SUPERVISION AND REGULATION
+General
+The regulatory framework applicable to banking organizations is intended primarily for the protection of depositors and the stability of the U.S. financial system, rather than for the protection of stockholders and creditors.
+As a banking organization, we are subject to extensive regulation and supervision by U.S. federal and state laws, as well as the applicable laws of the jurisdictions outside the U.S. in which we do business. In addition to banking laws and regulations, we are subject to various other laws and regulations, all of which directly or indirectly affect our operations, management and ability to make distributions to stockholders. We and our subsidiaries are also subject to supervision and examination by multiple regulators. In addition to laws and regulations, regulatory agencies may issue policy statements, interpretive letters and similar written guidance applicable to us and our subsidiaries. Any change in the statutes, regulations or regulatory policies applicable to us, including changes in their interpretation or implementation, could have a material effect on our business or organization.
+The descriptions below summarize certain significant federal and state laws, as well as international laws, to which we are subject. The descriptions are qualified in their entirety by reference to the particular statutory or regulatory provisions summarized. They do not summarize all possible or proposed changes in current laws or regulations and are not intended to be a substitute for the related statutes or regulatory provisions.
+Prudential Regulation of Banking
+Capital One Financial Corporation is a bank holding company (“BHC”) and a financial holding company (“FHC”) under the Bank Holding Company Act of 1956, as amended (“BHC Act”), and is subject to the requirements of the BHC Act, including approval requirements for investments in or acquisitions of banking organizations, capital adequacy standards and limitations
+8
+Capital One Financial Corporation (COF)
+Table of Contents
+on non-banking activities. As a BHC and FHC, we are subject to supervision, examination and regulation by the Board of Governors of the Federal Reserve System (“Federal Reserve”). Permissible activities for a BHC include those activities that are so closely related to banking as to be a proper incident thereto. In addition, an FHC is permitted to engage in activities considered to be financial in nature (including, for example, securities underwriting and dealing and merchant banking activities), incidental to financial activities or, if the Federal Reserve determines that they pose no risk to the safety or soundness of depository institutions or the financial system in general, activities complementary to financial activities.
+To become and remain eligible for FHC status, a BHC and its subsidiary depository institutions must meet certain criteria, including capital, management and Community Reinvestment Act (“CRA”) requirements. Failure to meet such criteria could result, depending on which requirements were not met, in restrictions on new financial activities or acquisitions or being required to discontinue existing activities that are not generally permissible for BHCs.
+The Bank is a national association chartered under the National Bank Act, the deposits of which are insured by the Federal Deposit Insurance Corporation (“FDIC”) up to applicable limits. The Bank is subject to comprehensive regulation and periodic examination by the Office of the Comptroller of the Currency (“OCC”), the FDIC and the Consumer Financial Protection Bureau (“CFPB”).
+We also are registered as a financial institution holding company under the laws of the Commonwealth of Virginia and, as such, we are subject to periodic examination by the Virginia Bureau of Financial Institutions.
+We also face regulation in the international jurisdictions in which we conduct business. The Bank is subject to laws and regulations in foreign jurisdictions where it operates, currently in the U.K. and Canada. In the U.K., the Bank operates through COEP, an authorized payment institution regulated by the Financial Conduct Authority (“FCA”). COEP’s parent, Capital One Global Corporation, is wholly owned by the Bank and is subject to regulation by the Federal Reserve as an “agreement corporation” under the Federal Reserve’s Regulation K. COEP does not take deposits. In Canada, the Bank operates as an authorized foreign bank and is permitted to conduct its credit card business in Canada through its Canadian branch, Capital One Bank (Canada Branch) (“Capital One Canada”). Capital One Canada does not take deposits. The primary regulators of Capital One Canada are the Office of the Superintendent of Financial Institutions (“OSFI”) and the Financial Consumer Agency of Canada (“FCAC”). Non-bank subsidiaries are subject to regulation in foreign jurisdictions, including licensing and registration requirements.
+The foreign legal and regulatory requirements to which the Company’s non-U.S. operations are subject include, among others, those related to consumer protection, business practices and limits on interchange fees. For more information on foreign regulatory activity concerning interchange fees, please see “Item 1A. Risk Factors” under the heading “
+Our business, financial condition and results of operations may be adversely affected by legislation, regulation and merchants’ efforts to reduce the fees (including the interchange component) charged by credit and debit card networks and acquirers to facilitate card transactions.
+”
+Capital and Stress Testing Regulation
+The Company and the Bank are subject to capital adequacy guidelines adopted by the Federal Reserve and OCC, respectively. For a further discussion of the capital adequacy guidelines, see “Part II—Item 7. MD&A—Capital Management” and “Part II—Item 8. Financial Statements and Supplementary Data—Note 12—Regulatory and Capital Adequacy.”
+Basel III and U.S. Capit
+
+--- Match @239060 ---
+ur-party networks. For further discussion of Regulation II and related risks for our business, see “Item 1A. Risk Factors” under the heading
+“Our business, financial condition and results of operations may be adversely affected by legislation, regulation and merchants’ efforts to reduce the fees (including the interchange component) charged by credit and debit card networks and acquirers to facilitate card transactions.”
+Payment Card Networks
+The Global Payment Network operations are regulated by certain federal and state laws, including banking, payment services, privacy, data protection and data security laws, and are also subject to examination by the Federal Banking Agencies. For example, Regulation II includes a number of requirements for debit cards issued on networks that are not three-party networks, such as certain requirements related to routing and network exclusivity, which apply to certain activities of the Global Payment Networks when third-party issuers issue debit cards on the Global Payment Networks.
+In addition, because the Global Payment Network operates internationally, certain subsidiaries through which it operates are subject to government regulation and examination, directly or indirectly, in some countries in which we have operations, or where cards that are accepted on our networks are issued or accepted.
+Privacy, Data Protection and Data Security
+We are, or may become, subject to a variety of continuously evolving and developing laws and regulations in the United States at the federal, state and local level regarding privacy, data protection and data security, including those related to the collection, storage, handling, use, disclosure, transfer and other processing of personal information. For example, at the federal level, we
+16
+Capital One Financial Corporation (COF)
+Table of Contents
+are currently subject to the Gramm-Leach-Bliley Act (“GLBA”) and the FCRA, among other laws and regulations, and expect additional privacy, data protection and data security requirements, including cyber incident reporting requirements, to apply to us as a result of future laws or regulations. This includes, for instance, the Cyber Incident Reporting for Critical Infrastructure Act (“CIRCIA”), which, once rulemaking is complete, will require, among other things, certain companies to report significant cyber incidents to the Department of Homeland Security’s Cybersecurity and Infrastructure Security Agency (“CISA”) within 72 hours from the time the company reasonably believes the incident occurred (and within 24 hours of making a ransom payment as a result of a ransomware attack). Moreover, legislative updates have been proposed, and will likely in the future be proposed, in the U.S. Congress for more comprehensive privacy, data protection and data security legislation, to which we may be subject if passed. At the state level, California has enacted the California Consumer Privacy Act (“CCPA”) and continues to issue regulations thereunder, and various other states also have enacted or are in the process of enacting state-level privacy, data protection and/or data security laws and regulations, with which we may be required to comply. Additionally, the Federal Banking Agencies, as well as the SEC and related self‐regulatory organizations, have issued guidance regarding cybersecurity that is intended to enhance cyber risk management among financial institutions.
+The Company also is, or may become, subject to continuously evolving and developing laws and regulations in other jurisdictions regarding privacy, data protection and data security. For example, in Canada we are subject to the Personal Information Protection and Electronic Documents Act (“PIPEDA”) as well as the provincial privacy laws, and may become subject to additional privacy, data protection and data security laws and regulations in Canada, including those which may differ from PIPEDA and the provincial privacy laws, if passed. In addition, subject to limited exceptions, the European Union (“EU”) General Data Protection Regulation (“EU GDPR”) applies EU data protection laws to certain companies processing personal data of individuals in the European Economic Area, regardless of the company’s location. We also are subject to the U.K. General Data Protection Regulation (“U.K. GDPR”), a version of the EU GDPR as implemented into U.K law. These laws and regulations, and similar laws and regulations in other jurisdictions, impose strict requirements regarding the collection, storage, handling, use, disclosure, transfer, security and other processing of personal information, which may have adverse consequences, including significant compliance costs and severe monetary penalties for non-compliance.
+For further discussion of privacy, data protection and data security, and related risks for our business, see “Item 1A. Risk Factors” under the headings
+“We face risks related to our operational, technological and organizational infrastructure,” “
+A cyber-attack or other security incident on us or third parties (including their supply chains) with which we conduct business, including an incident that results in the theft, loss, manipulation or misuse of information (including personal information), or the disabling of systems and access to information critical to business operations, may result in increased costs, reductions in revenue, reputational damage, legal exposure and business disruptions
+” and “
+Our required compliance with applicable laws and regulations related to privacy, data protection and data security, in addition to compliance with our own privacy policies and contractual obligations to third parties, may increase our costs, reduce our revenue, increase our legal exposure and limit our ability to pursue business opportunities.
+”
+For further discussion of our cybersecurity risk management, see “Item 1C. Cybersecurity.”
+Anti-Money Laundering, Combating the Financing of Terrorism and Economic Sanctions
+The Bank Secrecy Act (“BSA”), as amended by the USA PATRIOT Act of 2001 (“Patriot Act”), and its implementing regulations require fin
+
+--- Match @250314 ---
+rvisory actions may be taken in this area by regulatory agencies. For more information, please see “Item 1A. Risk Factors” under the heading “
+Climate change manifesting as physical or transition risks could adversely affect our businesses, operations and customers and result in increased costs.
+”
+18
+Capital One Financial Corporation (COF)
+Table of Contents
+HUMAN CAPITAL RESOURCES
+Our human capital practices are designed to develop a collaborative work environment while rewarding employees based on the merit of their work. We prioritize employee recruitment, development, recognition and retention. As of December 31, 2025, Capital One had approximately 76,300 employees worldwide, whom we refer to as “associates.” The following disclosures provide information on our human capital resources, including certain human capital objectives and measures that we focus on in managing our business.
+Governance of Human Capital
+Our Board of Directors oversees our human capital management, including strategies, policies and practices, and is assisted by our Board’s Compensation Committee and Governance and Nominating Committee. Our Executive Committee, a committee of senior management which includes our Chief Human Resources Officer, advises, assists and makes recommendations to our Chief Executive Officer (“CEO”) and Board of Directors on human capital matters such as human resource practices and programs, including general employee benefits and compensation programs.
+Hiring, Developing and Retaining
+We employ a comprehensive people strategy that includes significant investments in recruiting and associate development in order to attract and retain top talent from all backgrounds. We recruit through a variety of channels, including professional partnerships, job fairs, online platforms and on-campus recruiting, among others. Investment in associate training and professional development is important to maintaining our talent competitiveness. Our internal enterprise learning and development team blends multiple approaches to learning to support associate development across lines of business, levels and roles, including online and live classroom training. In addition to formal programming provided by learning professionals, including regulatory compliance, role-specific topics and others, our peer-to-peer learning strategy allows associates to be both learners and teachers, further enhancing a culture of learning. We also focus on cultivating talent with leadership development courses, cohort-based programs, network building and coaching, open to all associates.
+On a quarterly basis, we review our ability to attract and retain talent. Each line of business and staff group reviews hiring, tenure and attrition metrics as part of this assessment, and they implement risk mitigation plans when needed.
+Compensation and Wellness
+We appreciate the importance of a competitive total compensation package to attract and retain great talent. Our benefits, including competitive parental leave, on-site health centers, company contributions to associates’ 401(k) plans, educational assistance and other health, wellness and financial benefits are designed to support our associates’ wellbeing inside and outside of the workplace. Furthermore, pay equity is an important element of our pay philosophy. We evaluate base pay and incentive pay for all of our associates globally, at least annually. We review groups of associates in similar roles, adjusting for factors that appropriately explain differences in pay such as job location and experience.
+Communication and Connection
+We communicate with our associates regularly to better understand their perspectives. To assess and improve associate retention and engagement, the Company surveys associates on a periodic basis with the assistance of third-party consultants and takes actions to address various areas of associate concern. We encourage full participation and use the results to effect change and promote transparency.
+TECHNOLOGY AND INTELLECTUAL PROPERTY
+Technology/Systems
+We leverage information and technology to achieve our business objectives and to develop and deliver products and services. A key part of our strategic focus is the development and use of efficient, flexible computer and operational systems, such as cloud or artificial intelligence (“AI”) technologies. We believe that the continued adoption, development and integration of these technologies is an important part of our efforts to reduce costs, improve quality and security and provide faster, more flexible technology services. Consequently, we frequently consider our capabilities and develop or acquire systems, processes and competencies to meet our business requirements or objectives.
+19
+Capital One Financial Corporation (COF)
+Table of Contents
+As part of our frequent consideration of our technologies, we may either develop such capabilities internally, or rely on third-party service providers who have the ability to deliver technology that is of higher quality, lower cost, or both. We continue to rely on third-party service providers to help us deliver systems and operational infrastructure. These relationships include, but are not limited to: Amazon Web Services, Inc. (“AWS”) for our cloud infrastructure, Total System Services LLC (“TSYS”) for consumer and commercial credit card processing services for our North American and U.K. portfolios and Fidelity Information Services (“FIS”) for certain of our banking systems. Certain of the acquired Discover businesses, including the Global Payment Network, are processed through a combination of data centers and the use of third-party vendors.
+We are committed to implementing safeguards designed to protect our customers’ information, as well as our own information and technology. For additional information on our risks associated with cybersecurity and our use of technology systems and our management of these risks, please see “Item 1A. Risk Factors” under the headings “
+A cyber-attack or other security incident on us or third parties (including their supply chains) with which we condu

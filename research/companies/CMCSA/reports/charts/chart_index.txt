@@ -1,0 +1,133 @@
+COMCAST CORPORATION (NASDAQ: CMCSA) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Date: 2026-11-30 | Resolution: 300 DPI PNG
+===============================================================================================
+
+GENERATED CHARTS (24 PNGs):
+
+01. chart_01_stock_price_performance.png (2554x1392px, 345.7 KB)
+    Title:   Figure 1 - CMCSA 24M Stock Price Performance vs. S&P 500
+    Section: Page 1 Summary
+    Source:  yfinance daily market data as of 2026-11-30; internal draft 12M target [ASSUMPTION].
+
+02. chart_02_revenue_trajectory.png (2615x1450px, 294.0 KB)
+    Title:   Figure 2 - Consolidated vs. Pro Forma Continuing Revenue Trajectory
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q, 2026-03-16 Revised Trending Schedule 8-K, internal model [ASSUMPTION].
+
+03. chart_03_revenue_by_product_stacked_area.png (2615x1510px, 240.3 KB)
+    Title:   Figure 3 - Revenue by Reportable Segment (Stacked Area)
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q Note 2, 2026-03-16 Revised Trending Schedule, internal model [ASSUMPTION] (pre-eliminations).
+
+04. chart_04_revenue_by_geography_stacked_bar.png (2615x1480px, 201.1 KB)
+    Title:   Figure 4 - Consolidated Revenue by Geography (Stacked Bar)
+    Section: Financial Performance
+    Source:  Comcast FY2023 & FY2025 Form 10-K Note 3; FY26E-FY30E internal projections [ASSUMPTION].
+
+05. chart_05_segment_ebitda_mix.png (2764x1450px, 184.7 KB)
+    Title:   Figure 5 - Segment Adjusted EBITDA Mix & Margin Comparison
+    Section: Company Overview
+    Source:  Comcast 2026-03-16 Revised Trending Schedule 8-K & internal model projections [ASSUMPTION].
+
+06. chart_06_corporate_milestones_timeline.png (2991x1152px, 209.9 KB)
+    Title:   Figure 6 - Comcast Corporate Transformation Timeline
+    Section: Company History
+    Source:  Comcast SEC Form 10-K & 2025-2026 Form 8-K filings (2026-01-05, 2026-06-29, Q3 2026 10-Q).
+
+07. chart_07_cp_revenue_mix_evolution.png (2615x1450px, 233.7 KB)
+    Title:   Figure 7 - Residential C&P Connectivity vs. Video Mix Shift
+    Section: Products & Services
+    Source:  Comcast 2026-03-16 Revised Trending Schedule 8-K, Q3 2026 10-Q, internal model [ASSUMPTION].
+
+08. chart_08_broadband_vs_wireless_kpis.png (2837x1451px, 257.8 KB)
+    Title:   Figure 8 - Domestic Broadband Subs vs. Xfinity Mobile Lines
+    Section: Customers & Go-to-Market
+    Source:  Comcast 2026-03-16 Revised Trending Schedule 8-K, Q3 2026 Earnings Release, internal model [ASSUMPTION].
+
+09. chart_09_business_services_growth.png (2606x1391px, 217.0 KB)
+    Title:   Figure 9 - Business Services Connectivity Revenue & Margin
+    Section: Customers & Go-to-Market
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q Note 2, internal model [ASSUMPTION].
+
+10. chart_10_ebit_and_ebitda_margins.png (2691x1391px, 256.1 KB)
+    Title:   Figure 10 - GAAP EBIT vs. Adjusted EBITDA Margins
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q, internal model [ASSUMPTION].
+
+11. chart_11_peacock_inflection.png (2614x1451px, 230.0 KB)
+    Title:   Figure 11 - Peacock Subscribers, Revenue & EBITDA Inflection
+    Section: Financial Performance
+    Source:  Comcast 2026-03-16 Revised Trending Schedule 8-K, Q2-Q3 2026 Earnings Releases, internal model [ASSUMPTION].
+
+12. chart_12_fcf_and_capex_intensity.png (2616x1450px, 237.4 KB)
+    Title:   Figure 12 - Operating Cash Flow, CapEx Intensity & Management FCF
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q, internal model [ASSUMPTION] (FY25 CFO benefited from $1.9B tax refund).
+
+13. chart_13_theme_parks_epic_universe.png (2595x1391px, 249.7 KB)
+    Title:   Figure 13 - Universal Theme Parks Revenue & Margin Trajectory
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q Note 2, internal model [ASSUMPTION].
+
+14. chart_14_scenario_comparison_bars.png (2556x1390px, 154.8 KB)
+    Title:   Figure 14 - Bear / Base / Bull FY2030E Financial Outcomes
+    Section: Scenario Analysis
+    Source:  Internal financial model Scenarios tab (Bear / Base / Bull toggles) [ASSUMPTION].
+
+15. chart_15_tam_addressable_markets.png (2786x1420px, 243.1 KB)
+    Title:   Figure 15 - Addressable Market Opportunity (TAM/SAM vs. Comcast Scale)
+    Section: Market Opportunity
+    Source:  Comcast SEC filings; industry TAM/SAM estimates synthesized from FCC, PwC & TEA/AECOM [ASSUMPTION].
+
+16. chart_16_competitive_positioning_matrix.png (2671x1511px, 232.1 KB)
+    Title:   Figure 16 - Competitive Positioning Matrix (Growth vs. Margin)
+    Section: Competitive Landscape
+    Source:  SEC EDGAR XBRL LTM Q3 2026 / FY2026 filings & yfinance market prices as of 2026-11-30.
+
+17. chart_17_capital_allocation_and_deleveraging.png (2792x1390px, 302.0 KB)
+    Title:   Figure 17 - Balance Sheet Deleveraging & Shareholder Capital Returns
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 10-Q & Earnings Release, internal model [ASSUMPTION].
+
+18. chart_18_debt_maturity_profile.png (2556x1362px, 173.4 KB)
+    Title:   Figure 18 - Debt Maturity Schedule & Liquidity Coverage
+    Section: Financial Performance
+    Source:  Comcast FY2025 Form 10-K Note 6 (Debt); $11.6B gross debt already retired in 9M 2026 per Q3 2026 10-Q.
+
+19. chart_19_eps_gaap_vs_adjusted.png (2556x1390px, 205.9 KB)
+    Title:   Figure 19 - GAAP vs. Adjusted Diluted EPS & Dividend Coverage
+    Section: Financial Performance
+    Source:  Comcast FY23-FY25 10-Ks, Q3 2026 Earnings Release Table 5, internal model [ASSUMPTION].
+
+20. chart_28_dcf_sensitivity_heatmap.png (2299x1511px, 247.8 KB)
+    Title:   Figure 20 - DCF 5×5 Sensitivity Heatmap (WACC vs. g)
+    Section: Valuation Analysis
+    Source:  CMCSA Financial Model DCF Tab (live SUMPRODUCT 5×5 sensitivity; Base center = $50.44 at 7.33% WACC / 1.25% g).
+
+21. chart_29_dcf_and_sotp_value_bridge.png (2846x1510px, 234.1 KB)
+    Title:   Figure 21 - DCF Perpetuity & SOTP Enterprise-to-Equity Bridges
+    Section: Valuation Analysis
+    Source:  CMCSA Financial Model DCF & Valuation Summary tabs [ASSUMPTION].
+
+22. chart_30_comps_ev_ebitda_and_fcf_yield.png (2851x1450px, 245.7 KB)
+    Title:   Figure 22 - Peer Valuation Multiples (EV/EBITDA & FCF Yield)
+    Section: Valuation Analysis
+    Source:  SEC EDGAR XBRL LTM Q3 2026 / FY2026 filings & yfinance closes as of 2026-11-30.
+
+23. chart_32_valuation_football_field.png (2834x1510px, 301.2 KB)
+    Title:   Figure 23 - Valuation Football Field
+    Section: Valuation Analysis
+    Source:  CMCSA Financial Model Valuation Summary tab; NASDAQ close as of 2026-11-30 [ASSUMPTION].
+
+24. chart_33_scenario_implied_prices.png (2556x1390px, 190.8 KB)
+    Title:   Figure 24 - Bear / Base / Bull Scenario Implied Prices
+    Section: Valuation Analysis
+    Source:  CMCSA Financial Model Valuation Summary tab (20% Bear / 60% Base / 20% Bull) [ASSUMPTION].
+
+===============================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / LTV-CAC Evolution: Not disclosed in Comcast SEC Form 10-K/10-Q filings.
+- Historical 5-Year Forward NTM Consensus Multiple Band: Paid consensus feed (FactSet/Bloomberg) not connected.
+- Wall Street Analyst Target Distribution: Paid consensus distribution feed not connected.
+- Precedent M&A Transactions Chart: Assigned 0% weight (not an active M&A takeover target due to Class B 33.3% voting control).

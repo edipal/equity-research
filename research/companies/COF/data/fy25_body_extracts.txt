@@ -1,0 +1,2446 @@
+######################################################################
+K25_IS
+######################################################################
+[NOT FOUND: CONSOLIDATED STATEMENTS OF INCOME\s*\n\s*\(Dollars in millions (total hits=0)]
+
+######################################################################
+K25_CF
+######################################################################
+[NOT FOUND: CONSOLIDATED STATEMENTS OF CASH FLOWS\s*\n\s*\(Dollars in millions (total hits=0)]
+
+######################################################################
+K25_NOTE2_DISCOVER
+######################################################################
+Note 2—Business Combinations
+and
+Discontinued Operations
+166
+Note 3—Investment Securities
+172
+Note 4—Loans
+175
+Note 5—Allowance for Credit Losses and Reserve for Unfunded Lending Commitments
+191
+Note 6—Variable Interest Entities and Securitizations
+195
+Note 7—Goodwill and Other Intangible Assets
+199
+Note 8—Premises, Equipment and Leases
+202
+Note 9—Deposits and Borrowings
+204
+Note 10—Derivative Instruments and Hedging Activities
+206
+Note 11—Stockholders’ Equity
+215
+Note 12—Regulatory and Capital Adequacy
+218
+Note 13—Earnings Per Common Share
+220
+Note 14—Stock-Based Compensation Plans
+221
+Note 15—Employee Benefit Plans
+223
+Note 16—Income Taxes
+224
+Note 17—Fair Value Measurement
+228
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a global payments network of licensees, which are generally financial institutions, that issue Diners Club-branded charge cards and/or provide card acceptance services. We also have agreements with a number of financial institutions, financial technology firms, networks and other commercial service providers (collectively, “Network Partners”) for the provision of card issuing, payments processing and related services on the Global Payment Network.
+We also offer credit card products and certain other services outside of the U.S. principally through Capital One (Europe) plc (“COEP”), an indirect subsidiary of CONA organized and located in the United Kingdom (“U.K.”), and through a branch of CONA in Canada. Both COEP and our Canadian branch of CONA have the authority to provide credit card loans. In addition, we offer Global Payment Network services globally.
+Business Developments
+We regularly explore and evaluate opportunities to acquire financial products and services as well as financial assets, including credit card and other loan portfolios, and enter into strategic partnerships as part of our growth strategy. We also explore opportunities to acquire technology companies and related assets to improve our information technology infrastructure and to deliver on our digital strategy. We may issue equity or debt to fund our acquisitions. In addition, we regularly consider the potential disposition of certain of our assets, branches, partnership agreements or lines of business.
+4
+Capital One Financial Corporation (COF)
+Table of Contents
+Discover Acquisition
+On February 19, 2024, the Company entered into an agreement and plan of merger (the “Merger Agreement”), by and among Capital One, Discover, a Delaware corporation and Vega Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of the Company (“Merger Sub”). On May 18, 2025, the Company closed the acquisition of Discover, pursuant to which (a) Merger Sub merged with and into Discover, with Discover as the surviving entity in the merger (the “Merger”); (b) immediately following the Merger, Discover, as the surviving entity, merged with and into Capital One, with Capital One as the surviving entity in the second-step merger (the “Second Step Merger”); and (c) immediately following the Second Step Merger, Discover Bank, a Delaware-chartered and wholly owned subsidiary of Discover, merged with and into CONA, with CONA as the surviving entity in the merger (the “CONA Bank Merger,” and collectively with the Merger and the Second Step Merger, the “Transaction”). The Transaction enables the Company to leverage its newly acquired networks, customer base, technology, and data ecosystem to drive value for merchants, consumers and small businesses. The Company has substantially completed the reissuance of legacy Capital One customer debit cards onto the Global Payment Network.
+Upon closing, each share of common stock of Discover outstanding immediately prior to the effective time of the Merger, other than certain shares held by Discover or Capital One, was converted into the right to receive 1.0192 shares of common stock of Capital One. Holders of Discover common stock received cash in lieu of fractional shares. At the effective time of the Second Step Merger, each share of Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series C, of Discover, and each share of 6.125% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series D, of Discover, in each case outstanding immediately prior to the effective time of the Second Step Merger, was converted into the right to receive a share of newly created Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series O or 6.125% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series P of Capital One.
+As of the Closing Date, the fair value of purchase consideration transferred was $51.8 billion. The fair value of total identifiable assets acquired was $168.6 billion, which included $108.2 billion of loans held for investment. The fair value of deposits assumed was $106.9 billion. Our results of operations for the year ended December 31, 2025 reflect the activity of Discover’s acquired business operations for the period since the Closing Date. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information.
+On November 24, 2025, we completed the sale of the Discover Home Loan Business. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information.
+Agreement to Acquire Brex
+On January 22, 2026, Capital One Financial Corporation entered into an Agreement and Plan of Merger and Reorganization (the “Brex Merger Agreement”) with Brex Inc., a Delaware corporation (“Brex”), and certain other parties thereto, pursuant to which, upon the terms and subject to the conditions set forth therein, the Company will acquire Brex (the “Brex Transaction”). The completion of the Brex Transaction is subject to the satisfaction of customary closing conditions, including clearance under the Hart-Scott-Rodino Antitrust Improvements Act of 1976, as amended.
+Pursuant to the terms and subject to the conditions set forth in the Brex Merger Agreement, the Company will acquire the outstanding equity of Brex for $5.15 billion in aggregate consideration, subject to certain adjustments described in the Brex Merger Agreement, consisting of approximately $2.58 billion in cash and approximately 10.6 million shares of common stock of Capital One.
+5
+Capital One Financial Corporation (COF)
+Table of Contents
+Additional Information
+Our common stock trades on the New York Stock Exchange (“NYSE”) under the symbol “COF” and is included in the Standard & Poor’s (“S&P”) 100 Index. We maintain a website at www.capitalone.com. Documents available under “Governance & Leadership” in the Investor Relations section of our website include:
+•
+our Certificate of Incorporation, Bylaws, Corporate Governance Guidelines and Code of Conduct; and
+•
+charters for the Audit, Compensation, Governance and Nominating and Risk Committees of the Board of Directors.
+These documents also are available in print to any stockholder who requests a copy. We intend to disclose any future amendments to, or waivers from, our Code of Conduct on the website following the date of any such amendment or waiver.
+In addition, we make available free of charge through our website all of our U.S. Securities and Exchange Commission (“SEC”) filings, including our Annual Reports on Form 10-K, Quarterly Reports on Form 10-Q, Current Reports on Form 8-K and amendments to those reports filed or furnished pursuant to Section 13(a) or 15(d) of the Exchange Act, as soon as reasonably practicable after electronically filing or furnishing such material to the SEC at www.sec.gov. We also routinely post financial and other information, which could be deemed to be material to investors, on our investor relations website. The content of any of our websites referred to in this Report is not incorporated by reference into this Report or any other filings with the SEC.
+6
+Capital One Financial Corporation (COF)
+Table of Contents
+OPERATIONS AND BUSINESS SEGMENTS
+Our consolidated total net revenues are derived primarily from lending to consumer and commercial customers net of funding costs associated with our deposits, long-term debt and 
+
+######################################################################
+K25_SEGMENTS_MDA
+######################################################################
+[NOT FOUND: Table 7:\s*\n?\s*Business Segment Results|Table 7: Business Segment Results (total hits=0)]
+
+######################################################################
+K25_CAP_RATIOS
+######################################################################
+Table 12: Capital Ratios Under Basel III
+(1)(2)
+December 31, 2025
+December 31, 2024
+Ratio
+Minimum
+Capital
+Adequacy
+Well-
+Capitalized
+Ratio
+Minimum
+Capital
+Adequacy
+Well-
+Capitalized
+Capital One Financial Corp:
+Common equity Tier 1 capital
+(3)
+14.3
+%
+4.5
+%
+N/A
+13.5
+%
+4.5
+%
+N/A
+Tier 1 capital
+(4)
+15.3
+6.0
+6.0
+%
+14.8
+6.0
+6.0
+%
+Total capital
+(5)
+17.2
+8.0
+10.0
+16.4
+8.0
+10.0
+Tier 1 leverage
+(6)
+12.5
+4.0
+N/A
+11.6
+4.0
+N/A
+Supplementary leverage
+(7)
+10.6
+3.0
+N/A
+9.9
+3.0
+N/A
+CONA:
+Common equity Tier 1 capital
+(3)
+13.4
+4.5
+6.5
+13.6
+4.5
+6.5
+Tier 1 capital
+(4)
+13.4
+6.0
+8.0
+13.6
+6.0
+8.0
+Total capital
+(5)
+15.1
+8.0
+10.0
+15.2
+8.0
+10.0
+Tier 1 leverage
+(6)
+10.9
+4.0
+5.0
+10.7
+4.0
+5.0
+Supplementary leverage
+(7)
+9.3
+3.0
+N/A
+9.2
+3.0
+N/A
+__________
+(1)
+Capital requirements that are not applicable are denoted by “N/A.”
+(2)
+Capital ratios as of December 31, 2024 reflect the Company’s and the Bank’s election to adopt the optional five-year transition period provided by the Federal Banking Agencies’ final rule (“CECL Transition Rule”) as of January 1, 2020, which was fully effective January 1, 2025.
+(3)
+Common equity Tier 1 capital ratio is a regulatory capital measure calculated based on common equity Tier 1 capital divided by risk-weighted assets.
+(4)
+Tier 1 capital ratio is a regulatory capital measure calculated based on Tier 1 capital divided by risk-weighted assets.
+(5)
+Total capital ratio is a regulatory capital measure calculated based on total capital divided by risk-weighted assets.
+(6)
+Tier 1 leverage ratio is a regulatory capital measure calculated based on Tier 1 capital divided by adjusted average assets.
+(7)
+Supplementary leverage ratio is a regulatory capital measure calculated based on Tier 1 capital divided by total leverage exposure.
+94
+Capital One Financial Corporation (COF)
+Table of Contents
+Table 13 presents regulatory capital under the Basel III standardized approach and regulatory capital metrics as of December 31, 2025 and 2024.
+Table 13: Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+(Dollars in millions)
+December 31, 2025
+December 31, 2024
+Regulatory capital under Basel III standardized approach
+Common equity excluding AOCI
+$
+113,677
+$
+65,823
+Adjustments and deductions:
+AOCI, net of tax
+(1)
+81
+1
+Goodwill, net of related deferred tax liabilities
+(28,217)
+(14,786)
+Other intangible and deferred tax assets, net of deferred tax liabilities
+(12,493)
+(231)
+Common equity Tier 1 capital
+73,048
+50,807
+Tier 1 capital instruments
+5,407
+4,845
+Tier 1 capital
+78,455
+55,652
+Tier 2 capital instruments
+2,940
+1,307
+Qualifying allowance for credit losses
+6,605
+4,846
+Tier 2 capital
+9,545
+6,153
+Total capital
+$
+88,000
+$
+61,805
+Regulatory capital metrics
+Risk-weighted assets
+$
+511,794
+$
+377,145
+Adjusted average assets
+(2)
+629,997
+480,794
+Total leverage exposure
+(3)
+737,911
+559,399
+__________
+(1)
+Excludes certain components of AOCI in accordance with rules applicable to Category III institutions. See “Capital Management—Capital Standards and Prompt Corrective Action—Basel III and U.S. Capital Rules” in this Report.
+(2)
+Includes on-balance sheet asset adjustments subject to deduction from Tier 1 capital under the Basel III Capital Rules.
+(3)
+Reflects on- and off-balance sheet amounts for the denominator of the supplementary leverage ratio as set forth by the Basel III Capital Rules.
+95
+Capital One Financial Corporation (COF)
+Table of Contents
+Dividend Policy and Stock Purchases
+On November 4, 2025, our Board of Directors authorized an increase to our quarterly common stock dividend from $0.60 per share to $0.80 per share beginning with our dividend payable in the fourth quarter of 2025. For the year ended December 31, 2025, we declared and paid common stock dividends of $1.5 billion, or $2.60 per share. We declared and paid $252 million of preferred stock dividends for the year ended December 31, 2025.
+The following table summarizes the dividends paid per share on our various preferred stock series in each quarter of 2025.
+Table 14: Preferred Stock Dividends Paid Per Share
+(1)
+Series
+Description
+Issuance Date
+Per Annum
+Dividend Rate
+Dividend Frequency
+2025
+Q4
+Q3
+Q2
+Q1
+Series I
+5.000%
+Non-Cumulative
+September 11,
+2019
+5.000%
+Quarterly
+$12.50
+$12.50
+$12.50
+$12.50
+Series J
+4.800%
+Non-Cumulative
+January 31,
+2020
+4.800%
+Quarterly
+12.00
+12.00
+12.00
+12.00
+Series K
+4.625%
+Non-Cumulative
+September 17,
+2020
+4.625%
+Quarterly
+11.56
+11.56
+11.56
+11.56
+Series L
+4.375%
+Non-Cumulative
+May 4,
+2021
+4.375%
+Quarterly
+10.94
+10.94
+10.94
+10.94
+Series M
+3.950% Fixed Rate Reset
+Non-Cumulative
+June 10,
+2021
+3.950% through 8/31/2026; resets 9/1/2026 and every subsequent 5 year anniversary at 5-Year Treasury Rate +3.157%
+Quarterly
+9.88
+9.88
+9.88
+9.88
+Series N
+4.250%
+Non-Cumulative
+July 29,
+2021
+4.250%
+Quarterly
+10.63
+10.63
+10.63
+10.63
+Series O
+Fixed-to-Floating Rate Non-Cumulative
+May 18,
+2025
+5.500% through 10/29/2027; resets 10/30/2027 and every quarter thereafter at three-month term SOFR + 3.338%
+Semi-Annually through 10/30/2027; Quarterly thereafter
+2,750.00
+—
+—
+N/A
+Series P
+(2)
+6.125% Fixed-Rate Reset
+Non-Cumulative
+May 18,
+2025
+6.125% through 9/22/2025; resets 9/23/2025 and every subsequent 5 year anniversary at 5-Year Treasury Rate +5.783%
+Semi-Annually
+N/A
+N/A
+1,650.35
+N/A
+__________
+(1)
+For Series I, J, K, L, M and N, the liquidation preference for each share of non-cumulative perpetual preferred stock is $1,000 per share of preferred stock. For Series O and P, the liquidation preference for each share of non-cumulative perpetual preferred stock is $100,000 per share of preferred stock. For Series I, J, K, L and N, ownership is held in the form of depositary shares, each representing a 1/40th interest in a share of non-cumulative perpetual preferred stock. For Series O and P, ownership is held in the form of depositary shares, each representing a 1/100th interest in a share of non-cumulative perpetual preferred stock.
+(2)
+Series P was fully redeemed on June 30, 2025.
+The declaration and payment of dividends to our stockholders, as well as the amount thereof, are subject to the discretion of our Board of Directors and depend upon our results of operations, financial condition, capital levels, cash requirements, future prospects, regulatory requirements and other factors deemed relevant by the Board of Directors.
+As a BHC, our ability to pay dividends is largely dependent upon the receipt of dividends or other payments from our subsidiaries. The Bank is subject to regulatory restrictions that limit its ability to transfer funds to our BHC. As of December 31, 2025, funds available for dividend payments from the Bank were $1.4 billion. There can be no assurance that we will declare and pay any dividends to stockholders.
+96
+Capital One Financial Corporation (COF)
+Table of Contents
+On October 20, 2025, our Board of Directors authorized the repurchase of up to $16 billion of shares of the Company’s common stock, effective October 21, 2025. This new authorization replaces the Company’s prior authorization to repurchase its common stock approved by our Board of Directors in April 2022. During the fourth quarter of 2025, we repurchased a total of $2.5 billion of our common stock, consisting of $614 million under the prior authorization and $1.9 billion under the new authorization. For the year ended December 31, 2025, we repurchased $3.8 billion of shares of our common stock as a part of the publicly announced plans.
+The timing and exact amount of any future common stock repurchases will depend on various factors, including market conditions, opportunities for growth, our capital position and the amount of retained earnings, as well as regulatory considerations. The Board authorized stock repurchase program does not include specific price targets or number of shares, may be executed through open market purchases, tender offers, or privately negotiated transactions, including utilizing Rule 10b5-1 plans, does not have a set expiration date and may be modified, suspended or terminated at any time. For additional information on dividends and stock repurchases, see “Part I—Item 1. Business—Supervision and Regulation—Prudential Regulation of Banking—
+Funding and Dividends from Subsidiaries.
+”
+97
+Capital One Financial Corporation (COF)
+Table of Contents
+RISK MANAGEMENT
+Risk Management Framework
+Our Framework sets consistent expectations for risk management across the Company. It also sets expectations for our “Three Lines of Defense” model, which defines the roles, responsibilities and accountabilities for taking and managing risk across the Company. Accountability for overseeing an effective Framework resides with our Board of Directors either directly or through its committees.
+First Line
+Identifies and Owns Risk
+Second Line
+Advises & Challenges First Line
+Third Line
+Provides Independent Assurance
+Definition
+Business areas that are accountable for risk and responsible for: i) generating revenue or reducing expenses; ii) supporting the business to provide products or services to customers; or iii) providing technology services for the first line.
+Independent Risk Management (“IRM”) and Support Functions (e.g., Human Resources, Accounting, Legal) that provide support services to the Company.
+Internal Audit and Credit Review.
+Key Responsibilities
+Identify, assess, measure, monitor, control and report the risks associated with their business.
+IRM: Independently oversees and assesses risk taking activities for the first line of defense.
+Support Functions: Cent
+
+######################################################################
+K25_HUMAN_CAPITAL_TECH
+######################################################################
+Human Capital Resources
+19
+Technology and Intellectual Property
+19
+Forward-Looking Statements
+20
+Item 1A.
+Risk Factors
+22
+Item 1B.
+Unresolved Staff Comments
+52
+Item 1C.
+Cybersecurity
+52
+Item 2.
+Properties
+54
+Item 3.
+Legal Proceedings
+55
+Item 4.
+Mine Safety Disclosures
+55
+PART II
+56
+Item 5.
+Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities
+56
+Item 6.
+[Reserved]
+59
+Item 7.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)
+59
+Selected Financial Data
+60
+Executive Summary
+63
+Consolidated Results of Operations
+64
+Consolidated Balance Sheets Analysis
+70
+Off-Balance Sheet Arrangements
+74
+Business Segment Financial Performance
+75
+Critical Accounting Policies and Estimates
+86
+Accounting Changes and Developments
+91
+Capital Management
+92
+Risk Management
+98
+Credit Risk Profile
+104
+Liquidity Risk Profile
+117
+Market Risk Profile
+122
+Supplemental Tables
+127
+Glossary and Acronyms
+129
+Item 7A.
+Quantitative and Qualitative Disclosures about Market Risk
+138
+Item 8.
+Financial Statements and Supplementary Data
+139
+Consolidated Statements of Income
+145
+Consolidated Statements of Comprehensive Income
+146
+Consolidated Balance Sheets
+147
+1
+Capital One Financial Corporation (COF)
+Consolidated Statements of Changes in Stockholders’ Equity
+148
+Consolidated Statements of Cash Flows
+149
+Notes to Consolidated Financial Statements
+151
+Note 1—Summary of Significant Accounting Policies
+151
+Note 2—Business Combinations
+and
+Discontinued Operations
+166
+Note 3—Investment Securities
+172
+Note 4—Loans
+175
+Note 5—Allowance for Credit Losses and Reserve for Unfunded Lending Commitments
+191
+Note 6—Variable Interest Entities and Securitizations
+195
+Note 7—Goodwill and Other Intangible Assets
+199
+Note 8—Premises, Equipment and Leases
+202
+Note 9—Deposits and Borrowings
+204
+Note 10—Derivative Instruments and Hedging Activities
+206
+Note 11—Stockholders’ Equity
+215
+Note 12—Regulatory and Capital Adequacy
+218
+Note 13—Earnings Per Common Share
+220
+Note 14—Stock-Based Compensation Plans
+221
+Note 15—Employee Benefit Plans
+223
+Note 16—Income Taxes
+224
+Note 17—Fair Value Measurement
+228
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a gl
+
+######################################################################
+K25_PROPERTIES
+######################################################################
+Item 2.
+Properties
+54
+Item 3.
+Legal Proceedings
+55
+Item 4.
+Mine Safety Disclosures
+55
+PART II
+56
+Item 5.
+Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities
+56
+Item 6.
+[Reserved]
+59
+Item 7.
+Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)
+59
+Selected Financial Data
+60
+Executive Summary
+63
+Consolidated Results of Operations
+64
+Consolidated Balance Sheets Analysis
+70
+Off-Balance Sheet Arrangements
+74
+Business Segment Financial Performance
+75
+Critical Accounting Policies and Estimates
+86
+Accounting Changes and Developments
+91
+Capital Management
+92
+Risk Management
+98
+Credit Risk Profile
+104
+Liquidity Risk Profile
+117
+Market Risk Profile
+122
+Supplemental Tables
+127
+Glossary and Acronyms
+129
+Item 7A.
+Quantitative and Qualitative Disclosures about Market Risk
+138
+Item 8.
+Financial Statements and Supplementary Data
+139
+Consolidated Statements of Income
+145
+Consolidated Statements of Comprehensive Income
+146
+Consolidated Balance Sheets
+147
+1
+Capital One Financial Corporation (COF)
+Consolidated Statements of Changes in Stockholders’ Equity
+148
+Consolidated Statements of Cash Flows
+149
+Notes to Consolidated Financial Statements
+151
+Note 1—Summary of Significant Accounting Policies
+151
+Note 2—Business Combinations
+and
+Discontinued Operations
+166
+Note 3—Investment Securities
+172
+Note 4—Loans
+175
+Note 5—Allowance for Credit Losses and Reserve for Unfunded Lending Commitments
+191
+Note 6—Variable Interest Entities and Securitizations
+195
+Note 7—Goodwill and Other Intangible Assets
+199
+Note 8—Premises, Equipment and Leases
+202
+Note 9—Deposits and Borrowings
+204
+Note 10—Derivative Instruments and Hedging Activities
+206
+Note 11—Stockholders’ Equity
+215
+Note 12—Regulatory and Capital Adequacy
+218
+Note 13—Earnings Per Common Share
+220
+Note 14—Stock-Based Compensation Plans
+221
+Note 15—Employee Benefit Plans
+223
+Note 16—Income Taxes
+224
+Note 17—Fair Value Measurement
+228
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business R
+
+######################################################################
+K25_CREDIT_SCORE
+######################################################################
+Table 20: Credit Score Distribution
+(Percentage of portfolio)
+December 31, 2025
+December 31, 2024
+Domestic credit card—Refreshed FICO scores:
+(1)
+Greater than 660
+73
+%
+69
+%
+660 or below
+27
+31
+Total
+100
+%
+100
+%
+Personal loans
+—
+Refreshed FICO scores:
+(1)
+Greater than 660
+94
+%
+N/A
+621 - 660
+3
+N/A
+620 or below
+3
+N/A
+Total
+100
+%
+N/A
+Auto
+—
+At origination FICO scores:
+(2)
+Greater than 660
+51
+%
+54
+%
+621 - 660
+19
+19
+620 or below
+30
+27
+Total
+100
+%
+100
+%
+__________
+(1)
+Percentages represent period-end loans held for investment in each credit score category. Domestic credit card and personal loan credit scores generally represent FICO scores. These scores are obtained from one of the major credit bureaus at origination and are refreshed monthly thereafter and may be based on different versions of FICO over time. We approximate non-FICO credit scores to comparable FICO scores for consistency purposes. Balances for which no credit score is available or the credit score is invalid are included in the 660 or below category for Domestic credit card and 620 or below for personal loans.
+(2)
+Percentages represent period-end loans held for investment in each credit score category. Auto loan credit scores generally represent average FICO scores obtained from three credit bureaus at the time of application and are not refreshed thereafter. Balances for which no credit score is available or the credit score is invalid are included in the 620 or below category.
+In our commercial loan portfolio, we assign internal risk ratings to loans based on relevant information about the ability of the borrowers to repay their debt. In determining the risk rating of a particular loan, some of the factors considered are the borrower’s current financial condition, historical and projected future credit performance, prospects for support from financially responsible guarantors, the estimated realizable value of any collateral and current economic trends.
+We present information in the section below on the credit performance of our loan portfolio, including the key metrics we use in tracking changes in the credit quality of our loan portfolio. See “Item 8. Financial Statements and Supplementary Data—Note 4—Loans” for additional credit quality information and see “Item 8. Financial Statements and Supplementary Data—Note 1—Summary of Significant Accounting Policies” for information on our accounting policies for delinquent and nonperforming loans, charge-offs and loan modifications and restructurings.
+110
+Capital One Financial Corporation (COF)
+Table of Contents
+Delinquency Rates
+We consider the entire balance of an account to be delinquent if the minimum required payment is not received by the customer’s due date, measured at each balance sheet date. Our 30+ day delinquency metrics include all loans held for investment that are 30 or more days past due, whereas our 30+ day performing delinquency metrics include all loans held for investment that are 30 or more days past due but are currently classified as performing and accruing interest. The 30+ day delinquency and 30+ day performing delinquency metrics are the same for domestic credit card loans, as we continue to classify these loans as performing until the account is charged off, typically when the account is 180 days past due. See “Item 8. Financial Statements and Supplementary Data—Note 1—Summary of Significant Accounting Policies” for information on our policies for classifying loans as nonperforming. We provide additional information on our credit quality metrics in “Business Segment Financial Performance.”
+Table 21 presents our 30+ day performing delinquency rates and 30+ day delinquency rates of our portfolio of loans held for investment, by portfolio, as of December 31, 2025 and 2024.
+Table 21:
+30+ Day Delinquencies
+December 31, 2025
+December 31, 2024
+30+ Day Performing Delinquencies
+30+ Day Delinquencies
+30+ Day Performing Delinquencies
+30+ Day Delinquencies
+(Dollars in millions)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Credit Card:
+Domestic credit card
+$
+10,471
+3.99
+%
+$
+10,471
+3.99
+%
+$
+7,053
+4.53
+%
+$
+7,053
+4.53
+%
+Personal loans
+165
+1.74
+174
+1.83
+N/A
+N/A
+N/A
+N/A
+International card businesses
+355
+4.62
+364
+4.75
+311
+4.52
+320
+4.64
+Total credit card
+10,991
+3.93
+11,009
+3.94
+7,364
+4.53
+7,373
+4.54
+Consumer Banking:
+Auto
+4,371
+5.23
+4,842
+5.79
+4,572
+5.95
+5,229
+6.81
+Retail banking
+13
+1.09
+19
+1.60
+14
+1.12
+26
+2.05
+Total consumer banking
+4,384
+5.17
+4,861
+5.73
+4,586
+5.87
+5,255
+6.73
+Commercial Banking:
+Commercial and multifamily real estate
+55
+0.16
+117
+0.35
+40
+0.13
+170
+0.53
+Commercial and industrial
+33
+0.06
+314
+0.56
+99
+0.18
+242
+0.44
+Total commercial banking
+88
+0.10
+431
+0.48
+139
+0.16
+412
+0.47
+Total
+$
+15,463
+3.41
+$
+16,301
+3.59
+$
+12,089
+3.69
+$
+13,040
+3.98
+__________
+(1)
+Delinquency rates are calculated by dividing delinquency amounts by period-end loans held for investment for each specified loan category.
+111
+Capital One Financial Corporation (COF)
+Table of Contents
+Table 22 presents our 30+ day delinquent loans held for investment, by aging and geography, as of December 31, 2025 and 2024.
+Table 22: Aging and Geography of 30+ Day Delinquent Loans
+December 31, 2025
+December 31, 2024
+(Dollars in millions)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Delinquency status:
+30 – 59 days
+$
+6,492
+1.43
+%
+$
+5,276
+1.61
+%
+60 – 89 days
+3,773
+0.83
+3,138
+0.96
+>
+90 days
+6,036
+1.33
+4,626
+1.41
+Total
+$
+16,301
+3.59
+%
+$
+13,040
+3.98
+%
+Geographic region:
+Domestic
+$
+15,937
+3.51
+%
+$
+12,720
+3.88
+%
+International
+364
+0.08
+320
+0.10
+Total
+$
+16,301
+3.59
+%
+$
+13,040
+3.98
+%
+__________
+(1)
+Delinquency rates are calculated by dividing delinquency amounts by total period-end loans held for investment.
+Table 23 summarizes loans that were 90+ days delinquent, in regards to interest or principal payments, and still accruing interest as of December 31, 2025 and 2024. These loans consist primarily of credit card accounts between 90 days and 179 days past due. As permitted by regulatory guidance issued by the FFIEC, we continue to accrue interest and fees on domestic credit card loans through the date of charge off, which is typically in the period the account becomes 180 days past due.
+Table 23: 90+ Day Delinquent Loans Accruing Interest
+December 31, 2025
+December 31, 2024
+(Dollars in millions)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Loan segment:
+Credit card
+$
+5,352
+1.91
+%
+$
+3,711
+2.28
+%
+Commercial banking
+—
+—
+96
+0.11
+Total
+$
+5,352
+1.18
+$
+3,807
+1.16
+Geographic region:
+Domestic
+$
+5,195
+1.16
+%
+$
+3,673
+1.14
+%
+International
+157
+2.05
+134
+1.95
+Total
+$
+5,352
+1.18
+$
+3,807
+1.16
+__________
+(1)
+Delinquency rates are calculated by dividing delinquency amounts by period-end loans held for investment for each specified loan category.
+112
+Capital One Financial Corporation (COF)
+Table of Contents
+Nonperforming Loans and Nonperforming Assets
+Nonperforming loans include loans that have been placed on nonaccrual status. Nonperforming assets consist of nonperforming loans, repossessed assets and other foreclosed assets. See 
+
+######################################################################
+K25_NCO_TABLE
+######################################################################
+Table 25: Net Charge-Offs (Recoveries)
+Year Ended December 31,
+2025
+2024
+2023
+(Dollars in millions)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Amount
+Rate
+(1)
+Credit Card
+(2)
+:
+Domestic credit card
+$
+10,971
+5.12
+%
+$
+8,634
+5.91
+%
+$
+6,164
+4.56
+%
+Personal loans
+232
+3.83
+N/A
+N/A
+N/A
+N/A
+International card businesses
+368
+5.14
+353
+5.15
+308
+4.84
+Total credit card
+11,571
+5.09
+8,987
+5.88
+6,472
+4.57
+Consumer Banking:
+Auto
+1,234
+1.54
+1,528
+2.05
+1,308
+1.72
+Retail banking
+60
+4.93
+65
+5.11
+56
+3.89
+Total consumer banking
+1,294
+1.59
+1,593
+2.10
+1,364
+1.76
+Commercial Banking:
+Commercial and multifamily real estate
+(3)
+(0.01)
+87
+0.26
+489
+1.34
+Commercial and industrial
+240
+0.43
+81
+0.15
+89
+0.16
+Total commercial banking
+237
+0.27
+168
+0.19
+578
+0.62
+Total net charge-offs
+$
+13,102
+3.30
+$
+10,748
+3.39
+$
+8,414
+2.70
+Average loans held for investment
+$
+396,725
+$
+317,421
+$
+311,541
+__________
+(1)
+Net charge-off rates are calculated by dividing net charge-offs by average loans held for investment for the period for each loan category.
+(2)
+Charge-offs exclude $19.4 billion of Discover loans acquired in the second quarter of 2025 that were fully charged-off, with expected recoveries of $3.3 billion included as a benefit to the allowance for credit losses.
+114
+Capital One Financial Corporation (COF)
+Table of Contents
+Financial Difficulty Modifications to Borrowers
+A financial difficulty modification (“FDM”) occurs when a modification in the form of principal forgiveness, interest rate reduction, an other-than-insignificant payment delay, a term extension or a combination of these modifications is granted to a borrower experiencing financial difficulty.
+As part of our loss mitigation efforts, we may provide short-term (one to twelve months) or long-term (greater than twelve months) modifications to a borrower experiencing financial difficulty to improve long-term collectibility of the loan and to avoid the need for repossession or foreclosure of collateral.
+We consider the impact of all loan modifications, including FDMs, when estimating the credit quality of our loan portfolio and establishing allowance levels. For our Commercial Banking customers, loan modifications are also considered in the assignment of an internal risk rating.
+In our Credit Card business, the majority of our FDMs receive an interest rate reduction and are placed on a fixed payment plan not exceeding 60 months. If the customer does not comply with the modified payment terms, then the credit card loan agreement may revert to its original payment terms, generally resulting in any loan outstanding being reflected in the appropriate delinquency category and charged off in accordance with our standard charge-off policy.
+In our Consumer Banking business, the majority of our FDMs receive an extension, an interest rate reduction, principal reduction, or a combination of these modifications.
+In our Commercial Banking business, the majority of our FDMs receive an extension. A portion of FDMs receive an interest rate reduction, principal reduction, or a combination of modifications.
+For more information on FDMs, see “Item 8. Financial Statements and Supplementary Data—Note 4—Loans.”
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments
+Our allowance for credit losses represents management’s current estimate of expected credit losses over the contractual terms of our loans held for investment as of each balance sheet date. Expected recoveries of amounts previously charged off or expected to be charged off are recognized within the allowance. Charge-offs of uncollectible amounts result in a reduction to the allowance and recoveries of previously charged off amounts are credited to the allowance. We also estimate expected credit losses related to unfunded lending commitments that are not unconditionally cancellable. The provision for losses on unfunded lending commitments is included in the provision for credit losses in our consolidated statements of income and the related reserve for unfunded lending commitments is included in other liabilities on our consolidated balance sheets. We provide additional information on the methodologies and key assumptions used in determining our allowance for credit losses in “Item 8. Financial Statements and Supplementary Data—Note 1—Summary of Significant Accounting Policies.”
+115
+Capital One Financial Corporation (COF)
+Table of Contents
+Table 26 presents changes in our allowance for credit losses and reserve for unfunded lending commitments for 2025 and 2024, and details by portfolio for the provision for credit losses, charge-offs and recoveries.
+Table 26: Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+Credit Card
+Consumer Banking
+(Dollars in millions)
+Domestic Card
+Personal Loans
+International Card Businesses
+Total Credit Card
+Auto
+Retail Banking
+Total Consumer Banking
+Commercial Banking
+Total
+Allowance for credit losses:
+Balance as of December 31, 2023
+$
+11,261
+N/A
+$
+448
+$
+11,709
+$
+2,002
+$
+40
+$
+2,042
+$
+1,545
+$
+15,296
+Charge-offs
+(10,246)
+N/A
+(511)
+(10,757)
+(2,674)
+(84)
+(2,758)
+(234)
+(13,749)
+Recoveries
+(1)
+1,612
+N/A
+158
+1,770
+1,146
+19
+1,165
+66
+3,001
+Net charge-offs
+(8,634)
+N/A
+(353)
+(8,987)
+(1,528)
+(65)
+(1,593)
+(168)
+(10,748)
+Provision for credit losses
+9,867
+N/A
+405
+10,272
+1,385
+50
+1,435
+23
+11,730
+Allowance build (release) for credit losses
+1,233
+N/A
+52
+1,285
+(143)
+(15)
+(158)
+(145)
+982
+Other changes
+(2)
+—
+N/A
+(20)
+(20)
+—
+—
+—
+—
+(20)
+Balance as of December 31, 2024
+12,494
+N/A
+480
+12,974
+1,859
+25
+1,884
+1,400
+16,258
+Reserve for unfunded lending commitments:
+Balance as of December 31, 2023
+—
+N/A
+—
+—
+—
+—
+—
+158
+158
+Provision (benefit) for losses on unfunded lending commitments
+—
+N/A
+—
+—
+—
+—
+—
+(15)
+(15)
+Balance as of December 31, 2024
+—
+N/A
+—
+—
+—
+—
+—
+143
+143
+Combined allowance and reserve as of December 31, 2024
+$
+12,494
+N/A
+$
+480
+$
+12,974
+$
+1,859
+$
+25
+$
+1,884
+$
+1,543
+$
+16,401
+Allowance for credit losses:
+Balance as of December 31, 2024
+$
+12,494
+—
+$
+480
+$
+12,974
+$
+1,859
+$
+25
+$
+1,884
+$
+1,400
+$
+16,258
+Charge-offs
+(3)
+(14,366)
+$
+(305)
+(545)
+(15,216)
+(2,582)
+(80)
+(2,662)
+(288)
+(18,166)
+Recoveries
+(1)
+3,395
+73
+177
+3,645
+1,348
+20
+1,368
+51
+5,064
+Net charge-offs
+(10,971)
+(232)
+(368)
+(11,571)
+(1,234)
+(60)
+(1,294)
+(237)
+(13,102)
+Initial allowance for purchased credit deteriorated loans
+2,722
+148
+—
+2,870
+—
+—
+—
+—
+2,870
+Benefit from expected recoveries of charged off loans
+(4)
+(3,135)
+(170)
+—
+(3,305)
+—
+—
+—
+—
+(3,305)
+Provision for credit losses
+(5)
+17,701
+985
+380
+19,066
+1,244
+58
+1,302
+288
+20,656
+Allowance build (release) for credit losses
+6,317
+731
+12
+7,060
+10
+(2)
+8
+51
+7,119
+Other changes
+(2)
+—
+—
+32
+32
+—
+—
+—
+—
+32
+Balance as of December 31, 2025
+18,811
+731
+524
+20,066
+1,869
+23
+1,892
+1,451
+23,409
+Reserve for unfunded lending commitments:
+Balance as of December 31, 2024
+—
+—
+—
+—
+—
+—
+—
+143
+143
+Provision (benefit) for losses on unfunded lending commitments
+—
+—
+—
+—
+—
+—
+—
+(1)
+(1)
+Balance as of December 31, 2025
+—
+—
+—
+—
+—
+—
+—
+142
+142
+Combined allowance and reserve as of December 31, 2025
+$
+18,811
+
+
+######################################################################
+K25_NOTE11_EQUITY
+######################################################################
+Note 11—Stockholders’ Equity
+215
+Note 12—Regulatory and Capital Adequacy
+218
+Note 13—Earnings Per Common Share
+220
+Note 14—Stock-Based Compensation Plans
+221
+Note 15—Employee Benefit Plans
+223
+Note 16—Income Taxes
+224
+Note 17—Fair Value Measurement
+228
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a global payments network of licensees, which are generally financial institutions, that issue Diners Club-branded charge cards and/or provide card acceptance services. We also have agreements with a number of financial institutions, financial technology firms, networks and other commercial service providers (collectively, “Network Partners”) for the provision of card issuing, payments processing and related services on the Global Payment Network.
+We also offer credit card products and certain other services outside of the U.S. principally through Capital One (Europe) plc (“COEP”), an indirect subsidiary of CONA organized and located in the United Kingdom (“U.K.”), and through a branch of CONA in Canada. Both COEP and our Canadian branch of CONA have the authority to provide credit card loans. In addition, we offer Global Payment Network services globally.
+Business Developments
+We regularly explore and evaluate opportunities to acquire financial products and services as well as financial assets, including credit card and other loan portfolios, and enter into strategic partnerships as part of our growth strategy. We also explore opportunities to acquire technology companies and related assets to improve our information technology infrastructure and to deliver on our digital strategy. We may issue equity or debt to fund our acquisitions. In addition, we regularly consider the potential disposition of 
+
+######################################################################
+K25_NOTE18_SEG_GEO
+######################################################################
+Note 18—Business Segments and Revenue from Contracts with Customers
+237
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a global payments network of licensees, which are generally financial institutions, that issue Diners Club-branded charge cards and/or provide card acceptance services. We also have agreements with a number of financial institutions, financial technology firms, networks and other commercial service providers (collectively, “Network Partners”) for the provision of card issuing, payments processing and related services on the Global Payment Network.
+We also offer credit card products and certain other services outside of the U.S. principally through Capital One (Europe) plc (“COEP”), an indirect subsidiary of CONA organized and located in the United Kingdom (“U.K.”), and through a branch of CONA in Canada. Both COEP and our Canadian branch of CONA have the authority to provide credit card loans. In addition, we offer Global Payment Network services globally.
+Business Developments
+We regularly explore and evaluate opportunities to acquire financial products and services as well as financial assets, including credit card and other loan portfolios, and enter into strategic partnerships as part of our growth strategy. We also explore opportunities to acquire technology companies and related assets to improve our information technology infrastructure and to deliver on our digital strategy. We may issue equity or debt to fund our acquisitions. In addition, we regularly consider the potential disposition of certain of our assets, branches, partnership agreements or lines of business.
+4
+Capital One Financial Corporation (COF)
+Table of Contents
+Discover Acquisition
+On February 19, 2024, the Company entered into an agreement and plan of merger (the “Merger Agreement”), by and among Capital One, Discover, a Delaware corporation and Vega Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of the Company (“Merger Sub”). On May 18, 2025, the Company closed the acquisition of Discover, pursuant to which (a) Merger Sub merged with and into Discover, with Discover as the surviving entity in the merger (the “Merger”); (b) immediately following the Merger, Discover, as the surviving entity, merged with and into Capital One, with Capital One as the surviving entity in the second-step merger (the “Second Step Merger”); and (c) immediately following the Second Step Merger, Discover Bank, a Delaware-chartered and wholly owned subsidiary of Discover, merged with and into CONA, with CONA as the surviving entity in the merger (the “CONA Bank Merger,” and collectively with the Merger and the Second Step Merger, the “Transaction”). The Transaction enables the Company to leverage its newly acquired networks, customer base, technology, and data ecosystem to drive value for merchants, consumers and small businesses. The Company has substantially completed the reissuance of legacy Capital One customer debit cards onto the Global Payment Network.
+Upon closing, each share of common stock of Discover outstanding immediately prior to the effective time of the Merger, other than certain shares held by Discover or Capital One, was converted into the right to receive 1.0192 shares of common stock of Capital One. Holders of Discover common stock received cash in lieu of fractional shares. At the effective time of the Second Step Merger, each share of Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series C, of Discover, and each share of 6.125% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series D, of Discover, in each case outstanding immediately prior to the effective time of the Second Step Merger, was converted into the right to receive a share of newly created Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series O or 6.125% Fixed-Rate Reset Non-Cumulative Perpetual Preferred Stock, Series P of Capital One.
+As of the Closing Date, the fair value of purchase consideration transferred was $51.8 billion. The fair value of total identifiable assets acquired was $168.6 billion, which included $108.2 billion of loans held for investment. The fair value of deposits assumed was $106.9 billion. Our results of operations for the year ended December 31, 2025 reflect the 
+
+######################################################################
+K25_NOTE19_LEGAL
+######################################################################
+Note 19—Commitments, Contingencies, Guarantees and Others
+242
+Note 20—Capital One Financial Corporation (Parent Company Only)
+247
+Note 21—Related Party Transactions
+249
+Note 22—Subsequent Events
+250
+Item 9.
+Changes in and Disagreements with Accountants on Accounting and Financial Disclosure
+251
+Item 9A.
+Controls and Procedures
+251
+Item 9B.
+Other Information
+252
+Item 9C.
+Disclosure Regarding Foreign Jurisdictions that Prevent Inspections
+252
+PART III
+253
+Item 10.
+Directors, Executive Officers and Corporate Governance
+253
+Item 11.
+Executive Compensation
+253
+Item 12.
+Security Ownership of Certain Beneficial Owners and Management and Related Stockholder Matters
+253
+Item 13.
+Certain Relationships and Related Transactions, and Director Independence
+253
+Item 14.
+Principal Accountant Fees and Services
+253
+PART IV
+254
+Item 15.
+Exhibits and Financial Statement Schedules
+254
+Item 16.
+Form 10-K Summary
+254
+EXHIBIT INDEX
+255
+SIGNATURES
+259
+2
+Capital One Financial Corporation (COF)
+INDEX OF MD&A AND SUPPLEMENTAL TABLES
+MD&A Tables:
+Page
+1
+Average Balances, Net Interest Income and Net Interest Margin
+65
+2
+Rate/Volume Analysis of Net Interest Income
+67
+3
+Non-Interest Income
+67
+4
+Non-Interest Expense
+69
+5
+Loans Held for Investment
+71
+6
+Funding Sources Composition
+71
+7
+Business Segment Results
+76
+8
+Credit Card Business Results
+77
+8.1
+Domestic Card Business Results
+79
+9
+Consumer Banking Business Results
+80
+10
+Commercial Banking Business Results
+82
+11
+Other Category Results
+84
+12
+Capital Ratios Under Basel III
+94
+13
+Regulatory Risk-Based Capital Components and Regulatory Capital Metrics
+95
+14
+Preferred Stock Dividends Paid Per Share
+96
+15
+Loan Maturity Schedule
+105
+16
+Domestic Credit Card Portfolio by Geographic Region
+106
+17
+Auto Loan Portfolio by Geographic Region
+107
+18
+Commercial Real Estate Portfolio by Region
+108
+19
+Commercial Loans by Industry
+109
+20
+Credit Score Distribution
+110
+21
+30+ Day Delinquencies
+111
+22
+Aging and Geography of 30+ Day Delinquent Loans
+112
+23
+90+ Day Delinquent Loans Accruing Interest
+112
+24
+Nonperforming Loans and Other Nonperforming Assets
+113
+25
+Net Charge-Offs (Recoveries)
+114
+26
+Allowance for Credit Losses and Reserve for Unfunded Lending Commitments Activity
+116
+27
+Liquidity Reserves
+117
+28
+Deposits Composition and Average Deposits Interest Rates
+119
+29
+Amount of Uninsured Time Deposits by Contractual Maturity
+120
+30
+Long-Term Debt Funding Activities
+121
+31
+Senior Unsecured Long-Term Debt Credit Ratings
+121
+32
+Interest Rate Sensitivity Analysis
+125
+Supplemental Tables
+:
+A
+Net Charge-Offs
+127
+B
+Reconciliation of Non-GAAP Measures
+127
+3
+Capital One Financial Corporation (COF)
+Table of Contents
+PART I
+Item 1. Business
+OVERVIEW
+General
+Capital One Financial Corporation, a Delaware corporation established in 1994 and headquartered in McLean, Virginia, is a diversified financial services holding company with banking and non-banking subsidiaries. Capital One Financial Corporation and its subsidiaries (the “Company” or “Capital One”) operate as a global payments provider and diversified financial institution, delivering a broad array of financial products and services to consumers, small businesses and commercial clients through digital channels, branch locations, cafés and other distribution channels.
+As of December 31, 2025, Capital One Financial Corporation’s principal operating subsidiary was Capital One, National Association (“CONA”). On May 18, 2025 (the “Closing Date”), Discover Financial Services (“Discover”) merged into Capital One and Discover Bank merged into CONA. See “Part II—Item 8. Financial Statements and Supplementary Data—Note 2—Business Combinations and Discontinued Operations” for additional information. The Company is hereafter collectively referred to as “we,” “us” or “our.” CONA is referred to as the “Bank.”
+References to “this Report” or our “2025 Form 10-K” or “2025 Annual Report” are to our Annual Report on Form 10-K for the fiscal year ended December 31, 2025. All references to 2025, 2024 and 2023, refer to our fiscal years ended, or the dates, as the context requires, December 31, 2025, December 31, 2024 and December 31, 2023, respectively. Certain business terms used in this document are defined in “Part II—Item 7. Management’s Discussion and Analysis of Financial Condition and Results of Operations (“MD&A”)—Glossary and Acronyms” and should be read in conjunction with the Consolidated Financial Statements included in this Report.
+We were the largest issuer of credit cards in the United States of America (“U.S.”) based on the outstanding balance of credit card loans as of December 31, 2025. In addition to credit cards, we also offer debit cards, bank lending, treasury management and depository services, auto loans and other consumer lending products in markets across the U.S. As one of the nation’s largest banks based on deposits as of December 31, 2025, we service banking customer accounts through digital channels and our network of branch locations, cafés, call centers and automated teller machines (“ATMs”). Additionally, through the acquisition of Discover, we acquired new products including personal loans as well as the Discover Network, the PULSE Network, Diners Club International (“Diners Club”) and Network Partners (collectively, the “Global Payment Network”).
+The Discover Network processes transactions for credit and debit cards issued on its network and provides payment transaction processing and settlement services. The PULSE Network operates an electronic funds transfer network, providing financial institutions issuing debit cards on the PULSE Network with access to ATMs domestically and internationally, as well as merchant acceptance throughout the U.S. for debit card transactions. Diners Club is a global payments network of licensees, which are generally financial institutions, that issue Diners Club-branded charge cards and/or provide card acceptance services. We also have agreements with a number of financial institutions, financial technology firms, networks and other commercial service providers (collectively, “Network Partners”) for the provision of card issuing, payments processing and related services on the Global Payment Network.
+We also offer credit card products and certain other services outside of the U.S. principally through Capital One (Europe) plc (“COEP”), an indirect subsidiary of CONA organized and located in the United Kingdom (“U.K.”), and through a branch of CONA in Canada. Both COEP and our Canadian branch of CONA have the authority to provide credit card loans. In addition, we offer Global Payment Network services globally.
+Business Developments
+We regularly explore and evaluate opportunities to acquire financial products and services as well as financial assets, including credit card and other loan portfolios, and enter into strategic partnerships as part of our growth strategy. We also explore opportunities to acquire technology companies and related assets to improve our information technology infrastructure and to deliver on our digital strategy. We may issue equity or debt to fund our acquisitions. In addition, we regularly consider the potential disposition of certain of our assets, branches, partnership agreements or lines of business.
+4
+Capital One Financial Corporation (COF)
+Table of Contents
+Discover Acquisition
+On February 19, 2024, the Company entered into an agreement and plan of merger (the “Merger Agreement”), by and among Capital One, Discover, a Delaware corporation and Vega Merger Sub, Inc., a Delaware corporation and a direct, wholly owned subsidiary of the Company (“Merger Sub”). On May 18, 2025, the Company closed the acquisition of Discover, pursuant to which (a) Merger Sub merged with and into Discover, with Discover as the surviving entity in the merger (the “Merger”); (b) immediately following the Merger, Discover, as the surviving entity, merged with and into Capital One, with Capital One as the surviving entity in the second-step merger (the “Second

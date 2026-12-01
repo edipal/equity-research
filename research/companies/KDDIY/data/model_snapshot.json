@@ -1,0 +1,172 @@
+{
+  "spot_jpy": 2786.5,
+  "spot_usd": 17.52,
+  "fx_usdjpy": 159.281,
+  "target_jpy_raw": 2965.25,
+  "target_jpy": 3000,
+  "target_usd": 18.83,
+  "implied_return": 0.0766,
+  "div_yield": 0.0301,
+  "total_return": 0.1068,
+  "rating": "Hold",
+  "wacc": 0.0626,
+  "ke": 0.0744,
+  "kd_after": 0.0223,
+  "g": 0.015,
+  "exit_mult": 7.5,
+  "mkt_cap": 10300.5,
+  "current_ev": 12980.5,
+  "dcf_perp_jpy": 2847.1,
+  "dcf_perp_usd": 17.87,
+  "dcf_exit_jpy": 3295.8,
+  "dcf_exit_usd": 20.69,
+  "pv_ufcf": 2654.5,
+  "pv_tv": 10549.8,
+  "tv_pct_ev": 0.799,
+  "dcf_ev": 13204.3,
+  "dcf_eq": 10524.3,
+  "sens_wacc_g": [
+    [
+      3321.0,
+      3536.0,
+      3779.7,
+      4058.1,
+      4379.1
+    ],
+    [
+      2902.2,
+      3070.6,
+      3258.7,
+      3470.2,
+      3709.8
+    ],
+    [
+      2563.1,
+      2698.0,
+      2847.1,
+      3012.6,
+      3197.6
+    ],
+    [
+      2282.9,
+      2393.0,
+      2513.7,
+      2646.4,
+      2793.0
+    ],
+    [
+      2047.4,
+      2138.8,
+      2238.2,
+      2346.6,
+      2465.3
+    ]
+  ],
+  "sens_wacc_m": [
+    [
+      3010.8,
+      3241.7,
+      3472.5,
+      3703.3,
+      3934.2
+    ],
+    [
+      2932.1,
+      3157.5,
+      3382.9,
+      3608.4,
+      3833.8
+    ],
+    [
+      2855.4,
+      3075.6,
+      3295.8,
+      3516.0,
+      3736.2
+    ],
+    [
+      2780.9,
+      2995.9,
+      3211.0,
+      3426.1,
+      3641.2
+    ],
+    [
+      2708.3,
+      2918.4,
+      3128.5,
+      3338.6,
+      3548.7
+    ]
+  ],
+  "val_methods": [
+    {
+      "method": "DCF Analysis (Perpetuity Growth \u2014 Primary)",
+      "low": 2393.0,
+      "base": 2847.1,
+      "high": 3470.2,
+      "weight": 0.5,
+      "base_usd": 17.87
+    },
+    {
+      "method": "Trading Comps (EV / FY27E Core EBITDA)",
+      "low": 3031.4,
+      "base": 3391.4,
+      "high": 4228.4,
+      "weight": 0.25,
+      "base_usd": 21.29
+    },
+    {
+      "method": "Trading Comps (FY27E Forward P/E)",
+      "low": 2238.5,
+      "base": 2775.4,
+      "high": 3032.9,
+      "weight": 0.25,
+      "base_usd": 17.42
+    },
+    {
+      "method": "DCF Exit Multiple Cross-Check (7.5x FY31E)",
+      "low": 2995.9,
+      "base": 3295.8,
+      "high": 3608.4,
+      "weight": 0,
+      "base_usd": 20.69
+    },
+    {
+      "method": "52-Week Trading Range (9433.T Reference)",
+      "low": 2493,
+      "base": 2786.5,
+      "high": 3121,
+      "weight": 0,
+      "base_usd": 17.49
+    }
+  ],
+  "prob_weighted_jpy": 2965,
+  "prob_weighted_usd": 18.61,
+  "comps_stats": {
+    "ev_ebitda": [
+      21.52,
+      9.83,
+      8.17,
+      7.46,
+      6.74,
+      9.55
+    ],
+    "fwd_pe": [
+      22.81,
+      18.33,
+      11.7,
+      10.48,
+      8.9,
+      15.85
+    ],
+    "div_yield": [
+      0.0595,
+      0.0459,
+      0.0376,
+      0.0338,
+      0.0275,
+      0.0345
+    ]
+  }
+}

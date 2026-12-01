@@ -1,0 +1,35 @@
+BURLINGTON STORES, INC. (NYSE: BURL) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Generated Charts: 24
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png           | Figure 1 — 24-Month Share Price & Benchmark Performance | Section: Page 1 Summary | Source: Yahoo Finance (2026-11-30) | 2730x1591px (496 KB)
+02. chart_02_revenue_and_growth.png                | Figure 2 — Total Revenue & YoY Growth (FY2022A–FY2031E) | Section: Financial Analysis | Source: SEC 10-K/10-Q & Model | 2673x1475px (292 KB)
+03. chart_03_revenue_by_product_stacked_area.png   | Figure 3 — Net Sales by Disclosed Product Category | Section: Financial Analysis | Source: FY23–FY25 10-K & Revenue Model | 2751x1533px (263 KB)
+04. chart_04_geographic_store_footprint.png        | Figure 4 — U.S. Regional & Top-10 State Store Footprint | Section: Company 101 / Market | Source: FY2025 Form 10-K Item 1 | 2992x1476px (275 KB)
+05. chart_05_store_count_runway_to_2000.png        | Figure 5 — Store Expansion Trajectory vs. 2,000-Store TAM | Section: Market Opportunity | Source: SEC 10-K/10-Q & Revenue Model | 2816x1474px (257 KB)
+06. chart_06_store_downsizing_productivity.png     | Figure 6 — Store Downsizing & Sales Productivity | Section: Company 101 / Operations | Source: FY25 10-K & Revenue Model | 2752x1445px (290 KB)
+07. chart_07_comp_store_sales_trajectory.png       | Figure 7 — Comparable Store Sales History & Scenarios | Section: Financial Analysis | Source: SEC 10-K/8-K & Scenarios Tab | 2805x1416px (243 KB)
+08. chart_08_gross_margin_evolution.png            | Figure 8 — Gross Profit & Gross Margin Expansion | Section: Financial Analysis | Source: Income Statement Tab | 2712x1445px (282 KB)
+09. chart_09_sga_leverage_and_ebit_catchup.png     | Figure 9 — SG&A Leverage & GAAP EBIT Margin Catch-Up | Section: Financial Analysis | Source: Income Statement & Peers | 2698x1444px (304 KB)
+10. chart_10_ebitda_and_ebitdar_growth.png         | Figure 10 — GAAP EBITDA & Lease-Adjusted EBITDAR | Section: Financial Analysis | Source: Income Statement Tab | 2674x1445px (246 KB)
+11. chart_11_diluted_eps_and_buybacks.png          | Figure 11 — Diluted EPS & Share Count Trajectory | Section: Financial Analysis | Source: Income Statement Tab | 2754x1444px (294 KB)
+12. chart_12_capex_normalization_fcf_inflection.png | Figure 12 — CFO, Peak CapEx Bulge & FCF Inflection | Section: Financial Analysis | Source: Cash Flow Statement Tab | 2836x1502px (207 KB)
+13. chart_13_working_capital_efficiency.png        | Figure 13 — Working Capital Efficiency (DIO vs. DPO) | Section: Financial Analysis | Source: Balance Sheet Tab | 2694x1386px (195 KB)
+14. chart_14_scenarios_revenue_ebit_comparison.png | Figure 14 — Bear/Base/Bull Revenue & EBIT Margin Scenarios | Section: Scenario Analysis | Source: Scenarios Tab | 2843x1417px (344 KB)
+15. chart_15_balance_sheet_leverage_leases.png     | Figure 15 — Funded Debt, ASC 842 Leases & Leverage Ratios | Section: Balance Sheet & Credit | Source: Balance Sheet Tab | 2733x1473px (280 KB)
+16. chart_16_debt_maturity_profile.png             | Figure 16 — Funded Debt Maturity Schedule | Section: Balance Sheet & Credit | Source: FY25 10-K Note 5 & Q3 10-Q Note 4 | 2772x1358px (223 KB)
+17. chart_17_offprice_margin_catchup_vs_peers.png  | Figure 17 — Peer EBIT & EBITDA Margin Benchmarking | Section: Competitive Landscape | Source: Yahoo Finance & Model | 2816x1444px (204 KB)
+18. chart_18_ownership_structure.png               | Figure 18 — Beneficial Ownership Structure | Section: Management & Governance | Source: 2026 DEF 14A Proxy | 2775x1417px (255 KB)
+19. chart_19_wacc_breakdown.png                    | Figure 19 — WACC Build & Beta Normalization Sensitivity | Section: Valuation Analysis | Source: WACC & DCF Tabs | 2837x1446px (296 KB)
+20. chart_20_dcf_value_bridge_waterfall.png        | Figure 20 — DCF Enterprise-to-Equity Value Waterfall | Section: Valuation Analysis | Source: DCF Tab | 2887x1473px (218 KB)
+21. chart_28_dcf_sensitivity_heatmap.png           | Figure 21 — DCF 5×5 Sensitivity Heatmap (WACC × g) | Section: Valuation Analysis | Source: DCF Tab (Rows 64–69) | 2670x1532px (259 KB)
+22. chart_30_comps_growth_vs_multiple_scatter.png  | Figure 22 — Comps Scatter: EBITDA Margin vs. EV/EBITDA | Section: Valuation Analysis | Source: Comparable Companies Tab | 2674x1502px (308 KB)
+23. chart_31_peer_multiples_comparison.png         | Figure 23 — Peer Trading Multiples Bar Comparison | Section: Valuation Analysis | Source: Comparable Companies Tab | 2851x1505px (285 KB)
+24. chart_32_valuation_football_field.png          | Figure 24 — Master Valuation Football Field | Section: Valuation Summary | Source: Valuation Summary Tab | 3123x1589px (334 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- International Revenue Breakdown: Omitted because BURL operates a single ASC 280 reportable segment deriving 100% of revenue in the U.S. & Puerto Rico (replaced with chart_04 U.S. Regional & Top-10 State Store Footprint from FY2025 Form 10-K Item 1).
+- Customer Cohorts / SaaS Retention / ARPU / R&D Intensity: Not applicable or not disclosed in SEC filings for a mass-market brick-and-mortar off-price retailer.
+- Precedent M&A Transactions Chart: Omitted because M&A is not an active investment catalyst and precedent transactions carry 0% weight in our standalone 12-month target.

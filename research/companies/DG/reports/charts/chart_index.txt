@@ -1,0 +1,37 @@
+DOLLAR GENERAL CORPORATION (NYSE: DG) — CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Charts Generated: 23
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+===============================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png | Page 1 / Summary | DG 24M Stock Price & Relative Performance vs. S&P 500, WMT, DLTR | 2727x1746px (470 KB) | Source: yfinance (2026-11-30)
+Figure 02 | chart_02_revenue_and_growth.png | Financial Analysis | Consolidated Net Sales ($B) & YoY Growth % (FY22A-FY30E) | 2668x1508px (266 KB) | Source: DG_Financial_Model (IS)
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | Financial Analysis | Net Sales by 4 Merchandising Categories (Stacked Area) | 2729x1568px (221 KB) | Source: DG_Financial_Model (Rev Model)
+Figure 04 | chart_04_store_footprint_top_states.png | Company 101 / Footprint | Geographic Store Footprint — Top 15 U.S. States (FY25 10-K Item 2) | 2798x1566px (206 KB) | Source: FY25 10-K Item 2
+Figure 05 | chart_05_store_count_and_remodels.png | Company 101 / Operations | Store Fleet Expansion & Project Renovate/Elevate Remodel Cadence | 2728x1507px (273 KB) | Source: DG_Financial_Model (Rev Model)
+Figure 06 | chart_06_same_store_sales_trajectory.png | Financial Analysis | Same-Store Sales Growth (Comp %) Trajectory | 2681x1447px (207 KB) | Source: DG_Financial_Model (Rev Model)
+Figure 07 | chart_07_shrink_and_gross_margin.png | Financial Analysis | Inventory Shrink Reduction vs. Gross Margin Expansion | 2834x1507px (302 KB) | Source: DG_Financial_Model (IS)
+Figure 08 | chart_08_operating_margin_bridge.png | Financial Analysis | GAAP Operating Margin Rebuild vs. SG&A % of Sales | 2802x1507px (334 KB) | Source: DG_Financial_Model (IS)
+Figure 09 | chart_09_ebitda_and_margin.png | Financial Analysis | GAAP EBITDA ($B) & Margin Trajectory | 2668x1477px (265 KB) | Source: DG_Financial_Model (IS)
+Figure 10 | chart_10_diluted_eps_and_dps.png | Financial Analysis | Diluted EPS & Annual Dividend per Share Trajectory | 2669x1477px (274 KB) | Source: DG_Financial_Model (IS)
+Figure 11 | chart_11_fcf_and_capex.png | Financial Analysis | CFO, Capital Expenditures & Levered Free Cash Flow | 2729x1507px (223 KB) | Source: DG_Financial_Model (CF)
+Figure 12 | chart_12_working_capital_days.png | Financial Analysis | Working Capital Days — DIO, DPO & Net Cycle | 2845x1447px (276 KB) | Source: DG_Financial_Model (BS)
+Figure 13 | chart_13_deleveraging_and_ebitdar.png | Balance Sheet & Credit | Funded Debt Paydown & Lease-Adjusted Debt / EBITDAR | 3042x1508px (340 KB) | Source: DG_Financial_Model (BS)
+Figure 14 | chart_14_debt_maturity_profile.png | Balance Sheet & Credit | Senior Notes Maturity Profile (Zero Maturities Until May 2028) | 2677x1388px (207 KB) | Source: Q2 FY26 10-Q Note 5
+Figure 15 | chart_15_capital_allocation.png | Financial Analysis | Capital Allocation — CapEx, Dividends & Share Repurchases | 2782x1507px (210 KB) | Source: DG_Financial_Model (CF)
+Figure 16 | chart_16_dg_media_and_delivery.png | Company 101 / Digital | DG Media Network Ad Volume & Same-Day Delivery Footprint | 2668x1477px (278 KB) | Source: Earnings Calls & Rev Model
+Figure 17 | chart_17_scenario_ebit_and_eps.png | Scenario Analysis | Bear / Base / Bull EBIT Margin & Diluted EPS Trajectories | 2838x1462px (260 KB) | Source: DG_Financial_Model (Scenarios)
+Figure 18 | chart_18_competitive_positioning_matrix.png | Competitive & Valuation | EBITDA Margin vs. Funded EV/EBITDA Scatter (11 Peers + DG) | 2785x1566px (215 KB) | Source: Comparable Companies tab
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png | Valuation Analysis | DCF Sensitivity 5x5 Heatmap (WACC vs. Terminal Growth g) | 2461x1626px (272 KB) | Source: DG_Financial_Model (DCF)
+Figure 20 | chart_29_dcf_value_bridge.png | Valuation Analysis | DCF Enterprise-to-Equity Value Bridge Waterfall | 2857x1508px (186 KB) | Source: DG_Financial_Model (DCF)
+Figure 21 | chart_31_peer_multiples_bar.png | Valuation Analysis | Peer Trading Multiples Bar Chart (Funded EV/EBITDA & Forward P/E) | 2968x1538px (237 KB) | Source: Comparable Companies tab
+Figure 22 | chart_32_valuation_football_field.png | Valuation Analysis | Valuation Football Field (DCF, Comps, Exit Mult, 52W Range) | 3120x1567px (275 KB) | Source: DG_Financial_Model (Val Summary)
+Figure 23 | chart_33_scenario_implied_prices.png | Valuation Analysis | Bear / Base / Bull & Probability-Weighted Share Price Comparison | 2669x1448px (201 KB) | Source: DG_Financial_Model (Val Summary)
+
+===============================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- chart_04_revenue_by_geography_stacked_bar.png: Omitted because FY2025 Form 10-K Note 10 (Segment Reporting)
+  discloses 1 operating segment with >99.9% of sales in the United States and immaterial Mexico operations
+  (17 stores as of Feb 27, 2026 / ~23 as of Jul 31, 2026) not disaggregated in filings. Replaced with
+  chart_04_store_footprint_top_states.png showing exact disclosed store counts across top 15 U.S. states (Item 2).
+- Customer cohort / LTV-CAC / SaaS ARR charts: Not applicable to small-box brick-and-mortar discount retail.
+- Precedent M&A multiples chart: Omitted as M&A is not an active catalyst (0% weight in Valuation Summary).

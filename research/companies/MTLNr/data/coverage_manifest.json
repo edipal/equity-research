@@ -1,0 +1,13 @@
+{
+  "ticker": "MTLNr",
+  "company_name": "Metlen Energy & Metals PLC",
+  "yf_primary": "MTLN.L",
+  "secondary_ticker": "MTLN.AT",
+  "exchange_primary": "LSE",
+  "trading_currency": "EUR",
+  "reporting_currency": "EUR",
+  "accounting_standard": "IFRS",
+  "as_of_date": "2026-11-30",
+  "market_anchor_date": "2026-11-30",
+  "prior_close_date": "2026-11-27"
+}

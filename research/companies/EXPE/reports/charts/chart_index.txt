@@ -1,0 +1,43 @@
+EXPEDIA GROUP, INC. (NASDAQ: EXPE) — INSTITUTIONAL CHART INDEX
+Date: November 30, 2026 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==============================================================================================================
+Total Generated Charts: 25 PNGs (All verified via Pillow; 100% sourced from EXPE_Financial_Model_2026-11-30.xlsx & yfinance)
+
+Fig   Filename                                           Section                  Dimensions   Size       Title
+--------------------------------------------------------------------------------------------------------------
+Fig 1  chart_01_stock_price_performance.png               Page 1 Summary           2627x1456    313.9 KB   EXPE 24-Month Stock Price vs. S&P 500
+Fig 2  chart_02_revenue_and_growth.png                    Financial Analysis       2688x1486    316.5 KB   Consolidated Revenue & YoY Growth
+Fig 3  chart_03_revenue_by_segment_stacked_area.png       Financial Analysis       2688x1515    224.6 KB   Revenue by Operating Segment (Stacked Area)
+Fig 4  chart_04_revenue_by_geography_stacked_bar.png      Financial Analysis       2688x1515    276.6 KB   Revenue by Geography (Stacked Bar)
+Fig 5  chart_05_revenue_by_service_type.png               Company 101 / Products   2688x1486    196.4 KB   Revenue Disaggregation by Service Type
+Fig 6  chart_06_b2b_engine_and_mix.png                    Investment Thesis        2688x1456    312.1 KB   B2B Growth Engine & Consolidated Mix Shift
+Fig 7  chart_07_gross_bookings_and_take_rate.png          Financial Analysis       2689x1486    288.4 KB   Gross Bookings & Revenue Take Rates
+Fig 8  chart_08_room_nights_and_adr.png                   Operating KPIs           2687x1456    305.2 KB   Booked Room Nights & ADR Trajectory
+Fig 9  chart_09_business_model_mix.png                    Company 101              2688x1426    210.9 KB   Business Model Revenue Mix (Merchant/Agency/Media)
+Fig 10 chart_10_gross_and_ebit_margins.png                Financial Analysis       2829x1407    297.5 KB   Gross Margin & GAAP EBIT Margin Progression
+Fig 11 chart_11_gaap_vs_adj_ebitda_margins.png            Financial Analysis       2688x1485    279.3 KB   GAAP vs. Non-GAAP Adjusted EBITDA
+Fig 12 chart_12_fcf_and_sbc_discipline.png                Cash Flow Analysis       2688x1485    231.2 KB   Levered FCF, Post-SBC Owner FCF & SBC
+Fig 13 chart_13_segment_adj_ebitda_bridge.png             Segment Profitability    2760x1485    245.3 KB   Segment Adjusted EBITDA Bridge
+Fig 14 chart_14_scenario_comparison_rev_ebit.png          Scenario Analysis        2866x1438    345.5 KB   Bear / Base / Bull Revenue & EBIT Scenarios
+Fig 15 chart_15_tam_penetration_opportunity.png           Market Opportunity       2689x1425    248.3 KB   Global Travel TAM & EXPE Share Runway
+Fig 16 chart_16_competitive_positioning_matrix.png        Competitive Landscape    2749x1575    190.8 KB   Competitive Positioning Matrix (Growth vs Margin)
+Fig 17 chart_17_marketing_and_opex_leverage.png           Financial Analysis       2878x1438    379.4 KB   Operating Expense & Marketing Leverage
+Fig 18 chart_18_merchant_float_and_liquidity.png          Balance Sheet / Float    2783x1515    201.9 KB   Merchant Booking Float & Liquidity Coverage
+Fig 19 chart_19_capital_return_and_share_shrink.png       Capital Allocation       2687x1484    273.8 KB   Capital Return & Diluted Share Shrink
+Fig 20 chart_20_debt_maturity_and_leverage.png            Credit & Balance Sheet   2866x1407    294.0 KB   Senior Notes Maturity Ladder & Leverage
+Fig 21 chart_21_dual_class_voting_structure.png           Management & Governance  2632x1395    202.5 KB   Dual-Class Economic vs. Voting Power
+Fig 22 chart_28_dcf_sensitivity_heatmap.png               Valuation Analysis       2529x1575    276.4 KB   DCF 5x5 Sensitivity Heatmap (WACC vs g)
+Fig 23 chart_29_dcf_value_bridge_waterfall.png            Valuation Analysis       2747x1484    178.7 KB   DCF Enterprise-to-Equity Value Bridge Waterfall
+Fig 24 chart_31_peer_multiples_comparison.png             Comparable Companies     2925x1499    214.8 KB   Peer Valuation Multiples Benchmark
+Fig 25 chart_32_valuation_football_field.png              Valuation Summary        2747x1575    277.3 KB   Valuation Football Field ($/share)
+
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Acquisition Cohort Retention / LTV-CAC Curves: Omitted because Expedia Group does not disclose individual cohort retention curves or customer-level CAC/LTV in Form 10-K/10-Q filings.
+- Historical 5Y Forward P/E Multiple Time-Series: Omitted because historical point-in-time consensus NTM EPS series is not available via free primary feeds without paid FactSet/Bloomberg subscription.
+- Precedent M&A Transactions Chart: Omitted because standalone M&A is not an active catalyst given Barry Diller's 32.8% Class B voting control.
+
+Core Priority Charts Verified Present:
+  [x] chart_03_revenue_by_segment_stacked_area.png
+  [x] chart_04_revenue_by_geography_stacked_bar.png
+  [x] chart_28_dcf_sensitivity_heatmap.png
+  [x] chart_32_valuation_football_field.png

@@ -1,0 +1,180 @@
+
+### Q3 10-Q BS (table #110) ###
+Consolidated Balance Sheet
+(Dollars in millions) | September 30 2026 | December 31 2025
+Assets
+Cash and due from banks | 26,907 | 28,595
+Interest-bearing deposits with the Federal Reserve, non-U.S. central banks and other banks | 222,736 | 203,250
+Cash and cash equivalents | 249,643 | 231,845
+Time deposits placed and other short-term investments | 8,638 | 7,474
+Federal funds sold and securities borrowed or purchased under agreements to resell (includes $ 217,522 and $ 185,491 measured at fair value) | 347,125 | 316,578
+Trading account assets (includes $ 161,758 and $ 185,869 pledged as collateral) | 332,475 | 366,954
+Derivative assets | 53,148 | 40,881
+Debt securities:
+Carried at fair value | 345,636 | 402,975
+Held-to-maturity, at amortized cost (fair value $ 392,513 and $ 442,430 ) | 496,398 | 522,660
+Total debt securities | 842,034 | 925,635
+Loans and leases (includes $ 3,341 and $ 3,498 measured at fair value) | 1,251,260 | 1,185,700
+Allowance for loan and lease losses | ( 13,005 ) | ( 13,203 )
+Loans and leases, net of allowance | 1,238,255 | 1,172,497
+Premises and equipment, net | 13,906 | 12,516
+Goodwill | 69,021 | 69,021
+Loans held-for-sale (includes $ 3,914 and $ 2,271 measured at fair value) | 8,102 | 5,165
+Customer and other receivables | 91,685 | 98,186
+Other assets (includes $ 6,469 and $ 9,058 measured at fair value) | 173,672 | 164,986
+Total assets | 3,427,704 | 3,411,738
+Liabilities
+Deposits in U.S. offices:
+Noninterest-bearing | 534,129 | 517,834
+Interest-bearing (includes $ 2,144 and $ 1,223 measured at fair value) | 1,357,525 | 1,361,177
+Deposits in non-U.S. offices:
+Noninterest-bearing | 14,545 | 14,216
+Interest-bearing | 132,559 | 125,502
+Total deposits | 2,038,758 | 2,018,729
+Federal funds purchased and securities loaned or sold under agreements to repurchase (includes $ 196,662 and $ 223,067 measured at fair value) | 315,418 | 344,716
+Trading account liabilities | 109,805 | 105,996
+Derivative liabilities | 49,246 | 42,076
+Short-term borrowings (includes $ 14,044 and $ 8,051 measured at fair value) | 62,230 | 48,088
+Accrued expenses and other liabilities (includes $ 5,581 and $ 8,996 measured at fair value and $ 1,179 and $ 1,177 of reserve for unfunded lending commitments) | 236,811 | 231,074
+Long-term debt (includes $ 85,033 and $ 72,591 measured at fair value) | 318,687 | 317,816
+Total liabilities | 3,130,955 | 3,108,495
+Commitments and contingencies (Note 6 – Securitizations and Other Variable Interest Entities and Note 10 – Commitments and Contingencies )
+Shareholders’ equity
+Preferred stock, $ 0.01 par value; authorized – 100,000,000 shares; issued and outstanding – 3,950,961 and 3,991,164 shares | 24,996 | 25,992
+Common stock and additional paid-in capital, $ 0.01 par value; authorized – 12,800,000,000 shares; issued and outstanding – 6,922,695,323 and 7,212,464,345 shares | 8,210 | 26,084
+Retained earnings | 278,813 | 261,693
+Accumulated other comprehensive income (loss) | ( 15,270 ) | ( 10,526 )
+Total shareholders’ equity | 296,749 | 303,243
+Total liabilities and shareholders’ equity | 3,427,704 | 3,411,738
+Assets of consolidated variable interest entities included in total assets above (isolated to settle the liabilities of the variable interest entities)
+Trading account assets | 7,600 | 7,139
+Loans and leases | 17,330 | 17,875
+Allowance for loan and lease losses | ( 849 ) | ( 871 )
+Loans and leases, net of allowance | 16,481 | 17,004
+All other assets | 1,079 | 709
+Total assets of consolidated variable interest entities | 25,160 | 24,852
+Liabilities of consolidated variable interest entities included in total liabilities above
+Short-term borrowings (include s $ 0 and $ 0 of non-recourse short-term borrowings) | 7,272 | 5,779
+Long-term debt (include s $ 7,343 and $ 6,847 of non-recourse debt) | 7,343 | 6,847
+All other liabilities (includes $ 19 and $ 18 of non-recourse liabilities) | 19 | 18
+Total liabilities of consolidated variable interest entities | 14,634 | 12,644
+
+### Q3 10-Q HTM Yield Maturity (table #142) ###
+Maturities of Debt Securities Carried at Fair Value and Held-to-maturity Debt Securities
+Due in One Year or Less | Due after One Year through Five Years | Due after Five Years through Ten Years | Due after Ten Years | Total
+(Dollars in millions) | Amount | Yield (1) | Amount | Yield (1) | Amount | Yield (1) | Amount | Yield (1) | Amount | Yield (1)
+Amortized cost of debt securities carried at fair value
+Mortgage-backed securities:
+Agency | — | — | 3 | 2.98 | 5 | 4.58 | 39,183 | 4.69 | 39,191 | 4.69
+Agency-collateralized mortgage obligations | — | — | — | — | 1 | 0.82 | 16,264 | 5.55 | 16,265 | 5.55
+Commercial | 153 | 3.20 | 23,945 | 4.12 | 17,402 | 4.47 | 1,831 | 3.69 | 43,331 | 4.24
+Non-agency residential | — | — | — | — | 1 | 11.18 | 314 | 13.21 | 315 | 13.21
+Total mortgage-backed securities | 153 | 3.20 | 23,948 | 4.12 | 17,409 | 4.47 | 57,592 | 4.95 | 99,102 | 4.66
+U.S. Treasury and government agencies | 29,748 | 3.96 | 140,309 | 3.67 | 9,279 | 4.08 | 29 | 4.01 | 179,365 | 3.74
+Non-U.S. securities | 28,594 | 2.94 | 12,792 | 3.29 | 7,852 | 4.60 | 9,393 | 4.19 | 58,631 | 3.44
+Other taxable securities | 634 | 5.12 | 4,590 | 4.55 | 308 | 4.08 | 703 | 4.05 | 6,235 | 4.53
+Tax-exempt securities | 400 | 3.23 | 2,402 | 4.13 | 787 | 3.64 | 3,627 | 4.19 | 7,216 | 4.06
+Total amortized cost of debt securities carried at fair value | 59,529 | 3.47 | 184,041 | 3.73 | 35,635 | 4.37 | 71,344 | 4.80 | 350,549 | 3.97
+Amortized cost of HTM debt securities
+Agency mortgage-backed securities | — | — | 1 | 2.12 | 42 | 2.74 | 370,030 | 2.12 | 370,073 | 2.12
+U.S. Treasury and government agencies | 4,102 | 1.69 | 117,171 | 1.22 | — | — | — | — | 121,273 | 1.24
+Other taxable securities | 76 | 1.68 | 261 | 2.83 | 219 | 2.43 | 4,524 | 2.53 | 5,080 | 2.53
+Total amortized cost of HTM debt securities | 4,178 | 1.69 | 117,433 | 1.22 | 261 | 2.48 | 374,554 | 2.12 | 496,426 | 1.91
+Debt securities carried at fair value
+Mortgage-backed securities:
+Agency | — | 3 | 5 | 37,242 | 37,250
+Agency-collateralized mortgage obligations | — | — | 1 | 15,963 | 15,964
+Commercial | 154 | 23,459 | 17,290 | 1,625 | 42,528
+Non-agency residential | — | — | 1 | 199 | 200
+Total mortgage-backed securities | 154 | 23,462 | 17,297 | 55,029 | 95,942
+U.S. Treasury and government agencies | 29,697 | 139,200 | 9,068 | 26 | 177,991
+Non-U.S. securities | 28,561 | 12,765 | 7,851 | 9,399 | 58,576
+Other taxable securities | 634 | 4,550 | 288 | 680 | 6,152
+Tax-exempt securities | 397 | 2,382 | 745 | 3,451 | 6,975
+Total debt securities carried at fair value | 59,443 | 182,359 | 35,249 | 68,585 | 345,636
+Fair value of HTM debt securities
+Agency mortgage-backed securities | — | 1 | 37 | 282,638 | 282,676
+U.S. Treasury and government agencies | 4,067 | 101,585 | — | — | 105,652
+Other taxable securities | 75 | 253 | 169 | 3,688 | 4,185
+Total fair value of HTM debt securities | 4,142 | 101,839 | 206 | 286,326 | 392,513
+
+### Q3 10-Q Interest Rate Sensitivity (table #102) ###
+Table 41 | Estimated Banking Book Net Interest Income Sensitivity to Curve Changes
+Short Rate (bps) | Long Rate (bps)
+(Dollars in billions) | September 30 2026 | December 31 2025
+Parallel Shifts
++100 bps instantaneous shift | +100 | +100 | 1.4 | 0.7
+-100 bps instantaneous shift | -100 | -100 | (1.9) | (2.0)
++200 bps instantaneous shift | +200 | +200 | 2.5 | 0.8
+-200 bps instantaneous shift | -200 | -200 | (5.2) | (4.9)
+Flatteners
+Short-end instantaneous change | +100 | — | 1.3 | 0.5
+Long-end instantaneous change | — | -100 | (0.2) | (0.3)
+Steepeners
+Short-end instantaneous change | -100 | — | (1.7) | (1.7)
+Long-end instantaneous change | — | +100 | 0.1 | 0.3
+
+### Q3 10-Q Card NCO (table #71) ###
+Table 23 | Credit Card State Concentrations
+Outstandings | Past Due 90 Days or More | Net Charge-offs
+September 30 2026 | December 31 2025 | September 30 2026 | December 31 2025 | Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025
+California | 17,752 | 17,664 | 215 | 241 | 162 | 167 | 496 | 546
+Florida | 11,295 | 11,169 | 170 | 192 | 121 | 124 | 384 | 391
+Texas | 9,569 | 9,403 | 126 | 142 | 85 | 87 | 275 | 280
+Washington | 6,036 | 5,853 | 45 | 47 | 30 | 31 | 92 | 94
+New York | 5,888 | 5,822 | 70 | 80 | 51 | 53 | 160 | 171
+Other | 56,802 | 56,116 | 585 | 649 | 410 | 418 | 1,295 | 1,353
+Total credit card portfolio | 107,342 | 106,027 | 1,211 | 1,351 | 859 | 880 | 2,702 | 2,835
+
+### Q3 10-Q Card NCO (table #94) ###
+Table 37 | Allowance for Credit Losses
+Three Months Ended September 30 | Nine Months Ended September 30
+(Dollars in millions) | 2026 | 2025 | 2026 | 2025
+Allowance for loan and lease losses, beginning of period | 13,114 | 13,291 | 13,203 | 13,240
+Loans and leases charged off
+Residential mortgage | (7) | (6) | (25) | (18)
+Home equity | (9) | (3) | (23) | (11)
+Credit card | (1,097) | (1,083) | (3,391) | (3,409)
+Direct/Indirect consumer | (90) | (88) | (283) | (274)
+Other consumer | (87) | (59) | (230) | (195)
+Total consumer charge-offs | (1,290) | (1,239) | (3,952) | (3,907)
+U.S. commercial (1) | (233) | (326) | (878) | (868)
+Non-U.S. commercial | (37) | — | (98) | (8)
+Commercial real estate | (107) | (135) | (201) | (471)
+Commercial lease financing | — | (1) | (15) | (4)
+Total commercial charge-offs | (377) | (462) | (1,192) | (1,351)
+Total loans and leases charged off | (1,667) | (1,701) | (5,144) | (5,258)
+Recoveries of loans and leases previously charged off
+Residential mortgage | 7 | 7 | 19 | 17
+Home equity | 14 | 14 | 41 | 44
+Credit card | 238 | 203 | 689 | 574
+Direct/Indirect consumer | 29 | 33 | 92 | 102
+Other consumer | 5 | 4 | 15 | 14
+Total consumer recoveries | 293 | 261 | 856 | 751
+U.S. commercial (2) | 21 | 57 | 74 | 133
+Non-U.S. commercial | 1 | — | 2 | 1
+Commercial real estate | 2 | 15 | 38 | 26
+Commercial lease financing | 1 | 1 | 4 | 3
+Total commercial recoveries | 25 | 73 | 118 | 163
+Total recoveries of loans and leases previously charged off | 318 | 334 | 974 | 914
+Net charge-offs | (1,349) | (1,367) | (4,170) | (4,344)
+Provision for loan and lease losses | 1,240 | 1,328 | 3,970 | 4,354
+Other | — | — | 2 | 2
+Allowance for loan and lease losses, September 30 | 13,005 | 13,252 | 13,005 | 13,252
+Reserve for unfunded lending commitments, beginning of period | 1,150 | 1,143 | 1,177 | 1,096
+Provision for unfunded lending commitments | 29 | (33) | 2 | 13
+Other | — | (1) | — | —
+Reserve for unfunded lending commitments, September 30 | 1,179 | 1,109 | 1,179 | 1,109
+Allowance for credit losses, September 30 | 14,184 | 14,361 | 14,184 | 14,361
+Loan and allowance ratios (3) :
+Loans and leases outstanding at September 30 | 1,247,919 | 1,159,206 | 1,247,919 | 1,159,206
+Allowance for loan and lease losses as a percentage of total loans and leases outstanding at September 30 | 1.04 | 1.14 | 1.04 | 1.14
+Consumer allowance for loan and lease losses as a percentage of total consumer loans and leases outstanding at September 30 | 1.66 | 1.78 | 1.66 | 1.78
+Commercial allowance for loan and lease losses as a percentage of total commercial loans and leases outstanding at September 30 | 0.64 | 0.70 | 0.64 | 0.70
+Average loans and leases outstanding | 1,222,860 | 1,146,430 | 1,207,359 | 1,119,173
+Annualized net charge-offs as a percentage of average loans and leases outstanding | 0.44 | 0.47 | 0.46 | 0.52
+Allowance for loan and lease losses as a percentage of total nonperforming loans and leases at September 30 | 235 | 248 | 235 | 248
+Ratio of the allowance for loan and lease losses at September 30 to annualized net charge-offs | 2.43 | 2.44 | 2.33 | 2.28
+Amounts included in allowance for loan and lease losses for loans and leases that are excluded from nonperforming loans and leases at September 30 (4) | 8,317 | 8,549 | 8,317 | 8,549
+Allowance for loan and lease losses as a percentage of total nonperforming loans and leases, excluding the allowance for loan and lease losses for loans and leases that are excluded from nonperforming loans and leases at September 30 (4) | 85 | 88 | 85 | 88

@@ -1,0 +1,970 @@
+{
+  "AMZN": {
+    "name": "Amazon.com, Inc.",
+    "price": 258.739990234375,
+    "rev": [
+      797455000000,
+      "LTM 2026-09-30",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      5531000000,
+      "FY 2009-12-31",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      104366000000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      79353000000,
+      "LTM 2026-09-30",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      19873000000,
+      "LTM 2026-09-30",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      134779000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      168300000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      6737000000,
+      "FY 2016-12-31",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      55783000000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      58443000000,
+      "2026-09-30",
+      "USD",
+      "MarketableSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      173125000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "st_debt": [
+      6827000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtCurrent"
+    ],
+    "sh_dil": [
+      10915000000,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      10813138306,
+      "2026-10-21",
+      "shares",
+      "EntityCommonStockSharesOutstanding"
+    ]
+  },
+  "ETSY": {
+    "name": "Etsy, Inc.",
+    "price": 78.63999938964844,
+    "rev": [
+      3010072000,
+      "LTM 2026-09-30",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      2145655000,
+      "LTM 2026-09-30",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      421525000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      103362000,
+      "LTM 2026-09-30",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      230373000,
+      "LTM 2026-09-30",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      987282000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      598110000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      5617000,
+      "LTM 2026-09-30",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      2065658000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      245043000,
+      "2026-09-30",
+      "USD",
+      "AvailableForSaleSecuritiesDebtSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      1688345000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebt"
+    ],
+    "st_debt": [
+      1298793000,
+      "2026-09-30",
+      "USD",
+      "ShortTermBorrowings"
+    ],
+    "sh_dil": [
+      120531000,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      86205886,
+      "2026-10-23",
+      "shares",
+      "EntityCommonStockSharesOutstanding"
+    ]
+  },
+  "MELI": {
+    "name": "MercadoLibre, Inc.",
+    "price": 1542.0,
+    "rev": [
+      26762000000,
+      "LTM 2026-09-30",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      16189000000,
+      "LTM 2026-09-30",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      2859000000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      1082000000,
+      "LTM 2026-09-30",
+      "USD",
+      "DepreciationAndAmortization"
+    ],
+    "sbc": [
+      42941000,
+      "LTM 2019-06-30",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      1890000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      13896000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      731000000,
+      "LTM 2024-09-30",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      4162000000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      3213000000,
+      "2026-09-30",
+      "USD",
+      "ShortTermInvestments"
+    ],
+    "lt_debt": [
+      13190000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebt"
+    ],
+    "st_debt": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sh_dil": [
+      50697210,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      50696802,
+      "2026-11-04",
+      "shares",
+      "EntityCommonStockSharesOutstanding"
+    ]
+  },
+  "SHOP": {
+    "name": "Shopify Inc.",
+    "price": 136.86000061035156,
+    "rev": [
+      14167000000,
+      "LTM 2026-09-30",
+      "USD",
+      "Revenues"
+    ],
+    "gp": [
+      6728000000,
+      "LTM 2026-09-30",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      2069000000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      28000000,
+      "LTM 2026-09-30",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      515000000,
+      "LTM 2026-09-30",
+      "USD",
+      "AllocatedShareBasedCompensationExpense"
+    ],
+    "ni": [
+      2126000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      2682000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      21000000,
+      "LTM 2026-09-30",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      1868000000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      2859000000,
+      "2026-09-30",
+      "USD",
+      "MarketableSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "st_debt": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sh_dil": [
+      1293542292,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "SE": {
+    "name": "Sea Limited",
+    "price": 70.33999633789062,
+    "rev": [
+      19625021000,
+      "FY 2025-12-31",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      10243737000,
+      "FY 2025-12-31",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      1985306000,
+      "FY 2025-12-31",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      372171000,
+      "FY 2025-12-31",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      624995000,
+      "FY 2025-12-31",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      1578149000,
+      "FY 2025-12-31",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      5024523000,
+      "FY 2025-12-31",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      513809000,
+      "FY 2025-12-31",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      4158920000,
+      "2025-12-31",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      37830000,
+      "2025-12-31",
+      "USD",
+      "MarketableSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      1026000,
+      "2018-12-31",
+      "USD",
+      "LongTermDebt"
+    ],
+    "st_debt": [
+      856000,
+      "2018-12-31",
+      "USD",
+      "ShortTermBorrowings"
+    ],
+    "sh_dil": [
+      638227141,
+      "FY 2025-12-31",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "CPNG": {
+    "name": "Coupang, Inc.",
+    "price": 16.350000381469727,
+    "rev": [
+      36157000000,
+      "LTM 2026-09-30",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      9896000000,
+      "LTM 2026-09-30",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      -1240000000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      573000000,
+      "LTM 2026-09-30",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      573000000,
+      "LTM 2026-09-30",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      -1363000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      845000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      1257000000,
+      "LTM 2026-09-30",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      5444000000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "lt_debt": [
+      654000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebt"
+    ],
+    "st_debt": [
+      119000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtCurrent"
+    ],
+    "sh_dil": [
+      1808000000,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "BKNG": {
+    "name": "Booking Holdings Inc.",
+    "price": 149.89999389648438,
+    "rev": [
+      28126000000,
+      "LTM 2026-09-30",
+      "USD",
+      "Revenues"
+    ],
+    "gp": [
+      12439000000,
+      "FY 2017-12-31",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      9219000000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      594000000,
+      "LTM 2026-09-30",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      42724000,
+      "LTM 2026-09-30",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      527541000,
+      "FY 2010-12-31",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      9561000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      324000000,
+      "LTM 2026-09-30",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      15814000000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      25000000,
+      "2021-12-31",
+      "USD",
+      "MarketableSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      18074000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "st_debt": [
+      1987000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtCurrent"
+    ],
+    "sh_dil": [
+      -14361000,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      743701257,
+      "2026-10-26",
+      "shares",
+      "EntityCommonStockSharesOutstanding"
+    ]
+  },
+  "ABNB": {
+    "name": "Airbnb, Inc.",
+    "price": 178.11000061035156,
+    "rev": [
+      13933000000,
+      "LTM 2026-09-30",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "ebit": [
+      3134000000,
+      "LTM 2026-09-30",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      42600000,
+      "FY 2022-12-31",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      1770000000,
+      "LTM 2026-09-30",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      3207000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      5012000000,
+      "LTM 2026-09-30",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      38000000,
+      "LTM 2023-09-30",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      7272000000,
+      "2026-09-30",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      5318000000,
+      "2026-09-30",
+      "USD",
+      "ShortTermInvestments"
+    ],
+    "lt_debt": [
+      2371000000,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "st_debt": [
+      0,
+      "2026-09-30",
+      "USD",
+      "LongTermDebtCurrent"
+    ],
+    "sh_dil": [
+      597000000,
+      "LTM 2026-09-30",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "BABA": {
+    "name": "Alibaba Group Holding Ltd.",
+    "price": 88.02999877929688,
+    "rev": [
+      148401000000,
+      "FY 2026-03-31",
+      "USD",
+      "Revenues"
+    ],
+    "gp": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "ebit": [
+      7270000000,
+      "FY 2026-03-31",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      34963000000,
+      "FY 2026-03-31",
+      "CNY",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      7650000000,
+      "FY 2021-03-31",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      15018000000,
+      "FY 2026-03-31",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      11049000000,
+      "FY 2026-03-31",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "cash": [
+      19068000000,
+      "2026-03-31",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      768000000,
+      "2018-03-31",
+      "USD",
+      "MarketableSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "st_debt": [
+      1096000000,
+      "2019-03-31",
+      "USD",
+      "ShortTermBorrowings"
+    ],
+    "sh_dil": [
+      19235000000,
+      "FY 2026-03-31",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      1858037427,
+      "2026-03-31",
+      "shares",
+      "EntityCommonStockSharesOutstanding"
+    ]
+  },
+  "JD": {
+    "name": "JD.com, Inc.",
+    "price": 26.600000381469727,
+    "rev": [
+      187197000000,
+      "FY 2025-12-31",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "ebit": [
+      397000000,
+      "FY 2025-12-31",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      1394000000,
+      "FY 2025-12-31",
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "sbc": [
+      676000000,
+      "FY 2025-12-31",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      -548291000,
+      "FY 2016-12-31",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      2716000000,
+      "FY 2025-12-31",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      567000000,
+      "FY 2023-12-31",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      19660000000,
+      "2025-12-31",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      10831000000,
+      "2025-12-31",
+      "USD",
+      "ShortTermInvestments"
+    ],
+    "lt_debt": [
+      449195000,
+      "2018-12-31",
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "st_debt": [
+      3197000000,
+      "2025-12-31",
+      "CNY",
+      "LongTermDebtCurrent"
+    ],
+    "sh_dil": [
+      2978037127,
+      "FY 2025-12-31",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      null,
+      null,
+      null,
+      null
+    ]
+  },
+  "PDD": {
+    "name": "PDD Holdings Inc.",
+    "price": 88.16000366210938,
+    "rev": [
+      61753116000,
+      "FY 2025-12-31",
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      14367467000,
+      "FY 2022-12-31",
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      13313428000,
+      "FY 2025-12-31",
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      86011000,
+      "FY 2025-12-31",
+      "USD",
+      "DepreciationAndAmortization"
+    ],
+    "sbc": [
+      1134972000,
+      "FY 2025-12-31",
+      "USD",
+      "ShareBasedCompensation"
+    ],
+    "ni": [
+      13991297000,
+      "FY 2025-12-31",
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "cfo": [
+      15292029000,
+      "FY 2025-12-31",
+      "USD",
+      "NetCashProvidedByUsedInOperatingActivities"
+    ],
+    "capex": [
+      6597000,
+      "FY 2020-12-31",
+      "USD",
+      "PaymentsToAcquirePropertyPlantAndEquipment"
+    ],
+    "cash": [
+      15572577000,
+      "2025-12-31",
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "sti": [
+      9442679000,
+      "2025-12-31",
+      "USD",
+      "MarketableSecuritiesCurrent"
+    ],
+    "lt_debt": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "st_debt": [
+      null,
+      null,
+      null,
+      null
+    ],
+    "sh_dil": [
+      5929576000,
+      "FY 2025-12-31",
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "sh_out": [
+      null,
+      null,
+      null,
+      null
+    ]
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "ticker": "BAC",
+  "as_of_date": "2026-11-27",
+  "close_price": 49.07,
+  "close_price_2026_11_30": 48.64,
+  "high_52w": 65.23,
+  "low_52w": 46.12,
+  "rf_date": "2026-11-27",
+  "rf_10y_treasury": 0.04936,
+  "calc_5y_monthly_beta": 1.1796,
+  "latest_quarterly_div": 0.32
+}

@@ -1,0 +1,15 @@
+{
+  "ticker": "CLS",
+  "company_name": "Celestica Inc.",
+  "valuation_date": "2026-11-30",
+  "current_price": 220.35,
+  "target_price": 301,
+  "rating": "BUY",
+  "currency": "USD",
+  "fiscal_year_end_month": 12,
+  "wacc": 0.1146,
+  "terminal_growth": 0.025,
+  "diluted_shares_millions": 127.6,
+  "market_cap_millions": 28116.7,
+  "enterprise_value_millions": 24974.2
+}

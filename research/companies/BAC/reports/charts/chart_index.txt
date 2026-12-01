@@ -1,0 +1,105 @@
+BANK OF AMERICA CORPORATION (NYSE: BAC) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Generated: 2026-11-30 | Market Anchor: 2026-11-27 ($49.07) | Total Charts: 24 (All 300 DPI PNGs)
+===============================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title:  BAC 2-Year Share Price & Relative Performance vs. XLF and S&P 500
+          Source: Yahoo Finance (2026-11-27), internal draft model
+
+Figure 02 | chart_02_total_revenue_nii_nonii.png
+          Title:  Consolidated GAAP Revenue Mix: Net Interest Income vs. Noninterest Income (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 03 | chart_03_revenue_by_segment_stacked_area.png
+          Title:  Operating Segment Revenue Mix — 4 Core Franchises (Stacked Area, FY2021A–FY2031E)
+          Source: BAC FY2025 10-K Note 24, Q3 2026 10-Q, internal draft model
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:  Geographic Revenue Disaggregation (Stacked Bar, FY2023A–FY2031E)
+          Source: BAC FY2025 10-K Foreign Operations Note, internal draft model
+
+Figure 05 | chart_05_segment_net_income_roac.png
+          Title:  Operating Segment Net Income & Return on Allocated Capital (9M 2026 Actuals)
+          Source: BAC Q3 2026 Form 10-Q
+
+Figure 06 | chart_06_htm_runoff_repricing_tailwind.png
+          Title:  Held-to-Maturity (HTM) Fixed-Rate Runoff & Mechanical Annual NII Repricing Lift
+          Source: BAC SEC filings, internal draft model
+
+Figure 07 | chart_07_nii_and_nim_trajectory.png
+          Title:  GAAP Net Interest Income ($B) & FTE Net Interest Yield Trajectory vs. 2.30% Target
+          Source: BAC SEC filings, Investor Day, internal draft model
+
+Figure 08 | chart_08_interest_rate_sensitivity.png
+          Title:  Banking Book 12-Month NII Interest Rate Sensitivity (Q3 2026 vs. FY2025)
+          Source: BAC Q3 2026 Form 10-Q Table 41
+
+Figure 09 | chart_09_noninterest_income_mix.png
+          Title:  Core Noninterest Income Disaggregation (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 10 | chart_10_deposit_franchise_and_mix.png
+          Title:  Consolidated Deposit Mix & Loans-to-Deposits Ratio (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 11 | chart_11_loan_growth_and_cre_office.png
+          Title:  Gross Loan Trajectory & Q3 2026 Commercial Real Estate (CRE / Office) Breakdown
+          Source: BAC Q3 2026 Form 10-Q Table 30, internal draft model
+
+Figure 12 | chart_12_credit_quality_provision_nco.png
+          Title:  Credit Provision & Loan Loss Allowance Coverage Ratio (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 13 | chart_13_efficiency_ratio_opex.png
+          Title:  GAAP Noninterest Expense & Efficiency Ratio Trajectory (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 14 | chart_14_eps_and_dps_compounding.png
+          Title:  GAAP Diluted EPS & Common Dividends Per Share Trajectory (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 15 | chart_15_rotce_vs_ke_spread.png
+          Title:  ROTCE Expansion vs. 10.25% Cost of Equity & 16%–18% Investor Day Target
+          Source: BAC SEC filings, Investor Day, internal draft model
+
+Figure 16 | chart_16_tbvps_compounding.png
+          Title:  Tangible Book Value Per Share (TBVPS) & BVPS Trajectory (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 17 | chart_17_cet1_capital_vs_regulatory_min.png
+          Title:  Standardized CET1 Ratio vs. Binding Minimum & 11.0% Operating Floor (FY2021A–FY2031E)
+          Source: BAC Q3 2026 Form 10-Q, internal draft model
+
+Figure 18 | chart_18_capital_return_dividends_buybacks.png
+          Title:  Annual Common Dividends, Share Repurchases & Ending Share Count (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 19 | chart_19_htm_unrealized_loss_pull_to_par.png
+          Title:  HTM Debt Securities Gross Unrealized Loss Pull-to-Par Trajectory (FY2021A–FY2031E)
+          Source: BAC SEC filings, internal draft model
+
+Figure 20 | chart_20_peer_ptbv_vs_rotce_regression.png
+          Title:  U.S. Bank Peer P/TBV vs. ROTCE Regression & BAC Re-Rating Gap
+          Source: Yahoo Finance (2026-11-27), Q3 2026 SEC 10-Qs
+
+Figure 21 | chart_21_peer_forward_pe_and_ptbv.png
+          Title:  U.S. 10-Bank Peer Group Comparison: Forward P/E & P/TBV Multiples
+          Source: Yahoo Finance (2026-11-27), Q3 2026 SEC 10-Qs
+
+Figure 22 | chart_22_scenario_analysis_bear_base_bull.png
+          Title:  Bear / Base / Bull Scenario Analysis: Implied Value, FY27E EPS & ROTCE
+          Source: Internal draft model
+
+Figure 23 | chart_28_dcf_sensitivity_heatmap.png
+          Title:  Excess-Capital Equity DDM 5x5 Sensitivity Heatmap (Ke vs. Terminal Growth g)
+          Source: BAC_Financial_Model_2026-11-30.xlsx
+
+Figure 24 | chart_32_valuation_football_field.png
+          Title:  Multi-Methodology Bank Valuation Football Field ($49.07 Spot vs. $64.00 Target)
+          Source: BAC_Financial_Model_2026-11-30.xlsx
+
+===============================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- SaaS/Industrial charts (ARR cohorts, Gross Margin, Inventory Turns, Industrial EV/EBITDA) omitted as structurally inapplicable to regulated U.S. G-SIB depository banks.
+- Precedent M&A Transactions chart omitted because mega-cap G-SIB M&A is subject to statutory 10% nationwide deposit-cap restrictions (Riegle-Neal Act) and M&A is not an active catalyst.

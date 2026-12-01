@@ -1,0 +1,28 @@
+{
+  "ticker": "KDDIY",
+  "company_name": "KDDI Corporation",
+  "primary_listing": "9433.T",
+  "trading_currency": "JPY",
+  "reporting_currency": "JPY",
+  "adr_ticker": "KDDIY",
+  "secondary_currency": "USD",
+  "adr_ratio": 1.0,
+  "fx_pair": "JPY=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Japan 10Y JGB",
+  "fiscal_year_end": "0331",
+  "as_of_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "Hold",
+    "current_price": 2786.5,
+    "current_price_currency": "JPY",
+    "current_price_adr_usd": 17.52,
+    "target_price": 3000.0,
+    "target_price_currency": "JPY",
+    "target_price_adr_usd": 18.83,
+    "implied_return": 0.0766,
+    "wacc": 0.0626,
+    "terminal_growth": 0.015
+  }
+}

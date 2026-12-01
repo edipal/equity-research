@@ -1,0 +1,992 @@
+{
+  "GSK.L": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-24",
+        "close": 1900.5,
+        "high": 1905.0,
+        "low": 1853.5,
+        "vol": 4718417
+      },
+      {
+        "date": "2026-11-25",
+        "close": 1919.5,
+        "high": 1938.5,
+        "low": 1907.5,
+        "vol": 4713137
+      },
+      {
+        "date": "2026-11-26",
+        "close": 1945.0,
+        "high": 1946.0,
+        "low": 1915.0,
+        "vol": 3738012
+      },
+      {
+        "date": "2026-11-27",
+        "close": 1942.5,
+        "high": 1943.5,
+        "low": 1919.0,
+        "vol": 3045438
+      },
+      {
+        "date": "2026-11-30",
+        "close": NaN,
+        "high": NaN,
+        "low": NaN,
+        "vol": 30739309
+      }
+    ]
+  },
+  "GSK": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 48.57,
+        "high": 48.65,
+        "low": 47.68,
+        "vol": 3058500
+      },
+      {
+        "date": "2026-11-24",
+        "close": 50.07,
+        "high": 50.21,
+        "low": 48.8,
+        "vol": 3388300
+      },
+      {
+        "date": "2026-11-25",
+        "close": 50.76,
+        "high": 51.19,
+        "low": 49.84,
+        "vol": 3758100
+      },
+      {
+        "date": "2026-11-27",
+        "close": 50.95,
+        "high": 51.0,
+        "low": 50.41,
+        "vol": 1240300
+      },
+      {
+        "date": "2026-11-30",
+        "close": 51.03,
+        "high": 51.19,
+        "low": 50.45,
+        "vol": 3859700
+      }
+    ]
+  },
+  "GBPUSD=X": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-25",
+        "close": 1.3112,
+        "high": 1.3116,
+        "low": 1.305,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-26",
+        "close": 1.3113,
+        "high": 1.3123,
+        "low": 1.3097,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-27",
+        "close": 1.3107,
+        "high": 1.3135,
+        "low": 1.3094,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 1.3096,
+        "high": 1.3095,
+        "low": 1.3016,
+        "vol": 0
+      },
+      {
+        "date": "2026-12-01",
+        "close": 1.3058,
+        "high": 1.3059,
+        "low": 1.3039,
+        "vol": 0
+      }
+    ]
+  },
+  "^FTSE": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-24",
+        "close": 10467.0996,
+        "high": 10508.0996,
+        "low": 10436.0996,
+        "vol": 691584300
+      },
+      {
+        "date": "2026-11-25",
+        "close": 10426.9004,
+        "high": 10545.0,
+        "low": 10423.5996,
+        "vol": 717583200
+      },
+      {
+        "date": "2026-11-26",
+        "close": 10609.2998,
+        "high": 10636.5,
+        "low": 10425.4004,
+        "vol": 741218400
+      },
+      {
+        "date": "2026-11-27",
+        "close": 10698.7998,
+        "high": 10714.0996,
+        "low": 10609.2002,
+        "vol": 442521900
+      },
+      {
+        "date": "2026-11-30",
+        "close": 10695.2002,
+        "high": 10750.0,
+        "low": 10689.7998,
+        "vol": 1459251800
+      }
+    ]
+  },
+  "^GSPC": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 7237.1699,
+        "high": 7295.6001,
+        "low": 7152.6602,
+        "vol": 5608530000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 7201.0898,
+        "high": 7223.9502,
+        "low": 7138.9302,
+        "vol": 5244060000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 7182.7798,
+        "high": 7199.3101,
+        "low": 6970.1099,
+        "vol": 5520150000
+      },
+      {
+        "date": "2026-11-27",
+        "close": 7297.4902,
+        "high": 7304.1001,
+        "low": 7211.46,
+        "vol": 2936150000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 7344.73,
+        "high": 7372.7002,
+        "low": 7304.9399,
+        "vol": 4565890000
+      }
+    ]
+  },
+  "^TNX": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 4.918,
+        "high": 4.982,
+        "low": 4.908,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-24",
+        "close": 4.904,
+        "high": 4.92,
+        "low": 4.878,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-25",
+        "close": 4.848,
+        "high": 4.856,
+        "low": 4.801,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-27",
+        "close": 4.936,
+        "high": 4.939,
+        "low": 4.884,
+        "vol": 0
+      },
+      {
+        "date": "2026-11-30",
+        "close": 4.923,
+        "high": 4.984,
+        "low": 4.923,
+        "vol": 0
+      }
+    ]
+  },
+  "AZN.L": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-24",
+        "close": 13932.0,
+        "high": 13941.0,
+        "low": 13580.0,
+        "vol": 1985546
+      },
+      {
+        "date": "2026-11-25",
+        "close": 13926.0,
+        "high": 14146.0,
+        "low": 13926.0,
+        "vol": 1730871
+      },
+      {
+        "date": "2026-11-26",
+        "close": 14010.0,
+        "high": 14089.4033,
+        "low": 13854.0,
+        "vol": 1807206
+      },
+      {
+        "date": "2026-11-27",
+        "close": 13964.0,
+        "high": 14024.0,
+        "low": 13820.0,
+        "vol": 1338953
+      },
+      {
+        "date": "2026-11-30",
+        "close": NaN,
+        "high": NaN,
+        "low": NaN,
+        "vol": 3814842
+      }
+    ]
+  },
+  "SAN.PA": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-24",
+        "close": 93.58,
+        "high": 94.3,
+        "low": 87.75,
+        "vol": 9041843
+      },
+      {
+        "date": "2026-11-25",
+        "close": 98.16,
+        "high": 98.86,
+        "low": 94.805,
+        "vol": 8585410
+      },
+      {
+        "date": "2026-11-26",
+        "close": 98.83,
+        "high": 99.87,
+        "low": 97.54,
+        "vol": 4023674
+      },
+      {
+        "date": "2026-11-27",
+        "close": 97.65,
+        "high": 98.61,
+        "low": 92.2,
+        "vol": 3167893
+      },
+      {
+        "date": "2026-11-30",
+        "close": NaN,
+        "high": NaN,
+        "low": NaN,
+        "vol": 6370186
+      }
+    ]
+  },
+  "SNY": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 46.77,
+        "high": 46.9,
+        "low": 45.99,
+        "vol": 3069900
+      },
+      {
+        "date": "2026-11-24",
+        "close": 51.9,
+        "high": 51.95,
+        "low": 50.29,
+        "vol": 13797500
+      },
+      {
+        "date": "2026-11-25",
+        "close": 54.39,
+        "high": 54.66,
+        "low": 53.47,
+        "vol": 9835400
+      },
+      {
+        "date": "2026-11-27",
+        "close": 53.34,
+        "high": 53.65,
+        "low": 53.04,
+        "vol": 4861000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 53.71,
+        "high": 54.15,
+        "low": 53.16,
+        "vol": 4476700
+      }
+    ]
+  },
+  "NOVN.SW": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-24",
+        "close": 128.6,
+        "high": 128.84,
+        "low": 126.72,
+        "vol": 2470152
+      },
+      {
+        "date": "2026-11-25",
+        "close": 128.1,
+        "high": 130.0,
+        "low": 127.4,
+        "vol": 2421834
+      },
+      {
+        "date": "2026-11-26",
+        "close": 128.24,
+        "high": 128.98,
+        "low": 127.78,
+        "vol": 1682702
+      },
+      {
+        "date": "2026-11-27",
+        "close": 128.5,
+        "high": 129.02,
+        "low": 127.28,
+        "vol": 2227151
+      },
+      {
+        "date": "2026-11-30",
+        "close": 125.74,
+        "high": 127.32,
+        "low": 124.76,
+        "vol": 6593538
+      }
+    ]
+  },
+  "NVS": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 151.94,
+        "high": 152.56,
+        "low": 150.65,
+        "vol": 1564200
+      },
+      {
+        "date": "2026-11-24",
+        "close": 154.41,
+        "high": 155.05,
+        "low": 152.42,
+        "vol": 1481100
+      },
+      {
+        "date": "2026-11-25",
+        "close": 155.29,
+        "high": 156.28,
+        "low": 153.46,
+        "vol": 1823200
+      },
+      {
+        "date": "2026-11-27",
+        "close": 154.08,
+        "high": 154.4,
+        "low": 153.34,
+        "vol": 1203600
+      },
+      {
+        "date": "2026-11-30",
+        "close": 150.6,
+        "high": 151.2,
+        "low": 148.87,
+        "vol": 2636400
+      }
+    ]
+  },
+  "ROG.SW": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": []
+  },
+  "MRK": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 135.47,
+        "high": 136.22,
+        "low": 133.94,
+        "vol": 9462200
+      },
+      {
+        "date": "2026-11-24",
+        "close": 141.57,
+        "high": 142.08,
+        "low": 134.01,
+        "vol": 14671000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 140.29,
+        "high": 142.27,
+        "low": 138.3,
+        "vol": 12609400
+      },
+      {
+        "date": "2026-11-27",
+        "close": 141.32,
+        "high": 142.04,
+        "low": 140.4,
+        "vol": 6113800
+      },
+      {
+        "date": "2026-11-30",
+        "close": 142.16,
+        "high": 143.39,
+        "low": 139.32,
+        "vol": 28708600
+      }
+    ]
+  },
+  "BMY": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 59.84,
+        "high": 60.18,
+        "low": 58.53,
+        "vol": 10538000
+      },
+      {
+        "date": "2026-11-24",
+        "close": 62.02,
+        "high": 62.09,
+        "low": 59.69,
+        "vol": 12244000
+      },
+      {
+        "date": "2026-11-25",
+        "close": 61.56,
+        "high": 62.38,
+        "low": 61.14,
+        "vol": 8406300
+      },
+      {
+        "date": "2026-11-27",
+        "close": 61.12,
+        "high": 61.82,
+        "low": 60.99,
+        "vol": 8354700
+      },
+      {
+        "date": "2026-11-30",
+        "close": 62.15,
+        "high": 62.39,
+        "low": 60.65,
+        "vol": 21964700
+      }
+    ]
+  },
+  "PFE": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 27.4,
+        "high": 27.68,
+        "low": 27.31,
+        "vol": 28847900
+      },
+      {
+        "date": "2026-11-24",
+        "close": 28.46,
+        "high": 28.6,
+        "low": 27.38,
+        "vol": 31080400
+      },
+      {
+        "date": "2026-11-25",
+        "close": 28.46,
+        "high": 28.67,
+        "low": 28.09,
+        "vol": 27143400
+      },
+      {
+        "date": "2026-11-27",
+        "close": 28.52,
+        "high": 28.59,
+        "low": 28.33,
+        "vol": 11151900
+      },
+      {
+        "date": "2026-11-30",
+        "close": 28.59,
+        "high": 28.68,
+        "low": 28.21,
+        "vol": 39381500
+      }
+    ]
+  },
+  "GILD": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 170.59,
+        "high": 171.34,
+        "low": 166.98,
+        "vol": 6643900
+      },
+      {
+        "date": "2026-11-24",
+        "close": 178.29,
+        "high": 179.68,
+        "low": 171.14,
+        "vol": 9269700
+      },
+      {
+        "date": "2026-11-25",
+        "close": 176.74,
+        "high": 179.06,
+        "low": 176.03,
+        "vol": 6200700
+      },
+      {
+        "date": "2026-11-27",
+        "close": 177.0,
+        "high": 177.75,
+        "low": 174.01,
+        "vol": 3040100
+      },
+      {
+        "date": "2026-11-30",
+        "close": 175.06,
+        "high": 177.8,
+        "low": 173.75,
+        "vol": 12814100
+      }
+    ]
+  },
+  "ABBV": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 288.45,
+        "high": 291.07,
+        "low": 284.45,
+        "vol": 6740600
+      },
+      {
+        "date": "2026-11-24",
+        "close": 300.28,
+        "high": 301.0,
+        "low": 288.7,
+        "vol": 5923900
+      },
+      {
+        "date": "2026-11-25",
+        "close": 294.48,
+        "high": 302.98,
+        "low": 293.65,
+        "vol": 6163300
+      },
+      {
+        "date": "2026-11-27",
+        "close": 291.88,
+        "high": 293.23,
+        "low": 289.49,
+        "vol": 4160800
+      },
+      {
+        "date": "2026-11-30",
+        "close": 291.1,
+        "high": 294.47,
+        "low": 287.94,
+        "vol": 11579500
+      }
+    ]
+  },
+  "JNJ": {
+    "currency": null,
+    "shortName": null,
+    "marketCap": null,
+    "enterpriseValue": null,
+    "sharesOutstanding": null,
+    "beta": null,
+    "trailingPE": null,
+    "forwardPE": null,
+    "enterpriseToRevenue": null,
+    "enterpriseToEbitda": null,
+    "dividendYield": null,
+    "dividendRate": null,
+    "totalRevenue": null,
+    "ebitda": null,
+    "totalCash": null,
+    "totalDebt": null,
+    "fiftyTwoWeekLow": null,
+    "fiftyTwoWeekHigh": null,
+    "last_closes": [
+      {
+        "date": "2026-11-23",
+        "close": 268.71,
+        "high": 271.0483,
+        "low": 266.0333,
+        "vol": 9914600
+      },
+      {
+        "date": "2026-11-24",
+        "close": 276.46,
+        "high": 276.85,
+        "low": 268.08,
+        "vol": 7312500
+      },
+      {
+        "date": "2026-11-25",
+        "close": 273.94,
+        "high": 279.88,
+        "low": 273.45,
+        "vol": 9054600
+      },
+      {
+        "date": "2026-11-27",
+        "close": 275.51,
+        "high": 276.92,
+        "low": 272.62,
+        "vol": 3271000
+      },
+      {
+        "date": "2026-11-30",
+        "close": 270.96,
+        "high": 276.59,
+        "low": 270.71,
+        "vol": 13927800
+      }
+    ]
+  }
+}

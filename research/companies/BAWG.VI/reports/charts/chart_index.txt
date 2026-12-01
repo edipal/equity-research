@@ -1,0 +1,36 @@
+BAWAG GROUP AG (VIE: BG.VI / BAWG.VI) — INSTITUTIONAL CHART SUITE INDEX
+Date Stamp: 2026-11-30 | Market Anchor: 2026-11-27 (€152.90) | Rating: HOLD (€165.00 PT, +7.9%)
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 24 (All 300 DPI PNGs verified via PIL)
+===============================================================================================
+Filename                                   | Section                      | Resolution  | Title
+-----------------------------------------------------------------------------------------------
+chart_01_stock_performance.png             | Page 1 / Executive Summary   | 2590x1651   | BG.VI 24M Stock Price & Relative Performance [Source: yfinance Vienna Stock Exchange daily closes through Nov 27, 2026]
+chart_02_revenue_profit_trajectory.png     | Financial Analysis           | 2352x1369   | Operating Income & Net Profit Trajectory [Source: BAWAG Group Audited Annual Reports FY2022–FY2025; Analyst Model (FY26E–FY30E)]
+chart_03_segment_revenues.png              | Business Model & Revenue Drivers | 2483x1369   | Core Revenues by Operating Segment [Source: BAWAG Group Audited Annual Reports (IFRS 8); Analyst Model]
+chart_04_geographic_revenues.png           | Business Model & M&A         | 2319x1369   | Geographic Core Revenue Diversification [Source: BAWAG Annual Reports FY2022–FY2025 (Note Country Revenues); Analyst Model]
+chart_05_cir_efficiency.png                | Operating Efficiency & Moat  | 2458x1342   | Cost-to-Income Ratio & Operating Expenses [Source: BAWAG Annual Reports & Q3 2026 Pres; EBA Risk Dashboard (EU Bank Avg); Analyst Model]
+chart_06_nim_iba_evolution.png             | Margin & NII Analysis        | 2471x1342   | Net Interest Margin & Interest-Bearing Assets [Source: BAWAG Annual Reports & Q3 2026 Presentation; Analyst Model]
+chart_07_loan_mix_segment_returns.png      | Segment Deep-Dive            | 2548x1284   | Customer Loan Mix & Segment Returns (9M 2026A) [Source: BAWAG Q3 2026 Results Presentation (Oct 19, 2026), pp. 5, 9–10]
+chart_08_cre_derisking.png                 | Asset Quality & CRE Risk     | 2428x1316   | CRE Portfolio Structural De-Risking (FY22–Q3'26) [Source: BAWAG FY2022–FY2025 & Q3 2026 Presentations (p. 11; US Office <20bps of Total Assets)]
+chart_09_risk_costs_npl.png                | Asset Quality & Credit Cycle | 2471x1342   | Credit Risk Costs & NPL Ratio Trajectory [Source: BAWAG Annual Reports FY2022–FY2025 & Q3 2026 PR; EBA EU Bank NPL Avg; Analyst Model]
+chart_10_regulatory_charges.png            | Regulatory & Fiscal Risks    | 2334x1207   | Regulatory Charges & Austrian Bank Levy [Source: BAWAG Annual Reports FY2022–FY2025 & FY2026 Guidance (-€48M); Analyst Model]
+chart_11_balance_sheet_funding.png         | Balance Sheet & Liquidity    | 2590x1351   | Balance Sheet Asset & Funding Mix (Q3 2026A) [Source: BAWAG Q3 2026 Presentation (Oct 19, 2026), p. 6]
+chart_12_cet1_capital_trajectory.png       | Regulatory Capital           | 2458x1342   | CET1 Capital Ratio vs. Target & MDA Trigger [Source: BAWAG Annual Reports & Q3 2026 Pres; Analyst Standalone Model (Excl. PTSB)]
+chart_13_ptsb_cet1_bridge.png              | M&A & Capital Allocation     | 2368x1315   | PTSB Acquisition Self-Funding CET1 Bridge [Source: BAWAG Q3 2026 Presentation (Oct 19, 2026), p. 4 (~450 bps CET1 impact)]
+chart_14_rotce_vs_ke.png                   | Profitability & Value Creation | 2337x1342   | RoTCE vs. Management Floor & Cost of Equity [Source: BAWAG Annual Reports & Q3 2026 PR; Analyst Model (Ke = 9.83%)]
+chart_15_tbvps_eps_dps.png                 | Per-Share Compounding        | 2462x1342   | TBVPS, Diluted EPS & DPS Compounding [Source: BAWAG Annual Reports; Analyst Model]
+chart_16_capital_returns_shares.png        | Capital Allocation           | 2420x1315   | Capital Returns & Share Count Reduction [Source: BAWAG Annual Reports FY2022–FY2025 & Q3 2026 PR; Analyst Standalone Model]
+chart_17_scenario_comparison.png           | Scenario Analysis            | 2715x1284   | Bear / Base / Bull Scenario Comparison [Source: Analyst Financial Model (Scenarios Case 1, 2, 3)]
+chart_18_ddm_value_bridge.png              | Valuation — DDM              | 2392x1315   | Excess-Capital DDM Equity Value Bridge [Source: Analyst Financial Model (DCF Tab, Base Case)]
+chart_19_residual_income_bridge.png        | Valuation — Residual Income  | 2441x1315   | Residual Income Equity Value Bridge [Source: Analyst Financial Model (DCF Tab Section 4, Base Case)]
+chart_20_ddm_sensitivity_heatmap.png       | Valuation Sensitivity        | 2053x1342   | DDM 5x5 Sensitivity Heatmap (Ke vs. g) [Source: Analyst Financial Model (DCF Tab Table 5A; Base = €188.74)]
+chart_21_ri_sensitivity_heatmap.png        | Valuation Sensitivity        | 2175x1342   | Residual Income 5x5 Sensitivity Heatmap [Source: Analyst Financial Model (DCF Tab Table 5B; Base = €144.30)]
+chart_22_peer_ptbv_rotce_regression.png    | Comparable Companies         | 2376x1396   | European Bank P/TBV vs. RoTCE Regression [Source: yfinance live closes (Nov 27, 2026); Analyst Comparable Companies Tab]
+chart_23_peer_multiples_bars.png           | Comparable Companies         | 2607x1463   | European Bank Peer P/E & P/TBV Benchmarking [Source: yfinance live closes (Nov 27, 2026); Analyst Model]
+chart_24_valuation_football_field.png      | Valuation Summary            | 2862x1431   | Valuation Football Field Summary [Source: Analyst Financial Model (Valuation Summary Tab); yfinance Nov 27, 2026]
+===============================================================================================
+DISCLOSURE-DRIVEN OMISSIONS: BAWAG Group AG does not separately disclose standalone customer cohort
+LTV/CAC, churn, or SaaS net dollar retention metrics; accordingly, bank-native operating, asset quality,
+CRE de-risking, Basel IV CET1 capital, PTSB M&A bridge, and European bank P/TBV vs. RoTCE regression
+charts are presented in place of industrial/SaaS charts.

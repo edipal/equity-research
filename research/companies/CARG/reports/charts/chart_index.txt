@@ -1,0 +1,36 @@
+CARGURUS, INC. (NASDAQ: CARG) — INSTITUTIONAL CHART INDEX
+Generated: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI
+Total Generated Charts: 24
+==========================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Figure 1 - 2-Year Stock Performance vs. S&P 500 | Section: Page 1 Summary | Size: 2668x1449px (365 KB) | Source: Yahoo Finance (2026-11-27)
+02. chart_02_revenue_and_growth.png | Figure 2 - Revenue & YoY Growth | Section: Financial Analysis | Size: 2669x1449px (267 KB) | Source: FY2025 10-K & Financial Model
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Monetization Stream (Core Priority) | Section: Financial Analysis | Size: 2668x1508px (214 KB) | Source: Revenue Model Tab
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Core Priority) | Section: Financial Analysis | Size: 2669x1508px (243 KB) | Source: FY2025 10-K Note 14 & Revenue Model
+05. chart_05_paying_dealers_growth.png | Figure 5 - Paying Dealer Expansion | Section: Company & KPIs | Size: 2695x1389px (189 KB) | Source: FY2025 10-K & Revenue Model
+06. chart_06_qarsd_expansion.png | Figure 6 - QARSD Expansion Trajectory | Section: Company & KPIs | Size: 2807x1389px (303 KB) | Source: FY2025 10-K & Revenue Model
+07. chart_07_consumer_traffic_engagement.png | Figure 7 - Consumer Audience & Traffic Moat | Section: Company Overview | Size: 2610x1389px (208 KB) | Source: FY2025 10-K & Q3 2026 10-Q
+08. chart_08_caroffer_exit_inflection.png | Figure 8 - CarOffer Exit Earnings Inflection | Section: Company History & Financials | Size: 2710x1419px (184 KB) | Source: FY2025 10-K Note 3 & IS
+09. chart_09_gross_margin_evolution.png | Figure 9 - Gross Profit & Gross Margin | Section: Financial Analysis | Size: 2668x1389px (217 KB) | Source: Income Statement Tab
+10. chart_10_opex_structure_leverage.png | Figure 10 - Operating Expense Leverage | Section: Financial Analysis | Size: 2691x1419px (230 KB) | Source: Income Statement Tab
+11. chart_11_ebit_and_adj_ebitda_margins.png | Figure 11 - GAAP vs. Non-GAAP Margin Inflection | Section: Financial Analysis | Size: 2683x1419px (308 KB) | Source: Income Statement Tab
+12. chart_12_free_cash_flow_and_sbc.png | Figure 12 - Free Cash Flow & Post-SBC FCF | Section: Financial Analysis | Size: 2797x1419px (199 KB) | Source: Cash Flow Statement Tab
+13. chart_13_buyback_share_shrink.png | Figure 13 - Share Repurchases & Float Shrink | Section: Capital Allocation | Size: 2668x1419px (298 KB) | Source: Cash Flow & Income Statement
+14. chart_14_eps_compounding.png | Figure 14 - Continuing Ops GAAP EPS Compounding | Section: Financial Analysis | Size: 2712x1359px (188 KB) | Source: Income Statement Tab
+15. chart_15_balance_sheet_net_cash.png | Figure 15 - Zero-Debt Net Cash Balance Sheet | Section: Financial Analysis | Size: 2668x1359px (210 KB) | Source: Balance Sheet Tab
+16. chart_16_tam_sam_som_opportunity.png | Figure 16 - TAM / SAM / SOM Market Opportunity | Section: Market Opportunity | Size: 2735x1330px (200 KB) | Source: Task 1 Research & Model
+17. chart_17_bear_base_bull_revenue_ebit.png | Figure 17 - Bear/Base/Bull Operating Scenarios | Section: Scenario Analysis | Size: 2842x1388px (314 KB) | Source: Scenarios Tab
+18. chart_18_ownership_voting_structure.png | Figure 18 - Dual-Class Ownership & Voting Control | Section: Corporate Governance | Size: 2574x1358px (244 KB) | Source: 2026 DEF 14A & Q3 2026 10-Q
+19. chart_28_dcf_sensitivity_heatmap.png | Figure 28 - DCF 5x5 Sensitivity Heatmap (Core Priority) | Section: Valuation Analysis | Size: 2435x1566px (235 KB) | Source: DCF Tab
+20. chart_29_dcf_value_bridge_waterfall.png | Figure 29 - DCF Enterprise-to-Equity Value Waterfall | Section: Valuation Analysis | Size: 2668x1418px (172 KB) | Source: DCF Tab
+21. chart_30_comps_growth_vs_multiple.png | Figure 30 - Comps Valuation vs. EBITDA Margin Scatter | Section: Valuation Analysis | Size: 2591x1448px (191 KB) | Source: Comparable Companies Tab
+22. chart_31_comps_valuation_multiples.png | Figure 31 - Peer Multiples Benchmark Bar Chart | Section: Valuation Analysis | Size: 2846x1478px (221 KB) | Source: Comparable Companies Tab
+23. chart_32_valuation_football_field.png | Figure 32 - Valuation Football Field (Core Priority) | Section: Valuation Analysis | Size: 2812x1508px (220 KB) | Source: Valuation Summary Tab
+24. chart_33_scenario_implied_prices.png | Figure 33 - Scenario Implied Price Targets | Section: Valuation Analysis | Size: 2636x1389px (184 KB) | Source: Valuation Summary Tab
+
+==========================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Cohort Retention / LTV-CAC Curves: CarGurus does not disclose dealer cohort retention or CAC payback in SEC filings [UNSOURCED].
+- Debt Maturity Schedule: Omitted because CarGurus carries $0.0M funded debt (undrawn $200M revolver matures Aug 6, 2031).
+- Inventory Turnover / DIO Chart: Omitted because CarOffer (digital wholesale) was abandoned Dec 31, 2025 ($0 inventory on Q3 2026 BS).

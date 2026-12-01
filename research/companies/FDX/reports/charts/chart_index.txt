@@ -1,0 +1,33 @@
+FEDEX CORPORATION (NYSE: FDX) — INSTITUTIONAL CHART INDEX
+Date Stamp: 2026-11-30 | Resolution: 300 DPI | Total Generated Charts: 22
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+==========================================================================================
+
+GENERATED CHARTS:
+  01. chart_01_stock_price_performance.png           | Page 1 Summary                       | 2729x1388px (408 KB) | Yahoo Finance (2026-11-30) & Valuation Summary
+  02. chart_02_revenue_and_growth.png                | Financial Performance                | 2732x1447px (273 KB) | Income Statement tab
+  03. chart_03_revenue_by_product_stacked_area.png   | Financial Performance (Core Priority) | 2733x1506px (253 KB) | Revenue Model tab
+  04. chart_04_revenue_by_geography_stacked_bar.png  | Financial Performance (Core Priority) | 2733x1477px (242 KB) | Revenue Model tab
+  05. chart_05_post_spin_service_mix.png             | Company 101 — Products & Services    | 2847x1477px (275 KB) | Q3 CY2026 Form 10-Q Note 9
+  06. chart_06_transformation_milestones.png         | Company 101 — History & Strategy     | 2818x1300px (198 KB) | SEC Filings & 2026 Investor Day
+  07. chart_07_operating_margin_bridge.png           | Financial Performance                | 2733x1417px (315 KB) | Income Statement tab & Investor Day
+  08. chart_08_segment_margin_comparison.png         | Financial Performance                | 2615x1417px (205 KB) | Recast 8-K & Q3 CY26 Earnings Release
+  09. chart_09_cost_structure_evolution.png          | Financial Analysis — Cost Drivers    | 2733x1417px (257 KB) | Income Statement tab
+  10. chart_10_capex_intensity_collapse.png          | Financial Analysis — Cash Flow       | 2733x1417px (292 KB) | Cash Flow Statement tab
+  11. chart_11_fcf_and_conversion.png                | Financial Analysis — Cash Flow       | 2733x1447px (212 KB) | Cash Flow Statement tab
+  12. chart_12_eps_and_buyback_accretion.png         | Financial Analysis — Earnings        | 2732x1417px (286 KB) | Income Statement tab
+  13. chart_13_capital_allocation_waterfall.png      | Balance Sheet & Capital Allocation   | 2733x1417px (174 KB) | Balance Sheet tab & Q3 10-Q
+  14. chart_14_scenario_comparison_rev_ebit.png      | Scenario Analysis                    | 2842x1348px (321 KB) | Scenarios tab (Cases 1-3)
+  15. chart_15_tam_and_sam_positioning.png           | Market Opportunity (TAM)             | 2615x1358px (209 KB) | Task 1 Industry Research [ASSUMPTION]
+  16. chart_16_competitive_margin_vs_ev_ebitda.png   | Competitive & Valuation Analysis     | 2674x1477px (192 KB) | Comparable Companies tab
+  17. chart_17_peer_multiples_ev_ebitda.png          | Valuation — Comps                    | 2737x1417px (171 KB) | Comparable Companies tab
+  18. chart_18_peer_multiples_fwd_pe_fcf.png         | Valuation — Comps                    | 2851x1377px (243 KB) | Comparable Companies tab
+  19. chart_19_balance_sheet_leverage_leases.png     | Balance Sheet & Credit               | 2733x1447px (264 KB) | Balance Sheet tab
+  20. chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF (Core Priority)      | 2639x1566px (276 KB) | DCF tab (Rows 63-68)
+  21. chart_29_dcf_ev_to_equity_bridge.png           | Valuation — DCF                      | 2792x1447px (183 KB) | DCF tab (Rows 44-58)
+  22. chart_32_valuation_football_field.png          | Valuation Summary (Core Priority)    | 2792x1566px (299 KB) | Valuation Summary tab
+
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+  - Customer Cohort Retention / ARR / LTV-CAC charts: Omitted (not applicable to parcel integrator; undisclosed in 10-K).
+  - Private Funding / R&D Intensity charts: Omitted (mature public carrier; R&D not separately disclosed on GAAP IS).
+  - Precedent M&A Multiples chart: Omitted (0% valuation weight; $81B EV global integrator is not a takeover candidate).

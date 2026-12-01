@@ -1,0 +1,684 @@
+XML
+9
+R1.htm
+IDEA: XBRL DOCUMENT
+v3.25.2
+Document and Entity Information
+Sep. 29, 2025
+Document Information [Line Items]
+Document Type
+8-K
+Amendment Flag
+false
+Document Period End Date
+Sep. 29, 2025
+Entity Registrant Name
+Comcast Corporation
+Entity Central Index Key
+0001166691
+Entity Incorporation, State or Country Code
+PA
+Entity File Number
+001-32871
+Entity Tax Identification Number
+27-0000798
+Entity Address, Address Line One
+One Comcast Center
+Entity Address, City or Town
+Philadelphia
+Entity Address, State or Province
+PA
+Entity Address, Postal Zip Code
+19103-2838
+City Area Code
+215
+Local Phone Number
+286-1700
+Written Communications
+false
+Soliciting Material
+false
+Pre-commencement Tender Offer
+false
+Pre-commencement Issuer Tender Offer
+false
+Entity Emerging Growth Company
+false
+Class A Common Stock [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+Class A Common Stock, $0.01 par value
+Trading Symbol
+CMCSA
+Security Exchange Name
+NASDAQ
+0.250% Notes Due 2027 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+0.250% Notes due 2027
+Trading Symbol
+CMCS27
+Security Exchange Name
+NASDAQ
+1.500% Notes Due 2029 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+1.500% Notes due 2029
+Trading Symbol
+CMCS29
+Security Exchange Name
+NASDAQ
+0.750% Notes Due 2032 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+0.750% Notes due 2032
+Trading Symbol
+CMCS32
+Security Exchange Name
+NASDAQ
+1.875% Notes Due 2036 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+1.875% Notes due 2036
+Trading Symbol
+CMCS36
+Security Exchange Name
+NASDAQ
+1.250% Notes Due 2040 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+1.250% Notes due 2040
+Trading Symbol
+CMCS40
+Security Exchange Name
+NASDAQ
+5.50% Notes Due 2029 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+5.50% Notes due 2029
+Trading Symbol
+CCGBP29
+Security Exchange Name
+NYSE
+2.0% Exchangeable Subordinated Debentures Due 2029 [Member]
+Document Information [Line Items]
+Title of 12(b) Security
+2.0% Exchangeable Subordinated Debentures due 2029
+Trading Symbol
+CCZ
+Security Exchange Name
+NYSE
+Notes 0.000 percent Due 2026
+Document Information [Line Items]
+Title of 12(b) Security
+0.000% Notes due 2026
+Trading Symbol
+CMCS26
+Security Exchange Name
+NASDAQ
+Notes 0.0250 percent Due 2029
+Document Information [Line Items]
+Title of 12(b) Security
+0.250% Notes due 2029
+Trading Symbol
+CMCS29A
+Security Exchange Name
+NASDAQ
+Notes 3.250 percent due 2032
+Document Information [Line Items]
+Title of 12(b) Security
+3.250% Notes due 2032
+Trading Symbol
+CMCS32A
+Security Exchange Name
+NASDAQ
+Notes 3.550 percent due 2036
+Document Information [Line Items]
+Title of 12(b) Security
+3.550% Notes due 2036
+Trading Symbol
+CMCS36A
+Security Exchange Name
+NASDAQ
+Notes 5.250 percent due 2040
+Document Information [Line Items]
+Title of 12(b) Security
+5.250% Notes due 2040
+Trading Symbol
+CMCS40A
+Security Exchange Name
+NASDAQ
+X
+- Definition
+Boolean flag that is true when the XBRL content amends previously-filed or accepted submission.
++ References
+No definition available.
++ Details
+Name:
+dei_AmendmentFlag
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:booleanItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Area code of city
++ References
+No definition available.
++ Details
+Name:
+dei_CityAreaCode
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:normalizedStringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Line items represent financial concepts included in a table. These concepts are used to disclose reportable information associated with domain members defined in one or many axes to the table.
++ References
+No definition available.
++ Details
+Name:
+dei_DocumentInformationLineItems
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:stringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+For the EDGAR submission types of Form 8-K: the date of the report, the date of the earliest event reported; for the EDGAR submission types of Form N-1A: the filing date; for all other submission types: the end of the reporting or transition period. The format of the date is YYYY-MM-DD.
++ References
+No definition available.
++ Details
+Name:
+dei_DocumentPeriodEndDate
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:dateItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+The type of document being provided (such as 10-K, 10-Q, 485BPOS, etc). The document type is limited to the same value as the supporting SEC submission type, or the word 'Other'.
++ References
+No definition available.
++ Details
+Name:
+dei_DocumentType
+Namespace Prefix:
+dei_
+Data Type:
+dei:submissionTypeItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Address Line 1 such as Attn, Building Name, Street Name
++ References
+No definition available.
++ Details
+Name:
+dei_EntityAddressAddressLine1
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:normalizedStringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Name of the City or Town
++ References
+No definition available.
++ Details
+Name:
+dei_EntityAddressCityOrTown
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:normalizedStringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Code for the postal or zip code
++ References
+No definition available.
++ Details
+Name:
+dei_EntityAddressPostalZipCode
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:normalizedStringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Name of the state or province.
++ References
+No definition available.
++ Details
+Name:
+dei_EntityAddressStateOrProvince
+Namespace Prefix:
+dei_
+Data Type:
+dei:stateOrProvinceItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+A unique 10-digit SEC-issued value to identify entities that have filed disclosures with the SEC. It is commonly abbreviated as CIK.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 12
+-Subsection b-2
++ Details
+Name:
+dei_EntityCentralIndexKey
+Namespace Prefix:
+dei_
+Data Type:
+dei:centralIndexKeyItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Indicate if registrant meets the emerging growth company criteria.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 12
+-Subsection b-2
++ Details
+Name:
+dei_EntityEmergingGrowthCompany
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:booleanItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Commission file number. The field allows up to 17 characters. The prefix may contain 1-3 digits, the sequence number may contain 1-8 digits, the optional suffix may contain 1-4 characters, and the fields are separated with a hyphen.
++ References
+No definition available.
++ Details
+Name:
+dei_EntityFileNumber
+Namespace Prefix:
+dei_
+Data Type:
+dei:fileNumberItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Two-character EDGAR code representing the state or country of incorporation.
++ References
+No definition available.
++ Details
+Name:
+dei_EntityIncorporationStateCountryCode
+Namespace Prefix:
+dei_
+Data Type:
+dei:edgarStateCountryItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+The exact name of the entity filing the report as specified in its charter, which is required by forms filed with the SEC.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 12
+-Subsection b-2
++ Details
+Name:
+dei_EntityRegistrantName
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:normalizedStringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+The Tax Identification Number (TIN), also known as an Employer Identification Number (EIN), is a unique 9-digit value assigned by the IRS.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 12
+-Subsection b-2
++ Details
+Name:
+dei_EntityTaxIdentificationNumber
+Namespace Prefix:
+dei_
+Data Type:
+dei:employerIdItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Local phone number for entity.
++ References
+No definition available.
++ Details
+Name:
+dei_LocalPhoneNumber
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:normalizedStringItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 13e-4(c) under the Exchange Act.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 13e
+-Subsection 4c
++ Details
+Name:
+dei_PreCommencementIssuerTenderOffer
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:booleanItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as pre-commencement communications pursuant to Rule 14d-2(b) under the Exchange Act.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 14d
+-Subsection 2b
++ Details
+Name:
+dei_PreCommencementTenderOffer
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:booleanItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Title of a 12(b) registered security.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 12
+-Subsection b
++ Details
+Name:
+dei_Security12bTitle
+Namespace Prefix:
+dei_
+Data Type:
+dei:securityTitleItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Name of the Exchange on which a security is registered.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 12
+-Subsection d1-1
++ Details
+Name:
+dei_SecurityExchangeName
+Namespace Prefix:
+dei_
+Data Type:
+dei:edgarExchangeCodeItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as soliciting material pursuant to Rule 14a-12 under the Exchange Act.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Exchange Act
+-Number 240
+-Section 14a
+-Subsection 12
++ Details
+Name:
+dei_SolicitingMaterial
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:booleanItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Trading symbol of an instrument as listed on an exchange.
++ References
+No definition available.
++ Details
+Name:
+dei_TradingSymbol
+Namespace Prefix:
+dei_
+Data Type:
+dei:tradingSymbolItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Definition
+Boolean flag that is true when the Form 8-K filing is intended to satisfy the filing obligation of the registrant as written communications pursuant to Rule 425 under the Securities Act.
++ References
+Reference 1: http://www.xbrl.org/2003/role/presentationRef
+-Publisher SEC
+-Name Securities Act
+-Number 230
+-Section 425
++ Details
+Name:
+dei_WrittenCommunications
+Namespace Prefix:
+dei_
+Data Type:
+xbrli:booleanItemType
+Balance Type:
+na
+Period Type:
+duration
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=us-gaap_CommonClassAMember
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes0.250percentDue2027Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes1.500percentDue2029Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes0.750percentdue2032Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes1.875percentdue2036Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes1.250percentdue2040Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes5.50PercentDue2029Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_ExchangeableSubordinatedDebentures2.0PercentDue2029Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes0000PercentDue2026Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes0250PercentDue2029Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes3.250PercentDue2032Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes3.550PercentDue2036Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:
+X
+- Details
+Name:
+us-gaap_StatementClassOfStockAxis=cmcsa_Notes5.250PercentDue2040Member
+Namespace Prefix:
+Data Type:
+na
+Balance Type:
+Period Type:

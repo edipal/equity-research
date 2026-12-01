@@ -1,0 +1,2241 @@
+## 1. XBRL FULL HISTORICAL TABLE (FY2022-FY2026 & Q1 FY26/FY27)
+
+Metric                                  FY2022      FY2023      FY2024      FY2025      FY2026      Q1FY26      Q1FY27
+----------------------------------------------------------------------------------------------------------------------
+Revenues                                     -           -           -           -           -           -           -
+CostOfGoodsAndServicesSold                   -           -           -           -           -           -           -
+GrossProfit                                  -           -           -           -           -           -           -
+DemandCreation                               -           -           -           -           -           -           -
+SGandA                                       -           -           -           -           -           -           -
+OperatingIncome                              -           -           -           -           -           -           -
+InterestNet                                  -           -           -           -           -           -           -
+OtherIncomeExpenseNet                        -           -           -           -           -           -           -
+PretaxIncome                                 -           -           -           -           -           -           -
+IncomeTax                                    -           -           -           -           -           -           -
+NetIncome                                    -           -           -           -           -           -           -
+EPSBasic                                     -           -           -           -           -           -           -
+EPSDiluted                                   -           -           -           -           -           -           -
+SharesBasic                                  -           -           -           -           -           -           -
+SharesDiluted                                -           -           -           -           -           -           -
+DividendsPerShare                            -           -           -           -           -           -           -
+Depreciation                                 -           -           -           -           -           -           -
+SBC                                          -           -           -           -           -           -           -
+CFO                                          -           -           -           -           -           -           -
+CapEx                                        -           -           -           -           -           -           -
+DividendsPaid                                -           -           -           -           -           -           -
+ShareRepurchases                             -           -           -           -           -           -           -
+Cash                                         -           -           -           -           -           -           -
+ShortTermInvestments                         -           -           -           -           -           -           -
+AccountsReceivable                           -           -           -           -           -           -           -
+Inventory                                    -           -           -           -           -           -           -
+PrepaidOtherCurrent                          -           -           -           -           -           -           -
+CurrentAssets                                -           -           -           -           -           -           -
+PPE                                          -           -           -           -           -           -           -
+ROUAssets                                    -           -           -           -           -           -           -
+Intangibles                                  -           -           -           -           -           -           -
+Goodwill                                     -           -           -           -           -           -           -
+DeferredTaxOtherNonCurrentAssets             -           -           -           -           -           -           -
+TotalAssets                                  -           -           -           -           -           -           -
+CurrentDebt                                  -           -           -           -           -           -           -
+NotesPayable                                 -           -           -           -           -           -           -
+AccountsPayable                              -           -           -           -           -           -           -
+CurrentLeaseLiab                             -           -           -           -           -           -           -
+AccruedLiabilities                           -           -           -           -           -           -           -
+IncomeTaxesPayable                           -           -           -           -           -           -           -
+CurrentLiabilities                           -           -           -           -           -           -           -
+LongTermDebt                                 -           -           -           -           -           -           -
+LongTermLeaseLiab                            -           -           -           -           -           -           -
+DeferredTaxOtherNonCurrentLiab               -           -           -           -           -           -           -
+TotalLiabilities                             -           -           -           -           -           -           -
+StockholdersEquity                           -           -           -           -           -           -           -
+RetainedEarnings                             -           -           -           -           -           -           -
+AOCI                                         -           -           -           -           -           -           -
+CapitalInExcess                              -           -           -           -           -           -           -
+
+
+## 2. FY2026 10-K STATEMENTS (IS, BS, CF, EQUITY)
+
+=== 10K_20260531.txt line 3063 (CONSOLIDATED STATEMENTS OF INCOME) ===
+: Calculated as Net income before Interest (income) expense, net and Income tax expense in the Consolidated Statements of Income and total NIKE, Inc. EBIT divided by total NIKE, Inc. Revenues in the Consolidated Statements of Income, respectively. Total NIKE, Inc. EBIT and EBIT margin calculations in fiscal 2026, 2025 and 2024 are as follows:
+YEAR ENDED MAY 31,
+(Dollars in millions)
+2026
+2025
+2024
+Net income
+$
+3,108
+$
+3,219
+$
+5,700
+Add: Interest (income) expense, net
+(50)
+(107)
+(161)
+Add: Income tax expense
+792
+666
+1,000
+EBIT
+$
+3,850
+$
+3,778
+$
+6,539
+Total NIKE, Inc. Revenues
+46,398
+46,309
+51,362
+Net income margin
+6.7%
+7.0%
+11.1%
+EBIT margin
+8.3%
+8.2%
+12.7%
+Return on Invested Capital ("ROIC")
+: Represents a performance measure that management believes is useful information in understanding the Company's ability to effectively manage invested capital. Our ROIC calculation as of May 31, 2026 and 2025 is as follows:
+FOR THE TRAILING FOUR QUARTERS ENDED
+(Dollars in millions)
+MAY 31, 2026
+MAY 31, 2025
+Numerator
+Net income
+$
+3,108
+$
+3,219
+Add: Interest (income) expense, net
+(50)
+(107)
+Add: Income tax expense
+792
+666
+EBIT
+3,850
+3,778
+Income tax adjustment
+(1)
+(782)
+(645)
+Earnings before interest and after taxes
+$
+3,068
+$
+3,133
+AVERAGE FOR THE TRAILING FIVE QUARTERS ENDED
+(Dollars in millions)
+MAY 31, 2026
+MAY 31, 2025
+Denominator
+Total debt
+(2)
+$
+11,113
+$
+11,814
+Add: Shareholders' equity
+13,944
+13,926
+Less: Cash and equivalents and Short-term investments
+8,631
+10,236
+Total invested capital
+$
+16,426
+$
+15,504
+ROIC
+18.7%
+20.2%
+=== 10K_20260531.txt line 5277 (CONSOLIDATED BALANCE SHEETS) ===
+We have audited the accompanying consolidated balance sheets of NIKE, Inc. and its subsidiaries (the "Company") as of May 31, 2026 and 2025, and the related consolidated statements of income, of comprehensive income, of shareholders' equity and of cash flows for each of the three years in the period ended May 31, 2026, including the related notes (collectively referred to as the "consolidated financial statements"). We also have audited the Company's internal control over financial reporting as of May 31, 2026, based on criteria established in
+Internal Control - Integrated Framework
+(2013) issued by the Committee of Sponsoring Organizations of the Treadway Commission (COSO).
+In our opinion, the consolidated financial statements referred to above present fairly, in all material respects, the financial position of the Company as of May 31, 2026 and 2025, and the results of its operations and its cash flows for each of the three years in the period ended May 31, 2026 in conformity with accounting principles generally accepted in the United States of America. Also in our opinion, the Company maintained, in all material respects, effective internal control over financial reporting as of May 31, 2026, based on criteria established in
+Internal Control - Integrated Framework
+(2013) issued by the COSO.
+Basis for Opinions
+The Company's management is responsible for these consolidated financial statements, for maintaining effective internal control over financial reporting, and for its assessment of the effectiveness of internal control over financial reporting, included in the accompanying Management’s Annual Report on Internal Control over Financial Reporting. Our responsibility is to express opinions on the Company’s consolidated financial statements and on the Company's internal control over financial reporting based on our audits. We are a public accounting firm registered with the Public Company Accounting Oversight Board (United States) (PCAOB) and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audits to obtain reasonable assurance about whether the consolidated financial statements are free of material misstatement, whether due to error or fraud, and whether effective internal control over financial reporting was maintained in all material respects.
+Our audits of the consolidated financial statements included performing procedures to assess the risks of material misstatement of the consolidated financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the consolidated financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the consolidated financial statements. Our audit of internal control over financial reporting included obtaining an understanding of internal control over financial reporting, assessing the risk that a material weakness exists, and testing and evaluating the design and operating effectiveness of internal control based on the assessed risk. Our audits also included performing such other procedures as we considered necessary in the circumstances. We believe that our audits provide a reasonable basis for our opinions.
+Definition and Limitations of Internal Control over Financial Reporting
+A company’s internal control over financial reporting is a process designed to provide reasonable assurance regarding the reliability of financial reporting and the preparation of financial statements for external purposes in accordance with generally accepted accounting principles. A company’s internal control over financial reporting includes those policies and procedures that (i) pertain to the maintenance of records that, in reasonable detail, accurately and fairly reflect the transactions and dispositions of the assets of the company; (ii) provide reasonable assurance that transactions are recorded as necessary to permit preparation of financial statements in accordance with generally accepted accounting principles, and that receipts and expenditures of the company are being made only in accordance with authorizations of management and directors of the company; and (iii) provide reasonable assurance regarding prevention or timely detection of unauthorized acquisition, use, or disposition of the company’s assets that could have a material effect on the financial statements.
+Because of its inherent limitations, internal control over financial reporting may not prevent or detect misstatements. Also, projections of any evaluation of effectiveness to future periods are subject to the risk that controls may become inadequate because of changes in conditions, or that the degree of compliance with the policies or procedures may deteriorate.
+2026 FORM 10-K
+53
+Table of Contents
+Critical Audit Matters
+The critical audit matter communicated below is a matter arising from the current period audit of the consolidated financial statements that was communicated or required to be communicated to the audit committee and that (i) relates to accounts or disclosures that are material to the consolidated financial statements and (ii) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the consolidated financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate opinion on the critical audit matter or on the accounts or disclosures to which it relates.
+Accounting for Income Taxes
+As described in Notes 1 and 7 to the consolidated financial statements, the Company is subject to taxation in the United States, as well as various state and foreign jurisdictions. The Company accounts for income taxes using the asset and liability method. This approach requires the recognition of deferred tax assets and liabilities for the expected future tax consequences of temporary differences between the carrying amounts and the tax basis of assets and liabilities. As disclosed by management, the determination of the provision for income taxes by management requires significant judgment, the use of estimates, and the interpretation and application of complex tax laws. Furthermore, as part of determining its provision for income taxes, management evaluates the probability a tax position will be effectively sustained and the appropriateness of the amount recognized for uncertain tax positions based on factors including changes in facts or circumstances, changes in tax law, settled audit issues and new audit activity. The Company recognizes a tax benefit from uncertain tax positions in the consolidated financial statements only when it is more likely than not the position will be sustained upon examination by relevant tax authorities. The majority of the total gross unrecognized tax benefits are long-term in nature and included within deferred income taxes and other liabilities on the consolidated balance sheets. The Company recorded income tax expense of $792 million for the year ended May 31, 2026. As of May 31, 2026, total gross unrecognized tax benefits, excluding related interest and penalties, were $953 million, of which $742 million would affect the Company's effective tax rate if recognized in future periods.
+The principal considerations for our determination that performing procedures relating to the accounting for income taxes is a critical audit matter are (i) the significant judgment by management when determining the provision for income taxes and interpreting and applying complex tax laws as it relates to determining the provision for income taxes and uncertain tax positions; (ii) a high degree of auditor judgment and effort in performing procedures and evaluating audit evidence related to management’s interpretation and application of complex tax laws as it relates to the determination of the provision for income taxes and the assessment of whether tax positions are more likely than not to be sustained; and (iii) the audit effort involved the use of professionals with specialized skill and knowledge.
+Addressing the matter involved performing procedures and evaluating audit evidence in connection with forming our overall opinion on the consolidated financial statements. These procedures included testing the effectiveness of controls relating to income taxes. These procedures also included, among others (i) testing the provision for income taxes, which included the effective tax rate reconciliation and assessing management’s interpretation and application of complex tax laws; (ii) evaluating the completeness of management’s identification of uncertain tax positions by considering changes in facts or circumstances, changes in and compliance with tax laws, settled audit issues, new authoritative cases, or new audit activity, where applicable; and (iii) for certain tax positions, evaluating management’s assessment of the technical merits of the tax positions by obtaining and inspecting third party income tax documentation. Professionals with specialized skill and knowledge were used to assist in evaluating (i) changes in and compliance with the tax laws; (ii) management’s interpretation and application of certain complex tax laws as it relates to the determination of the provision for income taxes; and (iii) the reasonableness of management's assessment of whether certain tax positions are more likely than not of being sustained.
+/s/
+PricewaterhouseCoopers LLP
+Portland, Oregon
+July 15, 2026
+We have served as the Company's auditor since 1974.
+2026 FORM 10-K
+54
+Table of Contents
+NIKE, INC.
+CONSOLIDATED STATEMENTS OF INCOME
+YEAR ENDED MAY 31,
+(In millions, except per share data)
+2026
+2025
+2024
+Revenues
+$
+46,398
+$
+46,309
+$
+51,362
+Cost of sales
+26,487
+26,519
+28,475
+Gross profit
+19,911
+19,790
+22,887
+Demand creation expense
+4,754
+4,689
+4,285
+Operating overhead expense
+11,360
+11,399
+12,291
+Total selling and administrative expense
+16,114
+16,088
+16,576
+Interest (income) expense, net
+(
+50
+)
+(
+107
+)
+(
+161
+)
+Other (income) expense, net
+(
+53
+)
+(
+76
+)
+(
+228
+)
+Income before income taxes
+3,900
+3,885
+6,700
+Income tax expense
+792
+666
+1,000
+NET INCOME
+$
+3,108
+=== 10K_20260531.txt line 6257 (CONSOLIDATED STATEMENTS OF CASH FLOWS) ===
+The Company uses derivative financial instruments to reduce its exposure to changes in foreign currency exchange rates and interest rates. All derivatives are recorded at fair value on the Consolidated Balance Sheets and changes in the fair value of derivative financial instruments are either recognized in Accumulated other comprehensive income (loss), Long-term debt or Net income depending on the nature of the underlying exposure, whether the derivative is formally designated as a hedge and, if designated, the extent to which the hedge is effective. The Company classifies the cash flows at settlement from derivatives in the same category as the cash flows from the related hedged items. For undesignated hedges, designated cash flow hedges and fair value hedges, this is primarily within the Cash provided (used) by operations component of the Consolidated Statements of Cash Flows. For designated net investment hedges, this is within the Cash provided (used) by investing activities component of the Consolidated Statements of Cash Flows.
+Refer to Note 12 — Risk Management and Derivatives for additional information on the Company's risk management program and derivatives.
+2026 FORM 10-K
+65
+Table of Contents
+STOCK-BASED COMPENSATION
+The Company accounts for stock-based compensation by estimating the fair value, net of estimated forfeitures, of equity awards and recognizing the related expense as Cost of sales or Operating overhead expense, as applicable, in the Consolidated Statements of Income on a straight-line basis over the vesting period. Substantially all awards vest ratably over
+four years
+of continued employment, with stock options expiring
+10
+years from the date of grant. Substantially all performance-based restricted stock units vest based on the Company's achievement of certain performance criteria throughout the
+three-year
+performance period and continued employment through the vesting date. The fair value of options, stock appreciation rights and employees' purchase rights under the employee stock purchase plans ("ESPPs") is determined using the Black-Scholes option pricing model. The fair value of restricted stock and time-vesting restricted stock units is established by the market price on the date of grant. The fair value of performance-based restricted stock units is estimated as of the grant date using a Monte Carlo simulation.
+Refer to Note 9 — Common Stock and Stock-Based Compensation for additional information on the Company's stock-based compensation programs.
+INCOME TAXES
+The Company accounts for income taxes using the asset and liability method. This approach requires the recognition of deferred tax assets and liabilities for the expected future tax consequences of temporary differences between the carrying amounts and the tax basis of assets and liabilities. The Company records a valuation allowance to reduce deferred tax assets to the amount management believes is more likely than not to be realized. Realization of deferred tax assets is dependent on future taxable earnings and is therefore uncertain. At least quarterly, the Company assesses taxable income in prior carryback periods, the scheduled reversal of deferred tax liabilities, projected future taxable income and available tax planning strategies. The Company uses forecasts of taxable income and considers foreign tax credit utilization in making this assessment of realization, which are inherently uncertain and can result in variation between estimated and actual results. To the extent the Company believes that recovery is not likely, a valuation allowance is established against the net deferred tax asset, which increases the Company's income tax expense in the period when such determination is made.
+The Company recognizes a tax benefit from uncertain tax positions in the consolidated financial statements only when it is more likely than not the position will be sustained upon examination by relevant tax authorities. The Company recognizes interest and penalties related to income tax matters in Income tax expense.
+Refer to Note 7 — Income Taxes for additional information.
+EARNINGS PER SHARE
+Basic earnings per common share is calculated by dividing Net income by the weighted average number of common shares outstanding during the year. Diluted earnings per common share is calculated by adjusting weighted average outstanding shares, assuming conversion of all potentially dilutive stock options and awards.
+RECENT ACCOUNTING PRONOUNCEMENTS
+In December 2023, the Financial Accounting Standards Board (the "FASB") issued Accounting Standards Update ("ASU") 2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures, which includes amendments that further enhance income tax disclosures, primarily through standardization and disaggregation of rate reconciliation categories and income taxes paid by jurisdiction. The Company adopted this ASU in fiscal 2026 and the related disclosures are included in Note 7 — Income Taxes. The amendments were effective for the Company's annual periods beginning June 1, 2025 and have been applied prospectively.
+In November 2024, the FASB issued ASU 2024-03, Income Statement—Reporting Comprehensive Income—Expense Disaggregation Disclosures (Subtopic 220-40): Disaggregation of Income Statement Expenses, which requires disclosure about the types of costs and expenses included in certain expense captions presented on the income statement. The new disclosure requirements are effective for the Company's annual periods beginning June 1, 2027, and interim periods beginning June 1, 2028, with early adoption permitted, and may be applied either prospectively or retrospectively. The Company is currently evaluating the ASU to determine its impact on the Company's disclosures.
+In November 2025, the FASB issued ASU 2025-09, Derivatives and Hedging (Topic 815): Hedge Accounting Improvements, which includes amendments to more closely align hedge accounting with the economics of an entity’s risk management activities. The amendments are effective for the Company’s annual periods beginning June 1, 2027 and interim periods within those fiscal years, with early adoption permitted, and should be applied prospectively. The Company is currently evaluating the ASU to determine its impact on the Company’s financial statements and related disclosures.
+2026 FORM 10-K
+66
+Table of Contents
+NOTE 2 — PROPERTY, PLANT AND EQUIPMENT
+Property, plant and equipment, net included the following:
+MAY 31,
+(Dollars in millions)
+2026
+2025
+Land and improvements
+$
+333
+$
+334
+Buildings
+3,589
+3,510
+Machinery and equipment
+3,027
+2,954
+Internal-use software
+1,832
+1,693
+Leasehold improvements
+2,114
+2,037
+Construction in process
+427
+404
+Total property, plant and equipment, gross
+11,322
+10,932
+Less accumulated depreciation and amortization
+6,526
+6,104
+TOTAL PROPERTY, PLANT AND EQUIPMENT, NET
+$
+4,796
+$
+4,828
+NOTE 3 — ACCRUED LIABILITIES
+Accrued liabilities included the following:
+MAY 31,
+(Dollars in millions)
+2026
+2025
+Sales-related reserves
+$
+1,589
+$
+1,834
+Compensation and benefits, excluding taxes
+1,569
+1,245
+Dividends payable
+618
+598
+Other
+2,316
+2,239
+TOTAL ACCRUED LIABILITIES
+$
+6,092
+$
+5,916
+2026 FORM 10-K
+67
+Table of Contents
+NOTE 4 — FAIR VALUE MEASUREMENTS
+The following tables present information about the Company's financial assets measured at fair value on a recurring basis as of May 31, 2026 and 2025, and indicate the level in the fair value hierarchy in which the Company classifies the fair value measurement.
+MAY 31, 2026
+(Dollars in millions)
+ASSETS AT FAIR VALUE
+CASH AND EQUIVALENTS
+SHORT-TERM INVESTMENTS
+Cash
+$
+1,719
+$
+1,719
+$
+—
+Level 1:
+U.S. Treasury securities
+769
+2
+
+
+## 3. FY2024 10-K STATEMENTS (FOR FY2022-FY2024 HISTORY)
+
+=== 10K_20240531.txt line 4851 (CONSOLIDATED STATEMENTS OF INCOME) ===
+Non-Functional Currency Denominated Monetary Assets and Liabilities — Our global subsidiaries have various assets and liabilities, primarily receivables and payables, including intercompany receivables and payables, denominated in currencies other than their functional currencies. These balance sheet items are subject to remeasurement which may create fluctuations in Other (income) expense, net within our Consolidated Statements of Income.
+MANAGING TRANSACTIONAL EXPOSURES
+Transactional exposures are managed on a portfolio basis within our foreign currency risk management program. We manage these exposures by taking advantage of natural offsets and currency correlations that exist within the portfolio and may also elect to use currency forward and option contracts to hedge the remaining effect of exchange rate fluctuations on probable forecasted future cash flows, including certain product cost exposures, non-functional currency denominated external sales and other costs described above. Generally, these are accounted for as cash flow hedges.
+Certain currency forward contracts used to manage the foreign exchange exposure of non-functional currency denominated monetary assets and liabilities subject to remeasurement are not formally designated as hedging instruments. Accordingly, changes in fair value of these instruments are recognized in Other (income) expense, net and are intended to offset the foreign currency impact of the remeasurement of the related non-functional currency denominated asset or liability being hedged.
+2024 FORM 10-K
+45
+Table of Contents
+TRANSLATIONAL EXPOSURES
+Many of our foreign subsidiaries operate in functional currencies other than the U.S. Dollar. Fluctuations in currency exchange rates create volatility in our reported results as we are required to translate the balance sheets, operational results and cash flows of these subsidiaries into U.S. Dollars for consolidated reporting. The translation of foreign subsidiaries' non-U.S. Dollar denominated balance sheets into U.S. Dollars for consolidated reporting results in a cumulative translation adjustment to Accumulated other comprehensive income (loss) within Shareholders' equity. In the translation of our Consolidated Statements of Income, a weaker U.S. Dollar in relation to foreign functional currencies benefits our consolidated earnings whereas a stronger U.S. Dollar reduces our consolidated earnings. The impact of foreign exchange rate fluctuations on the translation of our consolidated Revenues was a detriment of approximately $141 million for the year ended May 31, 2024. The impact of foreign exchange rate fluctuations on the translation of our Income before income taxes was a benefit of approximately $48 million for the year ended May 31, 2024.
+MANAGING TRANSLATIONAL EXPOSURES
+To minimize the impact of translating foreign currency denominated revenues and expenses into U.S. Dollars for consolidated reporting, certain foreign subsidiaries use excess cash to purchase U.S. Dollar denominated available-for-sale investments. The variable future cash flows associated with the purchase and subsequent sale of these U.S. Dollar denominated investments at non-U.S. Dollar functional currency subsidiaries creates a foreign currency exposure that qualifies for hedge accounting under U.S. GAAP. We utilize forward contracts and/or options to mitigate the variability of the forecasted future purchases and sales of these U.S. Dollar investments. The combination of the purchase and sale of the U.S. Dollar investment and the hedging instrument has the effect of partially offsetting the year-over-year foreign currency translation impact on net earnings in the period the investments are sold. Hedges of the purchase of U.S. Dollar denominated available-for-sale investments are accounted for as cash flow hedges.
+We estimate the combination of translation of foreign currency-denominated profits from our international businesses and the year-over-year change in foreign currency related gains and losses included in Other (income) expense, net had an unfavorable impact of approximately $68 million on our Income before income taxes for the year ended May 31, 2024.
+NET INVESTMENTS IN FOREIGN SUBSIDIARIES
+We are also exposed to the impact of foreign exchange fluctuations on our investments in wholly-owned foreign subsidiaries denominated in a currency other than the U.S. Dollar, which could adversely impact the U.S. Dollar value of these investments and therefore the value of future repatriated earnings. We have, in the past, hedged and may, in the future, hedge net investment positions in certain foreign subsidiaries to mitigate the effects of foreign exchange fluctuations on these net investments. These hedges are accounted for as net investment hedges in accordance with U.S. GAAP. There were no outstanding net investment hedges as of May 31, 2024 and 2023. There were no cash flows from net investment hedge settlements for the years ended May 31, 2024, 2023 and 2022.
+LIQUIDITY AND CAPITAL RESOURCES
+CASH FLOW ACTIVITY
+Cash provided (used) by operations was an inflow of $7,429 million for fiscal 2024, compared to $5,841 million for fiscal 2023. Net income, adjusted for non-cash items, generated $6,713 million of operating cash inflow for fiscal 2024, compared to $6,354 million for fiscal 2023. The net change in working capital and other assets and liabilities resulted in an increase to Cash provided (used) by operations of $716 million for fiscal 2024 compared to a decrease of $513 million for fiscal 2023. For fiscal 2024, the favorable net change in working capital compared to the prior year was primarily impacted by favorable changes to Inventories due to reduced inventory purchases and improved lead times, partially offset by unfavorable changes to Accounts receivable due to the timing of wholesale shipments.
+Cash provided (used) by investing activities was an inflow of $894 million for fiscal 2024, compared to an inflow of $564 million for fiscal 2023, primarily driven by the net change in short-term investments (including sales, maturities and purchases). For fiscal 2024, the net change in short-term investments resulted in a cash inflow of $1,721 million compared to a cash inflow of $1,481 million for fiscal 2023.
+Cash provided (used) by financing activities was an outflow of $5,888 million for fiscal 2024 compared to an outflow of $7,447 million for fiscal 2023. The decreased outflow in fiscal 2024 was driven by lower share repurchases of $4,250 million for fiscal 2024 compared to $5,480 million for fiscal 2023, partially offset by higher dividend payments of $2,169 million for fiscal 2024 compared to $2,012 million for fiscal 2023.
+2024 FORM 10-K
+46
+Table of Contents
+In fiscal 2024, we purchased a total of 41.4 million shares of NIKE's Class B Common Stock for $4.3 billion (an average price of $102.72 per share) under the four-year, $18 billion share repurchase plan authorized by the Board of Directors in June 2022. As of May 31, 2024, we had repurchased 84.9 million shares at a cost of approximately $9.1 billion (an average price of $106.65 per share) under this program. We continue to expect funding of share repurchases will come from operating cash flows. The timing and the amount of share repurchases will be dictated by our capital needs and stock market conditions.
+CAPITAL RESOURCES
+On July 21, 2022, we filed a shelf registration statement (the "Shelf") with the U.S. Securities and Exchange Commission (the "SEC") which permits us to issue an unlimited amount of debt securities from time to time. The Shelf expires on July 21, 2025.
+On March 11, 2022, we entered into a five-year committed credit facility agreement with a syndicate of banks which provides for up to $2 billion of borrowings, with the option to increase borrowings up to $3 billion in total with lender approval. The facility matures on March 11, 2027, with options to extend the maturity date up to an additional two years. Refer to Note 5 — Short-Term Borrowings and Credit Lines for additional information.
+On March 8, 2024, we entered into a 364-day committed credit facility agreement with a syndicate of banks which provides for up to $1 billion of borrowings, with the option to increase borrowings up to $1.5 billion in total with lender approval. The facility matures on March 7, 2025, with an option to extend the maturity date an additional 364 days. This facility replaces the prior $1 billion 364-day credit facility agreement entered into on March 10, 2023, which matured on March 8, 2024. Refer to Note 5 — Short-Term Borrowings and Credit Lines for additional information.
+We currently have long-term debt ratings of AA- and A1 from Standard and Poor's Corporation and Moody's Investor Services, respectively. As it relates to our committed credit facilities entered into on March 11, 2022 and March 8, 2024, if our long-term debt ratings were to decline, the facility fees and interest rates would increase. Conversely, if our long-term debt ratings were to improve, the facility fees and interest rates would decrease. Changes in our long-term debt ratings would not trigger acceleration of maturity of any then-outstanding borrowings or any future borrowings under the committed credit facilities. Under these facilities, we have agreed to various covenants. These covenants include limits on the disposal of assets and the amount of debt secured by liens we may incur. In the event we were to have any borrowings outstanding under these facilities, failed to meet any covenant and were unable to obtain a waiver from a majority of the banks in the applicable syndicate, any borrowings would become immediately due and payable. As of May 31, 2024, we were in full compliance with each of these covenants, and we believe it is unlikely we will fail to meet any of these covenants in the foreseeable future.
+Liquidity is also provided by our $3 billion commercial paper program. As of and for the fiscal years ended May 31, 2024 and 2023, we did not have any borrowings outstanding under our $3 billion program. We may issue commercial paper or other debt securities depending on general corporate needs.
+To date, we have not experienced difficulty accessing the capital or credit markets; however, future volatility may increase costs associated with issuing commercial paper or other debt instruments or affect our ability to access those markets.
+As of May 31, 2024, we had Cash and equivalents and Short-term investments totaling $11.6 billion, primarily consisting of commercial paper, corporate notes, deposits held at major banks, money market funds, U.S. Treasury obligations and other investment grade fixed-income securities. Our fixed-income investments are exposed to both credit and interest rate risk. All of our investments are investment grade to minimize our credit risk. While individual securities have varying durations, as of May 31, 2024, the weighted-average days to maturity of our cash equivalents and short-term investments portfolio was 65 days.
+We believe that existing Cash and equivalents, Short-term investments and cash generated by operations, together with access to external sources of funds as described above, will be sufficient to meet our domestic and foreign capital needs in the foreseeable future.
+Our material cash requirements as of May 31, 2024, were as follows:
+•
+Debt Obligations — Refer to Note 5 — Short-Term Borrowings and Credit Lines and Note 6 — Long-Term Debt in the accompanying Notes to the Consolidated Financial Statements for additional information.
+•
+Operating Leases — Refer to Note 17 — Leases in the accompanying Notes to the Consolidated Financial Statements for additional information.
+2024 FORM 10-K
+47
+Table of Contents
+•
+Endorsement Contracts — As of May 31, 2024, we had endorsement contract obligations of $10.6 billion, with $1.7 billion payable within 12 months, representing approximate amounts of base compensation and minimum guaranteed royalty fees we are obligated to pay athlete, public figure, sport team and league endorsers of our products. Actual payments under some contracts may be higher than these amounts as these contracts provide for bonuses to be paid to the endorsers based upon athletic achievements and/or royalties on product sales in future periods. Actual payments under some contracts may also be lower as these contracts include provisions for reduced payments if athletic performance declines in future periods. In addition to the cash payments, we are obligated to furnish our endorsers with NIKE product for their use. It is not possible to determine how much we will spend on this product on an annual basis as the amount of product provided to the endorsers will depend on many factors and the contracts generally do not stipulate a minimum amount of cash to be spent on the product.
+•
+Product Purchase Obligations — As of May 31, 2024, we had product purchase obligations of $5.7 billion, all of which are payable within the next 12 months. Product purchase obligations represent agreements (including open purchase orders) to purchase products in the ordinary course of business that are enforceable and legally binding and specify all significant terms. We generally order product at least four to five months in advance of sale based primarily on advanced orders received from external wholesale customers and internal orders from our direct to consumer operations. In some cases, prices are subject to change throughout the production process.
+•
+Other Purchase Obligations — As of May 31, 2024, we had $3.5 billion of other purchase obligations, with $1.9 billion payable within the next 12 months. Other purchase obligations primarily include technology investments, construction, service and marketing commitments, including marketing commitments associated with endorsement contracts, made in the ordinary course of business. The amounts represent the minimum payments required by legally binding contracts and agreements that specify all significant terms, and may include open purchase orders for non-product purchases.
+In addition to the above, we have long-term obligations for uncertain tax positions and various post-retirement benefits for which we are not able to reasonably estimate when cash payments will occur. Refer to Note 7 — Income Taxes and Note 11 — Benefit Plans in the accompanying Notes to the Consolidated Financial Statements for additional information related to uncertain tax positions and post-retirement benefits, respectively.
+As a part of the transition tax related to the Tax Cuts and Jobs Act, as of May 31, 2024, we had $483 million in estimated future cash payments, with $215 million payable within the next 12 months. These amounts represent the transition tax on deemed repatriation of undistributed earnings of foreign subsidiaries, which are reflected net of foreign tax credits we utilized.
+Refer to Note 16 — Commitments and Contingencies in the accompanying Notes to the Consolidated Financial Statements for additional information related to our off-balance sheet arrangements, bank guarantees and letters of credit.
+OFF-BALANCE SHEET ARRANGEMENTS
+As of May 31, 2024, we did not have any off-balance sheet arrangements that have, or are reasonably likely to have, a material effect on our current and future financial condition, results of operations, liquidity, capital expenditures or capital resources. In connection with various contracts and agreements, we routinely provide indemnification relating to the enforceability of intellectual property rights, coverage for legal issues that arise and other items where we are acting as the guarantor. Currently, we have several such agreements in place. Based on our historical experience and the estimated probability of future loss, we have determined that the fair value of such indemnification is not material to our financial position or results of operations.
+NEW ACCOUNTING PRONOUNCEMENTS
+Refer to Note 1 — Summary of Significant Accounting Policies within the accompanying Notes to the Consolidated Financial Statements for recently adopted and issued accounting standards.
+CRITICAL ACCOUNTING ESTIMATES
+Our previous discussion and analysis of our financial condition and results of operations are based upon our Consolidated Financial Statements, which have been prepared in accordance with U.S. GAAP. The preparation of these financial statements requires us to make estimates and judgments that affect the reported amounts of assets, liabilities, revenues and expenses and related disclosure of contingent assets and liabilities. Note 1 — Summary of Significant Accounting Policies in the accompanying Notes to the Consolidated Financial Statements describes the significant accounting policies and methods used in the preparation of our Consolidated Financial Statements.
+We believe the assumptions and judgments involved in the accounting estimates described below have the greatest potential impact on our Consolidated Financial Statements, so we consider these to be our critical accounting estimates. Management has reviewed and discussed these critical accounting estimates with the Audit & Finance Committee of the Board of Directors.
+2024 FORM 10-K
+48
+Table of Contents
+Because of the uncertainty inherent in these matters, actual results could differ from the estimates we use in the preparation of our Consolidated Financial Statements. Within the context of these critical accounting estimates, we are not currently aware of any reasonably likely events or circumstances that would result in materially different amounts being reported.
+SALES-RELATED RESERVES
+Provisions for anticipated sales returns consist of both contractual return rights and discretionary authorized returns. Provisions for post-invoice sales discounts consist of both contractual programs and discretionary discounts that are expected to be granted at a later date.
+Estimates of discretionary authorized returns, discounts and claims are based on (1) historical rates, (2) specific identification of outstanding returns not yet received from customers and outstanding discounts and claims and (3) estimated returns, discounts and claims expected but not yet finalized with customers. Actual returns, discounts and claims in any future period are inherently uncertain and may differ from estimates recorded. If actual or expected future returns, discounts or claims were significantly different than reserves established, a reduction or increase to net revenues would be recorded in the period in which such determination was made.
+Refer to Note 14 — Revenues in the accompanying Notes to the Consolidated Financial Statements for additional information.
+INVENTORY RESERVES
+We make ongoing estimates relating to the net realizable value of inventories based upon our assumptions about future demand and market conditions. If we estimate the net realizable value of our inventory is less than the cost of the inventory, we record a reserve equal to the difference between the cost of the inventory and the estimated net realizable value. This reserve is recorded as a charge to Cost of sales. If changes in market conditions result in reductions to the estimated net realizable value of our inventory below our previous estimate, we would increase our reserve in the period in which we made such a determination.
+HEDGE ACCOUNTING FOR DERIVATIVES
+We use derivative contracts to hedge certain anticipated foreign currency and interest rate transactions as well as certain non-functional currency monetary assets and liabilities. When the specific criteria to qualify for hedge accounting has been met, changes in the fair value of contracts hedging probable forecasted future cash flows are recorded in Accumulated other comprehensive income (loss), rather than Net income, until the underlying hedged transaction affects Net income. In most cases, this results in gains and losses on hedge derivatives being released from Accumulated other comprehensive income (loss) into Net income sometime after the maturity of the derivative. One of the criteria for this accounting treatment is that the notional value of these derivative contracts should not be in excess of the designated amount of anticipated transactions. By their very nature, our estimates of anticipated transactions may fluctuate over time and may ultimately vary from actual transactions. When the designated amount of anticipated or actual transactions decline below hedged levels, or if it is no longer probable a forecasted transaction will occur by the end of the originally specified time period or within an additional two-month period of time thereafter, we reclassify the cumulative change in fair value of the over-hedged portion of the related hedge contract from Accumulated other comprehensive income (loss) to Other (income) expense, net during the quarter in which the decrease occurs. In rare circumstances, the additional period of time may exceed two months due to extenuating circumstances related to the nature of the forecasted transaction that are outside our control or influence.
+Refer to Note 12 — Risk Management and Derivatives in the accompanying Notes to the Consolidated Financial Statements for additional information.
+INCOME TAXES
+We are subject to taxation in the United States, as well as various state and foreign jurisdictions. The determination of our provision for income taxes requires significant judgment, the use of estimates and the interpretation and application of complex tax laws. On an interim basis, we estimate our effective tax rate for the full fiscal year. This estimated annual effective tax rate is then applied to the year-to-date Income before income taxes excluding infrequently occurring or unusual items, to determine the year-to-date Income tax expense. The income tax effects of infrequent or unusual items are recognized in the interim period in which they occur. As the fiscal year progresses, we continually refine our estimate based upon actual events and earnings by jurisdiction during the year. This continual estimation process periodically results in a change to our expected effective tax rate for the fiscal year. When this occurs, we adjust the income tax provision during the quarter in which the change in estimate occurs.
+On a quarterly basis, we evaluate the probability a tax position will be effectively sustained and the appropriateness of the amount recognized for uncertain tax positions based on factors including changes in facts or circumstances, changes in tax law, settled audit issues and new audit activity. Changes in our assessment may result in the recognition of a tax benefit or an
+2024 FORM 10-K
+49
+Table of Contents
+additional charge to the tax provision in the period our assessment changes. We recognize interest and penalties related to income tax matters in Income tax expense.
+Refer to Note 7 — Income Taxes in the accompanying Notes to the Consolidated Financial Statements for additional information.
+OTHER CONTINGENCIES
+In the ordinary course of business, we are subject to various legal proceedings, claims and government investigations related to our business, products and actions of our employees and representatives, including contractual and employment relationships, product liability, antitrust, customs, tax, intellectual property and other matters. We record contingent liabilities resulting from claims against us when a loss is assessed to be probable and the amount of the loss is reasonably estimable. Assessing probability of loss and estimating probable losses requires analysis of multiple factors, including in some cases judgments about the potential actions of third-party claimants and courts. Recorded contingent liabilities are based on the best information available and actual losses in any future period are inherently uncertain. If future adjustments to estimated probable future losses or actual losses exceed our recorded liability for such claims, we would record additional charges during the period in which the actual loss or change in estimate occurred. In addition to contingent liabilities recorded for probable losses, we disclose contingent liabilities when there is a reasonable possibility the ultimate loss will materially exceed the recorded liability.
+Refer to Note 16 — Commitments and Contingencies in the accompanying Notes to the Consolidated Financial Statements for additional information.
+2024 FORM 10-K
+50
+Table of Contents
+ITEM 7A. QUANTITATIVE AND QUALITATIVE DISCLOSURES ABOUT MARKET RISK
+In the normal course of business and consistent with established policies and procedures, we employ a variety of financial instruments to manage exposure to fluctuations in the value of foreign currencies and interest rates. It is our policy to utilize these financial instruments only where necessary to finance our business and manage such exposures; we do not enter into these transactions for trading or speculative purposes.
+We are exposed to foreign currency fluctuations, primarily as a result of our international sales, product sourcing and funding activities. Our foreign exchange risk management program is intended to lessen both the positive and negative effects of currency fluctuations on our consolidated results of operations, financial position and cash flows. We use forward and option contracts to hedge certain anticipated, but not yet firmly committed, transactions as well as certain firm commitments and the related receivables and payables, including third-party and intercompany transactions. Where exposures are hedged, our program has the effect of delaying the impact of exchange rate movements on our Consolidated Financial Statements.
+The timing for hedging exposures, as well as the type and duration of the hedge instruments employed, are guided by our hedging policies and determined based upon the nature of the exposure and prevailing market conditions. Typically, the Company may enter into hedge contracts starting 12 to 24 months in advance of the forecasted transaction and may place incremental hedges up to 100% of the exposure by the time the forecasted transaction occurs. The majority of derivatives outstanding as of May 31, 2024, are designated as foreign currency cash flow hedges, primarily for Euro/U.S. Dollar, British Pound/Euro, Chinese Yuan/U.S. Dollar, and Japanese Yen/U.S. Dollar currency pairs. Refer to Note 12 — Risk Management and Derivatives in the accompanying Notes to the Consolidated Financial Statements for additional information.
+Our earnings are also exposed to movements in short- and long-term market interest rates. Our objective in managing this interest rate exposure is to limit the impact of interest rate changes on earnings and cash flows and to reduce overall borrowing costs. To achieve these objectives, we maintain a mix of commercial paper, bank loans, and fixed-rate debt of varying maturities and have entered into receive-fixed, pay-variable interest rate swaps for a portion of our fixed-rate debt.
+MARKET RISK MEASUREMENT
+We monitor foreign exchange risk, interest rate risk and related derivatives using a variety of techniques including a review of market value, sensitivity analysis and Value-at-Risk ("VaR"). Our market-sensitive derivative and other financial instruments are foreign currency forward contracts, foreign currency option contracts, interest rate swaps, intercompany loans denominated in non-functional currencies and fixed interest rate U.S. Dollar denominated debt.
+We use VaR to monitor the foreign exchange risk of our foreign currency forward and foreign currency option derivative instruments only. The VaR determines the maximum potential one-day loss in the fair value of these foreign exchange rate-sensitive financial instruments. The VaR model estimates assume normal market conditions and a 95% confidence level. There are various modeling techniques that can be used in the VaR computation. Our computations are based on interrelationships between currencies and interest rates (a "variance/co-variance" technique). These interrelationships are a function of foreign exchange currency market changes and interest rate changes over the preceding one-year period. The value of foreign currency options does not change on a one-to-one basis with changes in the underlying currency rate. We adjust the potential loss in option value for the estimated sensitivity (the "delta" and "gamma") to changes in the underlying currency rate. This calculation reflects the impact of foreign currency rate fluctuations on the derivative instruments only and does not include the impact of such rate fluctuations on non-functional currency transactions (such as anticipated transactions, firm commitments, cash balances and accounts and loans receivable and payable), including those which are hedged by these instruments.
+The VaR model is a risk analysis tool and does not purport to represent actual losses in fair value we will incur nor does it consider the potential effect of favorable changes in market rates. It also does not represent the full extent of the possible loss that may occur. Actual future gains and losses will differ from those estimated because of changes or differences in market rates and interrelationships, hedging instruments and hedge percentages, timing and other factors.
+The estimated maximum one-day loss in fair value on our foreign currency sensitive derivative financial instruments, derived using the VaR model, was $57 million and $111 million as of May 31, 2024 and 2023, respectively. The VaR decreased year-over-year as a result of a decrease in foreign currency volatilities as of May 31, 2024. Such a hypothetical loss in the fair value of our derivatives would be offset by increases in the value of the underlying transactions being hedged. The average monthly change in the fair values of foreign currency forward and foreign currency option derivative instruments was $180 million and $289 million during fiscal 2024 and fiscal 2023, respectively.
+The instruments not included in the VaR are intercompany loans denominated in non-functional currencies, fixed interest rate U.S. Dollar denominated debt, and interest rate swaps. Intercompany loans and related interest amounts are eliminated in
+2024 FORM 10-K
+=== 10K_20240531.txt line 5088 (CONSOLIDATED BALANCE SHEETS) ===
+As described in Notes 1 and 7 to the consolidated financial statements, the Company is subject to taxation in the United States, as well as various state and foreign jurisdictions. The Company accounts for income taxes using the asset and liability method. This approach requires the recognition of deferred tax assets and liabilities for the expected future tax consequences of temporary differences between the carrying amounts and the tax basis of assets and liabilities. As disclosed by management, the determination of the provision for income taxes by management requires significant judgment, the use of estimates, and the interpretation and application of complex tax laws. Furthermore, as part of determining its provision for income taxes, management evaluates the probability a tax position will be effectively sustained and the appropriateness of the amount recognized for uncertain tax positions based on factors including changes in facts or circumstances, changes in tax law, settled audit issues and new audit activity. The Company recognizes a tax benefit from uncertain tax positions in the financial statements only when it is more likely than not the position will be sustained upon examination by relevant tax authorities. The majority of the total gross unrecognized tax benefits are long-term in nature and included within deferred income taxes and other liabilities on the consolidated balance sheets. The Company recorded income tax expense of $1,000 million
+for the year ended May 31, 2024. As of May 31, 2024, total gross unrecognized tax benefits, excluding related interest and penalties, were $990 million, of which $699 million would affect the Company's effective tax rate if recognized in future periods.
+The principal considerations for our determination that performing procedures relating to the accounting for income taxes is a critical audit matter are (i) the significant judgment by management when determining the provision for income taxes and interpreting and applying complex tax laws as it relates to determining the provision for income taxes and uncertain tax positions; (ii) a high degree of auditor judgment and effort in performing procedures and evaluating audit evidence related to management’s interpretation and application of complex tax laws as it relates to the determination of the provision for income taxes and the assessment of whether tax positions are more likely than not to be sustained; and (iii) the audit effort involved the use of professionals with specialized skill and knowledge.
+Addressing the matter involved performing procedures and evaluating audit evidence in connection with forming our overall opinion on the consolidated financial statements. These procedures included testing the effectiveness of controls relating to income taxes. These procedures also included, among others (i) testing the provision for income taxes, which included the effective tax rate reconciliation and assessing management’s interpretation and application of complex tax laws; (ii) evaluating the completeness of management’s identification of uncertain tax positions by considering changes in facts or circumstances, changes in and compliance with tax laws, settled audit issues, new authoritative cases, or new audit activity, where applicable; and (iii) for certain tax positions, evaluating management’s assessment of the technical merits of the tax positions by obtaining and inspecting third party income tax documentation. Professionals with specialized skill and knowledge were used to assist in evaluating (i) changes in and compliance with the tax laws; (ii) management’s interpretation and application of certain complex tax laws as it relates to the determination of the provision for income taxes; and (iii) the reasonableness of management's assessment of whether certain tax positions are more likely than not of being sustained.
+/s/
+PricewaterhouseCoopers LLP
+Portland, Oregon
+July 25, 2024
+We have served as the Company's auditor since 1974.
+2024 FORM 10-K
+56
+Table of Contents
+NIKE, INC.
+CONSOLIDATED STATEMENTS OF INCOME
+YEAR ENDED MAY 31,
+(In millions, except per share data)
+2024
+2023
+2022
+Revenues
+$
+51,362
+$
+51,217
+$
+46,710
+Cost of sales
+28,475
+28,925
+25,231
+Gross profit
+22,887
+22,292
+21,479
+Demand creation expense
+4,285
+4,060
+3,850
+Operating overhead expense
+12,291
+12,317
+10,954
+Total selling and administrative expense
+16,576
+16,377
+14,804
+Interest expense (income), net
+(
+161
+)
+(
+6
+)
+205
+Other (income) expense, net
+(
+228
+)
+(
+280
+)
+(
+181
+)
+Income before income taxes
+6,700
+6,201
+6,651
+Income tax expense
+1,000
+1,131
+605
+NET INCOME
+$
+5,700
+$
+5,070
+$
+6,046
+Earnings per common share:
+Basic
+$
+3.76
+$
+3.27
+$
+3.83
+Diluted
+$
+3.73
+$
+3.23
+$
+3.75
+Weighted average common shares outstanding:
+=== 10K_20240531.txt line 6017 (CONSOLIDATED STATEMENTS OF CASH FLOWS) ===
+The Company uses derivative financial instruments to reduce its exposure to changes in foreign currency exchange rates and interest rates. All derivatives are recorded at fair value on the Consolidated Balance Sheets and changes in the fair value of derivative financial instruments are either recognized in Accumulated other comprehensive income (loss), Long-term debt or Net income depending on the nature of the underlying exposure, whether the derivative is formally designated as a hedge and, if designated, the extent to which the hedge is effective. The Company classifies the cash flows at settlement from derivatives in the same category as the cash flows from the related hedged items. For undesignated hedges and designated cash flow hedges, this is primarily within the Cash provided by operations component of the Consolidated Statements of Cash Flows. For designated net investment hedges, this is within the Cash provided by investing activities component of the Consolidated Statements of Cash Flows. For the Company's fair value hedges, which are interest rate swaps used to mitigate the change in fair value of its fixed-rate debt attributable to changes in interest rates, the related cash flows from periodic interest payments are reflected within the Cash provided by operations component of the Consolidated Statements of Cash Flows.
+Refer to Note 12 — Risk Management and Derivatives for additional information on the Company's risk management program and derivatives.
+STOCK-BASED COMPENSATION
+The Company accounts for stock-based compensation by estimating the fair value, net of estimated forfeitures, of equity awards and recognizing the related expense as Cost of sales or Operating overhead expense, as applicable, in the Consolidated Statements of Income on a straight-line basis over the vesting period. Substantially all awards vest ratably over
+four years
+of continued employment, with stock options expiring
+10
+years from the date of grant. Performance-based restricted stock units vest based on the Company's achievement of certain performance criteria throughout the
+three-year
+performance period and continued employment through the vesting date. The fair value of options, stock appreciation rights and employees' purchase rights under the employee stock purchase plans ("ESPPs") is determined using the Black-Scholes option pricing model. The fair value of restricted stock and time-vesting restricted stock units is established by the market price on the date of grant. The fair value of performance-based restricted stock units is estimated as of the grant date using a Monte Carlo simulation.
+Refer to Note 9 — Common Stock and Stock-Based Compensation for additional information on the Company's stock-based compensation programs.
+2024 FORM 10-K
+67
+Table of Contents
+INCOME TAXES
+The Company accounts for income taxes using the asset and liability method. This approach requires the recognition of deferred tax assets and liabilities for the expected future tax consequences of temporary differences between the carrying amounts and the tax basis of assets and liabilities. The Company records a valuation allowance to reduce deferred tax assets to the amount management believes is more likely than not to be realized. Realization of deferred tax assets is dependent on future taxable earnings and is therefore uncertain. At least quarterly, the Company assesses taxable income in prior carryback periods, the scheduled reversal of deferred tax liabilities, projected future taxable income and available tax planning strategies. The Company uses forecasts of taxable income and considers foreign tax credit utilization in making this assessment of realization, which are inherently uncertain and can result in variation between estimated and actual results. To the extent the Company believes that recovery is not likely, a valuation allowance is established against the net deferred tax asset, which increases the Company's income tax expense in the period when such determination is made.
+The Company recognizes a tax benefit from uncertain tax positions in the consolidated financial statements only when it is more likely than not the position will be sustained upon examination by relevant tax authorities. The Company recognizes interest and penalties related to income tax matters in Income tax expense.
+Refer to Note 7 — Income Taxes for further discussion.
+EARNINGS PER SHARE
+Basic earnings per common share is calculated by dividing Net income by the weighted average number of common shares outstanding during the year. Diluted earnings per common share is calculated by adjusting weighted average outstanding shares, assuming conversion of all potentially dilutive stock options and awards.
+Refer to Note 10 — Earnings Per Share for further discussion.
+RECENTLY ISSUED ACCOUNTING STANDARDS AND DISCLOSURE RULES
+In November 2023, the Financial Accounting Standards Board (the "FASB") issued Accounting Standards Update ("ASU") 2023-07, Segment Reporting (Topic 280): Improvements to Reportable Segment Disclosures, which is intended to improve reportable segment disclosure requirements, primarily through enhanced disclosures about significant expenses. The amendments will require public entities to disclose significant segment expenses that are regularly provided to the chief operating decision maker and included within segment profit and loss. The amendments are effective for the Company's annual periods beginning June 1, 2024, and interim periods beginning June 1, 2025, with early adoption permitted, and will be applied retrospectively to all prior periods presented in the financial statements. The Company is currently evaluating the ASU to determine its impact on the Company's disclosures.
+In December 2023, the FASB issued ASU 2023-09, Income Taxes (Topic 740): Improvements to Income Tax Disclosures, which includes amendments that further enhance income tax disclosures, primarily through standardization and disaggregation of rate reconciliation categories and income taxes paid by jurisdiction. The amendments are effective for the Company's annual periods beginning June 1, 2025, with early adoption permitted, and should be applied either prospectively or retrospectively. The Company is currently evaluating the ASU to determine its impact on the Company's disclosures.
+In March 2024, the U.S. Securities and Exchange Commission ("SEC") adopted the final rule under SEC Release No. 33-11275, The Enhancement and Standardization of Climate-Related Disclosures for Investors. This rule will require registrants to disclose certain climate-related information in registration statements and annual reports. In April 2024, the SEC voluntarily stayed the final rule as a result of pending legal challenges. The disclosure requirements will apply to the Company's fiscal year beginning June 1, 2025, pending resolution of the stay. The Company is currently evaluating the final rule to determine its impact on the Company's disclosures.
+RECENTLY ADOPTED ACCOUNTING STANDARDS
+In September 2022, the FASB issued ASU 2022-04, Liabilities — Supplier Finance Programs (Subtopic 405-50): Disclosure of Supplier Finance Program Obligations. The new guidance requires qualitative and quantitative disclosure sufficient to enable users of the financial statements to understand the nature, activity during the period, changes from period to period and potential magnitude of such programs. The Company adopted the required guidance in the first quarter of fiscal 2024.
+Certain financial institutions offer voluntary supplier finance programs facilitated through a third-party platform that provide participating suppliers the option to finance valid payment obligations from the Company. The Company is not a party to agreements negotiated between participating suppliers and third-party financial institutions. The Company's obligations to its suppliers, including amounts due and payment terms, are not affected by a supplier's decision to participate in these programs and the Company does not provide guarantees to third parties in connection with these programs.
+As of May 31, 2024 and May 31, 2023, the Company had $
+840
+million and $
+834
+million, respectively, of outstanding
+supplier obligations
+confirmed as
+2024 FORM 10-K
+68
+Table of Contents
+valid under these programs. These amounts are included within Accounts payable on the Consolidated Balance Sheets.
+NOTE 2 — PROPERTY, PLANT AND EQUIPMENT
+Property, plant and equipment, net included the following:
+MAY 31,
+(Dollars in millions)
+2024
+2023
+Land and improvements
+$
+329
+$
+326
+Buildings
+3,439
+3,293
+Machinery and equipment
+3,123
+3,083
+Internal-use software
+1,807
+1,612
+Leasehold improvements
+2,023
+1,876
+Construction in process
+193
+525
+Total property, plant and equipment, gross
+10,914
+10,715
+Less accumulated depreciation
+5,914
+5,634
+TOTAL PROPERTY, PLANT AND EQUIPMENT, NET
+$
+5,000
+$
+5,081
+Capitalized interest was not material for the fiscal years ended May 31, 2024, 2023 and 2022.
+NOTE 3 — ACCRUED LIABILITIES
+Accrued liabilities included the following:
+MAY 31,
+(Dollars in millions)
+2024
+2023
+Compensation and benefits, excluding taxes
+$
+1,291
+$
+1,737
+Sales-related reserves
+1,282
+994
+Endorsement compensation
+578
+552
+Dividends payable
+563
+529
+Other
+2,011
+1,911
+Total Accrued Liabilities
+$
+5,725
+$
+5,723
+2024 FORM 10-K
+69
+Table of Contents
+NOTE 4 — FAIR VALUE MEASUREMENTS
+The following tables present information about the Company's financial assets measured at fair value on a recurring basis as of May 31, 2024 and 2023, and indicate the level in the fair value hierarchy in which the Company classifies the fair value measurement.
+
+
+## 4. Q1 FY2027 10-Q CASH FLOWS & SHARES & DEBT
+
+=== 10Q_20260831.txt line 1445 (CONSOLIDATED STATEMENTS OF CASH FLOWS) ===
+Unaudited Condensed Consolidated Statements of Cash Flows
+4
+Unaudited Condensed Consolidated Statements of Shareholders' Equity
+5
+Notes to the Unaudited Condensed Consolidated Financial Statements
+6
+ITEM
+2.
+Management's Discussion and Analysis of Financial Condition and Results of Operations
+19
+ITEM
+3.
+Quantitative and Qualitative Disclosures about Market Risk
+36
+ITEM
+4.
+Controls and Procedures
+36
+PART II
+- OTHER INFORMATION
+38
+ITEM
+1.
+Legal Proceedings
+38
+ITEM
+1A.
+Risk Factors
+38
+ITEM
+2.
+Unregistered Sales of Equity Securities and Use of Proceeds
+39
+ITEM
+5.
+Other Information
+40
+ITEM
+6.
+Exhibits
+41
+Signatures
+42
+Table of Contents
+PART I - FINANCIAL INFORMATION
+ITEM 1. FINANCIAL STATEMENTS
+NIKE, INC.
+UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF INCOME
+THREE MONTHS ENDED AUGUST 31,
+(In millions, except per share data)
+2026
+2025
+Revenues
+$
+11,213
+$
+11,720
+Cost of sales
+6,415
+6,777
+Gross profit
+4,798
+4,943
+Demand creation expense
+1,252
+1,188
+Operating overhead expense
+2,658
+2,828
+Total selling and administrative expense
+3,910
+4,016
+Interest (income) expense, net
+(
+14
+)
+(
+18
+)
+Other (income) expense, net
+(
+19
+)
+23
+Income before income taxes
+921
+922
+Income tax expense
+209
+195
+NET INCOME
+$
+712
+$
+727
+Earnings per common share:
+Basic
+$
+0.48
+$
+0.49
+Diluted
+$
+0.48
+$
+0.49
+Weighted average common shares outstanding:
+Basic
+1,483.6
+1,476.6
+=== 10Q_20260831.txt: NOT FOUND (Class A Common Stock, occ=1) ===
+=== 10Q_20260831.txt line 1540 (EARNINGS PER COMMON SHARE) ===
+Earnings per common share:
+Basic
+$
+0.48
+$
+0.49
+Diluted
+$
+0.48
+$
+0.49
+Weighted average common shares outstanding:
+Basic
+1,483.6
+1,476.6
+Diluted
+1,484.2
+1,479.0
+The accompanying Notes to the Unaudited Condensed Consolidated Financial Statements are an integral part of this statement.
+1
+Table of Contents
+NIKE, INC.
+UNAUDITED CONDENSED CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+THREE MONTHS ENDED AUGUST 31,
+(Dollars in millions)
+2026
+2025
+Net income
+$
+712
+$
+727
+Other comprehensive income (loss), net of tax:
+Change in net foreign currency translation adjustment
+26
+134
+Change in net gains (losses) on cash flow hedges
+81
+(
+186
+)
+Change in net gains (losses) on other
+(
+5
+)
+2
+Total other comprehensive income (loss), net of tax
+102
+(
+50
+)
+TOTAL COMPREHENSIVE INCOME
+$
+814
+$
+677
+The accompanying Notes to the Unaudited Condensed Consolidated Financial Statements are an integral part of this statement.
+2
+Table of Contents
+NIKE, INC.
+=== 10Q_20260831.txt line 1650 (LONG-TERM DEBT|NOTE \d+.*DEBT) ===
+Current portion of long-term debt
+$
+2,000
+$
+2,000
+Accounts payable
+3,420
+3,600
+Current portion of operating lease liabilities
+473
+478
+Accrued liabilities
+5,338
+6,092
+Income taxes payable
+178
+377
+Total current liabilities
+11,409
+12,547
+Long-term debt
+5,893
+5,942
+Operating lease liabilities
+2,706
+2,613
+Deferred income taxes and other liabilities
+2,566
+2,443
+Commitments and contingencies (Note 11)
+Redeemable preferred stock
+—
+—
+Shareholders' equity:
+Common stock at stated value:
+Class A convertible —
+281
+and
+281
+shares outstanding
+—
+—
+Class B —
+1,202
+and
+1,202
+shares outstanding
+3
+3
+Capital in excess of stated value
+15,312
+15,158
+Accumulated other comprehensive income (loss)
+(
+39
+)
+(
+141
+)
+Retained earnings (deficit)
+(
+56
+)
+(
+155
+)
+Total shareholders' equity
+15,220
+14,865
+TOTAL LIABILITIES AND SHAREHOLDERS' EQUITY
+=== 10Q_20260831.txt line 3406 (TARIFF|IEEPA|PACE) ===
+In October 2026, the Company announced a multi-year enterprise program, which includes and builds upon the previous cost realignment plan announced in March 2026, collectively known as Pace (the "program"). The program is intended to enhance productivity, improve organizational effectiveness, and decrease NIKE's cost structure. The Company expects the program to result in pre-tax charges of approximately $
+1.0
+billion, which is in addition to approximately $
+0.3
+billion of severance costs recognized in fiscal 2026 in connection with the March 2026 plan. These costs are expected to consist primarily of employee severance and other employee-related costs. The Company expects approximately $
+0.3
+billion to be recognized in fiscal 2027, largely within Operating overhead expense, with the remainder expected to be recognized through fiscal 2031. It is estimated that the majority of the charges will result in future cash expenditures and all charges will be substantially incurred by the end of fiscal 2031, subject to local law requirements. The expected pre-tax charges and future cash expenditures are estimates and are subject to a number of assumptions, including local law requirements in various jurisdictions. Actual charges and cash expenditures may differ, possibly materially, from the estimates provided above.
+18
+Table of Contents
+ITEM 2. MANAGEMENT'S DISCUSSION AND ANALYSIS OF FINANCIAL CONDITION AND RESULTS OF OPERATIONS
+OVERVIEW
+NIKE designs, develops, markets and sells athletic footwear, apparel, equipment, accessories and services worldwide. We are the largest seller of athletic footwear and apparel in the world. We sell our products through two distribution channels: NIKE Direct operations which are comprised of both NIKE-owned retail stores and sales through our digital platforms (also referred to as "NIKE Brand Digital") and to wholesale accounts, which include a mix of independent distributors, licensees and sales representatives in nearly all countries around the world. Our goal is to deliver value to our shareholders by building a profitable global portfolio of branded footwear, apparel, equipment and accessories.
+Our strategy is to achieve sustainable, profitable long-term revenue growth by leading with sport, creating innovative, "must-have" products, building deep personal consumer connections with our brands and delivering compelling consumer experiences through digital platforms and at retail.
+QUARTERLY FINANCIAL HIGHLIGHTS
+•
+NIKE, Inc. Revenues were $11.2 billion for the first quarter of fiscal 2027 compared to $11.7 billion in the first quarter of fiscal 2026, down 4% on a reported basis and down 5% on a currency-neutral basis.
+•
+NIKE Brand wholesale revenues were $6.8 billion for the first quarter of fiscal 2027 and the first quarter of fiscal 2026. The decrease on a currency-neutral basis was primarily driven by lower revenues in Greater China, partially offset by higher revenues in North America.
+•
+NIKE Direct revenues were $4.1 billion for the first quarter of fiscal 2027 compared to $4.5 billion for the first quarter of fiscal 2026.
+•
+Gross margin for the first quarter of fiscal 2027 increased 60 basis points to 42.8% primarily due to lower warehousing and logistics costs.
+•
+Inventories as of August 31, 2026 were $7.8 billion, an increase of 5% compared to May 31, 2026, primarily due to shifts in product mix.
+•
+We returned approximately $0.6 billion to our shareholders in the first quarter of fiscal 2027 through dividends.
+FACTORS IMPACTING OUR BUSINESS
+We are navigating through several external factors that create uncertainty and volatility in the operating environment, including, but not limited to: geopolitical dynamics, tax regulation, fluctuating foreign currency exchange rates and evolving tariff policies. These factors, and any changes to these factors, among others, could have a material adverse impact on consumer behavior and on our future Revenues and overall profitability. For a discussion of these factors and other risks, refer to Risk Factors in Item 1A of Part I within our Annual Report on Form 10-K for the fiscal year ended May 31, 2026 (the "Annual Report").
+Despite these factors, we are focused on driving distinction within key sports, building a complete product portfolio, creating stories to inspire and emotionally connect with consumers, and elevating and growing the entire marketplace as we continue to take actions across the following areas:
+•
+Product Management:
+Accelerating product innovation and reducing the supply of certain footwear products in the marketplace to rebalance the mix of our footwear portfolio.
+•
+Marketplace Management:
+Repositioning NIKE Brand Digital as a full-price platform and reinvesting in wholesale distribution. This includes liquidating inventory through increased markdowns across NIKE Direct, and higher sales returns and discounts with our wholesale partners to reduce inventory and create capacity for new product. We are also making investments to elevate the presentation of our brands in physical retail.
+•
+Brand Management:
+Investing in demand creation, including brand marketing and sports marketing, to support key product launches and sports moments.
+19
+Table of Contents
+Our reportable operating segments are at different stages of progress with respect to these actions. While we have seen progress with certain areas of our business, additional actions related to NIKE Sportswear and Jordan Brand are expected to extend beyond fiscal 2027. The need for these additional actions reflects, in part, higher levels of discounting and broader marketplace pressure experienced in these areas of our business.
+Additionally, in Greater China, a trend of declining store traffic, elevated promotional activity and higher levels of inventory across the marketplace are negatively impacting revenues and overall profitability, while Converse is in the midst of a strategic reset of the brand and marketplace. The actions related to Converse are expected to continue throughout fiscal 2027 and for Greater China to extend beyond fiscal 2027.
+These actions have adversely affected and are expected to continue to adversely affect, Revenues and overall profitability. We believe these actions are necessary to improve the health of the business, support our long-term strategic objectives and drive sustainable shareholder value over time.
+RECENT DEVELOPMENTS
+In October 2026, NIKE announced a multi-year enterprise program, which includes and builds upon the previous cost realignment plan announced in March 2026, collectively known as Pace (the "program"). The program is intended to enhance productivity, improve organizational effectiveness, and decrease NIKE's cost structure. The program includes initiatives to further optimize our global supply chain, better align our organizational structure to support our strategic goals, including through the establishment of a new campus in India and realigning NIKE's operating model into three geographies, as well as further streamlining of the organization to reduce costs. NIKE plans to organize into three geographies in fiscal 2028, which are expected to be the Americas (North America and Latin America), APGC (Asia Pacific and Greater China) and EMEA (Europe, Middle East and Africa).
+We expect the program to result in pre-tax charges of approximately $1.0 billion, which is in addition to approximately $0.3 billion of severance costs recognized in fiscal 2026 in connection with the March 2026 plan. These costs are expected to consist primarily of employee severance and other employee-related costs. We expect approximately $0.3 billion to be recognized in fiscal 2027, with the remainder expected to be recognized through fiscal 2031. It is estimated that the majority of the charges will result in future cash expenditures and all charges will be substantially incurred by the end of fiscal 2031, subject to local law requirements.
+We expect the program to deliver approximately $2.5 billion in cumulative savings through fiscal 2031. The savings estimate is stated before the expected pre-tax charges described above and any future reinvestment.
+The expected savings, pre-tax charges and future cash expenditures are estimates and are subject to a number of assumptions, including local law requirements in various jurisdictions. Actual savings, charges and cash expenditures may differ, possibly materially, from the estimates provided above.
+20
+Table of Contents
+USE OF NON-GAAP FINANCIAL MEASURES
+Throughout this Quarterly Report on Form 10-Q, we discuss non-GAAP financial measures, which should be considered in addition to, and not in lieu of, the financial measures calculated and presented in accordance with generally accepted accounting principles in the United States of America ("U.S. GAAP"). References to these measures should not be considered in isolation or as a substitute for other financial measures calculated and presented in accordance with U.S. GAAP and may not be comparable to similarly titled measures used by other companies. Management uses these non-GAAP measures when evaluating the Company's performance, including when making financial and operating decisions. Additionally, management believes these non-GAAP financial measures provide investors with additional financial information that should be considered when assessing our underlying business performance and trends.
+Earnings Before Interest and Taxes ("EBIT") and EBIT margin:
+Calculated as Net income before Interest (income) expense, net and Income tax expense in the Unaudited Condensed Consolidated Statements of Income and total NIKE, Inc. EBIT divided by total NIKE, Inc. Revenues in the Unaudited Condensed Consolidated Statements of Income, respectively. Total NIKE, Inc. EBIT and EBIT margin calculations for the three months ended August 31, 2026 and 2025 are as follows:
+THREE MONTHS ENDED AUGUST 31,
+(Dollars in millions)
+2026
+2025
+Net income
+$
+
+
+## 5. FY2026 10-K FOOTNOTES (SEGMENTS, MANUFACTURING, DEBT, EQUITY COMP, TAXES, TARIFFS)
+
+=== 10K_20260531.txt: NOT FOUND (NOTE 17.*OPERATING SEGMENTS|OPERATING SEGMENTS AND RELATED INFORMATION, occ=2) ===
+=== 10K_20260531.txt line 8046 (DISAGGREGATION OF REVENUES) ===
+DISAGGREGATION OF REVENUES
+The following tables present the Company's Revenues disaggregated by reportable operating segment, major product line and distribution channel:
+YEAR ENDED MAY 31, 2026
+(Dollars in millions)
+NORTH AMERICA
+EUROPE, MIDDLE EAST & AFRICA
+GREATER CHINA
+ASIA PACIFIC & LATIN AMERICA
+GLOBAL BRAND DIVISIONS
+TOTAL NIKE BRAND
+CONVERSE
+CORPORATE
+TOTAL NIKE, INC.
+Revenues by:
+Footwear
+$
+13,317
+$
+7,643
+$
+4,188
+$
+4,377
+$
+—
+$
+29,525
+$
+1,013
+$
+—
+$
+30,538
+Apparel
+6,075
+4,210
+1,535
+1,629
+—
+13,449
+48
+—
+13,497
+Equipment
+1,119
+719
+124
+237
+—
+2,199
+21
+—
+2,220
+Other
+—
+—
+—
+—
+49
+49
+92
+2
+143
+TOTAL REVENUES
+$
+20,511
+$
+12,572
+$
+5,847
+$
+6,243
+$
+49
+$
+45,222
+$
+1,174
+$
+2
+$
+46,398
+Revenues by:
+Sales to Wholesale Customers
+$
+11,958
+$
+8,461
+$
+3,255
+$
+3,779
+$
+—
+$
+27,453
+$
+605
+$
+—
+$
+28,058
+Sales through Direct to Consumer
+8,553
+4,111
+2,592
+2,464
+—
+17,720
+477
+—
+18,197
+Other
+—
+—
+—
+—
+49
+49
+92
+2
+143
+TOTAL REVENUES
+$
+20,511
+$
+12,572
+$
+5,847
+$
+6,243
+$
+49
+$
+45,222
+$
+1,174
+$
+2
+$
+46,398
+YEAR ENDED MAY 31, 2025
+(Dollars in millions)
+NORTH AMERICA
+EUROPE, MIDDLE EAST & AFRICA
+GREATER CHINA
+ASIA PACIFIC & LATIN AMERICA
+GLOBAL BRAND DIVISIONS
+TOTAL NIKE BRAND
+CONVERSE
+CORPORATE
+TOTAL NIKE, INC.
+Revenues by:
+Footwear
+$
+12,684
+$
+7,569
+$
+4,805
+=== 10K_20260531.txt line 3161 (NOTE 8.*LONG-TERM DEBT|LONG-TERM DEBT) ===
+Total debt includes the following: 1) Current portion of long-term debt, 2) Current portion of operating lease liabilities, 3) Long-term debt and 4) Operating lease liabilities.
+Currency-neutral revenues
+: Currency-neutral revenues enhance visibility to underlying business trends, excluding the impact of translation arising from foreign currency exchange rate fluctuations. Currency-neutral revenues are calculated using actual exchange rates in use during the comparative prior year period in place of the exchange rates in use during the current period.
+COMPARABLE STORE SALES
+Comparable store sales
+: This key metric, which excludes NIKE Brand Digital sales, comprises revenues from NIKE-owned in-line and factory stores for which all three of the following requirements have been met: (1) the store has been open at least one year, (2) square footage has not changed by more than 15% within the past year and (3) the store has not been permanently repositioned within the past year. Comparable store sales represents a performance metric that we believe is useful information for management and investors in understanding the performance of our established NIKE-owned in-line and factory stores. Management considers this metric when making financial and operating decisions. The method of calculating comparable store sales varies across the retail industry. As a result, our calculation of this metric may not be comparable to similarly titled metrics used by other companies.
+2026 FORM 10-K
+31
+Table of Contents
+RESULTS OF OPERATIONS
+(Dollars in millions, except per share data)
+FISCAL 2026
+FISCAL 2025
+% CHANGE
+FISCAL 2024
+% CHANGE
+Revenues
+$
+46,398
+$
+46,309
+0
+%
+$
+51,362
+-10
+%
+Cost of sales
+26,487
+26,519
+0
+%
+28,475
+-7
+%
+Gross profit
+19,911
+19,790
+1
+%
+22,887
+-14
+%
+Gross margin
+42.9
+%
+42.7
+%
+44.6
+%
+Demand creation expense
+4,754
+4,689
+1
+%
+4,285
+9
+%
+Operating overhead expense
+11,360
+11,399
+0
+%
+12,291
+-7
+%
+Total selling and administrative expense
+16,114
+16,088
+0
+%
+16,576
+-3
+%
+% of revenues
+34.7
+%
+34.7
+%
+32.3
+%
+Interest (income) expense, net
+(50)
+(107)
+—
+(161)
+—
+Other (income) expense, net
+(53)
+(76)
+—
+(228)
+—
+Income before income taxes
+3,900
+3,885
+0
+%
+6,700
+-42
+=== 10K_20260531.txt line 5616 (STOCK-BASED COMPENSATION) ===
+Stock-based compensation
+715
+709
+804
+Impairment and other
+50
+33
+48
+Net foreign currency adjustments
+22
+37
+(
+138
+)
+Changes in certain working capital components and other assets and liabilities:
+(Increase) decrease in accounts receivable
+(
+1,207
+)
+(
+257
+)
+(
+329
+)
+(Increase) decrease in inventories
+(
+31
+)
+120
+908
+(Increase) decrease in prepaid expenses, operating lease right-of-use assets and other current and non-current assets
+519
+(
+224
+)
+(
+260
+)
+Increase (decrease) in accounts payable, accrued liabilities, operating lease liabilities and other current and non-current liabilities
+(
+959
+)
+(
+426
+)
+397
+Cash provided (used) by operations
+2,868
+3,698
+7,429
+Cash provided (used) by investing activities:
+Purchases of short-term investments
+(
+1,316
+)
+(
+3,234
+)
+(
+4,767
+)
+Maturities of short-term investments
+556
+319
+2,269
+Sales of short-term investments
+1,021
+3,062
+4,219
+Additions to property, plant and equipment
+(
+684
+)
+(
+430
+)
+(
+812
+)
+Other investing activities
+(
+65
+)
+8
+(
+15
+)
+Cash provided (used) by investing activities
+(
+488
+)
+(
+275
+)
+894
+Cash provided (used) by financing activities:
+Repayment of borrowings
+—
+(
+1,000
+)
+—
+Proceeds from exercise of stock options and other stock issuances
+354
+551
+667
+Repurchase of common stock
+(
+146
+=== 10K_20260531.txt line 5376 (EARNINGS PER COMMON SHARE) ===
+Earnings per common share:
+Basic
+$
+2.10
+$
+2.17
+$
+3.76
+Diluted
+$
+2.10
+$
+2.16
+$
+3.73
+Weighted average common shares outstanding:
+Basic
+1,479.8
+1,484.9
+1,517.6
+Diluted
+1,481.0
+1,487.6
+1,529.7
+The accompanying Notes to the Consolidated Financial Statements are an integral part of this statement.
+2026 FORM 10-K
+55
+Table of Contents
+NIKE, INC.
+CONSOLIDATED STATEMENTS OF COMPREHENSIVE INCOME
+YEAR ENDED MAY 31,
+(Dollars in millions)
+2026
+2025
+2024
+Net income
+$
+3,108
+$
+3,219
+$
+5,700
+Other comprehensive income (loss), net of tax:
+Change in net foreign currency translation adjustment
+123
+142
+(
+3
+)
+Change in net gains (losses) on cash flow hedges
+(
+6
+)
+(
+454
+)
+(
+184
+)
+Change in net gains (losses) on other
+—
+1
+9
+Total other comprehensive income (loss), net of tax
+117
+=== 10K_20260531.txt line 2646 (Vietnam.*Indonesia.*China|footwear.*Vietnam) ===
+As of May 31, 2026, contract manufacturers operated 95 finished goods footwear factories located in 11 countries. For fiscal 2026, NIKE Brand footwear finished goods were manufactured by 15 contract manufacturers, many of which operate multiple factories. For fiscal 2026, factories in Vietnam, Indonesia and China manufactured approximately 52%, 27% and 16% of total NIKE Brand footwear, respectively. For fiscal 2026, four footwear contract manufacturers each accounted for greater than 10% of footwear production and in the aggregate accounted for approximately 60% of NIKE Brand footwear production.
+As of May 31, 2026, contract manufacturers operated 321 finished goods apparel factories located in 34 countries. For fiscal 2026, NIKE Brand apparel finished goods were manufactured by 64 contract manufacturers, many of which operate multiple factories. For fiscal 2026, factories in Vietnam, Cambodia and China manufactured approximately 34%, 15% and 12% of total NIKE Brand apparel, respectively. For fiscal 2026, two apparel contract manufacturers accounted for more than 10% of apparel production, and the top six contract manufacturers in the aggregate accounted for approximately 54% of NIKE Brand apparel production.
+We are also supplied, primarily indirectly, by a number of materials suppliers ("Tier 2 suppliers"), who provide the principal materials used in footwear and apparel finished goods products. As of May 31, 2026, we had 205 strategic Tier 2 suppliers. NIKE's contract manufacturers buy the principal materials for the manufacturing of our footwear, apparel and equipment products.
+The principal materials used in our footwear products are natural and synthetic rubber, plastic compounds, foam cushioning materials, natural and synthetic leather, nylon, polyester and natural fiber textiles, as well as polyurethane films used to make NIKE Air-Sole cushioning components. During fiscal 2026, Air Manufacturing Innovation, a wholly-owned subsidiary, with facilities near Beaverton, Oregon, in Dong Nai City, Vietnam, and St. Charles, Missouri, as well as contract manufacturers in China and Vietnam, were our suppliers of NIKE Air-Sole and other cushioning components used in footwear.
+The principal materials used in our apparel products are natural and synthetic fabrics, yarns, trims and threads (both virgin and recycled); specialized performance fabrics designed to efficiently wick moisture away from the body, retain heat and repel rain and/or snow; and plastic and metal hardware.
+From time to time, certain materials used in the production of our products experience periods of high demand, shortages and price volatility. In fiscal 2026, contract manufacturers were able to source sufficient quantities of raw materials for use in our footwear and apparel products. Refer to Item 1A. Risk Factors, for additional discussion of the impact of sourcing risks on our business.
+Since 1972, Sojitz Corporation of America ("Sojitz America"), a large Japanese trading company and the sole owner of our redeemable preferred stock, has performed import-export financing services for us.
+2026 FORM 10-K
+3
+Table of Contents
+INTERNATIONAL OPERATIONS AND TRADE
+Our international operations and sources of supply are subject to the usual risks of doing business globally, such as the implementation of, or potential changes in, foreign and domestic trade policies, increases in import duties, anti-dumping measures, quotas, trade agreement enforcement practices, safeguard measures, trade restrictions, restrictions on the transfer of funds and, in certain parts of the world, political tensions, instability, conflicts, nationalism and terrorism, and resulting sanctions and other measures imposed in response to such issues.
+In 2026 and in recent years, uncertain global and regional economic and political conditions have affected international trade and increased protectionist actions around the world. These trends are affecting many global manufacturing and service sectors, and the footwear and apparel industries, as a whole, are not immune. Companies in our industry are facing trade protectionism in many different regions, and, in nearly all cases, we are working together with industry groups to address trade issues and reduce the impact to the industry, while observing applicable competition laws. Notwithstanding our efforts, protectionist measures have resulted in increased costs of our products, and additional measures, if implemented, will adversely affect sales and/or profitability for NIKE, as well as the imported footwear and apparel industry as a whole, possibly materially.
+We monitor protectionist trends and developments throughout the world that may materially impact our industry, and we engage in administrative and judicial processes to mitigate trade restrictions. We are actively monitoring actions that may result in additional anti-dumping measures and could affect our industry. We are also monitoring for other impediments that may limit or delay customs clearance for imports of footwear, apparel and equipment and advocating for trade facilitation. NIKE also advocates for trade liberalization for footwear and apparel in a number of bilateral and multilateral free trade agreements. Changes in, and responses to, U.S. trade policies, including the imposition of tariffs or penalties on imported goods or retaliatory measures by other countries, have negatively affected, and could in the future materially negatively affect, U.S. corporations, including NIKE, with business operations and/or consumer markets in those countries, which could also make it necessary for us to change the way we conduct business, either of which may have an adverse effect on our business, financial condition or our results of operations. In addition, we work with a broad coalition of global businesses and trade associations representing a wide variety of sectors to help support the development and implementation of legislation that (i) addresses legitimate and core concerns, (ii) is consistent with international trade rules and (iii) reflects and considers domestic economies and the important role they may play in the global economic community.
+Where trade protection measures are implemented, we believe we have the ability to develop, over a period of time, adequate alternative sources or methods of supply for the products obtained from our present suppliers. If events prevented us from acquiring products from our suppliers in a particular country, our operations could be temporarily disrupted and we could experience an adverse financial impact. However, we believe we could mitigate any such disruption, and that much of the adverse impact on supply would, therefore, be of a short-term nature, although alternate sources of supply might not be as cost-effective and could have an ongoing adverse impact on profitability.
+Our international operations are also subject to compliance with the U.S. Foreign Corrupt Practices Act (the "FCPA"), and other anti-bribery laws applicable to our operations. We source a significant portion of our products from, and have important consumer markets, outside of the United States. We have an ethics and compliance program to address compliance with the FCPA and similar laws by us, our employees, agents, suppliers and other partners.
+Refer to Item 1A. Risk Factors for additional information on risks relating to our international operations.
+COMPETITION
+The athletic footwear, apparel and equipment industry is highly competitive on a worldwide basis. We compete internationally with a significant number of athletic and leisure footwear companies, athletic and leisure apparel companies, sports equipment companies and large companies having diversified lines of athletic and leisure footwear, apparel and equipment, including adidas, Anta, ASICS, Deckers, Li Ning, lululemon athletica, New Balance, On, Puma, Under Armour and V.F. Corporation, among others. The intense competition and the rapid changes in technology and consumer preferences in the markets for athletic and leisure footwear and apparel and athletic equipment constitute significant risk factors in our operations. Refer to Item 1A. Risk Factors for additional information.
+NIKE is the largest seller of athletic footwear and apparel in the world. Important aspects of competition in this industry are:
+•
+Product attributes such as quality; innovation and development; performance and reliability; new product style and design; as well as consumer price/value.
+•
+Consumer connection, engagement and affinity for brands and products, developed through marketing, promotion and digital experiences; social media interaction; customer support and service; identification with prominent and influential athletes, influencers, public figures, coaches, teams, colleges and sports leagues who endorse our brands and use our products and active engagement through sponsored sporting events and clinics.
+2026 FORM 10-K
+4
+Table of Contents
+•
+Effective sourcing and distribution of products, with attractive merchandising and presentation at retail, both in-store and on digital platforms.
+We believe that we are competitive in all of these areas. See Item 1A. Risk Factors, including the risk factor titled "Our products, services and experiences face intense competition."
+TRADEMARKS AND PATENTS
+We believe that our intellectual property rights are important to our brand, our success and our competitive position. We strategically pursue available protections of these rights and vigorously protect and enforce them against third-party theft and infringement.
+We use trademarks on nearly all of our products and packaging, and in our marketing materials, and believe having distinctive marks that are readily identifiable is an important factor in creating a market for our goods, in identifying our brands and the Company, and in distinguishing our goods from the goods of others. We consider our NIKE and Swoosh Design trademarks to be among our most valuable assets and we have registered these trademarks in over 190 jurisdictions worldwide. In addition, we own many other trademarks that we use in marketing our products. Throughout the world, we own common law rights in the trade dress of several distinctive shoe designs and elements. For certain trade dress, we have sought and obtained trademark registrations.
+We have copyright protection in our designs, graphics, software applications, digital goods and other original works. When appropriate, we also obtain registered copyrights.
+We file for, own and maintain many U.S. and foreign utility and design patents protecting components, technologies, materials, manufacturing techniques, features, functionality, and industrial designs used in and for the manufacture of various athletic, performance, and leisure footwear and apparel, including physical and digital versions thereof, athletic equipment, and digital devices, and related software applications. These patents expire at various times.
+We believe our success depends upon our capabilities in areas such as design, research and development, production and marketing and is supported and protected by our intellectual property rights, such as trademarks, utility and design patents, copyrights, and trade secrets, among others.
+We have followed a policy of applying for and registering intellectual property rights in the United States and select foreign countries on trademarks, inventions, innovations and designs that we deem protectable and valuable. We also continue to vigorously protect and enforce our intellectual property, including trademarks, patents and trade secrets against third-party infringement and misappropriation.
+HUMAN CAPITAL RESOURCES
+At NIKE, we consider the strength and effective management of our workforce to be essential to the ongoing success of our business. We believe that it is important to attract, develop and retain an engaged workforce with different backgrounds, experiences and perspectives at all levels of our business and that such a workforce fosters creativity and accelerates innovation.
+CULTURE
+Each employee shapes NIKE's culture through behaviors and practices. This starts with our Maxims, which represent our core values and, along with our Code of Conduct, feature the fundamental behaviors that help anchor, inform and guide us and apply to all employees. Our mission is to bring inspiration and innovation to every athlete in the world, which includes the belief that if you have a body, you are an athlete. We aim to do this by creating groundbreaking sport innovations, making our products more sustainably, building a creative global team with different backgrounds, experiences and perspectives, supporting the well-being of our employees and making a positive impact in communities where we live and work. Our mission is aligned with our deep commitment to maintaining an environment where all NIKE employees have the opportunity to reach their full potential, to connect to our brands and to shape our workplace culture. We believe providing for growth and retention of our employees is essential in fostering such a culture and are dedicated to providing access to training programs and career development opportunities, including trainings on NIKE's values, history and business, trainings on developing leadership skills at all levels, tools and resources for managers and qualified tuition reimbursement opportunities.
+We are committed to having an inclusive team and culture and an accessible workplace to foster a sense of belonging for all employees. We achieve this through recruitment, development and retention of qualified talent with different backgrounds, experiences and perspectives through traditional channels, initiatives and partnerships, including those that serve colleges and universities. Additionally, we provide access to education so that all NIKE employees and leaders have the knowledge and understanding to lead inclusively. We also have employee resource groups, collectively known as Global United Networks, that promote NIKE culture and community and are open to all.
+2026 FORM 10-K
+5
+Table of Contents
+In empowering our employees to help shape our culture, we source employee feedback through a variety of survey tools: our annual All Employee Engagement Survey, monthly corporate pulse surveys and ad hoc listening sessions. These tools provide employees throughout the globe an opportunity to provide confidential feedback on key areas known to drive employee engagement, including their satisfaction with their managers, their work and the Company generally. These tools also measure our employees' connection to NIKE's culture. NIKE also provides multiple points of contact for employees to speak up if they experience something that does not align with our values or otherwise violates our workplace policies, even if they are uncertain what they observed or heard is a violation of company policy.
+As part of our commitment to making a positive impact on our communities, we maintain a goal of investing up to 2% of our prior fiscal year's pre-tax income into global communities. The focus of this investment continues to be creating the future of youth sport and inspiring youth to be active through play and sport as well as uniting and inspiring communities. Through our investments, we bring the power of sport into our communities, with the goal of making play and sport more accessible. Our community investments are an important part of our culture, and we support employees in giving back to community organizations through volunteering and donations, which are matched by the NIKE Foundation where eligible.
+EMPLOYEE BASE
+As of May 31, 2026, we had approximately 73,000 employees worldwide, including retail and part-time employees. We also utilize independent contractors and temporary personnel to supplement our workforce.
+Most of our employees are not represented by unions, except for certain employees in the EMEA and APLA geographies who are members of and/or are represented by trade unions, as allowed or required by local law and/or collective bargaining agreements. Also, in some countries outside of the United States, local laws require employee representation by works councils (which may be entitled to information and consultation on certain subsidiary decisions) or by organizations similar to a union. In certain European countries, we are required by local law to enter into, and/or comply with, industry-wide or national collective bargaining agreements. NIKE has never experienced a material interruption of operations due to labor disagreements.
+COMPENSATION AND BENEFITS
+NIKE's total rewards are intended to be competitive and equitable, meet the varied needs of our global teammates and reinforce our values. We are committed to providing comprehensive, competitive and equitable pay and benefits to our employees, and we have invested, and aim to continue to invest, in our employees through growth and development and holistic well-being initiatives. Our initiatives in this area include:
+•
+We are committed to competitive pay, pay equity and to reviewing our pay and promotion practices regularly.
+•
+We have an annual company bonus plan and a retail-focused bonus plan applicable to all eligible employees. Both programs are focused on rewarding employees for company performance, which we believe reinforces our culture and rewards behaviors that support collaboration and teamwork.
+•
+We provide comprehensive family care benefits in the U.S. and globally where practicable, including family planning coverage, backup care and child/elder care assistance as well as an income-based childcare subsidy for eligible employees.
+•
+We provide military leave benefits for eligible employees.
+=== 10K_20260531.txt line 594 (EMPLOYEES|HUMAN CAPITAL) ===
+us-gaap:EmployeeStockOptionMember
+us-gaap:CommonClassBMember
+2025-06-01
+2026-05-31
+0000320187
+us-gaap:EmployeeStockOptionMember
+us-gaap:CommonClassBMember
+2024-06-01
+2025-05-31
+0000320187
+us-gaap:EmployeeStockOptionMember
+us-gaap:CommonClassBMember
+2023-06-01
+2024-05-31
+0000320187
+us-gaap:EmployeeStockMember
+us-gaap:CommonClassBMember
+2025-06-01
+2026-05-31
+0000320187
+us-gaap:EmployeeStockMember
+us-gaap:CommonClassBMember
+2024-06-01
+2025-05-31
+0000320187
+us-gaap:EmployeeStockMember
+us-gaap:CommonClassBMember
+2023-06-01
+2024-05-31
+0000320187
+nke:RestrictedStockAndRestrictedStockUnitsMember
+us-gaap:CommonClassBMember
+2025-06-01
+2026-05-31
+0000320187
+nke:RestrictedStockAndRestrictedStockUnitsMember
+us-gaap:CommonClassBMember
+2024-06-01
+2025-05-31
+0000320187
+nke:RestrictedStockAndRestrictedStockUnitsMember
+us-gaap:CommonClassBMember
+2023-06-01
+2024-05-31
+0000320187
+us-gaap:CommonClassBMember
+2025-06-01
+2026-05-31
+0000320187
+us-gaap:CommonClassBMember
+=== 10K_20260531.txt line 3056 (IEEPA) ===
+On February 20, 2026, the U.S. Supreme Court ruled that U.S. tariffs imposed under the International Emergency Economic Powers Act ("IEEPA") on goods imported into the U.S. were unauthorized. During the fourth quarter of fiscal 2026, we deemed the recovery of IEEPA tariffs paid to be probable. Accordingly, we recognized a benefit of $986 million in Cost of sales within the Consolidated Statements of Income for the recovery of IEEPA tariffs paid, for which $965 million and $21 million of the benefit was classified within North America and Converse, respectively, largely offsetting the impact of the IEEPA tariffs recognized during fiscal 2026. As of May 31, 2026, we received $302 million and recorded $684 million of outstanding IEEPA tariff receivables reflected within Accounts receivable, net on the Consolidated Balance Sheets. Subsequent to May 31, 2026, we received substantially all of the remaining IEEPA tariff receivable. We will continue to monitor developments pertaining to the import and export policies of the U.S. and other countries, as well as those pertaining to tariff refunds and litigation, that could impact our financial position, results of operations and cash flows.
+USE OF NON-GAAP FINANCIAL MEASURES
+Throughout this Annual Report on Form 10-K, we discuss non-GAAP financial measures, which should be considered in addition to, and not in lieu of, the financial measures calculated and presented in accordance with generally accepted accounting principles in the United States of America ("U.S. GAAP"). References to these measures should not be considered in isolation or as a substitute for other financial measures calculated and presented in accordance with U.S. GAAP and may not be comparable to similarly titled measures used by other companies. Management uses these non-GAAP measures when evaluating the Company's performance, including when making financial and operating decisions. Additionally, management believes these non-GAAP financial measures provide investors with additional financial information that should be considered when assessing our underlying business performance and trends.
+2026 FORM 10-K
+30
+Table of Contents
+Earnings Before Interest and Taxes ("EBIT") and EBIT margin
+: Calculated as Net income before Interest (income) expense, net and Income tax expense in the Consolidated Statements of Income and total NIKE, Inc. EBIT divided by total NIKE, Inc. Revenues in the Consolidated Statements of Income, respectively. Total NIKE, Inc. EBIT and EBIT margin calculations in fiscal 2026, 2025 and 2024 are as follows:
+YEAR ENDED MAY 31,
+(Dollars in millions)
+2026
+2025
+2024
+Net income
+$
+3,108
+$
+3,219
+$
+5,700
+Add: Interest (income) expense, net
+(50)
+(107)
+(161)
+Add: Income tax expense
+792
+666
+1,000
+EBIT
+$
+3,850
+$
+3,778
+$
+6,539
+Total NIKE, Inc. Revenues
+46,398
+46,309
+51,362
+Net income margin
+6.7%
+7.0%
+11.1%
+EBIT margin
+8.3%
+8.2%
+12.7%
+Return on Invested Capital ("ROIC")
+: Represents a performance measure that management believes is useful information in understanding the Company's ability to effectively manage invested capital. Our ROIC calculation as of May 31, 2026 and 2025 is as follows:
+FOR THE TRAILING FOUR QUARTERS ENDED
+(Dollars in millions)
+MAY 31, 2026
+MAY 31, 2025
+Numerator
+Net income
+$
+3,108
+$
+3,219
+Add: Interest (income) expense, net
+=== 10K_20260531.txt line 2588 (RETAIL STORES|FACTORY STORES) ===
+Our principal business activity is the design, development and worldwide marketing and selling of athletic footwear, apparel, equipment, accessories and services. NIKE is the largest seller of athletic footwear and apparel in the world. We sell our products through NIKE Direct operations, which are comprised of both NIKE-owned retail stores and sales through our digital platforms (also referred to as "NIKE Brand Digital") and to wholesale accounts, which include a mix of independent distributors, licensees and sales representatives in nearly all countries around the world. We also offer interactive consumer services and experiences. Nearly all of our products are manufactured by independent contractors. Nearly all footwear, apparel and equipment products are manufactured outside the United States.
+All references to fiscal 2026, 2025 and 2024 are to NIKE, Inc.'s fiscal years ended May 31, 2026, 2025 and 2024, respectively. Any references to other fiscal years refer to a fiscal year ending on May 31 of that year.
+PRODUCTS
+We offer our products under the NIKE, Jordan and Converse brands. Our strategy is to achieve sustainable, profitable long-term growth by leading with sport, creating innovative, “must-have” products, building deep personal consumer connections with our brands and delivering compelling consumer experiences through digital platforms and at retail. We believe this approach will allow us to create products that better meet individual consumer needs while accelerating our largest growth opportunities.
+NIKE's athletic footwear products are designed primarily for specific athletic use, although a large percentage of the products are worn for casual or leisure purposes. We place considerable emphasis on innovation and high-quality construction in the development and manufacturing of our products.
+We also sell sports apparel, which features the same trademarks and is sold predominantly through the same marketing and distribution channels as athletic footwear. Our sports apparel, similar to our athletic footwear products, is designed primarily for athletic use, although many of the products are worn for casual or leisure purposes, and demonstrates our commitment to innovation and high-quality construction. We often market footwear, apparel and accessories in "collections" of similar use. We also market apparel with licensed college and professional team and league logos.
+We sell a line of performance equipment and accessories under the NIKE Brand name, including bags, socks, sport balls, eyewear, timepieces, digital devices, bats, gloves, protective equipment and other equipment designed for sports activities.
+Our Jordan Brand designs, distributes and licenses athletic and casual footwear, apparel and accessories predominantly focused on sport performance and streetwear using the Jumpman trademark. Sales and operating results for Jordan Brand products are reported within the respective NIKE Brand geographic operating segments.
+Our wholly-owned subsidiary brand, Converse, headquartered in Boston, Massachusetts, designs, distributes and licenses casual sneakers, apparel and accessories under the Converse, Chuck Taylor, All Star, One Star, Star Chevron and Jack Purcell trademarks. Operating results of the Converse brand are reported on a stand-alone basis.
+In addition to the products we sell to our wholesale customers and directly to consumers through our NIKE Direct operations, we have also entered into license agreements that permit unaffiliated parties to manufacture and sell, using NIKE-owned trademarks, certain apparel, digital devices and applications and other equipment designed for sports activities.
+We also offer interactive consumer services and experiences, including sport focused events and activations; fitness and activity apps; sport, fitness and wellness content; and digital services and features in retail stores that enhance the consumer experience.
+2026 FORM 10-K
+1
+Table of Contents
+SALES AND MARKETING
+We experience moderate fluctuations in aggregate sales volume during the year. The mix of product sales may vary considerably as a result of changes in seasonal and geographic demand for particular types of footwear, apparel and equipment, as well as other macroeconomic, strategic, operating and logistics-related factors.
+Because NIKE is a consumer products company, the relative popularity and availability of various sports and fitness activities, as well as changing design trends and consumer preferences, affect the demand for our products. We must, therefore, respond to trends and shifts in consumer preferences by adjusting the mix of existing product offerings and channels, developing new products, styles and categories and influencing sports and fitness preferences through extensive marketing. Failure to respond in a timely and adequate manner could have a material adverse effect on our sales and profitability. This is a continuing risk. Refer to Item 1A. Risk Factors.
+OUR MARKETS
+We report our NIKE Brand operations based on our internal geographic organization. Each NIKE Brand geographic segment operates predominantly in one industry: the design, development, marketing and selling of athletic footwear, apparel and equipment. The Company's reportable operating segments for the NIKE Brand are: North America; Europe, Middle East & Africa ("EMEA"); Greater China; and Asia Pacific & Latin America ("APLA"), and include results for the NIKE and Jordan brands.
+Converse is also a reportable operating segment and operates predominantly in one industry: the design, marketing, licensing and selling of casual sneakers, apparel and accessories. Converse direct to consumer operations, including digital commerce, are reported within the Converse operating segment results.
+UNITED STATES MARKET
+For fiscal 2026, NIKE Brand and Converse sales in the United States accounted for approximately 44% of total revenues, compared to 43% and 42% in fiscal 2025 and fiscal 2024, respectively. We sell our products to wholesale accounts in the United States, including a mix of footwear stores, sporting goods stores, athletic specialty stores, department stores, skate, tennis and golf shops and other wholesale accounts. During fiscal 2026, our three largest United States customers accounted for approximately 29% of sales in the United States.
+Our NIKE Direct and Converse direct to consumer operations sell our products to consumers through various digital platforms, as well as through the following number of retail stores in the United States:
+U.S. RETAIL STORES
+NUMBER
+NIKE Brand factory stores
+212
+NIKE Brand in-line stores (including employee-only stores)
+75
+Converse stores (including factory stores)
+60
+TOTAL
+347
+In the United States, NIKE has eight significant distribution centers. Refer to Item 2. Properties for additional information.
+INTERNATIONAL MARKETS
+For fiscal 2026, non-U.S. NIKE Brand and Converse sales accounted for approximately 56% of total revenues, compared to 57% and 58% for fiscal 2025 and fiscal 2024, respectively. We sell our products to wholesale accounts, which include a mix of independent distributors, licensees and sales representatives around the world. We also ship products from 65 distribution centers outside of the United States. Refer to Item 2. Properties for additional information on distribution facilities outside of the United States. During fiscal 2026, NIKE's three largest customers outside of the United States accounted for approximately 16% of total non-U.S. sales.
+In addition to NIKE-owned and Converse-owned digital commerce platforms in over 40 countries, our NIKE Direct and Converse direct to consumer businesses operate the following number of retail stores outside the United States:
+NON-U.S. RETAIL STORES
+NUMBER
+NIKE Brand factory stores
+537
+NIKE Brand in-line stores (including employee-only stores)
+50
+Converse stores (including factory stores)
+54
+TOTAL
+641
+2026 FORM 10-K
+2
+Table of Contents
+SIGNIFICANT CUSTOMER
+No customer accounted for 10% or more of our consolidated Revenues during fiscal 2026.
+PRODUCT RESEARCH, DESIGN AND DEVELOPMENT
+We believe our research, design and development efforts are key factors in our success. Technical innovation in the design and manufacturing process of athletic footwear, apparel and equipment receives continued emphasis as we strive to produce products that help to enhance athletic performance, reduce injury and maximize comfort, while decreasing our environmental impact.
+In addition to our own staff of specialists in the areas of biomechanics, chemistry, exercise physiology, engineering, digital technologies, industrial design, sustainability and related fields, we also utilize research committees and advisory boards made up of athletes, coaches, trainers, equipment managers, orthopedists, podiatrists, physicians and other experts who consult with us and review certain designs, materials and concepts for product and manufacturing, design and other process improvements and compliance with product safety regulations around the world. Employee athletes, athletes engaged under sports marketing contracts and other athletes wear-test and evaluate products during the design and development process.
+As we continue to develop new technologies, we are simultaneously focused on the design of innovative products and experiences incorporating such technologies throughout our products and consumer applications. Using market intelligence and research, our various design teams identify opportunities to leverage new technologies in existing categories to respond to consumer preferences. The proliferation of Nike Air, Zoom, Free, Dri-FIT, Flyknit, FlyEase, ZoomX, Air Max, and React technologies, among others, typifies our dedication to designing innovative products.
+MANUFACTURING
+Nearly all of our footwear and apparel products are manufactured outside the United States by independent manufacturers ("contract manufacturers"), many of which operate multiple factories.
+As of May 31, 2026, contract manufacturers operated 95 finished goods footwear factories located in 11 countries. For fiscal 2026, NIKE Brand footwear finished goods were manufactured by 15 contract manufacturers, many of which operate multiple factories. For fiscal 2026, factories in Vietnam, Indonesia and China manufactured approximately 52%, 27% and 16% of total NIKE Brand footwear, respectively. For fiscal 2026, four footwear contract manufacturers each accounted for greater than 10% of footwear production and in the aggregate accounted for approximately 60% of NIKE Brand footwear production.
+As of May 31, 2026, contract manufacturers operated 321 finished goods apparel factories located in 34 countries. For fiscal 2026, NIKE Brand apparel finished goods were manufactured by 64 contract manufacturers, many of which operate multiple factories. For fiscal 2026, factories in Vietnam, Cambodia and China manufactured approximately 34%, 15% and 12% of total NIKE Brand apparel, respectively. For fiscal 2026, two apparel contract manufacturers accounted for more than 10% of apparel production, and the top six contract manufacturers in the aggregate accounted for approximately 54% of NIKE Brand apparel production.
+
+
+## 6. FY2024 10-K SEGMENTS & DISAGGREGATION (FOR FY2022-FY2023)
+
+=== 10K_20240531.txt line 7637 (DISAGGREGATION OF REVENUES) ===
+DISAGGREGATION OF REVENUES
+The following tables present the Company's Revenues disaggregated by reportable operating segment, major product line and distribution channel:
+YEAR ENDED MAY 31, 2024
+(Dollars in millions)
+NORTH AMERICA
+EUROPE, MIDDLE EAST & AFRICA
+GREATER CHINA
+ASIA PACIFIC & LATIN AMERICA
+GLOBAL BRAND DIVISIONS
+TOTAL NIKE BRAND
+CONVERSE
+CORPORATE
+TOTAL NIKE, INC.
+Revenues by:
+Footwear
+$
+14,537
+$
+8,473
+$
+5,552
+$
+4,865
+$
+—
+$
+33,427
+$
+1,800
+$
+—
+$
+35,227
+Apparel
+5,953
+4,380
+1,828
+1,614
+—
+13,775
+93
+—
+13,868
+Equipment
+906
+754
+165
+250
+—
+2,075
+37
+—
+2,112
+Other
+—
+—
+—
+—
+45
+45
+152
+(
+42
+)
+155
+TOTAL REVENUES
+$
+21,396
+$
+13,607
+$
+7,545
+$
+6,729
+$
+45
+$
+49,322
+$
+2,082
+$
+(
+42
+)
+$
+51,362
+Revenues by:
+Sales to Wholesale Customers
+$
+11,004
+$
+8,562
+$
+4,262
+$
+3,930
+$
+—
+$
+27,758
+$
+1,098
+$
+—
+$
+28,856
+Sales through Direct to Consumer
+10,392
+5,045
+3,283
+2,799
+—
+21,519
+832
+—
+22,351
+Other
+—
+—
+—
+—
+45
+45
+152
+(
+42
+)
+155
+TOTAL REVENUES
+$
+21,396
+$
+13,607
+$
+7,545
+$
+6,729
+$
+45
+$
+49,322
+$
+2,082
+$
+(
+42
+)
+$
+51,362
+YEAR ENDED MAY 31, 2023
+(Dollars in millions)
+NORTH AMERICA
+EUROPE, MIDDLE EAST & AFRICA
+GREATER CHINA
+ASIA PACIFIC & LATIN AMERICA
+(1)
+GLOBAL BRAND DIVISIONS
+TOTAL NIKE BRAND
+CONVERSE
+CORPORATE
+=== 10K_20240531.txt line 3933 (OPERATING SEGMENTS AND RELATED INFORMATION) ===
+The primary financial measure used by the Company to evaluate performance is Earnings Before Interest and Taxes ("EBIT"). As discussed in Note 15 — Operating Segments and Related Information in the accompanying Notes to the Consolidated Financial Statements, certain corporate costs are not included in EBIT.
+The breakdown of EBIT is as follows:
+(Dollars in millions)
+FISCAL 2024
+FISCAL 2023
+% CHANGE
+FISCAL 2022
+% CHANGE
+North America
+$
+5,822
+$
+5,454
+7
+%
+$
+5,114
+7
+%
+Europe, Middle East & Africa
+3,388
+3,531
+-4
+%
+3,293
+7
+%
+Greater China
+2,309
+2,283
+1
+%
+2,365
+-3
+%
+Asia Pacific & Latin America
+1,885
+1,932
+-2
+%
+1,896
+2
+%
+Global Brand Divisions
+(4,720)
+(4,841)
+2
+%
+(4,262)
+-14
+%
+TOTAL NIKE BRAND
+(1)
+$
+8,684
+$
+8,359
+4
+%
+$
+8,406
+-1
+%
+Converse
+474
+676
+-30
+%
+669
+1
+%
+Corporate
+(2,619)
+(2,840)
+8
+%
+(2,219)
+-28
+%
+TOTAL NIKE, INC. EARNINGS BEFORE INTEREST AND TAXES
+(1)
+$
+6,539
+$
+6,195
+6
+%
+$
+6,856
+-10
+%
+EBIT margin
+(1)
+12.7
+%
+12.1
+%
+14.7
+%
+Interest expense (income), net
+(161)
+(6)
+—
+205
+—
+TOTAL NIKE, INC. INCOME BEFORE INCOME TAXES
+$
+6,700
+$
+6,201
+8
+%
+$
+6,651
+-7
+%
+(1) Total NIKE Brand EBIT, Total NIKE, Inc. EBIT and EBIT Margin represent non-GAAP financial measures. See "Use of Non-GAAP Financial Measures" for additional information.
+2024 FORM 10-K
+38
+Table of Contents
+NORTH AMERICA
+(Dollars in millions)
+FISCAL 2024
+FISCAL 2023
+% CHANGE
+% CHANGE EXCLUDING CURRENCY CHANGES
+FISCAL 2022
+% CHANGE
+% CHANGE EXCLUDING CURRENCY CHANGES
+Revenues by:
+Footwear
+$
+14,537
+$
+14,897
+-2
+%
+-2
+%
+$
+
+
+## 7. DEF 14A 2026 (EXECUTIVES, BOARD, CLASS A/B OWNERSHIP)
+
+=== DEF14A_20260531.txt line 290 (STOCK OWNERSHIP INFORMATION|PRINCIPAL SHAREHOLDERS|SWOOSH) ===
+STOCK OWNERSHIP INFORMATION
+70
+Stock Holdings of Certain Owners and Management
+70
+Delinquent Section 16(a) Reports
+71
+ADDITIONAL INFORMATION
+72
+Insider Trading Arrangements and Policies
+72
+Transactions with Related Persons
+72
+Compensation Committee Interlocks and Insider Participation
+72
+Other Matters
+73
+GENERAL INFORMATION
+74
+EXHIBIT A - NIKE, INC.
+EMPLOYEE STOCK PURCHASE
+PLAN
+79
+3
+NIKE, INC.
+CORPORATE GOVERNANCE
+PROPOSAL 1
+ELECTION OF DIRECTORS
+A board of 11 directors will be elected at the Annual Meeting. Each elected director will hold office until the next annual meeting of shareholders and until their successor is elected and qualified, or until their earlier death, resignation or removal. All of the nominees were elected at the 2025 annual meeting of shareholders.
+Ms. Thasunda Duckett, Ms. Mónica Gil, and Mr. Robert Swan are nominated by the Board for election by the holders of NIKE's Class B Common Stock ("Class B Stock"). The other eight nominees are nominated by the Board for election by the holders of NIKE's Class A Common Stock ("Class A Stock").
+Under Oregon law and our Bylaws, if a quorum of each class of shareholders is present at the Annual Meeting, the eight director nominees who receive the greatest number of votes cast by holders of Class A Stock and the three director nominees who receive the greatest number of votes cast by holders of Class B Stock will be elected as directors. Unless otherwise instructed, proxy holders will vote the proxies they receive "for" the election of each of the nominees listed below. Each nominee has consented to serve if elected. If any nominee becomes unable to serve or for good cause will not serve, proxies will be voted "for" any nominee designated by the Board to fill such vacancy, if any, or the number of directors constituting the entire Board will be reduced to eliminate the vacancy.
+The Bylaws and the Corporate Governance Guidelines of the Company provide that any nominee for director in an uncontested election who receives a greater number of votes "withheld" from their election than votes "for" such election shall tender their resignation for consideration by the Corporate Responsibility, Sustainability & Governance Committee. The committee will then recommend to the Board the action to be taken with respect to the resignation, and the Board will publicly disclose its decision with respect to such resignation within 90 days after the certification of the election results.
+Background information on the nominees as of July 15, 2026, including certain of the attributes that led to their selection, appears below. The Board and the Corporate Responsibility, Sustainability & Governance Committee have determined that each director meets the qualification standards described below under "NIKE, Inc. Board of Directors—Director Nominations". In addition, while the Board believes that each director nominee is individually qualified to make unique and substantial contributions to the Board, the Board firmly believes that the experience, attributes, and skills of any single director nominee should not be viewed in isolation, but rather in the context of the experience, attributes, and skills that all director nominees bring to the Board as a whole, each of which contributes to the function of an effective Board.
+BOARD RECOMMENDATION
+The Board of Directors recommends that the Class A Shareholders vote
+FOR
+the election of each of the applicable nominees listed below.
+The Board of Directors recommends that the Class B Shareholders vote
+FOR
+the election of each of the applicable nominees listed below.
+2026 PROXY STATEMENT
+4
+NIKE, INC. BOARD OF DIRECTORS
+BOARD OVERVIEW
+Our director nominees consist of 11 individuals selected on the basis of numerous criteria, including experience and achievements, fields of significant knowledge, good character, and sound judgment. We view the effectiveness of our Board both through an individual and collective lens and believe that our Board is optimized to support and guide the Company.
+GENDER AND RACE/ETHNICITY
+AGE
+TENURE
+BOARD SKILLS, EXPERIENCES, AND QUALIFICATIONS
+CEO EXPERIENCE 8
+/
+11
+CEO experience brings leadership qualifications and skills that help our Board to capably advise, support, and oversee our management team, including regarding our strategy to drive long-term value.
+RETAIL INDUSTRY 8
+/11
+Retail experience brings a deep understanding of factors affecting our industry, operations, business needs, and strategic goals.
+BRAND/MARKETING 6
+/11
+Brand and marketing experience brings perspective about building brand strength and creating consumer demand, as well as insight regarding consumer preferences, trends, and behaviors.
+GLOBAL 9
+/
+11
+Global exposure yields an understanding of diverse business environments, economic conditions, and cultural perspectives that informs our global business and strategy and enhances oversight of our multinational operations.
+SPORT/MEDIA/ENTERTAINMENT 6
+/11
+Sport, media or entertainment experience provides our Board with insight about creating meaningful consumer connections as well as perspective regarding relevant trends, consumer behavior, and advertising.
+HR/TALENT MANAGEMENT 8
+/11
+HR and talent management experience assists our Board in overseeing executive compensation, succession planning, and employee engagement.
+FINANCIAL EXPERTISE 10
+/11
+Financial expertise assists our Board in overseeing our financial statements, capital structure, and internal controls.
+DIGITAL/TECHNOLOGY 5
+/11
+Digital and technology experience helps our Board oversee cybersecurity and advise our management team as we seek to enhance the consumer experience and further develop our multi-channel strategy.
+GOVERNANCE 9
+/11
+Governance experience provides insight into new and best practices which informs our commitment to excellence in corporate governance.
+CORPORATE GOVERNANCE HIGHLIGHTS
+ü
+8 out of 11 director nominees are independent
+ü
+All directors are elected annually
+ü
+Separate Chair, CEO, and Lead Independent Director positions with clearly defined roles
+ü
+"Evergreen" approach to Board refreshment, resulting in 4 new independent directors added in the last 5 years, as well as a mix of director tenures to balance fresh perspectives and Company-specific experience
+ü
+All director nominees are selected by the Board and the Corporate Responsibility, Sustainability & Governance Committee based on robust qualification standards, and individually and collectively provide the Board with unique skills and perspectives that are relevant to the Company's business and strategic objectives
+ü
+Retirement policy generally requires that directors do not stand for re-election after reaching the age of 72
+ü
+Each director nominee is in compliance with our overboarding policy (as set forth in our Corporate Governance Guidelines)
+5
+NIKE, INC.
+NOMINEES FOR ELECTION BY CLASS A SHAREHOLDERS
+TIMOTHY COOK,
+LEAD INDEPENDENT DIRECTOR
+Mr. Cook is the Company's Lead Independent Director and is the Chief Executive Officer of Apple Inc. ("Apple").
+•
+Mr. Cook joined Apple in 1998 as Senior Vice President of Worldwide Operations and also served as its Executive Vice President, Worldwide Sales and Operations and Chief Operating Officer.
+•
+Mr. Cook was Vice President, Corporate Materials for Compaq Computer Corporation from 1997 to 1998.
+•
+Previous to his work at Compaq, Mr. Cook served in the positions of Senior Vice President Fulfillment and Chief Operating Officer of the Reseller Division at Intelligent Electronics from 1994 to 1997.
+•
+Mr. Cook also worked for International Business Machines Corporation from 1983 to 1994, including as Director of North American Fulfillment.
+Mr. Cook is a member of the Board of Directors of Apple. In addition to this public company board service, he is also a member of the Board of Directors of the National Football Foundation and Duke University Board of Trustees.
+Age:
+65
+Director Since:
+2005
+Committee:
+Compensation, Chair
+Other Public Company Directorships:
+Apple, Inc.
+Favorite NIKE Products:
+Nike 24.7 Collection, Nike Metcon, and Nike Pegasus
+SKILLS, EXPERIENCES AND QUALIFICATIONS
+CEO EXPERIENCE
+RETAIL INDUSTRY
+=== DEF14A_20260531.txt line 469 (EXECUTIVE OFFICERS|ELLIOTT HILL) ===
+ELLIOTT HILL
+Mr. Hill is President & Chief Executive Officer of the Company. He was employed by the Company from 1988 - 2020 holding senior leadership positions across Europe and North America.
+•
+Before retiring in 2020, he was President of Consumer and Marketplace leading all commercial and marketing operations for Nike and Jordan Brand, including the P&L across the Company's four geographies.
+•
+Mr. Hill was appointed:
+•
+President, Consumer and Marketplace in 2018,
+•
+President, Geographies & Integrated Marketplace in 2016,
+•
+President, Geographies & Sales in 2013,
+•
+VP/General Manager, North America in 2010, and
+•
+VP, Global Retail in 2006.
+Mr. Hill currently serves on the board of trustees for Texas Christian University.
+Age:
+62
+Director Since:
+2024
+Committee:
+Executive
+Other Public Company Directorships:
+None
+Favorite NIKE Products:
+Nike Vomero Plus, Nike Metcon, Nike ACG Ultrafly Trail, and Nike ACG Lava Flow
+SKILLS, EXPERIENCES AND QUALIFICATIONS
+CEO EXPERIENCE
+RETAIL INDUSTRY
+BRAND/MARKETING
+GLOBAL
+SPORT/MEDIA/ENTERTAINMENT
+HR/TALENT MANAGEMENT
+FINANCIAL EXPERTISE
+GOVERNANCE
+7
+NIKE, INC.
+TRAVIS KNIGHT
+Mr. Knight is the President and Chief Executive Officer of the animation studio, LAIKA, LLC ("LAIKA"), which specializes in feature-length films.
+•
+Mr. Knight has been involved in all principal creative and business decisions at LAIKA since its founding in 2003, serving in successive management positions as Lead Animator, Vice President of Animation, and then as President and Chief Executive Officer in 2009.
+•
+Mr. Knight was Producer and Director of the feature film Kubo and the Two Strings (2017) which was nominated for an Academy Award and winner of the BAFTA award for Best Animated Film.
+•
+Mr. Knight has served as Producer and Lead Animator on Academy Award-nominated feature-length films The Boxtrolls (2014) and ParaNorman (2012), for which he won an Annie Award for Outstanding Achievement in Character Animation, and Lead Animator for Coraline (2009).
+•
+Prior to his work at LAIKA, Mr. Knight held various animation positions at Will Vinton Studios from 1998 to 2002, and as a stop-motion animator for television series, commercials, and network promotions. He has been recognized for his work on the Emmy Award-winning stop-motion animated television series The PJs.
+Mr. Knight serves on the Board of Directors of LAIKA. He is the son of NIKE's co-founder, Mr. Philip Knight, who currently serves as Chairman Emeritus.
+Age:
+52
+Director Since:
+2015
+Committee:
+Executive
+Other Public Company Directorships:
+None
+Favorite NIKE Products:
+Nike Pegasus
+SKILLS, EXPERIENCES AND QUALIFICATIONS
+CEO EXPERIENCE
+SPORT/MEDIA/ENTERTAINMENT
+FINANCIAL EXPERTISE
+JØRGEN VIG KNUDSTORP
+Mr. Knudstorp is the former President and Chief Executive Officer of the LEGO Group, a position he held from 2004 to 2016, and served as Executive Chairman of LEGO Brand Group, owner of the LEGO brand, from 2017 to 2023.
+•
+From 2023 to 2024, Mr. Knudstorp served as Special Partner to the LEGO Brand Owner Family, KIRKBI Group, the holding company for LEGO Brand and the LEGO Group.
+•
+He also held various leadership positions at the LEGO Group from 2001 to 2004, including Senior Vice President, Corporate Affairs and Vice President, Strategic Development.
+•
+Prior to joining the LEGO Group, he served as a Management Consultant at McKinsey & Company from 1998 to 2001.
+Mr. Knudstorp is a member and lead independent director of the Board of Directors of Starbucks Corporation. In addition to this public company board service, he is the chair of BrainPOP Education, NYC. Furthermore, he chairs the Foundation Board and Supervisory Board of IMD, the Swiss Executive Education School. Finally, he acts as executive advisor and advisory board member of various venture firms, geopolitical advisory firms, and consulting and academic firms and institutions.
+Age:
+57
+Director Since:
+2025
+Committee:
+Corporate Responsibility, Sustainability & Governance
+Other Public Company Directorships:
+Starbucks Corporation
+Favorite NIKE Products:
+Nike Vomero Premium, Nike Ava Rover, and Nike ACG Ultrafly Trail
+SKILLS, EXPERIENCES AND QUALIFICATIONS
+CEO EXPERIENCE
+RETAIL INDUSTRY
+BRAND/MARKETING
+GLOBAL
+SPORT/MEDIA/ENTERTAINMENT
+HR/TALENT MANAGEMENT
+FINANCIAL EXPERTISE
+DIGITAL/TECHNOLOGY
+GOVERNANCE
+2026 PROXY STATEMENT
+8
+MARK PARKER,
+EXECUTIVE CHAIRMAN OF THE BOARD
+Mr. Parker is Executive Chairman of the Company's Board of Directors. He served as President and Chief Executive Officer of the Company from 2006 to January 2020.
+•
+Mr. Parker has been employed by NIKE since 1979 with primary responsibilities in product research, design and development, marketing, and brand management.
+•
+Mr. Parker was appointed:
+•
+President and Chief Executive Officer in 2006,
+•
+President of the NIKE Brand in 2001,
+•
+Vice President of Global Footwear in 1998,
+•
+General Manager in 1993,
+•
+Corporate Vice President in 1989, and
+•
+Divisional Vice President in charge of product development in 1987.
+Mr. Parker served on the Board of Directors of The Walt Disney Company from January 2016 to January 2025. In addition to his skills and qualifications described above, Mr. Parker was selected to serve on the Board because the experience gained while serving as the Company's Chief Executive Officer makes his position as Executive Chairman of the Board instrumental.
+Age
+: 70
+Director Since:
+2006
+Committee:
+Executive, Chair
+
+
+## 8. EXTRA FX & PEER CHECKS
+
+FX Extra: {
+  "CHFUSD=X": 1.1983222961425781,
+  "CNYUSD=X": 0.1500600278377533,
+  "EURUSD=X": 1.0972130298614502,
+  "HKDUSD=X": 0.12760864198207855,
+  "JPY=X": 159.281005859375
+}
+
+ONON info subset: {
+  "sharesOutstanding": 302025490,
+  "impliedSharesOutstanding": 334524658,
+  "marketCap": 10340157440,
+  "enterpriseValue": 18768103424,
+  "totalRevenue": 3357400064,
+  "ebitda": 581100032,
+  "totalDebt": 732600000,
+  "totalCash": 1339000064,
+  "financialCurrency": "CHF"
+}
+
+PUM.DE info subset: {
+  "sharesOutstanding": null,
+  "impliedSharesOutstanding": null,
+  "marketCap": null,
+  "enterpriseValue": 5630395904,
+  "totalRevenue": 6895600128,
+  "ebitda": -23150000,
+  "totalDebt": 2611500032,
+  "totalCash": 352900000,
+  "financialCurrency": "EUR"
+}

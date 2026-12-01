@@ -1,0 +1,39 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+CLEAR SECURE, INC. (NYSE: YOU) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 23
+============================================================================================
+
+01. chart_01_stock_price_performance.png             | Page 1 / Overview  | Figure 1 - CLEAR Secure 24-Month Share Price Performance vs. S&P 500
+02. chart_02_bookings_vs_revenue_bridge.png          | Financials         | Figure 2 - Total Bookings vs. Recognized GAAP Revenue & YoY Growth (FY2022A–FY2030E)
+03. chart_03_revenue_and_deferred_float.png          | Revenue Model      | Figure 3 - Revenue Trajectory & Upfront Deferred Revenue Cash Float (FY2022A–FY2030E)
+04. chart_05_active_clear_plus_members.png           | Unit Economics     | Figure 4 - Active CLEAR+ Members & Implied Bookings per Member (FY2022A–FY2030E)
+05. chart_06_total_clear_members_reach.png           | Company Overview   | Figure 5 - Total CLEAR Platform Reach: Paid vs. Reusable Identity Network (FY2022A–FY2030E)
+06. chart_07_airport_and_egates_rollout.png          | Products & Ops     | Figure 6 - CLEAR+ Airport Network & Biometric eGates Deployment Ramp (2024–2026E)
+07. chart_08_pricing_power_and_retention.png         | Unit Economics     | Figure 7 - CLEAR+ Pricing Progression vs. Annual Retention (FY2022A–FY2030E)
+08. chart_09_quarterly_revenue_bookings_momentum.png | Financials         | Figure 8 - Quarterly Revenue & Bookings Re-Acceleration (Q1 2025A–Q4 2026E)
+09. chart_10_egates_direct_labor_leverage.png        | Financials         | Figure 9 - eGates Direct Labor Operating Leverage vs. Airport Revenue Share (% Rev)
+10. chart_11_opex_composition_leverage.png           | Financials         | Figure 10 - Corporate Operating Expense Ratio & Scaling (FY2022A–FY2030E)
+11. chart_12_profitability_margins_progression.png   | Financials         | Figure 11 - Profitability Margin Progression: GAAP vs. Non-GAAP (FY2022A–FY2030E)
+12. chart_13_gaap_vs_adjusted_ebitda_bridge.png      | Financials         | Figure 12 - GAAP EBITDA vs. Non-GAAP Adjusted EBITDA & SBC Ratio (FY2023A–FY2030E)
+13. chart_14_economic_eps_and_share_count.png        | Financials         | Figure 13 - Economic If-Converted Diluted EPS & Share Count Trajectory (FY2023A–FY2030E)
+14. chart_15_headline_vs_economic_fcf.png            | Cash Flow          | Figure 14 - Cash Flow Quality Bridge: Headline FCF vs. Post-SBC DCF UFCF (FY2023A–FY2030E)
+15. chart_16_capex_and_fcf_conversion.png            | Cash Flow          | Figure 15 - CapEx Intensity & FCF-to-EBITDA Conversion (FY2023A–FY2030E)
+16. chart_17_net_cash_fortress_capital_return.png    | Balance Sheet      | Figure 16 - Debt-Free Net Cash Fortress & Capital Return (FY2023A–FY2030E)
+17. chart_18_upc_share_and_ev_reconciliation.png     | Valuation          | Figure 17 - Up-C Total Diluted Share Bridge & Enterprise Value Reconciliation
+18. chart_19_scenario_revenue_ebit_paths.png         | Scenarios          | Figure 18 - Bear / Base / Bull Revenue & GAAP EBIT Margin Trajectories (FY2025A–FY2030E)
+19. chart_20_scenario_valuation_outcomes.png         | Valuation          | Figure 19 - Bear / Base / Bull & Probability-Weighted Target Prices vs. Spot
+20. chart_22_comps_ev_ebitda_benchmark.png           | Valuation / Comps  | Figure 20 - Comparable Companies: EV / NTM GAAP EBITDA Benchmarking
+21. chart_23_comps_rule_of_40_scatter.png            | Valuation / Comps  | Figure 21 - Relative Valuation Scatter: EV / NTM Revenue vs. Rule of 40
+22. chart_28_dcf_sensitivity_heatmap.png             | Valuation / DCF    | Figure 22 - DCF 5×5 Sensitivity Heatmap: WACC vs. Perpetuity Growth Rate (g)
+23. chart_32_valuation_football_field.png            | Valuation Summary  | Figure 23 - Valuation Football Field Summary ($ / Share)
+
+============================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- chart_04 (Revenue by Geography): OMITTED. Per CLEAR Secure FY2025 10-K & Q3 2026 10-Q Note 19,
+  total revenues and long-lived assets outside the United States are immaterial (~100% U.S. revenue).
+- Segment Revenue Split (CLEAR+ vs. CLEAR1): OMITTED as standalone chart. Per Q3 2026 10-Q Note 19,
+  CLEAR operates as a single reportable segment and does not disclose standalone CLEAR1 GAAP revenue.
+- Private Venture Funding / Undisclosed Customer Cohorts: OMITTED (not disclosed in primary SEC filings).
+
+Source: YOU_Financial_Model_2026-11-30.xlsx (LibreOffice recalculated), SEC EDGAR (CIK 0001856314), yfinance (2026-11-27).

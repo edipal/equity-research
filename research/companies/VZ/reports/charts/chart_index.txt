@@ -1,0 +1,121 @@
+VERIZON COMMUNICATIONS INC. (NYSE: VZ) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 22 (All 300 DPI PNGs sourced strictly from SEC filings, yfinance & VZ_Financial_Model_2026-11-30.xlsx)
+====================================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title:   Verizon 5-Year Stock Price Performance vs. S&P 500
+          Section: Page 1 / Executive Summary
+          Source:  Yahoo Finance (2026-11-30)
+
+Figure 02 | chart_02_revenue_and_growth.png
+          Title:   Consolidated Operating Revenue & YoY Growth
+          Section: Financial Analysis
+          Source:  VZ Filings & Model
+
+Figure 03 | chart_03_revenue_by_segment_stacked_area.png
+          Title:   Revenue by Reportable Segment (Stacked Area)
+          Section: Company 101 / Revenue Model
+          Source:  VZ Filings & Model
+
+Figure 04 | chart_05_service_vs_equipment_mix.png
+          Title:   Service Revenue vs. Wireless Equipment Mix
+          Section: Financial Analysis
+          Source:  VZ Filings & Model
+
+Figure 05 | chart_06_segment_ebitda_margins.png
+          Title:   Segment EBITDA & Margins (VCG vs. VBG)
+          Section: Financial Analysis
+          Source:  VZ Filings & Model
+
+Figure 06 | chart_07_broadband_convergence_subs.png
+          Title:   Broadband Subscriber Expansion (Fiber + FWA)
+          Section: Company 101 / Products
+          Source:  VZ Q3 2026 8-K & Model
+
+Figure 07 | chart_08_fiber_passings_trajectory.png
+          Title:   Owned Fiber Passings Expansion Trajectory
+          Section: Company 101 / Market Opportunity
+          Source:  VZ Q3 2026 8-K & Model
+
+Figure 08 | chart_09_wireless_postpaid_churn_and_phones.png
+          Title:   Wireless Postpaid Phone Connections & Churn Rate
+          Section: Company 101 / KPIs
+          Source:  VZ Q3 2026 8-K & Model
+
+Figure 09 | chart_10_ebit_and_ebitda_margins.png
+          Title:   GAAP EBIT, GAAP EBITDA & Adjusted EBITDA Margins
+          Section: Financial Analysis
+          Source:  VZ Filings & Model
+
+Figure 10 | chart_11_opex_structure_bridge.png
+          Title:   Operating Expense Structure (% of Revenue)
+          Section: Financial Analysis
+          Source:  VZ Filings & Model
+
+Figure 11 | chart_12_eps_trajectory_gaap_vs_adj.png
+          Title:   GAAP EPS vs. Non-GAAP Adjusted EPS & DPS
+          Section: Financial Analysis
+          Source:  VZ Filings & Model
+
+Figure 12 | chart_13_cfo_capex_fcf_bridge.png
+          Title:   CFO, CapEx, Spectrum & Free Cash Flow Trajectory
+          Section: Financial Analysis / Cash Flows
+          Source:  VZ Filings & Model
+
+Figure 13 | chart_14_capital_allocation_returns.png
+          Title:   Shareholder Returns (Dividends + Buybacks) & Coverage
+          Section: Financial Analysis / Capital Allocation
+          Source:  VZ Filings & Model
+
+Figure 14 | chart_15_debt_stack_composition.png
+          Title:   Q3 2026 Debt Stack & ASC 842 Lease Bridge
+          Section: Balance Sheet & Credit
+          Source:  VZ Q3 2026 10-Q/8-K
+
+Figure 15 | chart_16_deleveraging_trajectory.png
+          Title:   Balance Sheet Deleveraging Trajectory
+          Section: Balance Sheet & Credit
+          Source:  VZ Filings & Model
+
+Figure 16 | chart_17_scenario_revenue_ebitda.png
+          Title:   Bear / Base / Bull Adjusted EBITDA Scenarios
+          Section: Scenario Analysis
+          Source:  VZ Financial Model
+
+Figure 17 | chart_18_scenario_fcf_comparison.png
+          Title:   Bear / Base / Bull Management FCF Scenarios
+          Section: Scenario Analysis
+          Source:  VZ Financial Model
+
+Figure 18 | chart_19_wacc_composition.png
+          Title:   Gross-Capitalization WACC Composition Build
+          Section: Valuation Analysis / WACC
+          Source:  VZ Model WACC Tab
+
+Figure 19 | chart_20_dcf_ev_to_equity_bridge.png
+          Title:   DCF Enterprise Value to Implied Equity Value Bridge
+          Section: Valuation Analysis / DCF
+          Source:  VZ Model DCF Tab
+
+Figure 20 | chart_28_dcf_sensitivity_heatmap.png
+          Title:   DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth)
+          Section: Valuation Analysis / DCF
+          Source:  VZ Model DCF Tab
+
+Figure 21 | chart_29_comps_ev_ebitda_vs_margin.png
+          Title:   Peer Valuation Benchmarking (EV/EBITDA & P/E vs. Yield)
+          Section: Valuation Analysis / Comps
+          Source:  Yahoo Finance & VZ Comps Tab
+
+Figure 22 | chart_32_valuation_football_field.png
+          Title:   Valuation Football Field Summary
+          Section: Valuation Analysis / Reconciliation
+          Source:  VZ Model Valuation Summary Tab
+
+====================================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION RULE COMPLIANCE):
+- chart_04_revenue_by_geography_stacked_bar.png: OMITTED because Verizon does not disaggregate domestic vs.
+  international revenue in its ASC 280 footnote (>95% U.S.-based; 89% U.S. FTEs; international wireline
+  unit classified held-for-sale into BT Group JV in Q2 2026).
+- SaaS/Cohort charts: OMITTED as non-applicable to telecom carrier primary disclosures.
