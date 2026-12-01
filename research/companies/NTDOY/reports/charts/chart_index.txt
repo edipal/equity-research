@@ -1,0 +1,39 @@
+NINTENDO CO., LTD. (TSE: 7974.T / OTC ADR: NTDOY) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Format: 300-DPI PNG | Total Charts: 21
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+================================================================================================
+
+GENERATED CHARTS (21 TOTAL — INCLUDING ALL 4 MANDATORY PRIORITY CHARTS):
+  01. chart_01_stock_price_performance.png           | 2-Year Share Price & Relative Performance (7974.T vs Nikkei 225, NTDOY vs S&P 500)
+  02. chart_02_revenue_and_growth.png                | Consolidated Net Sales & YoY Growth Trajectory (FY2023A–FY2031E)
+  03. chart_03_revenue_by_product_stacked_area.png   | Net Sales Composition by Product Line (Stacked Area — Priority Chart)
+  04. chart_04_revenue_by_geography_stacked_bar.png  | Geographic Revenue Distribution (Stacked Bar — Priority Chart)
+  05. chart_05_switch2_hardware_ramp.png             | Hardware Cycle Transition: Switch 2 Installed Base vs. Legacy Switch 1 Tail
+  06. chart_06_switch2_vs_switch1_launch.png         | Launch Cycle Benchmark: Nintendo Switch 2 vs. Original Switch 1
+  07. chart_07_software_units_and_digital_mix.png    | Dedicated Platform Software Volume & Digital Share Expansion
+  08. chart_08_top_selling_switch2_titles.png        | Top-Selling First-Party Switch 2 Titles Life-to-Date (Sep 30, 2026)
+  09. chart_09_gross_margin_inflection.png           | Gross Margin Inflection Curve vs. Hardware Revenue Mix
+  10. chart_10_ebit_ebitda_margins.png               | Operating Profit (EBIT), Operating EBITDA & Margin Progression
+  11. chart_11_opex_rd_investment.png                | R&D, Advertising & Other SG&A Investment Intensity
+  12. chart_12_fcf_and_cash_conversion.png           | Operating Cash Flow, Levered Free Cash Flow & FCF Margin
+  13. chart_13_fortress_balance_sheet_cash.png       | Fortress Balance Sheet: Cash, ST Investments & Equity Holdings vs. Zero Debt
+  14. chart_14_capital_allocation_dividends.png      | Shareholder Returns: Upgraded 60% Dividend Policy & Share Repurchases
+  15. chart_15_scenario_comparison_rev_ebit.png      | Scenario Analysis: Bear / Base / Bull Net Sales & EBIT Trajectories
+  16. chart_16_global_gaming_tam_mix.png             | Global Video Games Market TAM & Platform Split (2024A–2028E)
+  17. chart_28_dcf_sensitivity_heatmap.png           | 5×5 DCF Sensitivity Heatmap: WACC × Terminal Growth g (Priority Chart)
+  18. chart_29_dcf_ev_to_equity_bridge.png           | DCF Perpetuity Enterprise-to-Equity Waterfall Bridge
+  19. chart_30_comps_margin_vs_multiple.png          | Peer Benchmarking Scatter: EBITDA Margin vs. EV/EBITDA Multiple
+  20. chart_31_comps_peer_multiples_bar.png          | Comparable Companies Multiples: EV/EBITDA & Forward P/E vs. Peer Medians
+  21. chart_32_valuation_football_field.png          | Multi-Methodology Valuation Football Field (Priority Chart)
+
+DATA PROVENANCE:
+  - Primary Financial Model: research/companies/NTDOY/models/NTDOY_Financial_Model_2026-11-30.xlsx (data_only=True)
+  - Market & FX Data: Yahoo Finance daily closes through 2026-11-27 (7974.T, NTDOY, JPY=X, ^N225, ^GSPC, 8 gaming peers)
+  - Historical & Unit Disclosures: Nintendo Co., Ltd. FY2023–FY2026 Annual Financial Statements & Q2 FY2027 IR Releases (Sep 30, 2026)
+  - Industry Sizing: Newzoo Global Games Market Reports (2025–2026) & Circana
+
+INTENTIONALLY OMITTED STANDARD CATALOG CHARTS (NON-APPLICABLE / UNDISCLOSED):
+  - Debt Maturity Schedule & Net Debt / EBITDA Leverage: Omitted — Nintendo carries ¥0 gross financial debt across all periods.
+  - SaaS ARR / Cohort Retention / NDR Waterfall: Omitted — Nintendo does not disclose cohort-level NSO churn or ARPU breakdowns.
+  - Segment EBITDA Margin Bridge: Omitted — Nintendo reports Consolidated Operating Profit under a single primary segment (Dedicated Video Game Platform + IP).
+  - Precedent M&A Scatter: Omitted — Control-premium M&A transactions are non-comparable for a debt-free Japanese IP fortress.

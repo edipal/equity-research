@@ -1,0 +1,268 @@
+{
+  "EVR": {
+    "name": "Evercore Inc.",
+    "price": 293.69,
+    "marketCap": 11251800064,
+    "enterpriseValue": 11484824576,
+    "totalCash": 1226343936,
+    "totalDebt": 1218246016,
+    "totalRevenue": 4838593024,
+    "ebitda": null,
+    "operatingMargins": 0.22103001,
+    "profitMargins": 0.15732999,
+    "revenueGrowth": 0.124,
+    "trailingEps": 18.28,
+    "forwardEps": 21.37987,
+    "trailingPE": 16.206236,
+    "forwardPE": 13.856492,
+    "beta": 1.458,
+    "dividendYield": 1.21,
+    "fullTimeEmployees": 2835,
+    "rev_est": {
+      "0q": 1331307850.0,
+      "+1q": 1170566370.0,
+      "0y": 4900465630.0,
+      "+1y": 5314070150.0
+    },
+    "eps_est": {
+      "0q": 5.11762,
+      "+1q": 5.38174,
+      "0y": 19.90577,
+      "+1y": 21.28968
+    }
+  },
+  "HLI": {
+    "name": "Houlihan Lokey, Inc.",
+    "price": 136.86,
+    "marketCap": 9401048064,
+    "enterpriseValue": 9268314112,
+    "totalCash": 837000000,
+    "totalDebt": 494000000,
+    "totalRevenue": 2555515904,
+    "ebitda": null,
+    "operatingMargins": 0.22795,
+    "profitMargins": 0.15797,
+    "revenueGrowth": 0.048,
+    "trailingEps": 6.0,
+    "forwardEps": 8.67981,
+    "trailingPE": 22.571665,
+    "forwardPE": 15.602876,
+    "beta": 0.909,
+    "dividendYield": 2.05,
+    "fullTimeEmployees": 2800,
+    "rev_est": {
+      "0q": 751479660.0,
+      "+1q": 759504430.0,
+      "0y": 2721801280.0,
+      "+1y": 3129688630.0
+    },
+    "eps_est": {
+      "0q": 2.02046,
+      "+1q": 2.08091,
+      "0y": 7.29804,
+      "+1y": 8.67981
+    }
+  },
+  "MC": {
+    "name": "Moelis & Company",
+    "price": 53.7,
+    "marketCap": 3911919872,
+    "enterpriseValue": 4193880576,
+    "totalCash": 169903008,
+    "totalDebt": 256764992,
+    "totalRevenue": 1642679040,
+    "ebitda": null,
+    "operatingMargins": 0.19676,
+    "profitMargins": 0.14217,
+    "revenueGrowth": 0.192,
+    "trailingEps": 2.99,
+    "forwardEps": 3.67265,
+    "trailingPE": 17.71572,
+    "forwardPE": 14.422828,
+    "beta": 1.843,
+    "dividendYield": 4.84,
+    "fullTimeEmployees": 1416,
+    "rev_est": {
+      "0q": 542050910.0,
+      "+1q": 391405200.0,
+      "0y": 1692738300.0,
+      "+1y": 2007916560.0
+    },
+    "eps_est": {
+      "0q": 1.10205,
+      "+1q": 0.72932,
+      "0y": 2.97768,
+      "+1y": 3.67265
+    }
+  },
+  "LAZ": {
+    "name": "Lazard, Inc.",
+    "price": 38.5,
+    "marketCap": 4061838336,
+    "enterpriseValue": 4894169088,
+    "totalCash": 1266210048,
+    "totalDebt": 2299473920,
+    "totalRevenue": 3266934016,
+    "ebitda": null,
+    "operatingMargins": 0.09762,
+    "profitMargins": 0.056550004,
+    "revenueGrowth": 0.091,
+    "trailingEps": 1.69,
+    "forwardEps": 3.14093,
+    "trailingPE": 22.396448,
+    "forwardPE": 12.0505705,
+    "beta": 1.437,
+    "dividendYield": 5.19,
+    "fullTimeEmployees": 3362,
+    "rev_est": {
+      "0q": 1006061270.0,
+      "+1q": 843491000.0,
+      "0y": 3277940700.0,
+      "+1y": 3911330050.0
+    },
+    "eps_est": {
+      "0q": 0.17464,
+      "+1q": 0.61029,
+      "0y": 1.17821,
+      "+1y": 3.14093
+    }
+  },
+  "PIPR": {
+    "name": "Piper Sandler Companies",
+    "price": 62.98,
+    "marketCap": 4349173760,
+    "enterpriseValue": 3476271616,
+    "totalCash": 1091245952,
+    "totalDebt": 179460992,
+    "totalRevenue": 2079021056,
+    "ebitda": null,
+    "operatingMargins": 0.22356,
+    "profitMargins": 0.14548999,
+    "revenueGrowth": -0.076,
+    "trailingEps": 4.25,
+    "forwardEps": 4.894,
+    "trailingPE": 14.56,
+    "forwardPE": 12.644054,
+    "beta": 1.399,
+    "dividendYield": 1.27,
+    "fullTimeEmployees": 1895,
+    "rev_est": {
+      "0q": 563590500.0,
+      "+1q": 500902250.0,
+      "0y": 1980302500.0,
+      "+1y": 2221871500.0
+    },
+    "eps_est": {
+      "0q": 1.244,
+      "+1q": 1.036,
+      "0y": 4.16,
+      "+1y": 4.894
+    }
+  },
+  "JEF": {
+    "name": "Jefferies Financial Group Inc.",
+    "price": 40.71,
+    "marketCap": 9499136000,
+    "enterpriseValue": -13848206336,
+    "totalCash": 64343269376,
+    "totalDebt": 41106661376,
+    "totalRevenue": 8514368000,
+    "ebitda": null,
+    "operatingMargins": 0.13979,
+    "profitMargins": 0.110010006,
+    "revenueGrowth": 0.085,
+    "trailingEps": 3.8,
+    "forwardEps": 4.52104,
+    "trailingPE": 10.884211,
+    "forwardPE": 9.148337,
+    "beta": 1.493,
+    "dividendYield": 3.93,
+    "fullTimeEmployees": 7065,
+    "rev_est": {
+      "0q": 2080863050.0,
+      "+1q": 2197699000.0,
+      "0y": 8529058760.0,
+      "+1y": 8978624060.0
+    },
+    "eps_est": {
+      "0q": 0.89007,
+      "+1q": 0.78,
+      "0y": 3.72474,
+      "+1y": 4.52104
+    }
+  },
+  "SF": {
+    "name": "Stifel Financial Corporation",
+    "price": 68.93,
+    "marketCap": 10230182912,
+    "enterpriseValue": 8474022400,
+    "totalCash": 4918109184,
+    "totalDebt": 2420238080,
+    "totalRevenue": 5834869760,
+    "ebitda": null,
+    "operatingMargins": 0.19079,
+    "profitMargins": 0.16734,
+    "revenueGrowth": -0.002,
+    "trailingEps": 5.79,
+    "forwardEps": 7.04312,
+    "trailingPE": 11.839379,
+    "forwardPE": 9.7329035,
+    "beta": 1.016,
+    "dividendYield": 1.97,
+    "fullTimeEmployees": 8900,
+    "rev_est": {
+      "0q": 1554125100.0,
+      "+1q": 1548784500.0,
+      "0y": 5871978390.0,
+      "+1y": 6369607160.0
+    },
+    "eps_est": {
+      "0q": 1.85047,
+      "+1q": 1.62,
+      "0y": 6.16151,
+      "+1y": 7.04312
+    }
+  },
+  "PJT_consensus": {
+    "rev_est": {
+      "0q": 560896210.0,
+      "+1q": 471526500.0,
+      "0y": 1850580880.0,
+      "+1y": 2124417810.0
+    },
+    "eps_est": {
+      "0q": 2.47286,
+      "+1q": 1.786,
+      "0y": 7.3657,
+      "+1y": 8.4888
+    }
+  },
+  "PWP": {
+    "name": "Perella Weinberg Partners",
+    "price": 12.07,
+    "marketCap": 1246805376,
+    "enterpriseValue": 1304105216,
+    "totalCash": 149875008,
+    "totalDebt": 179011008,
+    "totalRevenue": 775974976,
+    "operatingMargins": 0.08547,
+    "profitMargins": 0.04349,
+    "forwardEps": 1.4975,
+    "forwardPE": 8.240401,
+    "trailingPE": 31.641027,
+    "beta": 1.648,
+    "dividendYield": 2.32,
+    "rev_est": {
+      "0q": 239299250.0,
+      "+1q": 291183000.0,
+      "0y": 796103000.0,
+      "+1y": 1083493250.0
+    },
+    "eps_est": {
+      "0q": 0.26,
+      "+1q": 0.4675,
+      "0y": 0.8925,
+      "+1y": 1.4975
+    }
+  }
+}

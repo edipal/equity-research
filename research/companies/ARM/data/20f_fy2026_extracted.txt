@@ -1,0 +1,883 @@
+ROW: Title of each class | Trading symbol(s) | Name of each exchange on which registered
+ROW: American Depositary Shares, each representing one Ordinary Share, nominal value £0.001 per share | ARM | The Nasdaq Stock Market LLC
+ROW: Ordinary shares, nominal value £0.001 per share | * | The Nasdaq Stock Market LLC*
+ROW: Large Accelerated filer | x | Accelerated filer | o | Non-Accelerated filer | o | Emerging Growth Company | o
+ROW: U.S. GAAP | x | International Financial Reporting Standards as issued by the International Accounting Standards Board | o | Other | o
+ROW: Page
+ROW: PART I
+ROW: Item 1. | Identity of Directors, Senior Management and Advisers | 6
+ROW: Item 2. | Oﬀer Statistics and Expected Timetable | 6
+ROW: Item 3. | Key Information | 6
+ROW: Item 4. | Information on the Company | 55
+ROW: Item 4A. | Unresolved Staﬀ Comments | 66
+ROW: Item 5. | Operating and Financial Review and Prospects | 66
+ROW: Item 6. | Directors, Senior Management and Employees | 83
+ROW: Item 7. | Major Shareholders and Related Party Transactions | 112
+ROW: Item 8. | Financial Information | 122
+ROW: Item 9. | The Oﬀer and Listing | 185
+ROW: Item 10. | Additional Information | 185
+ROW: Item 11. | Quantitative and Qualitative Disclosures About Market Risk | 193
+ROW: Item 12. | Description of Securities Other than Equity Securities | 194
+ROW: Part II
+ROW: Item 13. | Defaults, Dividend Arrearages and Delinquencies | 196
+ROW: Item 14. | Material Modifications to the Rights of Security Holders and Use of Proceeds | 196
+ROW: Item 15. | Controls and Procedures | 196
+ROW: Item 16. | [Reserved] | 196
+ROW: Item 16A. | Audit committee financial expert | 196
+ROW: Item 16B. | Code of Ethics | 197
+ROW: Item 16C. | Principal Accountant Fees and Services | 197
+ROW: Item 16D. | Exemptions from the Listing Standards for Audit Committees | 197
+ROW: Item 16E. | Purchases of Equity Securities by the Issuer and Aﬃliated Purchasers | 197
+ROW: Item 16F. | Change in Registrant’s Certifying Accountant | 197
+ROW: Item 16G. | Corporate Governance | 197
+ROW: Item 16H. | Mine Safety Disclosures | 198
+ROW: Item 16I. | Disclosure Regarding Foreign Jurisdictions that Prevent Inspections | 198
+ROW: Item 16J. | Insider trading policies | 198
+ROW: Item 16K. | Cybersecurity | 199
+ROW: Part III
+ROW: Item 17. | Financial Statements | 200
+ROW: Item 18. | Financial Statements | 200
+ROW: Item 19. | Exhibits | 201
+ROW: Signature | 203
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | % of revenue | 2025 | % of revenue | 2024 | % of revenue
+ROW: Revenue:
+ROW: Revenue from external customers | $ | 3,421 | 70 | % | $ | 3,184 | 79 | % | $ | 2,509 | 78 | %
+ROW: Revenue from related parties | 1,499 | 30 | % | 823 | 21 | % | 724 | 22 | %
+ROW: Total revenue | 4,920 | 100 | % | 4,007 | 100 | % | 3,233 | 100 | %
+ROW: Cost of sales | (121) | 2 | % | (121) | 3 | % | (154) | 5 | %
+ROW: Gross profit (loss) | 4,799 | 98 | % | 3,886 | 97 | % | 3,079 | 95 | %
+ROW: Operating expenses:
+ROW: Research and development | (2,776) | 56 | % | (2,071) | 52 | % | (1,979) | 61 | %
+ROW: Selling, general and administrative | (1,115) | 23 | % | (984) | 25 | % | (983) | 30 | %
+ROW: Disposal, restructuring and other operating expenses, net | (8) | 0 | % | — | 0 | % | (6) | 0 | %
+ROW: Total operating expenses | (3,899) | 79 | % | (3,055) | 76 | % | (2,968) | 92 | %
+ROW: Operating income (loss) | 900 | 18 | % | 831 | 21 | % | 111 | 3 | %
+ROW: Income (loss) from equity investments, net | 14 | — | % | (237) | 6 | % | (20) | 1 | %
+ROW: Interest income, net | 111 | 2 | % | 116 | 3 | % | 110 | 3 | %
+ROW: Other non-operating income (loss), net | 132 | 3 | % | 10 | 0 | % | 11 | 0 | %
+ROW: Income (loss) before income taxes | 1,157 | 24 | % | 720 | 18 | % | 212 | 7 | %
+ROW: Income tax benefit (expense) | (253) | 5 | % | 72 | 2 | % | 94 | 3 | %
+ROW: Net income (loss) | $ | 904 | 18 | % | $ | 792 | 20 | % | $ | 306 | 9 | %
+ROW: Fiscal Year Ended March 31,
+ROW: External Customers | Related Parties | Total
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change | 2026 | 2025 | % Change | 2026 | 2025 | % Change
+ROW: License and Other Revenue | $ | 1,298 | $ | 1,421 | (9) | % | $ | 1,009 | $ | 418 | 141 | % | $ | 2,307 | $ | 1,839 | 25 | %
+ROW: Royalty Revenue | 2,123 | 1,763 | 20 | % | 490 | 405 | 21 | % | 2,613 | 2,168 | 21 | %
+ROW: $ | 3,421 | $ | 3,184 | 7 | % | $ | 1,499 | $ | 823 | 82 | % | $ | 4,920 | $ | 4,007 | 23 | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change
+ROW: Cost of sales | $ | (121) | $ | (121) | — | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change
+ROW: Research and development | $ | (2,776) | $ | (2,071) | 34 | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change
+ROW: Selling, general and administrative | $ | (1,115) | $ | (984) | 13 | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change 1
+ROW: Disposal, restructuring and other operating expenses, net | $ | (8) | $ | — | nm
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change
+ROW: Income (loss) from equity investments, net | $ | 14 | $ | (237) | (106) | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change
+ROW: Interest income, net | $ | 111 | $ | 116 | (4) | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change (1)
+ROW: Other non-operating income (loss), net | $ | 132 | $ | 10 | nm
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except percentages) | 2026 | 2025 | % Change (1)
+ROW: Income tax benefit (expense) | $ | (253) | $ | 72 | nm
+ROW: Effective tax rate | 21.9 | % | (10.0) | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Net cash provided by (used for) operating activities | $ | 1,524 | $ | 397 | $ | 1,090
+ROW: Net cash provided by (used for) investing activities | $ | (325) | $ | (35) | $ | (516)
+ROW: Net cash provided by (used for) financing activities | $ | (548) | $ | (202) | $ | (208)
+ROW: Effect of foreign exchange rate changes on cash and cash equivalents | $ | 15 | $ | 2 | $ | 3
+ROW: Net increase (decrease) in cash and cash equivalents | $ | 666 | $ | 162 | $ | 369
+ROW: Cash and cash equivalents at the beginning of the period | $ | 2,085 | $ | 1,923 | $ | 1,554
+ROW: Cash and cash equivalents at the end of the period | $ | 2,751 | $ | 2,085 | $ | 1,923
+ROW: Name | Age | Position(s)
+ROW: Non-Executive Directors:
+ROW: Masayoshi Son | 68 | Chairman of the Board of Directors
+ROW: Ronald D. Fisher | 78 | Director
+ROW: Jeffrey A. Sine | 71 | Director
+ROW: Karen E. Dykstra | 67 | Director
+ROW: Rosemary Schooler | 58 | Director
+ROW: Paul E. Jacobs, PhD | 63 | Director
+ROW: Young Sohn | 70 | Director
+ROW: Senior Management:
+ROW: Rene Haas | 63 | Chief Executive Officer and Director
+ROW: Jason Child | 57 | Executive Vice President and Chief Financial Officer
+ROW: Charlotte Eaton | 43 | Chief People Officer
+ROW: Spencer Collins | 45 | Executive Vice President and Chief Legal Officer
+ROW: Richard Grisenthwaite | 58 | Executive Vice President and Chief Architect
+ROW: Will Abbey | 55 | Executive Vice President and Chief Commercial Officer
+ROW: Base Salary
+ROW: Purpose and link to strategy | To provide fixed remuneration to the Executive Director to reflect the responsibilities of the role. To attract and retain the highest caliber talent from the global technology industry, including within the context of our growth aspirations.
+ROW: Operation | The Executive Director's salary is reviewed annually by the Remuneration Committee and any increase or adjustment is usually applied from April 1st of each year. When reviewing the Executive Director's salary, the Remuneration Committee will take into account the general market movements, salary levels for comparable roles in comparable companies, the performance of the Company and the individual and any changes to the scope and/or responsibility of the role.
+ROW: Maximum | There is no defined maximum salary. The salary and any increases are determined by the Remuneration Committee based on the factors described above.
+ROW: Performance conditions | N/A
+ROW: Benefits
+ROW: Purpose and link to strategy | To provide competitive benefits that enable our people’s wellbeing. Benefits align with the wider workforce and reflect those commonly available in the Executive Director’s home country.
+ROW: Operation | Benefits provided to the Executive Director include vacation, health coverage and insurance, accident and disability insurance, and group life insurance. The Executive Director is also eligible to receive benefits offered to the wider workforce within their home country. Situation-specific taxable benefits may be provided as may be required in the interests of the Company’s business such as, but not limited to, company paid car or telephone, car allowance, memberships, directors and officers indemnification and insurance cover, and tax return preparation and advice. Executive Directors may receive other benefits that are judged to be cost-effective and appropriate in terms of the individual’s role, time and/or security. Where applicable, the Company may provide housing or relocation allowances, travel allowance and expenses, tax equalization or other expatriate benefits, and where necessary some or all of these benefits may be grossed up for taxes. Other benefits may be provided if the Remuneration Committee considers it appropriate, in its discretion. Any reasonable business-related expenses, in line with the Company’s expenses policy from time to time, may be reimbursed, including any taxes payable if reimbursement is determined to be a taxable benefit. Where necessary some or all expenses may be grossed up for taxes.
+ROW: Maximum | Reasonable market cost of providing the benefits. The Remuneration Committee shall have the discretion to introduce new benefits where these are introduced for the wider workforce, where it concludes that it is in the interests of the Company to do so, or which are considered necessary or desirable to support the executive in the execution of their duties, having regard to the particular circumstances of the individual. There is no overall defined maximum level of benefit.
+ROW: Performance conditions | N/A
+ROW: Pension
+ROW: Purpose and link to strategy | Enable the Executive Director to save for retirement and ensures their overall remuneration is competitive.
+ROW: Operation | The Executive Director is invited to participate in the pension arrangements in their local market and will receive the same level of contributions as other employees in that market. The Company may make payments of defined contribution pension contributions and pension allowances, which can either be made directly to the pension scheme or in cash via payroll. In the U.S., employees including the Executive Director may contribute into the Company's 401(k) Savings Plan, and the Company matches 100% up to the first 6% of employee contributions. A portion of the Executive Director’s contributions will be matched each pay period subject to annual IRS limits. The Company does not set aside or accrue any amounts to provide pension, retirement or similar benefits to executives.
+ROW: Maximum | The maximum percentage may not exceed the workforce rate. The Remuneration Committee has discretion to consider the relevant workforce rate including consideration of the relevant jurisdiction.
+ROW: Performance conditions | N/A
+ROW: Annual Bonus
+ROW: Purpose and link to strategy | The purpose of the Arm Annual Bonus Plan (as defined below) is to incentivize the Executive Director towards achieving stretching short-term goals based on the Company's strategy.
+ROW: Operation | The Remuneration Committee sets the performance conditions towards the beginning of each fiscal year with the relevant weightings, which are communicated to the Executive Director. The Remuneration Committee assesses performance at the end of the fiscal year against these targets. Any amount is fully paid in cash. The Remuneration Committee retains the right to exercise its discretion in the event that the formulaic outturn of the bonus does not reflect the Company or individual’s overall performance.
+ROW: Maximum | The maximum is 125% of salary for target performance. The plan may then pay up to 200% of target depending on company performance, plus any individual performance multiplier of up to 1.25x (maximum of 312.5% of salary).
+ROW: Performance conditions | The performance conditions may include financial targets (including for example revenue and/or profit targets) and strategic measures, and/or any other measures that the Remuneration Committee considers appropriate, in its discretion. At least 50% of the performance conditions in any year will be financial targets. The exact measures, weightings, thresholds for vesting and targets are determined by the Remuneration Committee each year taking into account the Company's key strategic priorities and any other priorities which the Remuneration Committee considers are important, in its discretion, for the Executive Director to prioritize. No amounts are paid for below threshold performance. Maximum payment requires stretching levels of outperformance.
+ROW: Equity Awards
+ROW: Purpose and link to strategy | To incentivize the Executive Director towards achieving long-term goals based on the Company's strategy and to align their remuneration with shareholder interests.
+ROW: Operation | The Executive Director is granted equity awards annually which can take the form of RSUs, performance share units (“PSUs”), dividend equivalent rights, restricted shares, options or share appreciation rights (“SARs”) (or other forms of awards) under the Arm Holdings 2023 Omnibus Incentive Plan (the "Omnibus Incentive Plan") or successor plans. The Remuneration Committee will determine, in its discretion, the vesting and, if relevant, the performance conditions applicable to the awards of the Executive Director. Annual Awards to the Executive Director will vest over at least three years, subject to the Executive Director remaining in employment and subject to any performance conditions being met. Market price share options would have an overall life cycle of 10 years. Dividend equivalents may be paid on RSUs or PSUs to the extent that the awards vest. For the fiscal year ending March 31, 2027, the Annual Awards will be made in the form of PSUs and it is anticipated that PSUs will form the majority or entirety of awards for the Executive Director in future years. In FYE27, in addition to the Annual Award, the Executive Director will be granted a VCP Award of PSUs under the Omnibus Incentive Plan. This grant will vest over a period of seven years subject to the achievement of market capitalization targets. The Remuneration Committee retains the right to exercise its discretion in the event that the formulaic outturn of the performance measures does not reflect the Company or individual’s overall performance. The Executive Director may also participate in any all employee share purchase plan or share option plan that is adopted by the Company on the same terms and conditions as other employees.
+ROW: Maximum | The maximum initial target value of the Annual Awards will be 14 times base salary (assessed at the time of grant). Awards may then vest up to 200% of the target value based on satisfaction of stretching performance conditions. The maximum initial target value of the VCP Award will be 100% of the value at grant of 425,000 PSUs, based on satisfaction of certain market capitalization milestones.
+ROW: Performance conditions | The Annual Award performance conditions may include financial targets (including for example revenue and profit targets, or relative or absolute total shareholder return or earnings per share targets) and strategic measures. These will be set over a three year period and tested annually in relation to the relevant tranche and/or at the end of the three year performance period. The exact measures, weightings, thresholds for vesting and targets are determined by the Remuneration Committee, in its discretion, each year taking into account the Company's key strategic priorities. The targets will, where relevant, be determined in accordance with the Company's annual budget. No amounts are paid for below threshold performance. The VCP Award performance condition will be market capitalization milestones: $1.0 trillion by March 31, 2029, $1.5 trillion by March 31, 2030, and $2.0 trillion by March 31, 2031. 25% of the VCP award is tied to each interim milestone, with the remaining 50% tied to the final $2.0 trillion milestone. Achievement of the milestone will be determined based on the rolling average closing price over any 60-day period prior to the relevant milestone date. Achievement may be satisfied based on any such qualifying period. The Committee shall determine the extent to which the performance measures have been met and may make adjustments to the targets in the event that the Committee determines this is appropriate. Adjusted targets will be no less challenging as those originally set.
+ROW: Tranche | Market Capitalization Milestone | Achieved before | Cumulative vesting | Vest date
+ROW: 1 | $1.0 trillion | March 31, 2029 | 25% | April 1, 2031
+ROW: 2 | $1.5 trillion | March 31, 2030 | 50% | April 1, 2032
+ROW: 3 | $2.0 trillion | March 31, 2031 | 100% | April 1, 2033
+ROW: Fees
+ROW: Purpose and link to strategy | To provide a fixed remuneration to the Non-Executive Director to reflect their responsibilities and to attract high caliber talent to the Board of Directors. The Non-Executive Chair’s fee (where paid) will typically be determined by the other members of the Remuneration Committee, and the Board of Directors is responsible for determining all other Non-Executive Director fees.
+ROW: Operation | Non-Executive Director fees consist of an annual cash retainer. In addition, each Non-Executive Director will receive a fee per meeting of the Board of Directors. Members of the Audit Committee and the Remuneration Committee, as well as the chairs of each committee, will receive a separate annual fee in cash. The Non-Executive Chair typically receives an annual cash retainer. However, Mr. Son has waived his eligibility and does not receive any remuneration from the Company. These fees will normally be paid quarterly. For the fiscal year ending March 31, 2027, Non-Executive Directors will receive an annual cash retainer of $80,000. In addition, each Non-Executive Director will receive a cash fee of $5,000 per meeting of the Board of Directors. Members of the Audit Committee and the Remuneration Committee will receive $15,000 and $10,000, respectively, in cash annually. The chairs of the Audit Committee and Remuneration Committee will receive $30,000 and $20,000, respectively in cash annually. As stated above, Mr. Son (the current Remuneration Committee Chair) does not receive any remuneration from the Company. Fees are reviewed on a regular basis and determined by reference to fee levels in the U.S. market, taking into account the expected time commitment and responsibilities involved. Non-Executive Directors will be reimbursed for expenses properly incurred in connection with the performance of their duties as a director, including, but not limited to, reasonable travel expenses.
+ROW: Maximum | Fees are set at an appropriate level taking into account the factors outlined in this table. Any Non-Executive Director who performs services which, in the opinion of the Board of Directors on recommendation from the Remuneration Committee, are outside the scope of the ordinary duties of a director, may be paid additional fees.
+ROW: Performance conditions | None.
+ROW: Equity Awards
+ROW: Purpose and link to strategy | To provide a fixed remuneration to the Non-Executive Directors to reflect their responsibilities and to attract high caliber talent to the Board of Directors while being linked to shareholder experience.
+ROW: Operation | Non-Executive Directors receive an annual award of RSUs. The amount of the award is determined by the Board following recommendations from the Remuneration Committee. The Non-Executive Chair is typically eligible for an annual award. However, Mr. Son has waived his eligibility and does not receive any remuneration from the Company. The awards are not subject to performance conditions. The awards are subject to a 12-month vesting period. Non-Executive Directors are permitted to delay the vesting of their awards for up to 12 additional months.
+ROW: Maximum | The maximum is determined by the Board of Directors (on recommendation from the Remuneration Committee).
+ROW: Performance conditions | None.
+ROW: Shareholding requirements | The Company has shareholding principles set out in its Corporate Governance Principles. The shareholding principles are summarized below.
+ROW: $000 | Salary | Taxable Benefits | Pension | Total Fixed Remuneration | Annual Bonus | Special Bonus | Equity Plans | Total Variable Remuneration | Total
+ROW: Rene Haas | 2026 | $ | 1,350 | $ | 1,070 | $ | 14 | $ | 2,434 | $ | 2,637 | $ | — | $ | 55,562 | $ | 58,199 | $ | 60,633
+ROW: 2025* | $ | 1,350 | $ | 111 | $ | 14 | $ | 1,475 | $ | 2,329 | $ | — | $ | 20,734 | $ | 23,063 | $ | 24,538
+ROW: Performance Condition | Measure | Weighting | Threshold (0%) | Target (100%) | Overall achievement | Outcome (% of overall max)
+ROW: Financial: Target achievement (100% payment) | Revenue | 50% | $4,088 | $4,996 | $4,920 | 92%
+ROW: Non-GAAP Operating Income | 50% | $1,689 | $2,065 | $2,115 | 100%
+ROW: Strategic: Stretch (up to additional 50%) | Strategic business initiatives | 50% | Delivery of solutions and achievement of major design wins / key client adoption. | 1.3x | 60%
+ROW: Performance Condition | Measure | Weighting | Threshold (0%) | Target (100%) | Overall achievement | Outcome (% of overall max)
+ROW: Financial: Target achievement (100% payment) | Revenue | 50% | $4,088 | $4,996 | $4,920 | 92%
+ROW: Non-GAAP Operating Income | 50% | $1,689 | $2,065 | $2,115 | 100%
+ROW: Strategic: Stretch (up to additional 100%) | Strategic business initiatives | 100% | Delivery of solutions and achievement of major design wins / key client adoption. | 1.6x | 60%
+ROW: Performance Condition | Measure | Weighting | Threshold (0%) | Target (100%) | Overall achievement | Outcome (% of overall max)
+ROW: Financial: Target achievement (100% payment) | Revenue | 50% | $4,088 | $4,996 | $4,920 | 92%
+ROW: Non-GAAP Operating Income | 50% | $1,689 | $2,065 | $2,115 | 100%
+ROW: Strategic: Stretch (up to additional 100%) | Strategic business initiatives | 100% | Delivery of solutions and achievement of major design wins / key client adoption. | 1.6x | 60%
+ROW: $000 | Fees | Taxable Benefits | Total Fixed Remuneration | Equity Plans | Total Variable Remuneration | Total
+ROW: Masayoshi Son | 2026 | $— | $— | $— | $— | $— | $—
+ROW: 2025 | $— | $— | $— | $— | $— | $—
+ROW: Karen E. Dykstra | 2026 | $125 | $— | $125 | $220 | $220 | $345
+ROW: 2025 | $130 | $— | $130 | $220 | $220 | $350
+ROW: Anthony Michael Fadell | 2026
+ROW: 2025 | $41 | $— | $41 | $99 | $99 | $140
+ROW: Jeffrey A. Sine | 2026 | $105 | $— | $105 | $220 | $220 | $325
+ROW: 2025 | $110 | $— | $110 | $220 | $220 | $330
+ROW: Paul E. Jacobs, PhD | 2026 | $95 | $— | $95 | $220 | $220 | $315
+ROW: 2025 | $100 | $— | $100 | $220 | $220 | $320
+ROW: Rosemary Schooler | 2026 | $120 | $— | $120 | $220 | $220 | $340
+ROW: 2025 | $125 | $— | $125 | $220 | $220 | $345
+ROW: Ronald D. Fisher | 2026 | $105 | $— | $105 | $220 | $220 | $325
+ROW: 2025 | $112 | $— | $112 | $220 | $220 | $332
+ROW: Young Sohn | 2026 | $110 | $— | $110 | $220 | $220 | $330
+ROW: 2025 | $63 | $— | $63 | $122 | $122 | $185
+ROW: Award type | Grant date | No. of shares under award | Face value ($000) | Threshold performance (% shares delivered) | End of performance period
+ROW: Rene Haas | PSU | May 1, 2025 | 183,906 | $18,900 | —% | March 31, 2028
+ROW: Award type | Grant date | No. of shares under award | Face value ($000) | Threshold performance (% shares delivered) | End of performance period
+ROW: Masayoshi Son | — | — | — | — | — | —
+ROW: Karen E. Dykstra | RSU | May 1, 2025 | 2,141 | $220 | 100% | May 15, 2026
+ROW: Jeffrey A. Sine | RSU | May 1, 2025 | 2,141 | $220 | 100% | May 15, 2026
+ROW: Paul E. Jacobs, PhD | RSU | May 1, 2025 | 2,141 | $220 | 100% | May 15, 2026
+ROW: Rosemary Schooler | RSU | May 1, 2025 | 2,141 | $220 | 100% | May 15, 2026
+ROW: Ronald D. Fisher | RSU | May 1, 2025 | 2,141 | $220 | 100% | May 15, 2026
+ROW: Young Sohn | RSU | May 1, 2025 | 2,141 | $220 | 100% | May 15, 2026
+ROW: Fiscal Year Ended March 31,
+ROW: 2026 | 2025 | 2024
+ROW: CEO single figure ($000) | $60,633 | $24,538 | $70,133
+ROW: Annual bonus as % of max | 83% | 74% (1) | 59% (2)
+ROW: PSUs as % of max | 90% (3) | 86% (4) | 78%
+ROW: Fees ($)
+ROW: Non-Executive Director: Annual Cash Retainer | $80,000
+ROW: Board of Directors Meeting Attendance | $5,000 per meeting
+ROW: Audit Committee Chair | $30,000
+ROW: Remuneration Committee Chair | $20,000
+ROW: Audit Committee members | $15,000
+ROW: Remuneration Committee members | $10,000
+ROW: Ownership of our outstanding ordinary shares: | Number of SoftBank Group candidates for election to our Board of Directors: | Number of SoftBank Group candidates that must be independent:
+ROW: Greater than 70% | 7 | 3
+ROW: Less than or equal to 70% and greater than 60% | 6 | 2
+ROW: Less than or equal to 60% and greater than 50% | 5 | 1
+ROW: Less than or equal to 50% and greater than 40% | 4 | 0
+ROW: Less than or equal to 40% and greater than 30% | 3 | 0
+ROW: Less than or equal to 30% and greater than 20% | 2 | 0
+ROW: Less than or equal to 20% and greater than 5% | 1 | 0
+ROW: Function | March 31, 2026 | March 31, 2025 | March 31, 2024 (1)
+ROW: Engineering | 8,058 | 6,943 | 5,887
+ROW: Non-Engineering | 1,526 | 1,387 | 1,209
+ROW: Geographic Distribution
+ROW: United Kingdom | 3,943 | 3,529 | 3,183
+ROW: United States | 2,023 | 1,717 | 1,389
+ROW: India | 1,829 | 1,525 | 1,150
+ROW: Other | 1,789 | 1,559 | 1,374
+ROW: Total Employees | 9,584 | 8,330 | 7,096
+ROW: Ordinary Shares Beneficially Owned
+ROW: Name of Beneficial Shareholder | Number | Percent
+ROW: 5% Shareholders:
+ROW: SoftBank Group Corp. (1) | 922,733,999 | 86 | % | (2)
+ROW: Senior Management and Directors:
+ROW: Masayoshi Son (1) | — | —%
+ROW: Ronald D. Fisher | 35,615 | ** | (3)
+ROW: Jeffrey A. Sine | 9,572 | **
+ROW: Karen E. Dykstra | 13,002 | ** | (4)
+ROW: Rosemary Schooler | 9,572 | **
+ROW: Paul E. Jacobs, PhD | 9,572 | **
+ROW: Young Sohn | 2,396 | **
+ROW: Rene Haas | 396,007 | **
+ROW: Jason Child | 174,232 | **
+ROW: Charlotte Eaton | — | —%
+ROW: Spencer Collins | — | —%
+ROW: Richard Grisenthwaite | — | —%
+ROW: Will Abbey | 33,629 | **
+ROW: All Senior Management and Directors as a group (13 individuals) | 683,597 | **
+ROW: Ownership of our outstanding ordinary shares: | Number of SoftBank Group candidates for election to our Board of Directors: | Number of SoftBank Group candidates that must be independent:
+ROW: Greater than 70% | 7 | 3
+ROW: Less than or equal to 70% and greater than 60% | 6 | 2
+ROW: Less than or equal to 60% and greater than 50% | 5 | 1
+ROW: Less than or equal to 50% and greater than 40% | 4 | 0
+ROW: Less than or equal to 40% and greater than 30% | 3 | 0
+ROW: Less than or equal to 30% and greater than 20% | 2 | 0
+ROW: Less than or equal to 20% and greater than 5% | 1 | 0
+ROW: Page
+ROW: Audited Consolidated Financial Statements
+ROW: Reports of Independent Registered Public Accounting Firm (Firm ID: 34 ) | 124
+ROW: Consolidated Income Statements for t he fiscal years ended March 31, 2026, 2025 and 2024 | 127
+ROW: Consolidated Statements of Comprehensive Income for t he fiscal years ended March 31, 2026, 2025 and 2024 | 128
+ROW: Consolidated Balance Sheets as of March 31, 2026 and 2025 | 129
+ROW: Consolidated Statements of Shareholders’ Equity for the fiscal years ended March 31, 2026, 2025 and 2024 | 131
+ROW: Consolidated Statements of Cash Flows for the fiscal years ended March 31, 2026, 2025 and 2024 | 132
+ROW: Notes to the Consolidated Financial Statements | 134
+ROW: Fiscal Year Ended March 31,
+ROW: 2026 | 2025 | 2024
+ROW: Revenue:
+ROW: Revenue from external customers | $ | 3,421 | $ | 3,184 | $ | 2,509
+ROW: Revenue from related parties | 1,499 | 823 | 724
+ROW: Total revenue | 4,920 | 4,007 | 3,233
+ROW: Cost of sales | ( 121 ) | ( 121 ) | ( 154 )
+ROW: Gross profit (loss) | 4,799 | 3,886 | 3,079
+ROW: Operating expenses:
+ROW: Research and development | ( 2,776 ) | ( 2,071 ) | ( 1,979 )
+ROW: Selling, general and administrative | ( 1,115 ) | ( 984 ) | ( 983 )
+ROW: Disposal, restructuring and other operating expenses, net | ( 8 ) | — | ( 6 )
+ROW: Total operating expenses | ( 3,899 ) | ( 3,055 ) | ( 2,968 )
+ROW: Operating income (loss) | 900 | 831 | 111
+ROW: Income (loss) from equity investments, net | 14 | ( 237 ) | ( 20 )
+ROW: Interest income, net | 111 | 116 | 110
+ROW: Other non-operating income (loss), net | 132 | 10 | 11
+ROW: Income (loss) before income taxes | 1,157 | 720 | 212
+ROW: Income tax benefit (expense) | ( 253 ) | 72 | 94
+ROW: Net income (loss) | $ | 904 | $ | 792 | $ | 306
+ROW: Net income (loss) per share attributable to ordinary shareholders
+ROW: Basic | $ | 0.85 | $ | 0.75 | $ | 0.30
+ROW: Diluted | $ | 0.85 | $ | 0.75 | $ | 0.29
+ROW: Weighted average ordinary shares outstanding
+ROW: Basic | 1,061 | 1,050 | 1,027
+ROW: Diluted | 1,068 | 1,063 | 1,044
+ROW: Fiscal Year Ended March 31,
+ROW: 2026 | 2025 | 2024
+ROW: Net income (loss) | $ | 904 | $ | 792 | $ | 306
+ROW: Other comprehensive income (loss), net of tax:
+ROW: Foreign currency translation adjustments | 8 | ( 2 ) | 3
+ROW: Net change of the effective portion of designated cash flow hedges | ( 10 ) | 3 | ( 8 )
+ROW: Total comprehensive income (loss) | $ | 902 | $ | 793 | $ | 301
+ROW: As of
+ROW: March 31, 2026 | March 31, 2025
+ROW: Assets:
+ROW: Current assets:
+ROW: Cash and cash equivalents | $ | 2,751 | $ | 2,085
+ROW: Short-term investments | 850 | 740
+ROW: Accounts receivable, net (including receivables from related parties of $ 270 and $ 279 as of March 31, 2026 and 2025, respectively) | 1,300 | 1,107
+ROW: Contract assets (including contract assets from related parties of $ 646 and $ 152 as of March 31, 2026 and 2025, respectively) | 977 | 642
+ROW: Prepaid expenses and other current assets | 358 | 256
+ROW: Total current assets | 6,236 | 4,830
+ROW: Non-current assets:
+ROW: Property and equipment, net | 772 | 354
+ROW: Operating lease right-of-use assets | 379 | 320
+ROW: Finance lease right-of-use assets | 69 | 40
+ROW: Equity investments (including investments held under fair value option of $ 148 and $ 300 as of March 31, 2026 and 2025, respectively) | 387 | 565
+ROW: Goodwill | 1,623 | 1,620
+ROW: Intangible assets, net | 230 | 151
+ROW: Deferred tax assets | 375 | 401
+ROW: Non-current portion of contract assets | 320 | 346
+ROW: Other non-current assets | 312 | 305
+ROW: Total non-current assets | 4,467 | 4,102
+ROW: Total assets | $ | 10,703 | $ | 8,932
+ROW: Liabilities:
+ROW: Current liabilities:
+ROW: Accrued compensation and benefits | $ | 154 | $ | 140
+ROW: Tax liabilities | 106 | 124
+ROW: Contract liabilities (including contract liabilities from related parties of $ 36 and $ 81 as of March 31, 2026 and 2025, respectively) | 294 | 209
+ROW: Operating lease liabilities | 39 | 30
+ROW: Other current liabilities (including payables to related parties of $ 20 and $ 11 as of March 31, 2026 and 2025, respectively) | 447 | 426
+ROW: Total current liabilities | 1,040 | 929
+ROW: Non-current liabilities:
+ROW: Non-current portion of accrued compensation | 32 | 26
+ROW: Deferred tax liabilities | 39 | 41
+ROW: Non-current portion of contract liabilities (including non-current portion of contract liabilities from related parties of $ 23 and $ 24 as of March 31, 2026 and 2025, respectively) | 752 | 702
+ROW: Non-current portion of operating lease liabilities | 393 | 316
+ROW: Other non-current liabilities | 161 | 79
+ROW: Total non-current liabilities | 1,377 | 1,164
+ROW: Total liabilities | 2,417 | 2,093
+ROW: Commitments and contingencies (Note 18)
+ROW: As of March 31,
+ROW: 2026 | 2025
+ROW: Shareholders’ equity:
+ROW: Ordinary shares, $ 0.001 par value; 1,097 shares authorized and 1,064 shares issued and outstanding as of March 31, 2026; and 1,088 shares authorized and 1,057 issued and outstanding as of March 31, 2025 | 2 | 2
+ROW: Additional paid-in capital | 3,467 | 2,922
+ROW: Accumulated other comprehensive income (loss) | 370 | 372
+ROW: Retained earnings | 4,447 | 3,543
+ROW: Total shareholders’ equity | 8,286 | 6,839
+ROW: Total liabilities and shareholders’ equity | $ | 10,703 | $ | 8,932
+ROW: Ordinary Shares
+ROW: Number of Shares | Amount | Additional Paid- in Capital | Accumulated Other Comprehensive Income (Loss) | Retained Earnings | Total Shareholders’ Equity
+ROW: Balance as of March 31, 2023 | 1,025 | $ | 2 | $ | 1,216 | $ | 376 | $ | 2,457 | $ | 4,051
+ROW: Net income (loss) | — | — | — | — | 306 | 306
+ROW: Other comprehensive income (loss), net of tax | — | — | — | ( 5 ) | — | ( 5 )
+ROW: Share-based compensation cost | — | — | 825 | — | — | 825
+ROW: Issuance of vested shares from share-based payment arrangements | 18 | — | — | — | — | —
+ROW: Tax withholding on vested shares from share-based payment arrangements | ( 3 ) | — | ( 213 ) | — | — | ( 213 )
+ROW: Reclassification of RSU awards previously liability-classified (1) | — | — | 343 | — | — | 343
+ROW: Distribution to majority ordinary shareholder related to Pelion IOT Limited | — | — | — | — | ( 12 ) | ( 12 )
+ROW: Balance as of March 31, 2024 | 1,040 | 2 | 2,171 | 371 | 2,751 | 5,295
+ROW: Net income (loss) | — | — | — | — | 792 | 792
+ROW: Other comprehensive income (loss), net of tax | — | — | — | 1 | — | 1
+ROW: Share-based compensation cost | — | — | 820 | — | — | 820
+ROW: Issuance of vested shares from share-based payment arrangements | 17 | — | — | — | — | —
+ROW: Tax withholding on vested shares from share-based payment arrangements | — | — | ( 69 ) | — | — | ( 69 )
+ROW: Balance as of March 31, 2025 | 1,057 | 2 | 2,922 | 372 | 3,543 | 6,839
+ROW: Net income (loss) | — | — | — | — | 904 | 904
+ROW: Other comprehensive income (loss), net of tax | — | — | — | ( 2 ) | — | ( 2 )
+ROW: Share-based compensation cost | — | — | 1,056 | — | — | 1,056
+ROW: Issuance of vested shares from share-based payment arrangements | 11 | — | — | — | — | —
+ROW: Issuance of ordinary shares under Employee Stock Purchase Plan | 1 | — | 74 | — | — | 74
+ROW: Tax withholding on vested shares from share-based payment arrangements | ( 5 ) | — | ( 585 ) | — | — | ( 585 )
+ROW: Balance as of March 31, 2026 | 1,064 | $ | 2 | $ | 3,467 | $ | 370 | $ | 4,447 | $ | 8,286
+ROW: Fiscal Year Ended March 31,
+ROW: 2026 | 2025 | 2024
+ROW: Cash flows provided by (used for) operating activities:
+ROW: Net income (loss) | $ | 904 | $ | 792 | $ | 306
+ROW: Adjustments to reconcile net income (loss) to net cash provided by (used for) operating activities:
+ROW: Depreciation and amortization | 249 | 183 | 162
+ROW: Deferred income taxes | 15 | ( 218 ) | ( 273 )
+ROW: (Income) loss from equity investments, net | ( 14 ) | 237 | 20
+ROW: Share-based compensation cost | 1,052 | 820 | 1,037
+ROW: Operating lease expense | 59 | 40 | 35
+ROW: Gain on business divestiture | ( 131 ) | — | —
+ROW: Other non-cash operating activities, net | ( 8 ) | 8 | ( 2 )
+ROW: Changes in assets and liabilities:
+ROW: Accounts receivable, net (including receivables from related parties) | ( 201 ) | ( 331 ) | 218
+ROW: Contract assets, net (including contract assets from related parties) | ( 309 ) | ( 412 ) | ( 307 )
+ROW: Prepaid expenses and other assets | ( 117 ) | ( 140 ) | ( 61 )
+ROW: Accrued compensation and benefits | 24 | ( 152 ) | ( 292 )
+ROW: Contract liabilities (including contract liabilities from related parties) | 135 | ( 4 ) | ( 190 )
+ROW: Tax liabilities | ( 11 ) | ( 6 ) | ( 30 )
+ROW: Operating lease liabilities | ( 44 ) | ( 39 ) | ( 28 )
+ROW: Other liabilities (including payables to related parties) | ( 79 ) | ( 381 ) | 495
+ROW: Net cash provided by (used for) operating activities | $ | 1,524 | $ | 397 | $ | 1,090
+ROW: Cash flows provided by (used for) investing activities
+ROW: Purchases of short-term investments | ( 1,140 ) | ( 680 ) | ( 765 )
+ROW: Proceeds from maturity of short-term investments | 1,030 | 940 | 425
+ROW: Purchases of equity investments | ( 11 ) | ( 57 ) | ( 32 )
+ROW: Purchases of intangible assets | ( 30 ) | ( 20 ) | ( 51 )
+ROW: Proceeds from business divestiture | 127 | — | —
+ROW: Proceeds from settlement of loans, including convertible loans | 56 | — | —
+ROW: Proceeds from sale or liquidation of equity investments | 205 | — | —
+ROW: Purchases of property and equipment | ( 545 ) | ( 219 ) | ( 92 )
+ROW: Other investing activities, net, including investments in convertible loans | ( 17 ) | 1 | ( 1 )
+ROW: Net cash provided by (used for) investing activities | $ | ( 325 ) | $ | ( 35 ) | $ | ( 516 )
+ROW: Cash flows provided by (used for) financing activities
+ROW: Payments of intangible asset obligations | ( 67 ) | ( 59 ) | ( 40 )
+ROW: Proceeds from Employee Stock Purchase Plan | 74 | — | —
+ROW: Other financing activities, net | ( 26 ) | ( 23 ) | ( 10 )
+ROW: Payments of withholding tax on vested shares | ( 529 ) | ( 120 ) | ( 158 )
+ROW: Net cash provided by (used for) financing activities | $ | ( 548 ) | $ | ( 202 ) | $ | ( 208 )
+ROW: Effect of foreign exchange rate changes on cash and cash equivalents | 15 | 2 | 3
+ROW: Net increase (decrease) in cash and cash equivalents | 666 | 162 | 369
+ROW: Cash and cash equivalents at the beginning of the period | 2,085 | 1,923 | 1,554
+ROW: Cash and cash equivalents at the end of the period | $ | 2,751 | $ | 2,085 | $ | 1,923
+ROW: Fiscal Year Ended March 31,
+ROW: 2026 | 2025 | 2024
+ROW: Supplemental disclosure of cash flow information:
+ROW: Cash paid for income taxes, net of refunds | $ | ( 223 ) | $ | ( 149 ) | $ | ( 187 )
+ROW: Non-cash investing and financing activities:
+ROW: Non-cash additions in property and equipment | $ | 29 | $ | 27 | $ | 2
+ROW: Non-cash additions in finance lease right-of-use assets | $ | 56 | $ | 33 | $ | 13
+ROW: Non-cash additions in intangible assets | $ | 131 | $ | 51 | $ | 53
+ROW: Non-cash additions in operating lease right-of-use assets | $ | 98 | $ | 146 | $ | 27
+ROW: Non-cash additions in operating lease liabilities | $ | 107 | $ | 149 | $ | 27
+ROW: Non-cash additions to equity investments from conversion of certain receivables | $ | 8 | $ | 5 | $ | 9
+ROW: Non-cash distributions to shareholders | $ | — | $ | — | $ | 12
+ROW: Non-cash withholding tax on vested shares | $ | 64 | $ | 8 | $ | 55
+ROW: Non-cash reclassification of share-based compensation costs | $ | — | $ | — | $ | 343
+ROW: Patents and licenses | 3 – 11 years
+ROW: Internal-use software | 3 – 5 years
+ROW: Developed technology | 1 – 8 years
+ROW: Customer relationships | 1 – 6 years
+ROW: Leasehold improvements | Shorter of 5 – 10 years or the remaining lease term
+ROW: Equipment | 3 – 7 years
+ROW: Fixtures and vehicles | 3 – 5 years
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Research and development tax credit receivables | $ | 120 | $ | 103
+ROW: Prepayments | 169 | 107
+ROW: Other receivables | 69 | 46
+ROW: Total prepaid expenses and other current assets | $ | 358 | $ | 256
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Accrued bonus, commissions, and cash awards | $ | 26 | $ | 24
+ROW: Accrued vacation and sabbatical | 114 | 99
+ROW: Accrued salaries and fringe benefits | 7 | 12
+ROW: Employee Stock Purchase Plan liability | 7 | 5
+ROW: Total accrued compensation and benefits | $ | 154 | $ | 140
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Employee related payroll taxes and payables (1) | $ | 119 | $ | 200
+ROW: Accrued expenses and fees | 145 | 99
+ROW: Electronic design automation liabilities | 78 | 47
+ROW: Trade payables (including payables to related parties of $ 20 and $ 11 as of March 31, 2026 and 2025, respectively) | 80 | 63
+ROW: Customer deposits | — | 7
+ROW: Finance lease liabilities | 25 | 10
+ROW: Total other current liabilities | $ | 447 | $ | 426
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Electronic design automation liabilities | $ | 97 | $ | 40
+ROW: Other non-current liabilities | 64 | 39
+ROW: Total other non-current liabilities | $ | 161 | $ | 79
+ROW: Fiscal Year Ended March 31,
+ROW: External Customers | Related Parties | Total
+ROW: (in millions) | 2026 | 2025 | 2024 | 2026 | 2025 | 2024 | 2026 | 2025 | 2024
+ROW: License and Other Revenue (1) | $ | 1,298 | $ | 1,421 | $ | 1,051 | $ | 1,009 | $ | 418 | $ | 380 | $ | 2,307 | $ | 1,839 | $ | 1,431
+ROW: Royalty Revenue | 2,123 | 1,763 | 1,458 | 490 | 405 | 344 | 2,613 | 2,168 | 1,802
+ROW: $ | 3,421 | $ | 3,184 | $ | 2,509 | $ | 1,499 | $ | 823 | $ | 724 | $ | 4,920 | $ | 4,007 | $ | 3,233
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: United States | $ | 1,761 | $ | 1,716 | $ | 1,413
+ROW: PRC (1) | 874 | 749 | 697
+ROW: Japan | 825 | 296 | 121
+ROW: Taiwan | 695 | 629 | 522
+ROW: Republic of Korea | 392 | 324 | 308
+ROW: Other countries | 373 | 293 | 172
+ROW: Total | $ | 4,920 | $ | 4,007 | $ | 3,233
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Accounts receivable | 1,331 | 1,127
+ROW: Allowance for current expected credit losses | ( 31 ) | ( 20 )
+ROW: Total accounts receivable, net | 1,300 | 1,107
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Beginning balance | $ | 20 | $ | 3 | $ | 3
+ROW: Additional (reversal of) provision | 11 | 17 | —
+ROW: Ending balance | $ | 31 | $ | 20 | $ | 3
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Beginning balance April 1, | $ | 911 | $ | 915
+ROW: Customer prepayment and billing in advance of performance | 581 | 371
+ROW: Revenue recognized in the period that was included in the contract liability balance at the beginning of the period | ( 149 ) | ( 131 )
+ROW: Revenue recognized in the period that was included in the contract liability balance during the period | ( 297 ) | ( 244 )
+ROW: Ending balance | $ | 1,046 | $ | 911
+ROW: As of March 31,
+ROW: Gross Carrying Amount | Accumulated Amortization | Net Carrying Value | Weighted Average Remaining Life
+ROW: (in millions except for years) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+ROW: Patents & licenses | $ | 45 | $ | 146 | $ | 23 | $ | 117 | $ | 22 | $ | 29 | 4.3 | 5.0
+ROW: Developed technology | 104 | 139 | 104 | 139 | — | — | — | —
+ROW: Internal-use software | 450 | 356 | 255 | 234 | 195 | 122 | 2.9 | 2.1
+ROW: Intangible assets subject to amortization | 599 | 641 | 382 | 490 | 217 | 151
+ROW: Intangible assets under development | 13 | — | — | — | 13 | — | — | —
+ROW: Total intangible assets | $ | 612 | $ | 641 | $ | 382 | $ | 490 | $ | 230 | $ | 151
+ROW: Fiscal Years Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Cost of sales | $ | 2 | $ | 2 | $ | 6
+ROW: Research and development | 79 | 64 | 57
+ROW: Selling, general and administrative | 18 | 21 | 23
+ROW: Total amortization expense | $ | 99 | $ | 87 | $ | 86
+ROW: (in millions) | As of March 31, 2026
+ROW: 2027 | $ | 98
+ROW: 2028 | 51
+ROW: 2029 | 33
+ROW: 2030 | 31
+ROW: 2031 and thereafter | 4
+ROW: Total future amortization expense | $ | 217
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Leasehold improvements | $ | 218 | $ | 167
+ROW: Equipment | 914 | 545
+ROW: Fixtures and vehicles | 63 | 47
+ROW: Construction in progress | 129 | 41
+ROW: Total property and equipment, gross | 1,324 | 800
+ROW: Less: Accumulated depreciation | ( 552 ) | ( 446 )
+ROW: Total property and equipment, net | $ | 772 | $ | 354
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Operating lease cost | $ | 59 | $ | 39 | $ | 34
+ROW: Finance lease cost:
+ROW: Amortization of right-of-use assets | $ | 27 | $ | 13 | $ | 5
+ROW: Interest on lease liabilities | 3 | 1 | —
+ROW: Total finance lease cost | $ | 30 | $ | 14 | $ | 5
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Cash paid for amounts included in the measurement of lease liabilities:
+ROW: Operating cash flows used for operating leases | $ | ( 44 ) | $ | ( 37 ) | $ | ( 35 )
+ROW: Operating cash flows used for finance leases | $ | 3 | $ | 1 | $ | —
+ROW: Financing cash flows used for finance leases | $ | ( 26 ) | $ | ( 23 ) | $ | ( 10 )
+ROW: Right-of-use assets obtained in exchange for lease obligations:
+ROW: Operating leases | $ | 98 | $ | 146 | $ | 28
+ROW: Finance leases | $ | 56 | $ | 33 | $ | 21
+ROW: As of
+ROW: (in millions, except lease term and discount rate) | March 31, 2026 | March 31, 2025
+ROW: Operating leases
+ROW: Operating lease right-of-use assets | $ | 379 | $ | 320
+ROW: Operating lease liabilities | $ | 39 | $ | 30
+ROW: Non-current portion of operating lease liabilities | $ | 393 | $ | 316
+ROW: Total operating lease liabilities | $ | 432 | $ | 346
+ROW: Finance leases
+ROW: Finance lease right-of-use assets, net | $ | 69 | $ | 40
+ROW: Other current liabilities | $ | 25 | $ | 10
+ROW: Other non-current liabilities | $ | 34 | $ | 15
+ROW: Total finance lease liabilities | $ | 59 | $ | 25
+ROW: Weighted Average Remaining Lease Term (in years)
+ROW: Operating leases | 12.05 | 13.76
+ROW: Finance leases | 2.84 | 3.39
+ROW: Weighted Average Discount Rate
+ROW: Operating leases | 4.32 | % | 4.23 | %
+ROW: Finance leases | 5.07 | % | 5.43 | %
+ROW: Fiscal Year | Operating Leases | Finance Leases
+ROW: 2027 | $ | 50 | $ | 26
+ROW: 2028 | 56 | 21
+ROW: 2029 | 57 | 15
+ROW: 2030 | 52 | —
+ROW: 2031 | 48 | —
+ROW: Thereafter | 286 | —
+ROW: Total lease payments | 549 | 62
+ROW: Less imputed interest | ( 117 ) | ( 3 )
+ROW: Total | $ | 432 | $ | 59
+ROW: Less: current portion of lease liabilities | ( 39 ) | ( 25 )
+ROW: Non-current portion of lease liabilities | $ | 393 | $ | 34
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Equity method investments under fair value option | $ | 148 | $ | 300
+ROW: Equity investments in publicly listed companies | 96 | 98
+ROW: Equity method investments under equity method | 13 | 16
+ROW: Non-marketable equity securities | 130 | 151
+ROW: Total equity investments | $ | 387 | $ | 565
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Equity investments in publicly listed companies | $ | ( 6 ) | $ | 43 | $ | —
+ROW: Equity method investments (1) | ( 5 ) | ( 274 ) | ( 17 )
+ROW: Non-marketable equity securities (includes NAV) | 25 | ( 6 ) | ( 3 )
+ROW: Total income (loss) from equity investments, net | $ | 14 | $ | ( 237 ) | $ | ( 20 )
+ROW: Name | Ownership Interest %
+ROW: Arm IOT Fund LP (Taiwan) | 25.8 %
+ROW: Accelerator Advisory Limited (1) | 16.1 %
+ROW: HOPU-ARM Holding Company Limited (2) | 10.0 %
+ROW: DeepTech Labs Fund 1 LP | 37.0 %
+ROW: Socratic Partners I LP | 3.2 %
+ROW: Name | Ownership Interest %
+ROW: Acetone Limited | 10.0 %
+ROW: China Walden Ventures Investments II, L.P. —NAV | 7.5 %
+ROW: China Walden Ventures Investments III, L.P. —NAV | 8.1 %
+ROW: HOPU-ARM Innovation Fund, L.P. —NAV | 5.1 %
+ROW: Catapult Ventures I, L.P. —NAV | 18.1 %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Observable price adjustments on non-marketable equity securities (includes NAV) | $ | 25 | $ | ( 2 ) | $ | —
+ROW: Impairment of non-marketable equity securities | — | ( 4 ) | ( 3 )
+ROW: Total income (loss) from equity investments in non-marketable securities, net | $ | 25 | $ | ( 6 ) | $ | ( 3 )
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Loans and other receivables carried at amortized cost
+ROW: Loans receivable | $ | 10 | $ | 27
+ROW: Other receivables | 17 | 11
+ROW: Allowance for current expected credit losses | ( 3 ) | ( 20 )
+ROW: Loans and other receivables carried at amortized cost, net | $ | 24 | $ | 18
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Designated as cash flow hedges
+ROW: Foreign currency forward contracts | $ | 544 | $ | 428
+ROW: Non-designated hedges
+ROW: Foreign currency forward contracts | $ | — | $ | 5
+ROW: Derivative Assets | Derivative Liabilities
+ROW: As of March 31, | As of March 31,
+ROW: (in millions) | 2026 | 2025 | 2026 | 2025
+ROW: Designated as cash flow hedges
+ROW: Foreign currency forward contracts | $ | — | $ | 7 | $ | 10 | $ | 2
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Consolidated Statements of Comprehensive Income:
+ROW: Change in gains (losses) recognized in accumulated other comprehensive income (loss) on cash flow hedge derivatives | $ | 8 | $ | 9 | $ | 8
+ROW: (Gains) losses reclassified from accumulated other comprehensive income (loss) into income | ( 22 ) | ( 4 ) | ( 18 )
+ROW: Income tax benefit (expense) on cash flow hedges | 4 | ( 2 ) | 2
+ROW: Net change in fair value of the effective portion of designated cash flow hedges, net of tax (1) | $ | ( 10 ) | $ | 3 | $ | ( 8 )
+ROW: Consolidated Income Statements, before tax:
+ROW: Research and development | $ | 14 | $ | 2 | $ | 10
+ROW: Selling, general and administrative expenses | $ | 8 | $ | 2 | $ | 8
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Foreign currency forward contracts | $ | — | $ | — | $ | ( 1 )
+ROW: As of March 31, 2026 | As of March 31, 2025
+ROW: (in millions) | Level 1 | Level 2 | Level 3 | Total | Level 1 | Level 2 | Level 3 | Total
+ROW: Financial assets
+ROW: Money market funds | $ | 2,456 | $ | — | $ | — | $ | 2,456 | $ | 1,914 | $ | — | $ | — | $ | 1,914
+ROW: Short-term investments (1) | 850 | — | — | 850 | 740 | — | — | 740
+ROW: Equity investments (2) | 96 | — | 57 | 153 | 98 | — | 200 | 298
+ROW: Available-for-sale debt securities | — | — | 13 | 13 | — | — | — | —
+ROW: Convertible loans receivable | — | — | — | — | — | — | 34 | 34
+ROW: Foreign currency forward contracts | — | — | — | — | — | 7 | — | 7
+ROW: Total financial assets | $ | 3,402 | $ | — | $ | 70 | $ | 3,472 | $ | 2,752 | $ | 7 | $ | 234 | $ | 2,993
+ROW: Financial liabilities
+ROW: Foreign currency forward contracts | $ | — | $ | 10 | $ | — | $ | 10 | $ | — | $ | 2 | $ | — | $ | 2
+ROW: Total financial liabilities | $ | — | $ | 10 | $ | — | $ | 10 | $ | — | $ | 2 | $ | — | $ | 2
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Fair value of financial assets at the beginning of the period | $ | 200 | $ | 466 | $ | 482
+ROW: Fair value losses recognized in the Consolidated Income Statements | — | ( 266 ) | ( 16 )
+ROW: Sale of equity investments | ( 143 ) | — | —
+ROW: Fair value at the end of the period | $ | 57 | $ | 200 | $ | 466
+ROW: As of March 31, 2026
+ROW: (in millions) | Fair Value | Valuation Technique | Unobservable Inputs | Range of Estimates
+ROW: Equity Method Investments | $ 57 | Acetone Limited – Market-Calibration or discounted cash flow | LTM Revenue Multiple | 0.9 x - 1.1 x
+ROW: As of March 31, 2025
+ROW: (in millions) | Fair Value | Valuation Technique | Unobservable Inputs | Range of Estimates
+ROW: Equity Method Investments | $ 200 | Acetone Limited – Market-Calibration or discounted cash flow | LTM Revenue Multiple | 1.1 x - 1.3 x
+ROW: Ampere – PWER | Probability of exit event | 100 %
+ROW: Time to future exit scenario | 0.8 years
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Fair value of financial assets at the beginning of the period | $ | 34 | $ | 32 | $ | 31
+ROW: Settlement of convertible note receivable | ( 39 ) | — | —
+ROW: Fair value gains recognized in the Consolidated Income Statements | 5 | 2 | 1
+ROW: Fair value at the end of the period | $ | — | $ | 34 | $ | 32
+ROW: Fiscal Year Ended
+ROW: March 31, 2024
+ROW: Weighted average share price | $ | 56.10
+ROW: Expected volatility until liquidity event | 40 | %
+ROW: Time to liquidity event | 0.5
+ROW: Dividend yield | 0.00 | %
+ROW: Risk free interest rate | 5.52 | %
+ROW: (in millions, except per award amount) | Awards | Weighted Average Grant Date Fair Value Per Award
+ROW: Outstanding as of March 31, 2025 (1) | 7 | $ | 47.34
+ROW: Vested | ( 6 ) | $ | 49.55
+ROW: Outstanding and expected to vest as of March 31, 2026 | 1 | $ | 59.59
+ROW: Fiscal Year Ended
+ROW: March 31, 2024
+ROW: Average share price | $ 44.52 - $ 48.18
+ROW: Transaction costs | 2.50 | %
+ROW: Present value per RSU | $ 43.40 - $ 46.98
+ROW: Time to liquidity event (in years) | 0.5 - 1.0
+ROW: Discount for lack of marketability | 0.00 % - 7.50 %
+ROW: (in millions, except per award amount) | Awards (1) | Weighted Average Grant Date Fair Value Per Award (1)
+ROW: Outstanding as of March 31, 2025 | 11 | $ | 118.24
+ROW: Granted | 14 | $ | 121.69
+ROW: Vested | ( 5 ) | $ | 117.34
+ROW: Cancelled and forfeited | ( 2 ) | $ | 124.91
+ROW: Outstanding and expected to vest as of March 31, 2026 | 18 | $ | 120.64
+ROW: Expected holding period (in years) | 0.5
+ROW: Risk-free interest rate | 3.79 % - 4.01 %
+ROW: Expected stock price volatility | 55.00 % - 60.00 %
+ROW: Dividend yield | — | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Cost of sales | $ | 29 | $ | 26 | $ | 41
+ROW: Research and development | 762 | 576 | 728
+ROW: Selling, general and administrative | 261 | 218 | 301
+ROW: Pre-tax share-based compensation cost | $ | 1,052 | $ | 820 | $ | 1,070
+ROW: Less: income tax effect | 168 | 144 | 210
+ROW: Net share-based compensation cost | $ | 884 | $ | 676 | $ | 860
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: United Kingdom | $ | 828 | $ | 526 | $ | 139
+ROW: Foreign | 329 | 194 | 73
+ROW: Income before provision for income taxes | $ | 1,157 | $ | 720 | $ | 212
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Current:
+ROW: United Kingdom | $ | — | $ | ( 1 ) | $ | 2
+ROW: Foreign | ( 238 ) | ( 145 ) | ( 178 )
+ROW: Total current tax benefit (expense) | $ | ( 238 ) | $ | ( 146 ) | $ | ( 176 )
+ROW: Deferred:
+ROW: United Kingdom | $ | 27 | $ | 97 | $ | 114
+ROW: Foreign | ( 42 ) | 121 | 156
+ROW: Total deferred tax benefit (expense) | $ | ( 15 ) | $ | 218 | $ | 270
+ROW: Total income tax benefit (expense) | $ | ( 253 ) | $ | 72 | $ | 94
+ROW: Fiscal Year Ended March 31,
+ROW: 2026
+ROW: (in millions, except percentages) | Amount | Percent
+ROW: United Kingdom statutory income tax rate | $ | ( 289 ) | 25.0 | %
+ROW: Foreign tax effects
+ROW: United States
+ROW: State and local income taxes, net of federal income tax effect | 30 | ( 2.6 ) | %
+ROW: Research and development tax credits | 35 | ( 3.0 ) | %
+ROW: Share-based compensation | 25 | ( 2.2 ) | %
+ROW: Withholding tax | ( 15 ) | 1.3 | %
+ROW: Other | 3 | ( 0.3 ) | %
+ROW: China
+ROW: Withholding tax | ( 81 ) | 7.0 | %
+ROW: Singapore
+ROW: Withholding tax | ( 18 ) | 1.6 | %
+ROW: South Korea
+ROW: Withholding tax | ( 30 ) | 2.6 | %
+ROW: Taiwan
+ROW: Withholding tax | ( 51 ) | 4.4 | %
+ROW: Other foreign jurisdictions | ( 33 ) | 2.9 | %
+ROW: Tax credits
+ROW: Research and development tax credits | 25 | ( 2.2 ) | %
+ROW: Foreign tax credit | 62 | ( 5.4 ) | %
+ROW: Nontaxable or nondeductible items
+ROW: Share-based compensation | 34 | ( 2.9 ) | %
+ROW: Foreign tax deduction | 36 | ( 3.1 ) | %
+ROW: Other | ( 6 ) | 0.5 | %
+ROW: Changes in unrecognized tax benefits | ( 66 ) | 5.7 | %
+ROW: Other Adjustments
+ROW: Patent box benefit | 86 | ( 7.4 ) | %
+ROW: Income tax benefit (expense) | $ | ( 253 ) | 21.9 | %
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2025 | 2024
+ROW: Income tax benefit (expense) at statutory rate | $ | ( 180 ) | $ | ( 53 )
+ROW: Foreign tax rate differential | ( 10 ) | ( 14 )
+ROW: Research and development tax credits | 85 | 94
+ROW: Change in valuation allowance | — | ( 4 )
+ROW: Non-deductible/non-taxable items | ( 10 ) | ( 3 )
+ROW: Patent box benefit | 38 | ( 4 )
+ROW: Contingency reserve | 19 | —
+ROW: Impact of U.K. rate change | ( 22 ) | ( 3 )
+ROW: Withholding tax | ( 97 ) | ( 122 )
+ROW: Gains exempt from U.K. tax | ( 2 ) | ( 3 )
+ROW: Windfall tax benefit associated with share-based compensation | 251 | 206
+ROW: Income tax benefit (expense) | $ | 72 | $ | 94
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: Tax losses and research and development tax credits | $ | 522 | $ | 549
+ROW: Share-based compensation | 58 | 41
+ROW: Lease liabilities | 28 | 25
+ROW: Fixed assets | 25 | 21
+ROW: Other | 28 | 38
+ROW: Total gross deferred tax assets | 661 | 674
+ROW: Less: Valuation allowance | ( 11 ) | ( 26 )
+ROW: Total deferred tax assets, net of valuation allowance | 650 | 648
+ROW: Deferred income | ( 213 ) | ( 206 )
+ROW: Outside basis differences | ( 44 ) | ( 52 )
+ROW: Right-of-use assets | ( 23 ) | ( 23 )
+ROW: Acquired intangibles | ( 6 ) | ( 6 )
+ROW: Other | ( 28 ) | ( 1 )
+ROW: Total deferred tax liabilities | ( 314 ) | ( 288 )
+ROW: Net deferred tax assets (liabilities) | 336 | 360
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: Gross unrecognized tax benefits—April 1 | $ | 101 | $ | 83 | $ | 62
+ROW: Gross increases—tax positions in prior period | 88 | — | 5
+ROW: Gross decreases—tax positions in prior period | ( 12 ) | ( 11 ) | ( 1 )
+ROW: Gross increases—tax positions in current period | 23 | 31 | 19
+ROW: Settlements | — | ( 2 ) | —
+ROW: Lapse of statute of limitations | — | — | ( 1 )
+ROW: Foreign exchange | — | — | ( 1 )
+ROW: Gross unrecognized tax benefits— March 31 | $ | 200 | $ | 101 | $ | 83
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026
+ROW: United Kingdom | $ | —
+ROW: Foreign
+ROW: China | 81
+ROW: Taiwan | 51
+ROW: South Korea | 30
+ROW: United States | 17
+ROW: Singapore | 18
+ROW: India | 12
+ROW: Other | 14
+ROW: Total cash paid for income taxes | $ | 223
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions, except per share amounts) | 2026 | 2025 | 2024
+ROW: Numerator:
+ROW: Income (loss) attributable to ordinary shareholders — basic and diluted
+ROW: Net income (loss) | $ | 904 | $ | 792 | $ | 306
+ROW: Denominator:
+ROW: Weighted average ordinary shares used to calculate income (loss) per share — basic (1) | 1,061 | 1,050 | 1,027
+ROW: Equity-classified share-based awards | 7 | 13 | 17
+ROW: Weighted average ordinary shares used to calculate income (loss) per share — diluted | 1,068 | 1,063 | 1,044
+ROW: Income (loss) per share attributable to ordinary shareholders — basic
+ROW: Net income (loss) per ordinary share - basic | $ | 0.85 | $ | 0.75 | $ | 0.30
+ROW: Income (loss) per share attributable to ordinary shareholders — diluted
+ROW: Net income (loss) per ordinary share - diluted | $ | 0.85 | $ | 0.75 | $ | 0.29
+ROW: Securities excluded from diluted net income (loss) per ordinary share because their effect would have been anti-dilutive:
+ROW: Restricted share units | 2 | — | —
+ROW: Employee Stock Purchase Plan | 1 | — | —
+ROW: Total | 3 | — | —
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025 | 2024
+ROW: License and Other Revenue | $ | 2,307 | $ | 1,839 | $ | 1,431
+ROW: Royalty Revenue | 2,613 | 2,168 | 1,802
+ROW: 4,920 | 4,007 | 3,233
+ROW: Less Operating Costs and Expenses:
+ROW: Staff costs: Salaries, bonuses and benefits | ( 1,674 ) | ( 1,320 ) | ( 1,300 )
+ROW: Staff costs: Share-based compensation cost (equity settled) | ( 1,052 ) | ( 820 ) | ( 1,037 )
+ROW: Staff costs: Employer taxes related to share-based compensation | ( 160 ) | ( 224 ) | ( 176 )
+ROW: Non-staff costs:
+ROW: Project materials costs, third-party fees paid to consultants, information technology, research and development expenses (excluding employee-related expenses), accounting and legal professional services fees, advertising expenses, and other corporate-related expenses | ( 881 ) | ( 634 ) | ( 367 )
+ROW: Amortization | ( 100 ) | ( 87 ) | ( 86 )
+ROW: Depreciation | ( 150 ) | ( 96 ) | ( 76 )
+ROW: Other non-staff costs | ( 3 ) | 5 | ( 80 )
+ROW: Operating income (loss) | 900 | 831 | 111
+ROW: Operating margin | 18 | % | 21 | % | 3 | %
+ROW: Income (loss) from equity investments, net | 14 | ( 237 ) | ( 20 )
+ROW: Interest income, net | 111 | 116 | 110
+ROW: Other non-operating income (loss), net | 132 | 10 | 11
+ROW: Income (loss) from continuing operations before income taxes | 1,157 | 720 | 212
+ROW: Income tax benefit (expense) | ( 253 ) | 72 | 94
+ROW: Net income (loss) | $ | 904 | $ | 792 | $ | 306
+ROW: As of
+ROW: (in millions) | March 31, 2026 | March 31, 2025
+ROW: United Kingdom | $ | 628 | $ | 444
+ROW: United States | 438 | 197
+ROW: Other countries | 154 | 73
+ROW: Total | $ | 1,220 | $ | 714
+ROW: Service | Fee
+ROW: Issuance of ADSs (e.g., an issuance of ADS upon a deposit of ordinary shares or upon a change in the ADS(s)-to-ordinary shares ratio or for any other reason), excluding ADS issuances as a result of distributions of ordinary shares | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) issued.
+ROW: Cancellation of ADSs (e.g., a cancellation of ADSs for delivery of deposited property or upon a change in the ADS(s)-to-ordinary shares ratio, or for any other reason) | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) cancelled.
+ROW: Distribution of cash dividends or other cash distributions (e.g., upon a sale of rights and other entitlements) | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) held.
+ROW: Distribution of ADSs pursuant to (i) share dividends or other free share distributions, or (ii) an exercise of rights to purchase additional ADSs | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) held.
+ROW: Distribution of financial instruments, including, without limitation, securities, other than ADSs or rights to purchase additional ADSs (e.g., spin-off shares and contingent value rights) | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) held.
+ROW: ADS Services | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) held on the applicable record date(s) established by the depositary.
+ROW: Registration of ADS Transfers (e.g., upon a registration of the transfer of registered ownership of ADSs, upon a transfer of ADSs into DTC and vice versa, or for any other reason) | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) transferred.
+ROW: Conversion of ADSs of one series for ADSs of another series (e.g., upon conversion of Partial Entitlement ADSs for Full Entitlement ADSs, or upon conversion of Restricted ADSs (each as defined in the deposit agreement) into freely transferable ADSs, and vice versa) or conversion of ADSs for unsponsored American Depositary Shares (e.g., upon termination of the deposit agreement) | Up to U.S. $5.00 per 100 ADSs (or fraction thereof) converted.
+ROW: Fiscal Year Ended March 31,
+ROW: (in millions) | 2026 | 2025
+ROW: Audit fees (1) | $ | 12 | $ | 13
+ROW: Exhibit Number | Description of Exhibit | Form | File No. | Exhibit | Filing Date | Filed Herewith
+ROW: 1.1 | Articles of Association, as amended. | 20-F | 001-41800 | 1.1 | 05/29/2024
+ROW: 2.1 | Deposit Agreement, dated as of September 13, 2023, by and between Arm Holdings plc and Citibank, N.A. | 20-F | 001-41800 | 2.1 | 05/29/2024
+ROW: 2.2 | Form of American Depositary Receipt (included in exhibit 2.1). | 20-F | 001-41800 | 2.1 | 05/29/2024
+ROW: 2.3 | Description of Securities. | 20-F | 001-41800 | 2.3 | 05/29/2024
+ROW: 4.1 | Arm IP License Agreement, dated April 24, 2018, by and between Arm Limited and Arm Technology (China) Co. Ltd. | F-1 | 333-274120 | 10.1 | 08/21/2023
+ROW: 4.2 | Arm Holdings plc 2023 Omnibus Incentive Plan with the Non-Employee Sub-Plan, the France Sub-Plan, as amended, and the Israel Sub-Plan. | S-8 POS | 333-274544 | 4.4 | 09/12/2024
+ROW: 4.3 | Shareholder Governance Agreement, dated September 18, 2023, by and between SoftBank Group Corp. and Arm Holdings plc. | 20-F | 001-41800 | 4.3 | 05/29/2024
+ROW: 4.4 | Consulting Agreement, dated August 21, 2023, by and between Arm Limited and SoftBank Group Corp. | F-1 | 333-274120 | 10.4 | 09/01/2023
+ROW: 4.5 | Form of Deed of Indemnity between the Company and each of its directors. | F-1 | 333-274120 | 10.5 | 09/05/2023
+ROW: 4.6 | Form of Deed of Indemnity between the Company and each of its executive officers. | F-1 | 333-274120 | 10.6 | 09/05/2023
+ROW: 4.7 | Arm Annual Bonus Plan Rules. | 20-F | 001-41800 | 4.11 | 05/29/2024
+ROW: 4.8 | Amended and Restated Employment Agreement, dated as of November 17, 2022, by and between Rene Anthony Andrada Haas and Arm, Inc. | 20-F | 001-41800 | 4.12 | 05/29/2024
+ROW: 4.9 | Arm Holdings plc 2024 Employee Stock Purchase Plan | S-8 POS | 333-274544 | 4.9 | 09/12/2024
+ROW: 8.1 | Subsidiaries of the Company. | X
+ROW: 11.1 | Insider Trading Policy. | X
+ROW: 12.1 | Certification by Chief Executive Officer Pursuant to Section 302 of Sarbanes-Oxley Act of 2002. | X
+ROW: 12.2 | Certification by Chief Financial Officer Pursuant to Section 302 of Sarbanes-Oxley Act of 2002. | X
+ROW: 13.1 | * | Certifications of Chief Executive Officer and Chief Financial Officer pursuant to 18 U.S.C. Section 1350, as adopted pursuant to Section 906 of the Sarbanes-Oxley Act of 2002.
+ROW: 15.1 | Consent of Independent Registered Public Accounting Firm. | X
+ROW: 97.1 | Clawback Policy. | 20-F | 001-41800 | 11.1 | 05/29/2024
+ROW: 101 | The following materials from the Company’s Annual Report on Form 20-F for the year ended March 31, 2025, were formatted in Inline XBRL (Extensible Business Reporting Language): (i) Consolidated Balance Sheets, (ii) Consolidated Statements of Comprehensive Income, (iii) Consolidated Statements of Shareholders’ Equity, (iv) Consolidated Statements of Cash Flows, and (v) Notes to Consolidated Financial Statements. The instance document does not appear in the Interactive Data File because its XBRL tags are embedded within the Inline XBRL document. | X
+ROW: 104 | Cover page Interactive Data File - the cover page XBRL tags are embedded within the Inline XBRL. | X
+ROW: ARM HOLDINGS PLC
+ROW: Date: May 26, 2026 | By: | /s/ Laura Bartels
+ROW: Name: | Laura Bartels
+ROW: Title: | Chief Accounting Officer (Principal Accounting Officer)

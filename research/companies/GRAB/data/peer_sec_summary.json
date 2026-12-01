@@ -1,0 +1,520 @@
+{
+  "UBER": {
+    "src": "local:research/companies/UBER/data/sec_companyfacts.json",
+    "tax": "us-gaap",
+    "rev": {
+      "tag": "Revenues",
+      "unit": "USD",
+      "fy25": 52017000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 42160000000,
+      "9m25": 37651000000
+    },
+    "ebit": {
+      "tag": "OperatingIncomeLoss",
+      "unit": "USD",
+      "fy25": 5565000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 5260000000,
+      "9m25": 3791000000
+    },
+    "ni": {
+      "tag": "NetIncomeLoss",
+      "unit": "USD",
+      "fy25": 10053000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 3169000000,
+      "9m25": 9757000000
+    },
+    "da": {
+      "tag": "DepreciationDepletionAndAmortization",
+      "unit": "USD",
+      "fy25": 719000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 584000000,
+      "9m25": 534000000
+    },
+    "sbc": {
+      "tag": "ShareBasedCompensation",
+      "unit": "USD",
+      "fy25": 1826000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 1614000000,
+      "9m25": 1375000000
+    },
+    "cfo": {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "fy25": 10099000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 7852000000,
+      "9m25": 7216000000
+    },
+    "capex": {
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "unit": "USD",
+      "fy25": 336000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 239000000,
+      "9m25": 261000000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "val": 9558000000,
+      "end": "2026-09-30"
+    },
+    "sti": {
+      "tag": "MarketableSecuritiesCurrent",
+      "unit": "USD",
+      "val": 510000000,
+      "end": "2026-09-30"
+    },
+    "debt_lt": {
+      "tag": "LongTermDebtNoncurrent",
+      "unit": "USD",
+      "val": 15664000000,
+      "end": "2026-09-30"
+    },
+    "debt_st": {
+      "tag": "LongTermDebtCurrent",
+      "unit": "USD",
+      "val": 0,
+      "end": "2025-12-31"
+    },
+    "shares": {
+      "tag": "CommonStockSharesOutstanding",
+      "unit": "shares",
+      "val": 2039285000,
+      "end": "2026-09-30"
+    }
+  },
+  "DASH": {
+    "src": "SEC EDGAR CIK 0001792789",
+    "tax": "us-gaap",
+    "rev": {
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "fy25": 13717000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 13106000000,
+      "9m25": 9762000000
+    },
+    "ebit": {
+      "tag": "OperatingIncomeLoss",
+      "unit": "USD",
+      "fy25": 723000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 749000000,
+      "9m25": 576000000
+    },
+    "ni": {
+      "tag": "NetIncomeLoss",
+      "unit": "USD",
+      "fy25": 935000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 850000000,
+      "9m25": 722000000
+    },
+    "da": {
+      "tag": "DepreciationDepletionAndAmortization",
+      "unit": "USD",
+      "fy25": 747000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 876000000,
+      "9m25": 480000000
+    },
+    "sbc": {
+      "tag": "ShareBasedCompensation",
+      "unit": "USD",
+      "fy25": 1051000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 847000000,
+      "9m25": 775000000
+    },
+    "cfo": {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "fy25": 2431000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 2532000000,
+      "9m25": 2010000000
+    },
+    "capex": {
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "unit": "USD",
+      "fy25": 257000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 208000000,
+      "9m25": 203000000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "val": 5053000000,
+      "end": "2026-09-30"
+    },
+    "sti": {
+      "tag": "AvailableForSaleSecuritiesDebtSecuritiesCurrent",
+      "unit": "USD",
+      "val": 929000000,
+      "end": "2026-09-30"
+    },
+    "debt_lt": null,
+    "debt_st": null,
+    "shares": null
+  },
+  "LYFT": {
+    "src": "SEC EDGAR CIK 0001759509",
+    "tax": "us-gaap",
+    "rev": {
+      "tag": "Revenues",
+      "unit": "USD",
+      "fy25": 6316261000,
+      "fy25_end": "2025-12-31",
+      "9m26": 5315855000,
+      "9m25": 4723550000
+    },
+    "ebit": {
+      "tag": "OperatingIncomeLoss",
+      "unit": "USD",
+      "fy25": -188374000,
+      "fy25_end": "2025-12-31",
+      "9m26": 22854000,
+      "9m25": -3366000
+    },
+    "ni": {
+      "tag": "NetIncomeLoss",
+      "unit": "USD",
+      "fy25": 2844008000,
+      "fy25_end": "2025-12-31",
+      "9m26": 54813000,
+      "9m25": 88955000
+    },
+    "da": {
+      "tag": "DepreciationDepletionAndAmortization",
+      "unit": "USD",
+      "fy25": 135227000,
+      "fy25_end": "2025-12-31",
+      "9m26": 115248000,
+      "9m25": 97962000
+    },
+    "sbc": {
+      "tag": "ShareBasedCompensation",
+      "unit": "USD",
+      "fy25": 322268000,
+      "fy25_end": "2025-12-31",
+      "9m26": 217342000,
+      "9m25": 241845000
+    },
+    "cfo": {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "fy25": 1168438000,
+      "fy25_end": "2025-12-31",
+      "9m26": 986040000,
+      "9m25": 922213000
+    },
+    "capex": null,
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "val": 1308869000,
+      "end": "2026-09-30"
+    },
+    "sti": {
+      "tag": "ShortTermInvestments",
+      "unit": "USD",
+      "val": 595993000,
+      "end": "2026-09-30"
+    },
+    "debt_lt": {
+      "tag": "LongTermDebtNoncurrent",
+      "unit": "USD",
+      "val": 999515000,
+      "end": "2026-09-30"
+    },
+    "debt_st": {
+      "tag": "LongTermDebtCurrent",
+      "unit": "USD",
+      "val": 52472000,
+      "end": "2026-09-30"
+    },
+    "shares": null
+  },
+  "SE": {
+    "src": "SEC EDGAR CIK 0001703399",
+    "tax": "us-gaap",
+    "rev": {
+      "tag": "Revenues",
+      "unit": "USD",
+      "fy25": 22938469000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "ebit": {
+      "tag": "OperatingIncomeLoss",
+      "unit": "USD",
+      "fy25": 1985306000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "ni": {
+      "tag": "NetIncomeLoss",
+      "unit": "USD",
+      "fy25": 1578149000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "da": {
+      "tag": "DepreciationDepletionAndAmortization",
+      "unit": "USD",
+      "fy25": 372171000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "sbc": {
+      "tag": "ShareBasedCompensation",
+      "unit": "USD",
+      "fy25": 624995000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "cfo": {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "fy25": 5024523000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "capex": {
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "unit": "USD",
+      "fy25": 513809000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "val": 4158920000,
+      "end": "2025-12-31"
+    },
+    "sti": {
+      "tag": "ShortTermInvestments",
+      "unit": "USD",
+      "val": 6413261000,
+      "end": "2025-12-31"
+    },
+    "debt_lt": null,
+    "debt_st": null,
+    "shares": null
+  },
+  "MELI": {
+    "src": "SEC EDGAR CIK 0001099590",
+    "tax": "us-gaap",
+    "rev": {
+      "tag": "Revenues",
+      "unit": "USD",
+      "fy25": 28893000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 29764000000,
+      "9m25": 20134000000
+    },
+    "ebit": {
+      "tag": "OperatingIncomeLoss",
+      "unit": "USD",
+      "fy25": 3201000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 1970000000,
+      "9m25": 2312000000
+    },
+    "ni": {
+      "tag": "NetIncomeLoss",
+      "unit": "USD",
+      "fy25": 1997000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 1331000000,
+      "9m25": 1438000000
+    },
+    "da": {
+      "tag": "DepreciationAndAmortization",
+      "unit": "USD",
+      "fy25": 818000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 844000000,
+      "9m25": 580000000
+    },
+    "sbc": null,
+    "cfo": {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "fy25": 12116000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 8687000000,
+      "9m25": 6907000000
+    },
+    "capex": null,
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "val": 4162000000,
+      "end": "2026-09-30"
+    },
+    "sti": {
+      "tag": "ShortTermInvestments",
+      "unit": "USD",
+      "val": 3213000000,
+      "end": "2026-09-30"
+    },
+    "debt_lt": {
+      "tag": "LongTermDebt",
+      "unit": "USD",
+      "val": 13190000000,
+      "end": "2026-09-30"
+    },
+    "debt_st": null,
+    "shares": {
+      "tag": "CommonStockSharesOutstanding",
+      "unit": "shares",
+      "val": 50696802,
+      "end": "2026-09-30"
+    }
+  },
+  "CPNG": {
+    "src": "SEC EDGAR CIK 0001834584",
+    "tax": "us-gaap",
+    "rev": {
+      "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+      "unit": "USD",
+      "fy25": 34534000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 27322000000,
+      "9m25": 25699000000
+    },
+    "ebit": {
+      "tag": "OperatingIncomeLoss",
+      "unit": "USD",
+      "fy25": 473000000,
+      "fy25_end": "2025-12-31",
+      "9m26": -1248000000,
+      "9m25": 465000000
+    },
+    "ni": {
+      "tag": "NetIncomeLoss",
+      "unit": "USD",
+      "fy25": 208000000,
+      "fy25_end": "2025-12-31",
+      "9m26": -1337000000,
+      "9m25": 234000000
+    },
+    "da": {
+      "tag": "DepreciationDepletionAndAmortization",
+      "unit": "USD",
+      "fy25": 517000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 437000000,
+      "9m25": 381000000
+    },
+    "sbc": {
+      "tag": "ShareBasedCompensation",
+      "unit": "USD",
+      "fy25": 475000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 450000000,
+      "9m25": 352000000
+    },
+    "cfo": {
+      "tag": "NetCashProvidedByUsedInOperatingActivities",
+      "unit": "USD",
+      "fy25": 1773000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 763000000,
+      "9m25": 1691000000
+    },
+    "capex": {
+      "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+      "unit": "USD",
+      "fy25": 1251000000,
+      "fy25_end": "2025-12-31",
+      "9m26": 897000000,
+      "9m25": 891000000
+    },
+    "cash": {
+      "tag": "CashAndCashEquivalentsAtCarryingValue",
+      "unit": "USD",
+      "val": 5444000000,
+      "end": "2026-09-30"
+    },
+    "sti": null,
+    "debt_lt": {
+      "tag": "LongTermDebt",
+      "unit": "USD",
+      "val": 654000000,
+      "end": "2026-09-30"
+    },
+    "debt_st": {
+      "tag": "LongTermDebtCurrent",
+      "unit": "USD",
+      "val": 119000000,
+      "end": "2026-09-30"
+    },
+    "shares": null
+  },
+  "KSPI": {
+    "src": "local:research/companies/KSPI/data/sec_companyfacts.json",
+    "tax": "ifrs-full",
+    "rev": {
+      "tag": "Revenue",
+      "unit": "KZT",
+      "fy25": 4046074000000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "ebit": null,
+    "ni": {
+      "tag": "ProfitLossAttributableToOwnersOfParent",
+      "unit": "KZT",
+      "fy25": 1073177000000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "da": {
+      "tag": "DepreciationAndAmortisationExpense",
+      "unit": "KZT",
+      "fy25": 78252000000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "sbc": null,
+    "cfo": {
+      "tag": "CashFlowsFromUsedInOperatingActivities",
+      "unit": "KZT",
+      "fy25": 673611000000,
+      "fy25_end": "2025-12-31",
+      "9m26": null,
+      "9m25": null
+    },
+    "capex": null,
+    "cash": {
+      "tag": "CashAndCashEquivalents",
+      "unit": "KZT",
+      "val": 903143000000,
+      "end": "2025-12-31"
+    },
+    "sti": null,
+    "debt_lt": null,
+    "debt_st": null,
+    "shares": null
+  }
+}

@@ -1,0 +1,34 @@
+CARDINAL HEALTH, INC. (NYSE: CAH) — CHART INDEX (TASK 4)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Font: Calibri
+Total Charts Generated: 21 (Includes all 4 Core Priority Charts)
+========================================================================================
+
+ 1. chart_01_stock_price_performance.png           | Figure 1: 2-Year Indexed Stock Performance (CAH vs. MCK, COR, S&P 500) [Page 1 Tearsheet]
+ 2. chart_02_revenue_and_growth.png                | Consolidated Revenue ($B) & YoY Growth (FY23A–FY31E) [Financial Analysis]
+ 3. chart_03_revenue_by_segment_stacked_area.png   | [CORE PRIORITY] Revenue by Reportable Segment — Stacked Area (FY24A–FY31E) [Financial Analysis]
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | [CORE PRIORITY] Revenue by Geography — Stacked Bar (FY24A–FY31E) [Financial Analysis]
+ 5. chart_05_segment_profit_mix.png                | Segment Profit Dollar Mix & Transformation (FY24A–FY31E) [Investment Thesis / Financial Analysis]
+ 6. chart_06_other_segments_growth.png             | 'Other' Growth Crown Jewels Revenue Disaggregation (FY24A–FY31E) [Company Overview / Growth Drivers]
+ 7. chart_07_segment_margins.png                   | Segment Profit Margin Trajectory Across All 3 Segments (FY24A–FY31E) [Financial Analysis]
+ 8. chart_08_margin_progression.png                | Consolidated GAAP Gross, EBITDA & EBIT Margin Expansion (FY23A–FY31E) [Financial Analysis]
+ 9. chart_09_gaap_vs_nongaap_eps.png               | GAAP vs. Non-GAAP Diluted EPS Trajectory (FY23A–FY31E) [Financial Analysis]
+10. chart_10_ma_capital_deployment.png             | Strategic M&A Capital Deployment Across Specialty & at-Home (FY24–FY27E) [Company History / Strategy]
+11. chart_11_customer_gpo_concentration.png        | Customer & Hospital GPO Revenue Concentration (FY2026A) [Customers & Go-to-Market]
+12. chart_12_cash_flow_fcf.png                     | GAAP CFO, GAAP FCF & Non-GAAP Adjusted FCF (FY23A–FY31E) [Financial Analysis]
+13. chart_13_working_capital_float.png             | Structural Working Capital Float: AP vs. AR + Inventory (FY23A–FY31E) [Financial Analysis / Balance Sheet]
+14. chart_14_capital_allocation.png                | Capital Allocation: Buybacks, Dividends & CapEx (FY23A–FY31E) [Financial Analysis / Capital Allocation]
+15. chart_15_deleveraging_opioid_runoff.png        | Balance Sheet Deleveraging & Opioid Accrual Run-Off (FY23A–FY31E) [Balance Sheet & Risk]
+16. chart_16_debt_maturity_profile.png             | Long-Term Debt Maturity Schedule (FY2027–2054) [Balance Sheet & Liquidity]
+17. chart_17_scenario_comparison.png               | Bear / Base / Bull Scenario Comparison & Probability-Weighted Value [Scenario Analysis]
+18. chart_18_peer_multiples_comparison.png         | Peer Valuation Multiples Benchmarking (EV/EBITDA & Forward P/E) [Valuation Analysis / Comps]
+19. chart_19_sotp_waterfall.png                    | Sum-of-the-Parts (SOTP) Valuation Waterfall ($283.49/sh) [Valuation Analysis / SOTP]
+20. chart_28_dcf_sensitivity_heatmap.png           | [CORE PRIORITY] DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth g) [Valuation Analysis / DCF]
+21. chart_32_valuation_football_field.png          | [CORE PRIORITY] Valuation Football Field ($282.00 Target vs. $282.86 Current) [Valuation Summary]
+
+DISCLOSURE-DRIVEN OMISSIONS (No-Fabrication Compliance):
+- Customer cohort retention / SaaS ARR / LTV-CAC charts omitted: Cardinal Health is a B2B
+  healthcare wholesaler/MSO/DME distributor and does not report SaaS cohort metrics.
+- Private funding / VC valuation step-up chart omitted: CAH has been publicly traded since 1983.
+- Detailed product-line SKU pricing / hospital contract-level margin splits omitted: not
+  disclosed in primary FY2026 Form 10-K / Q1 FY2027 Form 10-Q filings.

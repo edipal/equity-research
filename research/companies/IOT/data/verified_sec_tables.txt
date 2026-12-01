@@ -1,0 +1,682 @@
+=== 1. 10-K GEOGRAPHIC REVENUE (Note 14/15) ===
+NOT FOUND
+
+=== 2. PRIOR 10-K GEOGRAPHIC REVENUE ===
+NOT FOUND
+
+=== 3. Q2 FY27 10-Q GEOGRAPHIC / SEGMENT ===
+L3213:
+million for the three and six months ended August 2, 2025, respectively.
+Refer to the condensed consolidated financial statements for other financial information regarding the Company’s operating segment, including depreciation and amortization expense.
+Revenue by Geographic Area
+The following table presents revenue disaggregated by geography, based on the location of the Company’s customers (in thousands):
+Three Months Ended
+Six Months Ended
+August 1, 2026
+August 2, 2025
+August 1, 2026
+August 2, 2025
+United States
+$
+431,132
+$
+334,958
+$
+837,662
+$
+651,950
+Other
+(1)
+77,305
+56,522
+149,619
+106,414
+Total revenue
+$
+508,437
+$
+391,480
+$
+987,281
+$
+758,364
+__________
+(1)
+No individual country other than the United States exceeded 10% of total revenue for any period presented.
+
+=== 4. Q2 FY27 10-Q NOTE 4 INVESTMENTS ===
+L1943:
+3.
+Investments
+The following is a summary of available-for-sale marketable debt securities recorded within short-term and long-term investments on the condensed consolidated balance sheets (in thousands):
+As of
+August 1, 2026
+Amortized Cost
+Gross Unrealized Gains
+Gross Unrealized Losses
+Estimated Fair Value
+Investments
+Commercial paper
+$
+137,127
+$
+—
+$
+—
+$
+137,127
+Corporate notes and bonds
+599,873
+119
+(
+2,480
+)
+597,512
+U.S. government, agency, and municipal securities
+300,759
+22
+(
+1,102
+)
+299,679
+Total investments
+$
+1,037,759
+$
+141
+$
+(
+3,582
+)
+$
+1,034,318
+As of
+January 31, 2026
+Amortized Cost
+Gross Unrealized Gains
+Gross Unrealized Losses
+Estimated Fair Value
+Investments
+Commercial paper
+$
+137,590
+$
+—
+$
+—
+$
+137,590
+Corporate notes and bonds
+486,144
+
+=== 5. FY26 10-K EMPLOYEES & COMPETITION ===
+L1393:
+At Samsara, we also build for the long term by extending our community beyond our corporate walls. Through volunteering and donating our products to impact-driven organizations, our Samsara for Good program strives to bring the best of Samsara to those in need. This program and related employee groups focus on fostering greater connections within our community.
+Our mission and culture are a competitive advantage for us in attracting and retaining top talent alongside recent accolades, including achieving 2024 Great Place to Work® Certification (US, UK, Mexico, Poland), 2024 Fortune Change the World, 2024 Glassdoor Best Places to Work, and Frost & Sullivan’s Company of the Year (2023, 2024).
+As of the last business day of the fiscal year ended January 31, 2026, we had more than 4,100 full-time employees.
+Growth Strategies
+We intend to pursue the following growth strategies:
+•
+Expand Our Customer Base by Acquiring New Customers.
+With a rapidly digitizing market, we believe there is a significant opportunity to continue to grow our customer base. We plan to continually invest in our sales and marketing capabilities and leverage our go-to-market model to continue acquiring new customers.
+•
+Expand Within Our Existing Customer Base.
+As of January 31, 2026, over 90% of our Core Customers and over 95% of our customers representing over $100,000 in ARR subscribed to multiple Applications. We see a significant opportunity to expand Applications adoption, increase the number of physical assets integrated with our Connected Operations Platform, and expand across our customers’ operations. We will continue to educate our customers on the benefits of using our other Applications and leveraging our Connected Operations Platform.
+•
+Continuous Customer-centric Innovation and Product Releases.
+By leveraging our customer-centric innovation flywheel, we are able to continuously build new Applications, Agents, and features for our customers based on their direct feedback. Our goal is to continue to add new data types to our Connected Operations Platform, and use this growing data asset alongside customer feedback to innovate and introduce new products that our customers can use across their operations. Over time, we plan to enable our customers to monitor new types of assets, utilize expanded AI-driven software applications to find more insights from their operations data, and help their frontline workers be safer and more efficient.
+12
+Table of Contents
+•
+Expand Our Partnerships and Integrations.
+Our Connected Operations Platform is broadly applicable across verticals, and we provide customizability with over 350 partner integrations, including numerous OEM partnerships. Continued growth in integrations will strengthen our ecosystem, further increasing the opportunity to attract customers that prioritize interoperability with their existing software applications. We believe that additional partnerships will also enhance our go-to-market channels.
+•
+Expand Internationally.
+A key focus of our company is to continue to expand our global reach. In fiscal year
+2026
+, we generated approximately 14% of our total revenue from outside the United States, with sales into Western Europe, Canada, and Mexico. Over time, we believe that we have a significant opportunity to increase our revenue across global markets. Our employee base now spans across the United States, Canada, Mexico, Taiwan, India, England, France, Germany, Poland, and the Benelux region to support our global operations.
+Our Connected Operations Platform
+Our Connected Operations Platform includes an extensive Data Platform that brings real-time visibility, analytics, and insights to our customers’ physical operations. We have built numerous Applications and Agents on our Data Platform to operationalize these analytics and insights.
+Our Applications fall into the following primary solution areas:
+---
+L1538:
+Research and Development
+Our research and development organization is responsible for the design, development, testing and delivery of new technologies, features, and integrations of our Connected Operations Platform, as well as the continued improvement and iteration of our Applications and Agents. It is also responsible for operating and scaling our Data Platform, including the underlying cloud infrastructure. Some of our most significant investments are in research and development to drive core technology innovation and to bring new Applications and Agents to market. Furthermore, we are increasingly integrating artificial intelligence and machine learning across our research and development organization to enhance productivity and help accelerate the delivery of our product roadmap.
+Competition
+The connected physical operations industry is highly fragmented, with most vendors offering software and/or hardware solutions addressing specific industry verticals, solution sets, geographies, and/or customer sizes. Our competition is specific to the individual solution sets that we target, or specific to operational groupings like fleets, facilities, or frontline workers. We are not aware of other companies that approach the market with a common platform across connected fleets, equipment, sites, and frontline workers.
+Our Applications compete with a wide range of vendors depending on application, geography, industry vertical, and customer size. Our primary competitors include vendors like Avigilon, CalAmp, Fleet Complete, Geotab, Lytx, Masternaut, Michelin, Motive, Nauto, Netradyne, Omnitracs, Orbcomm, Platform Science, Skybitz, Spireon, TrackUnit, Verizon Connect, Webfleet, and Zonar.
+The Principal Competitive Factors in the Markets in Which We Operate Include:
+•
+Providing a seamless, proprietary “single pane of glass” that provides customers visibility across their entire operations;
+•
+Cloud-native software applications whose feature set is effective, extensible, and evolving;
+•
+Rapid development cycle;
+•
+Transforming massive amounts of data into high-quality, relevant, and actionable insights for operational managers and frontline workers;
+•
+Scalable data platform that can ingest and process data from various sources and apply powerful analytics across multiple data sets;
+•
+Ease of adoption from installation to usability for back-office administrators and frontline workers;
+•
+Ability to integrate seamlessly with a customer’s existing technology through an open and robust API ecosystem;
+•
+Reliability and security;
+•
+Quality and responsiveness of customer support channels;
+•
+Return on investment: Price for software, devices, installation and support relative to achieved cost savings;
+•
+Reputation, scale, and long-term viability of the provider as a strategic partner for digital transformation; and
+18
+Table of Contents
+•
+Strength of sales, marketing and channel partner relationships.
+
+=== 6. DEF 14A EXECUTIVE BIOS ===
+L1049:
+-25-
+EXECUTIVE OFFICERS
+The following table sets forth certain information about our executive officers as of June 1, 2026.
+Name
+Age
+Position
+Sanjit Biswas
+44
+Co-Founder, Chief Executive Officer and Chair
+John Bicket
+46
+Co-Founder, Executive Vice President, Chief Technology Officer and Director
+Dominic Phillips
+44
+Executive Vice President, Chief Financial Officer
+Adam Eltoukhy
+42
+Executive Vice President, Chief Administrative Officer and Corporate Secretary
+Sanjit Biswas
+. For the biography of Mr. Biswas, see the section of this proxy statement titled “
+Board of Directors and Corporate Governance—Nominees for Director
+.”
+John Bicket
+. For the biography of Mr. Bicket, see the section of this proxy statement titled “
+Board of Directors and Corporate Governance—Nominees for Director
+.”
+Dominic Phillips
+. Mr. Phillips has served as our Chief Financial Officer since December 2019. From April 2014 to November 2019, he held various finance roles at ServiceNow, Inc., most recently Vice President, Finance and Head of Corporate Development, and from August 2010 to April 2014, he held various roles on Morgan Stanley’s technology investment banking team, most recently Vice President. He currently serves on the board of directors of Datadog, Inc., a public software security company. Mr. Phillips holds a B.S. in Business from California Polytechnic State University—San Luis Obispo and an M.B.A. from University of California, Berkeley, Haas School of Business.
+Adam Eltoukhy
+. Mr. Eltoukhy has served in various roles at Samsara since October 2018, most recently as our Chief Administrative Officer. From November 2012 to October 2018, he was Legal Counsel at Palantir Technologies, where he served in a variety of positions, including most recently as the head of the litigation and intellectual property groups. Prior to joining Palantir, he was an associate with the firms of Morrison & Foerster and Weil, Gotshal & Manges. He also served as a law clerk on the United States District Court for the Northern District of California and the United States Court of Appeals for the Federal Circuit. Mr. Eltoukhy holds a B.S. in Electrical Engineering from Santa Clara University and a J.D. from Stanford Law School.
+-26-
+EXECUTIVE COMPENSATION
+Compensation Discussion and Analysis
+This section describes the material elements of our executive compensation program for the following current and former executive officers, who are our named executive officers for the fiscal year ended January 31, 2026 (“
+FY 2026
+”):
+•
+Sanjit Biswas,
+our Chief Executive Officer;
+•
+Dominic Phillips,
+our Executive Vice President and Chief Financial Officer;
+•
+John Bicket,
+our Executive Vice President and Chief Technology Officer;
+•
+Adam Eltoukhy,
+our Executive Vice President and Chief Administrative Officer and Corporate Secretary; and
+•
+Lara Caimi,
+our former Executive Vice President and President of Worldwide Field Operations
+(1)
+.
+_________________________
+(1)
+Ms. Caimi is included as a named executive officer in this Compensation Discussion and Analysis because she was an executive officer at the beginning of FY 2026 and would have been one of the three most highly compensated individuals (other than the CEO and CFO) at the end of FY 2026, but for the fact that she was no longer serving as an executive officer at the end of FY 2026. Ms. Caimi stepped down from her position as President of Worldwide Field Operations, effective March 3, 2025, at which time she also ceased being an executive officer. Ms. Caimi continued to be employed with the company as an advisor through her departure on September 5, 2025.
+Executive Summary
+Samsara, the pioneer of the Connected Operations Platform, is on a mission to increase the safety, efficiency and sustainability of the operations that power the global economy. Our executive compensation program is designed to attract, retain and motivate our leadership team to fulfill this mission. We believe that our approach to executive compensation is aligned with the interests of our stockholders, as compensation for our executive officers is primarily delivered in the form of equity and therefore tied to our company performance.
+FY 2026 Financial & Operational Highlights
+We were founded in 2015 and have achieved significant growth since our inception. In FY 2026, we reached several significant financial and operational milestones, a few of which are highlighted below. Our business model focuses on maximizing the lifetime value of our customer relationships, and we continue to make significant investments to expand our customers’ use of our Connected Operations Platform.
+Revenue Growth at Scale
+Consistent Growth of Annual Recurring Revenue
+(1)
+Continued Large Customer Momentum
+$1.6 billion in total revenue
+, representing year-over-year growth of 30%
+Ended FY 2026 with
+$1.9 billion in ARR
+, an increase of 30% year-over-year in constant currency
+(2)
+Ended FY 2026 with
+3,194 customers over $100,000 in ARR
+, an increase of 29% year-over-year
+GAAP Profitability
+Broad Multi-Product Adoption
+AI Innovation Fueled by Large Proprietary Dataset
+Ended FY 2026 with
+two consecutive quarters of GAAP profitability
+96% of customers
+with over $100,000 in ARR subscribe to
+2+ products
+and 69% of those customers subscribe to
+3+ products
+In FY 2026, we processed more than
+25 trillion data points
+, enabling our AI models to deliver deeper actionable insights
+_________________________
+(1)
+Annual Recurring Revenue (“ARR”) is the annualized value of subscription contracts that have commenced revenue recognition as of the measurement date.
+-27-
+(2)
+Constant currency is a methodology for assessing how our underlying business performed excluding the effect of foreign currency rate fluctuations. To present this information, current period results for customer contracts denominated in currencies other than U.S. dollars are converted into U.S. dollars using the average currency exchange rates in effect during the comparative period, rather than the actual currency exchange rates in effect during the current period. For ARR, customer contracts denominated in currencies other than U.S. dollars are translated into U.S. dollars based on the currency exchange rate as of the day of the effective date of the contract.
+FY 2026 Executive Compensation Highlights
+Our FY 2026 executive compensation program was designed to be consistent with our executive compensation philosophy and had the following features:
+Continued Use of Minimal Base Salary for our CEO and CTO.
+Each of our co-founders, Mr. Biswas and Mr. Bicket, continued to voluntarily receive a minimal base salary of $50,000 each in FY 2026.
+
+=== 7. DEF 14A BOARD NOMINEES ===
+L770:
+•
+assisting the Board of Directors by identifying individuals qualified to become members of the Board of Directors, and recommending to the Board of Directors, proposed nominees for election to the Board of Directors and appointment to its committees;
+•
+considering director nominees properly recommended or nominated by stockholders;
+-15-
+•
+evaluating and recommending to the Board of Directors corporate governance policies, practices and guidelines applicable to the company;
+•
+reviewing potential conflicts of interest;
+•
+facilitating the annual performance review of the Board of Directors and its committees; and
+•
+periodically reviewing and making recommendations to the Board of Directors regarding corporate governance trends, including developments related to corporate social responsibility, sustainability and other matters.
+Our nominating and corporate governance committee operates under a written charter that satisfies the applicable listing standards of the NYSE. A copy of the charter of our nominating and corporate governance committee is available on our investor relations website at https://investors.samsara.com/governance/governance-documents.
+During fiscal year 2026, our nominating and corporate governance committee held four meetings.
+External Director Commitments
+Our corporate governance guidelines contain a description of our overboarding policy, which is designed to help ensure that our directors can perform their duties and responsibilities as a director by limiting the number of additional public company boards on which they may serve. Our directors are not permitted to serve on more than four additional public company boards without the approval of the Board of Directors. In addition, any director who is the chief executive officer of a public company, including our CEO, should not serve on more than two additional public company boards, and no member of our audit committee should serve on the audit committee of more than two other public companies, without the approval of the Board of Directors. In partnership with our nominating and corporate governance committee, the Board of Directors will consider multiple factors when reviewing a request for an exception to this policy. These factors include a director’s attendance and level of engagement at Board and committee meetings, the role that the director plays on the Board of Directors as well as his or her role on the boards and committees of the other public companies, the diversity of experience and background that the director contributes to the Board’s composition, and other relevant factors as needed.
+Attendance at Board and Stockholder Meetings
+During our fiscal year ended January 31, 2026, our Board of Directors held four meetings, and each director attended at least 75% of the aggregate of (1) the total number of meetings of the Board of Directors held during the period for which he or she has been a director and (2) the total number of meetings held by all committees on which he or she served during the periods that he or she served.
+Although we do not have a formal policy regarding attendance by members of our Board of Directors at the annual meetings of stockholders, we encourage directors to attend. Seven members of our Board of Directors at the time attended the fiscal year 2026 annual meeting.
+Executive Sessions of Non-Employee Directors
+To encourage and enhance communication among non-employee directors, and as required under applicable NYSE rules, our corporate governance guidelines provide that the non-employee directors will meet in executive sessions led by our Lead Independent Director without management directors or management present on a periodic basis. In addition, if any of our non-employee directors are not independent directors, then our independent directors will also meet in executive session on a periodic basis.
+Compensation Committee Interlocks and Insider Participation
+None of the members of our compensation committee is or has been an officer or employee of our company. None of our executive officers currently serves, or in the past fiscal year has served, as a member of the board of directors or compensation committee (or other board committee performing equivalent functions) of any entity that has one or more executive officers serving on our Board of Directors or compensation committee.
+-16-
+Considerations in Evaluating Directors and Director Nominees
+Our nominating and corporate governance committee uses a variety of methods for identifying and evaluating potential director nominees. In its evaluation of director candidates, including the current directors eligible for re-election, our nominating and corporate governance committee will consider the current size and composition of our Board of Directors and the needs of our Board of Directors and its respective committees and other director qualifications. While our Board has not set specific minimum qualifications for its members, our nominating and corporate governance committee evaluates director nominees based on various factors, including but not limited to character, professional ethics, integrity, judgment, business acumen, demonstrated expertise, and competence in their field. Additional considerations include the ability to exercise sound business judgment, tenure on the Board, complementary skills, understanding of our business, awareness of Board responsibilities, time commitments, and diversity across professional background, education, race, ethnicity, gender, age, and geography. The Board values a mix of perspectives and experiences that enhance decision-making. While there is no formal policy regarding a balanced representation of backgrounds and experiences, the Board is committed to fostering a well-rounded and inclusive membership and considers a wide range of perspectives, professional experiences, and expertise in its selection process.
+If our nominating and corporate governance committee determines that an additional or replacement director is required, then the committee may take such measures as it considers appropriate in connection with its evaluation of a director candidate, including candidate interviews, inquiry of the person or persons making the recommendation or nomination, engagement of an outside search firm to gather additional information, or reliance on the knowledge of the members of the committee, Board or management. During fiscal year 2026, our nominating and corporate governance committee utilized the services of Heidrick & Struggles to assist in the identification and selection of a potential director, including with respect to Mr. Steele, to join our Board of Directors.
+After completing its review and evaluation of director candidates, our nominating and corporate governance committee recommends to our Board of Directors the director nominees for selection. Our nominating and corporate governance committee has discretion to decide which individuals to recommend for nomination as directors and our Board of Directors has the final authority in determining the selection of director candidates for nomination to our Board.
+Our nominating and corporate governance committee also oversees the annual self-evaluation process for our Board of Directors and its committees, including conducting surveys of director observations and suggestions on the effectiveness of the Board. The nominating and corporate governance committee is responsible for establishing the evaluation criteria and implementing the process for this evaluation, as well as making recommendations to the Board regarding any changes they may deem appropriate based on insights collected through the evaluation process. We utilize the results of the evaluation process to analyze the effectiveness of our current Board composition, structure, and processes and to determine the critical skills and characteristics required of prospective candidates for election to our Board.
+Stockholder Recommendations and Nominations to our Board of Directors
+Our nominating and corporate governance committee will consider recommendations and nominations for candidates to our Board of Directors from stockholders
+in the same manner as candidates recommended to the committee from other sources, so long as such recommendations and nominations comply with our articles of incorporation and bylaws, all applicable company policies and all applicable laws, rules and regulations, including those promulgated by the SEC. Our nominating and corporate governance committee will evaluate such recommendations in accordance with its charter, our bylaws and corporate governance guidelines and the director nominee criteria described above.
+A stockholder that wants to recommend a candidate to our Board of Directors should direct the recommendation in writing by letter to our corporate secretary at Samsara Inc., 1 De Haro Street, San Francisco, California 94107, Attention: Corporate Secretary. Such recommendation must include the candidate’s name, home and business contact information, detailed biographical data, relevant qualifications, a st
+atement of support by the recommending stockholder,
+a signed letter from the candidate confirming willingness to serve, information regarding any relationships between the candidate and us and evidence of the recommending stockholder’s ownership of our capital stock
+, among other required information
+. Our nominating and corporate governance committee has discretion to decide which individuals to recommend for nomination as directors.
+-17-
+Under our bylaws, stockholders may also directly nominate persons for our Board of Directors. Any nomination must comply with the requirements set forth in our bylaws and the rules and regulations of the SEC and should be sent in writing to our corporate secretary at the address above. To be timely for our fiscal year 2028 annual meeting of stockholders, nominations must be received by our corporate secretary observing the deadlines discussed below under “
+Other Matters—Stockholder Proposals or Director Nominations for Fiscal Year 2028 Annual Meeting
+.”
+Communications with the Board of Directors
+Stockholders and other interested parties wishing to communicate directly with our non-management directors may do so by writing and sending the correspondence to our corporate secretary or legal department by mail to our principal executive offices at Samsara Inc., 1 De Haro Street, San Francisco, California 94107. Our corporate secretary or legal department, in consultation with appropriate directors as necessary, will review all incoming communications and screen for communications that (1) are solicitations for products and services, (2) relate to matters of a personal nature not relevant for our stockholders to act on or for our Board of Directors to consider and (3) matters that are of a type that render them improper or irrelevant to the functioning of our Board of Directors or our business, including, without limitation, mass mailings, product complaints or inquiries, job inquiries, business solicitations and patently offensive or otherwise inappropriate material. If appropriate, our corporate secretary or legal department will route such communications to the appropriate director(s) or, if none is specified, then to the chair of the Board or the lead independent director. These policies and procedures do not apply to communications to non-management directors from our officers or directors who are stockholders or stockholder proposals submitted pursuant to Rule 14a-8 under the Exchange Act.
+Policy Prohibiting Hedging or Pledging of Securities
+Under our insider trading policy, our employees, including our executive officers, and the members of our Board of Directors are prohibited from, among other things, (1) engaging in short sales of our securities, (2) engaging in transactions in puts, calls, or other derivative securities involving our equity securities on an exchange or in any other organized market, (3) engaging in hedging transactions involving our securities, including prepaid variable forward contracts, equity swaps, collars and exchange funds, (4) pledging any of our securities as collateral for any loans unless explicitly approved in writing by our Chief Administrative Officer and (5) holding our securities in a margin account.
+Corporate Governance Guidelines and Code of Conduct
+Our Board of Directors has adopted corporate governance guidelines. These guidelines address, among other items, the qualifications and responsibilities of our directors and director candidates, the structure and composition of our Board of Directors and corporate governance policies and standards applicable to us in general. In addition, our Board of Directors has adopted a code of conduct that applies to all of our employees, officers and directors, including our chief executive officer, chief financial officer and other executive and senior financial officers. The full text of our corporate governance guidelines and code of conduct are available on our investor relations website at https://investors.samsara.com/governance/governance-documents. We will post amendments to our corporate governance guidelines and code of conduct or any waivers of our code of conduct for directors and executive officers on the same website.
+Director Compensation
+We have an outside director compensation policy for our non-employee directors, which we most recently updated in June 2025 to align with peer and market practices. The current outside director compensation policy was developed with input from our independent compensation consultant, Compensia, Inc. (“
+Compensia
+”) regarding practices and compensation levels of similarly situated companies and is intended to attract, retain, and reward non-employee directors.
+Under our outside director compensation policy, non-employee directors are entitled to receive compensation in the form of cash and equity, as described below.
+•
+$47,500 retainer per year for each non-employee director (increased from $40,000 in June 2025);
+•
+$50,000 retainer per year for the non-executive chair of the Board of Directors (if appointed);
+-18-
+•
+$22,000 retainer for the lead independent director (increased from $20,000 in June 2025);
+•
+$25,000 retainer per year for the chair of the audit committee or $12,500 retainer per year for each other member of the audit committee (increased from $10,000 in June 2025);
+•
+$20,000 retainer per year for the chair of the compensation committee or $10,000 retainer per year for each other member of the compensation committee; and
+•
+$12,000 retainer per year for the chair of the nominating and corporate governance committee or $6,000 retainer per year for each other member of the nominating and corporate governance committee.
+Each non-employee director who serves as the chair of a committee will receive only the additional annual fee as the chair of the committee and will not receive the additional annual fee as a member of the committee. All cash payments to non-employee directors will be paid quarterly in arrears on a prorated basis.
+Each person who first becomes a non-employee director under the outside director compensation policy will receive, on the first trading date on or after the date on which the person first becomes a non-employee director, an initial award of restricted stock units covering a number of shares of our Class A common stock, with such award having a grant value equal to $500,000, rounded to the nearest whole share. Each initial award will vest as to 1/3rd of the underlying shares on the first quarterly vesting date following the date the individual became a non-employee director, and as to 1/3rd of the underlying shares on each of the next two anniversaries thereafter, subject to continued service through each relevant vesting date. If the person was a member of our Board of Directors and also an employee, becoming a non-employee director due to termination of employment will not entitle the non-employee director to an initial award.
+On the date of each of our annual stockholder meetings, each non-employee director who is continuing as a director following our annual stockholder meeting automatically will be granted an award of restricted stock units covering a number of shares of our Class A common stock, with such award having a grant value of $250,000, rounded to the nearest whole share. Each annual award will vest on the earlier of the first anniversary of the award’s grant date or the day before the annual stockholder meeting following the date the annual award was granted, in each case subject to continued service through the relevant vesting date.
+In the event of a change in control of our company, all equity awards granted to a non-employee director (including those granted pursuant to our outside director compensation policy) will fully vest and become immediately exercisable (if applicable), unless specifically provided otherwise under the applicable award agreement or other written agreement between the non-employee director and us.
+Under our outside director compensation policy, in any fiscal year, no non-employee director may be paid, issued or granted cash compensation and equity awards following the effective date of our outside director compensation policy with a total value of greater than $750,000, with the value of an equity award based on its grant-date fair value for purposes of this limit. Any cash compensation paid or equity awards granted to a non-employee director while he or she was an employee or consultant (other than a non-employee director) will not count toward this limit. The maximum annual limit does not reflect the intended size of any potential compensation or equity awards to our non-employee directors.
+Our outside director compensation policy also provides for the reimbursement of our non-employee directors for reasonable, customary and documented travel expenses to attend meetings of our Board of Directors and committees thereof.
+Our non-employee directors will remain eligible to receive equity awards and cash or other compensation outside of the outside director compensation policy, as may be provided from time to time at the discretion of our Board of Directors.
+-19-
+Director Compensation for Fiscal Year 2026
+The following table sets forth information regarding the total compensation awarded to, earned by or paid to our non-employee directors for their service on our Board of Directors for the fiscal year ended January 31, 2026. Directors who are also our employees receive no additional compensation for their service as directors. During fiscal year 2026, Mr. Biswas and Mr. Bicket were employees and executive officers of the company and therefore did not receive compensation as directors. See “
+Executive Compensation
+” for additional information regarding Mr. Biswas’ and Mr. Bicket’s compensation.
+Name
+Fees Paid or
+Earned in
+
+=== 8. FY26 10-K SUBSCRIPTION VS OTHER REVENUE ===
+L4363:
+7.
+Revenue, Accounts Receivable, Deferred Revenue, and Remaining Performance Obligations
+Revenue comprises the following (in thousands):
+Fiscal Year Ended
+January 31, 2026
+February 1, 2025
+February 3, 2024
+Subscription revenue
+$
+1,588,386
+$
+1,225,777
+$
+919,362
+Other revenue
+30,249
+23,422
+18,023
+Total revenue
+$
+1,618,635
+$
+1,249,199
+$
+937,385
+Accounts Receivable
+—An allowance for credit losses of $
+
+=== 9. PRIOR 10-K SUBSCRIPTION VS OTHER REVENUE ===
+NOT FOUND
+
+=== 10. FY26 10-K FULL BALANCE SHEET ===
+L2908:
+Opinion on the Financial Statements
+We have audited the accompanying consolidated balance sheets of Samsara Inc. and subsidiaries (the “Company”) as of January 31, 2026 and February 1, 2025, the related consolidated statements of operations and comprehensive loss, stockholders’ equity, and cash flows for each of the three years in the period ended January 31, 2026, and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of January 31, 2026 and February 1, 2025, and the results of its operations and its cash flows for each of the three years in the period ended January 31, 2026, in conformity with accounting principles generally accepted in the United States of America.
+We have also audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the Company’s internal control over financial reporting as of January 31, 2026, based on criteria established in
+Internal Control — Integrated Framework (2013)
+issued by the Committee of Sponsoring Organizations of the Treadway Commission and our report dated March 16, 2026 expressed an unqualified opinion on the Company’s internal control over financial reporting.
+Basis for Opinion
+These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion.
+Critical Audit Matter
+The critical audit matter communicated below is a matter arising from the current-period audit of the financial statements that was communicated or required to be communicated to the audit committee and that (1) relates to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate opinion on the critical audit matter or on the accounts or disclosures to which it relates.
+Revenue Recognition – Refer to Notes 2 and 7 to the financial statements
+Critical Audit Matter Description
+The majority of the Company’s revenue is generated from contemporaneous sales of connected devices and subscriptions to the Company’s Connected Operations Platform (including access to the cloud-based application for data collection and analysis, support services delivered over the term of the arrangement, and warranty coverage). Management applies judgment in determining whether sales of connected devices and subscriptions to the Connected Operations Platform represent separate or combined performance obligations. Management has determined that they represent a combined performance obligation, as connected devices and the subscriptions to the Connected Operations Platform are highly interdependent and interrelated.
+Given the significant judgment required by management in determining whether the connected devices and the related subscriptions to the Connected Operations Platform should be accounted for as a combined performance obligation, our associated audit procedures required a high degree of auditor judgment and an increased extent of effort. Accordingly, we considered the determination that the connected devices and related subscriptions to the Connected Operations Platform represent a combined performance obligation to be a critical audit matter.
+85
+Table of Contents
+How the Critical Audit Matter Was Addressed in the Audit
+Our audit procedures related to management’s conclusion that the connected devices and related subscriptions to the Connected Operations Platform should be accounted for as a combined performance obligation included the following, among others:
+•
+We tested the effectiveness of internal controls over the Company’s assessment of whether the connected devices and related subscriptions to the Connected Operations Platform represent separate or combined performance obligations.
+•
+We evaluated management’s analysis of its performance obligations, including their assessment of the nature, interdependency, and level of integration between the connected devices and Connected Operations Platform. This included, among other things, gaining a detailed understanding of the nature of the Company’s devices and the Connected Operations Platform, how they function, and how they are marketed to customers, and confirming our understanding with key individuals in the Company’s product function.
+•
+For a sample of the Company’s revenue arrangements, we assessed the relationship between the number of devices shipped and the number of subscriptions granted to the Connected Operations Platform to determine whether such relationship provided supporting or contradictory evidence related to management’s conclusion that the connected devices and the Connected Operations Platform represent a combined performance obligation.
+/s/
+Deloitte & Touche LLP
+San Francisco, California
+March 16, 2026
+We have served as the Company’s auditor since 2018.
+86
+Table of Contents
+SAMSARA INC.
+CONSOLIDATED BALANCE SHEETS
+(In thousands, except share data)
+As of
+January 31, 2026
+February 1, 2025
+Assets
+Current assets:
+Cash and cash equivalents
+$
+318,789
+$
+227,576
+Restricted cash, current
+6,054
+—
+Short-term investments
+515,003
+467,222
+Accounts receivable, net
+321,442
+234,016
+Inventories
+48,194
+38,911
+Connected device costs, current
+142,904
+119,323
+Deferred commissions, current
+85,463
+67,120
+Prepaid expenses and other current assets
+69,269
+58,106
+Total current assets
+1,507,118
+1,212,274
+Restricted cash, non-current
+—
+18,218
+Long-term investments
+403,123
+282,652
+Property and equipment, net
+81,607
+58,151
+Operating lease right-of-use assets
+60,303
+64,864
+Connected device costs, non-current
+297,245
+242,928
+Deferred commissions, non-current
+176,415
+142,221
+Other assets
+14,863
+2,994
+Total assets
+$
+
+=== 11. PRIOR 10-K FULL BALANCE SHEET ===
+L3076:
+84
+Consolidated Balance Sheets
+86
+Consolidated Statements of Operations and Comprehensive Loss
+87
+Consolidated Statements of Stockholders’ Equity
+88
+Consolidated Statements of Cash Flows
+90
+Notes to Consolidated Financial Statements
+91
+83
+Table of
+Contents
+REPORT OF INDEPENDENT REGISTERED PUBLIC ACCOUNTING FIRM
+To the shareholders and the Board of Directors of Samsara Inc.
+Opinion on the Financial Statements
+We have audited the accompanying consolidated balance sheets of Samsara Inc. and subsidiaries (the “Company”) as of February 1, 2025 and February 3, 2024, the related consolidated statements of operations and comprehensive loss, stockholders’ equity, and cash flows for each of the three years in the period ended February 1, 2025, and the related notes (collectively referred to as the “financial statements”). In our opinion, the financial statements present fairly, in all material respects, the financial position of the Company as of February 1, 2025 and February 3, 2024, and the results of its operations and its cash flows for each of the three years in the period ended February 1, 2025, in conformity with accounting principles generally accepted in the United States of America.
+We have also audited, in accordance with the standards of the Public Company Accounting Oversight Board (United States) (PCAOB), the Company’s internal control over financial reporting as of February 1, 2025, based on criteria established in
+Internal Control — Integrated Framework (2013)
+issued by the Committee of Sponsoring Organizations of the Treadway Commission and our report dated March 25, 2025 expressed an unqualified opinion on the Company’s internal control over financial reporting.
+Basis for Opinion
+These financial statements are the responsibility of the Company’s management. Our responsibility is to express an opinion on the Company’s financial statements based on our audits. We are a public accounting firm registered with the PCAOB and are required to be independent with respect to the Company in accordance with the U.S. federal securities laws and the applicable rules and regulations of the Securities and Exchange Commission and the PCAOB.
+We conducted our audits in accordance with the standards of the PCAOB. Those standards require that we plan and perform the audit to obtain reasonable assurance about whether the financial statements are free of material misstatement, whether due to error or fraud. Our audits included performing procedures to assess the risks of material misstatement of the financial statements, whether due to error or fraud, and performing procedures that respond to those risks. Such procedures included examining, on a test basis, evidence regarding the amounts and disclosures in the financial statements. Our audits also included evaluating the accounting principles used and significant estimates made by management, as well as evaluating the overall presentation of the financial statements. We believe that our audits provide a reasonable basis for our opinion.
+Critical Audit Matter
+The critical audit matter communicated below is a matter arising from the current-period audit of the financial statements that was communicated or required to be communicated to the audit committee and that (1) relates to accounts or disclosures that are material to the financial statements and (2) involved our especially challenging, subjective, or complex judgments. The communication of critical audit matters does not alter in any way our opinion on the financial statements, taken as a whole, and we are not, by communicating the critical audit matter below, providing a separate opinion on the critical audit matter or on the accounts or disclosures to which it relates.
+Revenue Recognition – Refer to Notes 2 and 7 to the financial statements
+Critical Audit Matter Description
+The majority of the Company’s revenue is generated from contemporaneous sales of connected devices and subscriptions to the Company’s Connected Operations Platform (including access to the cloud-based application for data collection and analysis, support services delivered over the term of the arrangement, and warranty coverage). Management applies judgment in determining whether sales of connected devices and subscriptions to the Connected Operations Platform represent separate or combined performance obligations. Management has determined that they represent a combined performance obligation, as connected devices and the subscriptions to the Connected Operations Platform, individually, are not distinct within the context of customer contracts because they are highly interdependent and interrelated.
+Given the significant judgment required by management in determining whether the connected devices and the related subscriptions to the Connected Operations Platform should be accounted for as a combined performance obligation, our associated audit procedures required a high degree of auditor judgment and an increased extent of effort. Accordingly, we considered the determination that the connected devices and related subscriptions to the Connected Operations Platform represent a combined performance obligation to be a critical audit matter.
+84
+Table of
+Contents
+How the Critical Audit Matter Was Addressed in the Audit
+Our audit procedures related to management’s conclusion that the connected devices and related subscriptions to the Connected Operations Platform should be accounted for as a combined performance obligation included the following, among others:
+•
+We tested the effectiveness of internal controls over the Company’s assessment of whether the connected devices and related subscriptions to the Connected Operations Platform represent separate or combined performance obligations.
+•
+We evaluated management’s analysis of its performance obligations, including their assessment of the nature, interdependency, and level of integration between the connected devices and Connected Operations Platform. This included, among other things, gaining a detailed understanding of the nature of the Company’s devices and the Connected Operations Platform, how they function, and how they are marketed to customers, and confirming our understanding with key individuals in the Company’s product function.
+•
+For a sample of the Company’s revenue arrangements, we assessed the relationship between the number of devices shipped and the number of subscriptions granted to the Connected Operations Platform to determine whether such relationship provided supporting or contradictory evidence related to management’s conclusion that the connected devices and the Connected Operations Platform represent a combined performance obligation.
+/s/
+Deloitte & Touche LLP
+San Francisco, California
+March 25, 2025
+We have served as the Company’s auditor since 2018.
+85
+Table of
+Contents
+SAMSARA INC.
+CONSOLIDATED BALANCE SHEETS
+(In thousands, except share data)
+As of
+February 1, 2025
+February 3, 2024
+Assets
+Current assets:
+Cash and cash equivalents
+$
+227,576
+$
+135,536
+Short-term investments
+467,222
+412,126
+Accounts receivable, net
+234,016
+161,829
+Inventories
+38,911
+22,238
+Connected device costs, current
+119,323
+104,008
+Prepaid expenses and other current assets
+58,106
+51,221
+Total current assets
+1,145,154
+886,958
+Restricted cash
+18,218
+19,202
+Long-term investments
+282,652
+276,166
+Property and equipment, net
+58,151
+54,969
+Operating lease right-of-use assets
+64,864
+
+=== 12. FY26 10-K FULL CASH FLOW STATEMENT ===
+L3473:
+SAMSARA INC.
+CONSOLIDATED STATEMENTS OF CASH FLOWS
+(In thousands)
+Fiscal Year Ended
+January 31, 2026
+February 1, 2025
+February 3, 2024
+Operating activities
+Net loss
+$
+(
+9,117
+)
+$
+(
+154,907
+)
+$
+(
+286,726
+)
+Adjustments to reconcile net loss to net cash provided by (used in) operating activities:
+Depreciation and amortization
+24,048
+20,649
+15,526
+Stock-based compensation expense
+314,983
+277,870
+237,082
+Net accretion of discounts on investments
+(
+10,585
+)
+(
+15,295
+)
+(
+16,888
+)
+Lease modification, impairment, and related charges
+—
+3,529
+4,762
+Non-cash legal settlement
+—
+—
+8,666
+Other
+3,460
+1,766
+4,571
+Changes in operating assets and liabilities:
+Accounts receivable, net
+(
+144,676
+)
+(
+75,531
+)
+(
+46,420
+)
+Inventories
+(
+19,095
+)
+(
+22,416
+)
+18,332
+Prepaid expenses and other current assets
+(
+7,657
+)
+(
+6,885
+)
+(
+29,076
+)
+Connected device costs
+(
+74,535
+)
+(
+27,460
+)
+(
+57,893
+)
+Deferred commissions
+(
+51,312
+)
+(
+31,779
+)
+(
+37,396
+)

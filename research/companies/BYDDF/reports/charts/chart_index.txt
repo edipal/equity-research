@@ -1,0 +1,86 @@
+BYD COMPANY LIMITED (HKEX: 1211.HK / OTCMKTS: BYDDF) — CHART INDEX
+Report Date: 2026-11-30 | Market Anchor: 2026-11-27 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Institutional Charts Generated: 25 (All 300 DPI PNG, PIL-Verified)
+============================================================================================================
+Fig  Filename                                       Section                      Resolution   Size
+------------------------------------------------------------------------------------------------------------
+Fig 1  chart_01_stock_price_performance.png           Cover / Section 1            3036x1706    520.6 KB
+       Title : BYD 24-Month Share Price & Relative Performance vs. Hang Seng & S&P 500
+       Source: Yahoo Finance (2026-11-27)
+Fig 2  chart_02_revenue_and_growth.png                Section 4 (Financial Analysis) 2918x1506    290.5 KB
+       Title : Consolidated Operating Revenue & YoY Growth (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 3  chart_03_revenue_by_product_stacked_area.png   Section 4 (Revenue Model)    2918x1506    259.3 KB
+       Title : Revenue Mix by Operating Segment — Stacked Area (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 4  chart_04_revenue_by_geography_stacked_bar.png  Section 4 (Revenue Model)    2918x1532    272.8 KB
+       Title : Geographic Revenue Mix: Greater China vs. Overseas Crossover (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 5  chart_05_nev_deliveries_bev_phev.png           Section 3 / Section 4        2918x1506    266.3 KB
+       Title : NEV Delivery Trajectory (BEV, PHEV, Commercial & Overseas Share)
+       Source: BYD HKEX Monthly Sales Releases
+Fig 6  chart_06_quarterly_inflection_2026.png         Section 1 / Section 4        3182x1404    235.8 KB
+       Title : 2026 Quarterly Earnings & Operating Cash Flow Inflection (Q1–Q3 2026 vs. 2025)
+       Source: BYD Q1–Q3 2026 HKEX Filings
+Fig 7  chart_07_gross_margin_segment_bridge.png       Section 4 (Profitability)    2889x1453    281.9 KB
+       Title : Gross Margin Trajectory by Operating Segment (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 8  chart_08_ebit_ebitda_margin_trajectory.png     Section 4 (Profitability)    2889x1479    305.3 KB
+       Title : Core EBITDA, Core EBIT & Net Profit Margin Trajectory (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 9  chart_09_rd_intensity_and_scale.png            Section 3 / Section 4        2860x1427    248.8 KB
+       Title : R&D Spend & Intensity (% of Revenue) Trajectory (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 10 chart_10_cfo_capex_fcf_inflection.png          Section 1 / Section 4        2997x1532    264.6 KB
+       Title : Operating Cash Flow, CapEx & Free Cash Flow Inflection (FY2021A–FY2030E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 11 chart_11_working_capital_cycle_dso_dio_dpo.png Section 4 (Working Capital)  2977x1506    297.5 KB
+       Title : Working Capital Cycle: DSO, DIO, DPO & Cash Conversion Cycle (FY21A–FY30E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 12 chart_12_payables_60day_stress_test.png        Section 4 (Working Capital & Liquidity) 3153x1492    364.8 KB
+       Title : Bills vs. Trade Payables Shift & 60-Day Payment Mandate Stress Test
+       Source: BYD HKEX Filings & Model Stress Test
+Fig 13 chart_13_balance_sheet_liquidity_leverage.png  Section 4 (Balance Sheet & Credit) 2977x1479    281.0 KB
+       Title : Balance Sheet Liquidity, Gross Debt & Leverage Trajectory (FY21A–FY30E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 14 chart_14_scenario_comparison_rev_ebitda.png    Section 4 (Scenarios)        3094x1404    224.2 KB
+       Title : Bear / Base / Bull Operating Comparison (FY30E Revenue, EBITDA & 5Y FCF)
+       Source: Analyst 3-Statement Model
+Fig 15 chart_15_global_nev_tam_evolution.png          Section 3 (Industry & TAM)   2889x1479    249.0 KB
+       Title : Global NEV TAM Evolution: China vs. Ex-China Volume & Penetration
+       Source: IEA Global EV Outlook 2026 & Analyst
+Fig 16 chart_16_global_battery_bess_share.png         Section 3 (Competitive Moat) 3094x1463    278.1 KB
+       Title : Global EV Battery Share & BYD Power/BESS Capacity Deployments
+       Source: SNE Research & BYD HKEX Releases
+Fig 17 chart_17_overseas_footprint_and_tariffs.png    Section 3 (Global GTM & Risks) 3261x1492    335.4 KB
+       Title : Localized Overseas Manufacturing Capacity & Regional Import Tariff Landscape
+       Source: BYD Disclosures, EU Commission & Reuters
+Fig 18 chart_18_ah_share_premium_and_dual_listing.png Section 2 / Section 5        3323x1433    307.6 KB
+       Title : A-H Share Premium & Post-Split Share Structure (9,117.2M Shares)
+       Source: BYD H1 2026 Report & Yahoo Finance
+Fig 19 chart_19_capex_vs_da_convergence.png           Section 4 (Cash Flow & CapEx) 2889x1453    286.0 KB
+       Title : CapEx vs. D&A Convergence & Capital Intensity Trajectory (FY21A–FY30E)
+       Source: BYD HKEX Filings & Analyst Model
+Fig 20 chart_24_roic_and_roe_vs_wacc.png              Section 4 / Section 5        2889x1883    293.5 KB
+       Title : ROE & ROIC vs. 9.53% WACC Value-Creation Spread (FY2021A–FY2030E)
+       Source: Analyst 3-Statement Model
+Fig 21 chart_28_dcf_sensitivity_heatmap.png           Section 5 (DCF Valuation)    2715x1611    382.9 KB
+       Title : 5x5 DCF Sensitivity Heatmap: WACC × Terminal Growth (USD / Share)
+       Source: BYD DCF Model Tab
+Fig 22 chart_29_dcf_ev_to_equity_bridge.png           Section 5 (DCF Valuation)    3094x1506    235.6 KB
+       Title : Base Case DCF Enterprise-to-Equity Value Waterfall Bridge
+       Source: BYD DCF Model Tab
+Fig 23 chart_30_comps_margin_vs_ev_ebitda.png         Section 5 (Trading Comps)    2801x1558    276.2 KB
+       Title : Peer Profitability vs. Valuation Scatter (EBITDA Margin vs. EV/EBITDA)
+       Source: Comparable Companies Tab (2026-11-27)
+Fig 24 chart_32_valuation_football_field.png          Section 5 (Valuation Summary) 3234x1624    292.0 KB
+       Title : Valuation Football Field — DCF, Comps & 52-Week Trading Range (USD)
+       Source: BYD Valuation Summary Tab
+Fig 25 chart_33_scenario_implied_prices.png           Section 1 / Section 5        2860x1453    250.4 KB
+       Title : Bear / Base / Bull & Probability-Weighted Target Price Risk-Reward
+       Source: BYD Valuation Summary Tab
+============================================================================================================
+OMITTED CATALOG CHARTS (NOT APPLICABLE / UNDISCLOSED BY ISSUER):
+- SaaS/Subscription Cohort Retention, NDR/GRR & LTV/CAC charts: Not applicable to physical NEV/battery OEM.
+- Precedent M&A Transaction Multiples chart: Omitted due to lack of comparable global scale EV/battery buyouts.
+- Historical Consensus Estimate Revisions chart: Omitted (no live sell-side consensus feed connected).

@@ -1,0 +1,34 @@
+ALLISON TRANSMISSION HOLDINGS, INC. (NYSE: ALSN) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+
+GENERATED CHARTS (23 Total — All 4 Core Priority Charts Included):
+01. chart_01_stock_price_performance.png           | Page 1 / Summary                 | 2627x1570 (388 KB) | Yahoo Finance daily closes through 2026-11-27
+02. chart_02_consolidated_revenue_growth.png       | Financial Analysis               | 2687x1451 (272 KB) | Income Statement tab (FY2022A-FY2031E)
+03. chart_03_revenue_by_product_stacked_area.png   | Financial Analysis (Core)        | 2747x1540 (245 KB) | Revenue Model tab (Segments & End Markets)
+04. chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis (Core)        | 2747x1511 (217 KB) | Revenue Model tab (Geographic Breakdown)
+05. chart_05_segment_profitability_comparison.png  | Company 101 / Segments           | 2758x1392 (246 KB) | Q3 2026 10-Q Note T & Earnings Release
+06. chart_06_defense_revenue_trajectory.png        | Company 101 / Growth Drivers     | 2569x1392 (207 KB) | Revenue Model tab (Defense)
+07. chart_07_offhighway_end_market_mix.png         | Company 101 / Products           | 2725x1362 (175 KB) | Revenue Model tab (Allison Off-Highway)
+08. chart_08_allison_transmission_mix.png          | Company 101 / Products           | 2853x1362 (185 KB) | Revenue Model tab (Allison Transmission)
+09. chart_09_aftermarket_annuity_resilience.png    | Company 101 / Business Model     | 2629x1392 (263 KB) | Revenue Model tab (Aftermarket Parts)
+10. chart_10_gross_margin_progression.png          | Financial Analysis               | 2628x1421 (268 KB) | Income Statement tab (Gross Profit & Margin)
+11. chart_11_ebitda_ebit_margins.png               | Financial Analysis               | 2692x1421 (307 KB) | Income Statement tab (Margins)
+12. chart_12_free_cash_flow_conversion.png         | Financial Analysis               | 2688x1451 (243 KB) | Cash Flow Statement tab (CFO, CapEx, FCF)
+13. chart_13_eps_and_share_count.png               | Financial Analysis               | 2641x1421 (250 KB) | Income Statement tab (Diluted EPS & Shares)
+14. chart_14_scenario_comparison_rev_ebitda.png    | Scenario Analysis                | 2866x1364 (336 KB) | Scenarios tab (Bear/Base/Bull)
+15. chart_15_tam_sam_som_breakdown.png             | Market Opportunity (TAM)         | 3080x1332 (192 KB) | Task 1 Research Document [ASSUMPTION]
+16. chart_16_working_capital_cycle.png             | Financial Analysis               | 2628x1392 (270 KB) | Balance Sheet tab (DSO/DIO/DPO)
+17. chart_17_deleveraging_trajectory.png           | Financial Analysis / Balance Sheet | 2688x1451 (249 KB) | Balance Sheet tab (Leverage & Cash)
+18. chart_18_debt_maturity_profile.png             | Financial Analysis / Credit      | 2970x1392 (205 KB) | WACC tab & Q3 2026 10-Q Note I
+19. chart_28_dcf_sensitivity_heatmap.png           | Valuation Analysis (Core)        | 2206x1569 (238 KB) | DCF tab Sensitivity Table A
+20. chart_29_dcf_ev_to_equity_bridge.png           | Valuation Analysis               | 2688x1451 (179 KB) | DCF tab Equity Bridge
+21. chart_30_comps_margin_vs_multiple.png          | Valuation Analysis / Comps       | 2569x1451 (222 KB) | Comparable Companies tab
+22. chart_31_peer_multiples_comparison.png         | Valuation Analysis / Comps       | 2866x1452 (204 KB) | Comparable Companies tab
+23. chart_32_valuation_football_field.png          | Valuation Analysis (Core)        | 2920x1511 (266 KB) | Valuation Summary tab
+
+OMITTED OPTIONAL CATALOG CHARTS (Per No-Fabrication Rule):
+- Customer Cohort Retention / ARR / SaaS Unit Economics: Not applicable (industrial hardware/aftermarket business; not disclosed in SEC filings).
+- Precedent M&A Transactions Chart: Omitted as standalone valuation weight is 0% (M&A takeout not an active catalyst; Dana acquisition is buyer-side).
+- Historical Multiples Time-Series (5Y): Omitted to avoid mixing pre-Dana standalone multiples with post-Dana combined capital structure.

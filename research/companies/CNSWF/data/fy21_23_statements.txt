@@ -1,0 +1,401 @@
+================ FY23-22 STATEMENTS ================
+--- PAGE 36 ---
+CONSTELLATION SOFTWARE INC.
+Consolidated Statements of Financial Position
+(In millions of U.S. dollars, except per share amounts. Due to rounding, numbers presented may not foot.)
+
+
+
+                                                                                December 31, 2023        December 31, 2022
+
+Assets
+Current assets:
+    Cash                                                                    $               1,284    $                811
+    Accounts receivable (note 21)                                                           1,146                     892
+    Unbilled revenue (note 22)                                                                326                     219
+    Inventories (note 5)                                                                       51                      48
+    Other assets (note 6)                                                                     538                     497
+                                                                                            3,345                   2,466
+Non-current assets:
+    Property and equipment (note 7)                                                           142                     128
+    Right of use assets (note 8)                                                              312                     283
+    Deferred income taxes (note 16)                                                           107                     159
+    Other assets (note 6)                                                                     286                     174
+    Intangible assets (note 9)                                                              6,707                   4,662
+                                                                                            7,554                   5,406
+Total assets                                                                $              10,899    $              7,872
+
+Liabilities and Shareholders' Equity
+Current liabilities:
+    Debt with recourse to Constellation Software Inc. (note 10)             $                 861    $                505
+    Debt without recourse to Constellation Software Inc. (note 11)                            225                     316
+    Redeemable preferred securities (note 12)                                                 814                     -
+    Accounts payable and accrued liabilities                                                1,432                   1,083
+    Dividends payable (note 17)                                                                21                       21
+    Deferred revenue (note 22)                                                              1,757                   1,482
+    Provisions (note 13)                                                                        9                       11
+    Acquisition holdback payables                                                             174                     159
+    Lease obligations (note 14)                                                               112                       96
+    Income taxes payable (note 15)                                                             90                       99
+                                                                                            5,495                   3,772
+Non-current liabilities:
+    Debt with recourse to Constellation Software Inc. (note 10)                               863                     567
+    Debt without recourse to Constellation Software Inc. (note 11)                          1,385                     586
+    Deferred income taxes (note 16)                                                           625                     465
+    Acquisition holdback payables                                                              87                      73
+    Lease obligations (note 14)                                                               236                     218
+    Other liabilities (note 6)                                                                246                     258
+                                                                                            3,442                   2,167
+
+Total liabilities                                                                           8,938                   5,938
+
+
+Shareholders' equity (note 17):
+    Capital stock                                                                              99                      99
+    Accumulated other comprehensive income (loss)                                             (99)                   (150)
+    Retained earnings                                                                       1,876                   1,763
+    Non-controlling interests (notes 1, 12 and 28)                                             85                     221
+                                                                                            1,961                    1,933
+
+Subsequent events (notes 17 and 29)
+Total liabilities and shareholders' equity                                  $              10,899    $              7,872
+
+See accompanying notes to the consolidated financial statements.
+
+
+
+                                                                     35
+
+--- PAGE 37 ---
+CONSTELLATION SOFTWARE INC.
+Consolidated Statements of Income (loss)
+(In millions of U.S. dollars, except per share amounts. Due to rounding, numbers presented may not foot.)
+
+
+
+                                                                                   Year ended December 31,
+                                                                                         2023              2022
+
+
+Revenue
+ License                                                                       $           386      $         320
+ Professional services                                                                   1,766              1,381
+ Hardware and other                                                                        268                233
+ Maintenance and other recurring                                                         5,985              4,688
+                                                                                         8,407              6,622
+
+Expenses
+ Staff                                                                                   4,493              3,539
+ Hardware                                                                                  158                134
+ Third party license, maintenance and professional services                                810                626
+ Occupancy                                                                                  51                 49
+ Travel, telecommunications, supplies, software and equipment                              398                307
+ Professional fees                                                                         151                114
+ Other, net                                                                                138                154
+ Depreciation (note 7 and 8)                                                               162                143
+ Amortization of intangible assets (note 9)                                                859                676
+                                                                                         7,219              5,740
+
+
+Foreign exchange loss (gain)                                                                43               (56)
+IRGA/TSS Membership liability revaluation charge (note 10)                                 152               112
+Finance and other expense (income) (note 18)                                               (34)                0
+Bargain purchase gain (note 4)                                                             (54)              (16)
+Impairment of intangible and other non-financial assets (note 9)                            26                 7
+Redeemable preferred securities expense (income) (note 12)                                 597               -
+Finance costs (note 18)                                                                    192               110
+                                                                                           922               156
+
+Income (loss) before income taxes                                                          265               725
+
+Current income tax expense (recovery) (note 15)                                            370                403
+Deferred income tax expense (recovery) (note 16)                                          (166)              (228)
+Income tax expense (recovery)                                                              204                175
+
+Net income (loss)                                                                           62               551
+
+Net income (loss) attributable to:
+ Common shareholders of Constellation Software Inc. (notes 1 and 28)                       565               512
+ Non-controlling interests (notes 1, 12, and 28)                                          (503)               38
+Net income (loss)                                                                           62               551
+
+Earnings per common share of Constellation Software Inc.
+    Basic and diluted (note 19)                                                $         26.67      $       24.18
+
+
+
+See accompanying notes to the consolidated financial statements.
+
+
+
+                                                              36
+
+--- PAGE 41 ---
+CONSTELLATION SOFTWARE INC.
+Consolidated Statements of Cash Flows
+(In millions of U.S. dollars, except per share amounts. Due to rounding, numbers presented may not foot.)
+
+
+
+                                                                                      Year ended December 31,
+                                                                                              2023           2022
+Cash flows from (used in) operating activities:
+    Net income (loss)                                                             $              62         $     551
+    Adjustments for:
+       Depreciation (notes 7 and 8)                                                            162                143
+       Amortization of intangible assets (note 9)                                              859                676
+       IRGA/TSS Membership liability revaluation charge (note 10)                              152                112
+       Finance and other expense (income) (note 18)                                            (34)                 0
+       Bargain purchase (gain) (note 4)                                                        (54)               (16)
+       Impairment of intangible and other non-financial assets (note 9)                         26                  7
+       Redeemable preferred securities expense (income) (note 12)                              597                -
+       Finance costs (note 18)                                                                 192                110
+       Income tax expense (recovery) (notes 15 and 16)                                         204                175
+       Foreign exchange loss (gain)                                                             43                (56)
+    Change in non-cash operating assets and liabilities
+       exclusive of effects of business combinations (note 26)                                  (36)              (60)
+    Income taxes paid                                                                          (394)             (343)
+    Net cash flows from (used in) operating activities                                        1,779             1,297
+
+Cash flows from (used in) financing activities:
+    Interest paid on lease obligations                                                          (11)              (11)
+    Interest paid on debt                                                                      (133)              (74)
+    Proceeds from sale of interest rate cap                                                       5               -
+    Increase (decrease) in CSI facility (note 10)                                               256               322
+    Increase (decrease) in Topicus revolving credit debt facility without
+    recourse to CSI                                                                               27                91
+    Proceeds from issuance of debentures                                                        209               -
+    Proceeds from issuance of debt facilities without recourse to CSI                           447               476
+    Repayments of debt facilities without recourse to CSI                                      (282)             (102)
+    Other financing activities                                                                    (1)               (3)
+    Credit facility transaction costs                                                             (5)               (7)
+    Payments of lease obligations                                                              (109)              (94)
+    Distribution to the Joday Group (note 10)                                                   -                 (23)
+    Dividends paid to redeemable preferred security holders                                     -                   (7)
+    Dividends paid to common shareholders of the Company (note 17)                              (85)              (85)
+    Net cash flows from (used in) in financing activities                                       316               483
+Cash flows from (used in) investing activities:
+    Acquisition of businesses (note 4)                                                       (1,609)            (1,633)
+    Cash obtained with acquired businesses (note 4)                                             152                216
+    Post-acquisition settlement payments, net of receipts                                      (238)              (149)
+    Purchases of investments and other assets                                                   (23)               (97)
+    Proceeds from sales of other investments and other assets                                   119                  6
+    Decrease (increase) in restricted cash                                                       (2)               -
+    Interest, dividends and other proceeds received                                               4                  5
+    Property and equipment purchased                                                            (42)               (41)
+    Net cash flows from (used in) investing activities                                       (1,639)            (1,694)
+Effect of foreign currency on
+     cash                                                                                        17                (39)
+Increase (decrease) in cash                                                                     473                48
+Cash, beginning of period                                                         $             811         $     763
+
+Cash, end of period                                                               $           1,284         $     811
+
+
+See accompanying notes to the consolidated financial statements.
+
+
+
+
+                                                                      40
+
+================ FY22-21 STATEMENTS ================
+--- PAGE 37 ---
+CONSTELLATION SOFTWARE INC.
+Consolidated Statements of Financial Position
+(In millions of U.S. dollars, except per share amounts. Due to rounding, numbers presented may not foot.)
+
+
+
+                                                                                December 31, 2022       December 31, 2021
+
+Assets
+Current assets:
+    Cash                                                                    $                811    $                763
+    Accounts receivable (note 21)                                                            876                     600
+    Unbilled revenue (note 22)                                                               230                     140
+    Inventories (note 5)                                                                      48                      35
+    Other assets (note 6)                                                                    496                     296
+                                                                                           2,461                   1,835
+Non-current assets:
+    Property and equipment (note 7)                                                          128                      93
+    Right of use assets (note 8)                                                             283                     245
+    Deferred income taxes (note 16)                                                          160                      66
+    Other assets (note 6)                                                                    172                      99
+    Intangible assets (note 9)                                                             4,679                   3,428
+                                                                                           5,422                   3,931
+Total assets                                                                $              7,882    $              5,766
+
+Liabilities and Shareholders' Equity
+Current liabilities:
+    Debt with recourse to Constellation Software Inc. (note 10)             $                505    $                143
+    Debt without recourse to Constellation Software Inc. (note 11)                           316                      60
+    Redeemable preferred securities (note 12)                                                -                         7
+    Accounts payable and accrued liabilities                                               1,080                     832
+    Dividends payable (note 17)                                                                21                     22
+    Deferred revenue (note 22)                                                             1,484                   1,158
+    Provisions (note 13)                                                                       11                     11
+    Acquisition holdback payables                                                            159                      94
+    Lease obligations (note 14)                                                                96                     79
+    Income taxes payable (note 15)                                                             97                     56
+                                                                                           3,768                   2,461
+Non-current liabilities:
+    Debt with recourse to Constellation Software Inc. (note 10)                              567                     561
+    Debt without recourse to Constellation Software Inc. (note 11)                           586                     354
+    Deferred income taxes (note 16)                                                          471                     436
+    Acquisition holdback payables                                                             77                      68
+    Lease obligations (note 14)                                                              217                     190
+    Other liabilities (note 6)                                                               262                     175
+                                                                                           2,181                   1,784
+
+Total liabilities                                                                          5,949                   4,245
+
+
+Shareholders' equity (note 17):
+    Capital stock                                                                              99                      99
+    Other equity                                                                             -                      (179)
+    Accumulated other comprehensive income (loss)                                           (150)                     (66)
+    Retained earnings                                                                      1,763                   1,206
+    Non-controlling interests (notes 1, 12 and 28)                                           221                     460
+                                                                                           1,933                    1,521
+
+Subsequent events (notes 10, 17 and 29)
+Total liabilities and shareholders' equity                                  $              7,882    $              5,766
+
+See accompanying notes to the consolidated financial statements.
+
+
+
+
+                                                                     36
+
+--- PAGE 38 ---
+CONSTELLATION SOFTWARE INC.
+Consolidated Statements of Income (Loss)
+(In millions of U.S. dollars, except per share amounts. Due to rounding, numbers presented may not foot.)
+
+
+
+                                                                                        Year ended December 31,
+                                                                                              2022              2021
+
+
+Revenue
+ License                                                                          $             320     $       287
+ Professional services                                                                        1,381           1,033
+ Hardware and other                                                                             233             176
+ Maintenance and other recurring                                                              4,688           3,611
+                                                                                              6,622           5,106
+
+Expenses
+ Staff                                                                                        3,539           2,695
+ Hardware                                                                                       134              99
+ Third party license, maintenance and professional services                                     626             433
+ Occupancy                                                                                       49              40
+ Travel, telecommunications, supplies, software and equipment                                   307             186
+ Professional fees                                                                              114              79
+ Other, net                                                                                     154              62
+ Depreciation (note 7 and 8)                                                                    143             121
+ Amortization of intangible assets (note 9)                                                     676             518
+                                                                                              5,740           4,233
+
+
+Foreign exchange loss (gain)                                                                    (56)              1
+IRGA/TSS Membership liability revaluation charge (note 10)                                      112             132
+Finance and other expense (income) (note 18)                                                      0              (7)
+Bargain purchase gain (note 4)                                                                  (16)             (2)
+Impairment of intangible and other non-financial assets (note 9)                                  7              12
+Redeemable preferred securities expense (income) (note 12)                                      -               295
+Finance costs (note 18)                                                                         110              68
+                                                                                                156             499
+
+Income (loss) before income taxes                                                               725             374
+
+Current income tax expense (recovery) (note 15)                                                 403             257
+Deferred income tax expense (recovery) (note 15)                                               (228)            (51)
+Income tax expense (recovery)                                                                   175             206
+
+Net income (loss)                                                                               551             169
+
+Net income (loss) attributable to:
+ Common shareholders of Constellation Software Inc. (notes 1 and 28)                            512             310
+ Non-controlling interests (notes 1 and 28)                                                      38            (142)
+Net income (loss)                                                                               551             169
+
+Earnings per common share of Constellation Software Inc.
+    Basic and diluted (note 19)                                                   $           24.18     $     14.65
+
+
+
+See accompanying notes to the consolidated financial statements.
+
+
+
+                                                              37
+
+--- PAGE 42 ---
+CONSTELLATION SOFTWARE INC.
+Consolidated Statements of Cash Flows
+(In millions of U.S. dollars, except per share amounts. Due to rounding, numbers presented may not foot.)
+
+
+
+                                                                                                                Year ended December 31,
+                                                                                                                      2022            2021
+Cash flows from (used in) operating activities:
+    Net income (loss)                                                                                       $         551     $       169
+    Adjustments for:
+      Depreciation                                                                                                    143             121
+      Amortization of intangible assets                                                                               676             518
+      IRGA/TSS Membership liability revaluation charge                                                                112             132
+      Finance and other expense (income)                                                                                0              (7)
+      Bargain purchase (gain)                                                                                         (16)             (2)
+      Impairment of intangible and other non-financial assets                                                           7              12
+      Redeemable preferred securities expense (income) (note 12)                                                      -               295
+      Finance costs                                                                                                   110              68
+      Income tax expense (recovery)                                                                                   175             206
+      Foreign exchange loss (gain)                                                                                    (56)              1
+    Change in non-cash operating assets and liabilities
+      exclusive of effects of business combinations (note 26)                                                         (60)             45
+    Income taxes paid                                                                                                (343)           (257)
+    Net cash flows from (used in) operating activities                                                              1,297           1,300
+
+Cash flows from (used in) financing activities:
+    Interest paid on lease obligations                                                                                (11)              (9)
+    Interest paid on debt                                                                                             (74)            (40)
+    Increase (decrease) in CSI facility (note 10)                                                                     322             -
+    Increase (decrease) in Topicus revolving credit debt facility without recourse to CSI                              91               30
+    Proceeds from issuance of debt facilities without recourse to CSI                                                 476             176
+    Repayments of debt facilities without recourse to CSI                                                            (102)              (6)
+    Other financing activities                                                                                         (3)               3
+    Credit facility transaction costs                                                                                  (7)              (6)
+    Payments of lease obligations                                                                                     (94)            (83)
+    Distribution to the Joday Group (note 10)                                                                         (23)            (22)
+    Dividends paid to redeemable preferred security holders                                                            (7)            -
+    Dividends paid to common shareholders of the Company                                                              (85)            (85)
+    Net cash flows from (used in) in financing activities                                                             483             (41)
+Cash flows from (used in) investing activities:
+    Acquisition of businesses (note 4)                                                                              (1,633)        (1,224)
+    Cash obtained with acquired businesses (note 4)                                                                    216            153
+    Post-acquisition settlement payments, net of receipts                                                             (149)          (145)
+    Receipt of additional subscription amount from the sellers of Topicus.com B.V.                                     -               33
+    Purchases of other investments                                                                                     (97)           (44)
+    Proceeds from sales of other investments                                                                             6             13
+    Interest, dividends and other proceeds received                                                                      5              5
+    Property and equipment purchased                                                                                   (41)           (29)
+    Net cash flows from (used in) investing activities                                                              (1,694)        (1,238)
+Effect of foreign currency on
+     cash                                                                                                              (39)           (16)
+Increase (decrease) in cash                                                                                            48               5
+Cash, beginning of period                                                                                   $         763     $       758
+
+Cash, end of period                                                                                         $         811     $       763
+
+
+See accompanying notes to the consolidated financial statements.
+
+
+
+
+                                                                              41
+

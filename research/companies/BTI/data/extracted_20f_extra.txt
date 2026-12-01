@@ -1,0 +1,486 @@
+ITC.NS info: {"longName": "ITC Limited", "shortName": "ITC LTD", "currency": "INR", "exchange": "NSI", "currentPrice": 310.55, "previousClose": 304.7, "marketCap": 3892029161472, "enterpriseValue": 3694154743808, "sharesOutstanding": 12532697881, "floatShares": 9675459060, "trailingPE": 20.607166, "forwardPE": 18.847622, "enterpriseToRevenue": 4.782, "enterpriseToEbitda": 15.081, "totalRevenue": 772549771264, "ebitda": 244947402752, "totalDebt": 4913800192, "totalCash": 215228006400, "freeCashflow": 152173494272, "operatingCashflow": 206646804480, "grossMargins": 0.57308996, "ebitdaMargins": 0.31706, "operatingMargins": 0.29577, "profitMargins": 0.24441, "revenueGrowth": 0.039, "earningsGrowth": -0.188, "dividendRate": 16.0, "dividendYield": 5.25, "payoutRatio": 0.9622, "beta": -0.067, "fiftyTwoWeekLow": 252.8, "fiftyTwoWeekHigh": 409.5, "trailingEps": 15.07, "forwardEps": 16.47688, "targetMeanPrice": 319.9091, "recommendationMean": 1.97059, "numberOfAnalystOpinions": 33}
+
+LOC APFO_RECON: []
+
+LOC CAT_CONTRIB: [2440, 3512, 3519, 3891, 4111, 4115, 4119, 4122]
+
+LOC FCF_RECON: []
+
+LOC LEV_RECON: []
+
+LOC REV_2023: [2800]
+
+LOC EMPLOYEES: [131, 135, 296, 297, 299, 371, 376, 378]
+
+LOC ITEM6_BIOS: [3588]
+
+LOC DIVIDENDS: []
+
+=== NON-GAAP RECONCILIATIONS (L2860-3220) (2860-3220) ===
+ 2860: The Group’s Management Board believes that these additional measures are useful to the users of the financial statements and are used by the Group’s Management
+ 2861: Board as described above, because they exclude the impact of adjusting items which have less bearing on the routine ongoing operating activities of the Group, thereby
+ 2862: enhancing users’ understanding of underlying business performance and enabling users of the financial statements to compare the Group’s business performance across
+ 2863: periods. Additionally, the Group’s Management Board believes that similar measures are frequently used by securities analysts, investors and other interested parties in
+ 2864: their evaluation of companies comparable to the Group, many of which present an adjusted operating profit-related performance measure when reporting their results.
+ 2865: APFO and adjusted operating margin have limitations as analytical tools. They are not presentations made in accordance with IFRS, are not measures of financial
+ 2866: condition or liquidity and should not be considered as alternatives to profit for the year, profit from operations or operating margin as determined in accordance
+ 2867: with IFRS. These measures are not necessarily comparable to similarly titled measures used by other companies. As a result, you should not consider these
+ 2868: performance measures in isolation from, or as a substitute analysis for, BAT’s results of operations as determined in accordance with IFRS.
+ 2869: The table below reconciles the Group’s profit from operations to APFO and to APFO at constant rates based on a re-translation of APFO for each year, at the previous
+ 2870: year’s exchange rates, and provides adjusted operating margin for the periods presented.
+ 2871: Refer to note 2 in Part III - Item 18 Notes on the Accounts for further discussion of the segmental results and for the reconciliation of adjusted profit from
+ 2872: operations at current and constant rates of exchange to segmental profit from operations and to Group profit for the years ended 31 December 2025 , 2024 and
+ 2873: 2023 .
+ 2874: 44
+ 2875: British American Tobacco p.l.c. Form 20-F 2025
+ 2876: For the year ended 31 December | 2025 | 2024
+ 2877: £m | £m
+ 2878: Profit from operations | 9,997 | 2,736
+ 2879: Add:
+ 2880: Restructuring | 66 | —
+ 2881: Amortisation and impairment of trademarks and similar intangibles | 1,584 | 2,279
+ 2882: (Credit)/charges in respect of Romania's other taxes | (15) | 449
+ 2883: (Credit)/charges in respect of the Canada Approved Plans | (708) | 6,203
+ 2884: Impairment charges in respect of Cuba's fixed assets | — | 74
+ 2885: Impairment charges relating to the Group's head office in London | — | 75
+ 2886: Impairment of goodwill | 277 | 39
+ 2887: Charges in connection with disposal of associate | 3 | 6
+ 2888: Pension liability management (buy-out) | 28 | —
+ 2889: Impairment on held-for-sale assets and associated costs | 235 | —
+ 2890: Charges in respect of DOJ investigation and OFAC investigation | — | 4
+ 2891: Credit in respect of settlement of historical litigation in relation to the Fox River | — | (132)
+ 2892: Loss of a distribution facility in Ukraine | 39 | —
+ 2893: Other adjusting items (including Engle) | 66 | 157
+ 2894: Adjusted profit from operations | 11,572 | 11,890
+ 2895: Impact of translational foreign exchange | 364
+ 2896: Adjusted profit from operations, translated at 2024 exchange rates | 11,936 | 11,890
+ 2897: Change in adjusted profit from operations, translated at 2024 exchange rates | +0.4%
+ 2898: Operating Margin (Profit from operations as a % of revenue) | 39.0% | 10.6%
+ 2899: Adjusted Operating Margin (Adjusted profit from operations as a % of revenue) | 45.2% | 46.0%
+ 2900: Adjusted Net Finance Costs at Constant Rates of Exchange
+ 2901: Definition – Net finance costs before the impact of adjusting items, and translational foreign exchange.
+ 2902: To supplement BAT’s performance presented in accordance with IFRS, the Group’s net finance costs are also presented before adjusting items (as defined in
+ 2903: note 1 and described in note 8(b) in Part III - Item 18 Notes on the Accounts ) and before the impact of translational foreign exchange . The Group’s
+ 2904: Management Board believes that adjusted net finance costs provide s information that enables users of the financial statements to compare the Group’s business
+ 2905: performance across periods. The Group’s Management Board uses adjusted net finance costs as part of the total assessment of the underlying performance of
+ 2906: all the Group’s business interests. Adjusted net finance costs has limitations as an analytical tool . It is not a presentation made in accordance with IFRS, is not
+ 2907: a measure of financial condition or liquidity and should not be considered as an alternative to the Group’s net finance costs as determined in accordance with
+ 2908: IFRS. The most directly comparable IFRS measure to adjusted net finance costs is net finance costs. Adjusted net finance costs is not necessarily comparable
+ 2909: to similarly titled measures used by other companies. As a result, you should not consider this performance measure in isolation from, or as a substitute
+ 2910: analysis for, BAT’s results of operations as determined in accordance with IFRS.
+ 2911: Adjusted net finance costs is also included in the calculation of Group’s presentation of adjusted diluted earnings per share , which is used within the Group's
+ 2912: incentive schemes, as reported under Item 6.B - Compensation .
+ 2913: The table below reconciles the Group’s net finance costs to adjusted net finance costs, and to adjusted net finance costs at constant rates based, on a re-
+ 2914: translation of adjusted net finance costs for each year, at the previous year’s exchange rates.
+ 2915: For the year ended 31 December | 2025 | 2024
+ 2916: £m | £m
+ 2917: Finance costs | (2,033) | (1,349)
+ 2918: Finance income | 214 | 251
+ 2919: Net finance costs | (1,819) | (1,098)
+ 2920: Less: Adjusting items in net finance costs | 170 | (491)
+ 2921: Adjusted net finance costs | (1,649) | (1,589)
+ 2922: Comprising:
+ 2923: Interest payable | (1,715) | (1,759)
+ 2924: Interest and dividend income | 214 | 251
+ 2925: Fair value changes – derivatives | (521) | (90)
+ 2926: Exchange differences | 373 | 9
+ 2927: Adjusted net finance costs | (1,649) | (1,589)
+ 2928: Impact of translational foreign exchange | (27)
+ 2929: Adjusted net finance costs, translated at 2024 exchange rates | (1,676) | (1,589)
+ 2930: 45
+ 2931: British American Tobacco p.l.c. Form 20-F 2025
+ 2932: Adjusted Share of Post-Tax Results of Associates and Joint Ventures, at Constant Rates of Exchange
+ 2933: Definition – Share of post-tax results of associates and joint ventures before the impact of adjusting items and translational foreign exchange.
+ 2934: To supplement BAT’s performance presented in accordance with IFRS, the Group’s share of post-tax results of associates and joint ventures is also presented
+ 2935: before adjusting items (as defined in note 1 in Part III - Item 18 Notes on the Accounts ). The Group’s Management Board believes that adjusted share of
+ 2936: post-tax results of associates and joint ventures provides information that enables users of the financial statements to compare the Group’s business
+ 2937: performance across periods. The Group’s Management Board uses adjusted share of post-tax results from associates and joint ventures as part of the total
+ 2938: assessment of the underlying performance of all the Group’s business interests. Adjusted share of post-tax results of associates and joint ventures has
+ 2939: limitations as an analytical tool. It is not a presentation made in accordance with IFRS, is not a measure of financial condition or liquidity, and should not be
+ 2940: considered as an alternative to the Group’s share of post-tax results of associates and joint ventures as determined in accordance with IFRS. The most directly
+ 2941: comparable IFRS measure to adjusted share of post-tax results of associates and joint ventures is share of post-tax results of associates and joint ventures.
+ 2942: Adjusted share of post-tax results of associates and joint ventures is not necessarily comparable to similarly titled measures used by other companies. As a
+ 2943: result, you should not consider this performance measure in isolation from, or as a substitute analysis for, BAT’s results of operations as determined in
+ 2944: accordance with IFRS.
+ 2945: The definition of adjusting items is explained in note 1 in Part III - Item 18 Notes on the Accounts .
+ 2946: The table below reconciles the Group’s share of post-tax results of associates and joint ventures to adjusted Group’s share of post-tax results of associates and
+ 2947: joint ventures, and to adjusted Group’s share of post-tax results of associates and joint ventures at constant rates based on a re-translation of adjusted Group’s
+ 2948: share of post-tax results of associates and joint ventures for each year, at the previous year’s exchange rates.
+ 2949: For the year ended 31 December | 2025 | 2024
+ 2950: £m | £m
+ 2951: Group’s share of post-tax results of associates and joint ventures | 1,681 | 1,900
+ 2952: Issue of shares and changes in shareholding | (5) | (18)
+ 2953: Other exceptional items in ITC | (333) | —
+ 2954: Gain on partial divestment of shares held in ITC | (898) | (1,361)
+ 2955: Gain on sale of land and property by VST industries Limited | (3) | —
+ 2956: Adjusted Group’s share of post-tax results of associates and joint ventures | 442 | 521
+ 2957: Impact of translational foreign exchange | 33
+ 2958: Adjusted Group’s share of post-tax results of associates and joint ventures, translated at 2024 exchange rates | 475 | 521
+ 2959: Adjusted Taxation at Constant Rates of Exchange
+ 2960: Definition – Taxation before the impact of adjusting items and translational foreign exchange.
+ 2961: BAT management monitors the Group’s adjusted taxation to assess BAT’s underlying tax. The definition of adjusting items is explained in note 1 in Part III -
+ 2962: Item 18 Notes on the Account s. Adjusted taxation is not a measure defined by IFRS. The Group’s Management Board believes that this additional measure is
+ 2963: useful to the users of the financial statements, and is used by BAT management, because it excludes the tax on adjusting items and adjusting tax (as described
+ 2964: in notes 10(d) and 10(e) , respectively, in Part III - Item 18 Notes on the Accounts) , thereby enhancing users’ understanding of underlying business
+ 2965: performance.
+ 2966: Adjusted taxation has limitations as an analytical tool. It i s not a presentation made in accordance with IFRS and should not be considered as an alternative to
+ 2967: taxation as determined in accordance with IFRS. The most directly comparable IFRS measure to adjusted taxation is taxation. Adjusted taxation is not
+ 2968: necessarily comparable to similarly titled measures used by other companies. As a result, you should not consider this measure in isolation from, or as a
+ 2969: substitute analysis for, the Group’s taxation as determined in accordance with IFRS.
+ 2970: The table below reconciles taxation to adjusted taxation and adjusted taxation at constant rates, based on a re-translation of adjusted taxation for each year, at
+ 2971: the previous year’s exchange rates.
+ 2972: For the year ended 31 December | 2025 | 2024
+ 2973: £m | £m
+ 2974: UK corporation tax
+ 2975: – current year tax expense | 15 | 15
+ 2976: – adjustments in respect of prior periods | 2 | 9
+ 2977: Overseas tax
+ 2978: – current year tax expense | 2,355 | 2,571
+ 2979: – adjustments in respect of prior periods | (296) | 108
+ 2980: Current tax | 2,076 | 2,703
+ 2981: Pillar Two income tax | 82 | 79
+ 2982: Total current tax | 2,158 | 2,782
+ 2983: Deferred tax | (64) | (2,425)
+ 2984: Taxation on ordinary activities | 2,094 | 357
+ 2985: Adjusting items in taxation | 104 | 157
+ 2986: Taxation on adjusting items | 240 | 2,049
+ 2987: Adjusted taxation | (2,438) | (2,563)
+ 2988: Impact of translational foreign exchange | (84)
+ 2989: Adjusted taxation, translated at 2024 exchange rates | (2,522) | (2,563)
+ 2990: 46
+ 2991: British American Tobacco p.l.c. Form 20-F 2025
+ 2992: Underlying Tax Rate and Underlying Tax Rate at Constant Rates of Exchange
+ 2993: Definition – Tax rate incurred before the impact of adjusting items and translational foreign exchange and to adjust for the inclusion of the
+ 2994: Group’s share of post-tax results of associates and joint ventures within the Group’s pre-tax results.
+ 2995: BAT management monitors the Group’s underlying tax rate to assess the tax rate applicable to the Group’s underlying operations, excluding the Group’s
+ 2996: share of post-tax results of associates and joint ventures in BAT’s pre-tax results and adjusting items (as defined in note 1 in Part III - Item 18 Notes on the
+ 2997: Accounts ). Underlying tax rate is not a measure defined by IFRS. The Group’s Management Board believes that this additional measure is useful to the users
+ 2998: of the financial statements, and is used by BAT management, because it exclude s the contribution from the Group’s associates, recognised after tax but
+ 2999: within the Group’s pre-tax profits, and adjusting items, thereby enhancing users’ understanding of underlying business performance.
+ 3000: Underlying tax rate has limitations as an analytical tool . It is not a presentation made in accordance with IFRS and should not be considered as an alternative
+ 3001: to the effective tax rate as determined in accordance with IFRS. The most directly comparable IFRS measure to underlying tax rate is the effective tax rate,
+ 3002: calculated as taxation as a proportion of profit before taxation. Underlying tax rate is not necessarily comparable to similarly titled measures used by other
+ 3003: companies. As a result, you should not consider this measure in isolation from, or as a substitute analysis for, the Group’s effective tax rate as determined in
+ 3004: accordance with IFRS.
+ 3005: The table below shows the computation of the Group’s underlying tax rate for the periods presented and underlying tax rate at constant rates based on a re-
+ 3006: translation of underlying tax rate for each year, at the previous year’s exchange rates and the related reconciliation of profit before taxation to adjusted profit
+ 3007: before taxation , excluding associates and joint ventures, and taxation on ordinary activities to adjusted taxation and adjusted taxation at constant rates of
+ 3008: exchange .
+ 3009: For the year ended 31 December | 2025 | 2024
+ 3010: £m | £m
+ 3011: Profit before taxation (PBT) | 9,859 | 3,538
+ 3012: Less:
+ 3013: Share of post-tax results of associates and joint ventures | (1,681) | (1,900)
+ 3014: Adjusting items within profit from operations | 1,575 | 9,154
+ 3015: Adjusting items within finance costs | 170 | (491)
+ 3016: Adjusted profit before taxation, excluding associates and joint ventures | 9,923 | 10,301
+ 3017: Impact of translational foreign exchange | 337
+ 3018: Adjusted PBT, excluding associates and joint ventures, translated at 2024 exchange rates | 10,260 | 10,301
+ 3019: Taxation on ordinary activities | (2,094) | (357)
+ 3020: Adjusting items within taxation and taxation on adjusting items | (344) | (2,206)
+ 3021: Adjusted taxation | (2,438) | (2,563)
+ 3022: Impact of translational foreign exchange on adjusted taxation | (84)
+ 3023: Adjusted taxation, translated at 2024 exchange rates | (2,522) | (2,563)
+ 3024: Effective tax rate | 21.2% | 10.1%
+ 3025: Underlying tax rate | 24.6% | 24.9%
+ 3026: Underlying tax rate (at 2024 exchange rates) | 24.6% | 24.7%
+ 3027: Adjusted Diluted Earnings Per Share (EPS), presented at both current and constant rates of exchange
+ 3028: Definition – Diluted earnings per share before the impact of adjusting items and after adjustments to the number of shares outstanding for the
+ 3029: impact of share option schemes whether they would be dilutive or not under statutory measures, presented at the current and the prior years’
+ 3030: rates of exchange.
+ 3031: BAT management monitors adjusted diluted EPS, a measure which removes the impact of adjusting items (as defined in note 1 in Part III - Item 18 Notes on
+ 3032: the Accounts ) from diluted earnings per share. Adjusted diluted EPS is considered by t he Group’s Management Board to be useful to the users of the financial
+ 3033: statements and is used by the Group’s Management Board, because it excludes the impact of adjusting items which have less bearing on the routine ongoing
+ 3034: operating activities of the Group, thereby enhancing users’ understanding of underlying business performance. The Group’s Management Board also believes that
+ 3035: adjusted diluted EPS provides information that enables users of the financial statements to compare the Group’s business performance across periods. Additionally,
+ 3036: the Group’s Management Board believes that similar measures are frequently used by securities analysts, investors and other interested parties in their evaluation of
+ 3037: companies comparable to the Group, many of which present an adjusted diluted EPS-related performance measure when reporting their result. Adjusted diluted
+ 3038: EPS is used by management as reported in note 11 in Part III - Item 18 Notes on the Accounts , as an indicator of diluted EPS before adjusting items.
+ 3039: Adjusted diluted EPS is not necessarily comparable to similarly titled measures used by other companies. Adjusted diluted EPS has limitations as an
+ 3040: analytical tool. It is not a presentation made in accordance with IFRS and should not be considered as an alternative to diluted EPS as determined in
+ 3041: accordance with IFRS. The most directly comparable IFRS measure to adjusted diluted EPS is diluted EPS.
+ 3042: The management also assesses adjusted diluted earnings per share (at current and constant rates) within the Group's incentive schemes, as reported under
+ 3043: Item 6.B - Compensation.
+ 3044: The table below reconciles diluted EPS to adjusted diluted EPS and adjusted diluted EPS, at constant exchange rates based upon a re-translation of adjusted
+ 3045: diluted EPS for each year, at the previous year’s exchange rate.
+ 3046: 47
+ 3047: British American Tobacco p.l.c. Form 20-F 2025
+ 3048: For the year ended 31 December | 2025 | 2024
+ 3049: pence | pence
+ 3050: Diluted earnings per share | 349.1 | 136.0
+ 3051: Effect of amortisation and impairment of goodwill, trademarks and similar intangibles | 68.2 | 80.7
+ 3052: Effect of impairment charges in respect of the Group's head office | — | 2.9
+ 3053: Effect of impairment charges in respect of the Group's operations in Cuba | — | 1.6
+ 3054: Effect of settlement of historical litigation in relation to the Fox River | — | (4.9)
+ 3055: Effect of the changes in provision in relation to the Approved Plans in Canada and associated costs | (23.7) | 205.0
+ 3056: Effect of charges in respect of DOJ and OFAC investigations | — | 0.2
+ 3057: Effect of impairment of held-for-sale assets and associated costs | 5.5 | —
+ 3058: Effect of Romania other taxes | (0.7) | 20.1
+ 3059: Effect of restructuring costs | 1.8 | —
+ 3060: Effect of other adjusting items in operating profit | 5.1 | 5.3
+ 3061: Effect of adjusting items in net finance costs | 4.9 | (17.0)
+ 3062: Effect of gains related to the partial divestment of shares held in ITC | (40.8) | (61.1)
+ 3063: Tax associated with the partial divestment of shares held in ITC and hotels business demerger | 1.6 | 1.6
+ 3064: Effect of associates’ adjusting items | (15.5) | (0.8)
+ 3065: Effect of adjusting items in respect of deferred taxation | (9.2) | (12.0)
+ 3066: Adjusting items in tax | 4.5 | 4.9
+ 3067: Redemption of perpetual hybrid bond - difference in spot rates | 1.3 | —
+ 3068: Adjusted diluted earnings per share | 352.1 | 362.5
+ 3069: Impact of translational foreign exchange | 12.9
+ 3070: Adjusted diluted earnings per share, translated at 2024 exchange rates | 365.0 | 362.5
+ 3071: Net Debt
+ 3072: Definition – Total borrowings, including related derivatives, less cash and cash equivalents and current investments held at fair value.
+ 3073: Management uses net debt to assess its financial capacity. Net debt is not a measure defined by IFRS. The most directly comparable IFRS measure to net
+ 3074: debt is total borrowings. The Group’s Management Board believes that this additional measure, which is used internally to assess the Group’s financial
+ 3075: capacity, is useful to the users of the financial statements in helping them to see how business financing has changed over the year. Net debt has limitations as
+ 3076: an analytical tool. It is not a presentation made in accordance with IFRS and should not be considered as an alternative to total borrowings or total liabilities
+ 3077: determined in accordance with IFRS. Net debt is not necessarily comparable to similarly titled measures used by other companies. In addition, it does not
+ 3078: exclude restricted cash (as set out in note 21 in Part III - Item 18 Notes on the Accounts ) in the calculation. As a result, you should not consider this measure in
+ 3079: isolation from, or as a substitute analysis for, the Group’s measures of financial position or liquidity as determined in accordance with IFRS. A reconciliation of borrowings to
+ 3080: net debt is provided in note 23 in Part III - Item 18 Notes on the Accounts.
+ 3081: Item 5.B - Liquidity and capital resources
+ 3082: The Group’s cash inflows derive principally from its operating activities. They are supplemented when required by cash flows from financing activities,
+ 3083: typically to support general corporate requirements but also, from time to time, to support acquisitions. The principal sources of liquidity for the Group are
+ 3084: cash flows generated from the operating business and proceeds from issuances of debt securities described below under ‘Capital Resources – Borrowings and
+ 3085: Net Debt’.
+ 3086: Treasury, Liquidity and Capital Structure
+ 3087: The Board reviews and agrees the overall treasury policies and procedures, delegating appropriate oversight to the Chief Financial Officer and the Treasury
+ 3088: function. The Treasury function is responsible for raising finance for the Group and managing the Group’s cash resources and the financial risks arising from
+ 3089: underlying operations. Clear parameters have been established, including levels of authority, on the type and use of financial instruments to manage the financial
+ 3090: risks facing the Group. Such instruments are only used if they relate to an underlying exposure; speculative transactions are expressly forbidden under the Group’s
+ 3091: treasury policy. All these activities are carried out under defined policies, procedures and limits, reviewed and approved by the Board, delegating oversight to the
+ 3092: Chief Financial Officer and Treasury Function. The treasury policies include a set of financing principles and key performance indicators. The Group’s treasury
+ 3093: position is monitored by a Corporate Finance Committee chaired by the Chief Financial Officer. Treasury operations are subject to periodic independent reviews
+ 3094: and audits, both internal and external. See note 26 in Part III - Item 18 Notes on the Accounts for further detail.
+ 3095: It is the policy of the Group to maximise financial flexibility and minimise refinancing risk by issuing debt with a range of maturities, generally matching the
+ 3096: projected cash flows of the Group and obtaining this financing from a wide range of sources. The Group targets an average centrally managed debt maturity
+ 3097: of at least five years of which no more than 20% matures in a single rolling year. As at 31 December 2025 , the average centrally managed debt maturity was
+ 3098: 9.5 years ( 2024 : 9.5 years) with the highest proportion maturing in a single rolling 12-month period being 15.1% ( 2024 : 14.8% ).
+ 3099: In order to manage its interest rate risk, the Group maintains both floating rate and fixed rate debt. The Group sets targets (within overall guidelines) for the
+ 3100: desired ratio of floating to fixed rate debt on a net basis (at least 50% fixed on a net basis in the short- to medium-term) . The interest rate profile of liquid
+ 3101: assets included in net debt are considered to offset floating rate debt and are taken into account in determining the net interest rate exposure. At 31 December
+ 3102: 2025 , the relevant ratios of floating to fixed rate borrowings after the impact of derivatives were 24 : 76 ( 2024 : 22 : 78 ). On a net basis, after offsetting liquid
+ 3103: assets and excluding cash and other liquid assets (including investments held at fair value) in Canada which were subject to certain restrictions under
+ 3104: Companies' Creditors Arrangement Act (CCAA) protection in 2024 (and were paid in the second half of 2025), the relevant ratio of floating to fixed rate
+ 3105: borrowings was 14 : 86 ( 2024 : 13 : 87 ).
+ 3106: As part of the management of liquidity, funding and interest rate risk, the Group regularly evaluates market conditions and may enter into transactions, from
+ 3107: time to time, to repurchase outstanding debt, pursuant to open market purchases, tender offers or other means.
+ 3108: The Group continues to maintain investment‑grade credit ratings * , with ratings from Moody's, S&P and Fitch of Baa1 (stable outlook), BBB+ (stable
+ 3109: outlook), BBB+ (stable outlook) , respectively .
+ 3110: 48
+ 3111: British American Tobacco p.l.c. Form 20-F 2025
+ 3112: The strength of the ratings has underpinned debt issuance and the Group is confident of its ability to successfully access the debt capital markets.
+ 3113: For more info on liquidity and capital resources, please refer to notes 23 and 26 in Part III - Item 18 Notes on the Accounts.
+ 3114: * A credit rating is not a recommendation to buy, sell or hold securities. A credit rating may be subject to withdrawal or revision at any time. Each rating should be evaluated separately of any other rating.
+ 3115: Available facilities
+ 3116: It is Group policy that short-term sources of funds (including drawings under both the Group US$4 billion U.S. commercial paper (U.S. CP) programme
+ 3117: and the Group £3 billion euro commercial paper (ECP) programme) are backed by undrawn committed lines of credit and cash. Commercial paper is
+ 3118: issued by B.A.T. International Finance p.l.c., B.A.T. Netherlands Finance B.V. and B.A.T Capital Corporation and guaranteed by British American
+ 3119: Tobacco p.l.c. At 31 December 2025 , commercial paper of nil was outstanding ( 2024 : nil ). Cash flows relating to commercial paper that have maturity
+ 3120: periods of three months or less are presented on a net basis in the Group’s cash flow statement.
+ 3121: At 31 December 2025 , the Group had access to a £5.0 billion revolving credit facility. This facility was undrawn at 31 December 2025 . In November 2025, the
+ 3122: Group refinanced its existing £5.2 billion facility at the reduced amount of £5.0 billion comprising (i) a £2.5 billion 364 -day tranche with two one -year
+ 3123: extension options and a one -year term out option and (ii) a £2.5 billion five -year tranche with two one -year extension options.
+ 3124: During 2025 , the Group refinanced or extended short-term bilateral facilities totalling £2.7 billion . As at 31 December 2025 , nil was drawn on a short-term
+ 3125: basis with £2.7 billion undrawn and still available under such bilateral facilities. Cash flows relating to bilateral facilities that have maturity periods of three
+ 3126: months or less are presented on a net basis in the Group’s cash flow statement.
+ 3127: In January 2025, the Group entered into a medium-term facility of £468 million (equivalent), which was fully drawn as at 31 December 2025.
+ 3128: Following the initial filing in 2019, the Group's shelf registration statement on Form F-3 was renewed with the SEC in 2022 and again in 2025, pursuant to
+ 3129: which B.A.T Capital Corporation, BAT p.l.c. and B.A.T. International Finance p.l.c. may issue debt securities guaranteed by certain members of the Group
+ 3130: from time to time. This forms part of the Group’s strategy to ensure flexible and agile access to capital markets and the registration statement is initially valid
+ 3131: for three years.
+ 3132: See also note 26 in Part III - Item 18 Notes on the Accounts.
+ 3133: Use of facilities
+ 3134: These facilities ensure that the Group has access to funding to supplement the cash available or generated by the business in the period to meet the
+ 3135: operational (including working capital) and general corporate requirements including, but not limited to, the timing of payments in relation to:
+ 3136: – dividends ( 2025 : £5.2 billion ; 2024 : £ 5.2 billion);
+ 3137: – net capital expenditure ( 2025 : £0.6 billion ; 2024 : £0.4 billion );
+ 3138: – Franked Investment Income Group Litigation Order (FII GLO) as described on note 10(b) in Part III - Item 18 Notes on the Accounts;
+ 3139: – Master Settlement Agreement and State Settlement Agreements in the U.S. ( 2025 : £1.6 billion ; 2024 : £2.0 billion );
+ 3140: – refinancing obligations;
+ 3141: – share repurchase programme; and
+ 3142: – other corporate activity, litigation or acquisitions, as relevant.
+ 3143: Management believes that the Group has sufficient working capital for present requirements, taking into account the amounts of undrawn borrowing facilities
+ 3144: and levels of cash and cash equivalents, and the ongoing ability to generate cash.
+ 3145: Issuance, drawdowns and repayment in the period
+ 3146: – In March 2025, the Group repaid a €650 million bond at maturity and accessed the US dollar market under the SEC Shelf Programme, raising a total of
+ 3147: US$2.5 billion across three tranches;
+ 3148: – In June 2025, the Group repaid two bonds totalling an aggregate amount of US$3.0 billion at maturity;
+ 3149: – In August 2025, the Group repaid a £300 million bond at maturity;
+ 3150: – In September 2025, the Group accessed the US dollar market under the SEC Shelf Programme, raising US$750 million ; and
+ 3151: – In October 2025, the Group issued two series of perpetual hybrid bonds, each in an aggregate principal amount of €600 million and concurrently launched
+ 3152: a tender offer for its outstanding €1.0 billion 3% perpetual hybrid bond (first callable in 2026). As a result, approximately 80.7% of the existing 3%
+ 3153: perpetual hybrid notes were repurchased at a slight premium, with the remaining 19.3% redeemed at their principal value in November 2025. Refer to note
+ 3154: 22(d) in Part III - Item 18 Notes on the Accounts for further details.
+ 3155: Cash Flow
+ 3156: Please refer to note 21 in Part III - Item 18 Notes on the Accounts for further details.
+ 3157: Net cash generated from operating activities
+ 3158: Net cash generated from operating activities decreased by £3,783 million to £6,342 million in 2025 (from £10,125 million in 2024 ), largely due to the
+ 3159: payment of £2,560 million in the second half of 2025 in Canada as part of the Approved Plans.
+ 3160: 2025 was also negatively impacted by translational foreign exchange due to the relative movements of sterling against the Group reporting currencies,
+ 3161: notably the US dollar.
+ 3162: In 2025 , the decrease was also driven by:
+ 3163: – Lower dividends received from the Group's associates of £ 369 million ( 2024 : £406 million ), mainly related to ITC, largely reflecting the reduced
+ 3164: shareholding;
+ 3165: – An increase in tax paid of £2,926 million , compared to £1,854 million in 2024 as £678 million that was deferred in the U.S. from 2024 was paid in the first
+ 3166: half of 2025 ; and
+ 3167: – A payment related to the FII GLO of £479 million . The Group will make further payments of £222 million in 2026 and £41 million in 2027. Please see
+ 3168: note 10(b) in Part III - Item 18 Notes on the Accounts.
+ 3169: These were partly offset by the net impact of payments in 2024 of the following items that did not repeat:
+ 3170: – The final payment in respect of the settlement agreements with the DOJ and OFAC in the amount of £267 million ;
+ 3171: – A payment of £390 million following an excise assessment in Romania; and
+ 3172: – The receipt of £132 million following the successful conclusion of litigation concerning the Fox River.
+ 3173: In 2025 , other litigation payments (mainly related to Engle and other health-related claims in the U.S. and in respect of Canada) were lower at £101 million
+ 3174: ( 2024 : £147 million).
+ 3175: Net cash from investing activities
+ 3176: In 2025 , net cash from investing activities was marginally higher, up to £1,387 million inflow ( 2024 : £1,375 million inflow).
+ 3177: 49
+ 3178: British American Tobacco p.l.c. Form 20-F 2025
+ 3179: This was driven by the net movement from short-term investment products, including treasury bills, which were an inflow of £794 million in 2025 , compared
+ 3180: to an inflow of £83 million in 2024 due to:
+ 3181: – the net proceeds of £318 million from the sale, in December 2025, of around 59% of the Group’s investment in ITC Hotels ; and
+ 3182: – the liquidation of investments ( £437 million ) that were then included in the upfront payment in respect of Canada as part of the Approved Plans .
+ 3183: However, this was largely offset by lower net proceeds from the partial monetisation of our investment in ITC of £1,052 million compared to £1,577 million
+ 3184: in 2024 .
+ 3185: Purchases of property, plant and equipment were higher than 2024 , at £551 million ( 2024 : £486 million ).
+ 3186: In 2025 , the Group invested £648 million in gross capital expenditure, an increase of 11.7% on the prior year ( 2024 : £581 million ). This included purchases
+ 3187: of property, plant and equipment related to the ongoing investment in the Group’s operational infrastructure, including the expansion of our New Categories
+ 3188: portfolio and enhancements to our Modern Oral capacity.
+ 3189: The Group expects its gross capital expenditure in 2026 to be approximately £750 million .
+ 3190: Net cash used in financing activities
+ 3191: Net cash used in financing activities was an outflow of £8,762 million in 2025 ( 2024 : £10,632 million outflow), with the outflow in each year largely driven
+ 3192: by:
+ 3193: – Dividend payments ( 2025 : £5,238 million , up 0.5% ; 2024 : £5,213 million ). The movement was driven by the higher dividend per share. However, the
+ 3194: increase was partially offset by the reduction in the number of shares due to the share buy-back programme undertaken in 2025 and 2024 ;
+ 3195: – The net repayment of borrowings ( 2025 : £118 million ; 2024 : £2,422 million ) as described on page 48 ;
+ 3196: – An outflow of £380 million ( 2024 : £128 million ) related to derivatives;
+ 3197: – A net inflow from the redemption and subsequent issuance of perpetual hybrid bonds of £167 million ; and
+ 3198: – The purchases of shares under the 2025 share buy-back programme of £1,112 million compared to £698 million in 2024 .
+ 3199: In 2025 , interest paid decreased by 4.2 % to £1,631 million ( 2024 : £1,703 million ).
+ 3200: Please refer to note 26 in Part III - Item 18 Notes on the Accounts for further details.
+ 3201: Cash flow conversion
+ 3202: The conversion of profit from operations to net cash generated from operating activities may indicate the Group’s ability to generate cash from the profits
+ 3203: earned.
+ 3204: Based upon net cash generated from operating activities, the Group’s conversion rate was 63% compared to 370% in 2024 , impacted, in both years, by the
+ 3205: provision recognised in respect of the Canadian settlement in 2024 and subsequent payment of cash and cash equivalents held in ITCAN during 2025.
+ 3206: Summary Cash Flow
+ 3207: 2025 £m | 2024 £m
+ 3208: Cash generated from operating activities | 8,899 | 11,573
+ 3209: Dividends received from associates | 369 | 406
+ 3210: Tax paid | (2,926) | (1,854)
+ 3211: Net cash generated from operating activities | 6,342 | 10,125
+ 3212: Net cash from investing activities | 1,387 | 1,375
+ 3213: Net cash used in financing activities | (8,762) | (10,632)
+ 3214: Transferred to held-for-sale | (208) | —
+ 3215: Differences on exchange | (76) | (281)
+ 3216: (Decrease)/increase in net cash and cash equivalents in the year | (1,317) | 587
+ 3217: Restricted cash
+ 3218: Cash and cash equivalents include restricted amounts of £268 million ( 2024 : £2,072 million ) in respect of ITCAN which was previously in CCAA protection
+ 3219: (note 32 and note 24 in Part III - Item 18 Notes on the Account s ). Accumulated cash and cash equivalents were paid into the Global Settlement Trust
+
+=== NOTE 2 SEGMENTAL (L6270-6375) (6270-6375) ===
+ 6270: stated at the 2024 rates of exchange.
+ 6271: 2025 | 2024
+ 6272: Revenue at constant rates £m | Translation exchange £m | Revenue at current rates £m | Revenue at current rates £m
+ 6273: U.S. | 11,903 | ( 369 ) | 11,534 | 11,278
+ 6274: AME | 9,548 | ( 239 ) | 9,309 | 9,241
+ 6275: APMEA | 4,963 | ( 196 ) | 4,767 | 5,348
+ 6276: Revenue | 26,414 | ( 804 ) | 25,610 | 25,867
+ 6277: 115
+ 6278: British American Tobacco p.l.c. Form 20-F 2025
+ 6279: The following table shows 2024 revenue at 2024 rates of exchange, and 2024 revenue translated using 2023 rates of exchange. The 2023 figures are stated at
+ 6280: the 2023 rates of exchange.
+ 6281: 2024 | 2023
+ 6282: Revenue at constant rates £m | Translation exchange £m | Revenue at current rates £m | Revenue at current rates £m
+ 6283: U.S. | 11,592 | ( 314 ) | 11,278 | 11,994
+ 6284: AME | 9,764 | ( 523 ) | 9,241 | 9,791
+ 6285: APMEA | 5,795 | ( 447 ) | 5,348 | 5,498
+ 6286: Revenue | 27,151 | ( 1,284 ) | 25,867 | 27,283
+ 6287: The following table shows 2025 profit from operations and adjusted profit from operations at 2025 rates of exchange, and 2025 adjusted profit from
+ 6288: operations using 2024 rates of exchange and 2025 adjusted profit from operations adjusted for Canada using 2024 rates of exchange.
+ 6289: 2025
+ 6290: Adjusted segment results adjusted for Canada at constant rates £m | Canada adjustment at constant rates £m | Adjusted* segment result at constant rates £m | Translation exchange £m | Adjusted* segment result at current rates £m | Adjusting*
+ 6291: U.S. | 6,766 | — | 6,766 | ( 223 ) | 6,543 | ( 1,601 ) | 4,942
+ 6292: AME | 3,069 | 308 | 3,377 | ( 72 ) | 3,305 | 128 | 3,433
+ 6293: APMEA | 1,793 | — | 1,793 | ( 69 ) | 1,724 | ( 102 ) | 1,622
+ 6294: Profit from operations | 11,628 | 308 | 11,936 | ( 364 ) | 11,572 | ( 1,575 ) | 9,997
+ 6295: Net finance costs | ( 1,819 )
+ 6296: Share of post-tax results of associates and joint ventures | 1,681
+ 6297: Profit before taxation | 9,859
+ 6298: Taxation on ordinary activities | ( 2,094 )
+ 6299: Profit for the year | 7,765
+ 6300: Note:
+ 6301: * The adjustments to profit from operations are explained in notes 3, 4, 6(c), 6(d), 6(g), 6(i), 6(j), 6(k) and 7.
+ 6302: The following table shows 2024 profit from operations and adjusted profit from operations at 2024 rates of exchange, and 2024 adjusted profit from
+ 6303: operations using 2023 rates of exchange and 2024 adjusted profit from operations adjusted for Canada using 2023 rates of exchange.
+ 6304: 2024
+ 6305: Adjusted segment results adjusted for Canada at constant rates £m | Canada adjustment at constant rates £m | Adjusted* segment result at constant rates £m | Translation exchange £m | Adjusted* segment result at current rates £m | Adjusting*
+ 6306: U.S. | 6,580 | — | 6,580 | ( 194 ) | 6,386 | ( 2,299 ) | 4,087
+ 6307: AME | 2,969 | 543 | 3,512 | ( 192 ) | 3,320 | ( 6,784 ) | ( 3,464 )
+ 6308: APMEA | 2,347 | — | 2,347 | ( 163 ) | 2,184 | ( 71 ) | 2,113
+ 6309: Profit from operations | 11,896 | 543 | 12,439 | ( 549 ) | 11,890 | ( 9,154 ) | 2,736
+ 6310: Net finance costs | ( 1,098 )
+ 6311: Share of post-tax results of associates and joint ventures | 1,900
+ 6312: Profit before taxation | 3,538
+ 6313: Taxation on ordinary activities | ( 357 )
+ 6314: Profit for the year | 3,181
+ 6315: Note:
+ 6316: * The adjustments to profit from operations are explained in notes 4 , 5(d) , 6(c) , 6(d) , 6(g) , 6(h) and 6(k) .
+ 6317: 116
+ 6318: British American Tobacco p.l.c. Form 20-F 2025
+ 6319: The following table shows 2023 loss from operations, adjusted profit from operations and adjusted profit from operations adjusted for Canada at the 2023
+ 6320: rates of exchange.
+ 6321: 2023
+ 6322: Adjusted segment results adjusted for Canada £m | Canada adjustment £m | Adjusted* segment result £m | Adjusting* items £m | Segment result £m
+ 6323: U.S. | 6,821 | — | 6,821 | ( 27,602 ) | ( 20,781 )
+ 6324: AME | 2,862 | 598 | 3,460 | ( 266 ) | 3,194
+ 6325: APMEA | 2,184 | — | 2,184 | ( 348 ) | 1,836
+ 6326: Profit/(loss) from operations | 11,867 | 598 | 12,465 | ( 28,216 ) | ( 15,751 )
+ 6327: Net finance costs | ( 1,895 )
+ 6328: Share of post-tax results of associates and joint ventures | 585
+ 6329: Loss before taxation | ( 17,061 )
+ 6330: Taxation on ordinary activities | 2,872
+ 6331: Loss for the year | ( 14,189 )
+ 6332: Note:
+ 6333: * The adjustments to profit from operations are explained in notes 3 , 4 , 5(c) , 6(d) , 6(f) , 6(h) , 6(j) , 6(k) and 7 .
+ 6334: Depreciation, amortisation and impairment charges
+ 6335: Adjusted profit from operations as adjusted for Canada at constant rates of exchange of £ 11,628 million ( 2024 at constant rates: £ 11,896 million ; 2023 at
+ 6336: current rates: £ 11,867 million ) excludes adjusting depreciation, amortisation and impairment charges as explained in note 4 . These are excluded from
+ 6337: segmental adjusted profit from operations as per the table below. 2025 and 2024 are disclosed at constant rates of exchange and 2023 is disclosed at current
+ 6338: rates of exchange.
+ 6339: 2025
+ 6340: Adjusted depreciation, amortisation and impairment at constant rates £m | Translation exchange £m | Adjusted depreciation, amortisation and impairment at current rates £m | Adjusting items £m | Depreciation, amortisation and impairment at c
+ 6341: U.S. | 222 | ( 5 ) | 217 | 1,542 | 1,759
+ 6342: AME | 282 | ( 5 ) | 277 | 276 | 553
+ 6343: APMEA | 180 | ( 7 ) | 173 | 62 | 235
+ 6344: 684 | ( 17 ) | 667 | 1,880 | 2,547
+ 6345: 2024
+ 6346: Adjusted depreciation, amortisation and impairment at constant rates £m | Translation exchange £m | Adjusted depreciation, amortisation and impairment at current rates £m | Adjusting items £m | Depreciation, amortisation and impairment at c
+ 6347: U.S. | 210 | ( 4 ) | 206 | 2,284 | 2,490
+ 6348: AME | 291 | ( 12 ) | 279 | 123 | 402
+ 6349: APMEA | 160 | ( 11 ) | 149 | 60 | 209
+ 6350: 661 | ( 27 ) | 634 | 2,467 | 3,101
+ 6351: 2023
+ 6352: Adjusted depreciation, amortisation and impairment £m | Adjusting items £m | Depreciation, amortisation and impairment £m
+ 6353: U.S. | 218 | 27,518 | 27,736
+ 6354: AME | 336 | 44 | 380
+ 6355: APMEA | 205 | 293 | 498
+ 6356: 759 | 27,855 | 28,614
+ 6357: 117
+ 6358: British American Tobacco p.l.c. Form 20-F 2025
+ 6359: Additional information by product category
+ 6360: Although the Group’s operations are managed on a Regional basis, additional information for revenue is provided based on product category as follows:
+ 6361: Revenue | 2025 £m | 2024 £m | 2023 £m
+ 6362: New Categories | 3,621 | 3,432 | 3,347
+ 6363: Vapour | 1,542 | 1,721 | 1,812
+ 6364: HP | 914 | 921 | 996
+ 6365: Modern Oral | 1,165 | 790 | 539
+ 6366: Traditional Oral | 1,043 | 1,092 | 1,163
+ 6367: Combustibles | 20,201 | 20,685 | 22,108
+ 6368: Other | 745 | 658 | 665
+ 6369: Revenue | 25,610 | 25,867 | 27,283
+ 6370: External revenue and non-current assets other than financial instruments, deferred tax assets and retirement benefit assets are analysed between the UK and
+ 6371: all foreign countries at current rates of exchange as follows:
+ 6372: United Kingdom | All foreign countries | Group
+ 6373: Revenue is based on location of sale | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m
+ 6374: External revenue | 268 | 254 | 255 | 25,342 | 25,613 | 27,028 | 25,610 | 25,867 | 27,283

@@ -1,0 +1,88 @@
+UNILEVER PLC (NYSE: UL) — INITIATING COVERAGE CHART INDEX (2026-11-30)
+======================================================================
+Total Charts Generated: 20 (300 DPI PNGs, Calibri institutional palette)
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title:  24-Month Stock Price Performance vs. XLP & S&P 500
+          Source: Yahoo Finance (yfinance) daily closes through 2026-11-27; UL adjusted for Dec 2025 8-for-9 share consolidation.
+
+Figure 02 | chart_02_total_turnover_trajectory.png
+          Title:  Total Continuing Turnover & Reported YoY Growth (FY23A–FY30E)
+          Source: Unilever FY2025 Form 20-F (filed 2026-03-12) & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+          Title:  Continuing Turnover by Business Group (Stacked Area, FY23A–FY30E)
+          Source: Unilever FY2025 Form 20-F Note 2 & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:  Continuing Turnover by Geography (Stacked Bar, FY23A–FY30E)
+          Source: Unilever FY2025 Form 20-F Note 2 (59.4% Emerging Markets in FY25) & Draft Model [ASSUMPTION].
+
+Figure 05 | chart_05_usg_uvg_upg_disaggregation.png
+          Title:  USG Disaggregation into Volume (UVG) & Price (UPG)
+          Source: Unilever FY2025 Form 20-F, H1 2026 Form 6-K, and Q3 2026 Trading Statement (2026-10-28).
+
+Figure 06 | chart_06_segment_growth_margin_matrix.png
+          Title:  Business Group Growth vs. Margin Positioning Matrix
+          Source: Unilever FY2025 Form 20-F Note 2 & Q3 2026 Trading Statement (2026-10-28).
+
+Figure 07 | chart_07_emerging_vs_developed_mix.png
+          Title:  Emerging vs. Developed Mix & 9M 2026 Regional Growth
+          Source: Unilever FY2025 Form 20-F Note 2 & Q3 2026 Trading Statement (2026-10-28).
+
+Figure 08 | chart_08_gross_margin_opex_bridge.png
+          Title:  Gross Margin, BMI, Overheads & Operating Margin Trajectory
+          Source: Unilever FY2025 Form 20-F Note 3 & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 09 | chart_09_uop_vs_ifrs_ebit_reconciliation.png
+          Title:  Non-GAAP UOP vs. Statutory IFRS EBIT Reconciliation
+          Source: Unilever FY2025 Form 20-F & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 10 | chart_10_ebitda_margin_trajectory.png
+          Title:  IFRS EBITDA vs. UEBITDA & Margin Trajectory
+          Source: Unilever FY2025 Form 20-F & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 11 | chart_11_eps_growth_bridge.png
+          Title:  Continuing IFRS vs. Underlying Diluted EPS Trajectory (FY23A–FY30E)
+          Source: Unilever FY2025 Form 20-F Note 7 (restated post 8-for-9 split) & Draft Model [ASSUMPTION].
+
+Figure 12 | chart_12_fcf_and_cash_conversion.png
+          Title:  Operating Cash Flow, CapEx & Free Cash Flow (FY23A–FY30E)
+          Source: Unilever FY2025 Form 20-F CF Statement & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 13 | chart_13_capital_allocation_returns.png
+          Title:  Shareholder Capital Returns: Dividends & Buybacks
+          Source: Unilever FY2025 Form 20-F, H1 2026 Form 6-K & Internal Base Case Draft Model [ASSUMPTION].
+
+Figure 14 | chart_14_balance_sheet_net_debt_bridge.png
+          Title:  Enterprise Value Bridge Waterfall (30 June 2026 BS & 2026-11-27 MCap)
+          Source: Unilever H1 2026 Form 6-K (Note 9) & yfinance 2026-11-27 close (Book NCI €2.1B; HUL 38.1% MTM ~€18.9B).
+
+Figure 15 | chart_15_scenario_comparison_bars.png
+          Title:  Bear / Base / Bull Scenario Operating & Valuation Comparison
+          Source: Internal 3-Scenario Financial Model (UL_Financial_Model_2026-11-30.xlsx) [ASSUMPTION].
+
+Figure 16 | chart_16_peer_margin_benchmarking.png
+          Title:  Global Staples Peer Gross & EBITDA Margin Benchmarking
+          Source: Yahoo Finance (yfinance) LTM peer metrics as of 2026-11-27 & Unilever FY26E Draft Model.
+
+Figure 17 | chart_17_peer_valuation_multiples.png
+          Title:  Global Staples Peer EV/EBITDA & Forward P/E Comparison
+          Source: Yahoo Finance (yfinance) as of 2026-11-27 & Internal Base Case Draft Model.
+
+Figure 18 | chart_18_ufcf_pv_and_tv_mix.png
+          Title:  DCF Explicit UFCF Present Value & Terminal Value Mix
+          Source: Internal Base Case DCF Model (UL_Financial_Model_2026-11-30.xlsx, SBC Strictly Expensed) [ASSUMPTION].
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png
+          Title:  DCF 5x5 Sensitivity Heatmap (EUR WACC x Terminal Growth g, USD/ADR)
+          Source: Internal Live-Formula SUMPRODUCT DCF Matrix (DCF!C64:G68, Spot EUR/USD 1.0972) [ASSUMPTION].
+
+Figure 20 | chart_32_valuation_football_field.png
+          Title:  Valuation Football Field Summary (USD per NYSE ADR)
+          Source: Internal Valuation Model (UL_Financial_Model_2026-11-30.xlsx, Valuation Summary tab) [ASSUMPTION].
+
+Disclosure-Driven Omissions (Per No-Fabrication Rule):
+- Customer cohort retention / SaaS ARR charts: Omitted (not applicable to FMCG consumer staples).
+- Private funding history charts: Omitted (publicly listed since 1930).
+- Precedent M&A chart: Omitted as standalone weighted method (Foods-McCormick $44.8B RMT modeled explicitly in SOTP football field bar).

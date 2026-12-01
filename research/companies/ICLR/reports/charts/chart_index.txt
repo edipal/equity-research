@@ -1,0 +1,33 @@
+ICON plc (NASDAQ: ICLR) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+Model Source: research/companies/ICLR/models/ICLR_Financial_Model_2026-11-30.xlsx
+================================================================================================
+Total Charts Generated: 22
+
+01. chart_01_stock_price_performance.png | Page 1 Summary | 24M ICLR Share Price & Relative Performance vs. S&P 500 & XLV | Source: yfinance (Nov 27, 2026) | 2728x1594px (422.0 KB)
+02. chart_02_revenue_trajectory_growth.png | Financial Analysis | Consolidated Revenue Trajectory ($M) & YoY Growth (FY21A–FY30E) | Source: 20-F & Model | 2728x1477px (276.4 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Financial Analysis | Revenue by Customer Concentration Tier (Stacked Area, FY23A–FY30E) | Source: 20-F Note 3 & Model | 2792x1507px (211.7 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Financial Analysis | Revenue by Geography (Stacked Bar, FY23A–FY30E) | Source: 20-F Note 22 & Model | 2729x1506px (193.1 KB)
+05. chart_05_cro_backlog_book_to_bill.png | Commercial KPIs | Quarterly Gross Wins, Cancellations & Net Book-to-Bill (Q4 25–Q3 26) | Source: Q4 25–Q3 26 6-Ks | 2669x1448px (203.3 KB)
+06. chart_06_backlog_rpo_forecast.png | Commercial KPIs | Closing Backlog & Signed ASC 606 RPO Trajectory ($B) | Source: 20-F, Q3 26 6-K & Model | 2669x1447px (208.7 KB)
+07. chart_07_direct_fee_vs_passthrough.png | Business Model | Direct Service Fees vs. Reimbursable Pass-Through Revenue Mix [ASSUMPTION] | Source: 20-F Note 4 & Model | 2669x1448px (255.4 KB)
+08. chart_08_company_scale_milestones.png | Company 101 | Corporate Evolution & Strategic Milestones Timeline (1990–2026) | Source: 20-F & 2026 6-Ks | 2775x1244px (183.1 KB)
+09. chart_09_customer_tier_mix_shift.png | Customers & GTM | Customer Concentration Tier Mix Shift (FY23A vs. FY25A vs. FY30E) | Source: 20-F Note 3 & Model | 2669x1419px (190.9 KB)
+10. chart_10_direct_contribution_margin.png | Financial Analysis | Direct Contribution ($M) & Margin Recovery (FY23A–FY30E) | Source: 20-F & Model | 2668x1447px (234.0 KB)
+11. chart_11_ebitda_margin_inflection.png | Financial Analysis | GAAP vs. Adjusted EBITDA & Margin Trajectory (FY23A–FY30E) | Source: 20-F, 6-Ks & Model | 2668x1478px (264.1 KB)
+12. chart_12_fcf_conversion_bridge.png | Cash Flow Analysis | Operating Cash Flow, Levered FCF & FCF Margin (FY23A–FY30E) | Source: 20-F & Model | 2668x1448px (261.7 KB)
+13. chart_13_gaap_vs_adj_eps_bridge.png | Financial Analysis | GAAP vs. Adjusted Diluted EPS & PRA PPA Amortization Step-Down | Source: 20-F Note 11 & Model | 2668x1478px (289.7 KB)
+14. chart_14_bear_base_bull_scenarios.png | Scenario Analysis | Bear / Base / Bull Revenue & Adjusted EBITDA Margin Scenarios | Source: Model Scenarios Tab | 2781x1418px (310.5 KB)
+15. chart_15_cro_tam_sam_som.png | Market Opportunity | Global Clinical Development TAM / Outsourced CRO SAM / ICON Share | Source: Industry Est. & Q3 26 6-K | 2814x1361px (193.2 KB)
+16. chart_16_working_capital_days.png | Balance Sheet & WC | CRO Working Capital Days (DSO, Unbilled, Unearned & Net Days) | Source: 20-F, Q3 26 6-K & Model | 2721x1448px (266.4 KB)
+17. chart_17_debt_maturity_wall_post_refi.png | Balance Sheet & Credit | Post-Aug 2026 Debt Maturity Wall ($3.4B IG Notes) & Net Leverage | Source: Q3 26 6-K Note 10 & Model | 2789x1418px (257.3 KB)
+18. chart_18_buybacks_share_count_shrinkage.png | Capital Allocation | Annual Share Repurchases ($M) & Diluted Share Count Reduction | Source: 20-F, Q3 26 6-K & Model | 2668x1448px (270.8 KB)
+19. chart_28_dcf_sensitivity_heatmap.png | Valuation Analysis | DCF 5×5 Sensitivity Heatmap (WACC × Terminal Growth g) | Source: Model DCF Tab | 2231x1564px (274.4 KB)
+20. chart_29_dcf_value_bridge_waterfall.png | Valuation Analysis | DCF Enterprise-to-Equity Value Bridge Waterfall ($M) | Source: Model DCF Tab | 2729x1477px (191.4 KB)
+21. chart_30_comps_growth_margin_multiple.png | Valuation Analysis | Peer EV/EBITDA & NTM P/E Valuation Multiples Comparison | Source: Model Comps Tab & yfinance | 2789x1478px (223.6 KB)
+22. chart_32_valuation_football_field.png | Valuation Summary | Valuation Football Field ($/share) with Spot & 12M Target | Source: Model Valuation Summary | 2772x1536px (270.8 KB)
+
+Omitted Optional Catalog Charts (No-Fabrication Disclosure):
+- Cohort retention / SaaS LTV-CAC / Store-count charts: Not applicable to CRO business model.
+- Product-level P&L margin splits: ICON reports a single consolidated reportable segment under ASC 280 (FY2025 20-F Note 22); Note 3 customer concentration tiers & Note 22 geographic splits are charted in Figures 3, 4, and 9.
+- Street analyst price target distribution: Omitted to rely solely on primary SEC filings and direct verified market feeds.

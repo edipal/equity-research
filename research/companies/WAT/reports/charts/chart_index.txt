@@ -1,0 +1,142 @@
+WATERS CORPORATION (NYSE: WAT) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+Total Charts Generated: 22
+==============================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 — 24-Month Stock Price Performance vs. S&P 500
+    Section: Page 1 Summary
+    Source:  yfinance (2026-11-27)
+    Image:   2684x1449 px (381.0 KB, 300 DPI)
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 — Consolidated Revenue & YoY Growth (FY21A–FY30E)
+    Section: Financial Performance
+    Source:  10-K/10-Q & Financial Model
+    Image:   2689x1508 px (272.5 KB, 300 DPI)
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 — Revenue by Operating Division / Segment (Stacked Area)
+    Section: Financial Performance ⭐
+    Source:  10-K/10-Q & Revenue Model
+    Image:   2688x1567 px (230.2 KB, 300 DPI)
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 — Consolidated Revenue by Geography (Stacked Bar)
+    Section: Financial Performance ⭐
+    Source:  10-K/10-Q & Revenue Model
+    Image:   2688x1567 px (168.3 KB, 300 DPI)
+
+05. chart_05_recurring_vs_instruments_mix.png
+    Title:   Figure 5 — Recurring Revenue vs. Instruments Mix Shift
+    Section: Company 101 / Business Model
+    Source:  10-K/10-Q & Revenue Model
+    Image:   2690x1477 px (241.3 KB, 300 DPI)
+
+06. chart_06_company_milestones_timeline.png
+    Title:   Figure 6 — Strategic Transformation & M&A Milestones Timeline
+    Section: Company History
+    Source:  10-K & Q3 2026 10-Q
+    Image:   2800x1270 px (184.7 KB, 300 DPI)
+
+07. chart_07_end_market_mix_evolution.png
+    Title:   Figure 7 — End-Market Mix Evolution (FY25A vs. Combined FY27E)
+    Section: Customers & End Markets
+    Source:  FY25 10-K & Estimates
+    Image:   2611x1388 px (259.6 KB, 300 DPI)
+
+08. chart_08_segment_operating_margins.png
+    Title:   Figure 8 — Segment Operating Margin Profile (Q3 & 9M 2026A)
+    Section: Segment Profitability
+    Source:  Q3 2026 10-Q
+    Image:   2628x1389 px (215.4 KB, 300 DPI)
+
+09. chart_10_gross_margin_trajectory.png
+    Title:   Figure 9 — GAAP vs. Adjusted Gross Margin Trajectory (FY21A–FY30E)
+    Section: Profitability
+    Source:  10-K/10-Q & Income Statement
+    Image:   2688x1448 px (271.7 KB, 300 DPI)
+
+10. chart_11_ebit_ebitda_margins.png
+    Title:   Figure 10 — Operating & EBITDA Margin Trajectory (FY21A–FY30E)
+    Section: Profitability
+    Source:  10-K/10-Q & Income Statement
+    Image:   2688x1478 px (302.3 KB, 300 DPI)
+
+11. chart_12_free_cash_flow_conversion.png
+    Title:   Figure 11 — CFO, Levered FCF & FCF Margin Trajectory
+    Section: Cash Flow Analysis
+    Source:  10-K/10-Q & Cash Flow Statement
+    Image:   2690x1507 px (248.8 KB, 300 DPI)
+
+12. chart_14_scenario_revenue_ebitda.png
+    Title:   Figure 12 — Bear / Base / Bull Revenue & EBITDA Scenarios
+    Section: Scenario Analysis
+    Source:  Financial Model (Scenarios)
+    Image:   2798x1448 px (306.4 KB, 300 DPI)
+
+13. chart_15_tam_market_opportunity.png
+    Title:   Figure 13 — Combined $41B+ Total Addressable Market Sizing
+    Section: Market Opportunity (TAM)
+    Source:  S-4 & Analyst Sizing
+    Image:   2628x1417 px (204.6 KB, 300 DPI)
+
+14. chart_18_peer_margin_benchmarking.png
+    Title:   Figure 14 — Peer Gross & EBITDA Margin Benchmarking
+    Section: Competitive Landscape
+    Source:  yfinance & Comps Tab
+    Image:   2740x1478 px (206.3 KB, 300 DPI)
+
+15. chart_23_rd_and_capex_intensity.png
+    Title:   Figure 15 — R&D Expense & CapEx Intensity (FY21A–FY30E)
+    Section: Capital Allocation & Innovation
+    Source:  10-K/10-Q & Financial Model
+    Image:   2702x1418 px (230.5 KB, 300 DPI)
+
+16. chart_25_working_capital_dio_dso.png
+    Title:   Figure 16 — Working Capital Cycle Normalization (DIO & DSO)
+    Section: Balance Sheet & Cash Flow
+    Source:  Q3 2026 10-Q & Balance Sheet
+    Image:   2628x1388 px (222.9 KB, 300 DPI)
+
+17. chart_26_debt_maturity_and_deleveraging.png
+    Title:   Figure 17 — Debt Maturity Schedule & Deleveraging Trajectory
+    Section: Balance Sheet & Credit
+    Source:  Q3 10-Q Note 6 & Balance Sheet
+    Image:   2806x1448 px (226.1 KB, 300 DPI)
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 18 — DCF 2-Way Sensitivity Heatmap (WACC × Terminal g)
+    Section: Valuation Analysis ⭐
+    Source:  Financial Model (DCF Tab)
+    Image:   2267x1566 px (254.8 KB, 300 DPI)
+
+19. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 19 — DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Source:  Financial Model (DCF Tab)
+    Image:   2688x1477 px (188.9 KB, 300 DPI)
+
+20. chart_30_comps_growth_vs_multiple.png
+    Title:   Figure 20 — Peer Regression: EBITDA Margin vs. EV/EBITDA
+    Section: Comparable Companies
+    Source:  yfinance & Comps Tab
+    Image:   2569x1477 px (204.2 KB, 300 DPI)
+
+21. chart_31_peer_valuation_multiples.png
+    Title:   Figure 21 — Peer EV/EBITDA & Forward P/E Multiples Comparison
+    Section: Comparable Companies
+    Source:  yfinance & Comps Tab
+    Image:   2806x1478 px (221.3 KB, 300 DPI)
+
+22. chart_32_valuation_football_field.png
+    Title:   Figure 22 — Valuation Football Field (All Methodologies)
+    Section: Valuation Summary ⭐
+    Source:  Financial Model (Valuation Summary)
+    Image:   2747x1567 px (277.5 KB, 300 DPI)
+
+==============================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort / net dollar retention charts (chart_19/20): Not applicable / not disclosed in SEC filings for an analytical instrumentation & diagnostics manufacturer.
+- Private funding history: Not applicable (public NYSE issuer since 1995).
+- Precedent M&A multiples scatter: Omitted because M&A is assigned 0% weight (Waters is a post-merger integrator, not a takeout target).

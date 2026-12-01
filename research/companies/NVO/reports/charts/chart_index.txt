@@ -1,0 +1,32 @@
+NOVO NORDISK A/S (NYSE: NVO / CPH: NOVO-B.CO) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY | Report Date: 2026-11-30 | Resolution: 300 DPI PNG
+Total Charts Generated: 22 (All 4 Core Priority Charts Included: chart_03, chart_04, chart_28, chart_32)
+====================================================================================================
+
+01. chart_01_stock_price_performance_5y.png              | Section 1 / Page 1       | 5-Year NYSE: NVO Stock Price, 50/200-DMA, Volume & 12M Target ($57.00)
+02. chart_02_relative_performance_vs_lly_xlv_spx.png     | Section 1 / Competitive  | 3-Year Indexed Performance: NVO vs. Eli Lilly, XLV & S&P 500
+03. chart_03_revenue_by_product_stacked_area.png         | Section 4 / Model        | [CORE] Underlying Net Sales by Product Franchise (FY2023A–FY2031E, Stacked Area)
+04. chart_04_revenue_by_geography_stacked_bar.png        | Section 4 / Model        | [CORE] Underlying Net Sales by Geographic Region (FY2023A–FY2031E, Stacked Bar)
+05. chart_05_obesity_franchise_inflection.png            | Section 4 / Growth       | Obesity & MASH Franchise Evolution (Wegovy Inj, Wegovy Pill & Next-Gen)
+06. chart_06_glp1_diabetes_vs_ira_loe.png                | Section 4 / Risk         | Semaglutide Concentration vs. Next-Gen & Rare Disease Diversification
+07. chart_07_us_vs_international_growth_divergence.png   | Section 5 / Performance  | 9M 2026 CER Growth Divergence Across Regions and Therapeutic Areas
+08. chart_08_gross_ebit_ebitda_margins.png               | Section 6 / Profitability | Gross, Core EBITDA & Adjusted EBIT Margin Trajectory (FY2023A–FY2031E)
+09. chart_09_opex_efficiency_restructuring.png           | Section 6 / OpEx         | Operating Expense Leverage: S&D, Core R&D & Admin Ratios (FY2023A–FY2031E)
+10. chart_10_ebit_and_eps_trajectory.png                 | Section 6 / Earnings     | Adjusted Operating Profit (DKKB) and Adjusted Diluted EPS (FY2023A–FY2031E)
+11. chart_11_capex_peak_and_fcf_inflection.png           | Section 6 / Cash Flow    | PP&E CapEx Peak & Free Cash Flow Inflection (FY2023A–FY2031E)
+12. chart_12_capital_allocation_waterfall.png            | Section 6 / Capital Alloc | Capital Deployment: CapEx, M&A/BD, Dividends & Share Repurchases
+13. chart_13_balance_sheet_deleveraging.png              | Section 6 / Balance Sheet | Balance Sheet Deleveraging: Gross Debt, Cash & Net Debt/EBITDA
+14. chart_14_dividend_and_payout_profile.png             | Section 6 / Yield        | Dividend Per Share Trajectory (DKK) & Peer Yield Benchmarking
+15. chart_15_working_capital_rebate_reset.png            | Section 5 / Working Cap  | US Sales Deductions & Rebate Liability Normalization (FY2023A–FY2031E)
+16. chart_16_patients_reached_scale.png                  | Section 1 / Volume       | Global Patient Reach (47.8M Total) & Obesity Patient Surge (+75% YoY)
+17. chart_17_patent_expiry_and_pipeline_timeline.png     | Section 4 / Pipeline     | Semaglutide Patent Cliff (2026–2032) vs. Next-Gen Pipeline Exclusivity Runway
+18. chart_20_scenario_revenue_ebit_comparison.png        | Section 7 / Scenarios    | Bear / Base / Bull Revenue Trajectories & Asymmetric Valuation Skew
+19. chart_24_peer_margins_vs_ev_ebitda.png               | Section 8 / Comps        | Global Biopharma Scatter: EBITDA Margin vs. EV/EBITDA Dislocation
+20. chart_25_peer_multiples_comparison.png               | Section 8 / Comps        | Global Biopharma Multiples Comparison: EV/EBITDA & Forward P/E
+21. chart_28_dcf_sensitivity_heatmap.png                 | Section 8 / DCF          | [CORE] DCF 5x5 Sensitivity Heatmaps: WACC x Terminal g & WACC x Exit Multiple
+22. chart_32_valuation_football_field.png                | Section 8 / Valuation    | [CORE] Valuation Football Field (USD ADR & DKK Parity with Current & Target Markers)
+
+OMITTED CHARTS (NO-FABRICATION RULE):
+- Customer Cohort / SaaS NDR / Unit Economics Charts: Not applicable to prescription biopharma issuer.
+- Private Funding / Venture Valuation Charts: Not applicable to 103-year public issuer.
+- Precedent M&A Deal Multiples Chart: Omitted as standalone valuation weight = 0% due to Novo Holdings A/S 77.3% voting control.

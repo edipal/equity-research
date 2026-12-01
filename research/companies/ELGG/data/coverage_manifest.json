@@ -1,0 +1,18 @@
+{
+  "ticker": "ELGG",
+  "company_name": "Elmos Semiconductor SE",
+  "primary_listing": "ELG.DE",
+  "exchange": "XETRA",
+  "isin": "DE0005677108",
+  "wkn": "567710",
+  "trading_currency": "EUR",
+  "reporting_currency": "EUR",
+  "accounting_standard": "IFRS",
+  "fiscal_year_end": "1231",
+  "as_of_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "fx_pair": "EURUSD=X",
+  "fx_quote_mode": "USD_PER_CCY",
+  "rf_benchmark": "German 10Y Bund",
+  "notes": "Non-SEC German MDAX/TecDAX pure-play fabless automotive analog mixed-signal IC leader reporting audited IFRS in EUR. Declarative market/currency metadata only."
+}

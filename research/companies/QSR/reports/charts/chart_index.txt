@@ -1,0 +1,98 @@
+RESTAURANT BRANDS INTERNATIONAL INC. (NYSE: QSR) — CHART INDEX (TASK 4 DELIVERABLE)
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 22 (including all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+
+Figure 01 | chart_01_stock_price_performance.png (2767x1364px, 433 KB)
+          Title : QSR 2-Year Stock Price Performance vs. S&P 500 & XLY
+          Source: Yahoo Finance daily closing prices through 2026-11-27; RBI SEC Form 8-K filings.
+
+Figure 02 | chart_02_5y_stock_price_and_volume.png (2688x1539px, 343 KB)
+          Title : QSR 5-Year Share Price History, Moving Averages & Volume
+          Source: Yahoo Finance daily OHLCV market data (2021-11-01 through 2026-11-27); internal draft Price Target [ASSUMPTION].
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png (2747x1538px, 261 KB)
+          Title : GAAP Revenue by Operating Segment (FY2022A–FY2031E)
+          Source: RBI FY2023 & FY2025 Form 10-K Note 4/17, Q3 2026 Form 10-Q, internal draft model (Revenue Model tab) [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png (2747x1538px, 185 KB)
+          Title : Consolidated GAAP Revenue by Geography (FY2022A–FY2031E)
+          Source: RBI FY2023 & FY2025 Form 10-K Geographic Footnotes (p. 73/103), Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 05 | chart_05_revenue_stream_mix.png (2788x1481px, 277 KB)
+          Title : GAAP Revenue Stream Mix & Franchisor Royalty Shift
+          Source: RBI FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model (Revenue Model tab) [ASSUMPTION].
+
+Figure 06 | chart_06_system_wide_sales_trajectory.png (2747x1509px, 250 KB)
+          Title : Global System-Wide Sales Trajectory by Brand
+          Source: RBI FY2023–FY2025 Form 10-K MD&A, Q3 2026 Earnings Release, internal draft model [ASSUMPTION].
+
+Figure 07 | chart_07_global_restaurant_footprint.png (2747x1480px, 193 KB)
+          Title : Global System Restaurant Count Evolution
+          Source: RBI FY2023–FY2025 Form 10-K, Q3 2026 Earnings Release (33,401 units), internal draft model [ASSUMPTION].
+
+Figure 08 | chart_08_segment_sss_comparison.png (2747x1451px, 184 KB)
+          Title : Comparable Sales Inflection Across All Five Franchisor Segments
+          Source: RBI FY2025 & Q3 2026 Earnings Releases (Form 8-K filed 2026-02-12 & 2026-10-29).
+
+Figure 09 | chart_09_segment_aoi_and_margins.png (2748x1481px, 298 KB)
+          Title : Segment Adjusted Operating Income & Margin Profile
+          Source: RBI FY2025 Form 10-K Note 4 & Q3 2026 Form 10-Q Note 3 (Non-GAAP AOI reconciled to GAAP EBIT in model).
+
+Figure 10 | chart_10_franchisee_four_wall_profitability.png (2628x1393px, 173 KB)
+          Title : Home Market Franchisee Four-Wall Profitability (FY2023–FY2025)
+          Source: RBI FY2025 Full-Year Earnings Release Form 8-K Exhibit 99 (filed 2026-02-12, p. 1; self-reported unaudited franchisee estimates).
+
+Figure 11 | chart_11_carrols_rh_refranchising_bridge.png (2689x1451px, 297 KB)
+          Title : Carrols / RH Refranchising Glidepath vs. GAAP EBIT Margin Expansion
+          Source: RBI FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model (Revenue Model & Income Statement tabs) [ASSUMPTION].
+
+Figure 12 | chart_12_ebit_and_ebitda_margins.png (2768x1481px, 250 KB)
+          Title : GAAP EBIT, GAAP EBITDA & Non-GAAP Adjusted EBITDA Trajectory
+          Source: RBI FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q/PR, internal draft model (Income Statement tab) [ASSUMPTION].
+
+Figure 13 | chart_13_eps_and_dividend_compounding.png (2808x1451px, 264 KB)
+          Title : GAAP Diluted EPS & Dividend per Share Compounding
+          Source: RBI FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q Note 2/13, internal draft model [ASSUMPTION].
+
+Figure 14 | chart_14_fcf_and_capital_returns.png (2877x1481px, 258 KB)
+          Title : Levered Free Cash Flow vs. Dividends & Share/Unit Repurchases
+          Source: RBI FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model (Cash Flow Statement tab) [ASSUMPTION].
+
+Figure 15 | chart_15_debt_maturity_schedule.png (2842x1450px, 228 KB)
+          Title : Pro Forma Debt Maturity Schedule Post-Nov 2026 Refinancing
+          Source: RBI Q3 2026 Form 10-Q Note 9 ($13,312M principal ex-$276M fin. leases) adjusted pro forma for Nov 24, 2026 Form 8-K.
+
+Figure 16 | chart_16_leverage_and_coverage.png (2794x1481px, 317 KB)
+          Title : Net Debt, Net Leverage & Interest Coverage Trajectory
+          Source: RBI FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q/PR, internal draft model (Balance Sheet tab) [ASSUMPTION].
+
+Figure 17 | chart_17_upc_ownership_structure.png (2769x1422px, 259 KB)
+          Title : Up-C Share Structure & 3G Capital Overhang Reduction
+          Source: RBI FY2023 & FY2025 Form 10-K Note 14, Q3 2026 Form 10-Q Cover Page & Note 11 (as of Oct 23, 2026).
+
+Figure 18 | chart_18_scenario_comparison.png (2792x1452px, 261 KB)
+          Title : Bear / Base / Bull Scenario Financial & Implied Price Comparison
+          Source: Internal draft financial model (Scenarios & Valuation Summary tabs; live Case 1/2/3 toggle) [ASSUMPTION].
+
+Figure 19 | chart_19_peer_ev_ebitda_vs_margin.png (2688x1481px, 223 KB)
+          Title : Global QSR Peer Scatter: EV/LTM EBITDA vs. EBITDA Margin
+          Source: Yahoo Finance live market close 2026-11-27 & latest SEC 10-K/10-Q filings; QSR shown on Up-C GAAP EBITDA basis.
+
+Figure 20 | chart_20_peer_multiples_bar.png (2866x1511px, 245 KB)
+          Title : Comparable Companies Valuation Multiples (EV/EBITDA & Fwd P/E)
+          Source: Yahoo Finance live close 2026-11-27; QSR EV/LTM GAAP EBITDA (16.1x) & FY27E GAAP P/E (18.0x) on Up-C basis.
+
+Figure 21 | chart_28_dcf_sensitivity_heatmap.png (2637x1568px, 255 KB)
+          Title : DCF 2-Way Sensitivity Heatmap (WACC vs. Terminal Growth g)
+          Source: Internal draft model (DCF tab live SUMPRODUCT grid; EOY t=1..5, SBC expensed, Up-C 454.28M shares; Base = $95.07) [ASSUMPTION].
+
+Figure 22 | chart_32_valuation_football_field.png (3023x1481px, 283 KB)
+          Title : Valuation Football Field Summary Across DCF, Comps & 52W Range
+          Source: Internal draft financial model (Valuation Summary tab) & Yahoo Finance market close 2026-11-27 [ASSUMPTION].
+
+===============================================================================================
+OMISSIONS LOG (No-Fabrication Policy):
+- Customer cohort LTV/CAC, digital order frequency cohorts, and granular store-level franchisee P&L distributions are omitted because RBI does not disclose customer cohorts or individual franchisee P&Ls in SEC Form 10-K/10-Q filings.
+- Precedent M&A valuation bar is omitted from the Football Field because RBI is a $47.4B enterprise-value franchisor with no near-term takeover catalyst (0% target weight per initiating-coverage guardrails).
+- Sell-side analyst price target distribution chart is omitted because third-party Wall Street consensus feeds are not connected in this workspace.

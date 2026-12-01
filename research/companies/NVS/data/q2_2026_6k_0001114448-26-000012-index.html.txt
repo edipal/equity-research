@@ -1,0 +1,140 @@
+EDGAR Filing Documents for 0001114448-26-000012
+This page uses Javascript. Your browser either doesn't support Javascript or you have it turned off. To see this page as it is meant to appear please use a Javascript enabled browser.
+SEC.gov
+EDGAR
+Latest Filings
+Filings search tools
+Filing Detail
+SEC Home
+»
+Company Search
+»
+Current Page
+Form 6-K
+- Report of foreign issuer [Rules 13a-16 and 15d-16]
+SEC
+Accession
+No.
+0001114448-26-000012
+Filing Date
+2026-07-21
+Accepted
+2026-07-21 06:25:48
+Documents
+65
+Period of Report
+2026-06-30
+Interactive Data
+Document Format Files
+Seq
+Description
+Document
+Type
+Size
+1
+6-K
+nvs-20260630.htm
+iXBRL
+6-K
+9658
+2
+99.1 FINANCIAL REPORT Q2 2026
+nvs-20260630-99_1.htm
+EX-99
+147183
+3
+99.2 INTERIM FINANCIAL REPORT
+nvs-20260630-99_2.htm
+iXBRL
+EX-99
+2280708
+9
+IMAGE
+coverifr.jpg
+GRAPHIC
+97295
+10
+IMAGE
+header.jpg
+GRAPHIC
+7382
+11
+IMAGE
+logonew.jpg
+GRAPHIC
+3920
+Complete submission text file
+0001114448-26-000012.txt
+12838527
+Data Files
+Seq
+Description
+Document
+Type
+Size
+4
+XBRL TAXONOMY EXTENSION CALCULATION LINKBASE DOCUMENT
+nvs-20260630_cal.xml
+EX-101.CAL
+126885
+5
+XBRL TAXONOMY EXTENSION DEFINITION LINKBASE DOCUMENT
+nvs-20260630_def.xml
+EX-101.DEF
+542924
+6
+XBRL TAXONOMY EXTENSION LABELS LINKBASE DOCUMENT
+nvs-20260630_lab.xml
+EX-101.LAB
+2112689
+7
+XBRL TAXONOMY EXTENSION PRESENTATION LINKBASE DOCUMENT
+nvs-20260630_pre.xml
+EX-101.PRE
+555250
+8
+XBRL TAXONOMY EXTENSION SCHEMA DOCUMENT
+nvs-20260630.xsd
+EX-101.SCH
+605158
+69
+EXTRACTED
+XBRL INSTANCE DOCUMENT
+nvs-20260630_htm.xml
+XML
+2126809
+Mailing Address
+LICHTSTRASSE 35
+BASEL
+V8
+CH 4056
+Business Address
+LICHTSTRASSE 35
+BASEL
+V8
+CH 4056
+01141613241111
+NOVARTIS AG (Filer)
+CIK
+:
+0001114448 (see all company filings)
+EIN.
+:
+000000000
+| State of Incorp.:
+V8
+| Fiscal Year End:
+1231
+Type:
+6-K
+| Act:
+34
+| File No.:
+001-15024
+| Film No.:
+261188116
+SIC
+:
+2834
+Pharmaceutical Preparations
+(CF Office: 03 Life Sciences)

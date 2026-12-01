@@ -1,0 +1,72 @@
+{
+  "LLY": {
+    "rev_m": 86462.0,
+    "rev_p": "LTM Q3'26",
+    "ebit_m": null,
+    "da_m": 2174.0,
+    "ni_m": 27580.0,
+    "cash_m": 4885.0,
+    "debt_m": 49503.0,
+    "shares_m": 940.75
+  },
+  "ABBV": {
+    "rev_m": 61160.0,
+    "rev_p": "FY2025",
+    "ebit_m": 21233.0,
+    "da_m": 7667.0,
+    "ni_m": 10342.0,
+    "cash_m": 10802.0,
+    "debt_m": 64503.0,
+    "shares_m": 1767.62
+  },
+  "JNJ": {
+    "rev_m": null,
+    "rev_p": null,
+    "ebit_m": null,
+    "da_m": null,
+    "ni_m": null,
+    "cash_m": 17228.0,
+    "debt_m": 44299.0,
+    "shares_m": 2407.31
+  },
+  "AMGN": {
+    "rev_m": 38903.0,
+    "rev_p": "LTM Q3'26",
+    "ebit_m": 12610.0,
+    "da_m": 4482.0,
+    "ni_m": 9391.0,
+    "cash_m": 13190.0,
+    "debt_m": 54007.0,
+    "shares_m": 540.91
+  },
+  "GILD": {
+    "rev_m": 30988.0,
+    "rev_p": "LTM Q3'26",
+    "ebit_m": -2362.0,
+    "da_m": 2813.0,
+    "ni_m": -3862.0,
+    "cash_m": 0.0,
+    "debt_m": 26231.0,
+    "shares_m": 1240.34
+  },
+  "BMY": {
+    "rev_m": 50034.0,
+    "rev_p": "LTM Q3'26",
+    "ebit_m": null,
+    "da_m": 2791.0,
+    "ni_m": 9243.0,
+    "cash_m": 9574.0,
+    "debt_m": 42877.0,
+    "shares_m": 2044.09
+  },
+  "PFE": {
+    "rev_m": 63624.0,
+    "rev_p": "LTM Q3'26",
+    "ebit_m": null,
+    "da_m": 6499.0,
+    "ni_m": 4033.0,
+    "cash_m": 1824.0,
+    "debt_m": 62671.0,
+    "shares_m": 5699.85
+  }
+}

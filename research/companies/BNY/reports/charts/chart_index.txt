@@ -1,0 +1,103 @@
+================================================================================
+BNY (NYSE: BNY) — INITIATING COVERAGE CHART INDEX (300 DPI PNG SUITE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($149.66) | Rating: HOLD ($170)
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+================================================================================
+Total Generated Charts: 22 (All 300 DPI, Verified via Pillow)
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png
+    Title:   Figure 1 — BNY 2-Year Stock Price & Relative Performance
+    Section: Page 1 Summary
+    Source:  Yahoo Finance Daily Close through 2026-11-27; Model Valuation Summary (2780x1746px, 379 KB)
+ 2. chart_02_revenue_and_growth.png
+    Title:   Figure 2 — Consolidated Revenue & Growth (FY23A–FY31E)
+    Section: Financial Performance
+    Source:  BNY FY2025 10-K, Q3 2026 10-Q, Model Base Case [ASSUMPTION] (2915x1508px, 270 KB)
+ 3. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 — Revenue by Operating Segment (Stacked Area)
+    Section: Financial Performance
+    Source:  BNY FY2025 10-K Note 23, Q3 2026 Supplement, Revenue Model [ASSUMPTION] (2674x1567px, 219 KB)
+ 4. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 — Revenue by Geography (Stacked Bar)
+    Section: Financial Performance
+    Source:  BNY FY2025 10-K Note 24, Q3 2026 Supplement (36% Non-U.S.), Model [ASSUMPTION] (2674x1567px, 160 KB)
+ 5. chart_05_segment_margin_comparison.png
+    Title:   Figure 5 — Segment Pre-Tax Operating Margin Expansion
+    Section: Company 101 & Segments
+    Source:  BNY FY2025 10-K Note 23 & Q3 2026 Financial Supplement (2660x1478px, 196 KB)
+ 6. chart_06_auca_aum_scale.png
+    Title:   Figure 6 — Firmwide AUC/A & Pershing Scale (FY23A–FY31E)
+    Section: Company 101 & Franchise Scale
+    Source:  BNY FY2025 10-K, Q3 2026 Supplement ($63.4T AUC/A), Model [ASSUMPTION] (3015x1507px, 256 KB)
+ 7. chart_07_nii_and_nim_trajectory.png
+    Title:   Figure 7 — Net Interest Income & NIM Trajectory
+    Section: Financial Performance
+    Source:  BNY FY2025 10-K, Q3 2026 Supplement, Model Base Case [ASSUMPTION] (2687x1508px, 267 KB)
+ 8. chart_08_operating_leverage_and_pretax_margin.png
+    Title:   Figure 8 — Positive Operating Leverage & Pre-Tax Margin
+    Section: Financial Performance
+    Source:  BNY FY2025 10-K, Q3 2026 Guidance (~500 bps FY26), Model Base [ASSUMPTION] (2675x1508px, 273 KB)
+ 9. chart_09_headcount_and_revenue_per_fte.png
+    Title:   Figure 9 — Headcount Discipline & Revenue per FTE
+    Section: Operating Efficiency & AI
+    Source:  BNY FY2025 10-K, Q3 2026 Supplement (46.6K FTEs), Model [ASSUMPTION] (2739x1508px, 249 KB)
+10. chart_10_eps_and_ni_common_growth.png
+    Title:   Figure 10 — Net Income to Common & GAAP Diluted EPS
+    Section: Financial Performance
+    Source:  BNY FY2025 10-K, Q3 2026 10-Q, Model Base Case [ASSUMPTION] (2673x1508px, 231 KB)
+11. chart_11_rotce_and_tbvps_compounding.png
+    Title:   Figure 11 — ROTCE vs. Ke Spread & TBVPS Compounding
+    Section: Profitability & Returns
+    Source:  BNY FY2025 10-K, Q3 2026 Supplement, Model Base Case [ASSUMPTION] (2675x1508px, 286 KB)
+12. chart_12_capital_ratios_and_binding_floors.png
+    Title:   Figure 12 — Regulatory Capital Ratios & Binding Floors
+    Section: Capital & Balance Sheet
+    Source:  BNY FY2025 10-K, Q3 2026 10-Q, Model Base Case [ASSUMPTION] (2781x1448px, 276 KB)
+13. chart_13_capital_return_and_payout.png
+    Title:   Figure 13 — Capital Return Engine (Dividends & Buybacks)
+    Section: Capital Allocation
+    Source:  BNY FY2025 10-K, Q3 2026 Supplement ($10B Auth Apr 2026), Model [ASSUMPTION] (2729x1508px, 255 KB)
+14. chart_14_scenario_eps_and_rev_comparison.png
+    Title:   Figure 14 — Bear/Base/Bull Revenue & EPS Scenarios
+    Section: Scenario Analysis
+    Source:  BNY Financial Model Scenarios Tab [ASSUMPTION] (2792x1478px, 283 KB)
+15. chart_15_clear_collateral_and_pershing_nna.png
+    Title:   Figure 15 — MWS Collateral & Pershing NNA Momentum
+    Section: Growth Drivers
+    Source:  BNY Q3 2026 Financial Supplement (Pages 12–13) (2792x1448px, 205 KB)
+16. chart_16_securities_portfolio_and_credit_quality.png
+    Title:   Figure 16 — Investment Portfolio & Credit Quality
+    Section: Balance Sheet & Risk
+    Source:  BNY Q3 2026 Financial Supplement (Pages 17–18) (2793x1448px, 289 KB)
+17. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 — Equity DDM 5×5 Sensitivity Heatmap (Ke vs. g)
+    Section: Valuation Analysis
+    Source:  BNY Financial Model DCF Tab (Live-Formula 5×5 Grid; EOY t=1..5) [ASSUMPTION] (2816x1625px, 273 KB)
+18. chart_29_ddm_value_bridge.png
+    Title:   Figure 29 — Equity DDM Bridge & Residual Income Convergence
+    Section: Valuation Analysis
+    Source:  BNY Financial Model DCF & Valuation Summary Tabs [ASSUMPTION] (2792x1508px, 242 KB)
+19. chart_30_ptbv_vs_rotce_regression.png
+    Title:   Figure 30 — P/TBV vs. ROTCE Peer Regression (R² = 97.3%)
+    Section: Comparable Companies
+    Source:  Yahoo Finance (2026-11-27), Q3 2026 SEC Filings, Comparable Companies Tab (2801x1566px, 286 KB)
+20. chart_31_peer_fwd_pe_multiples.png
+    Title:   Figure 31 — Peer Forward P/E Multiples Comparison
+    Section: Comparable Companies
+    Source:  Yahoo Finance (2026-11-27), Model Base FY27E EPS ($10.43) (2783x1508px, 193 KB)
+21. chart_32_valuation_football_field.png
+    Title:   Figure 32 — Valuation Football Field
+    Section: Valuation Summary
+    Source:  BNY Financial Model Valuation Summary Tab (As of 2026-11-27) [ASSUMPTION] (2928x1567px, 297 KB)
+22. chart_33_scenario_target_prices.png
+    Title:   Figure 33 — Bear / Base / Bull & Probability-Weighted Prices
+    Section: Valuation Summary
+    Source:  BNY Financial Model Valuation Summary Tab [ASSUMPTION] (2674x1478px, 194 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / SaaS LTV-CAC (charts 19-20): Omitted because BNY is a
+  global custody G-SIB bank; primary SEC 10-K/10-Q filings do not report SaaS cohorts.
+- Industrial Working Capital DSO/DIO/DPO (chart 25): Omitted because custody banks
+  manage regulatory liquidity (LCR 111%, NSFR 129%) rather than inventory/payables cycles.
+- Private Venture Funding Rounds: Not applicable (publicly traded bank founded 1784).

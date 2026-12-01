@@ -1,0 +1,12 @@
+{
+  "ticker": "QSR",
+  "company_name": "Restaurant Brands International Inc.",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "BUY",
+    "current_price": 76.66,
+    "target_price": 90
+  },
+  "notes": "Up-C structure: 454.28M Total Diluted Economic Shares (348.35M RBI Common + 102.93M RBI LP Class B Exchangeable Partnership Units + 3.00M Dilutive Awards). Partnership Book NCI ($1,588M) excluded from EV bridge to avoid double-counting."
+}

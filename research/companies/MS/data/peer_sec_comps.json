@@ -1,0 +1,244 @@
+{
+  "GS": {
+    "equity": [
+      "2026-09-30",
+      "2026-11-02",
+      124929000000,
+      "StockholdersEquity"
+    ],
+    "pref": [
+      "2026-09-30",
+      "2026-11-02",
+      14778000000,
+      "PreferredStockValue"
+    ],
+    "goodwill": [
+      "2026-09-30",
+      "2026-11-02",
+      7338000000,
+      "Goodwill"
+    ],
+    "intangibles": [
+      "2026-09-30",
+      "2026-11-02",
+      1886000000,
+      "IntangibleAssetsNetExcludingGoodwill"
+    ],
+    "shares": [
+      "2026-09-30",
+      "2026-11-02",
+      288604588,
+      "CommonStockSharesOutstanding"
+    ],
+    "ni_common_ltm": [
+      21308000000,
+      "LTM (2026-09-30)",
+      "NetIncomeLossAvailableToCommonStockholdersBasic"
+    ]
+  },
+  "JPM": {
+    "equity": [
+      "2026-09-30",
+      "2026-11-03",
+      372368000000,
+      "StockholdersEquity"
+    ],
+    "pref": [
+      "2026-09-30",
+      "2026-11-03",
+      21200000000,
+      "PreferredStockLiquidationPreferenceValue"
+    ],
+    "goodwill": [
+      "2026-09-30",
+      "2026-11-03",
+      52717000000,
+      "Goodwill"
+    ],
+    "intangibles": null,
+    "shares": [
+      "2026-09-30",
+      "2026-11-03",
+      2655609509,
+      "EntityCommonStockSharesOutstanding"
+    ],
+    "ni_common_ltm": [
+      64527000000,
+      "LTM (2026-09-30)",
+      "NetIncomeLossAvailableToCommonStockholdersBasic"
+    ]
+  },
+  "SCHW": {
+    "equity": [
+      "2026-09-30",
+      "2026-11-06",
+      51446000000,
+      "StockholdersEquity"
+    ],
+    "pref": [
+      "2026-09-30",
+      "2026-11-06",
+      6213000000,
+      "PreferredStockValue"
+    ],
+    "goodwill": [
+      "2026-09-30",
+      "2026-11-06",
+      12290000000,
+      "Goodwill"
+    ],
+    "intangibles": [
+      "2026-09-30",
+      "2026-11-06",
+      7141000000,
+      "IntangibleAssetsNetExcludingGoodwill"
+    ],
+    "shares": [
+      "2026-10-30",
+      "2026-11-06",
+      1726007705,
+      "EntityCommonStockSharesOutstanding"
+    ],
+    "ni_common_ltm": [
+      10256000000,
+      "LTM (2026-09-30)",
+      "NetIncomeLossAvailableToCommonStockholdersBasic"
+    ]
+  },
+  "RJF": {
+    "equity": [
+      "2026-09-30",
+      "2026-11-24",
+      13128000000,
+      "StockholdersEquity"
+    ],
+    "pref": [
+      "2026-09-30",
+      "2026-11-24",
+      0,
+      "PreferredStockValue"
+    ],
+    "goodwill": [
+      "2026-09-30",
+      "2026-11-24",
+      1890000000,
+      "Goodwill"
+    ],
+    "intangibles": [
+      "2026-09-30",
+      "2026-11-24",
+      728000000,
+      "IntangibleAssetsNetExcludingGoodwill"
+    ],
+    "shares": [
+      "2026-09-30",
+      "2026-11-24",
+      192009147,
+      "CommonStockSharesOutstanding"
+    ],
+    "ni_common_ltm": [
+      2365000000,
+      "FY26 (2026-09-30)",
+      "NetIncomeLossAvailableToCommonStockholdersBasic"
+    ]
+  },
+  "SF": {
+    "equity": null,
+    "pref": [
+      "2026-09-30",
+      "2026-11-04",
+      685000000,
+      "PreferredStockValue"
+    ],
+    "goodwill": [
+      "2026-09-30",
+      "2026-11-04",
+      1463858000,
+      "Goodwill"
+    ],
+    "intangibles": [
+      "2026-09-30",
+      "2026-11-04",
+      84778000,
+      "IntangibleAssetsNetExcludingGoodwill"
+    ],
+    "shares": null,
+    "ni_common_ltm": [
+      939119000,
+      "LTM (2026-09-30)",
+      "NetIncomeLossAvailableToCommonStockholdersBasic"
+    ]
+  },
+  "BAC": {
+    "equity": [
+      "2026-09-30",
+      "2026-10-30",
+      296749000000,
+      "StockholdersEquity"
+    ],
+    "pref": null,
+    "goodwill": [
+      "2026-09-30",
+      "2026-10-30",
+      69021000000,
+      "Goodwill"
+    ],
+    "intangibles": [
+      "2026-09-30",
+      "2026-10-30",
+      1800000000,
+      "IntangibleAssetsNetExcludingGoodwill"
+    ],
+    "shares": [
+      "2026-09-30",
+      "2026-10-30",
+      6922695323,
+      "CommonStockSharesOutstanding"
+    ],
+    "ni_common_ltm": [
+      30763000000,
+      "LTM (2026-09-30)",
+      "NetIncomeLossAvailableToCommonStockholdersBasic"
+    ]
+  },
+  "C": {
+    "equity": null,
+    "pref": null,
+    "goodwill": null,
+    "intangibles": null,
+    "shares": null,
+    "ni_common_ltm": null
+  },
+  "BLK": {
+    "equity": [
+      "2026-09-30",
+      "2026-11-04",
+      58131000000,
+      "StockholdersEquity"
+    ],
+    "pref": null,
+    "goodwill": [
+      "2026-09-30",
+      "2026-11-04",
+      35204000000,
+      "Goodwill"
+    ],
+    "intangibles": [
+      "2026-09-30",
+      "2026-11-04",
+      27139000000,
+      "IntangibleAssetsNetExcludingGoodwill"
+    ],
+    "shares": [
+      "2026-09-30",
+      "2026-11-04",
+      154606029,
+      "CommonStockSharesOutstanding"
+    ],
+    "ni_common_ltm": [
+      6912000000,
+      "LTM (2026-09-30)",
+      "NetIncomeLoss"
+    ]
+  }
+}

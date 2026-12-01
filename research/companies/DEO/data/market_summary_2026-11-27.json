@@ -1,0 +1,207 @@
+{
+  "DEO": {
+    "last_date": "2026-11-27",
+    "close": 101.7,
+    "high_52w": 102.74,
+    "low_52w": 72.45,
+    "high_52w_close": 102.16,
+    "low_52w_close": 72.47,
+    "rows": 1274
+  },
+  "DGE.L": {
+    "last_date": "2026-11-27",
+    "close": 1937.0,
+    "high_52w": 1954.5,
+    "low_52w": 1295.5,
+    "high_52w_close": 1948.0,
+    "low_52w_close": 1362.5,
+    "rows": 1281
+  },
+  "^TNX": {
+    "last_date": "2026-11-27",
+    "close": 4.936,
+    "high_52w": 5.364,
+    "low_52w": 3.956,
+    "high_52w_close": 5.311,
+    "low_52w_close": 3.962,
+    "rows": 1274
+  },
+  "GBPUSD=X": {
+    "last_date": "2026-11-27",
+    "close": 1.3107,
+    "high_52w": 1.3847,
+    "low_52w": 1.3013,
+    "high_52w_close": 1.3825,
+    "low_52w_close": 1.3035,
+    "rows": 1320
+  },
+  "EURUSD=X": {
+    "last_date": "2026-11-27",
+    "close": 1.0972,
+    "high_52w": 1.2024,
+    "low_52w": 1.0884,
+    "high_52w_close": 1.2018,
+    "low_52w_close": 1.0908,
+    "rows": 1320
+  },
+  "DKK=X": {
+    "last_date": "2026-11-27",
+    "close": 6.8126,
+    "high_52w": 6.8666,
+    "low_52w": 6.2105,
+    "high_52w_close": 6.852,
+    "low_52w_close": 6.2132,
+    "rows": 1320
+  },
+  "INR=X": {
+    "last_date": "2026-11-27",
+    "close": 92.4499,
+    "high_52w": 97.0541,
+    "low_52w": 85.8629,
+    "high_52w_close": 96.8769,
+    "low_52w_close": 89.163,
+    "rows": 1320
+  },
+  "^GSPC": {
+    "last_date": "2026-11-27",
+    "close": 7297.4902,
+    "high_52w": 7844.52,
+    "low_52w": 6316.9102,
+    "high_52w_close": 7818.9302,
+    "low_52w_close": 6343.7202,
+    "rows": 1274
+  },
+  "XLP": {
+    "last_date": "2026-11-27",
+    "close": 92.68,
+    "high_52w": 93.48,
+    "low_52w": 76.51,
+    "high_52w_close": 92.68,
+    "low_52w_close": 76.62,
+    "rows": 1274
+  },
+  "RI.PA": {
+    "last_date": "2026-11-27",
+    "close": 69.74,
+    "high_52w": 87.66,
+    "low_52w": 57.86,
+    "high_52w_close": 86.84,
+    "low_52w_close": 58.04,
+    "rows": 1301
+  },
+  "BF-B": {
+    "last_date": "2026-11-27",
+    "close": 29.28,
+    "high_52w": 31.92,
+    "low_52w": 22.61,
+    "high_52w_close": 30.96,
+    "low_52w_close": 22.8,
+    "rows": 1274
+  },
+  "CPR.MI": {
+    "last_date": "2026-11-27",
+    "close": 6.814,
+    "high_52w": 6.91,
+    "low_52w": 5.274,
+    "high_52w_close": 6.874,
+    "low_52w_close": 5.334,
+    "rows": 1291
+  },
+  "RCO.PA": {
+    "last_date": "2026-11-27",
+    "close": 55.8,
+    "high_52w": 58.85,
+    "low_52w": 34.24,
+    "high_52w_close": 58.15,
+    "low_52w_close": 34.88,
+    "rows": 1301
+  },
+  "STZ": {
+    "last_date": "2026-11-27",
+    "close": 140.98,
+    "high_52w": 168.6,
+    "low_52w": 110.6,
+    "high_52w_close": 166.68,
+    "low_52w_close": 112.77,
+    "rows": 1274
+  },
+  "BUD": {
+    "last_date": "2026-11-27",
+    "close": 78.46,
+    "high_52w": 86.6,
+    "low_52w": 59.9,
+    "high_52w_close": 86.48,
+    "low_52w_close": 60.44,
+    "rows": 1274
+  },
+  "HEIA.AS": {
+    "last_date": "2026-11-27",
+    "close": 85.1,
+    "high_52w": 85.66,
+    "low_52w": 63.9,
+    "high_52w_close": 85.42,
+    "low_52w_close": 64.46,
+    "rows": 1301
+  },
+  "CARL-B.CO": {
+    "last_date": "2026-11-27",
+    "close": 988.6,
+    "high_52w": 1040.0,
+    "low_52w": 784.0,
+    "high_52w_close": 1031.5,
+    "low_52w_close": 785.0,
+    "rows": 1272
+  },
+  "TAP": {
+    "last_date": "2026-11-27",
+    "close": 40.4,
+    "high_52w": 54.82,
+    "low_52w": 35.52,
+    "high_52w_close": 54.38,
+    "low_52w_close": 35.95,
+    "rows": 1274
+  },
+  "KO": {
+    "last_date": "2026-11-27",
+    "close": 97.4,
+    "high_52w": 100.56,
+    "low_52w": 67.27,
+    "high_52w_close": 99.48,
+    "low_52w_close": 67.54,
+    "rows": 1274
+  },
+  "PEP": {
+    "last_date": "2026-11-27",
+    "close": 144.6,
+    "high_52w": 171.48,
+    "low_52w": 123.47,
+    "high_52w_close": 170.49,
+    "low_52w_close": 123.73,
+    "rows": 1274
+  },
+  "MC.PA": {
+    "last_date": "2026-11-27",
+    "close": 400.95,
+    "high_52w": 654.3,
+    "low_52w": 375.65,
+    "high_52w_close": 652.1,
+    "low_52w_close": 378.55,
+    "rows": 1301
+  },
+  "UNITDSPR.NS": {
+    "last_date": "2026-11-27",
+    "close": 1476.2,
+    "high_52w": 1563.4,
+    "low_52w": 1210.8,
+    "high_52w_close": 1556.0,
+    "low_52w_close": 1218.8,
+    "rows": 1254
+  },
+  "BETA_CALC": {
+    "monthly_obs": 60,
+    "raw_5y_monthly_beta": 0.5011,
+    "blume_5y_monthly_beta": 0.6674,
+    "raw_2y_weekly_beta": 0.5683,
+    "blume_2y_weekly_beta": 0.7122
+  }
+}

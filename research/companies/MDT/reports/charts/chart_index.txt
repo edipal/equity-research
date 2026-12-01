@@ -1,0 +1,103 @@
+MEDTRONIC PLC (NYSE: MDT) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($95.41) | 12M Target: $113.00 (Buy)
+Total Charts Generated: 23 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+================================================================================================
+
+ 1. chart_01_stock_price_performance.png
+    Title:   Figure 1 — MDT 24-Month Stock Price vs. S&P 500
+    Section: Page 1 Summary | Source: Yahoo Finance (2026-11-27) | Size: 2668x1362px (347.0 KB)
+
+ 2. chart_02_revenue_and_growth.png
+    Title:   Figure 2 — Consolidated vs. Core Continuing Revenue & Growth
+    Section: Financial Analysis | Source: 10-K / MDT Model | Size: 2669x1478px (274.3 KB)
+
+ 3. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 — Revenue by Operating Portfolio (Stacked Area) ⭐
+    Section: Financial Analysis | Source: Revenue Model Tab | Size: 2746x1536px (291.0 KB)
+
+ 4. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 — Revenue by Geography (Stacked Bar) ⭐
+    Section: Financial Analysis | Source: Revenue Model Tab | Size: 2669x1478px (228.5 KB)
+
+ 5. chart_05_segment_margin_profile.png
+    Title:   Figure 5 — FY2026 Segment Operating Margins (Post-MiniMed Uplift)
+    Section: Company 101 | Source: FY2026 10-K Note 19 | Size: 2673x1418px (203.5 KB)
+
+ 6. chart_06_corporate_milestones_timeline.png
+    Title:   Figure 6 — Corporate Evolution & 2026 Transformation Timeline
+    Section: Company 101 | Source: SEC Filings | Size: 2801x1187px (186.9 KB)
+
+ 7. chart_10_gross_margin_trajectory.png
+    Title:   Figure 7 — GAAP Gross Margin Expansion (FY23A–FY31E)
+    Section: Financial Analysis | Source: Income Statement Tab | Size: 2611x1362px (231.9 KB)
+
+ 8. chart_11_ebit_ebitda_margins.png
+    Title:   Figure 8 — GAAP EBIT, Non-GAAP OP & EBITDA Margins
+    Section: Financial Analysis | Source: Income Statement Tab | Size: 2699x1418px (319.4 KB)
+
+ 9. chart_12_fcf_and_conversion.png
+    Title:   Figure 9 — CFO, Levered FCF & FCF Margin
+    Section: Financial Analysis | Source: Cash Flow Statement Tab | Size: 2669x1478px (266.3 KB)
+
+10. chart_13_eps_gaap_vs_nongaap.png
+    Title:   Figure 10 — GAAP vs. Non-GAAP Diluted EPS Trajectory
+    Section: Financial Analysis | Source: Income Statement Tab | Size: 2669x1420px (227.8 KB)
+
+11. chart_14_bear_base_bull_revenue_ebitda.png
+    Title:   Figure 11 — Bear / Base / Bull Scenario Comparison
+    Section: Scenario Analysis | Source: Scenarios & Valuation Summary Tabs | Size: 3016x1418px (331.2 KB)
+
+12. chart_15_tam_addressable_markets.png
+    Title:   Figure 12 — Core Addressable Market Sizing (TAM)
+    Section: Industry & Market | Source: Task 1 TAM Analysis | Size: 2609x1361px (196.3 KB)
+
+13. chart_16_competitive_positioning_matrix.png
+    Title:   Figure 13 — Competitive Positioning Matrix (Growth vs. Margin)
+    Section: Competitive Landscape | Source: Comparable Companies Tab | Size: 2666x1535px (241.5 KB)
+
+14. chart_18_peer_margin_benchmarking.png
+    Title:   Figure 14 — Peer Gross & EBITDA Margin Benchmarking
+    Section: Competitive Landscape | Source: Comparable Companies Tab | Size: 2820x1418px (193.0 KB)
+
+15. chart_23_rd_and_capex_intensity.png
+    Title:   Figure 15 — R&D & CapEx Reinvestment Intensity
+    Section: Financial Analysis | Source: IS & CF Tabs | Size: 2671x1361px (250.5 KB)
+
+16. chart_25_working_capital_cycle.png
+    Title:   Figure 16 — Working Capital Cycle (DSO/DIO/DPO/CCC)
+    Section: Financial Analysis | Source: Balance Sheet Tab | Size: 2670x1361px (257.4 KB)
+
+17. chart_26_debt_maturity_and_leverage.png
+    Title:   Figure 17 — Debt Maturity Schedule & Net Leverage Path
+    Section: Financial Analysis | Source: 10-K Note 6 & BS Tab | Size: 3022x1418px (269.3 KB)
+
+18. chart_27_capital_allocation_shareholder_returns.png
+    Title:   Figure 18 — Capital Allocation & Post-MiniMed Share Count Reduction
+    Section: Financial Analysis | Source: CF & IS Tabs | Size: 2668x1419px (306.5 KB)
+
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 19 — DCF Sensitivity 5x5 Heatmap (WACC x Terminal g) ⭐
+    Section: Valuation Analysis | Source: DCF Tab Table 4A | Size: 2384x1535px (240.8 KB)
+
+20. chart_29_dcf_ev_to_equity_bridge.png
+    Title:   Figure 20 — DCF Enterprise-to-Equity Value Waterfall Bridge
+    Section: Valuation Analysis | Source: DCF Tab | Size: 2819x1478px (180.4 KB)
+
+21. chart_30_comps_growth_vs_ev_ebitda.png
+    Title:   Figure 21 — MedTech Comps EV/EBITDA vs. Growth Scatter
+    Section: Valuation Analysis | Source: Comparable Companies Tab | Size: 2609x1418px (214.2 KB)
+
+22. chart_31_peer_valuation_multiples_bar.png
+    Title:   Figure 22 — Peer EV/EBITDA & Forward P/E Multiples Bar
+    Section: Valuation Analysis | Source: Comparable Companies Tab | Size: 3115x1508px (258.4 KB)
+
+23. chart_32_valuation_football_field.png
+    Title:   Figure 23 — Valuation Football Field Summary ⭐
+    Section: Valuation Analysis | Source: Valuation Summary Tab | Size: 2798x1478px (236.0 KB)
+
+================================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION POLICY):
+- chart_09 (Customer Cohort/Concentration): Omitted — FY2026 Form 10-K Note 19 confirms no single customer >10% of revenue and does not disclose SaaS-style customer cohorts.
+- chart_17 (Granular Therapy Market Share Time-Series): Omitted — exact multi-year sub-therapy market shares are not audited in primary SEC filings (high-level TAM/share estimates presented in Figure 12 with [ASSUMPTION] tags).
+- chart_19 / chart_20 (CAC / Unit Economics): Omitted — Medtronic is a diversified MedTech device manufacturer, not a recurring-subscription SaaS issuer.
+- chart_34 (10-Year Historical Multiple Band) / chart_35 (Sell-Side Target Distribution): Omitted — institutional consensus historical forward-multiple series not bundled in local SEC/yfinance feeds.

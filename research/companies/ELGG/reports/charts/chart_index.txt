@@ -1,0 +1,33 @@
+ELMOS SEMICONDUCTOR SE (XETRA: ELG.DE | Watchlist: ELGG) — CHART INDEX
+Date: 2026-11-30 | Market Anchor: 2026-11-27 | DPI: 300 | Status: DRAFT FOR ANALYST REVIEW
+========================================================================================
+Total Generated Charts: 24
+
+01. chart_01_stock_price_performance.png             | Page 1 Summary           | elg_price_history.csv | 2668x1360 (466 KB)
+02. chart_02_revenue_and_growth.png                  | Financial Analysis       | Income Statement     | 2668x1418 (299 KB)
+03. chart_03_revenue_by_product_stacked_area.png     | Financial Analysis (Core) | Revenue Model        | 2731x1477 (275 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png    | Financial Analysis (Core) | Revenue Model        | 2729x1477 (265 KB)
+05. chart_05_ic_content_ice_vs_bev.png               | Company 101              | IR Q3 2026           | 2729x1361 (192 KB)
+06. chart_06_fabless_capex_transformation.png        | Investment Thesis        | Cash Flow Statement  | 2668x1418 (327 KB)
+07. chart_07_workforce_composition.png               | Company 101              | AR2025 Note 37       | 2649x1360 (186 KB)
+08. chart_08_osat_test_outsourcing.png               | Supply Chain             | CMD 2026 Slide 85    | 2669x1361 (204 KB)
+09. chart_09_design_win_visibility_2030.png          | Growth Visibility        | IR Q3 Slide 9        | 2549x1360 (228 KB)
+10. chart_10_gross_margin_trajectory.png             | Financial Analysis       | Income Statement     | 2668x1389 (273 KB)
+11. chart_11_ebit_ebitda_margins.png                 | Financial Analysis       | Income Statement     | 2669x1389 (315 KB)
+12. chart_12_fcf_generation_conversion.png           | Financial Analysis       | Cash Flow Statement  | 2666x1389 (252 KB)
+13. chart_13_opex_leverage_breakdown.png             | Financial Analysis       | Income Statement     | 2669x1360 (252 KB)
+14. chart_14_scenario_revenue_ebit_comparison.png    | Scenarios                | Scenarios            | 2789x1420 (310 KB)
+15. chart_15_auto_semi_tam_growth.png                | Industry Overview        | IR Q3 Slide 7        | 2719x1391 (223 KB)
+16. chart_16_competitive_positioning_matrix.png      | Competitive Landscape    | Comparable Companies | 2598x1477 (195 KB)
+17. chart_17_elmos_vs_melexis_head_to_head.png       | Competitive Landscape    | Comparable Companies | 2729x1391 (212 KB)
+18. chart_18_working_capital_cycle.png               | Financial Analysis       | Balance Sheet        | 2668x1389 (313 KB)
+19. chart_19_effective_tax_rate_bridge.png           | Financial Analysis       | Income Statement     | 2609x1302 (223 KB)
+20. chart_20_net_cash_and_capital_returns.png        | Capital Allocation       | Balance Sheet & CF   | 2789x1420 (298 KB)
+21. chart_28_dcf_sensitivity_heatmap.png             | Valuation (Core)         | DCF Tab              | 2269x1536 (233 KB)
+22. chart_29_dcf_value_bridge_waterfall.png          | Valuation                | DCF Tab              | 2669x1418 (184 KB)
+23. chart_30_comps_growth_vs_ev_ebitda.png           | Valuation                | Comparable Companies | 2669x1477 (225 KB)
+24. chart_32_valuation_football_field.png            | Valuation (Core)         | Valuation Summary    | 2980x1535 (287 KB)
+
+Omitted Optional Catalog Charts (Per No-Fabrication Rule):
+- chart_19/20 SaaS Customer Cohorts & Unit Economics: Not applicable to automotive fabless semiconductor manufacturer (not disclosed in IFRS filings).
+- chart_34/35 Historical Multiples & Street Target Distribution: Omitted where multi-year daily consensus NTM feeds are unavailable without subscription terminal.

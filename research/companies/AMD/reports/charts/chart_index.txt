@@ -1,0 +1,36 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+AMD INITIATING COVERAGE — CHART INDEX (23 CHARTS @ 300 DPI)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($424.54/sh)
+========================================================================================
+
+GENERATED CHARTS (23 PNGs in research/companies/AMD/reports/charts/):
+ 1. chart_01_stock_price_performance.png             | Page 1 Summary               |  349.3 KB | yfinance market history (2024-11-27 to 2026-11-27)
+ 2. chart_02_revenue_growth_trajectory.png           | Financial Performance        |  279.6 KB | Income Statement tab (FY23A–FY30E)
+ 3. chart_03_revenue_by_product_stacked_area.png     | Financial Performance (CORE) |  287.7 KB | Revenue Model tab — Segment Build
+ 4. chart_04_revenue_by_geography_stacked_bar.png    | Financial Performance (CORE) |  184.9 KB | Revenue Model tab — Geographic Build
+ 5. chart_05_quarterly_datacenter_inflection.png     | Company 101 / Inflection     |  237.5 KB | Q1–Q3 2026 10-Qs & Q4 2026 Guidance
+ 6. chart_06_corporate_milestones_timeline.png       | Company History              |  173.6 KB | SEC Form 10-K & 8-K Timeline
+ 7. chart_08_segment_operating_margins.png           | Financial Analysis           |  182.1 KB | 10-K/10-Q Segment Operating Income
+ 8. chart_10_gross_margin_bridge.png                 | Financial Performance        |  309.4 KB | Income Statement tab — GAAP vs Non-GAAP GM
+ 9. chart_11_ebit_ebitda_margin_expansion.png        | Financial Performance        |  330.7 KB | Income Statement tab — Operating Margins
+10. chart_12_fcf_and_ufcf_generation.png             | Financial Performance        |  226.7 KB | Cash Flow Statement & DCF tabs
+11. chart_13_gaap_vs_nongaap_eps_bridge.png          | Financial Performance        |  209.4 KB | Income Statement tab — GAAP vs Non-GAAP EPS
+12. chart_14_scenario_revenue_ebitda_comparison.png  | Scenario Analysis            |  341.3 KB | Scenarios tab (Bear/Base/Bull)
+13. chart_15_ai_datacenter_tam_som.png               | Market Opportunity (TAM)     |  232.3 KB | Task 1 TAM Sizing & Revenue Model
+14. chart_16_competitive_positioning_matrix.png      | Competitive Landscape        |  254.5 KB | Comparable Companies tab
+15. chart_18_peer_margin_benchmarking.png            | Competitive Benchmarking     |  142.0 KB | Comparable Companies tab
+16. chart_23_rd_sbc_intensity.png                    | Operating Expense Analysis   |  220.6 KB | Income Statement tab — R&D & SBC
+17. chart_25_working_capital_and_inventory.png       | Balance Sheet & NWC          |  230.0 KB | Balance Sheet tab
+18. chart_26_debt_maturity_and_liquidity.png         | Capital Structure & Credit   |  239.5 KB | Q3 2026 10-Q Note 9
+19. chart_28_dcf_sensitivity_heatmap.png             | Valuation Analysis (CORE)    |  257.8 KB | DCF tab — Live 5×5 Sensitivity Grid
+20. chart_29_dcf_value_bridge_waterfall.png          | Valuation Analysis           |  180.4 KB | DCF tab — Value Bridge
+21. chart_31_peer_multiples_comparison.png           | Comparable Companies         |  254.7 KB | Comparable Companies tab
+22. chart_32_valuation_football_field.png            | Valuation Summary (CORE)     |  287.6 KB | Valuation Summary tab — Football Field
+23. chart_33_scenario_and_warrant_dilution.png       | Valuation Summary / Dilution |  298.4 KB | Valuation Summary tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- chart_09 (Customer Cohort Retention / LTV-CAC): Omitted — AMD is a hardware/silicon semiconductor issuer and does not disclose SaaS-style customer cohorts or LTV/CAC.
+- chart_19 / chart_20 (Customer Acquisition / Unit Economics Cohorts): Omitted — Not disclosed in SEC Form 10-K/10-Q filings.
+- chart_24 (S&M Efficiency): Omitted — AMD reports Marketing, General & Administrative (MG&A) combined without separate S&M breakout.
+- chart_34 (10-Year Historical Consensus Forward Multiples): Omitted — No subscription Bloomberg/FactSet historical consensus multiple feed connected.
+- chart_35 (Sell-Side Street Target Price Distribution): Omitted — No subscription consensus analyst target distribution feed connected.

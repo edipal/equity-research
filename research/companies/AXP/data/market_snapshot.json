@@ -1,0 +1,31 @@
+{
+  "as_of_date": "2026-11-27",
+  "close_price": 316.4,
+  "high_52w_intraday": 387.49,
+  "low_52w_intraday": 290.97,
+  "high_52w_close": 384.89,
+  "low_52w_close": 292.27,
+  "yf_52w_high": 387.49,
+  "yf_52w_low": 290.97,
+  "shares_outstanding": 670552018,
+  "market_cap": 212162641920,
+  "beta_yf": 1.077,
+  "beta_5y_weekly_calc": 1.157,
+  "beta_2y_weekly_calc": 1.094,
+  "dividend_rate": 3.8,
+  "dividend_yield": 1.2,
+  "trailing_pe": 17.825352,
+  "forward_pe": 15.650574,
+  "price_to_book": 5.930758,
+  "rf_10y_date": "2026-11-27",
+  "rf_10y_yield": 0.04936,
+  "avg_volume": 3027490,
+  "splits": {
+    "1983-02-11": 1.3333333333333333,
+    "1983-08-11": 1.5,
+    "1987-05-11": 2.0,
+    "1994-05-31": 1.13314447592068,
+    "2000-05-11": 3.0,
+    "2005-10-03": 1.1424654404204273
+  }
+}

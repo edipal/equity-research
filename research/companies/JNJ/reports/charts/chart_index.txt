@@ -1,0 +1,99 @@
+JOHNSON & JOHNSON (NYSE: JNJ) — INSTITUTIONAL CHART INDEX (TASK 4)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($275.51) | Rating: HOLD | Target: $268.00
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 22 (All 300 DPI PNGs)
+============================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title : 3-Year Share Price & Relative Performance vs. S&P 500 and XLV
+    Source: yfinance market data through 2026-11-27; Analyst Model
+
+02. chart_02_revenue_trajectory_growth.png
+    Title : Consolidated Revenue Trajectory & YoY Growth (FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+03. chart_03_revenue_by_product_stacked_area.png [CORE PRIORITY]
+    Title : Revenue by Segment & Therapeutic Pillar (Stacked Area, FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K, Analyst Model [ASSUMPTION]
+
+04. chart_04_revenue_by_geography_stacked_bar.png [CORE PRIORITY]
+    Title : Worldwide Revenue by Geographic Region (Stacked Bar, FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K Note 18, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+05. chart_05_stelara_cliff_vs_growth_engines.png
+    Title : STELARA Patent Cliff vs. Top 8 Innovative Medicine Growth Engines
+    Source: JNJ FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+06. chart_06_oncology_franchise_build.png
+    Title : Oncology Franchise Revenue Breakdown (FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+07. chart_07_immunology_inflection.png
+    Title : Immunology Franchise Inflection — TREMFYA vs. STELARA
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+08. chart_08_neuroscience_growth_pillar.png
+    Title : Neuroscience Revenue Mix — SPRAVATO & CAPLYTA Ramp
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+09. chart_09_medtech_franchise_mix.png
+    Title : MedTech Franchise Mix & DePuy Synthes Separation Scope
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+10. chart_10_cardiovascular_medtech_growth.png
+    Title : MedTech Cardiovascular Interventional Sub-Franchise Growth
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+11. chart_11_margin_progression.png
+    Title : Gross, Core GAAP EBIT & GAAP EBITDA Margin Progression
+    Source: JNJ FY23/FY25 10-K, Analyst Model [ASSUMPTION]
+
+12. chart_12_segment_profitability.png
+    Title : Segment Pre-Tax Income & Margin Profile (IM vs. MedTech)
+    Source: JNJ FY23/FY25 10-K Note 18, Analyst Model [ASSUMPTION]
+
+13. chart_13_gaap_vs_adjusted_eps.png
+    Title : GAAP Diluted EPS vs. Non-GAAP Adjusted Diluted EPS (FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K, Q3 26 Ex. 99.2, Analyst Model [ASSUMPTION]
+
+14. chart_14_fcf_and_conversion.png
+    Title : Operating Cash Flow, CapEx & Levered FCF (FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+15. chart_15_talc_reserve_cash_schedule.png
+    Title : Talc Reserve Roll-Forward & Explicit DCF Cash Settlement Outflows
+    Source: JNJ Form 8-K (2026-07-28), Q3 26 10-Q Note 11, Analyst Model [ASSUMPTION]
+
+16. chart_16_aaa_balance_sheet_deleveraging.png
+    Title : AAA Balance Sheet Deleveraging & Net Debt / EBITDA (FY22A–FY30E)
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+17. chart_17_dividend_king_capital_return.png
+    Title : 64-Year Dividend King DPS Growth & Total Capital Return
+    Source: JNJ FY23/FY25 10-K, Q3 26 10-Q, Analyst Model [ASSUMPTION]
+
+18. chart_20_comps_growth_vs_ev_ebitda.png
+    Title : Hybrid Peer Scatter — Revenue Growth vs. EV / LTM EBITDA
+    Source: yfinance market data as of 2026-11-27; Analyst Model
+
+19. chart_21_comps_valuation_multiples.png
+    Title : Hybrid Peer EV/EBITDA & Forward P/E Comparison
+    Source: yfinance market data as of 2026-11-27; Analyst Model
+
+20. chart_25_sotp_valuation_bridge.png
+    Title : Sum-of-the-Parts Valuation Bridge (FY27E EBITDA Basis)
+    Source: JNJ Analyst Model [ASSUMPTION]
+
+21. chart_28_dcf_sensitivity_heatmap.png [CORE PRIORITY]
+    Title : 5x5 DCF Sensitivity Heatmap (WACC x Terminal Growth g)
+    Source: JNJ Financial Model DCF Tab (Live SUMPRODUCT Formulas) [ASSUMPTION]
+
+22. chart_32_valuation_football_field.png [CORE PRIORITY]
+    Title : Valuation Football Field — DCF, Comps, SOTP & Market References
+    Source: JNJ Financial Model Valuation Summary Tab; yfinance 2026-11-27 [ASSUMPTION]
+
+============================================================================================
+OMITTED NON-DISCLOSED CHARTS (NO-FABRICATION COMPLIANCE):
+- SaaS / Customer Cohort Retention / ARR Bridge / Unit Economics: Not applicable to large-cap biopharma & MedTech.
+- Private Funding Rounds / Valuation Step-Ups: Public company since 1944 (NYSE: JNJ).
+- Precedent M&A Takeover Multiple Chart: Omitted from target weighting (0% weight; $679B Dow 30 blue-chip takeover unlikely).

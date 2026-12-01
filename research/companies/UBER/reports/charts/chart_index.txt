@@ -1,0 +1,111 @@
+UBER TECHNOLOGIES, INC. (NYSE: UBER) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Charts Generated: 20
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+===============================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   3-Year Share Price vs. S&P 500 & 12M Target
+    Section: Executive Summary / Page 1
+    Summary: UBER 3Y daily close vs rebased S&P 500 with $85.00 target and 52W range.
+
+02. chart_02_gross_bookings_trajectory.png
+    Title:   Gross Bookings by Segment & YoY Growth
+    Section: Company Overview / Financial Forecast
+    Summary: Stacked segment Gross Bookings ($137.9B FY23A -> $377.3B FY30E) with YoY growth line.
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Revenue by Operating Segment (Stacked Area)
+    Section: Core Priority / Revenue Model
+    Summary: CORE PRIORITY: Mobility, Delivery & Freight stacked area ($37.3B FY23A -> $92.0B FY30E).
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Revenue by Geography (Stacked Bar)
+    Section: Core Priority / Revenue Model
+    Summary: CORE PRIORITY: US&CAN, EMEA, APAC & LatAm stacked bar reconciled 100% to segment revenue.
+
+05. chart_05_segment_take_rates.png
+    Title:   Mobility & Delivery Revenue Take Rates
+    Section: Revenue Model / Accounting
+    Summary: Illustrates 2026 UK principal-to-agent Mobility reset and Delivery Ads take-rate expansion.
+
+06. chart_06_mapcs_and_trips_scale.png
+    Title:   MAPCs & Annual Trips Scale
+    Section: Company Overview / KPIs
+    Summary: Consumer scale expanding from 150M MAPCs / 9.4B trips (FY23A) to 300M+ MAPCs / 24.5B+ trips (FY30E).
+
+07. chart_07_quarterly_gross_bookings_momentum.png
+    Title:   Quarterly Gross Bookings Momentum
+    Section: Earnings / Momentum
+    Summary: 12-quarter Gross Bookings build showing 5 consecutive quarters of 20%+ YoY growth through Q3 2026A + Q4E guidance.
+
+08. chart_08_gross_and_ebit_margins.png
+    Title:   Gross, GAAP EBIT & Adj. EBITDA Margins
+    Section: Profitability / Margins
+    Summary: GAAP EBIT margin expanding +1,740 bps from 3.0% (FY23A) to 20.4% (FY30E) with SBC strictly expensed.
+
+09. chart_09_opex_operating_leverage.png
+    Title:   Operating Expense Leverage
+    Section: Profitability / Cost Structure
+    Summary: Breakdown of OpEx % of revenue demonstrating over 1,000 bps of fixed-cost operating leverage.
+
+10. chart_10_gaap_ebit_to_adj_ebitda_bridge.png
+    Title:   GAAP EBIT to Adj. EBITDA Bridge
+    Section: Accounting & Quality of Earnings
+    Summary: Explicit GAAP vs Non-GAAP reconciliation ($7,034M GAAP EBIT -> $7,803M GAAP EBITDA -> $10,750M Adj. EBITDA).
+
+11. chart_11_fcf_and_conversion.png
+    Title:   Free Cash Flow & FCF Margin
+    Section: Cash Flow & Capital Allocation
+    Summary: Asset-light FCF compounding from $3.4B (FY23A) to $9.8B (FY25A) and $21.4B (FY30E).
+
+12. chart_12_cash_and_insurance_segregation.png
+    Title:   Unrestricted Cash vs. Restricted Insurance Collateral
+    Section: Balance Sheet Rigor
+    Summary: Visualizes strict exclusion of $11.37B restricted insurance collateral from Net Debt alongside $11.47B non-op equity stakes.
+
+13. chart_13_non_op_equity_investments.png
+    Title:   Non-Operating Equity Investments Breakdown
+    Section: Balance Sheet / EV Bridge
+    Summary: Itemized $11.47B equity stake portfolio ($5.44/diluted share) credited in Enterprise-to-Equity bridge.
+
+14. chart_14_debt_maturity_and_leverage.png
+    Title:   Debt Maturity Ladder ($15.79B Principal)
+    Section: Credit & Capital Structure
+    Summary: Well-laddered IG debt profile incorporating Sept 2026 €4.5B Euro Notes with zero maturities until May 2028.
+
+15. chart_15_buybacks_and_share_count.png
+    Title:   Share Repurchases & Diluted Share Count
+    Section: Capital Allocation
+    Summary: Shows $6.5B FY25 buybacks and projected $5.5B-$9.5B/yr retiring ~330M net diluted shares by FY30E.
+
+16. chart_16_av_scenario_comparison.png
+    Title:   Bear / Base / Bull AV Scenario Analysis
+    Section: Scenario Analysis / AV Debate
+    Summary: Side-by-side comparison of Bear ($36.28), Base ($85.45) & Bull ($132.88) implied price and FY30E GAAP EBIT.
+
+17. chart_24_comps_ev_ebitda_vs_growth.png
+    Title:   Peer Scatter: EV/EBITDA vs. Revenue Growth
+    Section: Comparable Companies
+    Summary: Shows UBER trading at 17.4x LTM Core EV/EBITDA vs 19.9x peer median despite 18.3% revenue growth.
+
+18. chart_25_comps_multiples_comparison.png
+    Title:   Comps Multiples Benchmark (Fwd P/E & EV/EBITDA)
+    Section: Comparable Companies
+    Summary: Ranked bar chart comparing UBER vs 8 global mobility, delivery & travel marketplace peers.
+
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title:   DCF 5x5 Sensitivity Heatmap (WACC vs. g)
+    Section: Core Priority / DCF Valuation
+    Summary: CORE PRIORITY: 5x5 live-formula heatmap centered on WACC 10.29% & g 2.75% ($80.81/sh; float formatted).
+
+20. chart_32_valuation_football_field.png
+    Title:   Valuation Football Field Summary
+    Section: Core Priority / Valuation Summary
+    Summary: CORE PRIORITY: Horizontal valuation range across DCF, Comps & 52W range with $66.63 current & $85.00 target markers.
+
+===============================================================================================
+OMISSIONS LOGGED (NO-FABRICATION POLICY):
+- Undisclosed cohort LTV/CAC retention curves and private AV partner contract terms are omitted
+  rather than estimated without primary SEC filing disclosure.
+- Precedent M&A transactions chart omitted (assigned 0% weight; M&A is inbound via Delivery Hero
+  and ezCater rather than UBER as a takeover target).

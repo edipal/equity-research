@@ -1,0 +1,15 @@
+{
+  "fy2025_aif.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926020411/su-20251231xex99d1.htm",
+  "fy2025_mda.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926020411/su-20251231xex99d2.htm",
+  "fy2025_fs.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926020411/su-20251231xex99d3.htm",
+  "fy2023_fs.txt": "https://www.sec.gov/Archives/edgar/data/311337/000155837024003724/su-20231231xex99d3.htm",
+  "fy2023_mda.txt": "https://www.sec.gov/Archives/edgar/data/311337/000155837024003724/su-20231231xex99d2.htm",
+  "q3_2026_er.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926122236/su-ex99d1.htm",
+  "q3_2026_mda.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926122233/su-ex99d1.htm",
+  "q3_2026_fs.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926122233/su-ex99d2.htm",
+  "q2_2026_er.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926090544/su-20260804xex99d1.htm",
+  "q1_2026_er.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926055746/su-20260505xex99d1.htm",
+  "nov23_2026_6k.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926131149/tm2630499d1_ex99-1.htm",
+  "dec2025_2026_guidance.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465925120163/tm2533269d1_ex99-1.htm",
+  "mar2026_proxy_notice.txt": "https://www.sec.gov/Archives/edgar/data/311337/000110465926036991/tm269182d3_ex99-1.htm"
+}

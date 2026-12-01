@@ -1,0 +1,32 @@
+{
+  "10q_2026-09-26": [
+    "2026-11-05",
+    "2026-09-26",
+    "https://www.sec.gov/Archives/edgar/data/916365/000091636526000079/tsco-20260926.htm"
+  ],
+  "10q_2026-06-27": [
+    "2026-08-06",
+    "2026-06-27",
+    "https://www.sec.gov/Archives/edgar/data/916365/000091636526000059/tsco-20260627.htm"
+  ],
+  "10q_2026-03-28": [
+    "2026-05-07",
+    "2026-03-28",
+    "https://www.sec.gov/Archives/edgar/data/916365/000091636526000024/tsco-20260328.htm"
+  ],
+  "def14a": [
+    "2026-03-26",
+    "2026-05-14",
+    "https://www.sec.gov/Archives/edgar/data/916365/000119312526126620/d16327ddef14a.htm"
+  ],
+  "10k_latest": [
+    "2026-02-19",
+    "2025-12-27",
+    "https://www.sec.gov/Archives/edgar/data/916365/000091636526000014/tsco-20251227.htm"
+  ],
+  "10k_prior": [
+    "2025-02-20",
+    "2024-12-28",
+    "https://www.sec.gov/Archives/edgar/data/916365/000091636525000076/tsco-20241228.htm"
+  ]
+}

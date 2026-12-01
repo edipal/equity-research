@@ -1,0 +1,35 @@
+ROYAL CARIBBEAN CRUISES LTD. (NYSE: RCL) — CHART INDEX
+Report Date: 2026-11-30 | Market Close Anchor: 2026-11-27 ($315.35/sh)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Generated Charts: 23 (All 300 DPI PNG, verified via Pillow)
+========================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png           | Page 1 Summary             | 2728x1299px (364 KB) | 24M RCL stock price vs S&P 500, 52W range & $343 target
+02. chart_02_revenue_growth.png                    | Financial Analysis         | 2728x1508px (287 KB) | Consolidated Revenue ($B) & YoY Growth (%) FY22A-FY31E
+03. chart_03_revenue_by_product_stacked_area.png   | Financial Analysis [CORE]  | 2761x1508px (271 KB) | Revenue by Stream (Ticket vs Onboard & Other) Stacked Area
+04. chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis [CORE]  | 2742x1568px (209 KB) | Revenue by Itinerary Geography Stacked Bar
+05. chart_05_apcd_capacity_and_occupancy.png       | Cruise Unit Economics      | 2730x1478px (294 KB) | APCD Capacity (M) & Occupancy (%) FY22A-FY31E
+06. chart_06_net_yield_vs_ncc_ex_fuel.png          | Cruise Unit Economics      | 2829x1508px (268 KB) | Net Yields vs NCC ex-Fuel per APCD Spread
+07. chart_07_fuel_economics_and_hedging.png        | Cruise Unit Economics      | 3047x1448px (320 KB) | Fuel Expense, Net Price/MT & 2026-2029 Swap Hedge Coverage
+08. chart_08_fleet_and_orderbook_berths.png        | Company 101 / Fleet        | 2778x1449px (207 KB) | Operating Fleet & Committed Orderbook Berths by Brand
+09. chart_09_global_cruise_penetration_tam.png     | Industry & TAM             | 3030x1448px (198 KB) | Global Cruise Guests (2019-2025) & Regional Population Penetration
+10. chart_10_gross_and_operating_margins.png       | Financial Analysis         | 2729x1508px (278 KB) | Cruise Operating, GAAP Gross & Standalone EBIT Margins
+11. chart_11_ebitda_and_adjusted_ebitda.png        | Financial Analysis         | 2728x1508px (255 KB) | Standalone Operating EBITDA vs Management Adjusted EBITDA
+12. chart_12_fcf_and_capex_cycle.png               | Financial Analysis / CapEx | 2870x1567px (254 KB) | CFO, Ship Newbuild vs Non-Ship CapEx Bulge & Levered FCF
+13. chart_13_eps_and_perfecta_bridge.png           | Financial Analysis         | 2816x1478px (275 KB) | GAAP vs Adjusted Diluted EPS & Perfecta $20-Handle Target
+14. chart_14_scenario_revenue_and_ebitda.png       | Scenario Analysis          | 3030x1478px (257 KB) | Bear/Base/Bull FY31E Revenue, EBITDA & Implied Target Prices
+15. chart_15_customer_deposits_float.png           | Balance Sheet / Float      | 2728x1478px (257 KB) | Unearned Customer Deposits Float ($B & % Revenue)
+16. chart_16_deleveraging_and_ig_credit.png        | Balance Sheet / Credit     | 2730x1508px (267 KB) | Net Debt/EBITDA Deleveraging & ROIC Progression
+17. chart_17_tui_cruises_jv_earnings.png           | TUI JV & Bridge            | 2720x1447px (191 KB) | 50% TUI Cruises JV Equity Income vs Cash Dividends Received
+18. chart_26_debt_maturity_profile.png             | Credit & Liquidity         | 2608x1389px (145 KB) | Scheduled Debt Maturities (Q4 26-2030) vs $7.4B Liquidity
+19. chart_28_dcf_sensitivity_heatmap.png           | Valuation [CORE]           | 2359x1655px (264 KB) | 5x5 Perpetuity DCF Sensitivity Heatmap (WACC x g)
+20. chart_29_dcf_value_bridge_waterfall.png        | Valuation / DCF            | 2848x1508px (165 KB) | Perpetuity DCF Enterprise-to-Equity Value Bridge Waterfall
+21. chart_30_comps_margin_vs_multiple.png          | Valuation / Comps          | 2730x1567px (191 KB) | EBITDA Margin vs EV/EBITDA Scatter (10 Peers + RCL)
+22. chart_31_peer_multiples_comparison.png         | Valuation / Comps          | 2850x1508px (163 KB) | LTM EV/EBITDA & Forward P/E Across 10 Peers + RCL
+23. chart_32_valuation_football_field.png          | Valuation [CORE]           | 2884x1686px (296 KB) | Valuation Football Field with Current ($315.35) & Target ($343.00)
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohort / NDR / LTV-CAC charts (chart_19, chart_20): Omitted because RCL does not disclose recurring SaaS-style customer cohorts or CAC in Form 10-K/10-Q filings.
+- R&D Intensity chart (chart_23): Omitted because cruise lines capitalize naval architecture in ship PP&E rather than reporting standalone R&D expense.
+- Precedent M&A Transactions chart: Omitted because M&A is not an active takeover catalyst for RCL (0% target weight).

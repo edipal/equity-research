@@ -1,0 +1,822 @@
+
+=== Q3_2026_10Q.htm TABLE 3 (12 rows) ===
+  MA | 04-2456637
+  (State or other jurisdiction of incorporation) | (I.R.S. Employer Identification No.)
+  One Congress Street
+  Boston, | MA | 02114
+  (Address of principal executive offices) | (Zip Code)
+  (617) | 786-3000
+  (Registrant's telephone number, including area code)
+  Securities registered pursuant to Section 12(b) of the Act:
+  Title of Each Class | Trading Symbol(s) | Name of each exchange on which registered
+  Common Stock, $1 par value per share | STT | New York Stock Exchange
+  Depositary Shares, each representing a 1/4,000th ownership interest in a share of | STT.PRG | New York Stock Exchange
+  Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series G, without par value per share
+
+=== Q3_2026_10Q.htm TABLE 6 (44 rows) ===
+  Page
+  PART I | FINANCIAL INFORMATION
+  Item 2 | Management's Discussion and Analysis of Financial Condition and Results of Operations | 4
+  General | 4
+  Financial Results and Highlights | 8
+  Consolidated Results of Operations | 9
+  Total Revenue | 9
+  Net Interest Income | 15
+  Provision for Credit Losses | 18
+  Expenses | 18
+  Repositioning Charges | 19
+  Income Tax Expense | 19
+  Line of Business Information | 19
+  Investment Servicing | 20
+  Investment Management | 20
+  Financial Condition | 21
+  Investment Securities | 21
+  Loans | 24
+  Risk Management | 25
+  Credit and Counterparty Risk Management | 25
+  Liquidity Risk Management | 25
+  Operational Risk Management | 28
+  Information Technology Risk Management | 29
+  Market Risk Management | 29
+  Model Risk Management | 33
+  Strategic Risk Management | 33
+  Capital | 33
+  Off-Balance Sheet Arrangements | 42
+  Recent Accounting Developments | 42
+  Item 3 | Quantitative and Qualitative Disclosures About Market Risk | 43
+  Item 4 | Controls and Procedures | 43
+  Item 1 | Financial Statements | 44
+  Consolidated Statement of Income (unaudited) | 44
+  Consolidated Statement of Comprehensive Income (unaudited) | 45
+  Consolidated Statement of Condition | 46
+  Consolidated Statement of Changes in Shareholders' Equity (unaudited) | 47
+  Consolidated Statement of Cash Flows (unaudited) | 48
+  Condensed Notes to Consolidated Financial Statements (unaudited) | 49
+  Note 1. Summary of Significant Accounting Policies | 49
+  Note 2. Fair Value | 50
+  Note 3. Investment Securities | 53
+  Note 4. Loans and Allowance for Credit Losses | 57
+  Note 5. Goodwill and Other Intangible Assets | 62
+  Note 6. Other Assets | 63
+
+=== Q3_2026_10Q.htm TABLE 8 (49 rows) ===
+  TABLE 1: OVERVIEW OF FINANCIAL RESULTS
+  Three Months Ended September 30, | % Change
+  (Dollars in millions, except per share amounts) | 2026 | 2025
+  Total fee revenue | 3,140 | 2,829 | 11
+  Net interest income | 864 | 715 | 21
+  Total other income | — | 1 | nm
+  Total revenue | 4,004 | 3,545 | 13
+  Provision for credit losses | (4) | 9 | nm
+  Total expenses | 2,620 | 2,434 | 8
+  Income before income tax expense | 1,388 | 1,102 | 26
+  Income tax expense | 298 | 241 | 24
+  Net income | 1,090 | 861 | 27
+  Adjustments to net income:
+  Dividends on preferred stock (1) | (59) | (58) | (2)
+  Earnings allocated to participating securities (2) | (1) | (1) | —
+  Net income available to common shareholders | 1,030 | 802 | 28
+  Earnings per common share:
+  Basic | 3.76 | 2.83 | 33
+  Diluted | 3.69 | 2.78 | 33
+  Average common shares outstanding (in thousands):
+  Basic | 274,182 | 283,434 | (3)
+  Diluted | 279,292 | 288,163 | (3)
+  Cash dividends declared per common share | 0.92 | 0.84 | 10
+  Return on average common equity | 16.4 | 13.4 | 300 | bps
+  Pre-tax margin | 34.6 | 31.1 | 350
+  Nine Months Ended September 30, | % Change
+  (Dollars in millions, except per share amounts) | 2026 | 2025
+  Total fee revenue | 9,288 | 8,118 | 14
+  Net interest income | 2,559 | 2,158 | 19
+  Total other income | 1 | 1 | —
+  Total revenue | 11,848 | 10,277 | 15
+  Provision for credit losses | 12 | 51 | (76)
+  Total expenses | 8,090 | 7,413 | 9
+  Income before income tax expense | 3,746 | 2,813 | 33
+  Income tax expense | 808 | 615 | 31
+  Net income | 2,938 | 2,198 | 34
+  Adjustments to net income:
+  Dividends on preferred stock (1) | (175) | (167) | (5)
+  Earnings allocated to participating securities (2) | (2) | (2) | —
+  Net income available to common shareholders | 2,761 | 2,029 | 36
+  Earnings per common share:
+  Basic | 9.99 | 7.09 | 41
+  Diluted | 9.82 | 6.98 | 41
+  Average common shares outstanding (in thousands):
+  Basic | 276,240 | 286,074 | (3)
+  Diluted | 281,063 | 290,439 | (3)
+  Cash dividends declared per common share | 2.60 | 2.36 | 10
+  Return on average common equity | 15.0 | 11.6 | 340 | bps
+  Pre-tax margin | 31.6 | 27.4 | 420
+
+=== Q3_2026_10Q.htm TABLE 10 (37 rows) ===
+  TABLE 2: TOTAL REVENUE
+  Three Months Ended September 30, | % Change
+  (Dollars in millions) | 2026 | 2025
+  Fee revenue:
+  Servicing fees | 1,492 | 1,357 | 10
+  Management fees (1) | 797 | 664 | 20
+  Foreign exchange trading services (1) | 427 | 364 | 17
+  Securities finance | 151 | 138 | 9
+  Software services (1) | 175 | 167 | 5
+  Other fee revenue (1) | 98 | 139 | (29)
+  Total fee revenue | 3,140 | 2,829 | 11
+  Net interest income:
+  Interest income | 2,916 | 2,918 | —
+  Interest expense | 2,052 | 2,203 | (7)
+  Net interest income | 864 | 715 | 21
+  Other income:
+  Gains (losses) from sales of available-for-sale securities, net | — | 1 | nm
+  Total other income | — | 1 | nm
+  Total revenue | 4,004 | 3,545 | 13
+  Nine Months Ended September 30, | % Change
+  (Dollars in millions) | 2026 | 2025
+  Fee revenue:
+  Servicing fees | 4,369 | 3,936 | 11
+  Management fees (1) | 2,293 | 1,851 | 24
+  Foreign exchange trading services (1) | 1,356 | 1,094 | 24
+  Securities finance | 417 | 378 | 10
+  Software services (1) | 510 | 494 | 3
+  Other fee revenue (1) | 343 | 365 | (6)
+  Total fee revenue | 9,288 | 8,118 | 14
+  Net interest income:
+  Interest income | 8,410 | 8,895 | (5)
+  Interest expense | 5,851 | 6,737 | (13)
+  Net interest income | 2,559 | 2,158 | 19
+  Other income:
+  Gains (losses) from sales of available-for-sale securities, net | 1 | 1 | —
+  Total other income | 1 | 1 | —
+  Total revenue | 11,848 | 10,277 | 15
+
+=== Q3_2026_10Q.htm TABLE 11 (7 rows) ===
+  TABLE 3: ASSETS UNDER CUSTODY AND/OR ADMINISTRATION BY PRODUCT (1)
+  (In billions) | September 30, 2026 | December 31, 2025 | September 30, 2025
+  Collective funds, including ETFs | 20,852 | 17,997 | 17,795
+  Mutual funds | 14,127 | 13,518 | 13,209
+  Pension products | 11,318 | 10,452 | 10,321
+  Insurance and other products | 12,876 | 11,833 | 10,339
+  Total | 59,173 | 53,800 | 51,664
+
+=== Q3_2026_10Q.htm TABLE 12 (6 rows) ===
+  TABLE 4: ASSETS UNDER CUSTODY AND/OR ADMINISTRATION BY ASSET CLASS (1)
+  (In billions) | September 30, 2026 | December 31, 2025 | September 30, 2025
+  Equities | 36,136 | 31,879 | 31,124
+  Fixed-income | 14,074 | 13,830 | 12,874
+  Short-term and other investments (2) | 8,963 | 8,091 | 7,666
+  Total | 59,173 | 53,800 | 51,664
+
+=== Q3_2026_10Q.htm TABLE 13 (6 rows) ===
+  TABLE 5: ASSETS UNDER CUSTODY AND/OR ADMINISTRATION BY GEOGRAPHY (1)(3)
+  (In billions) | September 30, 2026 | December 31, 2025 | September 30, 2025
+  Americas | 40,932 | 37,422 | 36,698
+  Europe/Middle East/Africa | 14,174 | 12,918 | 11,570
+  Asia-Pacific | 4,067 | 3,460 | 3,396
+  Total | 59,173 | 53,800 | 51,664
+
+=== Q3_2026_10Q.htm TABLE 24 (55 rows) ===
+  TABLE 10: AVERAGE BALANCES AND INTEREST RATES - FULLY TAXABLE-EQUIVALENT BASIS (1)
+  Three Months Ended September 30,
+  2026 | 2025
+  (Dollars in millions; fully taxable-equivalent basis) | Average Balance | Interest Revenue/Expense | Rate | Average Balance | Interest Revenue/Expense | Rate
+  Interest-bearing deposits with banks | 100,858 | 748 | 2.94 | 88,130 | 671 | 3.03
+  Securities purchased under resale agreements (2) | 8,320 | 141 | 6.73 | 8,643 | 170 | 7.82
+  Trading account assets | 897 | 1 | 0.65 | 806 | 2 | 0.90
+  Investment securities:
+  Investment securities available-for-sale | 73,680 | 763 | 4.14 | 69,898 | 775 | 4.43
+  Investment securities held-to-maturity | 34,599 | 193 | 2.24 | 41,923 | 226 | 2.15
+  Total Investment securities | 108,279 | 956 | 3.53 | 111,821 | 1,001 | 3.58
+  Loans (3) | 50,358 | 590 | 4.65 | 46,500 | 584 | 4.98
+  Other interest-earning assets (4) | 36,408 | 480 | 5.23 | 39,557 | 491 | 4.92
+  Average total interest-earning assets | 305,120 | 2,916 | 3.79 | 295,457 | 2,919 | 3.92
+  Interest-bearing deposits:
+  U.S. | 164,807 | 1,228 | 2.96 | 157,132 | 1,384 | 3.49
+  Non-U.S. | 77,240 | 293 | 1.51 | 73,428 | 276 | 1.49
+  Total interest-bearing deposits (5)(6) | 242,047 | 1,521 | 2.49 | 230,560 | 1,660 | 2.86
+  Securities sold under repurchase agreements | 487 | 4 | 2.89 | 1,002 | 8 | 3.44
+  Other short-term borrowings | 1,906 | 18 | 3.81 | 10,069 | 124 | 4.88
+  Long-term debt | 25,598 | 297 | 4.64 | 25,273 | 311 | 4.93
+  Other interest-bearing liabilities (7) | 4,919 | 212 | 17.09 | 3,445 | 100 | 11.39
+  Average total interest-bearing liabilities | 274,957 | 2,052 | 2.96 | 270,349 | 2,203 | 3.23
+  Interest rate spread | 0.83 | 0.69
+  Net interest income, fully taxable-equivalent basis | 864 | 716
+  Net interest margin, fully taxable-equivalent basis | 1.12 | 0.96
+  Tax-equivalent adjustment | — | (1)
+  Net interest income, GAAP basis | 864 | 715
+  Nine Months Ended September 30,
+  2026 | 2025
+  (Dollars in millions; fully taxable-equivalent basis) | Average Balance | Interest Revenue/Expense | Rate | Average Balance | Interest Revenue/Expense | Rate
+  Interest-bearing deposits with banks | 101,636 | 2,190 | 2.88 | 93,060 | 2,232 | 3.21
+  Securities purchased under resale agreements (2) | 8,168 | 444 | 7.26 | 8,513 | 514 | 8.08
+  Trading account assets | 860 | 5 | 0.72 | 784 | 2 | 0.38
+  Investment securities:
+  Investment securities available-for-sale | 72,131 | 2,208 | 4.08 | 67,039 | 2,252 | 4.48
+  Investment securities held-to-maturity | 35,895 | 601 | 2.23 | 44,293 | 701 | 2.11
+  Total Investment securities | 108,026 | 2,809 | 3.47 | 111,332 | 2,953 | 3.54
+  Loans (3) | 49,682 | 1,712 | 4.61 | 45,179 | 1,715 | 5.07
+  Other interest-earning assets (4) | 32,885 | 1,250 | 5.09 | 37,694 | 1,480 | 5.25
+  Average total interest-earning assets | 301,257 | 8,410 | 3.73 | 296,562 | 8,896 | 4.01
+  Interest-bearing deposits:
+  U.S. | 160,431 | 3,511 | 2.93 | 157,131 | 4,128 | 3.51
+  Non-U.S. | 76,781 | 837 | 1.46 | 71,340 | 791 | 1.48
+  Total interest-bearing deposits (5)(6) | 237,212 | 4,348 | 2.45 | 228,471 | 4,919 | 2.88
+  Securities sold under repurchase agreements | 339 | 7 | 2.71 | 2,884 | 94 | 4.37
+  Other short-term borrowings | 3,307 | 96 | 3.89 | 10,692 | 374 | 4.67
+  Long-term debt | 25,590 | 879 | 4.58 | 24,965 | 930 | 4.97
+  Other interest-bearing liabilities (7) | 4,872 | 521 | 14.30 | 4,147 | 420 | 13.53
+  Average total interest-bearing liabilities | 271,320 | 5,851 | 2.88 | 271,159 | 6,737 | 3.32
+  Interest rate spread | 0.85 | 0.69
+  Net interest income, fully taxable-equivalent basis | 2,559 | 2,159
+  Net interest margin, fully taxable-equivalent basis | 1.14 | 0.97
+  Tax-equivalent adjustment | — | (1)
+  Net interest income, GAAP basis | 2,559 | 2,158
+
+=== Q3_2026_10Q.htm TABLE 27 (33 rows) ===
+  TABLE 13: INVESTMENT SERVICING LINE OF BUSINESS RESULTS
+  (Dollars in millions, except where otherwise noted) | Three Months Ended September 30, | % Change
+  2026 | 2025
+  Servicing fees | 1,492 | 1,357 | 10
+  Foreign exchange trading services | 425 | 364 | 17
+  Securities finance | 141 | 133 | 6
+  Software services | 175 | 167 | 5
+  Other fee revenue | 105 | 128 | (18)
+  Total fee revenue | 2,338 | 2,149 | 9
+  Net interest income | 862 | 711 | 21
+  Total other income | — | 1 | nm
+  Total revenue | 3,200 | 2,861 | 12
+  Provision for credit losses | (4) | 9 | nm
+  Total expenses | 2,116 | 1,994 | 6
+  Income before income tax expense | 1,088 | 858 | 27
+  Pre-tax margin | 34.0 | 30.0 | 400 | bps
+  Average assets (in billions) | 358.9 | 336.9 | 6.5
+  (Dollars in millions, except where otherwise noted) | Nine Months Ended September 30, | % Change
+  2026 | 2025
+  Servicing fees | 4,369 | 3,936 | 11
+  Foreign exchange trading services | 1,348 | 1,091 | 24
+  Securities finance | 391 | 360 | 9
+  Software services | 510 | 518 | (2)
+  Other fee revenue | 324 | 341 | (5)
+  Total fee revenue | 6,942 | 6,246 | 11
+  Net interest income | 2,554 | 2,146 | 19
+  Total other income | 1 | 1 | —
+  Total revenue | 9,497 | 8,393 | 13
+  Provision for credit losses | 12 | 51 | (76)
+  Total expenses | 6,467 | 6,008 | 8
+  Income before income tax expense | 3,018 | 2,334 | 29
+  Pre-tax margin | 31.8 | 27.8 | 400 | bps
+  Average assets (in billions) | 356.6 | 340.4 | 4.8
+
+=== Q3_2026_10Q.htm TABLE 28 (27 rows) ===
+  TABLE 14: INVESTMENT MANAGEMENT LINE OF BUSINESS RESULTS
+  (Dollars in millions, except where otherwise noted) | Three Months Ended September 30, | % Change
+  2026 | 2025
+  Management fees (1) | 797 | 664 | 20
+  Foreign exchange trading services | 2 | — | nm
+  Securities finance | 10 | 5 | 100
+  Other fee revenue (2) | (7) | 11 | nm
+  Total fee revenue | 802 | 680 | 18
+  Net interest income | 2 | 4 | (50)
+  Total revenue | 804 | 684 | 18
+  Total expenses | 504 | 440 | 15
+  Income before income tax expense | 300 | 244 | 23
+  Pre-tax margin | 37.3 | 35.7 | 160 | bps
+  Average assets (in billions) | 4.2 | 3.6 | 16.7
+  (Dollars in millions, except where otherwise noted) | Nine Months Ended September 30, | % Change
+  2026 | 2025
+  Management fees (1) | 2,293 | 1,851 | 24
+  Foreign exchange trading services | 8 | — | nm
+  Securities finance | 26 | 18 | 44
+  Other fee revenue (2) | 19 | 24 | (21)
+  Total fee revenue | 2,346 | 1,893 | 24
+  Net interest income | 5 | 12 | (58)
+  Total revenue | 2,351 | 1,905 | 23
+  Total expenses | 1,493 | 1,288 | 16
+  Income before income tax expense | 858 | 617 | 39
+  Pre-tax margin | 36.5 | 32.4 | 410 | bps
+  Average assets (in billions) | 4.0 | 3.5 | 14.3
+
+=== Q3_2026_10Q.htm TABLE 51 (27 rows) ===
+  TABLE 29: REGULATORY CAPITAL STRUCTURE AND RELATED REGULATORY CAPITAL RATIOS
+  State Street Corporation | State Street Bank
+  (Dollars in millions) | Basel III Advanced Approaches September 30, 2026 | Basel III Standardized Approach September 30, 2026 | Basel III Advanced Approaches December 31, 2025 | Basel III Standardized Approach December 3
+  Common shareholders' equity:
+  Common stock and related surplus | 11,212 | 11,212 | 11,209 | 11,209 | 13,333 | 13,333 | 13,333 | 13,333
+  Retained earnings | 33,439 | 33,439 | 31,392 | 31,392 | 16,848 | 16,848 | 16,401 | 16,401
+  Accumulated other comprehensive income (loss) | (1,624) | (1,624) | (1,043) | (1,043) | (1,380) | (1,380) | (815) | (815)
+  Treasury stock, at cost | (18,372) | (18,372) | (17,276) | (17,276) | — | — | — | —
+  Total | 24,655 | 24,655 | 24,282 | 24,282 | 28,801 | 28,801 | 28,919 | 28,919
+  Regulatory capital adjustments:
+  Goodwill and other intangible assets, net of associated deferred tax liabilities | (8,695) | (8,695) | (8,921) | (8,921) | (8,097) | (8,097) | (8,342) | (8,342)
+  Other adjustments (1) | (527) | (527) | (549) | (549) | (386) | (386) | (419) | (419)
+  Common equity tier 1 capital | 15,433 | 15,433 | 14,812 | 14,812 | 20,318 | 20,318 | 20,158 | 20,158
+  Preferred stock | 4,055 | 4,055 | 3,559 | 3,559 | — | — | — | —
+  Tier 1 capital | 19,488 | 19,488 | 18,371 | 18,371 | 20,318 | 20,318 | 20,158 | 20,158
+  Qualifying subordinated long-term debt | 1,662 | 1,662 | 1,872 | 1,872 | 520 | 520 | 524 | 524
+  Adjusted allowance for credit losses | 15 | 166 | 18 | 203 | 15 | 166 | 18 | 203
+  Total capital | 21,165 | 21,316 | 20,261 | 20,446 | 20,853 | 21,004 | 20,700 | 20,885
+  Risk-weighted assets:
+  Credit risk (2) | 65,875 | 138,454 | 60,594 | 125,138 | 61,998 | 135,732 | 56,438 | 121,747
+  Operational risk (3) | 47,213 | NA | 51,638 | NA | 46,888 | NA | 50,025 | NA
+  Market risk | 2,138 | 2,138 | 2,125 | 2,125 | 2,138 | 2,138 | 2,125 | 2,125
+  Total risk-weighted assets | 115,226 | 140,592 | 114,357 | 127,263 | 111,024 | 137,870 | 108,588 | 123,872
+  Capital Ratios: | 2026 Minimum Requirements Including Capital Conservation Buffer and G-SIB Surcharge (4) | 2025 Minimum Requirements Including Capital Conservation Buffer and G-SIB Surcharge (4)
+  Common equity tier 1 capital | 8.0 | 8.0 | 13.4 | 11.0 | 13.0 | 11.6 | 18.3 | 14.7 | 18.6 | 16.3
+  Tier 1 capital | 9.5 | 9.5 | 16.9 | 13.9 | 16.1 | 14.4 | 18.3 | 14.7 | 18.6 | 16.3
+  Total capital | 11.5 | 11.5 | 18.4 | 15.2 | 17.7 | 16.1 | 18.8 | 15.2 | 19.1 | 16.9
+
+=== Q3_2026_10Q.htm TABLE 53 (29 rows) ===
+  TABLE 30: CAPITAL ROLL-FORWARD
+  (In millions) | Basel III Advanced Approaches September 30, 2026 | Basel III Standardized Approach September 30, 2026 | Basel III Advanced Approaches December 31, 2025 | Basel III Standardized Approach December 31, 2025
+  Common equity tier 1 capital:
+  Common equity tier 1 capital balance, beginning of period | 14,812 | 14,812 | 13,799 | 13,799
+  Net income | 2,938 | 2,938 | 2,945 | 2,945
+  Changes in treasury stock, at cost | (1,096) | (1,096) | (1,078) | (1,078)
+  Dividends declared | (890) | (890) | (1,135) | (1,135)
+  Goodwill and other intangible assets, net of associated deferred tax liabilities | 226 | 226 | (601) | (601)
+  Accumulated other comprehensive income (loss) (1) | (581) | (581) | 1,057 | 1,057
+  Other adjustments (1) | 24 | 24 | (175) | (175)
+  Changes in common equity tier 1 capital | 621 | 621 | 1,013 | 1,013
+  Common equity tier 1 capital balance, end of period | 15,433 | 15,433 | 14,812 | 14,812
+  Additional tier 1 capital:
+  Tier 1 capital balance, beginning of period | 18,371 | 18,371 | 16,615 | 16,615
+  Changes in common equity tier 1 capital | 621 | 621 | 1,013 | 1,013
+  Net issuance of preferred stock | 496 | 496 | 743 | 743
+  Changes in tier 1 capital | 1,117 | 1,117 | 1,756 | 1,756
+  Tier 1 capital balance, end of period | 19,488 | 19,488 | 18,371 | 18,371
+  Tier 2 capital:
+  Tier 2 capital balance, beginning of period | 1,890 | 2,075 | 1,861 | 2,044
+  Net issuance and changes in long-term debt qualifying as tier 2 capital | (210) | (210) | 11 | 11
+  Changes in adjusted allowance for credit losses | (3) | (37) | 18 | 20
+  Changes in tier 2 capital | (213) | (247) | 29 | 31
+  Tier 2 capital balance, end of period | 1,677 | 1,828 | 1,890 | 2,075
+  Total capital:
+  Total capital balance, beginning of period | 20,261 | 20,446 | 18,476 | 18,659
+  Changes in tier 1 capital | 1,117 | 1,117 | 1,756 | 1,756
+  Changes in tier 2 capital | (213) | (247) | 29 | 31
+  Total capital balance, end of period | 21,165 | 21,316 | 20,261 | 20,446
+
+=== Q3_2026_10Q.htm TABLE 57 (22 rows) ===
+  TABLE 32: TIER 1 AND SUPPLEMENTARY LEVERAGE RATIOS
+  (Dollars in millions) | September 30, 2026 | December 31, 2025
+  State Street:
+  Tier 1 capital | 19,488 | 18,371
+  Average assets | 363,098 | 342,448
+  Less: adjustments for deductions from tier 1 capital and other | (9,222) | (9,470)
+  Adjusted average assets for tier 1 leverage ratio | 353,876 | 332,978
+  Additional SLR exposure | 46,645 | 43,235
+  Adjustments for deductions of qualifying central bank deposits | (96,886) | (91,545)
+  Total assets for SLR | 303,635 | 284,668
+  Tier 1 leverage ratio (1) | 5.5 | 5.5
+  Supplementary leverage ratio | 6.4 | 6.5
+  State Street Bank (2) :
+  Tier 1 capital | 20,318 | 20,158
+  Average assets | 357,543 | 336,795
+  Less: adjustments for deductions from tier 1 capital and other | (8,483) | (8,761)
+  Adjusted average assets for tier 1 leverage ratio | 349,060 | 328,034
+  Additional SLR exposure | 47,043 | 43,346
+  Adjustments for deductions of qualifying central bank deposits | (96,886) | (91,545)
+  Total assets for SLR | 299,217 | 279,835
+  Tier 1 leverage ratio (1) | 5.8 | 6.1
+  Supplementary leverage ratio | 6.8 | 7.2
+
+=== Q3_2026_10Q.htm TABLE 61 (7 rows) ===
+  TABLE 34: PREFERRED STOCK ISSUED AND OUTSTANDING
+  Preferred Stock (1) : | Issuance Date | Depositary Shares Issued | Amount outstanding (In millions) | Ownership Interest Per Depositary Share | Liquidation Preference Per Share | Liquidation Preference Per Depositary Sha
+  Series G | April 2016 | 20,000,000 | 500 | 1/4,000th | 100,000 | 25 | 5.35% (3) | Quarterly: March, June, September and December | 493 | March 15, 2026
+  Series I | January 2024 | 1,500,000 | 1,500 | 1/100th | 100,000 | 1,000 | 6.700% through March 14, 2029; resets March 15, 2029 and every subsequent five-year anniversary at the five-year U.S. Treasury rate plus 2.613% | 
+  Series J | July 2024 | 850,000 | 850 | 1/100th | 100,000 | 1,000 | 6.700% through September 14, 2029; resets September 15, 2029 and every subsequent five-year anniversary at the five-year U.S. Treasury rate plus 2.628% |
+  Series K | February 2025 | 750,000 | 750 | 1/100th | 100,000 | 1,000 | 6.450% through September 14, 2030; resets September 15, 2030 and every subsequent five-year anniversary at the five-year U.S. Treasury rate plus 2.13
+  Series L | August 2026 | 500,000 | 500 | 1/100th | 100,000 | 1,000 | 6.350% through September 14, 2031; resets September 15, 2031 and every subsequent five-year anniversary at the five-year U.S. Treasury rate plus 2.023%
+
+=== Q3_2026_10Q.htm TABLE 63 (19 rows) ===
+  TABLE 35: PREFERRED STOCK DIVIDENDS
+  Three Months Ended September 30,
+  2026 | 2025
+  (Dollars in millions, except per share amounts) | Dividends Declared per Share | Dividends Declared per Depositary Share | Total | Dividends Declared per Share | Dividends Declared per Depositary Share | Total
+  Preferred Stock:
+  Series G | 1,367 | 0.34 | 7 | 1,338 | 0.33 | 7
+  Series I | 1,675 | 16.75 | 25 | 1,675 | 16.75 | 25
+  Series J | 1,675 | 16.75 | 15 | 1,675 | 16.75 | 14
+  Series K | 1,613 | 16.13 | 12 | 1,613 | 16.13 | 12
+  Total | 59 | 58
+  Nine Months Ended September 30,
+  2026 | 2025
+  (Dollars in millions, except per share amounts) | Dividends Declared per Share | Dividends Declared per Depositary Share | Total | Dividends Declared per Share | Dividends Declared per Depositary Share | Total
+  Preferred Stock:
+  Series G | 4,072 | 1.02 | 21 | 4,013 | 1.00 | 20
+  Series I | 5,025 | 50.25 | 75 | 5,025 | 50.25 | 75
+  Series J | 5,025 | 50.25 | 43 | 5,025 | 50.25 | 43
+  Series K | 4,838 | 48.38 | 36 | 3,924 | 39.24 | 29
+  Total | 175 | 167
+
+=== Q3_2026_10Q.htm TABLE 66 (37 rows) ===
+  Three Months Ended September 30, | Nine Months Ended September 30,
+  (Dollars in millions, except per share amounts) | 2026 | 2025 | 2026 | 2025
+  Fee revenue:
+  Servicing fees | 1,492 | 1,357 | 4,369 | 3,936
+  Management fees | 797 | 664 | 2,293 | 1,851
+  Foreign exchange trading services | 427 | 364 | 1,356 | 1,094
+  Securities finance | 151 | 138 | 417 | 378
+  Software services | 175 | 167 | 510 | 494
+  Other fee revenue | 98 | 139 | 343 | 365
+  Total fee revenue | 3,140 | 2,829 | 9,288 | 8,118
+  Net interest income:
+  Interest income | 2,916 | 2,918 | 8,410 | 8,895
+  Interest expense | 2,052 | 2,203 | 5,851 | 6,737
+  Net interest income | 864 | 715 | 2,559 | 2,158
+  Other income:
+  Gains (losses) from sales of available-for-sale securities, net | — | 1 | 1 | 1
+  Total other income | — | 1 | 1 | 1
+  Total revenue | 4,004 | 3,545 | 11,848 | 10,277
+  Provision for credit losses | ( 4 ) | 9 | 12 | 51
+  Expenses:
+  Compensation and employee benefits | 1,251 | 1,162 | 3,984 | 3,704
+  Information systems and communications | 594 | 517 | 1,820 | 1,537
+  Transaction processing services | 286 | 276 | 849 | 794
+  Occupancy | 102 | 106 | 299 | 314
+  Other | 387 | 373 | 1,138 | 1,064
+  Total expenses | 2,620 | 2,434 | 8,090 | 7,413
+  Income before income tax expense | 1,388 | 1,102 | 3,746 | 2,813
+  Income tax expense | 298 | 241 | 808 | 615
+  Net income | 1,090 | 861 | 2,938 | 2,198
+  Net income available to common shareholders | 1,030 | 802 | 2,761 | 2,029
+  Earnings per common share:
+  Basic | 3.76 | 2.83 | 9.99 | 7.09
+  Diluted | 3.69 | 2.78 | 9.82 | 6.98
+  Average common shares outstanding (in thousands):
+  Basic | 274,182 | 283,434 | 276,240 | 286,074
+  Diluted | 279,292 | 288,163 | 281,063 | 290,439
+  Cash dividends declared per common share | 0.92 | 0.84 | 2.60 | 2.36
+
+=== Q3_2026_10Q.htm TABLE 68 (43 rows) ===
+  September 30, 2026 | December 31, 2025
+  (Dollars in millions, except per share amounts) | (UNAUDITED)
+  Assets:
+  Cash and due from banks | 4,796 | 4,433
+  Interest-bearing deposits with banks | 138,426 | 126,930
+  Securities purchased under resale agreements | 7,222 | 6,812
+  Trading account assets | 852 | 827
+  Investment securities available-for-sale | 74,008 | 67,154
+  Investment securitie s held-to-maturity (fair value of $ 28,697 and $ 34,166 ) | 34,116 | 38,171
+  Loans (less allowance for credit losses on l oans o f $ 152 an d $ 193 ) | 49,157 | 46,589
+  Premises and equipment (net of accumulated depreciation of $ 7,450 and $ 7,046 ) | 4,273 | 3,174
+  Accrued interest and fees receivable | 4,896 | 4,395
+  Goodwill | 8,094 | 8,159
+  Other intangible assets | 763 | 935
+  Other assets | 76,738 | 58,468
+  Total assets | 403,341 | 366,047
+  Liabilities:
+  Deposits:
+  Non-interest-bearing | 41,853 | 35,267
+  Interest-bearing - U.S. | 192,437 | 168,079
+  Interest-bearing - non-U.S. | 77,361 | 71,004
+  Total deposits | 311,651 | 274,350
+  Securities sold under repurchase agreements | 411 | 841
+  Other short-term borrowings | 903 | 3,821
+  Accrued expenses and other liabilities | 36,534 | 34,051
+  Long-term debt | 25,132 | 25,143
+  Total liabilities | 374,631 | 338,206
+  Commitments, guarantees and contingencies (Notes 9 and 10)
+  Shareholders’ equity:
+  Preferred stock, no par, 3,500,000 shares authorized:
+  Series G, 5,000 shares issued and outstanding | 493 | 493
+  Series I, 15,000 shares issued and outstanding | 1,481 | 1,481
+  Series J, 8,500 shares issued and outstanding | 842 | 842
+  Series K, 7,500 shares issued and outstanding | 743 | 743
+  Series L, 5,000 shares issued and outstanding | 496 | —
+  Common stock, $ 1 par, 750,000,000 shares authorized:
+  503,879,642 and 503,879,642 shares issued, and 272,828,262 and 279,077,907 shares outstanding | 504 | 504
+  Surplus | 10,708 | 10,705
+  Retained earnings | 33,439 | 31,392
+  Accumulated other comprehensive income (loss) | ( 1,624 ) | ( 1,043 )
+  Treasury stock, at cost ( 231,051,380 and 224,801,735 shares) | ( 18,372 ) | ( 17,276 )
+  Total shareholders’ equity | 28,710 | 27,841
+  Total liabilities and shareholders' equity | 403,341 | 366,047
+
+=== Q3_2026_10Q.htm TABLE 70 (50 rows) ===
+  Nine Months Ended September 30,
+  (In millions) | 2026 | 2025
+  Operating Activities:
+  Net income | 2,938 | 2,198
+  Adjustments to reconcile net income to net cash provided by operating activities:
+  Deferred income tax | 152 | ( 63 )
+  Amortization of other intangible assets | 164 | 166
+  Other non-cash adjustments for depreciation, amortization and accretion, net | 485 | 198
+  Gains related to investment securities, net | ( 1 ) | ( 1 )
+  Provision for credit losses | 12 | 51
+  Change in trading account assets, net | ( 25 ) | ( 115 )
+  Change in accrued interest and fees receivable, net | ( 501 ) | ( 443 )
+  Change in collateral deposits, net | ( 12,330 ) | ( 1,916 )
+  Change in unrealized losses on foreign exchange derivatives, net | ( 4,881 ) | 4,131
+  Change in other assets, net | ( 137 ) | ( 2,682 )
+  Change in accrued expenses and other liabilities, net | 1,495 | ( 11 )
+  Other, net | 410 | 343
+  Net cash (used in) provided by operating activities | ( 12,219 ) | 1,856
+  Investing Activities:
+  Net increase in interest-bearing deposits with banks | ( 11,495 ) | ( 9,685 )
+  Net increase in securities purchased under resale agreements | ( 410 ) | ( 1,050 )
+  Proceeds from sales of available-for-sale securities | 5,618 | 9,911
+  Proceeds from maturities of available-for-sale securities | 16,187 | 23,891
+  Purchases of available-for-sale securities | ( 29,585 ) | ( 41,657 )
+  Proceeds from maturities of held-to-maturity securities | 4,010 | 7,084
+  Sale of loans | 1,010 | 188
+  Net increase in loans | ( 3,963 ) | ( 2,719 )
+  Purchases of equity investments and other long-term assets | ( 535 ) | ( 360 )
+  Purchases of premises and equipment, net | ( 1,290 ) | ( 788 )
+  Other, net | 383 | 251
+  Net cash used in investing activities | ( 20,070 ) | ( 14,934 )
+  Financing Activities:
+  Net decrease in time deposits | ( 467 ) | ( 777 )
+  Net increase in all other deposits | 37,767 | 18,848
+  Net decrease in securities sold under repurchase agreements | ( 430 ) | ( 3,475 )
+  Net decrease in other short-term borrowings | ( 2,918 ) | ( 15 )
+  Proceeds from issuance of long-term debt, net of issuance costs | 2,859 | 4,728
+  Payments for long-term debt and obligations under finance leases | ( 2,432 ) | ( 3,639 )
+  Proceeds from issuance of preferred stock, net of issuance costs | 496 | 743
+  Repurchases of common stock | ( 1,200 ) | ( 800 )
+  Repurchases of common stock for employee tax withholding | ( 133 ) | ( 87 )
+  Payments for cash dividends | ( 873 ) | ( 824 )
+  Other, net | ( 17 ) | ( 13 )
+  Net cash provided by financing activities | 32,652 | 14,689
+  Net increase in cash and due from banks | 363 | 1,611
+  Cash and due from banks at beginning of period | 4,433 | 3,145
+  Cash and due from banks at end of period | 4,796 | 4,756
+  Supplemental disclosure:
+  Interest paid | 5,779 | 6,786
+  Income taxes paid, net | 457 | 451
+
+=== Q3_2026_10Q.htm TABLE 76 (19 rows) ===
+  Fair Value Hierarchy
+  (In millions) | Carrying Value | Estimated Fair Value | Quoted Market Prices in Active Markets (Level 1) | Pricing Methods with Significant Observable Market Inputs (Level 2) | Pricing Methods with Significant Unobservab
+  September 30, 2026
+  Financial Assets:
+  Cash and due from banks | 4,796 | 4,796 | 4,796 | — | —
+  Interest-bearing deposits with banks | 138,426 | 138,426 | — | 138,426 | —
+  Securities purchased under resale agreements | 7,222 | 7,222 | — | 7,222 | —
+  Investment securities held-to-maturity | 34,116 | 28,697 | 102 | 28,595 | —
+  Net loans (1) | 49,157 | 49,006 | — | 47,792 | 1,214
+  Other (2) | 14,813 | 14,813 | — | 14,813 | —
+  Financial Liabilities:
+  Deposits:
+  Non-interest-bearing | 41,853 | 41,853 | — | 41,853 | —
+  Interest-bearing - U.S. | 192,437 | 192,437 | — | 192,437 | —
+  Interest-bearing - non-U.S. | 77,361 | 77,361 | — | 77,361 | —
+  Securities sold under repurchase agreements | 411 | 411 | — | 411 | —
+  Other short-term borrowings | 903 | 903 | — | 903 | —
+  Long-term debt | 25,132 | 24,765 | — | 24,605 | 160
+  Other (2) | 14,813 | 14,813 | — | 14,813 | —
+
+=== Q3_2026_10Q.htm TABLE 78 (19 rows) ===
+  Fair Value Hierarchy
+  (In millions) | Carrying Value | Estimated Fair Value | Quoted Market Prices in Active Markets (Level 1) | Pricing Methods with Significant Observable Market Inputs (Level 2) | Pricing Methods with Significant Unobservab
+  December 31, 2025
+  Financial Assets:
+  Cash and due from banks | 4,433 | 4,433 | 4,433 | — | —
+  Interest-bearing deposits with banks | 126,930 | 126,930 | — | 126,930 | —
+  Securities purchased under resale agreements | 6,812 | 6,812 | — | 6,812 | —
+  Investment securities held-to-maturity | 38,171 | 34,166 | 563 | 33,603 | —
+  Net loans (1) | 46,589 | 46,417 | — | 44,862 | 1,555
+  Other (2) | 15,490 | 15,490 | — | 15,490 | —
+  Financial Liabilities:
+  Deposits:
+  Non-interest-bearing | 35,267 | 35,267 | — | 35,267 | —
+  Interest-bearing - U.S. | 168,079 | 168,079 | — | 168,079 | —
+  Interest-bearing - non-U.S. | 71,004 | 71,004 | — | 71,004 | —
+  Securities sold under repurchase agreements | 841 | 841 | — | 841 | —
+  Other short-term borrowings | 3,821 | 3,821 | — | 3,821 | —
+  Long-term debt | 25,143 | 25,253 | — | 25,130 | 123
+  Other (2) | 15,490 | 15,490 | — | 15,490 | —
+
+=== Q3_2026_10Q.htm TABLE 98 (9 rows) ===
+  (In millions) | Investment Servicing | Investment Management | Total
+  Goodwill:
+  Ending balance as of December 31, 2024 | 7,428 | 263 | 7,691
+  Acquisitions | 243 | — | 243
+  Foreign currency translation and other, net | 220 | 5 | 225
+  Ending balance as of December 31, 2025 | 7,891 | 268 | 8,159
+  Acquisitions | 2 | — | 2
+  Foreign currency translation and other, net | ( 66 ) | ( 1 ) | ( 67 )
+  Ending balance as of September 30, 2026 | 7,827 | 267 | 8,094
+
+=== Q3_2026_10Q.htm TABLE 99 (10 rows) ===
+  (In millions) | Investment Servicing | Investment Management | Total
+  Other intangible assets:
+  Ending balance as of December 31, 2024 | 1,063 | 26 | 1,089
+  Acquisitions | 34 | — | 34
+  Amortization | ( 216 ) | ( 7 ) | ( 223 )
+  Foreign currency translation | 35 | — | 35
+  Ending balance as of December 31, 2025 | 916 | 19 | 935
+  Amortization | ( 160 ) | ( 4 ) | ( 164 )
+  Foreign currency translation and other, net | ( 8 ) | — | ( 8 )
+  Ending balance as of September 30, 2026 | 748 | 15 | 763
+
+=== Q3_2026_10Q.htm TABLE 126 (6 rows) ===
+  Preferred Stock (1) : | Issuance Date | Depositary Shares Issued | Amount outstanding (In millions) | Ownership Interest Per Depositary Share | Liquidation Preference Per Share | Liquidation Preference Per Depositary Sha
+  Series G | April 2016 | 20,000,000 | 500 | 1/4,000th | 100,000 | 25 | 5.35 % (3) | Quarterly | 493 | March 15, 2026
+  Series I | January 2024 | 1,500,000 | 1,500 | 1/100th | 100,000 | 1,000 | 6.700 % through March 14, 2029; resets March 15, 2029 and every subsequent five -year anniversary at the five- year U.S. Treasury rate plus 2.613 
+  Series J | July 2024 | 850,000 | 850 | 1/100th | 100,000 | 1,000 | 6.700 % through September 14, 2029; resets September 15, 2029 and every subsequent five -year anniversary at the five-year U.S. Treasury rate plus 2.628 
+  Series K | February 2025 | 750,000 | 750 | 1/100th | 100,000 | 1,000 | 6.450 % through September 14, 2030; resets September 15, 2030 and every subsequent five -year anniversary at the five- year U.S. Treasury rate plus 2
+  Series L | August 2026 | 500,000 | 500 | 1/100th | 100,000 | 1,000 | 6.350 % through September 14, 2031; resets September 15, 2031 and every subsequent five -year anniversary at the five-year U.S. Treasury rate plus 2.02
+
+=== Q3_2026_10Q.htm TABLE 128 (18 rows) ===
+  Three Months Ended September 30,
+  2026 | 2025
+  (Dollars in millions, except per share amounts) | Dividends Declared per Share | Dividends Declared per Depositary Share | Total | Dividends Declared per Share | Dividends Declared per Depositary Share | Total
+  Preferred Stock:
+  Series G | 1,367 | 0.34 | 7 | 1,338 | 0.33 | 7
+  Series I | 1,675 | 16.75 | 25 | 1,675 | 16.75 | 25
+  Series J | 1,675 | 16.75 | 15 | 1,675 | 16.75 | 14
+  Series K | 1,613 | 16.13 | 12 | 1,613 | 16.13 | 12
+  Total | 59 | 58
+  Nine Months Ended September 30,
+  2026 | 2025
+  (Dollars in millions, except per share amounts) | Dividends Declared per Share | Dividends Declared per Depositary Share | Total | Dividends Declared per Share | Dividends Declared per Depositary Share | Total
+  Preferred Stock:
+  Series G | 4,072 | 1.02 | 21 | 4,013 | 1.00 | 20
+  Series I | 5,025 | 50.25 | 75 | 5,025 | 50.25 | 75
+  Series J | 5,025 | 50.25 | 43 | 5,025 | 50.25 | 43
+  Series K | 4,838 | 48.38 | 36 | 3,924 | 39.24 | 29
+  Total | 175 | 167
+
+=== Q3_2026_10Q.htm TABLE 133 (28 rows) ===
+  State Street Corporation | State Street Bank
+  (Dollars in millions) | Basel III Advanced Approaches September 30, 2026 | Basel III Standardized Approach September 30, 2026 | Basel III Advanced Approaches December 31, 2025 | Basel III Standardized Approach December 3
+  Common shareholders' equity:
+  Common stock and related surplus | 11,212 | 11,212 | 11,209 | 11,209 | 13,333 | 13,333 | 13,333 | 13,333
+  Retained earnings | 33,439 | 33,439 | 31,392 | 31,392 | 16,848 | 16,848 | 16,401 | 16,401
+  Accumulated other comprehensive income (loss) | ( 1,624 ) | ( 1,624 ) | ( 1,043 ) | ( 1,043 ) | ( 1,380 ) | ( 1,380 ) | ( 815 ) | ( 815 )
+  Treasury stock, at cost | ( 18,372 ) | ( 18,372 ) | ( 17,276 ) | ( 17,276 ) | — | — | — | —
+  Total | 24,655 | 24,655 | 24,282 | 24,282 | 28,801 | 28,801 | 28,919 | 28,919
+  Regulatory capital adjustments:
+  Goodwill and other intangible assets, net of associated deferred tax liabilities | ( 8,695 ) | ( 8,695 ) | ( 8,921 ) | ( 8,921 ) | ( 8,097 ) | ( 8,097 ) | ( 8,342 ) | ( 8,342 )
+  Other adjustments (1) | ( 527 ) | ( 527 ) | ( 549 ) | ( 549 ) | ( 386 ) | ( 386 ) | ( 419 ) | ( 419 )
+  Common equity tier 1 capital | 15,433 | 15,433 | 14,812 | 14,812 | 20,318 | 20,318 | 20,158 | 20,158
+  Preferred stock | 4,055 | 4,055 | 3,559 | 3,559 | — | — | — | —
+  Tier 1 capital | 19,488 | 19,488 | 18,371 | 18,371 | 20,318 | 20,318 | 20,158 | 20,158
+  Qualifying subordinated long-term debt | 1,662 | 1,662 | 1,872 | 1,872 | 520 | 520 | 524 | 524
+  Adjusted allowance for credit losses | 15 | 166 | 18 | 203 | 15 | 166 | 18 | 203
+  Total capital | 21,165 | 21,316 | 20,261 | 20,446 | 20,853 | 21,004 | 20,700 | 20,885
+  Risk-weighted assets:
+  Credit risk (2) | 65,875 | 138,454 | 60,594 | 125,138 | 61,998 | 135,732 | 56,438 | 121,747
+  Operational risk (3) | 47,213 | NA | 51,638 | NA | 46,888 | NA | 50,025 | NA
+  Market risk | 2,138 | 2,138 | 2,125 | 2,125 | 2,138 | 2,138 | 2,125 | 2,125
+  Total risk-weighted assets | 115,226 | 140,592 | 114,357 | 127,263 | 111,024 | 137,870 | 108,588 | 123,872
+  Adjusted quarterly average assets | 353,876 | 353,876 | 332,978 | 332,978 | 349,060 | 349,060 | 328,034 | 328,034
+  Capital Ratios: | 2026 Minimum Requirements (4) | 2025 Minimum Requirements (4)
+  Common equity tier 1 capital | 8.0 | 8.0 | 13.4 | 11.0 | 13.0 | 11.6 | 18.3 | 14.7 | 18.6 | 16.3
+  Tier 1 capital | 9.5 | 9.5 | 16.9 | 13.9 | 16.1 | 14.4 | 18.3 | 14.7 | 18.6 | 16.3
+  Total capital | 11.5 | 11.5 | 18.4 | 15.2 | 17.7 | 16.1 | 18.8 | 15.2 | 19.1 | 16.9
+  Tier 1 leverage (5) | 4.0 | 4.0 | 5.5 | 5.5 | 5.5 | 5.5 | 5.8 | 5.8 | 6.1 | 6.1
+
+=== Q3_2026_10Q.htm TABLE 135 (21 rows) ===
+  Three Months Ended September 30, | Nine Months Ended September 30,
+  (In millions) | 2026 | 2025 | 2026 | 2025
+  Interest income:
+  Interest-bearing deposits with banks | 748 | 671 | 2,190 | 2,232
+  Investment securities:
+  Investment securities available-for-sale | 763 | 775 | 2,208 | 2,252
+  Investment securities held-to-maturity | 193 | 226 | 601 | 701
+  Total investment securities | 956 | 1,001 | 2,809 | 2,953
+  Securities purchased under resale agreements | 141 | 170 | 444 | 514
+  Trading account assets | 1 | 2 | 5 | 2
+  Loans | 590 | 583 | 1,712 | 1,714
+  Other interest-earning assets | 480 | 491 | 1,250 | 1,480
+  Total interest income | 2,916 | 2,918 | 8,410 | 8,895
+  Interest expense:
+  Interest-bearing deposits | 1,521 | 1,660 | 4,348 | 4,919
+  Securities sold under repurchase agreements | 4 | 8 | 7 | 94
+  Other short-term borrowings | 18 | 124 | 96 | 374
+  Long-term debt | 297 | 311 | 879 | 930
+  Other interest-bearing liabilities | 212 | 100 | 521 | 420
+  Total interest expense | 2,052 | 2,203 | 5,851 | 6,737
+  Net interest income | 864 | 715 | 2,559 | 2,158
+
+=== Q3_2026_10Q.htm TABLE 140 (48 rows) ===
+  Three Months Ended September 30,
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+  Revenue:
+  Servicing fees | 1,492 | 1,357 | — | — | — | — | 1,492 | 1,357
+  Management fees (1) | — | — | 797 | 664 | — | — | 797 | 664
+  Foreign exchange trading services (1) | 425 | 364 | 2 | — | — | — | 427 | 364
+  Securities finance | 141 | 133 | 10 | 5 | — | — | 151 | 138
+  Software services (1) | 175 | 167 | — | — | — | — | 175 | 167
+  Other fee revenue (1) | 105 | 128 | ( 7 ) | 11 | — | — | 98 | 139
+  Total fee revenue | 2,338 | 2,149 | 802 | 680 | — | — | 3,140 | 2,829
+  Net interest income | 862 | 711 | 2 | 4 | — | — | 864 | 715
+  Total other income | — | 1 | — | — | — | — | — | 1
+  Total revenue | 3,200 | 2,861 | 804 | 684 | — | — | 4,004 | 3,545
+  Provision for credit losses | ( 4 ) | 9 | — | — | — | — | ( 4 ) | 9
+  Expenses:
+  Compensation and employee benefits | 1,106 | 1,018 | 145 | 144 | — | — | 1,251 | 1,162
+  Information systems and communications | 574 | 495 | 20 | 22 | — | — | 594 | 517
+  Transaction processing services | 237 | 229 | 49 | 47 | — | — | 286 | 276
+  Other | 199 | 252 | 290 | 227 | — | — | 489 | 479
+  Total expenses | 2,116 | 1,994 | 504 | 440 | — | — | 2,620 | 2,434
+  Income before income tax expense | 1,088 | 858 | 300 | 244 | — | — | 1,388 | 1,102
+  Pre-tax margin | 34.0 | 30.0 | 37.3 | 35.7 | 34.6 | 31.1
+  Average assets (in billions) | 358.9 | 336.9 | 4.2 | 3.6 | 363.1 | 340.5
+  Nine Months Ended September 30,
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | 2026 | 2025 | 2026 | 2025 | 2026 | 2025 | 2026 | 2025
+  Revenue:
+  Servicing fees | 4,369 | 3,936 | — | — | — | — | 4,369 | 3,936
+  Management fees (1) | — | — | 2,293 | 1,851 | — | — | 2,293 | 1,851
+  Foreign exchange trading services (1) | 1,348 | 1,091 | 8 | — | — | 3 | 1,356 | 1,094
+  Securities finance | 391 | 360 | 26 | 18 | — | — | 417 | 378
+  Software services (1) | 510 | 518 | — | — | — | ( 24 ) | 510 | 494
+  Other fee revenue (1) | 324 | 341 | 19 | 24 | — | — | 343 | 365
+  Total fee revenue | 6,942 | 6,246 | 2,346 | 1,893 | — | ( 21 ) | 9,288 | 8,118
+  Net interest income | 2,554 | 2,146 | 5 | 12 | — | — | 2,559 | 2,158
+  Total other income | 1 | 1 | — | — | — | — | 1 | 1
+  Total revenue | 9,497 | 8,393 | 2,351 | 1,905 | — | ( 21 ) | 11,848 | 10,277
+  Provision for credit losses | 12 | 51 | — | — | — | — | 12 | 51
+  Expenses:
+  Compensation and employee benefits | 3,420 | 3,154 | 485 | 450 | 79 | 100 | 3,984 | 3,704
+  Information systems and communications | 1,698 | 1,452 | 72 | 67 | 50 | 18 | 1,820 | 1,537
+  Transaction processing services | 695 | 667 | 154 | 127 | — | — | 849 | 794
+  Other | 654 | 735 | 782 | 644 | 1 | ( 1 ) | 1,437 | 1,378
+  Total expenses | 6,467 | 6,008 | 1,493 | 1,288 | 130 | 117 | 8,090 | 7,413
+  Income before income tax expense | 3,018 | 2,334 | 858 | 617 | ( 130 ) | ( 138 ) | 3,746 | 2,813
+  Pre-tax margin | 31.8 | 27.8 | 36.5 | 32.4 | 31.6 | 27.4
+  Average assets (in billions) | 356.6 | 340.4 | 4.0 | 3.5 | 360.6 | 343.9
+
+=== Q3_2026_10Q.htm TABLE 143 (51 rows) ===
+  Three Months Ended September 30, 2026
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2026
+  Servicing fees | 1,492 | — | 1,492 | — | — | — | — | — | — | 1,492
+  Management fees (1) | — | — | — | 797 | — | 797 | — | — | — | 797
+  Foreign exchange trading services (1) | 111 | 314 | 425 | 2 | — | 2 | — | — | — | 427
+  Securities finance | 59 | 82 | 141 | 10 | — | 10 | — | — | — | 151
+  Software services (1) | 175 | — | 175 | — | — | — | — | — | — | 175
+  Other fee revenue (1) | 25 | 80 | 105 | — | ( 7 ) | ( 7 ) | — | — | — | 98
+  Total fee revenue | 1,862 | 476 | 2,338 | 809 | ( 7 ) | 802 | — | — | — | 3,140
+  Net interest income | — | 862 | 862 | — | 2 | 2 | — | — | — | 864
+  Total revenue | 1,862 | 1,338 | 3,200 | 809 | ( 5 ) | 804 | — | — | — | 4,004
+  Nine Months Ended September 30, 2026
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2026
+  Servicing fees | 4,369 | — | 4,369 | — | — | — | — | — | — | 4,369
+  Management fees (1) | — | — | — | 2,293 | — | 2,293 | — | — | — | 2,293
+  Foreign exchange trading services (1) | 335 | 1,013 | 1,348 | 8 | — | 8 | — | — | — | 1,356
+  Securities finance | 170 | 221 | 391 | 20 | 6 | 26 | — | — | — | 417
+  Software services (1) | 510 | — | 510 | — | — | — | — | — | — | 510
+  Other fee revenue (1) | 37 | 287 | 324 | — | 19 | 19 | — | — | — | 343
+  Total fee revenue | 5,421 | 1,521 | 6,942 | 2,321 | 25 | 2,346 | — | — | — | 9,288
+  Net interest income | — | 2,554 | 2,554 | — | 5 | 5 | — | — | — | 2,559
+  Total other income | — | 1 | 1 | — | — | — | — | — | — | 1
+  Total revenue | 5,421 | 4,076 | 9,497 | 2,321 | 30 | 2,351 | — | — | — | 11,848
+  Three Months Ended September 30, 2025
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2025
+  Servicing fees | 1,357 | — | 1,357 | — | — | — | — | — | — | 1,357
+  Management fees (1) | — | — | — | 664 | — | 664 | — | — | — | 664
+  Foreign exchange trading services (1) | 103 | 261 | 364 | — | — | — | — | — | — | 364
+  Securities finance | 61 | 72 | 133 | — | 5 | 5 | — | — | — | 138
+  Software services (1) | 167 | — | 167 | — | — | — | — | — | — | 167
+  Other fee revenue (1) | — | 128 | 128 | — | 11 | 11 | — | — | — | 139
+  Total fee revenue | 1,688 | 461 | 2,149 | 664 | 16 | 680 | — | — | — | 2,829
+  Net interest income | — | 711 | 711 | — | 4 | 4 | — | — | — | 715
+  Total other income | — | 1 | 1 | — | — | — | — | — | — | 1
+  Total revenue | 1,688 | 1,173 | 2,861 | 664 | 20 | 684 | — | — | — | 3,545
+  Nine Months Ended September 30, 2025
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2025
+  Servicing fees | 3,936 | — | 3,936 | — | — | — | — | — | — | 3,936
+  Management fees (1) | — | — | — | 1,851 | — | 1,851 | — | — | — | 1,851
+  Foreign exchange trading services (1) | 312 | 779 | 1,091 | — | — | — | — | 3 | 3 | 1,094
+  Securities finance | 159 | 201 | 360 | — | 18 | 18 | — | — | — | 378
+  Software services (1) | 518 | — | 518 | — | — | — | ( 24 ) | — | ( 24 ) | 494
+  Other fee revenue (1) | — | 341 | 341 | — | 24 | 24 | — | — | — | 365
+  Total fee revenue | 4,925 | 1,321 | 6,246 | 1,851 | 42 | 1,893 | ( 24 ) | 3 | ( 21 ) | 8,118
+  Net interest income | — | 2,146 | 2,146 | — | 12 | 12 | — | — | — | 2,158
+  Total other income | — | 1 | 1 | — | — | — | — | — | — | 1
+  Total revenue | 4,925 | 3,468 | 8,393 | 1,851 | 54 | 1,905 | ( 24 ) | 3 | ( 21 ) | 10,277
+
+=== Q3_2026_10Q.htm TABLE 146 (25 rows) ===
+  ACRONYMS
+  ABS | Asset-backed securities | G-SIB | Global systemically important bank
+  AFS | Available-for-sale | HQLA (1) | High-quality liquid assets
+  AOCI | Accumulated other comprehensive income (loss) | HTM | Held-to-maturity
+  AUC/A | Assets under custody and/or administration | IDI | Insured Depository Institution
+  AUM | Assets under management | LCR (1) | Liquidity coverage ratio
+  bps | Basis points | LTD | Long-term debt
+  CCB | Capital Conservation Buffer | MBS | Mortgage-backed securities
+  CLO | Collateralized loan obligation | NII | Net interest income
+  CMBS | Commercial mortgage-backed securities | NIM | Net interest margin
+  CRD | Charles River Development | NSFR (1) | Net stable funding ratio
+  CET1 (1) | Common equity tier 1 | RMBS | Residential mortgage-backed securities
+  CVA | Credit valuation adjustment | RWA (1) | Risk-weighted assets
+  ECB | European Central Bank | SaaS | Software as a service
+  ERISA | Employee Retirement Income Security Act of 1974 | SCB | Stress Capital Buffer
+  eSLR (1) | Enhanced supplementary leverage ratio | SEC | Securities and Exchange Commission
+  ETF | Exchange-Traded Fund | SLR (1) | Supplementary leverage ratio
+  EUR | Euro | SPDR | Spider; Standard and Poor's depository receipt
+  EURIBOR | Euro Interbank Offered Rate | SPOE Strategy | Single Point of Entry Strategy
+  FDIC | Federal Deposit Insurance Corporation | SSIF | State Street Intermediate Funding, LLC
+  FHLB | Federal Home Loan Bank of Boston | TLAC (1) | Total loss-absorbing capacity
+  FICC | Fixed Income Clearing Corporation | UOM | Unit of measure
+  FX | Foreign exchange | USD | U.S. Dollar
+  GAAP | Generally accepted accounting principles | VaR | Value-at-Risk
+  GBP | British Pound Sterling

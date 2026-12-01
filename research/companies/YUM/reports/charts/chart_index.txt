@@ -1,0 +1,89 @@
+YUM! BRANDS, INC. (NYSE: YUM) — CHART INDEX (TASK 4 DELIVERABLE)
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 20 (including all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title : Yum! Brands 2-Year Stock Price Performance vs. S&P 500 & XLY
+          Source: Yahoo Finance daily closing prices through 2026-11-27; SEC Form 8-K filings.
+
+Figure 02 | chart_02_5y_stock_price_and_volume.png
+          Title : Yum! Brands 5-Year Share Price History, Moving Averages & Trading Volume
+          Source: Yahoo Finance daily market data (2021-11 to 2026-11-27).
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+          Title : Consolidated GAAP Revenue by Operating Division (FY2022A–FY2030E)
+          Source: Yum! Brands FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title : Consolidated GAAP Revenue by Geography (FY2022A–FY2030E)
+          Source: Yum! Brands FY2023–FY2025 Form 10-K Note 6, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 05 | chart_05_revenue_stream_mix.png
+          Title : Revenue Stream Breakdown & Core Revenue Ex-Advertising Pass-Throughs
+          Source: Yum! Brands SEC Form 10-Ks/10-Q and internal draft model [ASSUMPTION].
+
+Figure 06 | chart_06_global_unit_count_evolution.png
+          Title : Global System Restaurant Count Evolution by Division (FY2022A–FY2030E)
+          Source: Yum! Brands FY2023–FY2025 Form 10-Ks, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 07 | chart_07_kfc_global_markets_growth.png
+          Title : KFC Division Ex-FX System Sales Growth Across Top 11 Global Markets (Q3 & 9M 2026)
+          Source: Yum! Brands Q3 2026 Form 8-K Earnings Release (filed 2026-11-03); market share reflects FY2025.
+
+Figure 08 | chart_08_taco_bell_margin_and_sss.png
+          Title : Taco Bell Division Same-Store Sales & Company Restaurant Margin Trajectory
+          Source: Yum! Brands FY2023–FY2025 10-Ks, Q2/Q3 2026 Earnings Releases, & Q3 2026 Call Q4 Guidance (2026-11-03).
+
+Figure 09 | chart_09_digital_and_byte_by_yum.png
+          Title : Byte by Yum! Digital System Sales Mix & Taco Bell Voice AI Rollout
+          Source: Yum! Brands Form 8-K Earnings Releases (2025-03-31, 2026-07-30, 2026-11-03), Q3 2026 Call, & [ASSUMPTION].
+
+Figure 10 | chart_10_core_ebit_and_margin_trajectory.png
+          Title : Core Operating Income, Core EBITDA & Margin Trajectory (FY2022A–FY2030E)
+          Source: Yum! Brands SEC Form 10-Ks, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 11 | chart_11_ga_leverage_and_cost_structure.png
+          Title : Post-Pizza Hut G&A Operating Leverage & Company Restaurant Margin Trajectory
+          Source: Yum! Brands SEC Form 10-Ks, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 12 | chart_12_eps_and_dividend_compounding.png
+          Title : Core Diluted EPS & Annual Dividend Per Share Compounding (FY2022A–FY2030E)
+          Source: Yum! Brands SEC Form 10-Ks, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 13 | chart_13_fcf_and_capital_returns.png
+          Title : Levered Free Cash Flow vs. Dividends and Share Repurchases (FY2022A–FY2030E)
+          Source: Yum! Brands SEC Form 10-Ks, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 14 | chart_14_debt_maturity_wall_and_stack.png
+          Title : Financial Debt Maturity Schedule ($11.5B Principal) vs. Unrestricted Cash Cushion
+          Source: Yum! Brands Q3 2026 Form 10-Q Note 9 & Liquidity Table (as of September 30, 2026; excl. $144M finance leases).
+
+Figure 15 | chart_15_leverage_and_coverage_profile.png
+          Title : Net Financial Debt, Leverage Ratio & Interest Coverage Profile (FY2022A–FY2030E)
+          Source: Yum! Brands SEC Form 10-Ks, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 16 | chart_16_scenario_comparison_rev_ebitda.png
+          Title : Bear / Base / Bull Scenario Financial & Implied Share Price Comparison
+          Source: Yum! Brands internal draft financial model (`Scenarios` & `Valuation Summary` tabs) [ASSUMPTION].
+
+Figure 17 | chart_17_peer_ev_ebitda_vs_margin.png
+          Title : Global QSR Peer Benchmarking: EV/LTM EBITDA vs. EBITDA Margin
+          Source: Yahoo Finance market data (2026-11-27), latest Q3 2026 filings (financial-debt EV excl. ASC 842 leases).
+
+Figure 18 | chart_18_peer_multiples_comparison.png
+          Title : Comparable Companies Valuation Multiples: EV/LTM EBITDA & Forward P/E
+          Source: Yahoo Finance market data (2026-11-27) & Yum! Brands internal draft model (`Comparable Companies` tab).
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png
+          Title : DCF 2-Way Sensitivity Heatmap: Implied Share Price ($/sh) by WACC & Terminal Growth
+          Source: Yum! Brands internal draft model (`DCF` tab live SUMPRODUCT grid; EOY t=5.0, SBC expensed) [ASSUMPTION].
+
+Figure 20 | chart_32_valuation_football_field.png
+          Title : Valuation Football Field Summary Across DCF, Comps & Market Reference Ranges
+          Source: Yum! Brands internal draft model (`Valuation Summary` tab) & Yahoo Finance (2026-11-27) [ASSUMPTION].
+
+===============================================================================================
+OMISSIONS LOG (No-Fabrication Policy):
+- Undisclosed customer cohort LTV/CAC and private franchisee-level store P&Ls are omitted because Yum! Brands does not disclose granular customer cohorts in SEC filings.
+- Precedent M&A valuation bar is omitted from the Football Field because Yum! Brands is a $45B acquirer/divestor with no near-term takeover catalyst (0% target weight).

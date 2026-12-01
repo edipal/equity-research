@@ -1,0 +1,90 @@
+=== CNSWF yfinance financials ===
+income_stmt [Timestamp('2025-12-31 00:00:00'), Timestamp('2024-12-31 00:00:00'), Timestamp('2023-12-31 00:00:00'), Timestamp('2022-12-31 00:00:00'), Timestamp('2021-12-31 00:00:00')]
+                                                              2025-12-31    2024-12-31    2023-12-31    2022-12-31  2021-12-31
+Normalized EBITDA                                           2.685000e+09  2.477000e+09  1.462000e+09  1.583000e+09         NaN
+Net Income From Continuing Operation Net Minority Interest  5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Reconciled Depreciation                                     1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+EBITDA                                                      2.578000e+09  2.485000e+09  1.449000e+09  1.632000e+09         NaN
+Net Income From Continuing And Discontinued Operation       5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Diluted EPS                                                 2.415000e+01  3.448000e+01  2.667000e+01  2.418000e+01         NaN
+Basic EPS                                                   2.415000e+01  3.448000e+01  2.667000e+01  2.418000e+01         NaN
+Net Income Common Stockholders                              5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Net Income                                                  5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Minority Interests                                         -7.400000e+07 -3.700000e+07  5.030000e+08 -3.800000e+07         NaN
+Net Income Including Noncontrolling Interests               5.860000e+08  7.670000e+08  6.200000e+07  5.510000e+08         NaN
+Net Income Continuous Operations                            5.860000e+08  7.670000e+08  6.100000e+07  5.500000e+08         NaN
+Other Non Operating Income Expenses                        -6.550000e+08 -4.230000e+08 -8.870000e+08 -2.660000e+08         NaN
+Operating Income                                            2.108000e+09  1.645000e+09  1.323000e+09  1.034000e+09         NaN
+Depreciation Amortization Depletion Income Statement        1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Depreciation And Amortization In Income Statement           1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Amortization                                                1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Amortization Of Intangibles Income Statement                1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Depreciation Income Statement                               2.010000e+08  1.820000e+08  1.620000e+08  1.430000e+08         NaN
+Total Revenue                                               1.162300e+10  1.006600e+10  8.405000e+09  6.622000e+09         NaN
+balance_sheet [Timestamp('2025-12-31 00:00:00'), Timestamp('2024-12-31 00:00:00'), Timestamp('2023-12-31 00:00:00'), Timestamp('2022-12-31 00:00:00'), Timestamp('2021-12-31 00:00:00')]
+                                                       2025-12-31    2024-12-31    2023-12-31    2022-12-31  2021-12-31
+Total Debt                                           5.787000e+09  4.533000e+09  3.682000e+09  2.288000e+09         NaN
+Total Equity Gross Minority Interest                 4.268000e+09  3.287000e+09  1.961000e+09  1.933000e+09         NaN
+Minority Interest                                    6.920000e+08  4.930000e+08  8.500000e+07  2.210000e+08         NaN
+Stockholders Equity                                  3.576000e+09  2.794000e+09  1.876000e+09  1.712000e+09         NaN
+Total Liabilities Net Minority Interest              1.190300e+10  9.561000e+09  8.901000e+09  5.939000e+09         NaN
+Total Non Current Liabilities Net Minority Interest  5.829000e+09  4.900000e+09  3.418000e+09  2.167000e+09         NaN
+Total Assets                                         1.617100e+10  1.284800e+10  1.086200e+10  7.872000e+09         NaN
+Accumulated Depreciation                            -7.540000e+08 -6.210000e+08 -5.260000e+08 -1.960000e+08         NaN
+Cash And Cash Equivalents                            3.089000e+09  1.980000e+09  1.284000e+09  8.110000e+08         NaN
+cashflow [Timestamp('2025-12-31 00:00:00'), Timestamp('2024-12-31 00:00:00'), Timestamp('2023-12-31 00:00:00'), Timestamp('2022-12-31 00:00:00'), Timestamp('2021-12-31 00:00:00')]
+                                         2025-12-31    2024-12-31    2023-12-31    2022-12-31  2021-12-31
+Free Cash Flow                         2.664000e+09  2.129000e+09  1.737000e+09  1.256000e+09         NaN
+Capital Expenditure                   -6.800000e+07 -6.700000e+07 -4.200000e+07 -4.100000e+07         NaN
+Operating Cash Flow                    2.732000e+09  2.196000e+09  1.779000e+09  1.297000e+09         NaN
+Depreciation Amortization Depletion    1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Depreciation And Amortization          1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Amortization Cash Flow                 1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Amortization Of Intangibles            1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Depreciation                           2.010000e+08  1.820000e+08  1.620000e+08  1.430000e+08         NaN
+Net Income From Continuing Operations  5.860000e+08  7.670000e+08  6.200000e+07  5.510000e+08         NaN
+=== CSU.TO yfinance financials ===
+income_stmt [Timestamp('2025-12-31 00:00:00'), Timestamp('2024-12-31 00:00:00'), Timestamp('2023-12-31 00:00:00'), Timestamp('2022-12-31 00:00:00'), Timestamp('2021-12-31 00:00:00')]
+                                                              2025-12-31    2024-12-31    2023-12-31    2022-12-31  2021-12-31
+Normalized EBITDA                                           2.685000e+09  2.477000e+09  1.462000e+09  1.583000e+09         NaN
+Net Income From Continuing Operation Net Minority Interest  5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Reconciled Depreciation                                     1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+EBITDA                                                      2.578000e+09  2.485000e+09  1.449000e+09  1.632000e+09         NaN
+Net Income From Continuing And Discontinued Operation       5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Diluted EPS                                                 2.415000e+01  3.448000e+01  2.667000e+01  2.418000e+01         NaN
+Basic EPS                                                   2.415000e+01  3.448000e+01  2.667000e+01  2.418000e+01         NaN
+Net Income Common Stockholders                              5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Net Income                                                  5.120000e+08  7.310000e+08  5.650000e+08  5.120000e+08         NaN
+Minority Interests                                         -7.400000e+07 -3.700000e+07  5.030000e+08 -3.800000e+07         NaN
+Net Income Including Noncontrolling Interests               5.860000e+08  7.670000e+08  6.200000e+07  5.510000e+08         NaN
+Net Income Continuous Operations                            5.860000e+08  7.670000e+08  6.100000e+07  5.500000e+08         NaN
+Other Non Operating Income Expenses                        -6.550000e+08 -4.230000e+08 -8.870000e+08 -2.660000e+08         NaN
+Operating Income                                            2.108000e+09  1.645000e+09  1.323000e+09  1.034000e+09         NaN
+Depreciation Amortization Depletion Income Statement        1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Depreciation And Amortization In Income Statement           1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Amortization                                                1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Amortization Of Intangibles Income Statement                1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Depreciation Income Statement                               2.010000e+08  1.820000e+08  1.620000e+08  1.430000e+08         NaN
+Total Revenue                                               1.162300e+10  1.006600e+10  8.405000e+09  6.622000e+09         NaN
+balance_sheet [Timestamp('2025-12-31 00:00:00'), Timestamp('2024-12-31 00:00:00'), Timestamp('2023-12-31 00:00:00'), Timestamp('2022-12-31 00:00:00'), Timestamp('2021-12-31 00:00:00')]
+                                                       2025-12-31    2024-12-31    2023-12-31    2022-12-31  2021-12-31
+Total Debt                                           5.787000e+09  4.533000e+09  3.682000e+09  2.288000e+09         NaN
+Total Equity Gross Minority Interest                 4.268000e+09  3.287000e+09  1.961000e+09  1.933000e+09         NaN
+Minority Interest                                    6.920000e+08  4.930000e+08  8.500000e+07  2.210000e+08         NaN
+Stockholders Equity                                  3.576000e+09  2.794000e+09  1.876000e+09  1.712000e+09         NaN
+Total Liabilities Net Minority Interest              1.190300e+10  9.561000e+09  8.901000e+09  5.939000e+09         NaN
+Total Non Current Liabilities Net Minority Interest  5.829000e+09  4.900000e+09  3.418000e+09  2.167000e+09         NaN
+Total Assets                                         1.617100e+10  1.284800e+10  1.086200e+10  7.872000e+09         NaN
+Accumulated Depreciation                            -7.540000e+08 -6.210000e+08 -5.260000e+08 -1.960000e+08         NaN
+Cash And Cash Equivalents                            3.089000e+09  1.980000e+09  1.284000e+09  8.110000e+08         NaN
+cashflow [Timestamp('2025-12-31 00:00:00'), Timestamp('2024-12-31 00:00:00'), Timestamp('2023-12-31 00:00:00'), Timestamp('2022-12-31 00:00:00'), Timestamp('2021-12-31 00:00:00')]
+                                         2025-12-31    2024-12-31    2023-12-31    2022-12-31  2021-12-31
+Free Cash Flow                         2.664000e+09  2.129000e+09  1.737000e+09  1.256000e+09         NaN
+Capital Expenditure                   -6.800000e+07 -6.700000e+07 -4.200000e+07 -4.100000e+07         NaN
+Operating Cash Flow                    2.732000e+09  2.196000e+09  1.779000e+09  1.297000e+09         NaN
+Depreciation Amortization Depletion    1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Depreciation And Amortization          1.383000e+09  1.226000e+09  1.021000e+09  8.190000e+08         NaN
+Amortization Cash Flow                 1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Amortization Of Intangibles            1.182000e+09  1.044000e+09  8.590000e+08  6.760000e+08         NaN
+Depreciation                           2.010000e+08  1.820000e+08  1.620000e+08  1.430000e+08         NaN
+Net Income From Continuing Operations  5.860000e+08  7.670000e+08  6.200000e+07  5.510000e+08         NaN

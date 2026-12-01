@@ -1,0 +1,11 @@
+{
+  "ticker": "CHE",
+  "company_name": "Chemed Corporation",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "HOLD",
+    "current_price": 563.86,
+    "target_price": 614.00
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "MO": {
+    "rev": [
+      "2025-12-31",
+      "2026-02-25",
+      23279000000,
+      "USD",
+      "RevenueFromContractWithCustomerExcludingAssessedTax"
+    ],
+    "gp": [
+      "2025-12-31",
+      "2026-02-25",
+      14542000000,
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      "2025-12-31",
+      "2026-02-25",
+      9899000000,
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      "2025-12-31",
+      "2026-02-25",
+      266000000,
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      "2025-12-31",
+      "2026-02-25",
+      6947000000,
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "sh": [
+      "2026-09-30",
+      "2026-10-29",
+      1669000000,
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "cash": [
+      "2026-09-30",
+      "2026-10-29",
+      2697000000,
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      "2026-09-30",
+      "2026-10-29",
+      22886000000,
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      "2026-09-30",
+      "2026-10-29",
+      1175000000,
+      "USD",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "KO": {
+    "rev": [
+      "2025-12-31",
+      "2026-02-20",
+      47941000000,
+      "USD",
+      "Revenues"
+    ],
+    "gp": [
+      "2025-12-31",
+      "2026-02-20",
+      29544000000,
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      "2025-12-31",
+      "2026-02-20",
+      13762000000,
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      "2025-12-31",
+      "2026-02-20",
+      1050000000,
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      "2025-12-31",
+      "2026-02-20",
+      13107000000,
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "sh": [
+      "2026-10-02",
+      "2026-10-28",
+      4314000000,
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "cash": [
+      "2026-10-02",
+      "2026-10-28",
+      13454000000,
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      "2023-12-31",
+      "2024-02-20",
+      35547000000,
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      "2023-12-31",
+      "2024-02-20",
+      1960000000,
+      "USD",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "PEP": {
+    "rev": [
+      "2025-12-27",
+      "2026-02-03",
+      93925000000,
+      "USD",
+      "Revenues"
+    ],
+    "gp": [
+      "2025-12-27",
+      "2026-02-03",
+      50859000000,
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      "2025-12-27",
+      "2026-02-03",
+      11498000000,
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      "2025-12-27",
+      "2026-02-03",
+      3451000000,
+      "USD",
+      "DepreciationDepletionAndAmortization"
+    ],
+    "ni": [
+      "2025-12-27",
+      "2026-02-03",
+      8240000000,
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "sh": [
+      "2026-09-05",
+      "2026-10-08",
+      1367000000,
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "cash": [
+      "2026-09-05",
+      "2026-10-08",
+      10675000000,
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      "2025-12-27",
+      "2026-02-03",
+      42321000000,
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      "2026-06-13",
+      "2026-07-09",
+      1600000000,
+      "USD",
+      "LongTermDebtCurrent"
+    ]
+  },
+  "MDLZ": {
+    "rev": [
+      "2025-12-31",
+      "2026-02-04",
+      38537000000,
+      "USD",
+      "Revenues"
+    ],
+    "gp": [
+      "2025-12-31",
+      "2026-02-04",
+      10935000000,
+      "USD",
+      "GrossProfit"
+    ],
+    "ebit": [
+      "2025-12-31",
+      "2026-02-04",
+      3548000000,
+      "USD",
+      "OperatingIncomeLoss"
+    ],
+    "da": [
+      "2025-12-31",
+      "2026-02-04",
+      1358000000,
+      "USD",
+      "DepreciationAndAmortization"
+    ],
+    "ni": [
+      "2025-12-31",
+      "2026-02-04",
+      2451000000,
+      "USD",
+      "NetIncomeLoss"
+    ],
+    "sh": [
+      "2026-09-30",
+      "2026-10-29",
+      1280000000,
+      "shares",
+      "WeightedAverageNumberOfDilutedSharesOutstanding"
+    ],
+    "cash": [
+      "2012-12-31",
+      "2013-02-25",
+      4475000000,
+      "USD",
+      "CashAndCashEquivalentsAtCarryingValue"
+    ],
+    "ltd": [
+      "2011-12-31",
+      "2012-02-27",
+      23095000000,
+      "USD",
+      "LongTermDebtNoncurrent"
+    ],
+    "std": [
+      "2026-09-30",
+      "2026-10-29",
+      3653000000,
+      "USD",
+      "ShortTermBorrowings"
+    ]
+  },
+  "BTI": {
+    "rev": [
+      "2025-12-31",
+      "2026-02-13",
+      25610000000,
+      "GBP",
+      "Revenue"
+    ],
+    "gp": null,
+    "ebit": [
+      "2025-12-31",
+      "2026-02-13",
+      9997000000,
+      "GBP",
+      "ProfitLossFromOperatingActivities"
+    ],
+    "da": null,
+    "ni": [
+      "2025-12-31",
+      "2026-02-13",
+      7764000000,
+      "GBP",
+      "ProfitLossAttributableToOwnersOfParent"
+    ],
+    "sh": [
+      "2025-12-31",
+      "2026-02-13",
+      2312454501,
+      "shares",
+      "EntityCommonStockSharesOutstanding"
+    ],
+    "cash": [
+      "2025-12-31",
+      "2026-02-13",
+      3827000000,
+      "GBP",
+      "CashAndCashEquivalents"
+    ],
+    "ltd": null,
+    "std": null
+  }
+}

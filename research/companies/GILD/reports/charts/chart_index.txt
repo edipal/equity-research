@@ -1,0 +1,51 @@
+GILEAD SCIENCES, INC. (NASDAQ: GILD) — INITIATING COVERAGE CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Resolution: 300 DPI | Total Generated Charts: 20
+============================================================================================
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png | Figure 1 - 24M Stock Price Performance vs. Benchmarks | Section: Page 1 Summary | 2727x1389px (413 KB)
+    Source: Yahoo Finance daily closing prices through 2026-11-27; Target Price from GILD Valuation Summary [ASSUMPTION].
+ 2. chart_02_revenue_and_base_growth.png | Figure 2 - Revenue & Ex-Veklury Growth | Section: Financial Performance | 2728x1508px (273 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q; FY26E–FY31E estimates from GILD Financial Model [ASSUMPTION].
+ 3. chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Therapeutic Franchise (Stacked Area) [CORE] | Section: Financial Performance | 2728x1567px (212 KB)
+    Source: Gilead FY24/FY25 10-K Note 2, Q3 2026 10-Q; FY26E–FY31E GILD Revenue Model (Base Case) [ASSUMPTION].
+ 4. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Stacked Bar) [CORE] | Section: Financial Performance | 2728x1567px (190 KB)
+    Source: Gilead FY24/FY25 10-K Note 2, Q3 2026 10-Q; FY26E–FY31E GILD Revenue Model (Base Case) [ASSUMPTION].
+ 5. chart_05_hiv_franchise_bridge.png | Figure 5 - HIV Franchise Bridge (Biktarvy vs. Yeztugo/Bixlenvo) | Section: Company & Franchise Deep-Dive | 2728x1508px (208 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q & Q3 2026 Call; FY26E–FY31E GILD Revenue Model [ASSUMPTION].
+ 6. chart_06_oncology_transformation.png | Figure 6 - Oncology Franchise Inflection | Section: Company & Franchise Deep-Dive | 2728x1508px (201 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q; FY26E–FY31E GILD Revenue Model [ASSUMPTION].
+ 7. chart_07_liver_disease_growth.png | Figure 7 - Liver Disease Portfolio Growth | Section: Company & Franchise Deep-Dive | 2728x1449px (199 KB)
+    Source: Gilead FY24/FY25 10-K Note 2, Q3 2026 10-Q; FY26E–FY31E GILD Revenue Model [ASSUMPTION].
+ 8. chart_08_patent_loe_timeline.png | Figure 8 - U.S. Patent / Exclusivity Runway | Section: Company & Franchise Deep-Dive | 2901x1567px (336 KB)
+    Source: Gilead Sciences FY2025 Form 10-K (Item 1 Patents Table, filed 2026-02-24) & Q3 2026 Form 10-Q (filed 2026-10-30).
+ 9. chart_09_gross_and_operating_margins.png | Figure 9 - Profitability Margins (GAAP vs. Core) | Section: Financial Performance | 2794x1508px (290 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q; FY26E–FY31E GILD Income Statement Model [ASSUMPTION].
+10. chart_10_gaap_vs_nongaap_eps.png | Figure 10 - GAAP vs. Non-GAAP Diluted EPS | Section: Financial Performance | 2727x1508px (194 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 Earnings Release; FY26E–FY31E GILD Income Statement Model [ASSUMPTION].
+11. chart_11_opex_intensity.png | Figure 11 - OpEx & Acquired IPR&D Intensity | Section: Financial Performance | 2731x1449px (217 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q; FY26E–FY31E GILD Model (normalizing recurring IPR&D to $1.0B/yr) [ASSUMPTION].
+12. chart_12_fcf_and_conversion.png | Figure 12 - Operating Cash Flow & Levered FCF | Section: Financial Performance | 2728x1508px (242 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q; FY26E–FY31E GILD Cash Flow Model (CFO - CapEx) [ASSUMPTION].
+13. chart_13_capital_allocation_2022_2026.png | Figure 13 - Capital Allocation Breakdown | Section: Financial Performance | 2711x1478px (199 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q; FY26E–FY28E GILD Cash Flow Model [ASSUMPTION].
+14. chart_14_debt_maturity_and_deleveraging.png | Figure 14 - Gross Debt, Cash & Net Debt Deleveraging | Section: Financial Performance | 2780x1478px (190 KB)
+    Source: Gilead FY24/FY25 10-K, Q3 2026 10-Q Note 9; FY26E–FY31E GILD Balance Sheet Model [ASSUMPTION].
+15. chart_15_scenario_revenue_and_ebit.png | Figure 15 - Bear / Base / Bull Scenario Comparison | Section: Scenario Analysis | 2849x1406px (240 KB)
+    Source: GILD Financial Model Scenarios & Valuation Summary tabs (Case = 1, 2, 3 verified via LibreOffice) [ASSUMPTION].
+16. chart_28_dcf_sensitivity_heatmap.png | Figure 16 - DCF 5x5 Sensitivity Heatmap [CORE] | Section: Valuation Analysis | 2673x1627px (282 KB)
+    Source: GILD Financial Model (DCF!B58:G63 live SUMPRODUCT matrix; Center Base = $217.04; Color centered at $177.00 current price) [ASSUMPTION].
+17. chart_29_dcf_value_bridge_waterfall.png | Figure 17 - DCF Enterprise-to-Equity Waterfall | Section: Valuation Analysis | 2728x1508px (183 KB)
+    Source: GILD Financial Model (DCF tab; WACC = 7.80%, g = 2.00%, 1,251.0M TSM diluted shares; Q3 2026A Debt & Cash) [ASSUMPTION].
+18. chart_30_comps_margin_vs_multiple.png | Figure 18 - Peer EBITDA Margin vs. EV/EBITDA Scatter | Section: Valuation Analysis | 2611x1508px (224 KB)
+    Source: Yahoo Finance as of 2026-11-27 close; GILD Core LTM EBITDA ($14,448M) from GILD Comparable Companies tab.
+19. chart_31_peer_multiples_comparison.png | Figure 19 - Peer Trading Multiples Comparison | Section: Valuation Analysis | 2909x1464px (235 KB)
+    Source: Yahoo Finance as of 2026-11-27 close; GILD from GILD Financial Model Comparable Companies tab.
+20. chart_32_valuation_football_field.png | Figure 20 - Valuation Football Field [CORE] | Section: Valuation Analysis | 2890x1508px (244 KB)
+    Source: GILD Financial Model Valuation Summary tab (As of 2026-11-27 close; 50% DCF / 25% EV/EBITDA / 25% P/E) [ASSUMPTION].
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort / LTV-CAC / NRR charts: Omitted; biopharmaceutical revenue is prescription/wholesaler-driven rather than SaaS cohort-disclosed in SEC filings.
+- Private funding / VC rounds chart: Omitted; Gilead has been a NASDAQ public issuer since January 1992.
+- Historical 5Y forward P/E time-series chart: Omitted; GAAP earnings distorted by $4.7B-$12.4B Acquired IPR&D and impairments; valuation cross-checked via current peer multiples & 2-way DCF sensitivities.

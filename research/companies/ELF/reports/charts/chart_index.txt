@@ -1,0 +1,34 @@
+e.l.f. Beauty, Inc. (NYSE: ELF) — Task 4 Institutional Chart Index
+Date: 2026-11-30 | Resolution: 300 DPI PNG | Model: ELF_Financial_Model_2026-11-30.xlsx
+========================================================================================
+Figure 01 | chart_01_stock_price_performance.png | Page 1 / Executive | 2-Year Share Price Performance vs. S&P 500 | Source: Yahoo Finance (yfinance) daily closes through Nov 30, 2026; internal draft model.
+Figure 02 | chart_02_revenue_and_growth.png | Financial Analysis | Consolidated Net Sales & YoY Growth | Source: FY2024–FY2026 Form 10-Ks, Q2 FY2027 Form 10-Q, internal draft model [ASSUMPTION].
+Figure 03 | chart_03_revenue_by_channel_stacked_area.png | Company / Financial | Revenue by Distribution Channel (Stacked Area) | Source: FY2024–FY2026 Form 10-Ks (MD&A reconciled channel bridge), internal draft model [ASSUMPTION].
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | Company / Financial | Revenue by Geography (Stacked Bar) | Source: Audited Note 2 Geographic Disaggregation (FY2024 & FY2026 Form 10-K), internal draft model [ASSUMPTION].
+Figure 05 | chart_05_fy26_organic_vs_rhode_bridge.png | Investment Thesis | FY2026 Revenue Bridge (Core vs. rhode) | Source: FY2026 Form 10-K MD&A (p. 51, filed May 21, 2026).
+Figure 06 | chart_06_customer_concentration_shift.png | Customers & GTM | Customer Concentration Evolution (FY24–FY26) | Source: FY2024, FY2025, and FY2026 Form 10-K (Note 2 Customer Concentration; <10% not individually disclosed).
+Figure 07 | chart_07_quarterly_revenue_trajectory.png | Financial Analysis | Quarterly Revenue & Gross Profit Trajectory | Source: FY2026 Form 10-K (Note 18 Quarterly Financial Summary) and Q1–Q2 FY2027 Form 10-Qs.
+Figure 08 | chart_08_gross_margin_and_tariff_impact.png | Financial Analysis | GAAP Gross Margin & Tariff Refund Normalization | Source: FY2024–FY2026 Form 10-Ks, Q2 FY2027 Form 10-Q (MD&A), internal draft model [ASSUMPTION].
+Figure 09 | chart_09_marketing_investment_engine.png | Customers & GTM | Marketing & Digital Reinvestment Engine | Source: FY2024–FY2026 Form 10-Ks (Item 1 / MD&A), internal draft model [ASSUMPTION].
+Figure 10 | chart_10_sga_and_operating_leverage.png | Financial Analysis | SG&A Ratio vs. GAAP Operating Margin | Source: SEC Form 10-K filings, internal draft model (SBC strictly expensed in GAAP EBIT) [ASSUMPTION].
+Figure 11 | chart_11_gaap_vs_adjusted_ebitda_bridge.png | Financial Analysis | GAAP vs. Non-GAAP Adjusted EBITDA Bridge | Source: FY2024–FY2026 Form 10-Ks, Q4 FY26 & Q2 FY27 8-K Ex. 99.1, internal draft model [ASSUMPTION].
+Figure 12 | chart_12_sbc_dilution_and_margin_impact.png | Financial Analysis | Stock-Based Compensation Expense & % of Revenue | Source: FY2022–FY2026 Form 10-Ks (Note 12), Q2 FY2027 Form 10-Q (Note 10), internal draft model [ASSUMPTION].
+Figure 13 | chart_13_gaap_vs_adjusted_eps.png | Financial Analysis | GAAP vs. Adjusted Diluted EPS | Source: FY2024–FY2026 Form 10-Ks, Q2 FY2027 8-K Guidance ($3.82–$3.86 Adj. EPS), internal draft model [ASSUMPTION].
+Figure 14 | chart_14_cash_flow_and_fcf_margin.png | Financial Analysis | Operating Cash Flow & FCF Margin | Source: FY2022–FY2026 Form 10-Ks, internal draft model (asset-light CapEx ~1.1% of sales) [ASSUMPTION].
+Figure 15 | chart_15_working_capital_efficiency.png | Financial Analysis | Working Capital Efficiency (DIO/DPO/DSO) | Source: FY2022–FY2026 Form 10-Ks, internal draft Balance Sheet model [ASSUMPTION].
+Figure 16 | chart_16_debt_and_deleveraging_profile.png | Financial Analysis | Post-rhode Debt & Deleveraging Profile | Source: FY2022–FY2026 Form 10-Ks, Q2 FY2027 Form 10-Q (Note 7), internal draft model [ASSUMPTION].
+Figure 17 | chart_17_rhode_earnout_liability_evolution.png | Financial Analysis | rhode Contingent Consideration Roll-Forward | Source: Q2 FY2027 Form 10-Q (Note 4; max $200M earnout through Sep 30, 2028), internal draft model [ASSUMPTION].
+Figure 18 | chart_18_scenario_revenue_comparison.png | Scenario Analysis | Bear / Base / Bull Revenue Trajectories | Source: Scenarios tab of ELF_Financial_Model_2026-11-30.xlsx [ASSUMPTION].
+Figure 19 | chart_19_scenario_ebit_margin_comparison.png | Scenario Analysis | Bear / Base / Bull GAAP Operating Margin | Source: Scenarios tab of ELF_Financial_Model_2026-11-30.xlsx (SBC strictly expensed) [ASSUMPTION].
+Figure 20 | chart_20_wacc_and_capital_structure.png | Valuation Analysis | Gross-Cap Structure & WACC Build | Source: WACC tab of ELF_Financial_Model_2026-11-30.xlsx; ^TNX & beta via yfinance (Nov 30, 2026); Q2 FY27 10-Q Note 7.
+Figure 21 | chart_21_ufcf_and_pv_waterfall.png | Valuation Analysis | Perpetuity DCF Valuation Bridge Waterfall | Source: DCF tab of ELF_Financial_Model_2026-11-30.xlsx (SBC strictly expensed; ASC 842 operating leases excluded).
+Figure 22 | chart_22_peer_comps_multiples.png | Valuation Analysis | Peer Comps Multiples (EV/EBITDA & Forward P/E) | Source: Comparable Companies tab (yfinance as of Nov 30, 2026); ELF FY27E Adjusted & LTM GAAP separated explicitly.
+Figure 23 | chart_23_peer_growth_vs_multiple_scatter.png | Valuation Analysis | EV/EBITDA vs. Revenue Growth Scatter | Source: Comparable Companies tab (yfinance as of Nov 30, 2026); internal draft model.
+Figure 24 | chart_28_dcf_sensitivity_heatmap.png | Valuation Analysis | DCF 5x5 Sensitivity Heatmap (WACC x g) | Source: DCF tab live SUMPRODUCT sensitivity matrix (DCF!B66:G71; SBC strictly expensed; Spot = $115.72).
+Figure 25 | chart_32_valuation_football_field.png | Valuation Analysis | Valuation Football Field & Price Target | Source: Valuation Summary tab of ELF_Financial_Model_2026-11-30.xlsx (Spot $115.72; 12M Target $106.00; Hold).
+
+Disclosure-Driven Omissions (Zero Fabrication Policy):
+- Product-SKU / Brand-level multi-year revenue chart omitted because SEC 10-K/10-Q filings report a single operating segment without multi-year brand-level revenue tables (FY26 rhode $293.5M contribution is captured in Figure 05).
+- Customer cohort retention / LTV-CAC charts omitted because e.l.f. Beauty does not disclose Beauty Squad cohort retention curves in SEC filings.
+
+Total Generated Charts: 25 PNG files (300 DPI)

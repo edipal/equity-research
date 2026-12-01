@@ -1,0 +1,434 @@
+[
+  {
+    "form": "10-Q",
+    "filingDate": "2026-10-29",
+    "reportDate": "2026-09-27",
+    "accession": "0001628280-26-068136",
+    "primaryDoc": "hsy-20260927.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED SEPTEMBER 27, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "reportDate": "2026-10-29",
+    "accession": "0001628280-26-068046",
+    "primaryDoc": "hsy-20261029.htm",
+    "desc": "FORM 8-K DATED OCTOBER 29, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-09-02",
+    "reportDate": "2026-09-02",
+    "accession": "0001628280-26-060131",
+    "primaryDoc": "hsy-20260902.htm",
+    "desc": "FORM 8-K DATED SEPTEMBER 2, 2026"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2026-07-30",
+    "reportDate": "2026-06-28",
+    "accession": "0001628280-26-050900",
+    "primaryDoc": "hsy-20260628.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED JUNE 28, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-07-30",
+    "reportDate": "2026-07-30",
+    "accession": "0001628280-26-050769",
+    "primaryDoc": "hsy-20260730.htm",
+    "desc": "FORM 8-K DATED JULY 30, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-06-09",
+    "reportDate": "2026-06-03",
+    "accession": "0001628280-26-041894",
+    "primaryDoc": "hsy-20260603.htm",
+    "desc": "FORM 8-K DATED JUNE 3, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "reportDate": "2026-05-28",
+    "accession": "0001628280-26-038847",
+    "primaryDoc": "hsy-20260528.htm",
+    "desc": "FORM 8-K DATED MAY 28, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-05-08",
+    "reportDate": "2026-05-05",
+    "accession": "0001628280-26-032947",
+    "primaryDoc": "hsy-20260505.htm",
+    "desc": "FORM 8-K DATED MAY 5, 2026"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2026-04-30",
+    "reportDate": "2026-03-29",
+    "accession": "0001628280-26-028682",
+    "primaryDoc": "hsy-20260329.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED MARCH 29, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "reportDate": "2026-04-30",
+    "accession": "0001628280-26-028569",
+    "primaryDoc": "hsy-20260430.htm",
+    "desc": "FORM 8-K DATED APRIL 30, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-04-14",
+    "reportDate": "2026-04-14",
+    "accession": "0001628280-26-025076",
+    "primaryDoc": "hsy-20260414.htm",
+    "desc": "FORM 8-K DATED APRIL 14, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-03-31",
+    "reportDate": "2026-03-31",
+    "accession": "0001628280-26-022272",
+    "primaryDoc": "hsy-20260331.htm",
+    "desc": "FORM 8-K DATED MARCH 31, 2026"
+  },
+  {
+    "form": "DEF 14A",
+    "filingDate": "2026-03-25",
+    "reportDate": "2026-05-05",
+    "accession": "0001628280-26-021065",
+    "primaryDoc": "hsy-20260325.htm",
+    "desc": "DEF 14A"
+  },
+  {
+    "form": "10-K",
+    "filingDate": "2026-02-17",
+    "reportDate": "2025-12-31",
+    "accession": "0001628280-26-008586",
+    "primaryDoc": "hsy-20251231.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-K FOR THE YEAR ENDED DECEMBER 31, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2026-02-05",
+    "reportDate": "2026-02-05",
+    "accession": "0001628280-26-005604",
+    "primaryDoc": "hsy-20260205.htm",
+    "desc": "FORM 8-K DATED FEBRUARY 5, 2026"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-12-05",
+    "reportDate": "2025-12-05",
+    "accession": "0001628280-25-055617",
+    "primaryDoc": "hsy-20251205.htm",
+    "desc": "FORM 8-K DATED DECEMBER 5, 2025"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2025-10-30",
+    "reportDate": "2025-09-28",
+    "accession": "0001628280-25-047471",
+    "primaryDoc": "hsy-20250928.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED SEPTEMBER 28, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-10-30",
+    "reportDate": "2025-10-30",
+    "accession": "0001628280-25-047294",
+    "primaryDoc": "hsy-20251030.htm",
+    "desc": "FORM 8-K DATED OCTOBER 30, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-10-21",
+    "reportDate": "2025-10-21",
+    "accession": "0001628280-25-045714",
+    "primaryDoc": "hsy-20251021.htm",
+    "desc": "FORM 8-K DATED OCTOBER 21, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-08-27",
+    "reportDate": "2025-08-21",
+    "accession": "0000047111-25-000124",
+    "primaryDoc": "hsy-20250821.htm",
+    "desc": "FORM 8-K DATED AUGUST 21, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-08-18",
+    "reportDate": "2025-08-18",
+    "accession": "0000047111-25-000119",
+    "primaryDoc": "hsy-20250818.htm",
+    "desc": "FORM 8-K DATED AUGUST 18, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-08-04",
+    "reportDate": "2025-07-30",
+    "accession": "0000047111-25-000117",
+    "primaryDoc": "hsy-20250730.htm",
+    "desc": "FORM 8-K DATED JULY 30, 2025"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2025-07-30",
+    "reportDate": "2025-06-29",
+    "accession": "0000047111-25-000112",
+    "primaryDoc": "hsy-20250629.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED JUNE 29, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-07-30",
+    "reportDate": "2025-07-30",
+    "accession": "0000047111-25-000109",
+    "primaryDoc": "hsy-20250730.htm",
+    "desc": "8-K FORM DATED JULY 30, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-07-08",
+    "reportDate": "2025-07-06",
+    "accession": "0000047111-25-000095",
+    "primaryDoc": "hsy-20250706.htm",
+    "desc": "FORM 8-K DATED JULY 6. 2025"
+  },
+  {
+    "form": "10-Q/A",
+    "filingDate": "2025-07-03",
+    "reportDate": "2025-03-30",
+    "accession": "0000047111-25-000061",
+    "primaryDoc": "hsy-20250330.htm",
+    "desc": "FORM 10-Q/A"
+  },
+  {
+    "form": "10-Q/A",
+    "filingDate": "2025-05-20",
+    "reportDate": "2025-03-30",
+    "accession": "0000047111-25-000055",
+    "primaryDoc": "hsy-20250330.htm",
+    "desc": "FORM 10-Q/A"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-05-08",
+    "reportDate": "2025-05-06",
+    "accession": "0000047111-25-000050",
+    "primaryDoc": "hsy-20250506.htm",
+    "desc": "FORM 8-K DATED MAY 6, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-05-06",
+    "reportDate": "2025-05-06",
+    "accession": "0000047111-25-000047",
+    "primaryDoc": "hsy-20250506.htm",
+    "desc": "FORM 8-K DATED MAY 6, 2025"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2025-05-01",
+    "reportDate": "2025-03-30",
+    "accession": "0000047111-25-000044",
+    "primaryDoc": "hsy-20250330.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED MARCH 30, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-05-01",
+    "reportDate": "2025-05-01",
+    "accession": "0000047111-25-000040",
+    "primaryDoc": "hsy-20250501.htm",
+    "desc": "FORM 8-K DATED MAY 1, 2025"
+  },
+  {
+    "form": "DEF 14A",
+    "filingDate": "2025-03-26",
+    "reportDate": "2025-05-06",
+    "accession": "0000047111-25-000035",
+    "primaryDoc": "hsy-20250326.htm",
+    "desc": "DEF 14A"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-03-10",
+    "reportDate": "2025-03-04",
+    "accession": "0000047111-25-000026",
+    "primaryDoc": "hsy-20250304.htm",
+    "desc": "FORM 8-K DATED MARCH 4, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-03-07",
+    "reportDate": "2025-03-07",
+    "accession": "0000047111-25-000022",
+    "primaryDoc": "hsy-20250307.htm",
+    "desc": "FORM 8-K DATED MARCH 7, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-02-25",
+    "reportDate": "2025-02-19",
+    "accession": "0000047111-25-000019",
+    "primaryDoc": "hsy-20250219.htm",
+    "desc": "FORM 8-K DATED FEBRUARY 19, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-02-24",
+    "reportDate": "2025-02-24",
+    "accession": "0001628280-25-007386",
+    "primaryDoc": "hsy-20250224.htm",
+    "desc": "8-K"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-02-20",
+    "reportDate": "2025-02-19",
+    "accession": "0001628280-25-006795",
+    "primaryDoc": "hsy-20250219.htm",
+    "desc": "8-K"
+  },
+  {
+    "form": "10-K",
+    "filingDate": "2025-02-18",
+    "reportDate": "2024-12-31",
+    "accession": "0000047111-25-000014",
+    "primaryDoc": "hsy-20241231.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-K FOR THE YEAR ENDED DECEMBER 31, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-02-06",
+    "reportDate": "2025-02-06",
+    "accession": "0000047111-25-000011",
+    "primaryDoc": "hsy-20250206.htm",
+    "desc": "FORM 8-K DATED FEBRUARY 6, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-01-15",
+    "reportDate": "2025-01-09",
+    "accession": "0000047111-25-000008",
+    "primaryDoc": "hsy-20250109.htm",
+    "desc": "FORM 8-K DATED JANUARY 9, 2025"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2025-01-13",
+    "reportDate": "2025-01-10",
+    "accession": "0000047111-25-000004",
+    "primaryDoc": "hsy-20250110.htm",
+    "desc": "FORM 8-K DATED JANUARY 10, 2025"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2024-11-07",
+    "reportDate": "2024-09-29",
+    "accession": "0000047111-24-000055",
+    "primaryDoc": "hsy-20240929.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED SEPTEMBER 29, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-11-07",
+    "reportDate": "2024-11-07",
+    "accession": "0000047111-24-000053",
+    "primaryDoc": "hsy-20241107.htm",
+    "desc": "FORM 8-K DATED NOVEMBER 7, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-09-05",
+    "reportDate": "2024-08-29",
+    "accession": "0000047111-24-000049",
+    "primaryDoc": "hsy-20240829.htm",
+    "desc": "FORM 8-K DATED AUGUST 29, 2024"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2024-08-01",
+    "reportDate": "2024-06-30",
+    "accession": "0000047111-24-000045",
+    "primaryDoc": "hsy-20240630.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED JUNE 30, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-08-01",
+    "reportDate": "2024-08-01",
+    "accession": "0000047111-24-000043",
+    "primaryDoc": "hsy-20240801.htm",
+    "desc": "FORM 8-K DATED AUGUST 1, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-05-23",
+    "reportDate": "2024-05-22",
+    "accession": "0000047111-24-000035",
+    "primaryDoc": "hsy-20240522.htm",
+    "desc": "FORM 8-K DATED MAY 22, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-05-08",
+    "reportDate": "2024-05-06",
+    "accession": "0000047111-24-000030",
+    "primaryDoc": "hsy-20240506.htm",
+    "desc": "FORM 8-K DATED MAY 6, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-05-06",
+    "reportDate": "2024-05-06",
+    "accession": "0000047111-24-000027",
+    "primaryDoc": "hsy-20240506.htm",
+    "desc": "FORM 8-K DATED MAY 6, 2024"
+  },
+  {
+    "form": "10-Q",
+    "filingDate": "2024-05-03",
+    "reportDate": "2024-03-31",
+    "accession": "0000047111-24-000023",
+    "primaryDoc": "hsy-20240331.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-Q FOR THE QUARTERLY PERIOD ENDED MARCH 31, 2024"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-05-03",
+    "reportDate": "2024-05-03",
+    "accession": "0000047111-24-000020",
+    "primaryDoc": "hsy-20240503.htm",
+    "desc": "FORM 8-K DATED MAY 3, 2024"
+  },
+  {
+    "form": "DEF 14A",
+    "filingDate": "2024-03-26",
+    "reportDate": "2024-05-06",
+    "accession": "0000047111-24-000014",
+    "primaryDoc": "hsy-20240326.htm",
+    "desc": "DEF 14A"
+  },
+  {
+    "form": "10-K",
+    "filingDate": "2024-02-20",
+    "reportDate": "2023-12-31",
+    "accession": "0000047111-24-000009",
+    "primaryDoc": "hsy-20231231.htm",
+    "desc": "THE HERSHEY COMPANY FORM 10-K FOR THE YEAR ENDED DECEMBER 31, 2023"
+  },
+  {
+    "form": "8-K",
+    "filingDate": "2024-02-08",
+    "reportDate": "2024-02-02",
+    "accession": "0000047111-24-000004",
+    "primaryDoc": "hsy-20240202.htm",
+    "desc": "FORM 8-K DATED FEBRUARY 2, 2024"
+  }
+]

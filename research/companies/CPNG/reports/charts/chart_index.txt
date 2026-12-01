@@ -1,0 +1,80 @@
+COUPANG, INC. (NYSE: CPNG) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($16.33) | Target Price: $20.50 (BUY)
+Total Generated Charts: 23
+================================================================================================
+
+ 1. chart_01_stock_price_performance.png
+    Section: Page 1 / Executive Summary | Title: 24M CPNG vs. S&P 500 Share Price & Shock Timeline
+    Source:  Yahoo Finance (2026-11-27) | Size: 2728x1444 px (346.9 KB @ 300 DPI)
+ 2. chart_02_revenue_and_growth.png
+    Section: Financial Analysis | Title: Consolidated Revenue & YoY Growth
+    Source:  Income Statement tab | Size: 2729x1444 px (278.4 KB @ 300 DPI)
+ 3. chart_03_revenue_by_product_stacked_area.png
+    Section: Financial Analysis (Core) | Title: Revenue by Reportable Segment Stacked Area
+    Source:  Revenue Model tab | Size: 2729x1444 px (216.9 KB @ 300 DPI)
+ 4. chart_04_revenue_by_geography_stacked_bar.png
+    Section: Financial Analysis (Core) | Title: Revenue by Geography Stacked Bar
+    Source:  Revenue Model tab | Size: 2729x1444 px (218.9 KB @ 300 DPI)
+ 5. chart_06_active_customers_arpu.png
+    Section: Company 101 / KPIs | Title: Product Commerce Active Customers & ARPU Trajectory
+    Source:  FY25 10-K & Q1-Q3 2026 10-Qs | Size: 2728x1385 px (241.7 KB @ 300 DPI)
+ 6. chart_07_segment_adjusted_ebitda.png
+    Section: Financial Analysis | Title: Segment Adjusted EBITDA: Product Commerce vs Developing Offerings
+    Source:  Income Statement tab | Size: 2861x1445 px (240.3 KB @ 300 DPI)
+ 7. chart_08_2026_shock_bridge.png
+    Section: Investment Thesis / Financial Analysis | Title: FY25A-FY27E GAAP EBIT Shock & Recovery Bridge
+    Source:  Income Statement & Q3 10-Q | Size: 2847x1445 px (193.0 KB @ 300 DPI)
+ 8. chart_10_gross_margin_trajectory.png
+    Section: Financial Analysis | Title: GAAP Gross Profit & Margin Expansion
+    Source:  Income Statement tab | Size: 2730x1386 px (263.2 KB @ 300 DPI)
+ 9. chart_11_ebit_ebitda_margins.png
+    Section: Financial Analysis | Title: GAAP EBIT, GAAP EBITDA & Non-GAAP Adjusted EBITDA Margins
+    Source:  Income Statement tab | Size: 2729x1386 px (330.5 KB @ 300 DPI)
+10. chart_12_cash_flow_and_fcf.png
+    Section: Financial Analysis | Title: CFO, CapEx & Levered Free Cash Flow
+    Source:  Cash Flow Statement tab | Size: 2729x1416 px (194.3 KB @ 300 DPI)
+11. chart_13_usdkrw_fx_history.png
+    Section: Macro / FX Analysis | Title: 24M USD/KRW Exchange Rate Trend
+    Source:  Yahoo Finance KRW=X | Size: 2739x1327 px (298.2 KB @ 300 DPI)
+12. chart_14_scenario_comparison.png
+    Section: Scenario Analysis | Title: Bear / Base / Bull Revenue & GAAP EBIT Paths
+    Source:  Scenarios tab | Size: 2961x1415 px (305.0 KB @ 300 DPI)
+13. chart_16_competitive_positioning.png
+    Section: Competitive Landscape | Title: Logistics Integration vs. Ecosystem Breadth Matrix
+    Source:  Task 1 Competitive Analysis | Size: 2670x1540 px (212.1 KB @ 300 DPI)
+14. chart_18_quarterly_margin_shock.png
+    Section: Financial Analysis | Title: Quarterly Margin Progression Q1 2025–Q3 2026
+    Source:  Quarterly 10-Q / 8-K Releases | Size: 2760x1356 px (230.4 KB @ 300 DPI)
+15. chart_25_working_capital_cycle.png
+    Section: Balance Sheet / Working Capital | Title: Negative Working Capital Cycle (DSO/DIO/DPO/CCC)
+    Source:  Balance Sheet tab | Size: 2729x1385 px (209.9 KB @ 300 DPI)
+16. chart_26_net_cash_and_debt_profile.png
+    Section: Balance Sheet / Liquidity | Title: Unrestricted Cash, Gross Debt & Net Cash Evolution
+    Source:  Balance Sheet tab | Size: 2728x1386 px (243.3 KB @ 300 DPI)
+17. chart_27_ownership_voting_structure.png
+    Section: Governance | Title: Economic Ownership vs. 29:1 Class B Voting Power
+    Source:  2026 DEF 14A | Size: 2670x1356 px (219.1 KB @ 300 DPI)
+18. chart_28_dcf_sensitivity_heatmap.png
+    Section: Valuation Analysis (Core) | Title: DCF 5×5 WACC × Terminal Growth Sensitivity Heatmap
+    Source:  DCF tab | Size: 2183x1564 px (231.0 KB @ 300 DPI)
+19. chart_29_dcf_value_bridge.png
+    Section: Valuation Analysis | Title: DCF Enterprise-to-Equity Value Bridge Waterfall
+    Source:  DCF tab | Size: 2729x1415 px (170.8 KB @ 300 DPI)
+20. chart_30_comps_growth_vs_multiple.png
+    Section: Valuation Analysis | Title: Peer EBITDA Margin vs. EV/Revenue Valuation Scatter
+    Source:  Comparable Companies tab | Size: 2670x1444 px (198.3 KB @ 300 DPI)
+21. chart_31_peer_multiples_comparison.png
+    Section: Valuation Analysis | Title: Peer EV/Revenue & EV/EBITDA Multiples Bar Chart
+    Source:  Comparable Companies tab | Size: 3020x1445 px (225.9 KB @ 300 DPI)
+22. chart_32_valuation_football_field.png
+    Section: Valuation Analysis (Core) | Title: Valuation Football Field Summary
+    Source:  Valuation Summary tab | Size: 2784x1504 px (281.7 KB @ 300 DPI)
+23. chart_33_scenario_implied_prices.png
+    Section: Valuation Analysis | Title: Bear / Base / Bull Implied Share Prices & Risk-Reward
+    Source:  Valuation Summary tab | Size: 2669x1386 px (191.4 KB @ 300 DPI)
+
+================================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Cohort retention / LTV-CAC charts (chart_19, chart_20): Omitted because Coupang does not disclose customer-level retention cohorts or CAC/LTV in FY2025 10-K or Q3 2026 10-Q.
+- Historical valuation multiples time-series (chart_34) & Street target distribution (chart_35): Omitted because historical consensus NTM EBITDA series and individual sell-side analyst target distributions are unavailable via free primary feeds (per research-integrity no-fabrication rules).
+- Precedent M&A chart: Omitted because M&A is not an active catalyst (founder Bom Kim holds 74.3% voting power via 29:1 Class B stock).

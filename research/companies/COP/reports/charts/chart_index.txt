@@ -1,0 +1,34 @@
+CONOCOPHILLIPS (NYSE: COP) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+Total Charts Generated: 22 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+
+- chart_01_stock_price_performance.png | Figure 1 | Section: Page 1 Summary | 2628x1599px (453 KB) | Source: NYSE / yfinance (2024-11-27 to 2026-11-27)
+- chart_02_revenue_and_growth.png | Figure 2 | Section: Financial Analysis | 2602x1400px (242 KB) | Source: Income Statement tab (FY23A-FY30E)
+- chart_03_revenue_by_product_stacked_area.png | Figure 3 [CORE] | Section: Financial Analysis | 2904x1454px (213 KB) | Source: Revenue Model tab (Product Mix MBOED)
+- chart_04_revenue_by_geography_stacked_bar.png | Figure 4 [CORE] | Section: Financial Analysis | 2790x1454px (190 KB) | Source: Revenue Model tab (5 Geographic Segments)
+- chart_05_commodity_price_history_and_deck.png | Figure 5 | Section: Industry & Assumptions | 2927x1400px (305 KB) | Source: Revenue Model & Scenarios tabs
+- chart_06_production_by_segment_bridge.png | Figure 6 | Section: Company & Operations | 2427x1427px (185 KB) | Source: Revenue Model tab (Segment MBOED)
+- chart_07_proved_reserves_composition.png | Figure 7 | Section: Company & Portfolio | 2552x1303px (236 KB) | Source: FY2025 Form 10-K (p. 3)
+- chart_08_lower48_basin_production.png | Figure 8 | Section: Company & Portfolio | 2890x1292px (190 KB) | Source: Q3 2026 Form 8-K Ex. 99.1
+- chart_10_ebit_and_ebitda_margins.png | Figure 9 | Section: Financial Analysis | 2752x1400px (236 KB) | Source: Income Statement tab (FY23A-FY30E)
+- chart_11_unit_economics_per_boe.png | Figure 10 | Section: Financial Analysis | 2587x1400px (207 KB) | Source: Revenue Model tab (Unit OpEx & DD&A)
+- chart_12_fcf_inflection_bridge.png | Figure 11 | Section: Financial Analysis | 2834x1427px (195 KB) | Source: Cash Flow Statement tab (FY23A-FY30E)
+- chart_13_capex_cycle_rolloff.png | Figure 12 | Section: Financial Analysis | 2832x1400px (190 KB) | Source: Revenue Model tab (CapEx Schedule)
+- chart_14_scenario_ebitda_fcf_comparison.png | Figure 13 | Section: Scenario Analysis | 2741x1440px (307 KB) | Source: Scenarios tab & model_snapshot.json
+- chart_15_capital_returns_and_payout.png | Figure 14 | Section: Capital Allocation | 2521x1400px (246 KB) | Source: Cash Flow Statement tab (FY23A-FY30E)
+- chart_16_eps_and_share_count.png | Figure 15 | Section: Financial Analysis | 2670x1373px (219 KB) | Source: Income Statement tab (EPS & Shares)
+- chart_17_balance_sheet_and_leverage.png | Figure 16 | Section: Balance Sheet & Credit | 2641x1400px (193 KB) | Source: Balance Sheet tab (FY23A-FY30E)
+- chart_18_debt_maturity_schedule.png | Figure 17 | Section: Balance Sheet & Credit | 2669x1292px (156 KB) | Source: FY2025 10-K Note 7 & Q3 2026 10-Q
+- chart_28_dcf_sensitivity_heatmap.png | Figure 18 [CORE] | Section: Valuation Analysis | 2168x1612px (271 KB) | Source: DCF tab (Live 5x5 Sensitivity Grid)
+- chart_29_dcf_value_bridge_waterfall.png | Figure 19 | Section: Valuation Analysis | 2409x1400px (175 KB) | Source: DCF tab (EV-to-Equity Bridge)
+- chart_30_comps_ev_dacf_vs_ebitda.png | Figure 20 | Section: Valuation Analysis | 3141x1454px (192 KB) | Source: Comparable Companies tab (10 Peers)
+- chart_31_peer_multiples_comparison.png | Figure 21 | Section: Valuation Analysis | 2683x1400px (132 KB) | Source: Comparable Companies tab
+- chart_32_valuation_football_field.png | Figure 22 [CORE] | Section: Valuation Analysis | 2851x1616px (312 KB) | Source: Valuation Summary tab
+
+========================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION POLICY):
+- Customer cohort retention / ARR / SaaS unit economics charts (chart_09, chart_19, chart_20): Not applicable to commodity E&P business model.
+- R&D / S&M intensity charts (chart_23, chart_24): ConocoPhillips is an upstream E&P without separate software-style R&D or S&M lines (uses Exploration & Production OpEx in chart_10 / chart_11).
+- Precedent M&A valuation bar: Assigned 0% weight in standalone target; major sector transactions (MRO, Hess, Pioneer, Coterra) documented quantitatively in Research Document Section 6.

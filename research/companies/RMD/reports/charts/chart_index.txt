@@ -1,0 +1,32 @@
+RESMED INC. (NYSE: RMD) — INSTITUTIONAL CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Draft for Internal Analyst Review
+============================================================================================
+Total Generated Charts: 22 (including all 4 Core Priority charts: 03, 04, 28, 32)
+
+01. chart_01_stock_price_performance.png           | Page 1 Tear Sheet                | 2548x1389px (339 KB) | yfinance RMD & ^GSPC 24M price history
+02. chart_02_revenue_and_growth.png                | Financial Performance            | 2669x1449px (266 KB) | Excel Income Statement tab
+03. chart_03_revenue_by_product_stacked_area.png   | Core Priority — Revenue Model    | 2729x1508px (247 KB) | Excel Revenue Model tab
+04. chart_04_revenue_by_geography_stacked_bar.png  | Core Priority — Geography        | 2729x1508px (208 KB) | Excel Revenue Model tab
+05. chart_05_razor_blade_mix_shift.png             | Business Model                   | 2655x1389px (207 KB) | Excel Revenue Model Row 20
+06. chart_06_segment_growth_comparison.png         | Business Model                   | 2666x1389px (154 KB) | Excel Revenue Model Rows 18-19
+07. chart_10_gross_margin_trajectory.png           | Margin Analysis                  | 2610x1389px (225 KB) | Excel Income Statement Row 9
+08. chart_11_ebit_ebitda_margins.png               | Margin Analysis                  | 2610x1418px (288 KB) | Excel Income Statement Rows 18 & 36
+09. chart_12_free_cash_flow_conversion.png         | Cash Flow                        | 2669x1448px (244 KB) | Excel Cash Flow Statement Rows 33-34
+10. chart_13_capital_allocation_returns.png        | Capital Allocation               | 2747x1418px (195 KB) | Excel Cash Flow Statement Rows 23-24
+11. chart_14_scenario_revenue_ebitda.png           | Scenario Analysis                | 3020x1418px (360 KB) | Excel Scenarios Case=1/2/3
+12. chart_15_global_tam_diagnosis_gap.png          | Industry & TAM                   | 2967x1388px (239 KB) | ResMed 2026 Investor Overview & Lancet
+13. chart_16_glp1_real_world_adherence.png         | Core Thesis Debate (GLP-1)       | 2560x1359px (171 KB) | ResMed Q1 FY27 Earnings Call (2026-10-29)
+14. chart_18_competitive_margin_vs_growth.png      | Competitive Analysis             | 2607x1508px (202 KB) | Excel Comparable Companies tab
+15. chart_23_opex_operating_leverage.png           | Operating Leverage               | 2610x1359px (242 KB) | Excel Income Statement Rows 11 & 13
+16. chart_25_working_capital_cycle.png             | Working Capital                  | 2610x1389px (227 KB) | Excel Balance Sheet Rows 47-50
+17. chart_26_net_cash_and_debt_profile.png         | Balance Sheet & Credit           | 2695x1418px (197 KB) | Excel Balance Sheet Rows 6, 51, 52
+18. chart_28_dcf_sensitivity_heatmap.png           | Core Priority — DCF Sensitivity  | 2440x1567px (269 KB) | Excel DCF tab B57:F62
+19. chart_29_dcf_value_bridge_waterfall.png        | DCF Valuation                    | 2729x1448px (186 KB) | Excel DCF tab Rows 40-52
+20. chart_30_comps_growth_vs_ev_ebitda.png         | Comparable Companies             | 2596x1508px (194 KB) | Excel Comparable Companies tab
+21. chart_31_peer_multiples_comparison.png         | Comparable Companies             | 3091x1448px (210 KB) | Excel Comparable Companies tab
+22. chart_32_valuation_football_field.png          | Core Priority — Football Field   | 2844x1627px (305 KB) | Excel Valuation Summary tab
+
+Omitted Optional Catalog Charts (Per No-Fabrication Rule):
+- Customer cohort retention / ARR churn curves: ResMed does not disclose SaaS NDR/GRR or patient-level LTV/CAC cohorts in SEC 10-K/10-Q filings.
+- Precedent M&A multiples chart: Omitted as strategic M&A is assigned 0% valuation weight (takeover of $34.5B market-cap leader unlikely).
+- Historical P/E band chart: Omitted to avoid unverified third-party historical consensus series; spot and forward peer multiples shown in Charts 30-31.

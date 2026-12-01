@@ -1,0 +1,31 @@
+EQUIFAX INC. (NYSE: EFX) — INITIATING COVERAGE CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Total Charts: 20
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+================================================================================================
+#    Filename                                       Section              Description
+------------------------------------------------------------------------------------------------
+1    chart_01_stock_price_vs_sp500.png              Page 1 / Market      2-year price trajectory vs. S&P 500 with $206 target
+2    chart_02_revenue_and_growth.png                Financial Forecast   FY22A-FY30E consolidated revenue ($6.07B -> $8.74B, 7.6% CAGR)
+3    chart_03_revenue_by_product_stacked_area.png   Revenue Model        EWS expands from 42.5% (FY25A) to 45.7% (FY30E) of total revenue
+4    chart_04_revenue_by_geography_stacked_bar.png  Revenue Model        U.S. represents ~77% of consolidated sales; LatAm/APAC drive Intl growth
+5    chart_05_ews_subsegment_mix.png                Segment Deep Dive    Verification Services drives EWS expansion toward $4.0B by FY30E
+6    chart_06_usis_and_intl_subsegments.png         Segment Deep Dive    Side-by-side breakdown of USIS and 4 International regions
+7    chart_07_segment_profitability_margins.png     Segment Deep Dive    EWS >51% Adj. EBITDA margin drives 63.4% of segment operating profit
+8    chart_08_gross_ebit_ebitda_margins.png         Profitability        GAAP EBITDA expands +792 bps (29.9% -> 37.8%) from FY25A to FY30E
+9    chart_09_opex_intensity_waterfall.png          Profitability        CoS, SG&A, and D&A operating leverage across FY22A-FY30E
+10   chart_10_gaap_vs_adjusted_eps.png              Earnings Power       GAAP EPS compounds +24.6% CAGR ($5.32->$15.98) as intangibles amortize off
+11   chart_11_cloud_capex_harvest_fcf.png           Cash Flow            CapEx drops from 12.2% (FY22) to 6.2% (FY30E) as FCF doubles to $2.06B
+12   chart_12_fcf_margin_and_conversion.png         Cash Flow            FCF margin expands to 23.5% by FY30E with >100% Adjusted NI cash conversion
+13   chart_13_deleveraging_and_debt_maturity.png    Balance Sheet        Standalone leverage falls 2.3x -> 0.7x; laddered maturities through 2037
+14   chart_14_capital_allocation_returns.png        Capital Allocation   Resumed buybacks ($928M FY25; $800M FY26E) shrink shares from 124.9M to ~106M
+15   chart_15_twn_penetration_moat.png              Strategic Moat       44% TWN U.S. penetration + $1.00 VantageScore 4.0 vs. $10-$12 FICO
+16   chart_16_peer_ev_ebitda_comparison.png         Comparable Companies EFX trades at 13.6x LTM GAAP EBITDA vs. 15.4x direct bureau & 17.9x 7-peer median
+17   chart_17_peer_growth_margin_scatter.png        Comparable Companies Valuation premium correlates with margin structure; EWS re-rating potential
+18   chart_18_scenario_comparison_bear_base_bull.png Scenario Analysis    FY30E financial outcomes & probability-weighted share price ($205.49)
+19   chart_28_dcf_sensitivity_heatmap.png           Valuation            5x5 live DCF matrix ($125.97 to $252.50); Base center cell $171.04
+20   chart_32_valuation_football_field.png          Valuation            Reconciles DCF Perpetuity, DCF Exit Multiple, Trading Comps & 52W range to $206 target
+------------------------------------------------------------------------------------------------
+OMISSIONS LOG (No-Fabrication Rule): Customer cohort retention charts and private funding rounds
+are omitted because Equifax does not disclose customer-level cohort tables in SEC Form 10-K/10-Q filings.
+All charts are linked directly to EFX_Financial_Model_2026-11-30.xlsx (recalculated via LibreOffice) and
+verified Yahoo Finance market histories (2026-11-27 close).

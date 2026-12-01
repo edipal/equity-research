@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "ticker": "PEP",
+  "company_name": "PepsiCo, Inc.",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "trading_currency": "USD",
+  "reporting_currency": "USD",
+  "headline": {
+    "rating": "Buy",
+    "current_price": 144.60,
+    "target_price_rounded": 176.00,
+    "target_price_raw": 176.16,
+    "implied_price_return_pct": 21.72,
+    "dividend_yield_pct": 4.09,
+    "implied_total_return_pct": 25.81,
+    "wacc_pct": 6.99,
+    "terminal_growth_pct": 2.50,
+    "exit_ebitda_multiple": 13.5,
+    "bear_price": 122.39,
+    "base_price": 176.16,
+    "bull_price": 227.26,
+    "prob_weighted_ev": 172.94
+  }
+}

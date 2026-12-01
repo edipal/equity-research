@@ -1,0 +1,6173 @@
+{
+  "Revenue Model": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 REVENUE MODEL & CONNECTED OPERATIONS KPIs",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item",
+        "Units",
+        "FY2024A",
+        "FY2025A",
+        "FY2026A",
+        "LTM Q2 FY27A",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "A. REVENUE BY GEOGRAPHY (ASC 280 DISAGGREGATION \u2014 PRIMARY GROWTH BUILD)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "United States Revenue",
+        "$M",
+        821.885,
+        1082.481,
+        1385.507,
+        1571.219,
+        1734.654764,
+        2102.401574,
+        2485.03866,
+        2877.674769,
+        3274.793887
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "  YoY Growth (%)",
+        "%",
+        0.412768,
+        0.317071,
+        0.279937,
+        0.284856,
+        0.252,
+        0.212,
+        0.182,
+        0.158,
+        0.138
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "  % of Total Revenue",
+        "%",
+        0.876785,
+        0.86654,
+        0.855972,
+        0.850433,
+        0.84403,
+        0.83246,
+        0.821055,
+        0.810163,
+        0.79923
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "International Revenue (Europe, Canada, Mexico)",
+        "$M",
+        115.5,
+        166.718,
+        233.128,
+        276.333,
+        320.551,
+        423.12732,
+        541.60297,
+        674.295697,
+        822.640751
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "  YoY Growth (%)",
+        "%",
+        0.631586,
+        0.443446,
+        0.398337,
+        0.406009,
+        0.375,
+        0.32,
+        0.28,
+        0.245,
+        0.22
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "  % of Total Revenue",
+        "%",
+        0.123215,
+        0.13346,
+        0.144028,
+        0.149567,
+        0.15597,
+        0.16754,
+        0.178945,
+        0.189837,
+        0.20077
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Total Consolidated Revenue",
+        "$M",
+        937.385,
+        1249.199,
+        1618.635,
+        1847.552,
+        2055.205764,
+        2525.528894,
+        3026.64163,
+        3551.970466,
+        4097.434637
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "  Total Revenue YoY Growth (%)",
+        "%",
+        0.436506,
+        0.332642,
+        0.295738,
+        0.301856,
+        0.269715,
+        0.228845,
+        0.198419,
+        0.173568,
+        0.153567
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "B. REVENUE BY REVENUE TYPE (SUBSCRIPTION PLATFORM VS. OTHER \u2014 NOTE 7 DISAGGREGATION)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Subscription Revenue (Connected Operations Platform)",
+        "$M",
+        919.362,
+        1225.777,
+        1588.386,
+        1815.633,
+        2021.326884,
+        2488.262126,
+        2986.020853,
+        3508.100027,
+        4050.493267
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "  Subscription % of Total Revenue",
+        "%",
+        0.980773,
+        0.98125,
+        0.981312,
+        0.982724,
+        0.983516,
+        0.985244,
+        0.986579,
+        0.987649,
+        0.988544
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Other Revenue (Replacement Devices, Shipping & Prof. Svcs)",
+        "$M",
+        18.023,
+        23.422,
+        30.249,
+        31.919,
+        33.87888,
+        37.266768,
+        40.620777,
+        43.870439,
+        46.94137
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "  Other % of Total Revenue",
+        "%",
+        0.019227,
+        0.01875,
+        0.018688,
+        0.017276,
+        0.016484,
+        0.014756,
+        0.013421,
+        0.012351,
+        0.011456
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Total Revenue by Type",
+        "$M",
+        937.385,
+        1249.199,
+        1618.635,
+        1847.552,
+        2055.205764,
+        2525.528894,
+        3026.64163,
+        3551.970466,
+        4097.434637
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Reconciliation Check (Geo Total - Type Total = $0.0)",
+        "$M",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "C. CONNECTED OPERATIONS KPIs & SAAS UNIT ECONOMICS (ARR, ENTERPRISE CUSTOMERS, RPO)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Ending Annual Recurring Revenue (ARR)",
+        "$M",
+        1102,
+        1457.9,
+        1889.9,
+        2124.7,
+        2405.378992,
+        2923.707998,
+        3463.784189,
+        4016.774531,
+        4577.057392
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "  ARR YoY Growth (%)",
+        "%",
+        0.385989,
+        0.322958,
+        0.296317,
+        0.29547,
+        0.272755,
+        0.215487,
+        0.184723,
+        0.159649,
+        0.139486
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Net New ARR (NNARR)",
+        "$M",
+        306.9,
+        355.9,
+        432,
+        484.6,
+        515.478992,
+        518.329006,
+        540.076191,
+        552.990341,
+        560.282862
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Enterprise Customers > $100K ARR",
+        "Count",
+        1848,
+        2506,
+        3194,
+        3605,
+        3995,
+        4787,
+        5601,
+        6424,
+        7248
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "  $100K+ Customer YoY Growth (%)",
+        "%",
+        0.493937,
+        0.356061,
+        0.274541,
+        0.300974,
+        0.250783,
+        0.198248,
+        0.170044,
+        0.146938,
+        0.128269
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "% of Total ARR from $100K+ Customers",
+        "%",
+        0.52,
+        0.56,
+        0.61,
+        0.63,
+        0.64,
+        0.665,
+        0.69,
+        0.71,
+        0.73
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Implied Average ARR per $100K+ Customer",
+        "$K",
+        310.08658,
+        325.787709,
+        360.938948,
+        371.306796,
+        385.342317,
+        406.155383,
+        426.711496,
+        443.946127,
+        460.9895
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Remaining Performance Obligations (RPO)",
+        "$M",
+        2114.6,
+        2750,
+        3810,
+        4285.2,
+        4858.865564,
+        5847.415996,
+        6858.292695,
+        7872.87808,
+        8925.261915
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Note: FY2026 10-K Item 1 discloses 96% of $100K+ ARR customers subscribe to 2+ applications and 69% to 3+ applications. Q2 FY2027 8-K discloses $1M+ ARR customers exceed $500M ARR (>50% YoY growth). Product-line revenue splits (Video Safety, Telematics, Equipment) are not disaggregated in SEC filings.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "Income Statement": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 CONSOLIDATED INCOME STATEMENT (GAAP PRIMARY + NON-GAAP MEMO)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item",
+        "Units",
+        "FY2024A",
+        "FY2025A",
+        "FY2026A",
+        "LTM Q2 FY27A",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "CONSOLIDATED STATEMENTS OF OPERATIONS (US GAAP \u2014 D&A AND SBC EMBEDDED IN FUNCTIONAL LINES)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Total Revenue",
+        "$M",
+        937.385,
+        1249.199,
+        1618.635,
+        1847.552,
+        2055.205764,
+        2525.528894,
+        3026.64163,
+        3551.970466,
+        4097.434637
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "  YoY Revenue Growth (%)",
+        "%",
+        0.436506,
+        0.332642,
+        0.295738,
+        0.301856,
+        0.269715,
+        0.228845,
+        0.198419,
+        0.173568,
+        0.153567
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Cost of Revenue",
+        "$M",
+        247.032,
+        298.321,
+        376.549,
+        436.433,
+        476.807737,
+        575.820588,
+        674.941083,
+        777.881532,
+        880.948447
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "GAAP Gross Profit",
+        "$M",
+        690.353,
+        950.878,
+        1242.086,
+        1411.119,
+        1578.398027,
+        1949.708306,
+        2351.700547,
+        2774.088934,
+        3216.48619
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "  GAAP Gross Margin (%)",
+        "%",
+        0.736467,
+        0.76119,
+        0.767366,
+        0.763778,
+        0.768,
+        0.772,
+        0.777,
+        0.781,
+        0.785
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Research and Development",
+        "$M",
+        258.581,
+        299.716,
+        344.589,
+        375.858,
+        411.041153,
+        469.748374,
+        526.635644,
+        582.523156,
+        635.102369
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "  R&D (% of Revenue)",
+        "%",
+        0.275854,
+        0.239927,
+        0.212889,
+        0.203436,
+        0.2,
+        0.186,
+        0.174,
+        0.164,
+        0.155
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Sales and Marketing",
+        "$M",
+        486.649,
+        601.648,
+        683.78,
+        765.674,
+        859.076009,
+        1005.1605,
+        1144.070536,
+        1260.949515,
+        1372.640604
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "  S&M (% of Revenue)",
+        "%",
+        0.519156,
+        0.481627,
+        0.422442,
+        0.414426,
+        0.418,
+        0.398,
+        0.378,
+        0.355,
+        0.335
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "General and Administrative",
+        "$M",
+        195.043,
+        234.609,
+        266.293,
+        250.216,
+        256.90072,
+        298.012409,
+        332.930579,
+        362.300988,
+        389.256291
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "  G&A (% of Revenue)",
+        "%",
+        0.208071,
+        0.187808,
+        0.164517,
+        0.135431,
+        0.125,
+        0.118,
+        0.11,
+        0.102,
+        0.095
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Lease Modification, Impairment & Legal Settlement",
+        "$M",
+        73.427,
+        4.878,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Total Operating Expenses",
+        "$M",
+        1013.7,
+        1140.851,
+        1294.662,
+        1391.748,
+        1527.017883,
+        1772.921284,
+        2003.636759,
+        2205.773659,
+        2396.999263
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "  Total OpEx (% of Revenue)",
+        "%",
+        1.081413,
+        0.913266,
+        0.799848,
+        0.753293,
+        0.743,
+        0.702,
+        0.662,
+        0.621,
+        0.585
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "GAAP Operating Income (EBIT)",
+        "$M",
+        -323.347,
+        -189.973,
+        -52.576,
+        19.371,
+        51.380144,
+        176.787023,
+        348.063787,
+        568.315275,
+        819.486927
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "  GAAP Operating Margin (%)",
+        "%",
+        -0.344946,
+        -0.152076,
+        -0.032482,
+        0.010485,
+        0.025,
+        0.07,
+        0.115,
+        0.16,
+        0.2
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Memo: Depreciation & Amortization (embedded above)",
+        "$M",
+        15.526,
+        20.649,
+        24.048,
+        29.846,
+        36.993704,
+        45.45952,
+        54.479549,
+        63.935468,
+        73.753823
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "GAAP EBITDA (GAAP EBIT + D&A, incl. SBC expense)",
+        "$M",
+        -307.821,
+        -169.324,
+        -28.528,
+        49.217,
+        88.373848,
+        222.246543,
+        402.543337,
+        632.250743,
+        893.240751
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "  GAAP EBITDA Margin (%)",
+        "%",
+        -0.328383,
+        -0.135546,
+        -0.017625,
+        0.026639,
+        0.043,
+        0.088,
+        0.133,
+        0.178,
+        0.218
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Interest Income and Other Income, Net",
+        "$M",
+        39.964,
+        39.559,
+        53.482,
+        83.719,
+        79.8056,
+        65.852948,
+        87.298836,
+        115.802913,
+        152.25123
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Income (Loss) Before Provision for Income Taxes",
+        "$M",
+        -283.383,
+        -150.414,
+        0.906,
+        103.09,
+        131.185744,
+        242.639971,
+        435.362624,
+        684.118187,
+        971.738157
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Provision for Income Taxes",
+        "$M",
+        3.343,
+        4.493,
+        10.023,
+        12.533,
+        19.677862,
+        43.675195,
+        91.426151,
+        157.347183,
+        223.499776
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "  Effective Tax Rate (%)",
+        "%",
+        0,
+        0,
+        11.062914,
+        0.121573,
+        0.15,
+        0.18,
+        0.21,
+        0.23,
+        0.23
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "GAAP Net Income (Loss)",
+        "$M",
+        -286.726,
+        -154.907,
+        -9.117,
+        90.557,
+        111.507882,
+        198.964776,
+        343.936473,
+        526.771004,
+        748.238381
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "  GAAP Net Margin (%)",
+        "%",
+        -0.305879,
+        -0.124005,
+        -0.005633,
+        0.049015,
+        0.054256,
+        0.078781,
+        0.113636,
+        0.148304,
+        0.182611
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Weighted-Average Basic Shares",
+        "M",
+        534.882,
+        556.316,
+        573.479,
+        584.136,
+        591.729768,
+        605.931282,
+        619.261771,
+        631.647006,
+        643.016652
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Weighted-Average Diluted Shares",
+        "M",
+        534.882,
+        556.316,
+        573.479,
+        590.465,
+        598.141045,
+        612.49643,
+        625.971352,
+        638.490779,
+        649.983613
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "GAAP Basic EPS",
+        "$/sh",
+        -0.536055,
+        -0.278451,
+        -0.015898,
+        0.155027,
+        0.188444,
+        0.328362,
+        0.555398,
+        0.833964,
+        1.163638
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "GAAP Diluted EPS",
+        "$/sh",
+        -0.536055,
+        -0.278451,
+        -0.015898,
+        0.153366,
+        0.186424,
+        0.324842,
+        0.549444,
+        0.825025,
+        1.151165
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "MEMO: GAAP-TO-NON-GAAP RECONCILIATION, SBC EXPENSE & RULE OF 40 COMPARISON",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Stock-Based Compensation Expense (GAAP)",
+        "$M",
+        237.082,
+        277.87,
+        314.983,
+        330.625,
+        359.661009,
+        391.456979,
+        408.59662,
+        426.236456,
+        430.230637
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "  SBC (% of Revenue)",
+        "%",
+        0.252918,
+        0.222439,
+        0.194598,
+        0.178953,
+        0.175,
+        0.155,
+        0.135,
+        0.12,
+        0.105
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Employer Equity Payroll Taxes & Non-Recurring Adj.",
+        "$M",
+        87.058,
+        22.861,
+        19.217,
+        23.225,
+        17.98305,
+        19.572849,
+        20.429831,
+        21.311823,
+        21.511532
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "Non-GAAP Operating Income (Excl. SBC & One-Time)",
+        "$M",
+        0.793,
+        110.758,
+        281.624,
+        373.221,
+        429.024203,
+        587.81685,
+        777.090239,
+        1015.863553,
+        1271.229096
+      ]
+    },
+    {
+      "row": 41,
+      "vals": [
+        "  Non-GAAP Operating Margin (%)",
+        "%",
+        0.000846,
+        0.088663,
+        0.173989,
+        0.202008,
+        0.20875,
+        0.23275,
+        0.25675,
+        0.286,
+        0.31025
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "Non-GAAP Net Income (Excl. SBC & One-Time)",
+        "$M",
+        37.414,
+        145.824,
+        325.083,
+        414.078,
+        458.822942,
+        609.994604,
+        772.962924,
+        974.319283,
+        1199.98055
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Non-GAAP Diluted EPS",
+        "$/sh",
+        0.069948,
+        0.262124,
+        0.566861,
+        0.701274,
+        0.767082,
+        0.995915,
+        1.234822,
+        1.525972,
+        1.84617
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Rule of 40 \u2014 GAAP Operating Margin Basis (Rev Gr + GAAP EBIT %)",
+        "%",
+        0.091561,
+        0.180567,
+        0.263257,
+        0.312341,
+        0.294715,
+        0.298845,
+        0.313419,
+        0.333568,
+        0.353567
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Rule of 40 \u2014 Management Non-GAAP Basis (Rev Gr + Non-GAAP EBIT %)",
+        "%",
+        0.437352,
+        0.421306,
+        0.469727,
+        0.503865,
+        0.478465,
+        0.461595,
+        0.455169,
+        0.459568,
+        0.463817
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Rule of 40 \u2014 Economic FCF ex-SBC Basis (Rev Gr + Econ FCF %)",
+        "%",
+        0.159299,
+        0.199447,
+        0.2293,
+        0.261184,
+        0.327905,
+        0.319371,
+        0.327798,
+        0.335828,
+        0.352265
+      ]
+    }
+  ],
+  "Cash Flow Statement": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 CONSOLIDATED STATEMENT OF CASH FLOWS (GAAP FCF VS. ECONOMIC FCF EX-SBC)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item",
+        "Units",
+        "FY2024A",
+        "FY2025A",
+        "FY2026A",
+        "LTM Q2 FY27A",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "OPERATING, INVESTING & FINANCING CASH FLOWS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "GAAP Net Income (Loss)",
+        "$M",
+        -286.726,
+        -154.907,
+        -9.117,
+        90.557,
+        111.507882,
+        198.964776,
+        343.936473,
+        526.771004,
+        748.238381
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Depreciation and Amortization",
+        "$M",
+        15.526,
+        20.649,
+        24.048,
+        29.846,
+        36.993704,
+        45.45952,
+        54.479549,
+        63.935468,
+        73.753823
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Stock-Based Compensation Expense",
+        "$M",
+        237.082,
+        277.87,
+        314.983,
+        330.625,
+        359.661009,
+        391.456979,
+        408.59662,
+        426.236456,
+        430.230637
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Other Non-Cash Adjustments (Accretion, Leases, Legal)",
+        "$M",
+        1.111,
+        -10,
+        -7.125,
+        -2.99,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Change in Accounts Receivable",
+        "$M",
+        -46.42,
+        -75.531,
+        -144.676,
+        -147.993,
+        -79.323124,
+        -79.085366,
+        -80.078212,
+        -79.425982,
+        -77.696378
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Change in Inventories",
+        "$M",
+        18.332,
+        -22.416,
+        -19.095,
+        -15.178,
+        -11.406967,
+        -10.649145,
+        -10.742818,
+        -10.797091,
+        -9.519051
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Change in Prepaids, Arbitration Rec. & Other Current Assets",
+        "$M",
+        -29.076,
+        -6.885,
+        -7.657,
+        -31.397,
+        -17.049642,
+        -14.702514,
+        -17.017868,
+        -16.935854,
+        -16.630204
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Change in Connected Device Costs (Current & Non-Current)",
+        "$M",
+        -57.893,
+        -27.46,
+        -74.535,
+        -113.114,
+        -102.425322,
+        -96.384488,
+        -93.488464,
+        -91.609874,
+        -85.573341
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Change in Deferred Commissions (Current & Non-Current)",
+        "$M",
+        -37.396,
+        -31.779,
+        -51.312,
+        -67.362,
+        -62.844511,
+        -59.157881,
+        -58.009286,
+        -55.386187,
+        -55.877811
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Change in Other Non-Current Assets",
+        "$M",
+        0.509,
+        4.438,
+        -4.347,
+        -7.482,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Change in Accounts Payable & Accrued Liabilities",
+        "$M",
+        26.596,
+        37.283,
+        97.723,
+        121.807,
+        56.40719,
+        55.594918,
+        55.926974,
+        59.347156,
+        59.234912
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Change in Deferred Revenue (Current & Non-Current)",
+        "$M",
+        138.92,
+        120.283,
+        116.525,
+        100.914,
+        224.726499,
+        231.521477,
+        245.004198,
+        237.275296,
+        239.68633
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Change in Other Liabilities & Operating Lease Liabilities",
+        "$M",
+        7.62,
+        0.114,
+        0.795,
+        0.144,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Cash Flow from Operating Activities (CFO)",
+        "$M",
+        -11.815,
+        131.659,
+        236.21,
+        288.377,
+        516.246718,
+        663.018275,
+        848.607166,
+        1059.410393,
+        1305.847299
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "INVESTING ACTIVITIES",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Capital Expenditures (Purchases of Property & Equipment)",
+        "$M",
+        -10.953,
+        -20.177,
+        -28.766,
+        -32.896,
+        -36.993704,
+        -42.933991,
+        -48.426266,
+        -56.831527,
+        -61.46152
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Net (Purchases) / Maturities of Marketable Investments & Other",
+        "$M",
+        -67.734,
+        -46.444,
+        -160.767,
+        -199.71,
+        -116.192,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Cash Flow from Investing Activities (CFI)",
+        "$M",
+        -78.687,
+        -66.621,
+        -189.533,
+        -232.606,
+        -153.185704,
+        -42.933991,
+        -48.426266,
+        -56.831527,
+        -61.46152
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "FINANCING ACTIVITIES",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Proceeds from Equity Plans (ESPP / Option Exercises)",
+        "$M",
+        23.202,
+        28.799,
+        30.856,
+        29.247,
+        32,
+        33.5,
+        35,
+        36.5,
+        38
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Taxes Paid for Net Share Settlement of RSUs & Other",
+        "$M",
+        -2.205,
+        -1.698,
+        -0.928,
+        -70.777,
+        -107.898303,
+        -117.437094,
+        -122.578986,
+        -127.870937,
+        -129.069191
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Cash Flow from Financing Activities (CFF)",
+        "$M",
+        20.997,
+        27.101,
+        29.928,
+        -41.53,
+        -75.898303,
+        -83.937094,
+        -87.578986,
+        -91.370937,
+        -91.069191
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Effect of Foreign Exchange on Cash & Restricted Cash",
+        "$M",
+        0.477,
+        -1.083,
+        2.444,
+        3.927,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Net Change in Cash, Cash Equivalents & Restricted Cash",
+        "$M",
+        -69.028,
+        91.056,
+        79.049,
+        18.168,
+        287.162712,
+        536.147191,
+        712.601914,
+        911.207928,
+        1153.316589
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Beginning Cash, Cash Equivalents & Restricted Cash",
+        "$M",
+        223.766,
+        154.738,
+        245.794,
+        273.224,
+        324.843,
+        612.005712,
+        1148.152903,
+        1860.754816,
+        2771.962745
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Ending Cash, Cash Equivalents & Restricted Cash",
+        "$M",
+        154.738,
+        245.794,
+        324.843,
+        291.392,
+        612.005712,
+        1148.152903,
+        1860.754816,
+        2771.962745,
+        3925.279333
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "GAAP Levered Free Cash Flow (CFO - CapEx)",
+        "$M",
+        -22.768,
+        111.482,
+        207.444,
+        255.481,
+        479.253015,
+        620.084284,
+        800.1809,
+        1002.578865,
+        1244.38578
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "  GAAP FCF Margin (% of Revenue)",
+        "%",
+        -0.024289,
+        0.089243,
+        0.12816,
+        0.138281,
+        0.23319,
+        0.245527,
+        0.264379,
+        0.28226,
+        0.303699
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Economic Free Cash Flow (GAAP FCF minus SBC Expense)",
+        "$M",
+        -259.85,
+        -166.388,
+        -107.539,
+        -75.144,
+        119.592006,
+        228.627306,
+        391.58428,
+        576.342409,
+        814.155143
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "  Economic FCF ex-SBC Margin (% of Revenue)",
+        "%",
+        -0.277207,
+        -0.133196,
+        -0.066438,
+        -0.040672,
+        0.05819,
+        0.090527,
+        0.129379,
+        0.16226,
+        0.198699
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "CASH TIE-OUT CHECK (CF Ending Cash - BS Cash & Restricted Cash)",
+        "$M",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "Balance Sheet": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 CONSOLIDATED BALANCE SHEET (ASSETS = LIABILITIES + EQUITY)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item",
+        "Units",
+        "FY2024A",
+        "FY2025A",
+        "FY2026A",
+        "Q2 FY27A",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "ASSETS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Cash and Cash Equivalents",
+        "$M",
+        135.536,
+        227.576,
+        318.789,
+        291.392,
+        612.005712,
+        1148.152903,
+        1860.754816,
+        2771.962745,
+        3925.279333
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Restricted Cash (Current & Non-Current)",
+        "$M",
+        19.202,
+        18.218,
+        6.054,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Short-Term Investments (Available-for-Sale)",
+        "$M",
+        412.126,
+        467.222,
+        515.003,
+        537.536,
+        537.536,
+        537.536,
+        537.536,
+        537.536,
+        537.536
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Accounts Receivable, Net",
+        "$M",
+        161.829,
+        234.016,
+        321.442,
+        337.792,
+        400.765124,
+        479.85049,
+        559.928702,
+        639.354684,
+        717.051062
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Inventories",
+        "$M",
+        22.238,
+        38.911,
+        48.194,
+        57.032,
+        59.600967,
+        70.250112,
+        80.99293,
+        91.790021,
+        101.309071
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Connected Device Costs, Current",
+        "$M",
+        104.008,
+        119.323,
+        142.904,
+        155.67,
+        176.747696,
+        209.618898,
+        242.13133,
+        273.501726,
+        303.210163
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Deferred Commissions, Current",
+        "$M",
+        0,
+        67.12,
+        85.463,
+        95.03,
+        106.8707,
+        126.276445,
+        145.278798,
+        163.390641,
+        184.384559
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Prepaid Expenses and Other Current Assets",
+        "$M",
+        51.221,
+        58.106,
+        69.269,
+        98.315,
+        86.318642,
+        101.021156,
+        118.039024,
+        134.974878,
+        151.605082
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Total Current Assets",
+        "$M",
+        906.16,
+        1230.492,
+        1507.118,
+        1572.767,
+        1979.844841,
+        2672.706003,
+        3544.6616,
+        4612.510694,
+        5920.375269
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Long-Term Investments (Available-for-Sale Fixed Income)",
+        "$M",
+        276.166,
+        282.652,
+        403.123,
+        496.782,
+        496.782,
+        496.782,
+        496.782,
+        496.782,
+        496.782
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Property and Equipment, Net",
+        "$M",
+        54.969,
+        58.151,
+        81.607,
+        88.03,
+        81.607,
+        79.081471,
+        73.028188,
+        65.924247,
+        53.631943
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Operating Lease Right-of-Use Assets",
+        "$M",
+        81.974,
+        64.864,
+        60.303,
+        58.317,
+        60.303,
+        60.303,
+        60.303,
+        60.303,
+        60.303
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Connected Device Costs, Non-Current",
+        "$M",
+        230.782,
+        242.928,
+        297.245,
+        333.878,
+        365.826626,
+        429.339912,
+        490.315944,
+        550.555422,
+        606.420326
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Deferred Commissions, Non-Current",
+        "$M",
+        177.562,
+        142.221,
+        176.415,
+        199.224,
+        217.851811,
+        257.603947,
+        296.61088,
+        333.885224,
+        368.769117
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Other Non-Current Assets",
+        "$M",
+        7.232,
+        2.994,
+        14.863,
+        20.13,
+        14.863,
+        14.863,
+        14.863,
+        14.863,
+        14.863
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Total Assets",
+        "$M",
+        1734.845,
+        2024.302,
+        2540.674,
+        2769.128,
+        3217.078278,
+        4010.679333,
+        4976.564612,
+        6134.823587,
+        7521.144656
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "LIABILITIES & STOCKHOLDERS' EQUITY",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Accounts Payable",
+        "$M",
+        46.281,
+        64.017,
+        47.68,
+        41.239,
+        59.600967,
+        71.977573,
+        84.367635,
+        97.235192,
+        110.118556
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Accrued Expenses & Accrued Compensation",
+        "$M",
+        98.505,
+        118.419,
+        177.476,
+        185.407,
+        221.962223,
+        265.180534,
+        308.717446,
+        355.197047,
+        401.548594
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Deferred Revenue, Current",
+        "$M",
+        426.369,
+        563.254,
+        679.316,
+        728.904,
+        873.46245,
+        1073.34978,
+        1286.322693,
+        1491.827596,
+        1700.435375
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Operating Lease Liabilities, Current",
+        "$M",
+        20.661,
+        15.656,
+        12.566,
+        12.535,
+        12.566,
+        12.566,
+        12.566,
+        12.566,
+        12.566
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Total Current Liabilities",
+        "$M",
+        591.816,
+        761.346,
+        917.038,
+        968.085,
+        1167.591639,
+        1423.073887,
+        1691.973774,
+        1956.825834,
+        2224.668525
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Deferred Revenue, Non-Current",
+        "$M",
+        139.117,
+        122.516,
+        129.726,
+        123.868,
+        160.30605,
+        191.940196,
+        223.971481,
+        255.741874,
+        286.820425
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Operating Lease Liabilities, Non-Current",
+        "$M",
+        78.83,
+        64.622,
+        60.202,
+        56.957,
+        60.202,
+        60.202,
+        60.202,
+        60.202,
+        60.202
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Other Non-Current Liabilities",
+        "$M",
+        9.935,
+        6.622,
+        13.261,
+        18.244,
+        13.261,
+        13.261,
+        13.261,
+        13.261,
+        13.261
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Total Liabilities",
+        "$M",
+        819.698,
+        955.106,
+        1120.227,
+        1167.154,
+        1401.360689,
+        1688.477083,
+        1989.408255,
+        2286.030707,
+        2584.951949
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Common Stock & Additional Paid-In Capital",
+        "$M",
+        2368.629,
+        2680.047,
+        3035.212,
+        3161.233,
+        3318.974706,
+        3626.494591,
+        3947.512225,
+        4282.377744,
+        4621.53919
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Accumulated Other Comprehensive Income (Loss)",
+        "$M",
+        1.616,
+        -0.846,
+        4.357,
+        -0.887,
+        4.357,
+        4.357,
+        4.357,
+        4.357,
+        4.357
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "Accumulated Deficit (Retained Earnings)",
+        "$M",
+        -1455.098,
+        -1610.005,
+        -1619.122,
+        -1558.372,
+        -1507.614118,
+        -1308.649341,
+        -964.712869,
+        -437.941865,
+        310.296517
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Total Stockholders' Equity",
+        "$M",
+        915.147,
+        1069.196,
+        1420.447,
+        1601.974,
+        1815.717589,
+        2322.20225,
+        2987.156356,
+        3848.79288,
+        4936.192707
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Total Liabilities and Stockholders' Equity",
+        "$M",
+        1734.845,
+        2024.302,
+        2540.674,
+        2769.128,
+        3217.078278,
+        4010.679333,
+        4976.564612,
+        6134.823587,
+        7521.144656
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "BALANCE SHEET CHECK (Assets - L - E = $0.0)",
+        "$M",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "MEMO: LIQUIDITY, NET CASH, DEBT & WORKING CAPITAL METRICS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 41,
+      "vals": [
+        "Cash & Short-Term Investments",
+        "$M",
+        547.662,
+        694.798,
+        833.792,
+        828.928,
+        1149.541712,
+        1685.688903,
+        2398.290816,
+        3309.498745,
+        4462.815333
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "Total Cash & Marketable Securities (incl. LT Fixed Income)",
+        "$M",
+        823.828,
+        977.45,
+        1236.915,
+        1325.71,
+        1646.323712,
+        2182.470903,
+        2895.072816,
+        3806.280745,
+        4959.597333
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Total Financial Debt (Excl. ASC 842 Operating Leases)",
+        "$M",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Net Cash & Marketable Securities",
+        "$M",
+        823.828,
+        977.45,
+        1236.915,
+        1325.71,
+        1646.323712,
+        2182.470903,
+        2895.072816,
+        3806.280745,
+        4959.597333
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Total Operating Lease Liabilities (ASC 842 Memo)",
+        "$M",
+        99.491,
+        80.278,
+        72.768,
+        69.492,
+        72.768,
+        72.768,
+        72.768,
+        72.768,
+        72.768
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Days Sales Outstanding (DSO)",
+        "Days",
+        63.013154,
+        68.376488,
+        72.484736,
+        66.733754,
+        71.175,
+        69.35,
+        67.525,
+        65.7,
+        63.875
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Total Deferred Revenue (% of Annual/LTM Revenue)",
+        "%",
+        0.603259,
+        0.548968,
+        0.49983,
+        0.461569,
+        0.503,
+        0.501,
+        0.499,
+        0.492,
+        0.485
+      ]
+    }
+  ],
+  "Scenarios": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 SCENARIO ASSUMPTIONS & ACTIVE CASE CONTROL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Active Scenario Selector (1=Bear, 2=Base, 3=Bull)",
+        "Case #",
+        2,
+        "Base Case",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "BEAR CASE ASSUMPTIONS (Case = 1)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Operating / Valuation Driver",
+        "Units",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "U.S. Revenue YoY Growth",
+        "%",
+        0.225,
+        0.155,
+        0.125,
+        0.105,
+        0.085,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "International Revenue YoY Growth",
+        "%",
+        0.33,
+        0.24,
+        0.2,
+        0.17,
+        0.145,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Other (Non-Subscription) Revenue Growth",
+        "%",
+        0.1,
+        0.08,
+        0.07,
+        0.06,
+        0.05,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "GAAP Gross Margin",
+        "%",
+        0.762,
+        0.76,
+        0.76,
+        0.762,
+        0.765,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "GAAP R&D (% of Revenue, incl. SBC)",
+        "%",
+        0.208,
+        0.198,
+        0.188,
+        0.18,
+        0.172,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "GAAP S&M (% of Revenue, incl. SBC)",
+        "%",
+        0.415,
+        0.402,
+        0.388,
+        0.374,
+        0.36,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "GAAP G&A (% of Revenue, incl. SBC)",
+        "%",
+        0.129,
+        0.125,
+        0.119,
+        0.113,
+        0.108,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Stock-Based Compensation (% of Revenue, memo)",
+        "%",
+        0.185,
+        0.17,
+        0.155,
+        0.142,
+        0.13,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "D&A (% of Revenue)",
+        "%",
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "CapEx (% of Revenue)",
+        "%",
+        0.018,
+        0.017,
+        0.017,
+        0.016,
+        0.016,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Effective Cash Tax Rate (NOL-shielded ramp)",
+        "%",
+        0.15,
+        0.18,
+        0.21,
+        0.23,
+        0.23,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Annual Net Diluted Share Count Growth",
+        "%",
+        0.03,
+        0.028,
+        0.026,
+        0.024,
+        0.022,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Perpetuity Terminal Growth Rate (g) \u2014 Bear Case",
+        "%",
+        0.025,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Terminal Exit Multiple (FY36E GAAP EBITDA) \u2014 Bear Case",
+        "x",
+        15,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "BASE CASE ASSUMPTIONS (Case = 2)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Operating / Valuation Driver",
+        "Units",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "U.S. Revenue YoY Growth",
+        "%",
+        0.252,
+        0.212,
+        0.182,
+        0.158,
+        0.138,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "International Revenue YoY Growth",
+        "%",
+        0.375,
+        0.32,
+        0.28,
+        0.245,
+        0.22,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Other (Non-Subscription) Revenue Growth",
+        "%",
+        0.12,
+        0.1,
+        0.09,
+        0.08,
+        0.07,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "GAAP Gross Margin",
+        "%",
+        0.768,
+        0.772,
+        0.777,
+        0.781,
+        0.785,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "GAAP R&D (% of Revenue, incl. SBC)",
+        "%",
+        0.2,
+        0.186,
+        0.174,
+        0.164,
+        0.155,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "GAAP S&M (% of Revenue, incl. SBC)",
+        "%",
+        0.418,
+        0.398,
+        0.378,
+        0.355,
+        0.335,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "GAAP G&A (% of Revenue, incl. SBC)",
+        "%",
+        0.125,
+        0.118,
+        0.11,
+        0.102,
+        0.095,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Stock-Based Compensation (% of Revenue, memo)",
+        "%",
+        0.175,
+        0.155,
+        0.135,
+        0.12,
+        0.105,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "D&A (% of Revenue)",
+        "%",
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "CapEx (% of Revenue)",
+        "%",
+        0.018,
+        0.017,
+        0.016,
+        0.016,
+        0.015,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Effective Cash Tax Rate (NOL-shielded ramp)",
+        "%",
+        0.15,
+        0.18,
+        0.21,
+        0.23,
+        0.23,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Annual Net Diluted Share Count Growth",
+        "%",
+        0.026,
+        0.024,
+        0.022,
+        0.02,
+        0.018,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Perpetuity Terminal Growth Rate (g) \u2014 Base Case",
+        "%",
+        0.0325,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "Terminal Exit Multiple (FY36E GAAP EBITDA) \u2014 Base Case",
+        "x",
+        18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "BULL CASE ASSUMPTIONS (Case = 3)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Operating / Valuation Driver",
+        "Units",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "U.S. Revenue YoY Growth",
+        "%",
+        0.272,
+        0.25,
+        0.22,
+        0.195,
+        0.17,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "International Revenue YoY Growth",
+        "%",
+        0.4,
+        0.37,
+        0.33,
+        0.295,
+        0.265,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Other (Non-Subscription) Revenue Growth",
+        "%",
+        0.14,
+        0.12,
+        0.1,
+        0.09,
+        0.08,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "GAAP Gross Margin",
+        "%",
+        0.773,
+        0.78,
+        0.786,
+        0.792,
+        0.798,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 49,
+      "vals": [
+        "GAAP R&D (% of Revenue, incl. SBC)",
+        "%",
+        0.195,
+        0.18,
+        0.166,
+        0.155,
+        0.145,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 50,
+      "vals": [
+        "GAAP S&M (% of Revenue, incl. SBC)",
+        "%",
+        0.42,
+        0.392,
+        0.365,
+        0.34,
+        0.318,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 51,
+      "vals": [
+        "GAAP G&A (% of Revenue, incl. SBC)",
+        "%",
+        0.123,
+        0.113,
+        0.105,
+        0.097,
+        0.09,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 52,
+      "vals": [
+        "Stock-Based Compensation (% of Revenue, memo)",
+        "%",
+        0.17,
+        0.145,
+        0.125,
+        0.108,
+        0.092,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 53,
+      "vals": [
+        "D&A (% of Revenue)",
+        "%",
+        0.017,
+        0.017,
+        0.017,
+        0.017,
+        0.017,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 54,
+      "vals": [
+        "CapEx (% of Revenue)",
+        "%",
+        0.017,
+        0.016,
+        0.015,
+        0.015,
+        0.014,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 55,
+      "vals": [
+        "Effective Cash Tax Rate (NOL-shielded ramp)",
+        "%",
+        0.15,
+        0.18,
+        0.21,
+        0.23,
+        0.23,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 56,
+      "vals": [
+        "Annual Net Diluted Share Count Growth",
+        "%",
+        0.023,
+        0.021,
+        0.019,
+        0.017,
+        0.015,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 57,
+      "vals": [
+        "Perpetuity Terminal Growth Rate (g) \u2014 Bull Case",
+        "%",
+        0.035,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 58,
+      "vals": [
+        "Terminal Exit Multiple (FY36E GAAP EBITDA) \u2014 Bull Case",
+        "x",
+        22,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 61,
+      "vals": [
+        "ACTIVE CASE DRIVERS (LIVE CHOOSE LINKED TO CASE SELECTOR $C$4)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 62,
+      "vals": [
+        "Operating / Valuation Driver",
+        "Units",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 63,
+      "vals": [
+        "U.S. Revenue YoY Growth",
+        "%",
+        0.252,
+        0.212,
+        0.182,
+        0.158,
+        0.138,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 64,
+      "vals": [
+        "International Revenue YoY Growth",
+        "%",
+        0.375,
+        0.32,
+        0.28,
+        0.245,
+        0.22,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 65,
+      "vals": [
+        "Other (Non-Subscription) Revenue Growth",
+        "%",
+        0.12,
+        0.1,
+        0.09,
+        0.08,
+        0.07,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 66,
+      "vals": [
+        "GAAP Gross Margin",
+        "%",
+        0.768,
+        0.772,
+        0.777,
+        0.781,
+        0.785,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 67,
+      "vals": [
+        "GAAP R&D (% of Revenue, incl. SBC)",
+        "%",
+        0.2,
+        0.186,
+        0.174,
+        0.164,
+        0.155,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 68,
+      "vals": [
+        "GAAP S&M (% of Revenue, incl. SBC)",
+        "%",
+        0.418,
+        0.398,
+        0.378,
+        0.355,
+        0.335,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 69,
+      "vals": [
+        "GAAP G&A (% of Revenue, incl. SBC)",
+        "%",
+        0.125,
+        0.118,
+        0.11,
+        0.102,
+        0.095,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 70,
+      "vals": [
+        "Stock-Based Compensation (% of Revenue, memo)",
+        "%",
+        0.175,
+        0.155,
+        0.135,
+        0.12,
+        0.105,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 71,
+      "vals": [
+        "D&A (% of Revenue)",
+        "%",
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 72,
+      "vals": [
+        "CapEx (% of Revenue)",
+        "%",
+        0.018,
+        0.017,
+        0.016,
+        0.016,
+        0.015,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 73,
+      "vals": [
+        "Effective Cash Tax Rate (NOL-shielded ramp)",
+        "%",
+        0.15,
+        0.18,
+        0.21,
+        0.23,
+        0.23,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 74,
+      "vals": [
+        "Annual Net Diluted Share Count Growth",
+        "%",
+        0.026,
+        0.024,
+        0.022,
+        0.02,
+        0.018,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 75,
+      "vals": [
+        "Active Perpetuity Terminal Growth Rate (g)",
+        "%",
+        0.0325,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 76,
+      "vals": [
+        "Active Terminal Exit Multiple (Y10 GAAP EBITDA)",
+        "x",
+        18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 79,
+      "vals": [
+        "YEARS 6-10 FADE-TO-STEADY-STATE DRIVERS FOR 10-YEAR DCF (FY2032E-FY2036E)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 80,
+      "vals": [
+        "Fade Driver (Years 6-10)",
+        "Units",
+        "FY2032E",
+        "FY2033E",
+        "FY2034E",
+        "FY2035E",
+        "FY2036E",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 81,
+      "vals": [
+        "Bear \u2014 Total Revenue Growth",
+        "%",
+        0.085,
+        0.07,
+        0.055,
+        0.045,
+        0.035,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 82,
+      "vals": [
+        "Base \u2014 Total Revenue Growth",
+        "%",
+        0.135,
+        0.115,
+        0.095,
+        0.075,
+        0.055,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 83,
+      "vals": [
+        "Bull \u2014 Total Revenue Growth",
+        "%",
+        0.165,
+        0.14,
+        0.12,
+        0.095,
+        0.075,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 84,
+      "vals": [
+        "Bear \u2014 GAAP EBIT Margin (incl. SBC)",
+        "%",
+        0.145,
+        0.16,
+        0.175,
+        0.185,
+        0.195,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 85,
+      "vals": [
+        "Base \u2014 GAAP EBIT Margin (incl. SBC)",
+        "%",
+        0.23,
+        0.255,
+        0.275,
+        0.29,
+        0.3,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 86,
+      "vals": [
+        "Bull \u2014 GAAP EBIT Margin (incl. SBC)",
+        "%",
+        0.28,
+        0.305,
+        0.325,
+        0.34,
+        0.35,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 87,
+      "vals": [
+        "Bear \u2014 Net WC & Contract Cost Outflow (% of dRev)",
+        "%",
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.04,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 88,
+      "vals": [
+        "Base \u2014 Net WC & Contract Cost Outflow (% of dRev)",
+        "%",
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.04,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 89,
+      "vals": [
+        "Bull \u2014 Net WC & Contract Cost Outflow (% of dRev)",
+        "%",
+        0.06,
+        0.05,
+        0.04,
+        0.04,
+        0.03,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 91,
+      "vals": [
+        "Active Fade \u2014 Total Revenue Growth",
+        "%",
+        0.135,
+        0.115,
+        0.095,
+        0.075,
+        0.055,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 92,
+      "vals": [
+        "Active Fade \u2014 GAAP EBIT Margin (incl. SBC)",
+        "%",
+        0.23,
+        0.255,
+        0.275,
+        0.29,
+        0.3,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 93,
+      "vals": [
+        "Active Fade \u2014 Net WC & Contract Outflow (% dRev)",
+        "%",
+        0.07,
+        0.06,
+        0.05,
+        0.04,
+        0.04,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 94,
+      "vals": [
+        "Fade \u2014 D&A (% of Revenue)",
+        "%",
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        0.018,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 95,
+      "vals": [
+        "Fade \u2014 CapEx (% of Revenue)",
+        "%",
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        0.015,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 96,
+      "vals": [
+        "Fade \u2014 Effective Cash Tax Rate",
+        "%",
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 99,
+      "vals": [
+        "ACTIVE SCENARIO MODEL OUTPUTS SUMMARY (LIVE LINKS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 100,
+      "vals": [
+        "Key Model Output",
+        "Units",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 101,
+      "vals": [
+        "Total Revenue",
+        "$M",
+        2055.205764,
+        2525.528894,
+        3026.64163,
+        3551.970466,
+        4097.434637,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 102,
+      "vals": [
+        "YoY Revenue Growth (%)",
+        "%",
+        0.269715,
+        0.228845,
+        0.198419,
+        0.173568,
+        0.153567,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 103,
+      "vals": [
+        "GAAP Gross Margin (%)",
+        "%",
+        0.768,
+        0.772,
+        0.777,
+        0.781,
+        0.785,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 104,
+      "vals": [
+        "GAAP Operating Income (EBIT)",
+        "$M",
+        51.380144,
+        176.787023,
+        348.063787,
+        568.315275,
+        819.486927,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 105,
+      "vals": [
+        "GAAP Operating Margin (%)",
+        "%",
+        0.025,
+        0.07,
+        0.115,
+        0.16,
+        0.2,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 106,
+      "vals": [
+        "Non-GAAP Operating Margin (%)",
+        "%",
+        0.20875,
+        0.23275,
+        0.25675,
+        0.286,
+        0.31025,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 107,
+      "vals": [
+        "GAAP Diluted EPS",
+        "$/sh",
+        0.186424,
+        0.324842,
+        0.549444,
+        0.825025,
+        1.151165,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 108,
+      "vals": [
+        "GAAP Levered Free Cash Flow",
+        "$M",
+        479.253015,
+        620.084284,
+        800.1809,
+        1002.578865,
+        1244.38578,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 109,
+      "vals": [
+        "Economic FCF ex-SBC (GAAP FCF - SBC)",
+        "$M",
+        119.592006,
+        228.627306,
+        391.58428,
+        576.342409,
+        814.155143,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 110,
+      "vals": [
+        "Balance Sheet Check (Must = $0.0)",
+        "$M",
+        0,
+        0,
+        0,
+        0,
+        0,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "WACC": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 WEIGHTED AVERAGE COST OF CAPITAL (WACC) BUILD",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. COST OF EQUITY (CAPM) \u2014 GROSS-CAPITALIZATION METHODOLOGY",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Parameter",
+        "Units",
+        "Value",
+        "Source / Formula Basis",
+        "Notes"
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Risk-Free Rate (10-Year U.S. Treasury Yield, ^TNX)",
+        "%",
+        0.04936,
+        "Yahoo Finance ^TNX close on 2026-11-27 (4.936%)",
+        "Spot 10Y Treasury yield"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Raw Equity Beta (59-Month Regression vs. S&P 500)",
+        "x",
+        1.3403,
+        "59M monthly return regression vs ^GSPC (Dec 2021\u2013Nov 2026); yfinance=1.334",
+        "Post-IPO regression"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Blume-Adjusted Equity Beta (2/3 Raw + 1/3 Market)",
+        "x",
+        1.226867,
+        "Blume mean-reversion adjustment: 0.667*Raw + 0.333*1.0",
+        "Standard institutional Beta"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Equity Risk Premium (ERP)",
+        "%",
+        0.05,
+        "Damodaran / institutional long-run U.S. ERP [ASSUMPTION]",
+        "Forward implied ERP"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Cost of Equity (Ke = Rf + Blume Beta * ERP)",
+        "%",
+        0.110703,
+        "CAPM Cost of Equity",
+        "100% equity capital structure"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "2. COST OF DEBT & PREFERRED STOCK",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Pre-Tax Cost of Debt (Kd, Illustrative Senior Spread)",
+        "%",
+        0.06186,
+        "10Y Treasury + 125 bps illustrative investment-grade spread [ASSUMPTION]",
+        "Zero financial debt outstanding"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Normalized Marginal Corporate Tax Rate",
+        "%",
+        0.23,
+        "21% U.S. Federal + ~2% blended state/foreign statutory rate [ASSUMPTION]",
+        "Matches steady-state DCF tax"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "After-Tax Cost of Debt (Kd * (1 - t))",
+        "%",
+        0.047632,
+        "Tax-shielded debt cost",
+        "0.0% weight (debt-free)"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Cost of Preferred Stock (Kp)",
+        "%",
+        0,
+        "Zero preferred stock outstanding per Q2 FY27 10-Q",
+        "0.0% weight"
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "3. GROSS-CAPITALIZATION STRUCTURE WEIGHTS & WACC OUTPUT",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Fully Diluted Equity Market Capitalization (E)",
+        "$M",
+        24527.218954,
+        "Linked to DCF tab (Price * TSM Diluted Shares)",
+        "Class A + Class B + RSUs + Options"
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Total Gross Financial Debt (D)",
+        "$M",
+        0,
+        "Linked to DCF / Q2 FY27 Balance Sheet",
+        "Excludes ASC 842 operating leases"
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Preferred Stock (P)",
+        "$M",
+        0,
+        "Linked to DCF / Q2 FY27 Balance Sheet",
+        "Zero outstanding"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Total Gross Capitalization (E + D + P)",
+        "$M",
+        24527.218954,
+        "Gross cap denominator (never Net Debt)",
+        "Excludes NCI"
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Equity Weight (E / (E + D + P))",
+        "%",
+        1,
+        "Bounded 0%\u2013100%",
+        "100.00%"
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Debt Weight (D / (E + D + P))",
+        "%",
+        0,
+        "Bounded 0%\u2013100%",
+        "0.00%"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Preferred Weight (P / (E + D + P))",
+        "%",
+        0,
+        "Bounded 0%\u2013100%",
+        "0.00%"
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Capital Structure Weight Sum Check (= 100.0%)",
+        "%",
+        1,
+        "Must equal 100.00%",
+        "Verified"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Weighted Average Cost of Capital (WACC)",
+        "%",
+        0.110703,
+        "Single workbook WACC output (DCF_WACC)",
+        "Active discount rate"
+      ]
+    }
+  ],
+  "DCF": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 10-YEAR DISCOUNTED CASH FLOW VALUATION (SBC FULLY EXPENSED, EOY DISCOUNTING)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. MARKET SNAPSHOT, TSM DILUTED SHARE COUNT & ENTERPRISE-TO-EQUITY BRIDGE INPUTS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Active Scenario (Linked to Scenarios!C4)",
+        "Case",
+        2,
+        "Base Case",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Current Share Price (NYSE: IOT, 2026-11-27 Close)",
+        "$/sh",
+        40.12,
+        null,
+        "CRITICAL SBC & DILUTION DISCIPLINE:",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Basic Shares Outstanding (Class A 379.96M + Class B 205.33M)",
+        "M",
+        585.290726,
+        null,
+        "\u2022 Stock-Based Compensation ($315M FY26A / 19.5% rev) is 100% EXPENSED inside GAAP EBIT & UFCF (ZERO SBC add-back!).",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Unvested RSUs Outstanding ($0 Strike \u2014 100% Dilutive)",
+        "M",
+        21.421172,
+        null,
+        "\u2022 Fully Diluted Shares include 21.42M unvested RSUs ($0 strike) + 4.63M TSM options on top of 585.29M Class A+B basic shares.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "In-the-Money Stock Options Outstanding",
+        "M",
+        5.392622,
+        null,
+        "\u2022 ASC 842 operating lease liabilities ($69.5M) are NOT deducted from EV because operating lease rent is fully expensed in GAAP EBIT.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Weighted-Average Option Exercise Price (WAEP)",
+        "$/sh",
+        5.64,
+        null,
+        "\u2022 Long-Term Fixed-Income Investments ($496.8M AFS US Treasuries, Agency & IG Corporate Bonds per Q2 10-Q Note 3) are cash-like.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Fully Diluted Shares (Treasury Stock Method)",
+        "M",
+        611.346435,
+        null,
+        "\u2022 10-Year Explicit Forecast: Years 1-5 (FY27E-FY31E) link live to 3-Statement tabs; Years 6-10 (FY32E-FY36E) fade to steady state.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Fully Diluted Market Capitalization",
+        "$M",
+        24527.218954,
+        null,
+        "\u2022 Strict End-of-Year (EOY) discounting applied to all explicit UFCFs (t=1..10) and Terminal Values (t=10) per valuation specification.",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Total Gross Financial Debt (Q2 FY27A)",
+        "$M",
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Preferred Stock (Q2 FY27A)",
+        "$M",
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Non-Controlling Interest (NCI)",
+        "$M",
+        0,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Cash & Short-Term Investments (Q2 FY27A)",
+        "$M",
+        828.928,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Long-Term Fixed-Income Investments (Available-for-Sale)",
+        "$M",
+        496.782,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Current Enterprise Value (Market Cap + Debt - Cash & Mkt Sec)",
+        "$M",
+        23201.508954,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "WACC (Linked to WACC Tab)",
+        "%",
+        0.110703,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Active Perpetuity Terminal Growth Rate (g)",
+        "%",
+        0.0325,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Active Terminal Exit Multiple (Y10 GAAP EBITDA)",
+        "x",
+        18,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "2. 10-YEAR UNLEVERED FREE CASH FLOW (UFCF) PROJECTION (SBC FULLY EXPENSED \u2014 ZERO SBC ADD-BACK)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "UFCF Line Item",
+        "Units",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        "FY2032E",
+        "FY2033E",
+        "FY2034E",
+        "FY2035E",
+        "FY2036E"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Total Revenue",
+        "$M",
+        2055.205764,
+        2525.528894,
+        3026.64163,
+        3551.970466,
+        4097.434637,
+        4650.588313,
+        5185.405969,
+        5678.019537,
+        6103.871002,
+        6439.583907
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "  YoY Revenue Growth (%)",
+        "%",
+        0.269715,
+        0.228845,
+        0.198419,
+        0.173568,
+        0.153567,
+        0.135,
+        0.115,
+        0.095,
+        0.075,
+        0.055
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "GAAP Operating Income (EBIT \u2014 SBC Fully Expensed)",
+        "$M",
+        51.380144,
+        176.787023,
+        348.063787,
+        568.315275,
+        819.486927,
+        1069.635312,
+        1322.278522,
+        1561.455373,
+        1770.122591,
+        1931.875172
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "  GAAP EBIT Margin (%)",
+        "%",
+        0.025,
+        0.07,
+        0.115,
+        0.16,
+        0.2,
+        0.23,
+        0.255,
+        0.275,
+        0.29,
+        0.3
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Effective Cash Tax Rate (NOL-Shielded Ramp)",
+        "%",
+        0.15,
+        0.18,
+        0.21,
+        0.23,
+        0.23,
+        0.24,
+        0.24,
+        0.24,
+        0.24,
+        0.24
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Less: Cash Taxes on EBIT",
+        "$M",
+        7.707022,
+        31.821664,
+        73.093395,
+        130.712513,
+        188.481993,
+        256.712475,
+        317.346845,
+        374.749289,
+        424.829422,
+        463.650041
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Net Operating Profit After Tax (NOPAT)",
+        "$M",
+        43.673122,
+        144.965359,
+        274.970392,
+        437.602761,
+        631.004934,
+        812.922837,
+        1004.931677,
+        1186.706083,
+        1345.293169,
+        1468.225131
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Plus: Depreciation & Amortization (D&A)",
+        "$M",
+        36.993704,
+        45.45952,
+        54.479549,
+        63.935468,
+        73.753823,
+        83.71059,
+        93.337307,
+        102.204352,
+        109.869678,
+        115.91251
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Memo: GAAP EBITDA (EBIT + D&A, incl. SBC)",
+        "$M",
+        88.373848,
+        222.246543,
+        402.543337,
+        632.250743,
+        893.240751,
+        1153.345902,
+        1415.61583,
+        1663.659724,
+        1879.992269,
+        2047.787682
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Less: Capital Expenditures (CapEx)",
+        "$M",
+        36.993704,
+        42.933991,
+        48.426266,
+        56.831527,
+        61.46152,
+        69.758825,
+        77.78109,
+        85.170293,
+        91.558065,
+        96.593759
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "Less: Change in Net Working Capital & Contract Fulfillment Costs",
+        "$M",
+        -8.084123,
+        -27.137001,
+        -41.594524,
+        -42.467464,
+        -53.624458,
+        38.720757,
+        32.089059,
+        24.630678,
+        17.034059,
+        13.428516
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Unlevered Free Cash Flow (UFCF \u2014 Zero SBC Add-Back)",
+        "$M",
+        51.757246,
+        174.627888,
+        322.618199,
+        487.174167,
+        696.921696,
+        788.153845,
+        988.398835,
+        1179.109463,
+        1346.570723,
+        1474.115366
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "  UFCF Margin (% of Revenue)",
+        "%",
+        0.025183,
+        0.069145,
+        0.106593,
+        0.137156,
+        0.170087,
+        0.169474,
+        0.190612,
+        0.207662,
+        0.220609,
+        0.228915
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Discount Period (End-of-Year Convention, Years)",
+        "Yrs",
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Discount Factor (1 / (1 + WACC)^t)",
+        "x",
+        0.90033,
+        0.810595,
+        0.729803,
+        0.657064,
+        0.591575,
+        0.532613,
+        0.479527,
+        0.431733,
+        0.388702,
+        0.349961
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "Present Value of Explicit UFCF",
+        "$M",
+        46.598623,
+        141.55247,
+        235.4478,
+        320.104626,
+        412.281273,
+        419.780777,
+        473.964374,
+        509.060645,
+        523.415393,
+        515.882411
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "3. TERMINAL VALUE & ENTERPRISE-TO-EQUITY VALUATION BRIDGE (EOY DISCOUNTING)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Perpetuity Growth Method (Primary \u2014 50% Weight)",
+        "Units",
+        "Value",
+        null,
+        "Exit Multiple Method (Secondary \u2014 25% Weight)",
+        "Units",
+        "Value",
+        null,
+        "Diagnostic Cross-Check",
+        "Units",
+        "Value",
+        null
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "PV of Explicit 10-Year UFCF (FY27E\u2013FY36E)",
+        "$M",
+        3598.088391,
+        null,
+        "PV of Explicit 10-Year UFCF (FY27E\u2013FY36E)",
+        "$M",
+        3598.088391,
+        null,
+        "Perpetuity Implied Exit EV / FY36E EBITDA",
+        "x",
+        9.504108,
+        null
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Undiscounted Terminal Value (UFCF_10*(1+g)/(WACC-g))",
+        "$M",
+        19462.394387,
+        null,
+        "Undiscounted Exit TV (FY36E GAAP EBITDA * Exit Mult)",
+        "$M",
+        36860.178283,
+        null,
+        "Perpetuity Implied Exit EV / FY36E Revenue",
+        "x",
+        3.022306,
+        null
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "PV of Terminal Value (EOY t = 10)",
+        "$M",
+        6811.072711,
+        null,
+        "PV of Exit Multiple Terminal Value (EOY t = 10)",
+        "$M",
+        12899.612937,
+        null,
+        "Exit Multiple Implied Perpetuity Growth Rate (g)",
+        "%",
+        0.067992,
+        null
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Implied Enterprise Value (Perpetuity Growth)",
+        "$M",
+        10409.161102,
+        null,
+        "Implied Enterprise Value (Exit Multiple)",
+        "$M",
+        16497.701328,
+        null,
+        "Perpetuity Implied Current EV / FY27E Revenue",
+        "x",
+        5.064778,
+        null
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "Terminal Value % of Enterprise Value",
+        "%",
+        0.654334,
+        null,
+        "Exit Terminal Value % of Enterprise Value",
+        "%",
+        0.781904,
+        null,
+        "Exit Multiple Implied Current EV / FY27E Revenue",
+        "x",
+        8.027275,
+        null
+      ]
+    },
+    {
+      "row": 49,
+      "vals": [
+        "Less: Total Gross Financial Debt, Preferred & NCI",
+        "$M",
+        0,
+        null,
+        "Less: Total Gross Financial Debt, Preferred & NCI",
+        "$M",
+        0,
+        null,
+        "FY26A\u2013FY36E 10-Year Revenue CAGR",
+        "%",
+        0.148077,
+        null
+      ]
+    },
+    {
+      "row": 50,
+      "vals": [
+        "Plus: Cash & Short-Term Investments (Q2 FY27A)",
+        "$M",
+        828.928,
+        null,
+        "Plus: Cash & Short-Term Investments (Q2 FY27A)",
+        "$M",
+        828.928,
+        null,
+        "FY36E Steady-State GAAP EBIT Margin",
+        "%",
+        0.3,
+        null
+      ]
+    },
+    {
+      "row": 51,
+      "vals": [
+        "Plus: Long-Term Fixed-Income Investments (Q2 FY27A)",
+        "$M",
+        496.782,
+        null,
+        "Plus: Long-Term Fixed-Income Investments (Q2 FY27A)",
+        "$M",
+        496.782,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 52,
+      "vals": [
+        "Implied Equity Value (Perpetuity Growth)",
+        "$M",
+        11734.871102,
+        null,
+        "Implied Equity Value (Exit Multiple)",
+        "$M",
+        17823.411328,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 53,
+      "vals": [
+        "Fully Diluted Shares Outstanding (TSM)",
+        "M",
+        611.346435,
+        null,
+        "Fully Diluted Shares Outstanding (TSM)",
+        "M",
+        611.346435,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 54,
+      "vals": [
+        "Implied Share Price \u2014 DCF Perpetuity Growth",
+        "$/sh",
+        19.195125,
+        null,
+        "Implied Share Price \u2014 DCF Exit Multiple",
+        "$/sh",
+        29.154356,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 55,
+      "vals": [
+        "Implied Upside / (Downside) vs. Current Price ($40.12)",
+        "%",
+        -0.521557,
+        null,
+        "Implied Upside / (Downside) vs. Current Price ($40.12)",
+        "%",
+        -0.273321,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 57,
+      "vals": [
+        "4. LIVE-FORMULA 5x5 SENSITIVITY ANALYSIS (FULL 10-YEAR DCF RECALCULATION VIA SUMPRODUCT \u2014 ZERO DATA TABLES)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 58,
+      "vals": [
+        null,
+        "Perpetuity DCF Implied Share Price ($) \u2014 WACC vs. Terminal Growth Rate (g)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 59,
+      "vals": [
+        null,
+        "WACC \\ Term. g",
+        0.0225,
+        0.0275,
+        0.0325,
+        0.0375,
+        0.0425,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 60,
+      "vals": [
+        null,
+        0.100703,
+        20.501502,
+        21.389527,
+        22.407755,
+        23.587087,
+        24.969041,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 61,
+      "vals": [
+        null,
+        0.105703,
+        19.084155,
+        19.834223,
+        20.686755,
+        21.664285,
+        22.796479,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 62,
+      "vals": [
+        null,
+        0.110703,
+        17.836339,
+        18.474904,
+        19.195125,
+        20.013731,
+        20.952363,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 63,
+      "vals": [
+        null,
+        0.115703,
+        16.730456,
+        17.277924,
+        17.891192,
+        18.582878,
+        19.369054,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 64,
+      "vals": [
+        null,
+        0.120703,
+        15.744545,
+        16.21687,
+        16.742744,
+        17.331821,
+        17.996225,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 66,
+      "vals": [
+        null,
+        "Exit Multiple DCF Implied Share Price ($) \u2014 WACC vs. FY36E GAAP EBITDA Exit Multiple",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 67,
+      "vals": [
+        null,
+        "WACC \\ Exit Mult",
+        14,
+        16,
+        18,
+        20,
+        22,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 68,
+      "vals": [
+        null,
+        0.100703,
+        26.388754,
+        28.955156,
+        31.521558,
+        34.08796,
+        36.654363,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 69,
+      "vals": [
+        null,
+        0.105703,
+        25.404164,
+        27.856846,
+        30.309529,
+        32.762212,
+        35.214894,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 70,
+      "vals": [
+        null,
+        0.110703,
+        24.465393,
+        26.809874,
+        29.154356,
+        31.498837,
+        33.843318,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 71,
+      "vals": [
+        null,
+        0.115703,
+        23.570085,
+        25.811592,
+        28.0531,
+        30.294608,
+        32.536116,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 72,
+      "vals": [
+        null,
+        0.120703,
+        22.716016,
+        24.859503,
+        27.00299,
+        29.146477,
+        31.289965,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "Comparable Companies": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 COMPARABLE COMPANY ANALYSIS (VERTICAL/INDUSTRIAL & CLOUD SAAS PEERS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "PUBLIC TRADING COMPARABLES & OPERATING BENCHMARKS (MARKET CLOSE: 2026-11-27)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Company",
+        "Ticker",
+        "Price\n(11/27)",
+        "Market Cap\n($M)",
+        "Total Debt\n($M)",
+        "Cash & Inv\n($M)",
+        "Enterprise\nValue ($M)",
+        "LTM Rev\n($M)",
+        "NTM Rev\n($M)",
+        "LTM Rev\nGrowth",
+        "Gross\nMargin",
+        "LTM EBITDA\nMargin",
+        "LTM FCF\nMargin",
+        "Rule of 40\n(FCF)",
+        "EV / LTM\nRev",
+        "EV / NTM\nRev"
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Guidewire Software",
+        "GWRE",
+        150.71,
+        12453.3,
+        715,
+        777.2,
+        12391.1,
+        1475.4,
+        1987.4,
+        0.153,
+        0.6421,
+        0.1108,
+        0.2325,
+        0.3855,
+        8.398468,
+        6.234829
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Procore Technologies",
+        "PCOR",
+        75.48,
+        11291.7,
+        1000,
+        613.9,
+        11677.8,
+        1485.9,
+        1830.5,
+        0.187,
+        0.8027,
+        0.0692,
+        0.2461,
+        0.4331,
+        7.859075,
+        6.379568
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Bentley Systems",
+        "BSY",
+        43.37,
+        13116.7,
+        1206.7,
+        150.9,
+        14172.5,
+        1648,
+        1839,
+        0.122,
+        0.8236,
+        0.3019,
+        0.2244,
+        0.3464,
+        8.599818,
+        7.706634
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Trimble Inc.",
+        "TRMB",
+        55.78,
+        12787.2,
+        1533.5,
+        214.5,
+        14106.2,
+        3848.5,
+        4151.6,
+        0.073,
+        0.7158,
+        0.2296,
+        0.1837,
+        0.2567,
+        3.665376,
+        3.397774
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Datadog, Inc.",
+        "DDOG",
+        165.75,
+        59842.8,
+        1307.2,
+        5233.6,
+        55916.4,
+        4278.2,
+        5534.3,
+        0.352,
+        0.7961,
+        0.0398,
+        0.2493,
+        0.6013,
+        13.070076,
+        10.103608
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "ServiceNow, Inc.",
+        "NOW",
+        92.8,
+        96318.7,
+        8415,
+        4607,
+        100126.7,
+        15431,
+        19259.9,
+        0.205,
+        0.7308,
+        0.2096,
+        0.3729,
+        0.5779,
+        6.488672,
+        5.198713
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Salesforce, Inc.",
+        "CRM",
+        198.21,
+        163126.8,
+        42376,
+        11403,
+        194099.8,
+        43938,
+        50737,
+        0.108,
+        0.7728,
+        0.2936,
+        0.4036,
+        0.5116,
+        4.417584,
+        3.825607
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Cloudflare, Inc.",
+        "NET",
+        296.79,
+        106367.2,
+        4707.5,
+        5128.7,
+        105946,
+        2732.8,
+        3920,
+        0.392,
+        0.719,
+        -0.0024,
+        0.2933,
+        0.6853,
+        38.768296,
+        27.027041
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Tyler Technologies",
+        "TYL",
+        422.47,
+        16797.2,
+        1455.3,
+        879.4,
+        17373.1,
+        2481.3,
+        2804,
+        0.087,
+        0.477,
+        0.1922,
+        0.2779,
+        0.3649,
+        7.001612,
+        6.195827
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Manhattan Associates",
+        "MANH",
+        253.36,
+        14710.6,
+        51.7,
+        199.4,
+        14562.9,
+        1156.6,
+        1274,
+        0.11,
+        0.5593,
+        0.2543,
+        0.2808,
+        0.3908,
+        12.591129,
+        11.430848
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Maximum",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        0.392,
+        0.8236,
+        0.3019,
+        0.4036,
+        0.6853,
+        38.768296,
+        27.027041
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "75th Percentile",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        0.2005,
+        0.790275,
+        0.248125,
+        0.290175,
+        0.561325,
+        11.593301,
+        9.504365
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Median",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        0.1375,
+        0.7249,
+        0.2009,
+        0.2636,
+        0.41195,
+        8.128772,
+        6.307199
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "25th Percentile",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        0.1085,
+        0.660525,
+        0.0796,
+        0.2359,
+        0.37005,
+        6.616907,
+        5.447992
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Minimum",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        "\u2014",
+        0.073,
+        0.477,
+        -0.0024,
+        0.1837,
+        0.2567,
+        3.665376,
+        3.397774
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Samsara Inc. (Subject \u2014 Diluted Basis)",
+        "IOT",
+        40.12,
+        24527.218954,
+        0,
+        1325.71,
+        23201.508954,
+        1847.552,
+        2407.948111,
+        0.301856,
+        0.763778,
+        0.026639,
+        0.138281,
+        0.440137,
+        12.557973,
+        9.635386
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "IMPLIED SAMSARA VALUATION FROM PEER EV / NTM REVENUE MULTIPLES",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Valuation Benchmark",
+        "Applied EV/NTM Rev",
+        "IOT NTM Rev ($M)",
+        "Implied EV ($M)",
+        "Plus: Net Cash ($M)",
+        "Implied Equity ($M)",
+        "Diluted Shares (M)",
+        "Implied Share Price",
+        "vs. Current ($40.12)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Low \u2014 Peer Median EV / NTM Revenue",
+        6.307199,
+        2407.948111,
+        15187.407739,
+        1325.71,
+        16513.117739,
+        611.346435,
+        27.011064,
+        -0.326743,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Base \u2014 Applied Growth-Adjusted Multiple (+25% Premium to Median)",
+        8,
+        2407.948111,
+        19263.584892,
+        1325.71,
+        20589.294892,
+        611.346435,
+        33.678605,
+        -0.160553,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "High \u2014 Peer 75th Percentile EV / NTM Revenue",
+        9.504365,
+        2407.948111,
+        22886.017306,
+        1325.71,
+        24211.727306,
+        611.346435,
+        39.60394,
+        -0.012863,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "Valuation Summary": [
+    {
+      "row": 1,
+      "vals": [
+        "SAMSARA INC. (NYSE: IOT) \u2014 VALUATION SUMMARY, PRICE TARGET & RECOMMENDATION",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Report Date: 2026-11-30 | Market Close: 2026-11-27 | USD Millions (except per-share & counts)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. HEADLINE RECOMMENDATION & MARKET SNAPSHOT (AS OF 2026-11-27 CLOSE)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Current Share Price (2026-11-27)",
+        "$/sh",
+        40.12,
+        null,
+        "Fully Diluted Shares (TSM, M)",
+        "M",
+        611.346435,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "12-Month Target Price (Unrounded Blended)",
+        "$/sh",
+        25.305802,
+        null,
+        "Fully Diluted Market Cap ($M)",
+        "$M",
+        24527.218954,
+        null
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "12-Month Target Price (Rounded)",
+        "$/sh",
+        25,
+        null,
+        "Total Gross Financial Debt \u2014 Q2 FY27A ($M)",
+        "$M",
+        0,
+        null
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Implied 12-Month Return (%)",
+        "%",
+        -0.376869,
+        null,
+        "Cash & Short-Term Investments \u2014 Q2 FY27A ($M)",
+        "$M",
+        828.928,
+        null
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Rating (Buy >=+15%, Hold -10%..+15%, Sell <=-10%)",
+        "Call",
+        "SELL",
+        null,
+        "Long-Term Fixed-Income Investments \u2014 Q2 FY27A ($M)",
+        "$M",
+        496.782,
+        null
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Valuation As-Of Date",
+        "Date",
+        "2026-11-27",
+        null,
+        "Current Enterprise Value ($M)",
+        "$M",
+        23201.508954,
+        null
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "52-Week Trading Range (Low / High)",
+        "$/sh",
+        23.38,
+        47.47,
+        "Current EV / FY27E Rev | EV / NTM Rev",
+        "x",
+        11.289142,
+        9.635386
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "2. MULTI-METHODOLOGY VALUATION RECONCILIATION (FOOTBALL FIELD INPUTS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Valuation Methodology",
+        "Units",
+        "Low ($/sh)",
+        "Base ($/sh)",
+        "High ($/sh)",
+        "Weight",
+        "Weighted Base",
+        "Notes"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "DCF \u2014 Perpetuity Growth (10Y EOY, SBC Expensed)",
+        "$/sh",
+        17.277924,
+        19.195125,
+        21.664285,
+        0.5,
+        9.597562,
+        "\u00b150 bps WACC & \u00b150 bps g around 11.07% / 3.25%"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "DCF \u2014 Exit Multiple (18.0x FY36E GAAP EBITDA)",
+        "$/sh",
+        25.811592,
+        29.154356,
+        32.762212,
+        0.25,
+        7.288589,
+        "\u00b150 bps WACC & \u00b12.0x EBITDA exit multiple"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Trading Comps \u2014 EV / NTM Revenue (8.0x Applied)",
+        "$/sh",
+        27.011064,
+        33.678605,
+        39.60394,
+        0.25,
+        8.419651,
+        "Peer Median (6.3x) \u2013 Applied (8.0x) \u2013 75th Pct (9.5x)"
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "52-Week Trading Range (Market Reference Only)",
+        "$/sh",
+        23.38,
+        40.12,
+        47.47,
+        0,
+        0,
+        "Historical range (2025-11-28 to 2026-11-27)"
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Blended 12-Month Fair Value (Unrounded)",
+        "$/sh",
+        21.844626,
+        25.305802,
+        28.92368,
+        1,
+        25.305802,
+        "50% DCF Perp / 25% DCF Exit / 25% Comps"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "3. SCENARIO ANALYSIS & PROBABILITY-WEIGHTED EXPECTED VALUE CROSS-CHECK",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Scenario",
+        "Prob.",
+        "FY26\u201331E Rev CAGR",
+        "FY31E GAAP EBIT %",
+        "DCF Perp ($)",
+        "DCF Exit ($)",
+        "Blended ($)",
+        "Weighted Contrib."
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Bear Case (Case = 1)",
+        0.25,
+        0.15046,
+        0.125,
+        9.43,
+        12.91,
+        15.88,
+        3.97
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Base Case (Case = 2)",
+        0.5,
+        0.204128,
+        0.2,
+        19.195125,
+        29.154356,
+        25.305802,
+        12.652901
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Bull Case (Case = 3)",
+        0.25,
+        0.2393,
+        0.245,
+        27.94,
+        49.03,
+        34.98,
+        8.745
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Probability-Weighted Expected Value",
+        1,
+        0.199504,
+        0.1925,
+        18.940062,
+        30.062178,
+        25.367901,
+        -0.367699
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "4. REVERSE DCF DIAGNOSTIC \u2014 MARKET-IMPLIED EXPECTATIONS AT $40.12/SHARE ($23.20B EV)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Current Enterprise Value ($M)",
+        "$M",
+        23201.508954,
+        null,
+        "Less: Base PV of Explicit 10Y UFCF ($M)",
+        "$M",
+        3598.088391,
+        null
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Implied PV of Terminal Value Required ($M)",
+        "$M",
+        19603.420563,
+        null,
+        "Implied Undiscounted FY36E TV Needed ($M)",
+        "$M",
+        56016.066563,
+        null
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Implied FY36E UFCF Needed (at 3.25% g, 11.07% WACC)",
+        "$M",
+        4242.753632,
+        null,
+        "Multiple of Base FY36E UFCF ($M)",
+        "x",
+        2.878169,
+        null
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Implied FY36E GAAP EBITDA Needed (at 18.0x Exit)",
+        "$M",
+        3112.003698,
+        null,
+        "Implied FY36E Revenue (at 30% GAAP EBIT / 23% UFCF)",
+        "$M",
+        18446.754924,
+        null
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Implied 10-Year Revenue CAGR Required (FY26A\u2013FY36E)",
+        "%",
+        0.27549,
+        null,
+        "vs. Base Case 10-Year Revenue CAGR",
+        "%",
+        0.148077,
+        null
+      ]
+    }
+  ]
+}

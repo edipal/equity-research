@@ -1,0 +1,52 @@
+{
+  "PLTR": {
+    "fy0_rev": 8550.1,
+    "fy1_rev": 13174.0,
+    "fy1_growth": 0.5408
+  },
+  "NOW": {
+    "fy0_rev": 16225.5,
+    "fy1_rev": 19259.9,
+    "fy1_growth": 0.187
+  },
+  "SNOW": {
+    "fy0_rev": 6323.8,
+    "fy1_rev": 8187.2,
+    "fy1_growth": 0.2947
+  },
+  "DDOG": {
+    "fy0_rev": 4525.2,
+    "fy1_rev": 5534.3,
+    "fy1_growth": 0.223
+  },
+  "CRWD": {
+    "fy0_rev": 6083.2,
+    "fy1_rev": 7524.8,
+    "fy1_growth": 0.237
+  },
+  "NET": {
+    "fy0_rev": 2965.1,
+    "fy1_rev": 3920.0,
+    "fy1_growth": 0.322
+  },
+  "MDB": {
+    "fy0_rev": 3027.1,
+    "fy1_rev": 3623.0,
+    "fy1_growth": 0.1968
+  },
+  "MSFT": {
+    "fy0_rev": 395964.3,
+    "fy1_rev": 477996.5,
+    "fy1_growth": 0.2072
+  },
+  "ORCL": {
+    "fy0_rev": 90462.3,
+    "fy1_rev": 131818.0,
+    "fy1_growth": 0.4572
+  },
+  "PANW": {
+    "fy0_rev": 14564.3,
+    "fy1_rev": 16746.9,
+    "fy1_growth": 0.1499
+  }
+}

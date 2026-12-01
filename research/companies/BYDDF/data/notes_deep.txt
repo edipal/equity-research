@@ -1,0 +1,447 @@
+
+======================================================================
+FY25 CASH NOTE | fy2025_annual_results_hkex.txt | pat='1\.\s+Cash and bank|1\.\s+Monetary|Currency funds' | hits=[12184]
+======================================================================
+12182: V.   NOTES TO KEY ITEMS OF THE CONSOLIDATED                       五、 合併財務報表主要項目註釋
+12183:      FINANCIAL STATEMENTS
+12184: 1.   Cash and bank balances                                       1.   貨幣資金
+12186:                                                                                      2025               2024
+12187:                                                                                 二零二五年            二零二四年
+12190:      Cash                                            庫存現金                             795                 952
+12191:      Bank deposit                                    銀行存款                       40,641,446      60,528,123
+12192:      Other cash and bank balances                    其他貨幣資金                     34,782,506      42,209,659
+12195:      Total                                           合計                         75,424,747     102,738,734
+12198:          Including: Aggregate of funds deposited      其中：存放在境外的款項總額            11,323,430*      10,382,455
+12199:            overseas
+12202:      As at 31 December 2025, cash and bank balances which              於二零二五年十二月三十一日，本集團存放
+12203:      the Group placed overseas and were subject to restrictions        在境外且資金匯回受到限制的貨幣資金為人
+12204:      on fund repatriation amounted to RMB175,812,000 (31               民幣175,812千元（二零二四年十二月三十一
+12205:      December 2024: RMB8,561,000).                                     日：人民幣8,561千元）。
+12208:      *        Excluding Hong Kong, Macao and Taiwan regions            *   不含港澳台地區
+12211: 2.   Financial assets held for trading                            2.   交易性金融資產
+12213:                                                                                      2025               2024
+12214:                                                                                 二零二五年            二零二四年
+12217:      Financial assets at fair value through profit   以公允價值計量且其變動計入當期
+12218:          or loss                                      損益的金融資產
+12219:          Wealth management and other products         理財及其他產品                   54,532,541      40,511,496
+12221:       BYD Company Limited
+12222: 224   比亞迪股份有限公司
+12227:       Notes to Financial Statements
+12228:       財務報表附註
+
+======================================================================
+FY25 BILLS PAYABLES NOTE | fy2025_annual_results_hkex.txt | pat='25\.\s+Bills|Bills payables' | hits=[14560, 17468, 17488]
+======================================================================
+14560: 25.   Bills payables                                             25.   應付票據
+14562:                                                                                       2025              2024
+14563:                                                                                  二零二五年           二零二四年
+14566:       Commercial acceptance bills                       商業承兌匯票                  10,414,044        1,257,930
+14567:       Bank acceptance bills                             銀行承兌匯票                  12,049,839        1,126,066
+14570:       Total                                             合計                      22,463,883        2,383,996
+14573:       As at 31 December 2025, the outstanding balance of bills         於二零二五年十二月三十一日，由於持票人
+14574:       payables due of the Group was RMB7,109,000 (2024:                未發起到期托收，本集團尚有餘額為人民
+14575:       RMB7,107,000) due to the fact that the bearer did not            幣7,109 千元（二零二四年：人民幣7,107 千
+14576:       make collection at maturity.                                     元）的應付票據到期未付。
+14578:       BYD Company Limited
+14579: 266   比亞迪股份有限公司
+14584:       Notes to Financial Statements
+14585:       財務報表附註
+14586:       RMB’000
+14587:       人民幣千元
+14590:       V.      NOTES TO KEY ITEMS OF THE CONSOLIDATED                           五、 合併財務報表主要項目註釋（續）
+14591:               FINANCIAL STATEMENTS (CONTINUED)
+14592:       26.     Trade payables                                                   26.   應付賬款
+14594:                                                                                                     2025          2024
+14595:                                                                                                二零二五年         二零二四年
+14598:               Within 1 year                                    1年以內                         185,250,981     240,418,157
+14599:               1 to 2 years                                     1年至2年                             910,151       667,782
+14600:               2 to 3 years                                     2年至3年                             220,938       199,805
+14601:               Over 3 years                                     3年以上                              360,305       357,680
+14604:               Total                                            合計                           186,742,375     241,643,424
+
+======================================================================
+FY25 TRADE PAYABLES NOTE | fy2025_annual_results_hkex.txt | pat='26\.\s+Trade payables' | hits=[14592]
+======================================================================
+14590:       V.      NOTES TO KEY ITEMS OF THE CONSOLIDATED                           五、 合併財務報表主要項目註釋（續）
+14591:               FINANCIAL STATEMENTS (CONTINUED)
+14592:       26.     Trade payables                                                   26.   應付賬款
+14594:                                                                                                     2025          2024
+14595:                                                                                                二零二五年         二零二四年
+14598:               Within 1 year                                    1年以內                         185,250,981     240,418,157
+14599:               1 to 2 years                                     1年至2年                             910,151       667,782
+14600:               2 to 3 years                                     2年至3年                             220,938       199,805
+14601:               Over 3 years                                     3年以上                              360,305       357,680
+14604:               Total                                            合計                           186,742,375     241,643,424
+14607:               Trade payables are non-interest-bearing and are normally               應付賬款不計息，並通常在一年以內清償。
+14608:               settled within one year. The aging of trade payables is                應付賬款的賬齡是以購買材料、商品或接受
+14609:               based on the time of recognising the purchase of materials             勞務等確認的時間為基準。
+14610:               and goods or accepting services.
+14613:               As at 31 December 2025 and 31 December 2024, the                       於二零二五年十二月三十一日及二零二四年
+14614:               Group had no significant trade payables that were aged                 十二月三十一日，本集團無賬齡超過 1 年或
+14615:               over one year or overdue.                                              逾期的重要應付賬款。
+14618:       27.     Contract liabilities                                             27.   合同負債
+14620:                                                                                                     2025          2024
+14621:                                                                                                二零二五年         二零二四年
+14624:               Advance receipts from the sale of housing        預收購房款（附註五、10）
+14625:                (Note V.10)                                                                       595,842       604,661
+14626:               Advance receipts from goods                      預收貨款                            50,875,213    43,124,924
+14629:               Total                                            合計                              51,471,055    43,729,585
+14632:               As at 31 December 2025 and 31 December 2024, the                       於二零二五年十二月三十一日及二零二四年
+14633:               Group had no significant contract liabilities aged over one            十二月三十一日，本集團無賬齡超過一年的
+14634:               year.                                                                  重要合同負債。
+
+======================================================================
+FY25 NOTE 32 CURR LT DEBT | fy2025_annual_results_hkex.txt | pat='32\.\s+Non-current liabilities' | hits=[14810]
+======================================================================
+14810: 32.   Non-current liabilities due within one year                 32.   一年內到期的非流動負債
+14811:                                                                                           2025              2024
+14812:                                                                                        二零二五年             二零二四年
+14815:       Long-term borrowings due within one year           一年內到期的長期借款
+14816:         (Note V.34)                                      （附註五、34）                       4,184,334         7,031,370
+14817:       Bond payables due within one year                  一年內到期的應付債券
+14818:         (Note V.35)                                      （附註五、35）                          31,663         1,191,601
+14819:       Lease liabilities due within one year              一年內到期的租賃負債
+14820:         (Note V.36)                                      （附註五、36）                       2,095,967         1,999,604
+14821:                                                                                                 –
+14822:       Total                                              合計                             6,311,964       10,222,575
+14824:       BYD Company Limited
+14825: 270   比亞迪股份有限公司
+14830:       Notes to Financial Statements
+14831:       財務報表附註
+14832:       RMB’000
+14833:       人民幣千元
+14836:       V.          NOTES TO KEY ITEMS OF THE CONSOLIDATED                                          五、 合併財務報表主要項目註釋（續）
+14837:                   FINANCIAL STATEMENTS (CONTINUED)
+14838:       33.         Other current liabilities                                                       33.       其他流動負債
+14840:                                                                                                                                            2025                    2024
+14841:                                                                                                                                     二零二五年                二零二四年
+14844:                   Output tax to be transferred                               待轉銷項稅                                                   1,944,113                3,071,548
+
+======================================================================
+FY25 NOTE 33 OTHER CURR LIAB | fy2025_annual_results_hkex.txt | pat='33\.\s+Other current liabilities' | hits=[14838]
+======================================================================
+14836:       V.          NOTES TO KEY ITEMS OF THE CONSOLIDATED                                          五、 合併財務報表主要項目註釋（續）
+14837:                   FINANCIAL STATEMENTS (CONTINUED)
+14838:       33.         Other current liabilities                                                       33.       其他流動負債
+14840:                                                                                                                                            2025                    2024
+14841:                                                                                                                                     二零二五年                二零二四年
+14844:                   Output tax to be transferred                               待轉銷項稅                                                   1,944,113                3,071,548
+14845:                   Unearned premium reserve                                   未到期責任準備金                                                1,574,762                1,215,998
+14846:                   Outstanding claims reserve                                 未決賠款準備金                                                 1,275,642                 334,217
+14847:                   Shareholder’s redemption right                             股東投資回購權                                                   636,152                 621,362
+14848:                   Super & short-term commercial paper                        超短期融資券                                                  5,031,145                              –
+14849:                   Others                                                     其他                                                        356,130                 180,736
+14852:                   Total                                                      合計                                                     10,817,944                5,423,861
+14855:                   Information about super & short-term commercial paper is                                  超短期融資券相關信息列示如下：
+14856:                   presented as follows:
+14859:                                                                                                                         Interests
+14860:                                                                                                               Issued    provided                    Repaid
+14861:                                         Nominal   Coupon       Date of    Term of       Issue    Opening      during      during Amortisation       during       Closing
+14862:                                           value   rate (%)       issue     bonds      amount     balance     the year   the year    of discount    the year      balance
+14863:                                                      票面                                                                     本年
+14864:                                            面值     利率(%)        發行日期      債券期限         發行金額       年初餘額        本年發行       計提利息           折價攤銷        本年償還          年末餘額
+14867:       2025 the first       2025年度第一期 5,000,000       1.47      24 June   184 days    4,999,524          –   4,999,524     37,052           476    5,037,052            –
+
+======================================================================
+FY25 NOTE 34-36 LT DEBT & LEASES | fy2025_annual_results_hkex.txt | pat='34\.\s+Long-term borrowings' | hits=[14897]
+======================================================================
+14895: V.     NOTES TO KEY ITEMS OF THE CONSOLIDATED                  五、 合併財務報表主要項目註釋（續）
+14896:        FINANCIAL STATEMENTS (CONTINUED)
+14897: 34.    Long-term borrowings                                    34.   長期借款
+14899:                                                                                    2025             2024
+14900:                                                                               二零二五年          二零二四年
+14903:       Credit borrowings                             信用借款                      64,889,903    15,289,156
+14906:       Less: Long-term borrowings due within one     減：一年內到期的長期借款
+14907:         year                                                                   4,184,334      7,031,370
+14910:                                                                               60,705,569      8,257,786
+14913:        As at 31 December 2025, the annual interest rate of           於二零二五年十二月三十一日，上述借款
+14914:        the above borrowings ranged from 1.5% to 2.98% (31            的年利率為1.5%-2.98%（二零二四年十二
+14915:        December 2024: 1.85% to 2.98%).                               月三十一日：1.85%-2.98%）。
+14918:        As at 31 December 2025 and 31 December 2024, the              於二零二五年十二月三十一日及二零二四
+14919:        Group has no long-term borrowings matured but not yet         年十二月三十一日，本集團無已到期但尚
+14920:        repaid.                                                       未償還的長期借款。
+14922:        #Aging profile of long-/short-term bank borrowings            #長 ╱ 短期銀行借款賬齡
+14924:                                                                                    2025             2024
+14925:                                                                               二零二五年          二零二四年
+14928:       Listed as:                                    列示為：
+14929:       Bank loans repayables                         應償付的銀行貸款
+14930:         In one year                                    一年之內                   42,669,044    19,134,642
+14931:         In the second year                             第二年內                    1,232,985      6,979,176
+14932:         In the third to fifth years, inclusive         第三至第五年內，包括首尾兩年         59,472,584      1,278,610
+14935:                                                                              103,374,613    27,392,428
+14938:       Bonds payable                                 應付債券
+14939:         Within one year                                一年之內                      31,663       1,191,601
+14940:         In the second to fifth years, inclusive        第二至第五年內，包括首尾兩年          4,997,910                 –
+14943:                                                                                5,029,573      1,191,601
+14946:                                                                              108,404,186    28,584,029
+14948:       BYD Company Limited
+14949: 272   比亞迪股份有限公司
+
+======================================================================
+FY25 NOTE 45 REV & COGS | fy2025_annual_results_hkex.txt | pat='45\.\s+Operating revenue' | hits=[15582, 15638, 15684, 15732, 15791]
+======================================================================
+15580: V.    NOTES TO KEY ITEMS OF THE CONSOLIDATED                      五、 合併財務報表主要項目註釋（續）
+15581:       FINANCIAL STATEMENTS (CONTINUED)
+15582: 45.   Operating revenue and operating costs                       45.      營業收入和營業成本
+15584:       (1)   Operating revenue and operating costs                          (1)   營業收入和營業成本情況
+15586:                                                                     2025                          2024
+15587:                                                                  二零二五年                         二零二四年
+15588:                                                              Revenue             Cost      Revenue                Cost
+15589:                                                                  收入              成本            收入                 成本
+15592:             Revenue from principal     主營業務收入             785,675,542   647,135,552     761,135,162     614,031,918
+15593:               operations
+15594:             Other operating revenue    其他業務收入              18,289,416      14,169,609    15,967,293      12,014,698
+15597:             Total                      合計                 803,964,958   661,305,161     777,102,455     626,046,616
+15600:             Disaggregation of operating revenue is as follows:                   營業收入列示如下：
+15603:                                                                                               2025               2024
+15604:                                                                                          二零二五年            二零二四年
+15607:             Revenue from contracts with             與客戶之間合同產生的收入
+15608:               customers
+15609:               Mobile handset components,              手機部件、組裝及其他產品                      155,186,689     159,568,013
+15610:                 assembly and other products
+15611:               Automobiles, and related products       汽車、汽車相關產品及其他產品                    648,393,278     617,147,559
+15612:                 and other products
+15613:             Others                                    其他                                    81,667           110,375
+15616:                                                                                         803,661,634     776,825,947
+15619:             Rental income                           租賃收入                                   303,324           276,508
+15622:             Total                                   合計                                  803,964,958     777,102,455
+15624:       BYD Company Limited
+15625: 284   比亞迪股份有限公司
+15630:       Notes to Financial Statements
+15631:       財務報表附註
+15632:       RMB’000
+15633:       人民幣千元
+15636:       V.      NOTES TO KEY ITEMS OF THE CONSOLIDATED               五、 合併財務報表主要項目註釋（續）
+
+======================================================================
+FY25 NOTE 62 CF SUPP | fy2025_annual_results_hkex.txt | pat='62\.\s+Supplementary' | hits=[]
+======================================================================
+
+======================================================================
+FY25 SBC NOTE | fy2025_annual_results_hkex.txt | pat='Share-based payment' | hits=[18851, 18919, 18934, 18949, 18961, 18962]
+======================================================================
+18851: XIII. SHARE-BASED PAYMENTS (CONTINUED)                                 十三、股份支付（續）
+18852: 1.   Equity instruments (continued)                                    1.         各項權益工具（續）
+18854:      (3)   2025 share award scheme of the group’s subsidiary,                 (3)    二零二五年本集團之子公司比亞迪電
+18855:            BYD Electronic (continued)                                                子集團股份獎勵計劃（續）
+18857:            The total amount involved in the Share Award                              本股份獎勵計劃所涉及的資金總額不
+18858:            Scheme shall not exceed RMB250 million. The                               超過人民幣25,000萬元。比亞迪電子
+18859:            board of BYD Electronic or its authorised person(s)                       董事會或其授權人士將可按本股份獎
+18860:            may purchase the shares of BYD Electronic through                         勵計劃的相關規定於其認為合適的時
+18861:            the secondary market with the aforesaid funds at the                      間用上述資金按當時的市價通過二級
+18862:            prevailing market price at such time as it thinks fit in                  市場購買比亞迪電子股票，該股票為
+18863:            accordance with the relevant provisions of the Share                      本股份獎勵計劃的標的股票來源。
+18864:            Award Scheme, which will be the source of the
+18865:            Underlying Shares under the Share Award Scheme.
+18868:            The Underlying Shares held under the Share Award                          本股份獎勵計劃的標的股票分三期解
+18869:            Scheme will be unlocked in three phases. These                            鎖，解鎖時點分別為自最後一筆標的
+18870:            three tranches of Shares will be unlocked after 12                        股票購買完成之次日起滿 12 個月、
+18871:            months, 24 months and 36 months commencing                                24 個月、36 個月，每期解鎖的標的
+18872:            from the next day upon the completion of the last                         股票比例分別為30%、30%、40%。
+18873:            purchase of the Underlying Shares, respectively.                          每期具體解鎖比例和數量根據公司業
+18874:            The ratio of each tranche of the Underlying Shares                        績考核及個人業績考核結果確定。
+18875:            to be unlocked is 30%, 30% and 40%, respectively,
+18876:            with the specific unlocking proportion and number
+18877:            subject to the results of company-level and
+18878:            individual-level performance appraisal.
+18881:            The equity instruments are as follows:                                    各項權益工具如下：
+18884:                                                                       Vested for the year      Cancelled for the year
+18885:                                                                             本年解鎖                      本年註銷
+18886:                                                                       Quantity                   Quantity
+18887:                                                                   (thousand)        Amount*    (thousand)         Amount*
+18888:                                                                   數量（千股）                 金額*   數量（千股）                  金額*
+18891:            Sales personnel                銷售人員                              204      65,857             –                   –
+18892:            Management personnel           管理人員                              748     241,543             –                   –
+18893:            Research personnel             研發人員                           1,051      339,447             –                   –
+18894:            Manufacturing and other        製造及其他人員                           202      65,288             –                   –
+18895:                personnel
+18898:            Total                          合計                             2,205      712,135             –                   –
+18901:            *       Vested for the year represents the vested                         *   本年解鎖為本集團之員工持股計劃
+18902:                    quantity of the Employee Share Ownership Plan                         解鎖數量，解鎖的權益工具以在解
+18903:                    of the Group, and the vested equity instruments                       鎖日的公允價值計算。
+18904:                    are calculated based on the fair value at the
+18905:                    vesting date.
+
+======================================================================
+FY25 AUDITOR | fy2025_annual_results_hkex.txt | pat='Auditors’ Report|INDEPENDENT AUDITOR' | hits=[]
+======================================================================
+
+======================================================================
+FY25 EMPLOYEES | fy2025_annual_results_hkex.txt | pat='Number of employees|Total number of employees|R&D personnel' | hits=[]
+======================================================================
+
+======================================================================
+FY25 DIVIDEND | fy2025_annual_results_hkex.txt | pat='Profit distribution|final dividend' | hits=[560, 838, 1329, 3225, 3227, 3228]
+======================================================================
+  558:      considering the Company’s actual operating cash flow and
+  559:      future development needs, the Board of Directors has proposed
+  560:      the distribution of a final dividend of RMB0.358 per share (tax
+  561:      inclusive) for the year 2025, as a return of appreciation for the
+  562:      steadfast support and trust of our shareholders.
+  564:                                                                                                     Annual Report 2025
+  565:                                                                                                         二零二五年年報          11
+  568:                                                                       Chairman’s Statement
+  569:                                                                                 主席報告書
+  571: The year 2026 marks the beginning of China’s 15th Five-Year           二 零 二 六 年 ， 是 中 國「 十 五 五 」規 劃 開 局 之 年， 也
+  572: Plan and a pivotal year for the development of NEVs as well.          是新能源汽車發展極其關鍵的一年。各企業都在積
+  573: Enterprises across the industry are actively exploring ways to        極探索，推動新進展。比亞迪作為新能源汽車引領
+  574: drive new progress. As a leader in NEVs, BYD firmly believes that     者，堅信技術創新帶來的增長才是最安全長久的，
+  575: growth driven by technological innovation is the safest and most      這也是比亞迪一貫的追求。我們堅持以技術為根、
+  576: sustainable path, which has always been our core pursuit. We          以出海為引擎，奮力向高生長、向遠而行、向新出
+  577: remain rooted in technology and powered by global expansion,          發，打造世界級的中國品牌。
+  578: striving to grow toward greater heights, stride toward the distant
+  579: horizons, and embark on new frontiers, building a world-class
+  580: Chinese brand.
+  583: “Growing toward greater heights” means using technology as            「 向 高 」是 要 以 技 術 為 根 ， 驅 動 價 值 向 上 、 品 牌 向
+  584: our foundation to drive value creation and brand premiumization       上。從成立之日起，比亞迪就明確要以技術為立身
+
+======================================================================
+FY25 MD&A SEGMENT TABLE | fy2025_annual_results_hkex.txt | pat='Automobiles, automobile-related products' | hits=[]
+======================================================================
+
+======================================================================
+H1 26 MD&A SEGMENT TABLE | h1_2026_interim_hkex.txt | pat='Automobiles, automobile-related products|Mobile handset|Electronics' | hits=[288, 628, 678, 687, 1529, 1937]
+======================================================================
+  286:        competitiveness and driving a new round of growth;
+  288: 4.     In terms of the electronics business, the Group continued      4.   電子業務持續深化與海內外大客戶的合作，
+  289:        to deepen cooperation with major domestic and overseas              積極把握AI發展機遇，加快佈局AI算力基礎
+  290:        customers, actively seized AI development opportunities,            設施等新賽道；
+  291:        and accelerated its presence in new sectors such as AI
+  292:        computing infrastructure;
+  294: 5.     With the continuous optimization of its product mix, the       5.   憑藉產品結構的持續優化，有效對沖上游原
+  295:        Group effectively offset the impact of upstream raw material        材料價格波動帶來的影響，盈利能力持續改
+  296:        price fluctuations, resulting in continuous improvement in          善。
+  297:        profitability.
+  299:     BYD Company Limited
+  300: 6   比亞迪股份有限公司
+  305:     Management Discussion and Analysis
+  306:     管理層討論與分析
+  309:     PERFORMANCE OVERVIEW
+  310:     業績概覽
+  315:           SALES VOLUME                      REVENUE                          OVERSEAS                  NET PROFIT
+  316:              OF NEVS                                                         REVENUE                 ATTRIBUTABLE
+  317:                                                                                                      TO THE PARENT
+  318:                                                                                                         COMPANY
+  322:            181 萬輛         註1
+  323:                                         3,448 億元         註1
+  324:                                                                             1,813 億元                 123.3 億元
+
+======================================================================
+FY25 EXECUTIVE BIOS | fy2025_annual_results_hkex.txt | pat='Wang Chuan-fu' | hits=[4011, 4013, 4045, 4047, 4071, 4473]
+======================================================================
+ 4010: EXECUTIVE DIRECTOR                                                 執行董事
+ 4011: Wang Chuan-fu                                                      王傳福
+ 4013: Mr. Wang Chuan-fu, aged 60, is a Chinese national, a master’s      王傳福先生，60 歲，中國國籍，碩士研究生學歷，
+ 4014: degree holder and a professorate senior engineer, an expert with   正高級工程師、國務院特殊津貼專家，擔任聯合國
+ 4015: special allowances from the State Council, serves as a founding    「 可 持 續 發 展 顧 問 委 員 會 」創 始 成 員 、「 十 三 五 」、
+ 4016: member of the Sustainable Development Advisory Committee of        「十四五」、「十五五」國家發展規劃專家委員會委員
+ 4017: the United Nations Development Programme, a member of the          等社會職務。王先生於一九八七年畢業於中南工業
+ 4018: National Development Planning Expert Committee during the          大學（現為中南大學），主修冶金物理化學，獲學士
+ 4019: 13th, 14th, and 15th Five-Year Plans and other social positions.   學位；並於一九九零年畢業於北京有色金屬研究總
+ 4020: Mr. Wang graduated from Central South University of Technology     院，主修冶金物理化學，獲碩士學位。王先生歷任
+ 4021: (中南工業大學) (currently known as Central South University (中           北京有色金屬研究總院三零一室副主任、深圳市比
+ 4022: 南大學)) in 1987 with a bachelor’s degree majoring in Metallurgy      格電池有限公司總經理，並於一九九五年二月與呂
+ 4023: Physical Chemistry, and then graduated from Beijing General        向陽先生共同註冊成立深圳市比亞迪實業有限公司
+ 4024: Research Institute for Nonferrous Metals (北京有色金屬研究總院)              （「比亞迪實業」，於二零零二年六月十一日變更為比
+ 4025: in 1990 with a master’s degree majoring in Metallurgy Physical     亞迪股份有限公司）任總經理；現任本公司董事長、
+ 4026: Chemistry. Mr. Wang held positions as vice supervisor in Room      執行董事兼總裁，負責本公司一般營運及制定本公
+ 4027: 301 of Beijing General Research Institute for Nonferrous Metals    司各項業務策略，並擔任比亞迪電子（國際）有限公
+ 4028: (北京有色金屬研究總院) and general manager in Shenzhen Bige                  司的非執行董事及主席、比亞迪半導體股份有限公
+ 4029: Battery Co. Limited (深圳市比格電池有限公司). In February 1995,               司董事長、深圳騰勢新能源汽車有限公司董事長。
+ 4030: he incorporated Shenzhen BYD Battery Company Limited (深圳
+ 4031: 市比亞迪實業有限公司) (“BYD Battery”) (became BYD Company
+ 4032: Limited (比亞迪股份有限公司) on 11 June 2002) with Mr. Lv
+ 4033: Xiang-yang and took the position of general manager. He is the
+ 4034: Chairman, executive Director and President of the Company,
+ 4035: and is responsible for the general operations of the Company
+ 4036: and the development of business strategies for the Company. He
+ 4037: is a non-executive director and the chairman of BYD Electronic
+ 4038: (International) Company Limited (比亞迪電子(國際)有限公司), the
+ 4039: chairman of BYD Semiconductor Company Limited (比亞迪半導
+ 4040: 體股份有限公司), the chairman of Shenzhen DENZA New Energy
+ 4041: Automotive Co., Ltd. (深圳騰勢新能源汽車有限公司).
+ 4044: Mr. Wang Chuan-fang, a senior management member of the             本公司高級管理人員王傳方先生為王傳福先生之
+ 4045: Company, is the elder brother of Mr. Wang Chuan-fu; Mr. Lv         兄；本公司非執行董事呂向陽先生為王傳福先生之
+ 4046: Xiang-yang, a non-executive Director of the Company, is the        表兄。
+ 4047: cousin of Mr. Wang Chuan-fu.
+ 4050: Mr.Wang has been on the list of TIME100: The Most Influential      王 先 生 入 選 二 零 二 四《 時 代 》周 刊 全 球 最 具 影 響 力
+ 4051: People of 2024, China’s 50 Most Influential Business Leaders in    100 人、二零二三《財富》中國最具影響力的50位商
+ 4052: 2023 by the Fortune, and China’s Best CEOs nominated by the        界領袖，並連續五年進入「福布斯中國最佳CEO」榜
+ 4053: Forbes for five years in a row.                                    單。
+ 4055:      BYD Company Limited
+ 4056: 78   比亞迪股份有限公司
+ 4061:      Directors, Supervisors and Senior Management
+ 4062:      董事、監事及高級管理層
+ 4065:      NON-EXECUTIVE DIRECTORS                                            非執行董事
+ 4066:      Lv Xiang-yang                                                      呂向陽
+ 4068:      Mr. Lv Xiang-yang, aged 64, is a Chinese national and an           呂向陽先生，64 歲，中國國籍，經濟師。呂先生曾
+ 4069:      economist. Mr. Lv worked at Chaohu Branch of the People’s Bank     在中國人民銀行巢湖分行工作，一九九五年二月與
+ 4070:      of China (中國人民銀行巢湖分行). In February 1995, he founded                王傳福先生共同創辦比亞迪實業，現任本公司副董
+ 4071:      BYD Battery with Mr. Wang Chuan-fu and is currently the Vice       事長兼非執行董事，並擔任融捷投資控股集團有限
+ 4072:      Chairman and a non-executive Director of the Company and also      公司董事長、融捷股份有限公司董事長、融捷健康
+ 4073:      a chairman of Youngy Investment Holding Group Co., Ltd. (融捷        科技股份有限公司董事、南京融捷康生物科技有限
+ 4074:      投資控股集團有限公司), a chairman of Youngy Co., Ltd. (融捷股份                  公司董事長、安華農業保險股份有限公司董事、廣
+ 4075:      有限公司), a director of Youngy Health Technology Co., Ltd. (融捷        東省製造業協會名譽會長、廣東省產業發展促進會
+ 4076:      健康科技股份有限公司), chairman of Nanjing Regenecore Biotech                名譽會長等職。
+ 4077:      Co., Ltd. (南京融捷康生物科技有限公司), a director of Anhua
+ 4078:      Agricultural Insurance Company Limited (安華農業保險股份有限公
+ 4079:      司), honorary chairman of Guangdong Manufacturers Association
+ 4080:      (廣東省製造業協會), honorary chairman of Guangdong Association
+ 4081:      for the Promotion of Industrial Development (廣東省產業發展促進
+ 4082:      會) and so on.
+ 4085:      Xia Zuo-quan                                                       夏佐全
+ 4087:      Mr. Xia Zuo-quan, aged 63, is a Chinese national and a master’s    夏佐全先生，63 歲，中國國籍，碩士研究生學歷。
+ 4088:      degree holder. Mr. Xia studied computer science in Beijing         夏先生於一九八五年至一九八七年期間在北京鋼鐵
+ 4089:      Institute of Iron and Steel Engineering (北京鋼鐵學院) (now known        學院（現為北京科技大學）修讀計算機科學；並於二
+ 4090:      as University of Science & Technology Beijing (北京科技大學))            零零七年獲北京大學光華管理學院高級工商管理碩
+ 4091:      from 1985 to 1987 and he graduated from Guanghua School of         士學位；夏先生曾在中國人民保險公司湖北分公司
+ 4092:      Management of Peking University (北京大學光華管理學院) with an               工作，並於一九九七年加入比亞迪實業；曾任本公
+ 4093:      EMBA in 2007. Mr. Xia worked in the Hubei branch of The People’s   司執行董事、副總裁，現任本公司非執行董事，並
+ 4094:      Insurance Company (中國人民保險公司湖北分公司) and joined BYD                   擔任深圳市正軒投資有限公司、深圳市正軒前瞻創
+ 4095:      Battery in 1997 and held positions as an executive Director and    業投資有限公司、深圳正軒前海股權投資基金管理
+ 4096:      Vice President of the Company. He is a non-executive Director of   有限公司、北京正軒投資有限責任公司董事長、深
+ 4097:      the Company and chairman of Shenzhen Zhengxuan Investment          圳市優必選科技股份有限公司董事、聯合利豐供應
+ 4098:      (Holdings) Co., Ltd. (深圳市正軒投資有限公司), Shenzhen                       鏈股份有限公司董事、安諾優達基因科技（北京）股
+ 4099:      Zhengxuan Qianzhan Venture Capital Co., Ltd.（深圳市正軒前瞻創              份有限公司董事長、深圳市蓮夏慈善基金會副理事
+ 4100:      業投資有限公司）, Shenzhen Zhengxuan Qianhai Equity Investment             長等職。
+ 4101:      Fund Management Co., Ltd. (深圳正軒前海股權投資基金管理有限公
+ 4102:      司) and Beijing Zhengxuan Investment Co., Ltd. (北京正軒投資有
+ 4103:      限責任公司), a director of UBTECH ROBOTICS CORP LTD. (深圳市
+ 4104:      優必選科技股份有限公司), a director of Uni-Fortune Supply Chain
+ 4105:      Co., Ltd. (聯合利豐供應鏈股份有限公司), chairman of Annoroad
+ 4106:      Gene Technology (Beijing) Co., Ltd. （安諾優達基因科技（北京）
+ 4107:      股份有限公司）, and vice chairman of Shenzhen Lianxia Charity
+ 4108:      Foundation (深圳市蓮夏慈善基金會).
+ 4110:                                                                                     Annual Report 2025
+ 4111:                                                                                         二零二五年年報          79
+ 4114:                      Directors, Supervisors and Senior Management
+ 4115:                                              董事、監事及高級管理層
+ 4118: INDEPENDENT NON-EXECUTIVE DIRECTORS                                獨立非執行董事
+ 4119: Cai Hong-ping                                                      蔡洪平
+ 4121: Mr. Cai Hong-ping, aged 72, is a Chinese (Hong Kong) national      蔡洪平先生，72 歲，中國香港籍，本科學歷。蔡先
+ 4122: and a bachelor’s degree holder. Mr. Cai graduated from Fudan       生於一九八八年畢業於復旦大學，獲新聞學學士學
+ 4123: University ( 復旦大學 ) in 1988 with a bachelor’s degree in            位。蔡先生曾任德意志銀行投行亞太區執行主席；
+ 4124: journalism. Mr. Cai served as an executive chairman of Deutsche    瑞銀投行亞洲區主席；法國巴黎資本（亞太）有限公
+ 4125: Bank (德意志銀行) in the Asia Pacific region, chairman of the           司中國區主席；百富勤投資銀行高級副總裁、董事
+ 4126: investment banking division of UBS AG （瑞銀投行） in Asia,              總經理；國務院國家體改委中國企業海外上市指導
+ 4127: chairman of China of BNP Paribas Capital (Asia Pacific) Limited    小組辦公室成員及中國 H 股公司董事會秘書聯席會
+ 4128: (法國巴黎資本(亞太)有限公司), senior vice president and managing               議主席。蔡先生現任本公司獨立非執行董事，漢德
+ 4129: director of banking division of Peregrine Investments Holdings     資本主席、創始合夥人，並擔任上海浦東發展銀行
+ 4130: Limited (百富勤投資銀行), member of the Overseas Listing Team             股份有限公司以及中國太平保險控股有限公司獨立
+ 4131: Office for Chinese Enterprises under the Restructuring Committee   董事。
+ 4132: of the State Council (國務院國家體改委中國企業海外上市指導小
+ 4133: 組辦公室), and the chairman of the Joint Committee of Board
+ 4134: Secretaries for H Share Companies in the PRC (中國 H 股公司董事
+ 4135: 會秘書聯席會議). Mr. Cai currently serves as an independent non-
+ 4136: executive Director of the Company, the chairman and founding
+ 4137: partner of AGIC (漢德資本), an independent director of Shanghai
+ 4138: Pudong Development Bank Co., Ltd. (上海浦東發展銀行股份有限公
+ 4139: 司) and China Taiping Insurance Holdings Company Limited (中國
+ 4140: 太平保險控股有限公司).
+ 4143: Zhang Min                                                          張敏
+ 4145: Mr. Zhang Min, aged 49, is a Chinese national, a doctoral degree   張敏先生，49 歲，中國國籍，博士研究生學歷，會
+ 4146: holder and a professor of accounting. Mr. Zhang graduated from     計學教授。張先生於一九九九年畢業於北京物資學
+ 4147: Beijing Wuzi University (北京物資學院) in 1999 with a bachelor’s         院，主修會計學，管理學學士學位，於二零零五年
+ 4148: degree in management majoring in accounting, from Zhongnan         畢業於中南財經政法大學，主修會計學，管理學碩
+ 4149: University of Economics and Law (中南財經政法大學) in 2005 with            士學位，於二零零八年畢業於中國人民大學，主修
+ 4150: a master’s degree in management majoring in accounting, from       會計學，獲管理學博士學位，並於二零一零年從北

@@ -1,0 +1,130 @@
+{
+  "8k_2026_11_06": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526450781/d172862d8k.htm",
+    "form": "8-K",
+    "filingDate": "2026-11-06",
+    "reportDate": "2026-11-06",
+    "accessionNumber": "0001193125-26-450781",
+    "primaryDocument": "d172862d8k.htm",
+    "primaryDocDescription": "8-K",
+    "items": "7.01,9.01"
+  },
+  "8k_2026_11_06_d172862dex991": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526450781/d172862dex991.htm",
+    "filingDate": "2026-11-06"
+  },
+  "q3_26_10q": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000058/usb-20260930.htm",
+    "form": "10-Q",
+    "filingDate": "2026-11-05",
+    "reportDate": "2026-09-30",
+    "accessionNumber": "0000036104-26-000058",
+    "primaryDocument": "usb-20260930.htm",
+    "primaryDocDescription": "10-Q",
+    "items": ""
+  },
+  "8k_2026_10_29": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526437071/d294448d8k.htm",
+    "form": "8-K",
+    "filingDate": "2026-10-29",
+    "reportDate": "2026-10-23",
+    "accessionNumber": "0001193125-26-437071",
+    "primaryDocument": "d294448d8k.htm",
+    "primaryDocDescription": "8-K",
+    "items": "5.02,9.01"
+  },
+  "q3_26_8k": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000054/usb-20261015.htm",
+    "form": "8-K",
+    "filingDate": "2026-10-15",
+    "reportDate": "2026-10-15",
+    "accessionNumber": "0000036104-26-000054",
+    "primaryDocument": "usb-20261015.htm",
+    "primaryDocDescription": "8-K",
+    "items": "2.02,7.01,9.01"
+  },
+  "q3_26_8k_a3q26earningspresentatio": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000054/a3q26earningspresentatio.htm",
+    "filingDate": "2026-10-15"
+  },
+  "q3_26_8k_a3q26earningsrelease": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000054/a3q26earningsrelease.htm",
+    "filingDate": "2026-10-15"
+  },
+  "q3_26_8k_a3q26earningssupplement": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000054/a3q26earningssupplement.htm",
+    "filingDate": "2026-10-15"
+  },
+  "8k_2026_06_24": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000035/usb-20260624.htm",
+    "form": "8-K",
+    "filingDate": "2026-06-24",
+    "reportDate": "2026-06-24",
+    "accessionNumber": "0000036104-26-000035",
+    "primaryDocument": "usb-20260624.htm",
+    "primaryDocDescription": "8-K",
+    "items": "8.01,9.01"
+  },
+  "8k_2026_06_24_exhibit991-ccar2026relea": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000035/exhibit991-ccar2026relea.htm",
+    "filingDate": "2026-06-24"
+  },
+  "def14a_2026": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000110465926025844/tm261379-1_def14a.htm",
+    "form": "DEF 14A",
+    "filingDate": "2026-03-10",
+    "reportDate": "2026-04-21",
+    "accessionNumber": "0001104659-26-025844",
+    "primaryDocument": "tm261379-1_def14a.htm",
+    "primaryDocDescription": "DEF 14A",
+    "items": ""
+  },
+  "fy25_10k": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000003610426000011/usb-20251231.htm",
+    "form": "10-K",
+    "filingDate": "2026-02-23",
+    "reportDate": "2025-12-31",
+    "accessionNumber": "0000036104-26-000011",
+    "primaryDocument": "usb-20251231.htm",
+    "primaryDocDescription": "10-K",
+    "items": ""
+  },
+  "8k_2026_01_29": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526029382/d25960d8k.htm",
+    "form": "8-K",
+    "filingDate": "2026-01-29",
+    "reportDate": "2026-01-27",
+    "accessionNumber": "0001193125-26-029382",
+    "primaryDocument": "d25960d8k.htm",
+    "primaryDocDescription": "8-K",
+    "items": "5.02,9.01"
+  },
+  "8k_2026_01_28": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526026195/d15559d8k.htm",
+    "form": "8-K",
+    "filingDate": "2026-01-28",
+    "reportDate": "2026-01-27",
+    "accessionNumber": "0001193125-26-026195",
+    "primaryDocument": "d15559d8k.htm",
+    "primaryDocDescription": "8-K",
+    "items": "5.02,9.01"
+  },
+  "8k_2026_01_13": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526011142/d37749d8k.htm",
+    "form": "8-K",
+    "filingDate": "2026-01-13",
+    "reportDate": "2026-01-12",
+    "accessionNumber": "0001193125-26-011142",
+    "primaryDocument": "d37749d8k.htm",
+    "primaryDocDescription": "8-K",
+    "items": "3.02,7.01,9.01"
+  },
+  "8k_2026_01_13_d37749dex991": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526011142/d37749dex991.htm",
+    "filingDate": "2026-01-13"
+  },
+  "8k_2026_01_13_d37749dex992": {
+    "url": "https://www.sec.gov/Archives/edgar/data/36104/000119312526011142/d37749dex992.htm",
+    "filingDate": "2026-01-13"
+  }
+}

@@ -1,0 +1,394 @@
+{
+  "Revenue": {
+    "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+    "values": {
+      "2021": 1944100000,
+      "2022": 2182400000,
+      "2023": 2455000000,
+      "2024": 2736000000,
+      "2025": 3247000000
+    }
+  },
+  "COGS": {
+    "tag": "CostOfGoodsAndServicesSold",
+    "values": {
+      "2021": 357200000,
+      "2022": 414000000,
+      "2023": 491000000,
+      "2024": 558000000,
+      "2025": 686000000
+    }
+  },
+  "GrossProfit": {
+    "tag": "GrossProfit",
+    "values": {
+      "2021": 1586900000,
+      "2022": 1768400000,
+      "2023": 1964000000,
+      "2024": 2178000000,
+      "2025": 2561000000
+    }
+  },
+  "S&M": {
+    "tag": "SellingAndMarketingExpense",
+    "values": {
+      "2021": 622000000,
+      "2022": 684200000,
+      "2023": 990000000,
+      "2024": 1364000000,
+      "2025": 1560000000
+    }
+  },
+  "R&D / SoftDev": {
+    "tag": null,
+    "values": {}
+  },
+  "G&A": {
+    "tag": "GeneralAndAdministrativeExpense",
+    "values": {
+      "2021": 256800000,
+      "2022": 338700000,
+      "2023": 382000000,
+      "2024": 439000000,
+      "2025": 549000000
+    }
+  },
+  "OpExTotal": {
+    "tag": "OperatingExpenses",
+    "values": {
+      "2021": 1154600000,
+      "2022": 1317400000,
+      "2023": 1682000000,
+      "2024": 2173000000,
+      "2025": 2633000000
+    }
+  },
+  "EBIT": {
+    "tag": "OperatingIncomeLoss",
+    "values": {
+      "2021": 432300000,
+      "2022": 451000000,
+      "2023": 282000000,
+      "2024": 5000000,
+      "2025": -72000000
+    }
+  },
+  "IntIncExpNet": {
+    "tag": "InterestIncomeExpenseNonoperatingNet",
+    "values": {
+      "2021": -31600000,
+      "2022": 32100000,
+      "2023": 214000000,
+      "2024": 213000000,
+      "2025": 110000000
+    }
+  },
+  "IntExp": {
+    "tag": "InterestExpenseDebt",
+    "values": {
+      "2021": 32300000,
+      "2022": 28000000,
+      "2023": 28000000,
+      "2024": 28000000,
+      "2025": 28000000
+    }
+  },
+  "IntInc": {
+    "tag": null,
+    "values": {}
+  },
+  "EBT": {
+    "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+    "values": {
+      "2021": 404000000,
+      "2022": 486500000,
+      "2023": 502000000,
+      "2024": 210000000,
+      "2025": 30000000
+    }
+  },
+  "Tax": {
+    "tag": "IncomeTaxExpenseBenefit",
+    "values": {
+      "2021": 111400000,
+      "2022": 117000000,
+      "2023": 127000000,
+      "2024": 71000000,
+      "2025": 23000000
+    }
+  },
+  "NetIncome": {
+    "tag": "NetIncomeLoss",
+    "values": {
+      "2021": 292600000,
+      "2022": 369500000,
+      "2023": 375000000,
+      "2024": 139000000,
+      "2025": 7000000
+    }
+  },
+  "EPS_Diluted": {
+    "tag": "EarningsPerShareDiluted",
+    "values": {
+      "2021": 0.74,
+      "2022": 0.93,
+      "2023": 0.92,
+      "2024": 0.34,
+      "2025": 0.02
+    }
+  },
+  "Shares_Basic": {
+    "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+    "values": {
+      "2021": 392200000,
+      "2022": 396300000,
+      "2023": 405300000,
+      "2024": 406300000,
+      "2025": 416800000
+    }
+  },
+  "Shares_Diluted": {
+    "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+    "values": {
+      "2021": 394200000,
+      "2022": 397800000,
+      "2023": 406900000,
+      "2024": 407800000,
+      "2025": 420700000
+    }
+  },
+  "CFO": {
+    "tag": "NetCashProvidedByUsedInOperatingActivities",
+    "values": {
+      "2021": 469700000,
+      "2022": 478700000,
+      "2023": 490000000,
+      "2024": 393000000,
+      "2025": 430000000
+    }
+  },
+  "D&A_CF": {
+    "tag": "DepreciationDepletionAndAmortization",
+    "values": {
+      "2021": 139600000,
+      "2022": 137900000,
+      "2023": 108000000,
+      "2024": 147000000,
+      "2025": 263000000
+    }
+  },
+  "SBC": {
+    "tag": "ShareBasedCompensation",
+    "values": {
+      "2021": 63700000,
+      "2022": 75200000,
+      "2023": 85000000,
+      "2024": 89000000,
+      "2025": 194000000
+    }
+  },
+  "CapEx": {
+    "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+    "values": {
+      "2021": 123700000,
+      "2022": 35200000,
+      "2023": 118000000,
+      "2024": 579000000,
+      "2025": 307000000
+    }
+  },
+  "Acquisitions_CF": {
+    "tag": "PaymentsToAcquireBusinessesNetOfCashAcquired",
+    "values": {
+      "2021": 193000000,
+      "2022": 6300000,
+      "2023": 100000000,
+      "2024": 277000000,
+      "2025": 2347000000
+    }
+  },
+  "Buybacks_CF": {
+    "tag": "PaymentsForRepurchaseOfCommonStock",
+    "values": {
+      "2023": 0,
+      "2024": 0,
+      "2025": 500000000
+    }
+  },
+  "Cash": {
+    "tag": "CashAndCashEquivalentsAtCarryingValue",
+    "values": {
+      "2021": 3800000000,
+      "2022": 5000000000,
+      "2023": 5200000000,
+      "2024": 4681000000,
+      "2025": 1633000000
+    }
+  },
+  "AR_Net": {
+    "tag": "AccountsReceivableNetCurrent",
+    "values": {
+      "2021": 124817000,
+      "2022": 153900000,
+      "2023": 190000000,
+      "2024": 188000000,
+      "2025": 234000000
+    }
+  },
+  "CurrentAssets": {
+    "tag": "AssetsCurrent",
+    "values": {
+      "2021": 3988125000,
+      "2022": 5185900000,
+      "2023": 5476100000,
+      "2024": 4950000000,
+      "2025": 2119000000
+    }
+  },
+  "PPE_Net": {
+    "tag": "PropertyPlantAndEquipmentNet",
+    "values": {
+      "2021": 271431000,
+      "2022": 321300000,
+      "2023": 472200000,
+      "2024": 1015000000,
+      "2025": 1323000000
+    }
+  },
+  "Goodwill": {
+    "tag": "Goodwill",
+    "values": {
+      "2021": 2321000000,
+      "2022": 2314800000,
+      "2023": 2386000000,
+      "2024": 2528000000,
+      "2025": 4944000000
+    }
+  },
+  "Intangibles_Net": {
+    "tag": "IntangibleAssetsNetExcludingGoodwill",
+    "values": {
+      "2021": 435662000,
+      "2022": 329300000,
+      "2023": 313700000,
+      "2024": 433000000,
+      "2025": 1771000000
+    }
+  },
+  "TotalAssets": {
+    "tag": "Assets",
+    "values": {
+      "2021": 7256871000,
+      "2022": 8402500000,
+      "2023": 8919700000,
+      "2024": 9257000000,
+      "2025": 10538000000
+    }
+  },
+  "AP": {
+    "tag": "AccountsPayableCurrent",
+    "values": {
+      "2021": 22244000,
+      "2022": 28600000,
+      "2023": 23100000,
+      "2024": 44000000,
+      "2025": 42000000
+    }
+  },
+  "DeferredRev_Curr": {
+    "tag": "ContractWithCustomerLiabilityCurrent",
+    "values": {
+      "2021": 95471000,
+      "2022": 103600000,
+      "2023": 104200000,
+      "2024": 137000000,
+      "2025": 205000000
+    }
+  },
+  "CurrentLiab": {
+    "tag": "LiabilitiesCurrent",
+    "values": {
+      "2021": 338689000,
+      "2022": 372700000,
+      "2023": 455800000,
+      "2024": 552000000,
+      "2025": 746000000
+    }
+  },
+  "LT_Debt": {
+    "tag": "LongTermDebtNoncurrent",
+    "values": {
+      "2021": 987944000,
+      "2022": 989200000,
+      "2023": 990500000,
+      "2024": 992000000,
+      "2025": 993000000
+    }
+  },
+  "TotalLiab": {
+    "tag": "Liabilities",
+    "values": {
+      "2021": 1545199000,
+      "2022": 1532500000,
+      "2023": 1581100000,
+      "2024": 1704000000,
+      "2025": 2167000000
+    }
+  },
+  "StockholdersEq": {
+    "tag": "StockholdersEquity",
+    "values": {
+      "2021": 5711500000,
+      "2022": 6870000000,
+      "2023": 7338600000,
+      "2024": 7553000000,
+      "2025": 8334000000
+    }
+  },
+  "TotalEq_InclNCI": {
+    "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
+    "values": {
+      "2022": 6868000000,
+      "2023": 7338000000,
+      "2024": 7553000000,
+      "2025": 8371000000
+    }
+  },
+  "NCI": {
+    "tag": "MinorityInterest",
+    "values": {
+      "2024": 0,
+      "2025": 37000000
+    }
+  },
+  "RetainedEarnings": {
+    "tag": "RetainedEarningsAccumulatedDeficit",
+    "values": {
+      "2021": 1460166000,
+      "2022": 1829600000,
+      "2023": 2204300000,
+      "2024": 2343000000,
+      "2025": 2350000000
+    }
+  },
+  "APIC": {
+    "tag": "AdditionalPaidInCapital",
+    "values": {
+      "2021": 4253318000,
+      "2022": 5065400000,
+      "2023": 5147800000,
+      "2024": 5232000000,
+      "2025": 6410000000
+    }
+  },
+  "AOCI": {
+    "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+    "values": {
+      "2021": -5758000,
+      "2022": -29100000,
+      "2023": -17600000,
+      "2024": -26000000,
+      "2025": 80000000
+    }
+  }
+}

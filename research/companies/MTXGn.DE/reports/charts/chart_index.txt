@@ -1,0 +1,33 @@
+MTU AERO ENGINES AG (XETRA: MTX.DE | Workspace Ticker: MTXGn.DE)
+CHART INDEX — INITIATING COVERAGE (Report Date: 2026-11-30 | 300 DPI PNGs)
+==============================================================================
+Total Generated Charts: 22
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png (445 KB) | Section: Page 1 Tear Sheet | 24M Stock Price & Relative Performance vs. DAX and Safran
+ 2. chart_02_revenue_and_growth.png (256 KB) | Section: Financial Analysis | Adjusted Revenue Trajectory & YoY Growth (FY22A–FY30E)
+ 3. chart_03_revenue_by_product_stacked_area.png (191 KB) | Section: Core Priority — Financial Analysis | Revenue by Operating Segment (Stacked Area)
+ 4. chart_04_revenue_by_geography_stacked_bar.png (144 KB) | Section: Core Priority — Financial Analysis | Reported IFRS Revenue by Geography (Stacked Bar)
+ 5. chart_05_segment_ebit_and_margins.png (229 KB) | Section: Company 101 / Financials | Segment Adjusted EBIT & Margin Divergence (OEM vs MRO)
+ 6. chart_06_order_backlog_and_coverage.png (206 KB) | Section: Company 101 / Visibility | Order Backlog (€B) & Production Coverage Years
+ 7. chart_07_ifrs_vs_adjusted_ebit_bridge.png (181 KB) | Section: Accounting Rigor | Reported IFRS EBIT vs. Adjusted EBIT Reconciliation
+ 8. chart_08_gross_and_ebitda_margins.png (264 KB) | Section: Financial Analysis | Consolidated Gross, EBITDA & Adjusted EBIT Margins
+ 9. chart_09_gtf_outflow_and_fcf_ccr_inflection.png (292 KB) | Section: Core Thesis Catalyst | GTF Powder Metal Wind-Down vs. FCF & Cash Conversion Inflection
+10. chart_10_capex_and_rd_intensity.png (219 KB) | Section: Financial Analysis | CapEx Intensity & R&D Investment Profile
+11. chart_11_net_debt_to_net_cash_deleveraging.png (169 KB) | Section: Balance Sheet & Credit | Net Financial Debt to Net Cash Deleveraging Path
+12. chart_12_dividend_and_payout_recovery.png (243 KB) | Section: Capital Allocation | Dividend per Share & Payout Ratio Recovery
+13. chart_13_debt_maturity_and_capital_structure.png (271 KB) | Section: Balance Sheet & Credit | Gross Debt Composition (ex-Leases vs IFRS 16) & Maturity Profile
+14. chart_14_bear_base_bull_financials.png (145 KB) | Section: Scenario Analysis | Bear / Base / Bull FY2030E Revenue, EBIT & FCF Comparison
+15. chart_15_tam_aerospace_propulsion_mro.png (197 KB) | Section: Industry & TAM | Global Aerospace Propulsion & Engine MRO TAM Evolution
+16. chart_16_fx_sensitivity_usd_eur.png (191 KB) | Section: Risk & FX Analysis | USD/EUR Foreign Exchange Sensitivity (Revenue & Adj. EBIT)
+17. chart_28_dcf_sensitivity_heatmap.png (243 KB) | Section: Core Priority — Valuation | DCF 5×5 Sensitivity Heatmap (WACC × Terminal Growth g)
+18. chart_29_dcf_ev_to_equity_waterfall.png (160 KB) | Section: Valuation | DCF Enterprise Value to Equity Value Bridge Waterfall
+19. chart_30_comps_growth_vs_ev_ebitda.png (212 KB) | Section: Valuation — Comps | Peer EBITDA Margin vs. LTM EV/EBITDA Scatter
+20. chart_31_peer_multiples_comparison.png (225 KB) | Section: Valuation — Comps | Peer LTM EV/EBITDA & Forward P/E Comparison Bars
+21. chart_32_valuation_football_field.png (258 KB) | Section: Core Priority — Valuation | Valuation Football Field (€/share)
+22. chart_33_scenario_implied_prices.png (185 KB) | Section: Valuation & Scenarios | Bear / Base / Bull & Probability-Weighted Implied Share Prices
+
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Customer cohort / LTV-CAC / SaaS ARR charts: Not applicable to aero engine OEM/MRO industrial business model.
+- Private funding rounds / cap table: Not applicable (DAX-listed 100% free-float public company since 2005 IPO).
+- Precedent M&A transactions scatter: Omitted because MTU is a German sovereign defense/propulsion champion with 0% near-term M&A probability.

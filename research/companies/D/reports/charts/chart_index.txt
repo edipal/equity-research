@@ -1,0 +1,32 @@
+DOMINION ENERGY, INC. (NYSE: D) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+==========================================================================================
+Total Charts Generated: 23
+
+chart_01_stock_price_performance.png | Figure 1: 24-Month Share Price Performance vs. XLU & S&P 500 | Section: Page 1 / Executive Summary | Source: yfinance (2026-11-27) | 3049x1630px (458 KB)
+chart_02_revenue_and_growth.png | Figure 2: Consolidated Operating Revenue & YoY Growth | Section: Financial Performance | Source: Model / 10-K | 2715x1451px (245 KB)
+chart_03_revenue_by_product_stacked_area.png | Figure 3: Revenue by Continuing GAAP Segment (Stacked Area) | Section: Financial Performance (Core) | Source: Model / 10-K Note 26 | 2688x1511px (234 KB)
+chart_04_revenue_by_geography_stacked_bar.png | Figure 4: Revenue by U.S. Utility Jurisdiction (Stacked Bar) | Section: Financial Performance (Core) | Source: Model / 10-K | 3015x1511px (231 KB)
+chart_05_customer_class_highload_mix.png | Figure 5: Virginia High-Load Data Center Revenue Explosion | Section: Company 101 / Demand | Source: 10-K Note 4 / 10-Q Note 3 | 2892x1451px (253 KB)
+chart_06_data_center_pipeline_gw.png | Figure 6: Northern Virginia Contracted Data Center Pipeline (54.9 GW) | Section: Company 101 / Data Centers | Source: Q3 2026 IR Presentation | 2782x1451px (216 KB)
+chart_07_five_year_capex_plan.png | Figure 7: $65.7B 5-Year Capital Expenditure Plan (2026–2030) | Section: Market Opportunity / CapEx | Source: FY2025 10-K Item 7 | 2628x1451px (200 KB)
+chart_08_cvow_progress_and_cost_bands.png | Figure 8: CVOW (2.6 GW) Cost-Sharing Bands & Q3 2026 Progress | Section: Company 101 / Projects | Source: Q3 2026 10-Q & IR | 3106x1393px (321 KB)
+chart_09_rate_base_net_ppe_trajectory.png | Figure 9: Net Utility Plant (Rate-Base Proxy) & D&A Trajectory | Section: Financial Analysis | Source: Model / Balance Sheet | 2893x1422px (226 KB)
+chart_10_ebit_and_ebitda_margins.png | Figure 10: GAAP EBIT, EBITDA & Margin Expansion Trajectory | Section: Financial Analysis | Source: Model / Income Statement | 2971x1451px (242 KB)
+chart_11_eps_and_dividend_payout.png | Figure 11: Operating EPS, GAAP EPS, Common DPS & Payout Normalization | Section: Financial Analysis | Source: Model / Income Statement | 3124x1481px (262 KB)
+chart_12_cash_flow_and_capex_bridge.png | Figure 12: CFO, Capital Expenditures & Free Cash Flow Profile | Section: Financial Analysis | Source: Model / Cash Flow Statement | 3115x1451px (162 KB)
+chart_13_credit_metrics_and_debt_profile.png | Figure 13: Debt Structure & FFO / Adjusted Debt Credit Profile | Section: Financial Analysis / Credit | Source: Model / Balance Sheet & CF | 2687x1451px (260 KB)
+chart_14_debt_maturity_schedule.png | Figure 14: Long-Term Debt Maturity Schedule & Coupon Cliff | Section: Financial Analysis / Credit | Source: FY2025 10-K Debt Footnote | 2978x1392px (247 KB)
+chart_15_scenario_eps_and_revenue.png | Figure 15: Bear / Base / Bull FY2030E EPS & Implied Share Price | Section: Scenario Analysis | Source: Model / Scenarios | 2747x1364px (228 KB)
+chart_16_wacc_and_capital_structure.png | Figure 16: 3-Tranche Gross Capitalization & WACC Build | Section: Valuation / WACC | Source: Model / WACC | 2747x1364px (261 KB)
+chart_17_ddm_dividend_pv_profile.png | Figure 17: 3-Stage DDM Dividend Trajectory & Value Decomposition | Section: Valuation / DDM | Source: Model / DDM | 2891x1393px (309 KB)
+chart_18_ddm_sensitivity_heatmap.png | Figure 18: 3-Stage DDM 5×5 Sensitivity Heatmap (Ke vs. g_DDM) | Section: Valuation / DDM | Source: Model / DDM | 2360x1539px (224 KB)
+chart_28_dcf_sensitivity_heatmap.png | Figure 19: Normalized DCF 5×5 Sensitivity Heatmap (WACC vs. g) | Section: Valuation / DCF (Core) | Source: Model / DCF | 2439x1539px (244 KB)
+chart_29_dcf_ev_to_equity_waterfall.png | Figure 20: Normalized DCF Enterprise-to-Equity Value Bridge Waterfall | Section: Valuation / DCF | Source: Model / DCF | 2747x1481px (190 KB)
+chart_30_comps_pe_vs_yield_scatter.png | Figure 21: Regulated Utility Peer Scatter: Forward P/E vs. Dividend Yield | Section: Valuation / Comps | Source: Model / Comps | 2628x1511px (261 KB)
+chart_31_comps_peer_multiples_bar.png | Figure 22: 10-Peer Regulated Utility Multiples Comparison | Section: Valuation / Comps | Source: Model / Comps | 2867x1482px (228 KB)
+chart_32_valuation_football_field.png | Figure 23: Valuation Football Field (DDM, DCF, Comps, Merger Cross-Check) | Section: Valuation Summary (Core) | Source: Model / Valuation Summary | 2990x1570px (338 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- SaaS/Consumer cohort charts (chart_19 Customer Acquisition, chart_20 LTV/CAC Unit Economics, chart_23 R&D Intensity, chart_24 S&M Efficiency): Not applicable to a state-regulated electric utility (SIC 4911); replaced with utility-specific Northern Virginia Data Center Pipeline (54.9 GW), CVOW Cost-Sharing Bands, $65.7B Rate-Base CapEx Plan, Credit FFO/Debt, and 3-Stage DDM charts.

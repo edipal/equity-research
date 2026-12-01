@@ -1,0 +1,30 @@
+CAMECO CORPORATION (NYSE: CCJ / TSX: CCO.TO) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 20 (300 DPI PNG, Institutional Palette)
+===============================================================================================
+
+01. chart_01_stock_price_vs_benchmarks.png             | Figure 1: 2-Year Relative Performance (CCJ vs URA & S&P 500)
+02. chart_02_ccj_price_volume_drawdown.png             | CCJ Price, 50/200-DMA, Volume & 12M Target Price
+03. chart_03_revenue_by_product_stacked_area.png       | CORE PRIORITY: Revenue by Segment Stacked Area (FY22A–FY30E)
+04. chart_04_revenue_by_geography_stacked_bar.png      | CORE PRIORITY: Revenue by Customer Geography Stacked Bar (FY22A–FY30E)
+05. chart_05_contract_mix_evolution.png                | Contract Pricing Mix (Market-Related vs Fixed-Price)
+06. chart_06_uranium_volume_realized_price.png         | Uranium Production, Sales Volume & Realized Price
+07. chart_07_uranium_price_sensitivity_curve.png       | Official Cameco Uranium Contract Price Sensitivity (2026E–2030E)
+08. chart_08_uranium_unit_margin_cost.png              | Uranium Realized Price vs Unit Cost of Sales (C$/lb)
+09. chart_09_mineral_reserves_grade_comparison.png     | Mineral Reserves & Athabasca Ore Grade Comparison
+10. chart_10_gross_ebit_margin_trajectory.png          | Gross Margin & IFRS EBIT Margin Progression
+11. chart_11_proportional_ebitda_bridge.png            | Proportional Adjusted EBITDA Bridge (Core + WEC + Inkai)
+12. chart_12_westinghouse_ebitda_debt_bridge.png       | Westinghouse 49% EBITDA Scenarios & Non-Recourse Debt Bridge
+13. chart_13_cfo_capex_fcf_inflection.png              | Consolidated CFO, CapEx & Levered FCF Trajectory
+14. chart_14_core_ufcf_dcf_bridge.png                  | Core UFCF Ramp & Perpetuity DCF Value Decomposition
+15. chart_15_balance_sheet_debt_maturity.png           | Balance Sheet Liquidity & Debenture Maturity Profile
+16. chart_16_eps_ifrs_vs_adjusted.png                  | IFRS Diluted EPS vs Non-IFRS Adjusted EPS
+17. chart_17_peer_ev_ebitda_comparison.png             | Peer Valuation Benchmarking: EV / EBITDA
+18. chart_18_peer_forward_pe_comparison.png            | Peer Valuation Benchmarking: Forward P/E
+19. chart_28_dcf_sensitivity_heatmap.png               | CORE PRIORITY: DCF Sensitivity 2-Way Heatmap (WACC x Terminal g)
+20. chart_32_valuation_football_field.png              | CORE PRIORITY: Multi-Methodology Valuation Football Field (USD)
+
+OMISSION NOTES (No-Fabrication Rule per initiating-coverage Task 4):
+- Customer cohort retention / SaaS ARR / NRR charts omitted: Cameco is a physical nuclear fuel cycle & mining issuer.
+- Private venture funding / cap-table charts omitted: Cameco has been publicly listed since 1991 (TSX) / 1996 (NYSE).
+- Individual customer revenue breakdown omitted: Cameco discloses only top-3 aggregate concentration (20% in FY25).

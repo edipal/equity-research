@@ -1,0 +1,31 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+PALANTIR TECHNOLOGIES INC. (NASDAQ: PLTR) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 20
+========================================================================================
+
+Figure  1 | chart_01_stock_price_performance.png           | Figure 1: PLTR 24-Month Stock Price & Relative Performance vs. S&P 500 and IGV
+Figure  2 | chart_02_revenue_and_growth.png                | Total Revenue ($B) and YoY Growth Trajectory (FY2022A–FY2030E)
+Figure  3 | chart_03_revenue_by_product_stacked_area.png   | [CORE PRIORITY] Revenue by Operating Sub-Segment Stacked Area (FY2022A–FY2030E)
+Figure  4 | chart_04_revenue_by_geography_stacked_bar.png  | [CORE PRIORITY] Revenue by Geography Stacked Bar & U.S. Share % (FY2022A–FY2030E)
+Figure  5 | chart_05_quarterly_revenue_inflection.png      | Quarterly Revenue Acceleration & U.S. Commercial Crossover (Q1 2024–Q4 2026E)
+Figure  6 | chart_06_tcv_and_rdv_warning.png               | Quarterly Closed TCV Deceleration vs. U.S. Commercial RDV (Q4 2024–Q3 2026)
+Figure  7 | chart_07_customer_count_and_top20.png          | Active Customer Count & Top-20 Average LTM Revenue (FY2022A–LTM Q3 2026A)
+Figure  8 | chart_08_ndr_and_rule_of_40.png                | Net Dollar Retention (NDR) & Rule of 40 Trajectory (FY2022A–Q3 2026A)
+Figure  9 | chart_09_margin_expansion.png                  | GAAP Gross, GAAP Operating, Non-GAAP Adjusted Operating & FCF Margins (FY2022A–FY2030E)
+Figure 10 | chart_10_opex_operating_leverage.png           | GAAP Operating Expense Leverage by Line Item (% of Revenue, FY2022A–FY2030E)
+Figure 11 | chart_11_gaap_vs_nongaap_sbc.png               | GAAP vs. Non-GAAP Operating Income & Stock-Based Compensation ($B and % Rev)
+Figure 12 | chart_12_cash_tax_nol_cliff.png                | NOL Exhaustion Cash Tax Rate Cliff & GAAP Diluted EPS Trajectory (FY2023A–FY2030E)
+Figure 13 | chart_13_fcf_and_cash_fortress.png             | GAAP FCF vs. DCF Unlevered FCF & Balance Sheet Cash Accumulation (FY2022A–FY2030E)
+Figure 14 | chart_14_dilution_and_voting_control.png       | TSM Diluted Share Count Bridge & Class F Founder Super-Voting Disparity
+Figure 15 | chart_15_scenario_comparison.png               | Bear / Base / Bull Scenario FY2030E Financials & Implied Share Prices
+Figure 16 | chart_16_comps_ev_ntm_rev.png                  | Enterprise Software & AI Peer Group EV / NTM Revenue Comparison
+Figure 17 | chart_17_comps_rule40_scatter.png              | EV / NTM Revenue vs. Rule of 40 Regression Scatter (PLTR vs. Software Peers)
+Figure 18 | chart_27_dcf_ev_bridge.png                     | DCF Enterprise-to-Equity Value Waterfall Bridge vs. Current Market Cap
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png           | [CORE PRIORITY] 2-Way DCF Sensitivity Heatmaps (WACC x Terminal g & WACC x Exit Multiple)
+Figure 20 | chart_32_valuation_football_field.png          | [CORE PRIORITY] Valuation Football Field Summary ($/Share)
+
+Omitted / Not Disclosed in Primary Filings (Zero Fabrication Policy):
+- Cohort-level customer retention curves by vintage year (PLTR discloses aggregate NDR only).
+- Precedent M&A Transaction scatter (0% valuation weight; Class F shares block hostile takeovers).
+- Debt maturity schedule (PLTR carries $0 financial debt; $500M revolving credit facility undrawn).

@@ -1,0 +1,36 @@
+SHELL PLC (NYSE: SHEL) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($95.47/ADR)
+Total Charts Generated: 25 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+================================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Figure 1 — 24-Month Indexed Stock Performance vs. XLE & S&P 500 | Section: Page 1 Summary | Source: yfinance (2026-11-27) | 2728x1744px (362.3 KB)
+02. chart_02_revenue_and_growth.png | Figure 2 — Consolidated Revenue Trajectory & YoY Growth | Section: Financial Analysis | Source: 20-F / Model | 2668x1477px (314.4 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 — Third-Party Revenue by IFRS Segment (Stacked Area) [CORE] | Section: Financial Analysis | Source: 20-F Note 7 / Model | 2729x1566px (268.5 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 — Revenue by Geographic Origin (Stacked Bar) [CORE] | Section: Financial Analysis | Source: 20-F Note 7 / Model | 2729x1566px (223.6 KB)
+05. chart_05_commodity_price_deck.png | Figure 5 — Bear / Base / Bull Brent Crude & LNG Commodity Deck | Section: Industry & Assumptions | Source: 20-F / Model | 2850x1448px (404.3 KB)
+06. chart_06_segment_profitability_9m26.png | Figure 6 — 9M 2026 vs. 9M 2025 Segment Adjusted Earnings & EBITDA | Section: Company 101 / Segments | Source: Q3 2026 6-K | 2826x1478px (232.1 KB)
+07. chart_07_lng_volume_growth.png | Figure 7 — Global LNG Liquefaction & Sales Volume Growth | Section: Integrated Gas / Moat | Source: 20-F / CMD25 / Model | 2789x1448px (253.5 KB)
+08. chart_08_production_arc_ramp.png | Figure 8 — Total Oil & Gas Production Profile (ARC Resources Ramp) | Section: Company 101 / Upstream | Source: Q3 2026 6-K / Model | 2696x1389px (217.5 KB)
+09. chart_09_global_lng_tam.png | Figure 9 — Secular Global LNG TAM Expansion & Shell Share | Section: Market Opportunity (TAM) | Source: Shell LNG Outlook / Model | 2720x1419px (198.4 KB)
+10. chart_10_gross_margin_and_opex.png | Figure 10 — Gross Margin & Structural OpEx Discipline | Section: Financial Analysis | Source: 20-F / Model | 2670x1419px (296.4 KB)
+11. chart_11_ebitda_ebit_margins.png | Figure 11 — IFRS EBITDA, EBIT & Margin Evolution | Section: Financial Analysis | Source: 20-F / Model | 2669x1477px (270.7 KB)
+12. chart_12_cffo_capex_fcf.png | Figure 12 — CFFO, Cash CapEx & Organic Free Cash Flow | Section: Financial Analysis | Source: 20-F / Model | 2729x1478px (259.5 KB)
+13. chart_13_shareholder_returns_flywheel.png | Figure 13 — Shareholder Returns Flywheel & Share Count Reduction | Section: Financial Analysis / Capital Allocation | Source: 20-F / Model | 2898x1478px (379.3 KB)
+14. chart_14_scenario_ebitda_eps.png | Figure 14 — Bear / Base / Bull EBITDA & Per-ADR EPS Comparison | Section: Scenario Analysis | Source: Model Scenarios Tab | 2790x1448px (225.8 KB)
+15. chart_15_per_adr_eps_fcf_dps.png | Figure 15 — Per-ADR EPS, Organic FCF & Dividend Compounding | Section: Financial Analysis | Source: 20-F / Model | 2679x1419px (289.0 KB)
+16. chart_16_net_debt_gearing_leases.png | Figure 16 — Net Debt (Incl. vs Ex-IFRS 16 Leases) & Gearing | Section: Balance Sheet & Credit | Source: 20-F / Q3 26 6-K / Model | 2727x1478px (297.4 KB)
+17. chart_17_ifrs_vs_ccs_reconciliation.png | Figure 17 — IFRS Net Income vs. CCS Adjusted Earnings Reconciliation | Section: Accounting Quality | Source: 20-F / Q3 26 6-K | 2759x1389px (172.7 KB)
+18. chart_25_capex_by_segment.png | Figure 18 — Cash Capital Expenditure Allocation by Segment | Section: Capital Allocation | Source: 20-F / Q3 26 6-K | 2669x1419px (186.8 KB)
+19. chart_26_debt_maturity_schedule.png | Figure 18 — Contractual Debt Maturity Profile vs. Cash Liquidity | Section: Balance Sheet & Credit | Source: 20-F Note 21 | 2669x1389px (202.9 KB)
+20. chart_28_dcf_sensitivity_heatmap.png | Figure 19 — DCF Perpetuity 5×5 Sensitivity Heatmap [CORE] | Section: Valuation Analysis | Source: Model DCF Tab | 2557x1567px (248.2 KB)
+21. chart_29_dcf_value_bridge_waterfall.png | Figure 20 — DCF Enterprise-to-Equity Value Bridge Waterfall | Section: Valuation Analysis | Source: Model DCF Tab | 2813x1478px (169.5 KB)
+22. chart_30_comps_scatter_fcf_multiple.png | Figure 21 — Peer Valuation Scatter: EV/EBITDA vs. FCF Yield | Section: Comparable Companies | Source: Model Comps Tab | 2651x1508px (183.8 KB)
+23. chart_31_peer_multiples_bar.png | Figure 22 — Peer EV/EBITDA & EV/DACF Multiples Comparison | Section: Comparable Companies | Source: Model Comps Tab | 2846x1568px (202.8 KB)
+24. chart_32_valuation_football_field.png | Figure 23 — Valuation Football Field ($/ADR) [CORE] | Section: Valuation Summary | Source: Model Valuation Summary Tab | 2772x1566px (280.2 KB)
+25. chart_33_bear_base_bull_prices.png | Figure 24 — Bear / Base / Bull & Probability-Weighted Implied Prices | Section: Valuation Summary | Source: Model Valuation Summary Tab | 2713x1419px (207.3 KB)
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_09 (Customer Cohort Retention / SaaS NDR) & chart_19/20 (SaaS CAC/LTV): Not applicable to integrated oil, gas & LNG supermajors.
+- chart_27 (Detailed Top-10 Institutional Ownership Pie): Omitted to avoid fabricating live non-13F FTSE registry breakdown.
+- chart_35 (Sell-Side Target Price Distribution): Omitted because verified institutional consensus distribution feed is not connected.

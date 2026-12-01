@@ -1,0 +1,89 @@
+COLGATE-PALMOLIVE COMPANY (NYSE: CL) — CHART INDEX
+Date: 2026-11-30 | Market Close: 2026-11-27 | Total Charts: 20 (300 DPI PNG)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+==========================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title:  24-Month Stock Price & Indexed Relative Performance (CL vs. S&P 500, XLP, PG)
+          Source: Yahoo Finance daily closing prices through 2026-11-27; internal draft model
+
+Figure 02 | chart_02_revenue_and_growth.png
+          Title:  Consolidated Net Sales & YoY Growth Trajectory (FY2022A–FY2030E)
+          Source: CL FY2023 & FY2025 Form 10-Ks; FY2026E–FY2030E Base Case model [ASSUMPTION]
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+          Title:  Revenue by Product Category — Stacked Area (FY2023A–FY2030E)
+          Source: CL FY2025 Form 10-K Note 1 & Note 14; Base Case projections [ASSUMPTION]
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:  Revenue by Recast Operating Division / Geography (FY2023A–FY2030E)
+          Source: CL March 17, 2026 Segment Recast Form 8-K, Q3 2026 10-Q; Base Case [ASSUMPTION]
+
+Figure 05 | chart_05_q3_2026_organic_growth_drivers.png
+          Title:  Q3 2026 Divisional Sales Growth Decomposition (Volume, Pricing, FX & Organic)
+          Source: CL Q3 2026 Earnings Release Form 8-K Table 6 (filed 2026-10-30)
+
+Figure 06 | chart_06_segment_operating_margins.png
+          Title:  Operating Profit Margin by Recast Division (FY2023A–LTM Q3 2026A)
+          Source: CL March 17, 2026 Segment Recast Form 8-K & Q3 2026 Form 10-Q
+
+Figure 07 | chart_07_gross_margin_progression.png
+          Title:  Consolidated GAAP Gross Margin Progression vs. Peer Median (FY2022A–FY2030E)
+          Source: CL FY2023/FY2025 10-Ks, Yahoo Finance (2026-11-27), Base Case model [ASSUMPTION]
+
+Figure 08 | chart_08_ebit_ebitda_margins.png
+          Title:  GAAP EBIT, Non-GAAP Base Business EBIT & GAAP EBITDA Margins (FY2022A–FY2030E)
+          Source: CL SEC Filings & Earnings Releases; Base Case model [ASSUMPTION]
+
+Figure 09 | chart_09_advertising_and_rd_investment.png
+          Title:  Advertising & R&D Investment Dollars and Intensity (FY2022A–FY2030E)
+          Source: CL FY2025 Form 10-K Note 17; FY2026E–FY2030E Base Case [ASSUMPTION]
+
+Figure 10 | chart_10_eps_trajectory_gaap_base.png
+          Title:  Diluted EPS Trajectory: GAAP vs. Non-GAAP Base Business (FY2022A–FY2030E)
+          Source: CL SEC Filings & Q4 2025/Q3 2026 Non-GAAP Tables; Base Case [ASSUMPTION]
+
+Figure 11 | chart_11_fcf_and_conversion.png
+          Title:  Operating Cash Flow, Capital Expenditures & Levered FCF Margin (FY2022A–FY2030E)
+          Source: CL FY2023/FY2025 10-Ks; FY2026E–FY2030E Base Case [ASSUMPTION]
+
+Figure 12 | chart_12_capital_return_machine.png
+          Title:  Shareholder Capital Returns (Dividends & Share Repurchases) vs. FCF (FY2022A–FY2030E)
+          Source: CL FY2023/FY2025 10-Ks; FY2026E–FY2030E Base Case [ASSUMPTION]
+
+Figure 13 | chart_13_working_capital_cycle.png
+          Title:  Working Capital Cycle: DSO, DIO, DPO & Cash Conversion Cycle (FY2022A–FY2030E)
+          Source: CL FY2023/FY2025 10-Ks; FY2026E–FY2030E Base Case [ASSUMPTION]
+
+Figure 14 | chart_14_debt_maturity_and_leverage.png
+          Title:  Scheduled Long-Term Debt Maturities & Net Debt/EBITDA Trajectory
+          Source: CL FY2025 Form 10-K Note 6 ($7,839M excl. CP); Base Case model [ASSUMPTION]
+
+Figure 15 | chart_15_scenarios_comparison.png
+          Title:  Bear / Base / Bull Scenario Comparison (FY30E Sales, EPS & Implied Share Price)
+          Source: CL Financial Model Scenarios tab (dynamic Case switch 1/2/3) [ASSUMPTION]
+
+Figure 16 | chart_16_dcf_value_bridge_waterfall.png
+          Title:  Base Case Perpetuity DCF Enterprise-to-Equity Value Bridge ($B)
+          Source: CL Financial Model DCF tab (7.38% WACC, 2.75% g, EOY t=5.0) [ASSUMPTION]
+
+Figure 17 | chart_28_dcf_sensitivity_heatmap.png
+          Title:  DCF 5×5 Sensitivity Heatmap: Implied Share Price (WACC × Terminal g)
+          Source: CL Financial Model DCF tab live SUMPRODUCT sensitivity grid [ASSUMPTION]
+
+Figure 18 | chart_30_peer_margin_vs_multiple_scatter.png
+          Title:  Peer Benchmarking: Gross Margin (%) vs. EV / LTM EBITDA (x)
+          Source: Yahoo Finance (2026-11-27); CL Base Business LTM EBITDA ($5,064M)
+
+Figure 19 | chart_31_peer_multiples_comparison.png
+          Title:  Peer Trading Multiples Comparison (EV / LTM EBITDA & NTM P/E)
+          Source: Yahoo Finance as of 2026-11-27; KMB LTM EV/EBITDA NM post-Kenvue merger
+
+Figure 20 | chart_32_valuation_football_field.png
+          Title:  Valuation Football Field Summary vs. Current Price ($99.76) & Target ($103.00)
+          Source: CL Financial Model Valuation Summary tab; Yahoo Finance (2026-11-27)
+
+DISCLOSURE-DRIVEN OMISSIONS (No-Fabrication Rule):
+- Customer cohort retention / ARR charts omitted: CL is a consumer staples CPG/pet manufacturer (non-SaaS).
+- Pre-FY2023 recast regional breakdown omitted: CL March 17, 2026 Form 8-K recast covers FY2023-FY2025 + Q1-Q3 2025/2026.
+- Precedent M&A chart omitted: Assigned 0% weight given CL's $86.3B EV (takeover unlikely).

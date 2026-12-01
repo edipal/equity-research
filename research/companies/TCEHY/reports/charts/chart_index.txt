@@ -1,0 +1,70 @@
+TENCENT HOLDINGS LIMITED (OTCMKTS: TCEHY | HKEX: 0700.HK) — CHART INDEX
+Report Date: 2026-11-30 | Market Close Anchor: 2026-11-27 | Total Charts: 20 (all 300 DPI PNG)
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+================================================================================================
+
+Figure 1                   | chart_01_stock_performance.png               | 24-Month Indexed Relative Stock Performance (TCEHY vs. S&P 500, HSI, KWEB)
+                           | Source: Yahoo Finance daily OHLCV through 2026-11-27
+
+Figure 2                   | chart_02_revenue_growth.png                  | Consolidated Revenue Trajectory & YoY Growth (FY2022A–FY2030E)
+                           | Source: Audited HKEX Filings & Model 'Revenue Model'
+
+Figure 3 [CORE PRIORITY]   | chart_03_revenue_by_segment.png              | Revenue Mix by Operating Segment — Stacked Area (VAS, FBS, Marketing, Others)
+                           | Source: Audited HKEX Filings & Model 'Revenue Model'
+
+Figure 4 [CORE PRIORITY]   | chart_04_revenue_by_geography.png            | Geographic Revenue Mix: Chinese Mainland vs. International (FY2022A–FY2030E)
+                           | Source: FY2025 Annual Report Note 6(a) & Model 'Revenue Model'
+
+Figure 5                   | chart_05_vas_subsegments.png                 | VAS Sub-Segment Breakdown (Domestic Games, International Games, Social Networks)
+                           | Source: Audited HKEX Filings & Model 'Revenue Model'
+
+Figure 6                   | chart_06_segment_gross_margins.png           | Structural Gross Margin Expansion by Segment & Consolidated (FY2022A–FY2030E)
+                           | Source: Audited HKEX Filings & Model 'Revenue Model'
+
+Figure 7                   | chart_07_operating_margins_ifrs_nonifrs.png  | IFRS vs. Non-IFRS Operating & EBITDA Margin Trajectory (AI Trough Highlighted)
+                           | Source: Audited HKEX Filings & Model 'Income Statement'
+
+Figure 8                   | chart_08_ai_capex_vs_cfo_fcf.png             | AI CapEx Supercycle vs. CFO & Free Cash Flow J-Curve (FY2022A–FY2030E)
+                           | Source: Audited Cash Flows & Model 'Cash Flow Statement'
+
+Figure 9                   | chart_09_rd_and_opex_intensity.png           | Operating Expense Intensity & AI R&D Investment Wave (% of Revenue)
+                           | Source: Audited HKEX Filings & Model 'Income Statement'
+
+Figure 10                  | chart_10_ebitda_and_net_profit.png           | IFRS Operating EBITDA vs. IFRS & Non-IFRS Net Profit Attributable
+                           | Source: Audited HKEX Filings & Model 'Income Statement'
+
+Figure 11                  | chart_11_eps_and_share_count.png             | Non-IFRS Diluted EPS (USD/ADR) & Diluted Share Shrinkage
+                           | Source: Audited HKEX Filings & Model 'Income Statement'
+
+Figure 12                  | chart_12_capital_return_vs_prosus.png        | Shareholder Capital Returns: Share Buybacks & Cash Dividends (FY2022A–FY2030E)
+                           | Source: Audited Cash Flows & Model 'Cash Flow Statement'
+
+Figure 13                  | chart_13_balance_sheet_net_cash.png          | Balance Sheet Liquidity: Cash & Term Deposits vs. Gross Debt & Net Cash
+                           | Source: Audited Balance Sheets, 3Q26A BS & Model 'Balance Sheet'
+
+Figure 14                  | chart_14_strategic_investment_portfolio.png  | Strategic Investment Portfolio SOTP Bridge (RMB 902.6B Gross) & Holdco Discount
+                           | Source: 3Q2026 Release (2026-11-18) & Model 'DCF'
+
+Figure 15                  | chart_15_operating_kpis_weixin.png           | Weixin/WeChat Combined MAU, QQ Mobile MAU & Fee-Based VAS Subscriptions
+                           | Source: Audited Annual Reports & 3Q2026 Release
+
+Figure 16                  | chart_16_scenario_comparison.png             | Scenario Comparison: Bear ($42) / Base ($74) / Bull ($112) Revenue & Target Price
+                           | Source: Model 'Scenarios' & 'Valuation Summary' (Cases 1/2/3)
+
+Figure 17                  | chart_17_peer_multiples_ev_ebitda.png        | Comparable Companies: EV / LTM EBITDA (TCEHY Consolidated vs. Core Ex-Portfolio)
+                           | Source: Yahoo Finance (2026-11-27) & Model 'Comparable Companies'
+
+Figure 18                  | chart_18_peer_pe_vs_growth.png               | Relative Valuation Map: LTM P/E Multiple vs. LTM Revenue Growth
+                           | Source: Yahoo Finance (2026-11-27) & Model 'Comparable Companies'
+
+Figure 19 [CORE PRIORITY]  | chart_28_dcf_sensitivity_heatmap.png         | 5×5 DCF Valuation Sensitivity Heatmap (WACC × Terminal Growth g, USD/ADR)
+                           | Source: Model 'DCF' Live SUMPRODUCT Sensitivity Table
+
+Figure 20 [CORE PRIORITY]  | chart_32_valuation_football_field.png        | Valuation Football Field Across Methodologies ($45.29 Current vs. $74.00 Target)
+                           | Source: Model 'Valuation Summary', 'DCF' & 'Comparable Companies'
+
+================================================================================================
+OMITTED NON-DISCLOSED METRICS (PER RESEARCH INTEGRITY POLICY):
+- Pure-play SaaS ARR/NDR/GRR cohort retention charts omitted (Tencent does not disclose SaaS ARR/NDR).
+- Individual game title exact revenue breakdown omitted (management discloses Domestic/Intl totals & evergreen qualitative milestones only).
+- Standalone WeChat Pay TPV exact RMB figures omitted (not disclosed in HKEX quarterly/annual filings).

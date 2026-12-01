@@ -1,0 +1,70 @@
+BAE SYSTEMS PLC (LSE: BA.L | Canonical Ticker: BAES.L) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 20
+============================================================================================
+
+01. chart_01_stock_price_vs_ftse100.png
+    Title/Role : 5-Year Share Price Performance vs. FTSE 100 (Page 1 Figure 1)
+    Data Source: Yahoo Finance BA.L & ^FTSE
+02. chart_02_sales_vs_ifrs_revenue.png
+    Title/Role : Group Sales (APM) vs. Statutory IFRS Revenue & Growth
+    Data Source: Revenue Model Tab
+03. chart_03_revenue_by_product_stacked_area.png
+    Title/Role : CORE PRIORITY: Revenue by 5 Operating Sectors (Stacked Area)
+    Data Source: Revenue Model Tab
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title/Role : CORE PRIORITY: Revenue by Destination Geography (Stacked Bar)
+    Data Source: Revenue Model Tab
+05. chart_05_segment_margins_comparison.png
+    Title/Role : Operating Sector Underlying Return on Sales Comparison
+    Data Source: Primary Filings FY22A–H1 26A
+06. chart_06_order_backlog_and_intake.png
+    Title/Role : Order Backlog, Order Intake & Book-to-Bill Trajectory
+    Data Source: Revenue Model Tab
+07. chart_07_ebit_reconciliation_bridge.png
+    Title/Role : FY2025A Underlying EBIT to Statutory Operating Profit Waterfall
+    Data Source: FY2025 Prelim Results
+08. chart_08_margin_expansion_trajectory.png
+    Title/Role : Margin Expansion Trajectory (EBITDA, EBIT, Underlying RoS, Net)
+    Data Source: Income Statement Tab
+09. chart_09_eps_and_dps_compounding.png
+    Title/Role : Underlying EPS, Statutory Diluted EPS & Dividend per Share
+    Data Source: Income Statement Tab
+10. chart_10_cash_flow_and_fcf_conversion.png
+    Title/Role : Operating Cash Flow, CapEx & Group FCF Trajectory
+    Data Source: Cash Flow Statement Tab
+11. chart_11_capital_allocation_breakdown.png
+    Title/Role : Capital Allocation Breakdown (CapEx, Dividends, Buybacks)
+    Data Source: Cash Flow Statement Tab
+12. chart_12_net_debt_deleveraging_profile.png
+    Title/Role : Net Debt (ex-Leases) & Leverage Deleveraging Profile
+    Data Source: Balance Sheet Tab
+13. chart_13_pension_surplus_transformation.png
+    Title/Role : Post-Employment Benefit Deficit-to-Surplus Transformation
+    Data Source: BAE Systems Five-Year Summary
+14. chart_14_scenario_revenue_comparison.png
+    Title/Role : Bear / Base / Bull Statutory IFRS Revenue Trajectory
+    Data Source: Scenarios Audit
+15. chart_15_scenario_ufcf_and_ebitda.png
+    Title/Role : Scenario Comparison: FY2030E EBITDA, UFCF & Blended Targets
+    Data Source: Scenarios & Valuation Summary Tabs
+16. chart_16_peer_ev_ebitda_vs_margin.png
+    Title/Role : Global Defense Primes: EV/EBITDA vs. EBITDA Margin Scatter
+    Data Source: Comparable Companies Tab
+17. chart_17_peer_forward_pe_benchmark.png
+    Title/Role : Global Defense Primes: Forward P/E Peer Benchmark
+    Data Source: Comparable Companies Tab
+18. chart_18_wacc_and_ufcf_pv_breakdown.png
+    Title/Role : DCF Enterprise Value to Equity Value Bridge
+    Data Source: DCF Tab
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title/Role : CORE PRIORITY: DCF 5x5 Sensitivity Heatmap (WACC x Terminal g)
+    Data Source: DCF Tab
+20. chart_32_valuation_football_field.png
+    Title/Role : CORE PRIORITY: Multi-Methodology Valuation Football Field
+    Data Source: Valuation Summary Tab
+
+Omission Disclosures (No-Fabrication Rule):
+- Undisclosed SaaS/cohort charts (ARR, NDR, LTV/CAC) omitted as not applicable to defense prime accounting.
+- Undisclosed private funding / customer concentration sub-tier charts omitted because BAE Systems sells ~95% to sovereign ministries of defense.

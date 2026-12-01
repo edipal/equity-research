@@ -1,0 +1,21 @@
+{
+  "ticker": "GSK.L",
+  "company_name": "GSK plc",
+  "primary_listing": "GSK.L",
+  "trading_currency": "GBP",
+  "reporting_currency": "GBP",
+  "yf_primary_pence": true,
+  "adr_ticker": "GSK",
+  "secondary_currency": "USD",
+  "adr_ratio": 2.0,
+  "fx_pair": "GBPUSD=X",
+  "fx_quote_mode": "USD_PER_CCY",
+  "rf_benchmark": "UK 10Y Gilt",
+  "fiscal_year_end": "1231",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_rating": "BUY",
+  "current_price": 19.425,
+  "target_price": 24.0,
+  "notes": "Declarative coverage metadata for GSK plc (LSE: GSK.L / NYSE: GSK 2:1 ADR). Audited IFRS in GBP; primary Form 20-F CIK 0001131399."
+}

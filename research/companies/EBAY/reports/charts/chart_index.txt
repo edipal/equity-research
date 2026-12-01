@@ -1,0 +1,36 @@
+EBAY INC. (NASDAQ: EBAY) — INSTITUTIONAL CHART INDEX (TASK 4)
+Date: 2026-11-30 | Resolution: 300 DPI PNG | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Charts Generated: 24
+===============================================================================================
+
+Figure  1 | chart_01_stock_price_performance.png           | Page 1 Summary                   | 393.7 KB | Yahoo Finance (2026-11-30)
+Figure  2 | chart_02_revenue_and_growth.png                | Financial Analysis               | 244.4 KB | eBay 10-K/10-Q & Draft Model
+Figure  3 | chart_03_revenue_by_product_stacked_area.png   | Core Priority — Revenue Model    | 227.9 KB | eBay 10-K Note 5 & Draft Model
+Figure  4 | chart_04_revenue_by_geography_stacked_bar.png  | Core Priority — Revenue Model    | 214.8 KB | eBay 10-K Note 5 & Draft Model
+Figure  5 | chart_05_gmv_and_take_rate.png                 | Marketplace Unit Economics       | 260.8 KB | eBay 10-K/10-Q & Draft Model
+Figure  6 | chart_06_gmv_us_vs_intl_and_focus.png          | Marketplace Unit Economics       | 245.6 KB | eBay 10-K & Q3 2026 Call
+Figure  7 | chart_07_active_buyers_and_gmv_per_buyer.png   | Marketplace Unit Economics       | 263.6 KB | eBay 10-K/10-Q & Draft Model
+Figure  8 | chart_08_advertising_penetration.png           | Marketplace Unit Economics       | 277.2 KB | eBay 10-K/10-Q & Draft Model
+Figure  9 | chart_09_corporate_milestones_timeline.png     | Company 101 — History            | 187.9 KB | eBay SEC Filings (2019–2026)
+Figure 10 | chart_10_gross_margin_evolution.png            | Financial Analysis               | 248.8 KB | eBay 10-K/10-Q & Draft Model
+Figure 11 | chart_11_gaap_vs_nongaap_margins.png           | Financial Analysis               | 302.2 KB | eBay 10-K/8-K & Draft Model
+Figure 12 | chart_12_opex_structure_leverage.png           | Financial Analysis               | 206.6 KB | eBay 10-K/10-Q & Draft Model
+Figure 13 | chart_13_free_cash_flow_and_post_sbc.png       | Cash Flow & SBC Discipline       | 254.0 KB | eBay 10-K/10-Q & Draft Model
+Figure 14 | chart_14_buyback_cannibal_and_eps.png          | Capital Allocation               | 268.5 KB | eBay 10-K/10-Q & Draft Model
+Figure 15 | chart_15_capital_allocation_waterfall.png      | Capital Allocation               | 202.2 KB | eBay 10-K/10-Q & Draft Model
+Figure 16 | chart_16_debt_maturity_and_liquidity.png       | Balance Sheet & Credit           | 270.6 KB | eBay Q3 2026 10-Q Notes 6 & 10
+Figure 17 | chart_17_tam_sam_som_opportunity.png           | Industry & Market Opportunity    | 245.9 KB | Internal Draft Market Sizing [ASSUMPTION]
+Figure 18 | chart_18_competitive_positioning_matrix.png    | Competitive Landscape            | 236.9 KB | SEC XBRL & Yahoo Finance (2026-11-30)
+Figure 19 | chart_19_scenarios_bear_base_bull_rev.png      | Scenario Analysis                | 333.0 KB | Draft Model Scenarios Tab
+Figure 20 | chart_28_dcf_sensitivity_heatmap.png           | Core Priority — DCF Valuation    | 258.2 KB | Draft Model DCF Sensitivity Matrix
+Figure 21 | chart_29_dcf_ev_to_equity_bridge.png           | DCF Valuation                    | 187.8 KB | Draft Model DCF Bridge
+Figure 22 | chart_30_comps_growth_vs_multiple.png          | Comparable Companies             | 236.5 KB | SEC XBRL & Yahoo Finance (2026-11-30)
+Figure 23 | chart_31_peer_multiples_comparison.png         | Comparable Companies             | 237.6 KB | SEC XBRL & Yahoo Finance (2026-11-30)
+Figure 24 | chart_32_valuation_football_field.png          | Core Priority — Valuation Summary | 312.7 KB | Draft Model Valuation Summary Tab
+
+===============================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention Curves: Omitted — eBay does not disclose annual buyer/seller cohort LTV or NDR tables in 10-K/10-Q filings.
+- Individual Focus Category Dollar GMV Breakdown (Collectibles vs. Motors vs. Luxury vs. Refurbished): Omitted — eBay discloses aggregate Focus Category growth (+24% FXN Q3 26) and Strategic Priorities share (~72% ex-Depop), not exact annual audited dollar GMV per sub-category.
+- Precedent M&A Transactions Chart: Omitted — assigned 0% valuation weight (near-term buyout of $49B market cap issuer unlikely).
+- Sell-Side Consensus Target Distribution: Omitted — Yahoo Finance analyst quote API returned HTTP 401; only verified primary SEC/market data charted.

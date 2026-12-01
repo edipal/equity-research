@@ -1,0 +1,32 @@
+BALL CORPORATION (NYSE: BALL) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+========================================================================
+Total Charts Generated: 22 (includes all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+
+ 1. chart_01_stock_price_performance.png           | Page 1 Summary                   | 2728x1686px (449 KB) | Source: yfinance daily prices through 2026-11-27
+ 2. chart_02_revenue_and_growth.png                | Financial Performance            | 2687x1508px (258 KB) | Source: Income Statement tab
+ 3. chart_03_revenue_by_product_stacked_area.png   | Financial Performance (Core ⭐)   | 2669x1567px (204 KB) | Source: Revenue Model tab
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Financial Performance (Core ⭐)   | 2669x1567px (171 KB) | Source: Revenue Model tab
+ 5. chart_05_segment_operating_earnings.png        | Segment Analysis                 | 2756x1507px (245 KB) | Source: Revenue Model tab
+ 6. chart_06_aluminum_passthrough_vs_margins.png   | Industry & Pass-Through Economics | 2849x1388px (259 KB) | Source: yfinance ALI=F history
+ 7. chart_07_customer_concentration.png            | Customers & GTM                  | 2840x1448px (185 KB) | Source: FY2025 10-K Note 3
+ 8. chart_08_gross_and_conversion_margins.png      | Financial Performance            | 2670x1449px (286 KB) | Source: Income Statement tab
+ 9. chart_09_ebitda_and_margin_trajectory.png      | Financial Performance            | 2679x1477px (247 KB) | Source: Income Statement tab
+10. chart_10_eps_gaap_vs_comparable.png            | Financial Performance            | 2739x1477px (179 KB) | Source: Income Statement tab
+11. chart_11_fcf_and_capex_normalization.png       | Cash Flow & Capital Intensity    | 2809x1508px (202 KB) | Source: Cash Flow Statement tab
+12. chart_12_capital_allocation_flywheel.png       | Capital Allocation               | 2858x1508px (282 KB) | Source: Cash Flow & IS tabs
+13. chart_13_balance_sheet_deleveraging.png        | Balance Sheet & Credit           | 2729x1507px (258 KB) | Source: Balance Sheet tab
+14. chart_14_debt_maturity_profile.png             | Balance Sheet & Credit           | 2841x1446px (239 KB) | Source: Q3 2026 10-Q Note 15
+15. chart_15_working_capital_and_factoring.png     | Working Capital & Factoring      | 2719x1478px (218 KB) | Source: Balance Sheet & Notes 7-8
+16. chart_16_regional_per_capita_tam.png           | Market Opportunity (TAM)         | 2823x1389px (186 KB) | Source: Industry benchmarks [ASSUMPTION]
+17. chart_17_institutional_ownership.png           | Governance & Ownership           | 2781x1388px (173 KB) | Source: 2026 DEF 14A
+18. chart_18_bear_base_bull_scenarios.png          | Scenario Analysis                | 2622x1477px (197 KB) | Source: Scenarios & Valuation Summary tabs
+19. chart_28_dcf_sensitivity_heatmap.png           | Valuation Analysis (Core ⭐)      | 2669x1625px (235 KB) | Source: DCF tab live 5x5 grid
+20. chart_29_dcf_value_bridge_waterfall.png        | Valuation Analysis               | 2844x1507px (184 KB) | Source: DCF & WACC tabs
+21. chart_30_peer_multiples_comparison.png         | Valuation Analysis               | 3010x1508px (273 KB) | Source: Comparable Companies tab
+22. chart_32_valuation_football_field.png          | Valuation Analysis (Core ⭐)      | 2927x1567px (297 KB) | Source: Valuation Summary tab
+
+Omitted Optional Catalog Charts (Per No-Fabrication Rule):
+- Customer acquisition / SaaS cohort retention / ARR / Rule of 40 charts: Not applicable to industrial aluminum packaging manufacturing.
+- Historical valuation multiples (10Y NTM EV/EBITDA series): Omitted due to structural Feb 2024 Ball Aerospace divestiture distorting pre-2024 historical consolidated multiples.
+- Precedent M&A transactions multiples chart: Omitted (0% valuation weight; no active M&A takeover catalyst for $24.2B EV Ball Corporation).

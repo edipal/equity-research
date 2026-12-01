@@ -1,0 +1,35 @@
+NEMETSCHEK SE (XETRA: NEM.DE | NEKG.DE) — INITIATION REPORT CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 (€55.85) | Target: €79.00 (BUY, +41.5%)
+==========================================================================================
+
+Total Charts Generated: 20 (All 300 DPI PNG, sourced live from NEKG.DE_Financial_Model_2026-11-30.xlsx)
+
+01. chart_01_stock_price_performance.png           | Figure 1         |  457.0 KB | 2-Year NEM.DE Share Price vs. MDAX & DAX with Key Catalysts & €79 Target
+02. chart_02_revenue_and_growth_trajectory.png     | Figure 2         |  322.2 KB | Consolidated Revenue & YoY Growth Trajectory (FY22A–FY30E)
+03. chart_03_revenue_by_product_stacked_area.png   | Figure 3 [CORE]  |  353.1 KB | Revenue by Operating Segment Stacked Area (FY22A–FY30E)
+04. chart_04_revenue_by_geography_stacked_bar.png  | Figure 4 [CORE]  |  242.9 KB | Revenue by Geography Stacked Bar (FY22A–FY30E)
+05. chart_05_arr_and_recurring_share.png           | Figure 5         |  282.0 KB | Annual Recurring Revenue (ARR) & Recurring Revenue Share (FY22A–FY30E)
+06. chart_06_revenue_type_saas_transition.png      | Figure 6         |  237.7 KB | 100% Stacked Revenue Mix by Type: SaaS Transition (FY22A–FY30E)
+07. chart_07_build_segment_hcss_transformation.png | Figure 7         |  369.4 KB | Build & Construct Segment Revenue, EBITDA & Margin Transformation (FY22A–FY30E)
+08. chart_08_segment_ebitda_margins.png            | Figure 8         |  235.7 KB | Operating Segment EBITDA Margin Comparison (FY22A–9M26A & FY27E)
+09. chart_09_group_profitability_margins.png       | Figure 9         |  375.8 KB | Group EBITDA, EBIT & Parent Net Margin Trajectory (FY22A–FY30E)
+10. chart_10_ifrs_vs_adjusted_eps.png              | Figure 10        |  264.3 KB | IFRS Diluted EPS vs. Non-IFRS Adjusted EPS ex-PPA (FY22A–FY30E)
+11. chart_11_fcf_and_cash_conversion.png           | Figure 11        |  308.6 KB | Operating Cash Flow, FCF ex-IFRS 16 Leases & Cash Conversion (FY22A–FY30E)
+12. chart_12_net_debt_and_deleveraging.png         | Figure 12        |  359.0 KB | Corporate Gross Debt, Cash & Net Debt/EBITDA Deleveraging Path (FY22A–FY30E)
+13. chart_13_deferred_revenue_working_capital.png  | Figure 13        |  310.2 KB | Current Deferred Revenue & Negative Working Capital Engine (FY22A–FY30E)
+14. chart_14_dividend_per_share_history.png        | Figure 14        |  270.2 KB | Dividend per Share Growth & Cash Flow Payout Ratio (FY22A–FY30E)
+15. chart_15_scenario_revenue_ebitda.png           | Figure 15        |  350.0 KB | Bear / Base / Bull Revenue & IFRS EBITDA Scenarios (FY26E–FY30E)
+16. chart_16_peer_ev_ebitda_and_ev_rev.png         | Figure 16        |  242.5 KB | Peer NTM EV/EBITDA & NTM EV/Revenue Valuation Comparison
+17. chart_17_rule_of_40_vs_valuation.png           | Figure 17        |  354.4 KB | Rule of 40 vs. NTM EV/Revenue Valuation Scatter Plot
+18. chart_18_ev_to_equity_nci_waterfall.png        | Figure 18        |  270.5 KB | DCF Enterprise-to-Parent-Equity Waterfall Highlighting Economic NCI Bridge
+19. chart_28_dcf_sensitivity_heatmap.png           | Figure 19 [CORE] |  405.4 KB | 5×5 DCF Sensitivity Heatmap: WACC vs. Terminal Growth Rate (EUR/Share)
+20. chart_32_valuation_football_field.png          | Figure 20 [CORE] |  361.1 KB | Valuation Football Field Summary (DCF, Comps & 52-Week Trading Range)
+
+==========================================================================================
+INTENTIONALLY OMITTED CHARTS (NOT DISCLOSED IN PRIMARY IFRS FILINGS):
+- Brand-level Net Dollar Retention (NDR) / Logo Churn / LTV:CAC Cohorts: Nemetschek SE does not
+  disclose granular cohort retention, CAC payback, or per-brand NDR in IFRS Annual Reports or
+  quarterly statements; omitted strictly to uphold zero-fabrication research integrity.
+- Quarterly Historical Valuation Multiple Time Series (10Y P/E band): Not available from free
+  yfinance forward-estimate feeds; replaced with live 8-peer Rule of 40 vs. EV/Rev regression.

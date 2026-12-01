@@ -1,0 +1,38 @@
+RHEINMETALL AG (XETRA: RHM.DE | Workspace Ticker: RHMG) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+============================================================================================
+Total Charts Generated: 23 (including ALL 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Section: Page 1 Summary | 2420x1439px (338.7 KB) | Source: XETRA monthly closes through 2026-11-27 & DAX 40 historical data
+02. chart_02_revenue_and_growth.png | Section: Financial Performance | 2790x1461px (296.3 KB) | Source: Income Statement tab (FY2022A-FY2030E)
+03. chart_03_revenue_by_product_stacked_area.png | Section: Financial Performance [CORE] | 2599x1544px (264.2 KB) | Source: Revenue Model tab (5 Continuing Defense Segments, FY2024A-FY2030E)
+04. chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Performance [CORE] | 2761x1544px (204.7 KB) | Source: Revenue Model tab (Geographic Breakdown, FY2022A-FY2030E)
+05. chart_05_backlog_and_book_to_bill.png | Section: Company 101 / Visibility | 2629x1461px (255.9 KB) | Source: Revenue Model tab (Backlog & Book-to-Bill Schedule)
+06. chart_06_strategic_transformation_timeline.png | Section: Company 101 | 2799x1256px (251.1 KB) | Source: Rheinmetall FY2021-FY2026 corporate milestones
+07. chart_07_segment_margin_evolution.png | Section: Financial Performance | 2562x1461px (250.4 KB) | Source: Revenue Model tab (Segment Operating Margins, FY2024A-FY2030E)
+08. chart_08_segment_revenue_ebit_mix_fy26_vs_fy30.png | Section: Company 101 / Portfolio | 2757x1504px (248.7 KB) | Source: Revenue Model tab (FY2026E vs FY2030E Segment Mix)
+09. chart_10_gross_and_operating_margins.png | Section: Financial Performance | 2531x1433px (235.7 KB) | Source: Income Statement tab (Gross, Operating Result & EBIT Margins)
+10. chart_11_ebitda_and_margin_trajectory.png | Section: Financial Performance | 2587x1434px (265.8 KB) | Source: Income Statement tab (IFRS EBITDA & Margin)
+11. chart_12_free_cash_flow_and_structural_fcf.png | Section: Financial Performance | 2675x1461px (259.2 KB) | Source: Cash Flow Statement tab (Headline vs. Structural FCF)
+12. chart_13_diluted_eps_and_dps_growth.png | Section: Financial Performance | 2425x1434px (213.5 KB) | Source: Income Statement tab (Diluted Continuing EPS & DPS)
+13. chart_14_scenario_revenue_and_ebitda_comparison.png | Section: Scenario Analysis | 2816x1478px (327.4 KB) | Source: Scenarios tab (Bear/Base/Bull Revenue, EBITDA & Operating Margin)
+14. chart_15_tam_sam_som_evolution.png | Section: Industry & TAM | 2757x1478px (244.9 KB) | Source: Task 1 Research Document (NATO Europe TAM / SAM / SOM)
+15. chart_16_competitive_positioning_matrix.png | Section: Competitive Landscape | 2514x1543px (287.1 KB) | Source: Comparable Companies tab (Growth vs. EBITDA Margin Matrix)
+16. chart_23_capex_and_rd_intensity.png | Section: Financial Projections | 2658x1433px (255.3 KB) | Source: Cash Flow & Income Statement tabs (CapEx & R&D Intensity)
+17. chart_25_working_capital_and_net_debt.png | Section: Balance Sheet & Working Capital | 2816x1478px (302.3 KB) | Source: Balance Sheet tab (Inventories, Customer Advances & Net Debt)
+18. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation Analysis [CORE] | 2390x1598px (232.9 KB) | Source: DCF tab (Live 5x5 WACC vs. Terminal g Sensitivity Matrix)
+19. chart_29_dcf_value_bridge_waterfall.png | Section: Valuation Analysis | 2526x1488px (186.1 KB) | Source: DCF tab (Enterprise-to-Equity Value Bridge Waterfall)
+20. chart_30_comps_growth_vs_multiple_scatter.png | Section: Valuation Analysis | 2420x1488px (271.5 KB) | Source: Comparable Companies tab (Growth vs. EV/EBITDA Scatter)
+21. chart_31_peer_multiples_comparison.png | Section: Valuation Analysis | 2875x1714px (338.0 KB) | Source: Comparable Companies tab (Peer Multiples Bar Chart)
+22. chart_32_valuation_football_field.png | Section: Valuation Analysis [CORE] | 2901x1598px (292.0 KB) | Source: Valuation Summary tab (Multi-Methodology Football Field)
+23. chart_33_scenario_implied_prices.png | Section: Valuation Analysis | 2444x1433px (237.7 KB) | Source: Valuation Summary tab (Bear/Base/Bull & Probability-Weighted Prices)
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_09_customer_segmentation: Sovereign customer-by-customer revenue breakdown beyond Germany (41.3% 9M26) vs. International is not audited by country/customer in primary filings; covered via chart_04 (Geography) and prose.
+- chart_17_market_share: Exact third-party NATO-wide market share percentages across all 5 defense domains are not audited in primary filings; addressed via TAM/SAM/SOM chart_15.
+- chart_19_customer_acquisition / chart_20_unit_economics: Not applicable to sovereign defense prime contracting (no SaaS cohorts / CAC).
+- chart_24_sm_efficiency: Rheinmetall IFRS income statement aggregates personnel & SG&A without separate Sales & Marketing disclosure.
+- chart_26_debt_maturity_schedule: Post-NVL Q3 2026 granular debt maturity ladder by year not disclosed in Q3 2026 quarterly statement (net debt/deleveraging shown in chart_25).
+- chart_34_historical_valuation_multiples / chart_35_street_target_distribution: Multi-year daily historical forward EV/EBITDA series and full analyst target distribution feed unavailable without subscription terminal (mean consensus target €1,278 cited in prose).

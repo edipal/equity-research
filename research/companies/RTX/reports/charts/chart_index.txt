@@ -1,0 +1,29 @@
+RTX CORPORATION (NYSE: RTX) — CHART INDEX (TASK 4)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($198.48) | Target: $190.00 (HOLD)
+Total Charts Generated: 21 (all 300 DPI PNG, aligned 100% with RTX_Financial_Model_2026-11-30.xlsx)
+-----------------------------------------------------------------------------------------------
+Figure  1 | chart_01_stock_price_performance.png         | RTX 24-Month Share Price & Relative Performance vs. S&P 500 and ITA ETF
+Figure  2 | chart_02_total_revenue_growth.png            | Consolidated Net Sales & YoY Growth Trajectory (FY2023A–FY2030E)
+Figure  3 | chart_03_revenue_by_product_stacked_area.png | Revenue by Operating Segment Stacked Area (FY2023A–FY2030E) [CORE PRIORITY]
+Figure  4 | chart_04_revenue_by_geography_stacked_bar.png | Revenue by Geography Stacked Bar (FY2023A–FY2030E) [CORE PRIORITY]
+Figure  5 | chart_05_segment_ros_trajectory.png          | Segment Operating Profit Margin (ROS %) Expansion (FY2023A–Q3 2026A)
+Figure  6 | chart_06_backlog_evolution.png               | Firm Backlog Evolution (Commercial vs. Defense) & Revenue Coverage
+Figure  7 | chart_07_gtf_powder_metal_accrual.png        | GTF Powder Metal Accrual Runoff ($2.8B -> $0.2B) & FCF Inflection
+Figure  8 | chart_08_products_vs_services_mix.png        | Products vs. Services Revenue Mix Shift (FY2023A–FY2030E)
+Figure  9 | chart_09_customer_channel_mix.png            | FY2025 Revenue by Customer Type (Commercial vs. U.S./Allied Defense)
+Figure 10 | chart_10_gross_and_ebit_margins.png          | GAAP Gross, EBITDA, EBIT & Non-GAAP Adjusted Margin Expansion (FY2023A–FY2030E)
+Figure 11 | chart_11_gaap_vs_adjusted_eps.png            | GAAP vs. Non-GAAP Adjusted Diluted EPS Bridge (FY2023A–FY2030E)
+Figure 12 | chart_12_opex_intensity.png                  | Operating Expense Leverage (R&D and SG&A % of Revenue, FY2023A–FY2030E)
+Figure 13 | chart_13_cfo_capex_fcf.png                   | Operating Cash Flow, CapEx & Free Cash Flow Inflection (FY2023A–FY2030E)
+Figure 14 | chart_14_deleveraging_profile.png            | Balance Sheet Deleveraging — Gross Debt, Net Debt & Net Leverage (FY2023A–FY2030E)
+Figure 15 | chart_15_debt_maturity_profile.png           | Long-Term Debt Principal Maturity Schedule (FY2025 10-K Note 9)
+Figure 16 | chart_16_capital_allocation.png              | Capital Allocation Deployment (CapEx, Dividends, Debt Paydown & Buybacks)
+Figure 17 | chart_17_scenario_comparison.png             | Bear / Base / Bull Scenario Comparison (FY30E Revenue, FCF & Implied Share Price)
+Figure 18 | chart_18_peer_ev_ebitda_vs_margin.png        | Hybrid A&D Peer Benchmarking: LTM EV/EBITDA vs. EBITDA Margin Scatter
+Figure 19 | chart_19_peer_multiples_bar.png              | Peer Trading Multiples Comparison (LTM EV/EBITDA & Forward P/E)
+Figure 20 | chart_28_dcf_sensitivity_heatmap.png         | DCF 5×5 Sensitivity Heatmap (WACC vs. Terminal Growth Rate g) [CORE PRIORITY]
+Figure 21 | chart_32_valuation_football_field.png        | Multi-Methodology Valuation Football Field ($190.00 Target vs. $198.48 Current) [CORE PRIORITY]
+-----------------------------------------------------------------------------------------------
+OMISSIONS LOG (No-Fabrication Rule):
+- Cohort retention / SaaS ARR / unit-economics charts omitted: RTX is an industrial aerospace & defense prime contractor; customer-cohort SaaS metrics are not applicable/disclosed in SEC filings.
+- Precedent M&A transactions chart omitted: M&A is assigned 0% valuation weight due to RTX's $301.5B EV and sovereign antitrust barriers.

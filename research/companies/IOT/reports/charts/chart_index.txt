@@ -1,0 +1,31 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Samsara Inc. (NYSE: IOT) — Chart Index (Report Date: 2026-11-30 | Market Close: 2026-11-27)
+Total Charts Generated: 22 (300 DPI PNG)
+===============================================================================================
+chart_01_stock_price_performance.png             | Figure 1: Samsara Inc. (NYSE: IOT) — 1-Year Daily Stock Price, Moving Averages & 12M Target
+chart_02_relative_performance_indexed.png        | Figure 2: 3-Year Relative Performance — IOT vs. S&P 500 & IGV Software ETF
+chart_03_revenue_by_product_stacked_area.png     | Figure 3: Revenue Disaggregation — Subscription Platform vs. Other Revenue (FY24A–FY31E)
+chart_04_revenue_by_geography_stacked_bar.png    | Figure 4: Revenue by Geography — United States vs. International Mix (FY24A–FY31E)
+chart_05_arr_and_nnarr_trajectory.png            | Figure 5: Ending ARR, Net New ARR (NNARR) & YoY Growth Trajectory (FY24A–FY31E)
+chart_06_enterprise_customer_expansion.png       | Figure 6: $100K+ ARR Enterprise Customer Expansion & Average ARR per Account
+chart_07_quarterly_revenue_momentum.png          | Figure 7: Quarterly Revenue & YoY Growth Trajectory Including Q3 FY27 Guidance Deceleration
+chart_08_gross_margin_and_opex_leverage.png      | Figure 8: GAAP Gross Margin & Functional Operating Expense Leverage (FY24A–FY31E)
+chart_09_gaap_vs_nongaap_ebit_chasm.png          | Figure 9: The SBC Chasm — GAAP vs. Management Non-GAAP Operating Margin (FY24A–FY31E)
+chart_10_sbc_expense_and_dilution_bridge.png     | Figure 10: Stock-Based Compensation Expense & Diluted Share Count Progression (FY24A–FY31E)
+chart_11_rule_of_40_gaap_vs_nongaap.png          | Figure 11: Rule of 40 Reality Check — Management Non-GAAP vs. GAAP EBIT vs. Economic FCF ex-SBC
+chart_12_fcf_vs_economic_fcf_ex_sbc.png          | Figure 12: Cash Flow Quality — GAAP Levered FCF vs. True Economic FCF ex-SBC (FY24A–FY31E)
+chart_13_balance_sheet_liquidity_and_rpo.png     | Figure 13: Debt-Free Cash & Marketable Securities vs. Remaining Performance Obligations
+chart_14_connected_device_and_commissions_wc.png | Figure 14: Contract Accounting — Deferred Revenue vs. Capitalized Device Costs & Commissions
+chart_15_scenario_revenue_and_ebit.png           | Figure 15: Bear / Base / Bull Scenario Comparison — FY31E Scale, Margins & Blended Fair Value
+chart_16_10y_dcf_ufcf_and_pv_waterfall.png       | Figure 16: 10-Year Explicit UFCF (Zero SBC Add-Back) & EOY Present Value Profile
+chart_17_dcf_ev_to_equity_bridge.png             | Figure 17: DCF Perpetuity Enterprise-to-Equity Valuation Bridge ($19.20/sh Base)
+chart_18_peers_ev_ntm_rev_vs_growth.png          | Figure 18: Peer Valuation Regression — EV / NTM Revenue vs. LTM Revenue Growth
+chart_19_peers_margin_and_fcf_benchmark.png      | Figure 19: Peer Operating Quality Benchmark — LTM FCF Margin & GAAP EBITDA Margin
+chart_20_reverse_dcf_implied_hurdle.png          | Figure 20: Reverse DCF Diagnostic — Market-Implied FY36E Revenue & UFCF vs. Base/Bull
+chart_28_dcf_sensitivity_heatmap.png             | Figure 21: DCF Perpetuity Sensitivity Heatmap — WACC vs. Terminal Growth Rate ($/sh)
+chart_32_valuation_football_field.png            | Figure 22: Valuation Football Field — Multi-Methodology Range vs. Current ($40.12) & Target ($25.00)
+===============================================================================================
+Omission / Disclosure Notes (No-Fabrication Rule):
+- Product-line dollar revenue splits (Video-Based Safety vs. Vehicle Telematics vs. Equipment Monitoring) are not disaggregated in Samsara's Form 10-K/10-Q; chart_03 accurately presents disclosed Subscription vs. Other Revenue (Note 7).
+- Individual country revenue splits outside the U.S. are not disclosed (no single foreign country >10% of revenue); chart_04 presents disclosed U.S. vs. International revenue (Note 14).
+- Precedent M&A transactions are omitted as a valuation weight (0%) given 84.4% Class B founder super-voting control and organic strategy.

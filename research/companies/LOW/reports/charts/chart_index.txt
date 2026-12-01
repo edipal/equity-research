@@ -1,0 +1,101 @@
+LOWE'S COMPANIES, INC. (NYSE: LOW) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 22
+==========================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+  Title:       Figure 1 - Lowe's 2-Year Share Price & Relative Performance vs. HD and S&P 500
+  Description: Page 1 tearsheet stock chart showing LOW absolute price, $255 PT, and rebased total price return vs. HD & S&P 500.
+
+Figure 02 | chart_02_revenue_and_growth.png
+  Title:       Lowe's Consolidated Net Sales & YoY Growth (FY2023A–FY2030E)
+  Description: Annual consolidated revenue trajectory highlighting FY26E FBM/ADG full-year step-up and 4.2% FY25-30E CAGR.
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+  Title:       Revenue by Merchandise Division & Pro Wholesale Segment (Stacked Area, FY2023A–FY2030E)
+  Description: Core Priority Chart: Shows Retail divisions plus rapid emergence of FBM+ADG Pro Wholesale ($7.7B FY26E -> $9.6B FY30E).
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+  Title:       Revenue by Geography — United States vs. Canada (Stacked Bar, FY2023A–FY2030E)
+  Description: Core Priority Chart: Disaggregates 99.7% U.S. core revenue and 0.3% FBM Canadian branch sales.
+
+Figure 05 | chart_05_comparable_sales_and_ticket.png
+  Title:       Retail Comparable Sales Growth & Average Ticket Progression (FY2023A–FY2030E)
+  Description: Tracks recovery from FY23 (-4.7%) / FY24 (-2.7%) trough through FY26E (+0.5% guide) to normalized +3.0%-3.5% comps.
+
+Figure 06 | chart_06_pro_mix_and_branches.png
+  Title:       Complex Pro Transformation — Specialty Branches & Consolidated Pro Mix (FY23A–FY30E)
+  Description: Shows step-change from ~25% Pro mix to ~35.5% (FY26E) and ~40% (FY30E) via >540 FBM/ADG branches.
+
+Figure 07 | chart_07_margin_trajectory.png
+  Title:       Gross, GAAP EBITDA, GAAP EBIT & Adjusted EBIT Margin Trajectory (FY2023A–FY2030E)
+  Description: Highlights FY26E trough (11.1% GAAP / 11.5% Adj. EBIT) from FBM/ADG mix & $397M amort., recovering to 12.5% GAAP by FY30E.
+
+Figure 08 | chart_08_segment_margin_dissection.png
+  Title:       9M FY2026 Segment Operating Margin Dissection (Retail vs. FBM/ADG)
+  Description: Proves core Retail Home Improvement expanded +18 bps YoY to 13.17%, while consolidated drop stems from wholesale mix & $288M amort.
+
+Figure 09 | chart_09_sga_leverage_and_amortization.png
+  Title:       PPI SG&A Operating Leverage & Scheduled Acquisition Intangible Amortization (FY23A–FY30E)
+  Description: Shows SG&A leveraging -80 bps (19.2% -> 18.4%) while scheduled intangible amort. steps down from $397M (FY26E) to $323M (FY30E).
+
+Figure 10 | chart_10_eps_and_share_count.png
+  Title:       GAAP vs. Adjusted Diluted EPS & Diluted Share Count Trajectory (FY23A–FY30E)
+  Description: Illustrates EPS compounding from $11.72 (FY26E) to $18.11 (FY30E) as buybacks resume in H2 FY27E.
+
+Figure 11 | chart_11_cash_flow_and_fcf.png
+  Title:       Operating Cash Flow, CapEx & Levered Free Cash Flow (FY2023A–FY2030E)
+  Description: Demonstrates durable $7.3B-$9.8B annual FCF generation supporting dividend growth, debt paydown, and buyback resumption.
+
+Figure 12 | chart_12_capital_allocation.png
+  Title:       Capital Allocation Evolution: CapEx, Dividends, Buybacks & M&A (FY2023A–FY2030E)
+  Description: Shows shift from $6.1B FY23 buybacks -> $10.1B FY25 ADG/FBM M&A -> H2 FY27E buyback resumption ($2.5B -> $5.5B).
+
+Figure 13 | chart_13_deleveraging_trajectory.png
+  Title:       Post-FBM Deleveraging Trajectory vs. 2.75x Lease-Adjusted Debt/EBITDAR Target
+  Description: Tracks Gross Debt reduction ($39.9B FY25 -> $34.5B FY28E) and leverage declining from 3.43x to 2.59x by FY28E.
+
+Figure 14 | chart_14_debt_maturity_schedule.png
+  Title:       Senior Unsecured Debt & Term Loan Maturity Schedule (FY2026–FY2036+)
+  Description: Maps $39.8B principal maturity ladder including FY27 ($3.0B) and FY28 ($5.0B incl. $2.0B FBM Term Loan) refinancing windows.
+
+Figure 15 | chart_15_dividend_king_coverage.png
+  Title:       Dividend King Profile: Annual DPS & FCF Payout Coverage (FY2023A–FY2030E)
+  Description: Shows durable 4.5% annual dividend growth covered ~2.7x-3.3x by Levered Free Cash Flow.
+
+Figure 16 | chart_17_peer_ebitda_vs_margin_scatter.png
+  Title:       Peer Valuation Positioning: EV/EBITDA vs. EBITDA Margin (2026-11-27)
+  Description: Shows LOW in the attractive high-margin / low-multiple lower-right quadrant (14.1% margin at 12.8x vs HD 14.5% at 17.0x).
+
+Figure 17 | chart_18_peer_multiples_comparison.png
+  Title:       Peer Trading Multiples Comparison: EV/LTM EBITDA & Forward P/E (2026-11-27)
+  Description: Benchmarks LOW's 12.8x EV/EBITDA and 18.3x Forward P/E against 8 retail/building-products peers.
+
+Figure 18 | chart_19_dcf_ev_to_equity_waterfall.png
+  Title:       Base Case DCF Waterfall: Enterprise Value to Implied Equity Value ($B)
+  Description: Decomposes $171.0B implied EV ($36.7B PV UFCF + $134.3B PV TV) minus $33.8B net debt -> $137.2B Equity ($243.96/sh).
+
+Figure 19 | chart_20_scenario_valuation_comparison.png
+  Title:       Bear / Base / Bull Scenario Analysis & Probability-Weighted Expected Value
+  Description: Compares Bear ($203.37), Base ($254.87), Bull ($320.17), and Prob-Weighted ($255.05) vs. $236.46 current price.
+
+Figure 20 | chart_28_dcf_sensitivity_heatmap.png
+  Title:       DCF Sensitivity 2-Way Heatmap: Implied Share Price — WACC × Terminal Growth (g)
+  Description: Core Priority Chart: Centered 5x5 grid around Base WACC (7.96%) & g (2.50%) = $243.96/sh.
+
+Figure 21 | chart_31_online_comp_acceleration.png
+  Title:       Omnichannel Acceleration: Online Comp Lift & Total Retail Comps (FY23A–Q3 FY26A)
+  Description: Shows online comp contribution surging from +25 bps (FY23) to +215 bps (Q3 FY26), powering 6 straight positive comp quarters.
+
+Figure 22 | chart_32_valuation_football_field.png
+  Title:       Valuation Football Field Summary — Multi-Methodology Range vs. Current & Target Price
+  Description: Core Priority Chart: Synthesizes DCF Perp, DCF Exit, Comps EV/EBITDA, Comps Fwd P/E, and Blended $255 PT.
+
+==========================================================================================
+INTENTIONAL OMISSIONS (NO-FABRICATION RULE):
+- Customer cohort retention / ARR / LTV-CAC charts omitted: Lowe's is a retail home improvement &
+  building-materials distributor and does not disclose SaaS-style customer cohorts in SEC filings.
+- Private funding / cap-table charts omitted: Publicly traded since 1961 (NYSE: LOW).
+- Precedent M&A valuation bar omitted from target weighting (0% weight): Takeover of a $167B EV
+  Fortune 100 retailer is not an active catalyst.

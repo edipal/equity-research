@@ -1,0 +1,626 @@
+
+======================================================================
+A. CASH FLOW STATEMENT (FY23-25)
+======================================================================
+--- HIT L5853: Group Cash Flow Statement ---
+   5852: British American Tobacco p.l.c. Form 20-F 2025
+   5853: Group Cash Flow Statement
+   5854: For the years ended 31 December
+   5855: Notes | 2025 £m | 2024 £m | 2023 £m
+   5856: Profit/(loss) for the year | 7,765 | 3,181 | ( 14,189 )
+   5857: Taxation on ordinary activities | 2,094 | 357 | ( 2,872 )
+   5858: Share of post-tax results of associates and joint ventures | ( 1,681 ) | ( 1,900 ) | ( 585 )
+   5859: Net finance costs | 1,819 | 1,098 | 1,895
+   5860: Profit/(loss) from operations | 9,997 | 2,736 | ( 15,751 )
+   5861: Adjustments for
+   5862: – depreciation, amortisation and impairment costs | 4 | 2,547 | 3,101 | 28,614
+   5863: – decrease in inventories | 112 | 35 | 265
+   5864: – increase in trade and other receivables | ( 295 ) | ( 269 ) | ( 487 )
+   5865: – decrease in Master Settlement Agreement payable | 6 | ( 79 ) | ( 294 ) | ( 287 )
+   5866: – (decrease)/increase in trade and other payables | ( 207 ) | 58 | 640
+   5867: – decrease in net retirement benefit liabilities | ( 31 ) | ( 76 ) | ( 111 )
+   5868: – (decrease)/increase in other provisions for liabilities | 24 | ( 3,409 ) | 6,322 | ( 489 )
+   5869: – other non-cash items | 264 | ( 40 ) | 436
+   5870: Cash generated from operating activities | 8,899 | 11,573 | 12,830
+   5871: Dividends received from associates | 369 | 406 | 506
+   5872: Tax paid | ( 2,926 ) | ( 1,854 ) | ( 2,622 )
+   5873: Net cash generated from operating activities | 6,342 | 10,125 | 10,714
+   5874: Cash flows from investing activities
+   5875: Interest received | 201 | 187 | 145
+   5876: Dividends received | 1 | — | —
+   5877: Purchases of property, plant and equipment | ( 551 ) | ( 486 ) | ( 460 )
+   5878: Proceeds on disposal of property, plant and equipment | 37 | 145 | 54
+   5879: Purchases of intangibles | ( 153 ) | ( 122 ) | ( 141 )
+   5880: Proceeds on disposals of intangibles | 31 | 39 | 27
+   5881: Purchases of investments | 18 | ( 54 ) | ( 216 ) | ( 448 )
+   5882: Proceeds on disposals of investments | 18 | 848 | 299 | 405
+   5883: Investment in associates and acquisitions of other subsidiaries net of cash acquired | ( 29 ) | ( 48 ) | ( 37 )
+   5884: Proceeds from disposal of shares in associate, net of tax | 1,052 | 1,577 | —
+   5885: Disposal of subsidiary, net of cash disposed of | 27(d) | 4 | — | 159
+   5886: Net cash generated from/(used in) investing activities | 1,387 | 1,375 | ( 296 )
+   5887: Cash flows from financing activities
+   5888: Interest paid on borrowings and financing related activities | ( 1,631 ) | ( 1,703 ) | ( 1,682 )
+   5889: Interest element of lease liabilities | ( 40 ) | ( 37 ) | ( 30 )
+   5890: Capital element of lease liabilities | ( 177 ) | ( 165 ) | ( 162 )
+   5891: Proceeds from increases in and new borrowings | 3,814 | 2,404 | 5,134
+   5892: Reductions in and repayments of borrowings | ( 3,932 ) | ( 4,826 ) | ( 6,769 )
+   5893: Outflows relating to derivative financial instruments | ( 380 ) | ( 128 ) | ( 480 )
+   5894: Purchases of own shares - share buy-back programme | 22(c) | ( 1,112 ) | ( 698 ) | —
+   5895: Purchases of own shares held in employee share ownership trusts | 22(c) | ( 61 ) | ( 94 ) | ( 110 )
+   5896: Proceeds from the issue of perpetual hybrid bonds, net of issuance costs | 22(d) | 1,050 | — | —
+   5897: Redemption of perpetual hybrid bonds, net of costs | 22(d) | ( 883 ) | — | —
+   5898: Coupon paid on perpetual hybrid bonds | ( 54 ) | ( 56 ) | ( 59 )
+   5899: Dividends paid to owners of the parent | ( 5,238 ) | ( 5,213 ) | ( 5,055 )
+   5900: Investments in relation to non-controlling interests | 30 | ( 19 ) | — | —
+   5901: Dividends paid to non-controlling interests | ( 100 ) | ( 121 ) | ( 105 )
+   5902: Other | 1 | 5 | 4
+   5903: Net cash used in financing activities | ( 8,762 ) | ( 10,632 ) | ( 9,314 )
+   5904: Net cash flows (used in)/generated from operating, investing and financing activities | ( 1,033 ) | 868 | 1,104
+   5905: Transferred (to)/from held-for-sale * | ( 208 ) | — | 368
+   5906: Differences on exchange | ( 76 ) | ( 281 ) | ( 292 )
+   5907: (Decrease)/increase in net cash and cash equivalents in the year | ( 1,317 ) | 587 | 1,180
+   5908: Net cash and cash equivalents at 1 January | 5,104 | 4,517 | 3,337
+   5909: Net cash and cash equivalents at 31 December | 21 | 3,787 | 5,104 | 4,517
+   5910: Note:
+   5911: * Included in the transferred from held-for-sale in 2023 is £ 102 million of foreign exchange loss due to the devaluation of the Russian ruble, as explained in note 27(d)(ii) .
+   5912: The accompanying notes are an integral part of these consolidated financial statements.
+
+======================================================================
+B. SEGMENTAL REV & PROFIT (FY23-25)
+======================================================================
+--- HIT L6373: Revenue is based on location of sale | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2 ---
+   6372: United Kingdom | All foreign countries | Group
+   6373: Revenue is based on location of sale | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m
+   6374: External revenue | 268 | 254 | 255 | 25,342 | 25,613 | 27,028 | 25,610 | 25,867 | 27,283
+   6375: United Kingdom | All foreign countries | Group
+   6376: 2025 £m | 2024 £m | 2025 £m | 2024 £m | 2025 £m | 2024 £m
+   6377: Intangible assets | 442 | 417 | 86,492 | 93,859 | 86,934 | 94,276
+   6378: Property, plant and equipment | 272 | 265 | 4,211 | 4,114 | 4,483 | 4,379
+   6379: Investments in associates and joint ventures | — | — | 1,521 | 1,902 | 1,521 | 1,902
+   6380: The consolidated results of the Reynolds Group operating in the U.S. met the criteria for separate disclosure under the requirements of IFRS 8 Operating
+   6381: Segments . Revenue arising from the operations of the Reynolds Group, inclusive of the sales made to fellow Group companies, in 2025 , 2024 and 2023 , was
+   6382: £ 11,649 million , £ 11,302 million and £ 11,985 million , respectively. The majority of sales are to customers based in the U.S. Non-current assets attributable
+   6383: to the operations of the Reynolds Group were £ 78,442 million ( 2024 : £ 85,843 million ).
+   6384: The main acquisitions comprising the goodwill balance of £ 38,917 million ( 2024 : £ 41,129 million ), included in intangible assets, are provided in note 12 .
+   6385: Included in investments in associates and joint ventures are amounts of £ 1,348 million ( 2024 : £ 1,762 million ) attributable to the investment in ITC Ltd.
+   6386: Further information is provided in notes 9 and 14 .
+   6387: 3 Employee benefit costs
+   6388: Note | 2025 £m | 2024 £m | 2023 £m
+   6389: Wages and salaries | 2,629 | 2,424 | 2,263
+   6390: Social security costs | 240 | 218 | 219
+   6391: Other pension and retirement benefit costs | 15 | 166 | 115 | 108
+   6392: Share-based payments - equity and cash-settled | 28 | 90 | 74 | 74
+   6393: 3,125 | 2,831 | 2,664
+   6394: In 2025, included within employee benefit costs are expenses in relation to the Group’s restructuring initiatives of £ 26 million , as explained in note 7 , and an
+   6395: adjusting charge of £ 28 million representing a premium on a buy-out transaction in the UK, as explained in note 15 .
+   6396: In 2023, included within employee benefits costs is a credit of £ 26 million in relation to the Group’s restructuring initiatives, as explained in note 7 .
+   6397: 4 Depreciation, amortisation and impairment costs
+   6398: 2025 £m | 2024 £m | 2023 £m
+   6399: Intangibles – amortisation and impairment of trademarks and similar intangibles | 1,610 | 2,298 | 23,232
+   6400: – amortisation and impairment of computer software | 116 | 129 | 125
+   6401: – impairment of goodwill | 277 | 39 | 4,614
+   6402: Property, plant and equipment - depreciation and impairment | 544 | 635 | 643
+   6403: 2,547 | 3,101 | 28,614
+   6404: Enumerated below are movements in costs that have impacted depreciation, amortisation and impairment in 2025 , 2024 and 2023 . These include changes in
+   6405: the Group's underlying business performance, as well as impact of adjusting items, as defined in note 1 .
+   6406: Intangibles – amortisation and impairment of trademarks and similar intangibles
+   6407: Acquisitions have resulted in the capitalisation of trademarks and similar intangibles, including those which are amortised over their expected useful lives,
+   6408: which do not exceed 30 years . As mentioned in note 12 , the amortisation and impairment of these acquired trademarks and similar intangibles are charged to
+   6409: the income statement of which the adjusting element is £ 1,584 million ( 2024 : £ 2,279 million ; 2023 : £ 23,202 million ).
+   6410: Impairment of goodwill
+   6411: The impairment of goodwill is charged to the income statement as adjusting.
+   6412: 118
+   6413: British American Tobacco p.l.c. Form 20-F 2025
+   6414: The Group impaired £ 277 million of goodwill in Canada, Peru and Malaysia during 2025 and £ 39 million of goodwill in Malaysia during 2024, as explained
+   6415: in notes 12(e)(v) and 12(e)(vii) .
+   6416: During 2023, the Group impaired £ 4,614 million of goodwill in the U.S., South Africa and Peru.
+   6417: Property, plant and equipment – depreciation and impairment
+   6418: The following items are included within depreciation and impairment of property, plant and equipment:
+   6419: – In 2025, restructuring and related depreciation costs were a net charge of £ 19 million , including a charge of £ 21 million in relation to the Dhaka factory
+   6420: closure and a charge of £ 14 million for accelerated depreciation in relation to the Heidelberg factory in South Africa, which is proposed to be closed in
+   6421: 2026. This was partially offset by the reversal of part of the impairment for machinery in Reynolds American companies recognised in 2023 as it was
+   6422: determined a portion of the machinery that was impaired would be put back into production as a result of manufacturing footprint changes. The value of
+   6423: this reversal was £ 16 million . All items have been treated as adjusting items, as mentioned in note 7.
+   6424: – In 2024, an impairment charge of £ 75 million in respect of the Group's head office in London, as well as a £ 74 million impairment charge of fixed assets
+   6425: in relation to the Group's intention to seek an orderly exit from Cuba , were recognised. These have been treated as an adjusting item.
+   6426: – In 2023, restructuring related depreciation and impairment costs were a net charge of £ 39 million . It included an impairment of £ 46 million for machinery
+   6427: in Reynolds American Companies due to the adverse impact from macro-economic headwinds and industry volume declines in the U.S. , which was
+--- HIT L7832: 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m ---
+   7831: Pension schemes | Healthcare schemes | Total
+   7832: 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m | 2025 £m | 2024 £m | 2023 £m
+   7833: Unrecognised funded scheme surpluses at 1 January | ( 56 ) | ( 40 ) | ( 60 ) | — | — | — | ( 56 ) | ( 40 ) | ( 60 )
+   7834: Differences on exchange | 2 | 1 | — | — | — | — | 2 | 1 | —
+   7835: Interest on unrecognised funded scheme surpluses | ( 3 ) | ( 3 ) | ( 4 ) | — | — | — | ( 3 ) | ( 3 ) | ( 4 )
+   7836: Movement in year (note 22 ) | ( 67 ) | ( 14 ) | 24 | — | — | — | ( 67 ) | ( 14 ) | 24
+   7837: Unrecognised funded scheme surpluses at 31 December | ( 124 ) | ( 56 ) | ( 40 ) | — | — | — | ( 124 ) | ( 56 ) | ( 40 )
+   7838: The principal actuarial assumptions (weighted to reflect individual scheme differences) used in the following territories are shown below. In both years,
+   7839: discount rates are determined by reference to normal yields on high quality corporate bonds at the balance sheet date.
+   7840: 2025 | 2024
+   7841: U.S. | UK | Germany | Canada | Netherlands | Switzerland | U.S. | UK | Germany | Canada | Netherlands | Switzerland
+   7842: Rate of increase in salaries (%) | 3.4 | Nil | 2.8 | 2.5 | 2.0 | 2.0 | 3.3 | Nil | 2.8 | 2.5 | 2.0 | 2.0
+   7843: Rate of increase in pensions in payment (%) | 2.5 | 3.0 | 2.0 | Nil | 2.0 | — | 2.4 | 3.2 | 2.2 | Nil | 2.1 | Nil
+   7844: Rate of increase in deferred pensions (%) | 0.1 | 2.4 | 2.0 | Nil | 2.0 | — | 0.1 | 2.8 | 2.2 | Nil | 2.1 | —
+   7845: Discount rate (%) | 5.3 | 5.5 | 4.1 | 4.7 | 4.1 | 1.2 | 5.6 | 5.5 | 3.5 | 4.6 | 3.5 | 0.9
+   7846: General inflation (%) | 2.5 | 3.0 | 2.0 | 2.0 | 2.0 | 1.1 | 2.5 | 3.2 | 2.2 | 2.0 | 2.0 | 1.1
+   7847: 2025 | 2024
+   7848: U.S. | UK | Germany | Canada | Netherlands | Switzerland | U.S. | UK | Germany | Canada | Netherlands | Switzerland
+   7849: Weighted average duration of liabilities (years) | 9.6 | 11.2 | 10.2 | 9.0 | 12.5 | 10.5 | 9.6 | 11.4 | 10.6 | 9.0 | 13.6 | 10.9
+   7850: For healthcare inflation in the U.S., the assumption is 7.0 % for 2025 ( 2024 : 7.0 % ) and in Canada, the assumption is 5.0 % ( 2024 : 5.0 % ).
+   7851: Mortality assumptions are subject to regular review. The principal schemes used the following tables:
+   7852: U.S. | Pri-2012 mortality table without collar or amount adjustments projected with MP-2021 generational projection. For retirees in former PEP portion of RAPP, RP-2006 mortality table with white collar adjustments projected with MP-2021 generational
+   7853: UK | S3PA (YOB) with the CMI (2024) improvement model (smoothing parameter of 7) and 15% weighting to the 2022 and 2023 data with a 1.25% long-term improvement rate ( 2024 : S3NA (YOB) with the CMI (2023) improvement model (smoothing parameter of 7) 
+   7854: Germany | RT Heubeck 2018 G (both years)
+   7855: Canada | CPM-2014 Private Table (both years)
+   7856: Netherlands | AG Prognosetafel 2024 (both years)
+   7857: Switzerland | LPP/BVG 2020 base table with CMI projection factors for mortality improvements with a 1.5% long-term improvement rate (both years)
+   7858: 146
+   7859: British American Tobacco p.l.c. Form 20-F 2025
+   7860: Based on the above, the weighted average life expectancy, in years, for mortality tables used to determine benefit obligations is as follows:
+   7861: U.S. | UK | Germany | Canada | Netherlands | Switzerland
+   7862: Male | Female | Male | Female | Male | Female | Male | Female | Male | Female | Male | Female
+   7863: 31 December 2025
+   7864: Member age 65 (current life expectancy) | 22.3 | 23.8 | 22.9 | 24.2 | 20.9 | 24.3 | 22.2 | 24.5 | 21.1 | 24.8 | 22.2 | 24.0
+   7865: Member age 45 (life expectancy at age 65) | 22.4 | 24.3 | 24.4 | 26.2 | 23.6 | 26.5 | 23.2 | 25.4 | 23.3 | 26.6 | 24.2 | 25.9
+   7866: 31 December 2024
+   7867: Member age 65 (current life expectancy) | 22.2 | 23.7 | 22.6 | 24.1 | 20.8 | 24.2 | 22.1 | 24.5 | 21.0 | 24.7 | 22.1 | 23.9
+   7868: Member age 45 (life expectancy at age 65) | 22.3 | 24.2 | 24.1 | 26.1 | 22.5 | 26.4 | 23.1 | 25.4 | 23.2 | 26.5 | 24.1 | 25.8
+   7869: For the remaining territories, typical assumptions are that real salary increases will be from 0 % to 12.0 % ( 2024 : 0 % to 9.8 % ) per annum and discount rates
+   7870: will be from 0 % to 9.5 % ( 2024 : 0 % to 8.7 % ) above inflation. Pension increases, where allowed for, are generally assumed to be in line with inflation.
+   7871: Assumptions of life expectancy are in line with best practice in each territory. For countries where there is not a deep market in such corporate bonds, the
+   7872: yield on government bonds is used.
+   7873: The valuation of retirement benefit schemes involves judgements about uncertain future events. Sensitivities in respect of the key assumptions used to
+   7874: measure the principal pension schemes as at 31 December 2025 are set out below. These sensitivities show the hypothetical impact of a change in each of the
+   7875: listed assumptions in isolation, with the exception of the sensitivity to inflation which incorporates the impact of certain correlating assumptions such as
+   7876: salary increases and pension increases. While each of these sensitivities holds all other assumptions constant, in practice such assumptions rarely change in
+   7877: isolation, while asset values also change, and the impacts may offset to some extent.
+   7878: 1 year increase £m | 1 year decrease £m | percentage increase £m | percentage decrease £m
+   7879: Average life expectancy – increase/(decrease) of scheme liabilities | 109 | ( 110 )
+   7880: Rate of inflation (+/- 25 bps ) – increase/(decrease) of scheme liabilities | 75 | ( 72 )
+   7881: Discount rate (+/- 50 bps ) – (decrease)/increase of scheme liabilities | ( 252 ) | 274
+   7882: A one percent increase in healthcare inflation would increase healthcare scheme liabilities by £ 17 million , and a one percent decrease would decrease
+   7883: liabilities by £ 14 million . The income statement effect of this change in assumption is not material.
+   7884: 147
+   7885: British American Tobacco p.l.c. Form 20-F 2025
+   7886: 16 Deferred tax
+
+======================================================================
+C. CATEGORY CONTRIBUTION & ADJ OP PROFIT (FY23-25)
+======================================================================
+--- HIT L2440: Italy), Vapour (which became profitable on a category contribution basis) and a reduction in losses in HP driven by reso ---
+   2439: The increase was also due an improved financial performance across our New Categories; notably in Modern Oral (driven by Sweden, Switzerland and
+   2440: Italy), Vapour (which became profitable on a category contribution basis) and a reduction in losses in HP driven by resource allocation.
+   2441: At constant rates of exchange, adjusted profit from operations was up 1.7% in 2025 .
+   2442: Included within the Region’s adjusted profit from operations was £308 million ( 2024 : £520 million ) related to the Canadian business, excl uding New
+   2443: Categories.
+   2444: APMEA
+   2445: Top M arkets :
+   2446: Cigarettes: Japan and Pakistan
+   2447: HP: Japan and South Korea
+   2448: Volume (units)
+   2449: 2025 | vs 2024 | 2024
+   2450: New Categories:
+   2451: Vapour (units mn) | 32 | -38.2 % | 53
+   2452: HP (sticks bn) | 12 | -3.9 % | 13
+   2453: Modern Oral (pouches bn) | 1.2 | +24.7 % | 1.0
+   2454: Traditional Oral (stick eq bn) | — | 0.0 % | 0.0
+   2455: Cigarettes (bn sticks) | 195 | -11.6 % | 220
+   2456: Other (bn sticks eq) * | 1 | -26.9 % | 2
+   2457: Total Combustibles | 196 | -11.7 % | 222
+   2458: Note:
+   2459: * Other combustibles includes MYO/RYO.
+   2460: 37
+   2461: British American Tobacco p.l.c. Form 20-F 2025
+   2462: Revenue (£m)
+   2463: 2025 | vs 2024 | 2025 | 2025 | vs 2024 (adj at cc) | 2024
+   2464: Reported | % | FX | at CC | % | Reported
+   2465: New Categories:
+   2466: Vapour | 65 | -41.2 % | 3 | 69 | -39.4 % | 112
+   2467: HP | 444 | -7.0 % | 12 | 465 | -3.8 % | 478
+   2468: Modern Oral | 48 | +39.8 % | 1 | 47 | +44.2 % | 34
+   2469: Total New Categories | 557 | -10.6 % | 16 | 581 | -7.6 % | 624
+   2470: Traditional Oral | — | 0.0 % | — | — | 0.0 % | —
+   2471: Total Smokeless | 557 | -10.6 % | 16 | 581 | -7.6 % | 624
+   2472: Combustibles | 4,009 | -11.9 % | 177 | 4,199 | -8.3 % | 4,552
+   2473: Other | 201 | +16.3 % | 12 | 209 | +23.7 % | 172
+   2474: Revenue | 4,767 | -10.9 % | 205 | 4,989 | -7.2 % | 5,348
+   2475: % of smokeless | 11.7% | Flat | 11.7%
+   2476: Revenue
+   2477: In 2025, revenue declined 10.9% to £4,767 million .
+   2478: Translational foreign exchange was a headwind of 3.7% .
+   2479: On a constant currency basis, which we believe reflects the operational performance, revenue was down 7.2% . This was largely driven by:
+   2480: Combustibles
+   2481: Revenue was down 11.9% to £4,009 million . On a constant currency basis, revenue declined 8.3% , largely due to the regulatory and fiscal challenges
+   2482: impacting combustibles in Australia and Bangladesh, partly offset by higher combustibles revenue in Nigeria, Indonesia and Pakistan .
+   2483: Our combustibles value share declined 40 bps in 2025 with volume share down 40 bps as volume share gains in Pakistan were more than offset by reductions
+   2484: in Japan.
+--- HIT L3512: continues to deliver profitable growth, on a category contribution basis . Category Contribution reflects the marginal c ---
+   3511: Prioritising where and which products to focus on within the largest profit pools guides our resource allocation decisions. Our New Categories business
+   3512: continues to deliver profitable growth, on a category contribution basis . Category Contribution reflects the marginal contribution of the categories to the
+   3513: Group’s financial performance. This measure includes all attributable revenue and costs.
+   3514: We strive to continue to profitably and responsibly manage our transition away from combustibles, generating funds to further invest in our transformation
+   3515: and deliver sustainable profit growth and cash flow over the long-term.
+   3516: In order to achieve this, our refined strategic pillars will act as our executional compass, and we will measure performance using KPIs to track our journey.
+   3517: A product transformation programme is underway to enable a simpler and rationalised product portfolio to enable adjusted gross margin growth.
+   3518: As part of this, we continue to refine the number of tobacco leaf grades, blends, cigarette formats and stock keeping units (SKUs) in our portfolio.
+   3519: To deliver category contribution growth, we will focus on marketing spend optimisation and on simplifying our combustibles portfolio to enable the delivery of
+   3520: a managed combustibles transition.
+   3521: Building a Sustainable Future for Our Stakeholders
+   3522: Building a Sustainable Future is about seeking to actively migrate smokers – who would otherwise continue to smoke – away from cigarettes and to
+   3523: smokeless alternatives sustainably, responsibly and with integrity.
+   3524: BAT’s vision is to Build a Smokeless World. As we transition to A Better Tomorrow™, we are committed to doing so responsibly – by reducing our reliance
+   3525: on natural resources, managing our environmental impact and respecting human rights across our business operations and supply chain. Through these actions,
+   3526: we are enhancing business resilience and positioning BAT for enduring success in a rapidly evolving landscape. At the same time, we strive to create meaningful
+   3527: impact in the communities where we operate and empower our people to drive positive change. Our sustainability strategy is anchored in four interconnected
+   3528: impact areas - Climate, Nature, Circularity, and Communities - beyond Tobacco Harm Reduction. By focusing on these impact areas, we aim to mitigate risks,
+   3529: strengthen resilience, and create positive value across our value chain. As our 2025 targets reach maturity, we have set four clear targets under each strategic pillar
+   3530: to guide our efforts through 2030 and beyond. These targets enable us to proactively manage sustainability impacts, regulatory changes, and evolving stakeholder
+   3531: expectations. Action plans are already underway, and we are committed to tracking and transparently sharing our progress as our transformation continues. Our
+   3532: 55
+   3533: British American Tobacco p.l.c. Form 20-F 2025
+   3534: achievements to date, including significant reductions in GHG emissions, water use and waste, and value chain collaboration demonstrate our commitment to
+   3535: deliver.
+   3536: As we continue working towards reducing the health impact of our products and further embedding sustainability in our business, we seek to drive growth,
+   3537: create shared value and build a stronger, more resilient BAT.
+   3538: Our THR Approach
+   3539: We aim to provide smokers – who would otherwise continue to smoke – with a choice of Smokeless products that deliver similar satisfaction to cigarettes in
+   3540: their nicotine delivery, use, and sensorial experience. For example, while we are clear that our New Category products (excluding certain products within the
+   3541: Modern Oral category) are not cessation products and are not marketed as such, some independent studies suggest that vapour products are more successful
+   3542: than nicotine replacement therapy in helping people stop smoking 2 by providing a satisfactory alternative.
+   3543: With four global categories of reduced-risk *† products: Heated Products, Vapour Products, Oral Tobacco Products and Modern Oral Products, significant
+   3544: progress has been made. It is estimated that there are now more than 115 million 3 consumers of Smokeless products globally. The latest estimate of the
+   3545: global number of vapour product consumers alone is over 86 million 4 .
+   3546: Stakeholders increasingly expect us to demonstrate that we are a purpose-driven business, and to continue to make progress towards our ambition to Build a
+   3547: Smokeless World.
+   3548: Demonstrating the reduced-risk *† status of Smokeless products, compared to smoking, can only be done with robust science. Every year we invest significantly to
+   3549: find innovative ways to contribute to THR.
+   3550: We use various analytical and pre-clinical techniques, specialised laboratory technology and expertise to test our products, and aim to ensure they meet high
+   3551: quality standards. This is complemented by collaborations with global external researchers, and clinical research organisations, who bring
+   3552: independent, specialist expertise that enhance our internal capabilities.
+   3553: We are always innovating, experimenting, and delivering new THR solutions. This is why our Science and Product Innovation are so important,
+   3554: accelerating pioneering approaches to our Smokeless products.
+   3555: THR substantiation
+   3556: As most smokeless alternatives are relatively new to the market, they lack long-term epidemiological data that could show their overall impact on public
+
+======================================================================
+D. NOTE 14 ASSOCIATES & ITC LIMITED
+======================================================================
+--- HIT L7465: 14 Investments in associates and joint ventures ---
+   7464: British American Tobacco p.l.c. Form 20-F 2025
+   7465: 14 Investments in associates and joint ventures
+   7466: 2025 £m | 2024 £m
+   7467: 1 January | 1,902 | 1,970
+   7468: Total comprehensive income (note 9 ) | 646 | 559
+   7469: Dividends | ( 386 ) | ( 447 )
+   7470: Additions (note 27(b)(ii) ) | 34 | 48
+   7471: Disposals (note 27(b)(i) ) | ( 167 ) | ( 227 )
+   7472: Changes in associate’s business undertakings – demerger of ITC Hotels | ( 533 ) | —
+   7473: Other equity movements | 25 | ( 1 )
+   7474: 31 December | 1,521 | 1,902
+   7475: Non-current assets | 947 | 1,230
+   7476: Current assets | 1,056 | 1,205
+   7477: Non-current liabilities | ( 98 ) | ( 97 )
+   7478: Current liabilities | ( 384 ) | ( 436 )
+   7479: 1,521 | 1,902
+   7480: ITC Ltd. (Group’s share of the market value is £ 9,558 million ( 2024 : £ 14,357 million)) | 1,348 | 1,762
+   7481: Other listed associates (Group’s share of the market value is £ 184 million ( 2024 : £ 224 million)) | 127 | 98
+   7482: Unlisted associates | 46 | 42
+   7483: 1,521 | 1,902
+   7484: The principal associate undertaking of the Group is ITC Ltd. (ITC). Included within the dividends amount of £ 386 million ( 2024 : £ 447 million ) are £ 376
+   7485: million ( 2024 : £ 434 million ) attributable to dividends declared by ITC.
+   7486: ITC Ltd.
+   7487: ITC is an Indian conglomerate based in Kolkata with interests in cigarettes, paper and packaging, agri-business, other fast-moving goods (e.g. confectionery,
+   7488: branded apparel, personal care, stationery and safety matches) and, up until the date of demerger (as described below), hotels. BAT’s interest in ITC is 22.91 % .
+   7489: ITC prepares accounts on a quarterly basis with a 31 March year-end. As permitted by IAS 28 Investments in associates and joint ventures , results up to 30
+   7490: September 2025 have been used in applying the equity method. This is driven by the availability of information at the half-year, to be consistent with the treatment in
+   7491: the Group’s interim accounts. Any further information available after the date used for reporting purposes is reviewed and any material items adjusted for in the final
+   7492: results. The latest published information available is at 31 December 2025 .
+   7493: 2025 £m | 2024 £m
+   7494: Non-current assets | 3,605 | 4,456
+   7495: Current assets | 3,872 | 4,152
+   7496: Non-current liabilities | ( 304 ) | ( 306 )
+   7497: Current liabilities | ( 1,287 ) | ( 1,376 )
+   7498: 5,886 | 6,926
+   7499: Group’s share of ITC Ltd. ( 2025 : 22.91 %; 2024 : 25.45 %) | 1,348 | 1,762
+   7500: On 28 May 2025, the Group announced the divestment of 313,000,000 ordinary shares held in ITC, representing 10 % of the Group's equity stake (the
+   7501: equivalent of 2.5 % of ITC's ordinary shares). Refer to note 27(b)(i) for further details.
+   7502: On 13 March 2024, the Group announced the divestment of 436,851,457 ordinary shares held in ITC, representing 12 % of the Group's equity stake (the
+   7503: equivalent of 3.5 % of ITC's ordinary shares). Refer to note 27(b)(i) for further details.
+   7504: On 24 July 2023, ITC announced a proposed demerger of its ‘Hotels Business’ under a scheme of arrangement by which 60 % of the newly incorporated
+   7505: entity would be held directly by ITC's shareholders proportionate to their shareholding in ITC. In January 2025, ITC Hotels Limited (ITC Hotels) was listed
+   7506: and commenced trading on the National Stock Exchange of India (NSE) and Bombay Stock Exchange (BSE). The Group’s direct stake in ITC Hotels was
+   7507: 15 % at that time and was recognised as an investment held at fair value (refer to note 18 ).
+   7508: Organigram Global Inc.
+   7509: On 11 March 2021, the Group announced a strategic collaboration agreement with Organigram Inc., a wholly owned subsidiary of publicly traded
+   7510: Organigram Global Inc. (collectively, Organigram). Under the terms of the transaction, a Group subsidiary acquired a 19.90 % equity stake in Organigram
+   7511: Global Inc. (listed on both the Nasdaq and Toronto Stock Exchange under the symbol ‘OGI’) to become its largest shareholder. Due to subsequent
+   7512: acquisitions carried out by Organigram and the Group’s additional investments, referred to below, the Group’s effective interest in Organigram for equity
+   7513: accounting purposes at the end of 2025 was 36.77 % ( 2024 : 35.09 % ) o f which common shares accounted for 26.90 % ( 2024 : 27.82 % ) and preferred shares for
+   7514: 9.87 % ( 2024 : 7.27 % ). Organigram prepares accounts on a quarterly basis with a 30 September year-end. As permitted by IAS 28, results up to 30 September
+   7515: 2025 have been used in applying the equity method.
+   7516: No impairment has been recognised during the year and the carrying value of this investment as at 31 December 2025 was £ 94 million ( 2024 : £ 65 million ).
+   7517: Management will continue to monitor the carrying value, in line with IAS 36, over the course of future periods.
+   7518: In November 2023, the Group announced the signing of an agreement for a further investment in Organigram. At 31 December 2023, the proposed
+   7519: investment of CAD$ 125 million ( £ 74 million ) was subject to customary conditions, including necessary approvals by the shareholders of Organigram, which
+   7520: was given on 18 January 2024. On 24 January 2024, BAT made the first tranche investment of CAD$ 42 million ( £ 24 million ) acquiring a further 12,893,175
+   7521: common shares of Organigram at a price of CAD$ 3.22 per share. On 30 August 2024, BAT made the second tranche investment of CAD$ 42 million
+   7522: ( £ 24 million ) acquiring a further 4,429,740 common shares and 8,463,435 preferred shares of Organigram at a price of CAD$ 3.22 per share. Goodwill of
+   7523: £ 5 million was recognised following these investments which has been recognised net of fair value of the embedded derivative in relation to the investment
+   7524: agreement. On 28 February 2025, the Group made the third and final tranche investment in Organigram for CAD$ 42 million ( £ 23 million ) subscribing for
+   7525: 140
+   7526: British American Tobacco p.l.c. Form 20-F 2025
+   7527: 7,562,447 common shares and 5,330,728 preferred shares at the same price as the previous two tranches. Under the terms of the agreement, the Group’s
+   7528: voting rights are restricted to 30 % .
+   7529: Charlotte’s Web Holdings Inc.
+
+======================================================================
+E. NOTE 23 BORROWINGS & MATURITY & LEASES
+======================================================================
+--- HIT L8473: 23 Borrowings ---
+   8472: British American Tobacco p.l.c. Form 20-F 2025
+   8473: 23 Borrowings
+   8474: Currency | Maturity dates | Interest rates | 2025 £m | 2024 £m
+   8475: Eurobonds | Euro | 2027 to 2045 | 1.3 % to 5.4 % | 4,931 | 5,236
+   8476: UK sterling | 2026 to 2055 | 2.3 % to 6.0 % | 1,993 | 2,291
+   8477: Swiss franc | 2026 | 1.4 % | 236 | 221
+   8478: Bonds issued pursuant to rules under the U.S. Securities Act (as amended) | US dollar | 2026 to 2055 | 1.7 % to 8.1 % | 26,655 | 28,268
+   8479: Bonds and notes | 33,815 | 36,016
+   8480: Bank loans | 689 | 211
+   8481: Bank overdrafts | 37 | 138
+   8482: Lease liabilities | 529 | 585
+   8483: 35,070 | 36,950
+   8484: Perpetual hybrid bonds issued by the Group have been classified as equity (note 22(d) ) and are therefore excluded from borrowings.
+   8485: Current borrowings per the balance sheet include interest payable of £ 571 million at 31 December 2025 ( 2024 : £ 565 million ). Included within borrowings
+   8486: are £ 7,844 million ( 2024 : £ 8,750 million ) of borrowings subject to fair value hedges where their amortised cost has been decreased by £ 44 million ( 2024 :
+   8487: £ 215 million decrease).
+   8488: The fair value of borrowings is estimated to be £ 33,717 million ( 2024 : £ 34,596 million ) of which £ 32,462 million ( 2024 : £ 33,663 million ) has been
+   8489: calculated using quoted market prices and is within level 1 of the fair value hierarchy and £ 1,255 million ( 2024 : £ 933 million ) has been calculated based on
+   8490: discounted cash flow analysis and is within level 3 of the fair value hierarchy.
+   8491: Amounts secured on Group assets including property, plant and equipment, inventory and receivables as at 31 December 2025 are nil ( 2024 : nil ). The
+   8492: majority of lease liabilities are secured against the associated assets.
+   8493: Borrowings are repayable as follows:
+   8494: Per balance sheet | Contractual gross maturities
+   8495: 2025 £m | 2024 £m | 2025 £m | 2024 £m
+   8496: Within one year | 3,362 | 4,312 | 4,246 | 5,276
+   8497: Between one and two years | 2,973 | 2,644 | 4,444 | 4,084
+   8498: Between two and three years | 3,813 | 3,012 | 5,103 | 4,522
+   8499: Between three and four years | 1,695 | 3,435 | 2,879 | 4,695
+   8500: Between four and five years | 2,647 | 1,725 | 3,749 | 2,899
+   8501: Beyond five years | 20,580 | 21,822 | 30,225 | 32,232
+   8502: 35,070 | 36,950 | 50,646 | 53,708
+   8503: The contractual gross maturities in each year include the borrowings maturing in that year together with forecast interest payments on all borrowings which
+   8504: are outstanding for all or part of that year.
+   8505: Borrowings are denominated in the functional currency of the subsidiary undertaking or other currencies as shown below:
+   8506: Functional currency £m | US dollar £m | UK sterling £m | Euro £m | Other currencies £m | Total £m
+   8507: 31 December 2025
+   8508: Total borrowings | 28,201 | 3,134 | — | 3,460 | 275 | 35,070
+   8509: Effect of derivative financial instruments
+   8510: – cross-currency swaps | 909 | ( 427 ) | — | ( 563 ) | — | ( 81 )
+   8511: – forward foreign currency contracts | ( 564 ) | ( 562 ) | — | 764 | 360 | ( 2 )
+   8512: 28,546 | 2,145 | — | 3,661 | 635 | 34,987
+   8513: 31 December 2024
+   8514: Total borrowings | 28,830 | 3,754 | 302 | 3,800 | 264 | 36,950
+   8515: Effect of derivative financial instruments
+   8516: – cross-currency swaps | 609 | ( 148 ) | — | ( 533 ) | — | ( 72 )
+   8517: – forward foreign currency contracts | 68 | ( 901 ) | — | 435 | 395 | ( 3 )
+   8518: 29,507 | 2,705 | 302 | 3,702 | 659 | 36,875
+   8519: 160
+   8520: British American Tobacco p.l.c. Form 20-F 2025
+   8521: The exposure to interest rate changes when borrowings are re-priced is as follows:
+   8522: Within 1 year £m | Between 1-2 years £m | Between 2-3 years £m | Between 3-4 years £m | Between 4-5 years £m | Beyond 5 years £m | Total £m
+   8523: 31 December 2025
+   8524: Total borrowings | 3,362 | 2,973 | 3,813 | 1,695 | 2,647 | 20,580 | 35,070
+   8525: Effect of derivative financial instruments
+   8526: – interest rate swaps | 7,108 | ( 1,690 ) | — | — | ( 830 ) | ( 4,588 ) | —
+   8527: – cross-currency swaps | 448 | ( 102 ) | — | ( 427 ) | — | — | ( 81 )
+   8528: 10,918 | 1,181 | 3,813 | 1,268 | 1,817 | 15,992 | 34,989
+   8529: 31 December 2024
+   8530: Total borrowings | 4,312 | 2,644 | 3,012 | 3,435 | 1,725 | 21,822 | 36,950
+   8531: Effect of derivative financial instruments
+   8532: – interest rate swaps | 6,494 | — | ( 1,815 ) | — | — | ( 4,679 ) | —
+   8533: – cross-currency swaps | 459 | — | ( 72 ) | — | ( 459 ) | — | ( 72 )
+   8534: 11,265 | 2,644 | 1,125 | 3,435 | 1,266 | 17,143 | 36,878
+   8535: Lease liabilities are repayable as follows:
+   8536: Per balance sheet | Contractual gross maturities
+   8537: 2025 £m | 2024 £m | 2025 £m | 2024 £m
+
+======================================================================
+F. NOTE 22(d) PERPETUAL HYBRID BONDS & DIVIDENDS
+======================================================================
+--- HIT L5674: Perpetual hybrid bonds | 22(d) | 1,893 | 1,685 ---
+   5673: Owners of the parent | 46,033 | 47,958
+   5674: Perpetual hybrid bonds | 22(d) | 1,893 | 1,685
+   5675: Non-controlling interests | 22(e) | 219 | 352
+   5676: Total equity | 48,145 | 49,995
+   5677: Liabilities
+   5678: Borrowings | 23 | 31,708 | 32,638
+   5679: Retirement benefit liabilities | 15 | 801 | 820
+   5680: Deferred tax liabilities | 16 | 10,343 | 11,679
+   5681: Other provisions for liabilities | 24 | 3,161 | 4,071
+   5682: Trade and other payables | 25 | 484 | 685
+   5683: Derivative financial instruments | 19 | 124 | 268
+   5684: Total non-current liabilities | 46,621 | 50,161
+   5685: Borrowings | 23 | 3,362 | 4,312
+   5686: Income tax payable | 1,129 | 1,681
+   5687: Other provisions for liabilities | 24 | 608 | 3,044
+   5688: Trade and other payables | 25 | 9,328 | 9,550
+   5689: Derivative financial instruments | 19 | 91 | 156
+   5690: 14,518 | 18,743
+   5691: Liabilities associated with assets classified as held-for-sale | 6 | —
+   5692: Total current liabilities | 14,524 | 18,743
+   5693: Total equity and liabilities | 109,290 | 118,899
+   5694: The accompanying notes are an integral part of these consolidated financial statements.
+   5695: On behalf of the Board
+   5696: Luc Jobin
+   5697: Chair
+   5698: 11 February 2026
+   5699: 103
+   5700: British American Tobacco p.l.c. Form 20-F 2025
+   5701: Group Income Statement
+   5702: For the years ended 31 December
+   5703: Notes | 2025 £m | 2024 £m | 2023 £m
+--- HIT L5769: Notes | Share capital £m | Share premium, capital redemption and merger reserves £m | Other reserves 1 £m | Retained ear ---
+   5768: Attributable to owners of the parent
+   5769: Notes | Share capital £m | Share premium, capital redemption and merger reserves £m | Other reserves 1 £m | Retained earnings £m | Total attributable to owners of parent £m | Perpetual hybrid bonds £m | Non- controlling interests 1 £m | Total equity 
+   5770: Balance at 1 January 2025 | 585 | 26,665 | ( 902 ) | 21,610 | 47,958 | 1,685 | 352 | 49,995
+   5771: Total comprehensive (expense)/income for the year comprising: | — | — | ( 3,267 ) | 7,692 | 4,425 | — | ( 21 ) | 4,404
+   5772: Profit for the year | — | — | — | 7,764 | 7,764 | — | 1 | 7,765
+   5773: Other comprehensive expense for the year | — | — | ( 3,267 ) | ( 72 ) | ( 3,339 ) | — | ( 22 ) | ( 3,361 )
+   5774: Other changes in equity
+   5775: Cash flow hedges reclassified and reported in total assets | — | — | 21 | — | 21 | — | — | 21
+   5776: Employee share options
+   5777: – value of employee services | 28 | — | — | — | 83 | 83 | — | — | 83
+   5778: – proceeds from new shares issued | 22(b) | — | 2 | — | — | 2 | — | — | 2
+   5779: Dividends and other appropriations
+   5780: – ordinary shares | 22(f) | — | — | — | ( 5,240 ) | ( 5,240 ) | — | — | ( 5,240 )
+   5781: – to non-controlling interests | — | — | — | — | — | — | ( 108 ) | ( 108 )
+   5782: Purchase of own shares
+   5783: – held in employee share ownership trusts | — | — | — | ( 61 ) | ( 61 ) | — | — | ( 61 )
+   5784: – share buy-back programme, shares bought back and cancelled | 22(c)(vi) | ( 8 ) | 8 | — | ( 1,114 ) | ( 1,114 ) | — | — | ( 1,114 )
+   5785: Perpetual hybrid bonds
+   5786: – proceeds, net of issuance fees | 22(d) | — | — | — | — | — | 1,050 | — | 1,050
+   5787: – redemption of perpetual hybrid bonds, net of costs | 22(d) | — | — | — | ( 39 ) | ( 39 ) | ( 844 ) | — | ( 883 )
+   5788: – tax on issuance fees | — | — | — | — | — | 2 | — | 2
+   5789: – coupons paid | 22(d) | — | — | — | ( 55 ) | ( 55 ) | — | — | ( 55 )
+   5790: – tax on coupons paid | — | — | — | 14 | 14 | — | — | 14
+   5791: Non-controlling interests – acquisitions | 27(c) | — | — | — | ( 15 ) | ( 15 ) | — | ( 4 ) | ( 19 )
+   5792: Other movements | — | — | — | 54 | 54 | — | — | 54
+   5793: Balance at 31 December 2025 | 577 | 26,675 | ( 4,148 ) | 22,929 | 46,033 | 1,893 | 219 | 48,145
+   5794: Note:
+   5795: 1 . Included in other reserves and non-controlling interests is a combined loss of £ 9 million in respect of assets transferred to held-for-sale. Refer to note 27(d)(i) .
+   5796: The accompanying notes are an integral part of these consolidated financial statements.
+   5797: 106
+   5798: British American Tobacco p.l.c. Form 20-F 2025
+--- HIT L5785: Perpetual hybrid bonds ---
+   5784: – share buy-back programme, shares bought back and cancelled | 22(c)(vi) | ( 8 ) | 8 | — | ( 1,114 ) | ( 1,114 ) | — | — | ( 1,114 )
+   5785: Perpetual hybrid bonds
+   5786: – proceeds, net of issuance fees | 22(d) | — | — | — | — | — | 1,050 | — | 1,050
+   5787: – redemption of perpetual hybrid bonds, net of costs | 22(d) | — | — | — | ( 39 ) | ( 39 ) | ( 844 ) | — | ( 883 )
+   5788: – tax on issuance fees | — | — | — | — | — | 2 | — | 2
+   5789: – coupons paid | 22(d) | — | — | — | ( 55 ) | ( 55 ) | — | — | ( 55 )
+   5790: – tax on coupons paid | — | — | — | 14 | 14 | — | — | 14
+   5791: Non-controlling interests – acquisitions | 27(c) | — | — | — | ( 15 ) | ( 15 ) | — | ( 4 ) | ( 19 )
+   5792: Other movements | — | — | — | 54 | 54 | — | — | 54
+   5793: Balance at 31 December 2025 | 577 | 26,675 | ( 4,148 ) | 22,929 | 46,033 | 1,893 | 219 | 48,145
+   5794: Note:
+   5795: 1 . Included in other reserves and non-controlling interests is a combined loss of £ 9 million in respect of assets transferred to held-for-sale. Refer to note 27(d)(i) .
+   5796: The accompanying notes are an integral part of these consolidated financial statements.
+   5797: 106
+   5798: British American Tobacco p.l.c. Form 20-F 2025
+   5799: Group Statement of Changes in Equity - 2024
+   5800: Attributable to owners of the parent
+   5801: Notes | Share capital £m | Share premium, capital redemption and merger reserves £m | Other reserves £m | Retained earnings £m | Total attributable to owners of parent £m | Perpetual hybrid bonds £m | Non- controlling interests £m | Total equity £m
+   5802: Balance at 1 January 2024 | 614 | 26,630 | ( 894 ) | 24,531 | 50,881 | 1,685 | 368 | 52,934
+   5803: Total comprehensive (expense)/ income for the year comprising: | — | — | ( 21 ) | 3,034 | 3,013 | — | 111 | 3,124
+   5804: Profit for the year | — | — | — | 3,068 | 3,068 | — | 113 | 3,181
+   5805: Other comprehensive expense for the year | — | — | ( 21 ) | ( 34 ) | ( 55 ) | — | ( 2 ) | ( 57 )
+   5806: Other changes in equity
+   5807: Cash flow hedges reclassified and reported in total assets | — | — | 13 | — | 13 | — | — | 13
+   5808: Employee share options
+   5809: – value of employee services | 28 | — | — | — | 70 | 70 | — | — | 70
+   5810: – proceeds from new shares issued | — | 6 | — | — | 6 | — | — | 6
+   5811: Dividends and other appropriations
+   5812: – ordinary shares | 22(f) | — | — | — | ( 5,209 ) | ( 5,209 ) | — | — | ( 5,209 )
+   5813: – to non-controlling interests | — | — | — | — | — | — | ( 127 ) | ( 127 )
+   5814: Purchase of own shares
+
+======================================================================
+G. NOTE 3 EMPLOYEES
+======================================================================
+--- HIT L6387: 3 Employee benefit costs ---
+   6386: Further information is provided in notes 9 and 14 .
+   6387: 3 Employee benefit costs
+   6388: Note | 2025 £m | 2024 £m | 2023 £m
+   6389: Wages and salaries | 2,629 | 2,424 | 2,263
+   6390: Social security costs | 240 | 218 | 219
+   6391: Other pension and retirement benefit costs | 15 | 166 | 115 | 108
+   6392: Share-based payments - equity and cash-settled | 28 | 90 | 74 | 74
+   6393: 3,125 | 2,831 | 2,664
+   6394: In 2025, included within employee benefit costs are expenses in relation to the Group’s restructuring initiatives of £ 26 million , as explained in note 7 , and an
+   6395: adjusting charge of £ 28 million representing a premium on a buy-out transaction in the UK, as explained in note 15 .
+   6396: In 2023, included within employee benefits costs is a credit of £ 26 million in relation to the Group’s restructuring initiatives, as explained in note 7 .
+   6397: 4 Depreciation, amortisation and impairment costs
+   6398: 2025 £m | 2024 £m | 2023 £m
+   6399: Intangibles – amortisation and impairment of trademarks and similar intangibles | 1,610 | 2,298 | 23,232
+   6400: – amortisation and impairment of computer software | 116 | 129 | 125
+   6401: – impairment of goodwill | 277 | 39 | 4,614
+   6402: Property, plant and equipment - depreciation and impairment | 544 | 635 | 643
+   6403: 2,547 | 3,101 | 28,614
+   6404: Enumerated below are movements in costs that have impacted depreciation, amortisation and impairment in 2025 , 2024 and 2023 . These include changes in
+   6405: the Group's underlying business performance, as well as impact of adjusting items, as defined in note 1 .
+   6406: Intangibles – amortisation and impairment of trademarks and similar intangibles
+   6407: Acquisitions have resulted in the capitalisation of trademarks and similar intangibles, including those which are amortised over their expected useful lives,
+   6408: which do not exceed 30 years . As mentioned in note 12 , the amortisation and impairment of these acquired trademarks and similar intangibles are charged to
+   6409: the income statement of which the adjusting element is £ 1,584 million ( 2024 : £ 2,279 million ; 2023 : £ 23,202 million ).
+   6410: Impairment of goodwill
+   6411: The impairment of goodwill is charged to the income statement as adjusting.
+   6412: 118
+   6413: British American Tobacco p.l.c. Form 20-F 2025
+   6414: The Group impaired £ 277 million of goodwill in Canada, Peru and Malaysia during 2025 and £ 39 million of goodwill in Malaysia during 2024, as explained
+   6415: in notes 12(e)(v) and 12(e)(vii) .
+   6416: During 2023, the Group impaired £ 4,614 million of goodwill in the U.S., South Africa and Peru.
+
+======================================================================
+H. FREE CASH FLOW & ADJ NET DEBT (FY23-25)
+======================================================================
+
+======================================================================
+I. ITEM 6 DIRECTORS & MANAGEMENT BOARD
+======================================================================
+
+======================================================================
+J. ITEM 7 MAJOR SHAREHOLDERS
+======================================================================
+--- HIT L138: Item 7 | Major shareholders and related party transactions | 83 ---
+    137: F | Disclosure of a registrant’s action to recover erroneously awarded compensation | N/A
+    138: Item 7 | Major shareholders and related party transactions | 83
+    139: A | Major shareholders | 83
+    140: B | Related party transactions | 85
+    141: C | Interests of experts and counsel | N/A
+    142: Item 8 | Financial information | 85
+    143: A | Consolidated statements and other financial information | 85
+    144: B | Significant changes | N/A
+    145: Item 9 | The offer and listing | 85
+    146: A | Offer and listing details | 85
+    147: B | Plan of distribution | N/A
+    148: C | Markets | 85
+    149: D | Selling shareholders | N/A
+    150: E | Dilution | N/A
+    151: F | Expenses of the issue | N/A
+    152: 2
+    153: British American Tobacco p.l.c. Form 20-F 2025
+    154: Section | Section name | Page
+    155: Item 10 | Additional information | 85
+    156: A | Share capital | N/A
+    157: B | Memorandum and articles of association | 85
+    158: C | Material contracts | 88
+    159: D | Exchange controls | 90
+    160: E | Taxation | 90
+    161: F | Dividends and paying agents | N/A
+    162: G | Statements by experts | N/A
+--- HIT L139: A | Major shareholders | 83 ---
+    138: Item 7 | Major shareholders and related party transactions | 83
+    139: A | Major shareholders | 83
+    140: B | Related party transactions | 85
+    141: C | Interests of experts and counsel | N/A
+    142: Item 8 | Financial information | 85
+    143: A | Consolidated statements and other financial information | 85
+    144: B | Significant changes | N/A
+    145: Item 9 | The offer and listing | 85
+    146: A | Offer and listing details | 85
+    147: B | Plan of distribution | N/A
+    148: C | Markets | 85
+    149: D | Selling shareholders | N/A
+    150: E | Dilution | N/A
+    151: F | Expenses of the issue | N/A
+    152: 2
+    153: British American Tobacco p.l.c. Form 20-F 2025
+    154: Section | Section name | Page
+    155: Item 10 | Additional information | 85
+    156: A | Share capital | N/A
+    157: B | Memorandum and articles of association | 85
+    158: C | Material contracts | 88
+    159: D | Exchange controls | 90
+    160: E | Taxation | 90
+    161: F | Dividends and paying agents | N/A
+    162: G | Statements by experts | N/A
+    163: H | Documents on display | 93

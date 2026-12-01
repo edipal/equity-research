@@ -1,0 +1,34 @@
+{
+  "ticker": "ELF",
+  "company_name": "e.l.f. Beauty, Inc.",
+  "valuation_date": "2026-11-30",
+  "reporting_currency": "USD",
+  "trading_currency": "USD",
+  "fiscal_year_end_month": 3,
+  "rating": "Hold",
+  "current_price": 115.72,
+  "target_price_raw": 105.78,
+  "target_price_rounded": 106.00,
+  "implied_return_pct": -0.084,
+  "week52_low": 48.82,
+  "week52_high": 123.13,
+  "wacc": 0.1106,
+  "terminal_growth": 0.0300,
+  "risk_free_rate": 0.0492,
+  "diluted_shares_m": 60.589,
+  "market_cap_m": 7011.3,
+  "gross_debt_m": 824.65,
+  "cash_and_st_inv_m": 350.80,
+  "enterprise_value_m": 7485.15,
+  "scenarios": {
+    "bear": 70.00,
+    "base": 106.00,
+    "bull": 148.00,
+    "prob_weighted": 107.50
+  },
+  "sources": {
+    "sec_10k_fy2026": "2026-05-21",
+    "sec_10q_q2fy2027": "2026-11-05",
+    "market_data": "yfinance 2026-11-30"
+  }
+}

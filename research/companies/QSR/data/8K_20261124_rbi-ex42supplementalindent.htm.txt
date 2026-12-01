@@ -1,0 +1,1332 @@
+EX-4.2
+2
+rbi-ex42supplementalindent.htm
+EX-4.2
+Document
+Exhibit 4.2
+1011778 B.C. UNLIMITED LIABILITY COMPANY, as the Issuer
+NEW RED FINANCE, INC., as the Co-Issuer
+RESTAURANT BRANDS INTERNATIONAL INC., as the Parent Guarantor
+RESTAURANT BRANDS INTERNATIONAL LIMITED PARTNERSHIP, as the Partnership
+THE OTHER SUBSIDIARY GUARANTORS NAMED IN THE SIGNATURE PAGES HERETO
+and
+WILMINGTON TRUST, NATIONAL ASSOCIATION
+as Trustee and as Collateral Agent
+FIRST SUPPLEMENTAL INDENTURE
+dated as of November 24, 2026
+to
+INDENTURE
+dated as of November 16, 2026
+relating to
+6.000% Senior Secured Notes due 2031
+6.400% Senior Secured Notes due 2036
+TABLE OF CONTENTS
+Page
+Article I
+DEFINITIONS AND OTHER PROVISIONS OF GENERAL APPLICATION
+2
+1.01 References
+2
+1.02 Definitions
+2
+Article II
+GENERAL TERMS AND CONDITIONS OF THE NOTES
+15
+2.01 Designation and Principal Amount; Series Treatment
+15
+2.02 Maturity
+16
+2.03 Form and Payment
+16
+2.04 Depositary
+16
+2.05 Interest
+17
+2.06 Other Terms and Conditions
+18
+Article III
+REDEMPTION
+19
+3.01 Optional Redemption of the Notes
+19
+3.02 Redemption for Tax Reasons
+20
+3.03 Additional Redemption Provisions
+21
+Article IV
+ADDITIONAL COVENANTS
+21
+4.01 Limitation on Liens
+21
+4.02 Limitation on Sale and Lease Back Transactions
+22
+4.03 Additional Subsidiary Guarantees
+23
+4.04 Change of Control
+24
+4.05 Additional Amounts
+25
+Article V
+GUARANTEE; COLLATERAL AND SECURITY
+28
+5.01 Guarantee
+28
+5.02 Collateral and Security
+28
+Article VI
+MISCELLANEOUS
+29
+6.01 Application of First Supplemental Indenture
+29
+6.02 Trust Indenture Act
+29
+6.03 Conflict with Base Indenture
+29
+6.04 Governing Law; Waiver of Trial by Jury; Submission to Jurisdiction
+29
+6.05 Successors
+29
+6.06 Counterparts
+30
+6.07 Trustee and Collateral Agent Disclaimer
+30
+i
+FIRST SUPPLEMENTAL INDENTURE
+FIRST SUPPLEMENTAL INDENTURE
+, dated as of November 24, 2026 (this “
+First Supplemental Indenture
+”), among 1011778 B.C. Unlimited Liability Company (“
+BCULC
+”) and New Red Finance, Inc. (the “
+Co-Issuer
+” and, together with BCULC, the “
+Issuers
+,” and each an “
+Issuer
+”), Restaurant Brands International Inc. (the “
+Parent Guarantor
+”), Restaurant Brands International Limited Partnership (the “
+Partnership
+”), the other Subsidiary Guarantors listed on the signature pages hereto, and Wilmington Trust, National Association, as trustee (in such capacity, the “
+Trustee
+”) and as collateral agent (in such capacity, the “
+Collateral Agent
+”), to the Base Indenture (as defined below).
+RECITALS
+WHEREAS
+, the Issuers have heretofore executed and delivered to the Trustee and the Collateral Agent an indenture, dated as of November 16, 2026 (the “
+Base Indenture
+” and, together with this First Supplemental Indenture, the “
+Indenture
+”), providing for the issuance from time to time of their debt securities, to be issued in one or more series as therein provided, and each Guarantor has duly authorized the execution and delivery of the Base Indenture to provide for the guarantee by such Guarantor of such debt securities;
+WHEREAS
+, the Base Indenture provides that the Issuers, the Guarantors, the Trustee and the Collateral Agent may enter into an indenture supplemental to the Base Indenture to establish the form and terms of any series of Securities as provided by Sections 2.01, 3.01 and 11.01 of the Base Indenture;
+WHEREAS
+, the Issuers have duly authorized the execution and delivery of this First Supplemental Indenture and the issuance of each series of Notes (as defined below) as set forth herein;
+WHEREAS
+, the Guarantors have duly authorized the execution and delivery of this First Supplemental Indenture and the issuance of the guarantees of each series of Notes as set forth herein;
+WHEREAS
+, pursuant to the terms of the Base Indenture, on the date hereof, the Issuers desire to provide for the establishment of two new series of notes to be known as their 6.000% Senior Secured Notes due 2031 (the “
+2031 Notes
+”) and 6.400% Senior Secured Notes due 2036 (the “
+2036 Notes
+” and together with the 2031 Notes, the “
+Notes
+”), the form and substance of the Notes and the terms, provisions and conditions thereof to be set forth as provided in the Base Indenture and herein;
+WHEREAS
+, the conditions set forth in the Base Indenture for the execution and delivery of this First Supplemental Indenture have been met; and
+WHEREAS
+, the Issuers have requested and hereby request that the Trustee and the Collateral Agent join with them and the Guarantors in the execution and delivery of this First Supplemental Indenture, and all acts and requirements necessary to make this First Supplemental Indenture a legal, valid and binding agreement of the parties, in accordance with its terms, and a valid supplement to, the Base Indenture with respect to the Notes have been done and performed.
+WITNESSETH:
+NOW, THEREFORE
+, for and in consideration of the premises contained herein, each party agrees for the benefit of each other party and for the equal and ratable benefit of the Holders of the Notes, as follows:
+Article I
+DEFINITIONS AND OTHER PROVISIONS OF GENERAL APPLICATION
+1.01
+References
+. Capitalized terms used but not defined in this First Supplemental Indenture shall have the meanings ascribed to them in the Base Indenture. References in this First Supplemental Indenture to article and section numbers shall be deemed to be references to article and section numbers of this First Supplemental Indenture unless otherwise specified. Any references in the Indenture or the Notes to the “close of business” shall mean 5:00 p.m., New York City time.
+1.02
+Definitions
+. For purposes of this First Supplemental Indenture, the following terms have the meanings ascribed to them as follows:
+“
+Additional Notes
+” means any additional Notes of a series that may be issued from time to time pursuant to
+Section 2.01(b)
+of this First Supplemental Indenture.
+“
+Attributable Debt
+” with regard to a Sale and Lease Back Transaction with respect to any Principal Property means, at the time of determination, the lesser of (A) the present value of the total net amount of lease payments required to be paid under such lease during the remaining term thereof (after deducting the amount of rent to be received under non-cancellable subleases and including any period for which such lease has been extended), without regard to any renewal or unexercised extension options contained in the lease, discounted at the greater of (x) the weighted average interest rate per annum borne by the Notes or (y) the interest rate inherent in such lease, in each case, as determined by the Chief Financial Officer, Treasurer or Controller of the Parent Guarantor, compounded semiannually, (B) the sale price for the Principal Property so sold and leased multiplied by a fraction the numerator of which is the remaining portion of the base term of the lease included in such Sale and Lease Back Transaction and the denominator of which is the base term of such lease, or (C) if the obligation with respect to such Sale and Lease Back Transaction constitutes a Financing Lease Obligation, the amount equal to the capitalized amount of such obligation determined in accordance with GAAP. In the case of any lease which is terminable by the lessee upon the payment of a penalty, such net amount shall be the lesser of (i) the net amount determined assuming termination upon the first date such lease may be terminated (in which case the net amount shall also include the amount of the penalty, but shall not include any rent that would be required to be paid under such lease subsequent to the first date upon which it may be so terminated) or (ii) the net amount determined assuming no such termination. For purposes of determining such Attributable Debt, “lease payments” are the aggregate amount of the rent payable by the lessee with respect to the applicable period, after excluding amounts required to be paid on account of maintenance and repairs, taxes, contingent rent, water rates and similar utility charges. If and to the extent the amount of any lease payment during any future period is not definitely determinable under the lease in question, the amount of such lease payment will be estimated in such reasonable manner as the Chief Financial Officer, Treasurer or Controller of the Parent Guarantor may in good faith determine.
+2
+“
+Base Indenture
+” has the meaning provided in the Recitals.
+“
+Captive Insurance Subsidiary
+” means (i) any Subsidiary of the Parent Guarantor operating for the purpose of (a) insuring the businesses, operations or properties owned or operated by the Parent Guarantor or any of its Subsidiaries, including their future, present or former employee, director, officer, manager, contractor, consultant or advisor (or their respective Affiliates or Immediate Family Members), and related benefits and/or (b) conducting any activities or business incidental thereto (it being understood and agreed that activities which are relevant or appropriate to qualify as an insurance company for U.S. federal or state tax purposes shall be considered “activities or business incidental thereto”); or (ii) any Subsidiary of any such insurance subsidiary operating for the same purpose described in clause (i) above.
+“
+Change of Control
+” means:
+(1) the Parent Guarantor becomes aware of (by way of a report or any other filing pursuant to Section 13(d) of the Exchange Act, proxy, vote, written notice or otherwise) any “person” (as such term is used in Sections 13(d) and 14(d) of the Exchange Act as in effect on the Issue Date), other than a Holding Company or a Parent Entity, that is or becomes the “beneficial owner” (as defined in Rules 13d-3 and 13d-5 of the Exchange Act as in effect on the Issue Date) of more than 50% of the total voting power of the Voting Stock of the Parent Guarantor;
+provided
+that (x) so long as the Parent Guarantor is a Subsidiary of any Parent Entity, no person shall be deemed to be or become a beneficial owner of more than 50% of the total voting power of the Voting Stock of the Parent Guarantor unless such person shall be or become a beneficial owner of more than 50% of the total voting power of the Voting Stock of such Parent Entity (other than a Parent Entity that is a Subsidiary of another Parent Entity) and (y) any Voting Stock of which any Holding Company is the beneficial owner shall not in any case be included in any Voting Stock of which any such person is the beneficial owner; or
+(2) the sale or transfer, in one or a series of related transactions, of all or substantially all of the assets of the Parent Guarantor and its Subsidiaries, taken as a whole, to a Person (other than the Parent Guarantor or any of its Subsidiaries) and any “person” (as defined in clause (1) above), other than a Holding Company or any Parent Entity, is or becomes the “beneficial owner” (as so defined) of more than 50% of the total voting power of the Voting Stock of the transferee Person in such sale or transfer of assets, as the case may be;
+provided
+that (x) so long as the Parent Guarantor is a Subsidiary of any Parent Entity, no person shall be deemed to be or become a beneficial owner of more than 50% of the total voting power of the Voting Stock of the Parent Guarantor unless such person shall be or become a beneficial owner of more than 50% of the total voting power of the Voting Stock of such Parent Entity (other than a Parent Entity that is a Subsidiary of another Parent Entity) and (y) any Voting Stock of which any Holding Company is the beneficial owner shall not in any case be included in any Voting Stock of which any such person is the beneficial owner.
+Notwithstanding the foregoing or any provision of Rule 13d-3 of the Exchange Act, a transaction will not be deemed to involve a Change of Control solely as a result of the Parent Guarantor becoming a direct or indirect wholly-owned Subsidiary of a holding company if (a) the direct or indirect holders of the Voting Stock of such holding company immediately following that transaction are substantially the same as the holders of the Parent Guarantor’s Voting Stock immediately prior to that transaction (and such holders of the Parent Guarantor’s
+3
+Voting Stock immediately prior to such transaction would not have otherwise caused a Change of Control); or (b) immediately following that transaction no Person (other than a holding company satisfying the requirements of this sentence) is the beneficial owner, directly or indirectly, of more than 50% of the Voting Stock of such holding company. Notwithstanding the foregoing or any provision of Rule 13d-3 of the Exchange Act, (i) a Person or group shall not be deemed to beneficially own Voting Stock subject to a stock or asset purchase agreement, merger agreement, option agreement, warrant agreement or similar agreement (or voting or option or similar agreement related thereto) until the consummation of the acquisition of the Voting Stock in connection with the transactions contemplated by such agreement, (ii) if any group includes one or more Holding Companies, the issued and outstanding Voting Stock of the Parent Guarantor owned, directly or indirectly, by any Holding Company that are part of such group shall not be treated as being beneficially owned by such group or any other member of such group for purposes of determining whether a Change of Control has occurred, (iii) a Person or group will not be deemed to beneficially own the Voting Stock of another Person as a result of its ownership of Voting Stock or other securities of such other Person’s parent entity (or related contractual rights) unless it owns 50% or more of the total voting power of the Voting Stock entitled to vote for the election of directors of such parent entity having a majority of the aggregate votes on the board of directors (or similar body) of such parent entity, (iv) the right to acquire Voting Stock (so long as such Person or group does not have the right to direct the voting of the Voting Stock subject to such right) or any veto power in connection with the acquisition or disposition of Voting Stock will not cause a party to be a beneficial owner and (v) any veto or approval rights in respect of certain matters provided to any equityholder in any shareholder agreement, investor rights agreement or other similar agreement shall not constitute voting power for purposes of this definition.
+“
+Change of Control Offer
+” has the meaning specified in
+Section 4.04(a)
+.
+“
+Change of Control Payment
+” has the meaning specified in
+Section 4.04(a)
+.
+“
+Change of Control Payment Date
+” has the meaning specified in
+Section 4.04(b)
+.
+“
+Change of Control Triggering Event
+” means the occurrence of both a Change of Control and a Rating Event.
+“
+Collateral Agent
+” has the meaning provided in the Preamble.
+“
+Definitive Note
+” means a Note issued in definitive form pursuant to the Indenture that does not include the Global Notes legend.
+“
+Depositary
+” means The Depository Trust Company, its nominees and their respective successors and assigns, or such other depository institution hereinafter appointed by the Issuers.
+“
+Equally and Ratably Secured Indebtedness
+” means (a) the obligations under the Senior Secured Credit Facilities and (b) any other Indebtedness for Borrowed Money that is secured by a Lien (other than a Permitted Lien) on the Collateral ranking pari passu with the liens securing the Notes.
+“
+Financing Lease Obligation
+” means an obligation that is required to be accounted for as a financing or capital lease (and, for the avoidance of doubt, not a straight-line or operating
+4
+lease) on both the balance sheet and income statement for financial reporting purposes in accordance with GAAP.
+“
+First Supplemental Indenture
+” has the meaning provided in the Preamble.
+“
+Foreign Subsidiary
+” means, with respect to any Person, any Subsidiary of such Person that is not organized or existing under the laws of the United States of America, any state thereof, the District of Columbia or Canada or any province or territory thereof, and any Subsidiary of such Subsidiary.
+“
+Global Note
+” means one or more Notes that are Global Securities.
+“
+Governmental Authority
+” means any nation or government, any state or other political subdivision thereof and any entity exercising executive, legislative, judicial, regulatory or administrative functions of or pertaining to government.
+“
+Guarantors
+” means the Parent Guarantor and the Subsidiary Guarantors.
+“
+Holding Company
+” means any Person so long as such Person directly or indirectly holds 100% of the total voting power of the Voting Stock of the Parent Guarantor, and at the time such Person acquired such voting power, no person or group (within the meaning of Section 13(d)(3) or Section 14(d)(2) of the Exchange Act, or any successor provision), including any such group acting for the purpose of acquiring, holding or disposing of securities (within the meaning of Rule 13d-5(b)(1) under the Exchange Act), shall have beneficial ownership (within the meaning of Rule 13d-3 under the Exchange Act, or any successor provision), directly or indirectly, of more than 50% of the total voting power of the Voting Stock of such Person.
+“
+Immediate Family Members
+” means, with respect to any natural Person, such natural Person’s child, stepchild, grandchild or more remote descendant, parent, stepparent, grandparent, spouse, former spouse, domestic partner, former domestic partner, sibling, mother-in-law, father-in-law, son-in-law, daughter-in-law, brother-in-law or sister-in-law (including adoptive relationships), any trust, partnership or other bona fide estate planning vehicle the only beneficiaries of which are any of the foregoing, any Person whose beneficial owner is any of the foregoing, any charitable organization to or for which contributions are made by any of the foregoing and any Person’s estate, executor, administrator, committee or other personal representative or beneficiaries, in each case acting in such capacity.
+“
+Indebtedness for Borrowed Money
+” means, without duplication, (a) all indebtedness of the Parent Guarantor and its Subsidiaries for borrowed money, (b) all indebtedness of such Persons evidenced by bonds, debentures, notes or similar instruments and (c) all guarantee obligations of such Persons with respect to indebtedness of the type described in clauses (a) and (b) above of others.
+The amount of any indebtedness outstanding as of any date will be:
+(1)
+the accreted value of the indebtedness, in the case of any indebtedness issued with original issue discount; and
+(2)
+the principal amount of the indebtedness, in the case of any other indebtedness.
+5
+“
+Issue Date
+” means November 24, 2026.
+“
+Margin Stock
+” has the meaning provided in Regulation U of the Board of Governors of the Federal Reserve System of the United States of America.
+“
+Maturity Date
+” has the meaning specified in
+Section 2.02
+.
+“
+Nonrecourse Obligation
+” means indebtedness or lease payment obligations related to (i) the acquisition of a Principal Property not previously owned by the Parent Guarantor or any Subsidiary of the Parent Guarantor or (ii) the financing of a project involving the development or expansion of any Principal Property owned by the Parent Guarantor or any Subsidiary of the Parent Guarantor, as to which the obligee with respect to such indebtedness or obligation has no recourse to the Parent Guarantor or any Subsidiary of the Parent Guarantor or any of the Parent Guarantor’s or its Subsidiaries’ assets other than such Principal Property so acquired, developed or expanded, as applicable.
+“
+Notes
+” has the meaning provided in the Recitals. For the avoidance of doubt, “Notes” of a series shall include any Additional Notes of such series, unless the context provides otherwise.
+“
+Par Call Date
+” means (i) with respect to the 2031 Notes, October 15, 2031 and (ii) with respect to the 2036 Notes, August 15, 2036.
+“
+Parent Entity
+” means any direct or indirect parent of the Parent Guarantor.
+“
+Parent Guarantor
+” has the meaning provided in the Preamble.
+“
+Permitted Liens
+” means:
+(1)
+Liens securing any indebtedness and other Obligations outstanding on the Issue Date (excluding with respect to the Senior Secured Credit Facilities and the Existing Notes);
+provided
+that Liens shall only be permitted to secure indebtedness described in this clause (1) following an IG Release Event to the extent such indebtedness was secured by Liens at the time of the IG Release Event;
+(2)
+Liens securing Hedging Obligations;
+(3)
+(a) Liens on Capital Stock in any joint venture owned by the Issuers, the Parent Guarantor or any Guarantor securing joint venture obligations of such joint venture, and (b) customary options, put and call arrangements, rights of first refusal and similar rights relating to investments in joint ventures, partnerships and similar investment vehicles;
+(4)
+Liens in favor of the Issuers, the Parent Guarantor or any Subsidiary of the Parent Guarantor, including, without limitation, Liens securing indebtedness between or among the Issuers, the Parent Guarantor and any Subsidiary of the Parent Guarantor;
+6
+(5)
+Liens attaching solely to cash earnest money deposits in connection with any letter of intent or purchase agreement in connection with an acquisition or other investment;
+(6)
+Liens on deposit accounts, securities accounts, marketable securities, cash and cash equivalents pursuant to an escrow arrangement or other funding arrangement pursuant to which such funds will be segregated to pay the purchase price for any acquisition or to secure obligations in favor of the seller of any property to be acquired or the buyer of any property to be disposed of, including indemnification obligations, termination fees or similar seller obligations, in each case in connection with an acquisition or disposition;
+(7)
+Liens on Margin Stock that is held by the Parent Guarantor as treasury stock;
+(8)
+Liens consisting of (a) an agreement to sell, transfer or dispose of any asset or property to the extent not prohibited by
+Article XII of the Base Indenture
+or (b) contractual provisions in purchase and sale agreements or lease agreements that limit the transfer or encumbrance of assets pending the closing of the transactions contemplated thereby or the termination of the applicable lease, in each case, to the extent such Liens apply only to the assets subject to such agreements;
+(9)
+Liens created in connection with any equity interest repurchase program in favor of any broker, dealer, custodian, trustee or agent administering or effecting transactions pursuant to an equity interest repurchase program;
+(10)
+Liens on any property existing at the time of its acquisition and Liens created prior to, contemporaneously with or within 365 days after (or created pursuant to firm commitment financing arrangements obtained within that period) the completion of the acquisition, improvement, alteration, construction, installation, replacement, repair or commencement of full operation of such property (whichever is latest) to secure indebtedness incurred for the purpose of payment of the purchase price of such property or the cost of such improvement, alteration, construction, installation, replacement, repair or commencement of full operation;
+(11)
+Liens on property or assets or shares of a Person existing at the time such Person is merged or amalgamated with or into or consolidated with the Issuers, the Parent Guarantor or any Guarantor (or at the time the Issuers, the Parent Guarantor or any Guarantor acquires such property, other assets or shares of stock);
+provided
+that such Liens were not incurred in contemplation of such merger, amalgamation, consolidation or acquisition and are limited to all or part of the same property, other assets or stock (plus property and assets affixed or appurtenant thereto and additions, improvements, accessions, proceeds, dividends or distributions thereof, including after-acquired property that is (i) affixed or incorporated into the property or assets covered by such Lien, (ii) after-acquired property or assets subject to a Lien securing such indebtedness, the terms of which indebtedness require or include a pledge of after-acquired property or assets and (iii) the proceeds and products thereof);
+(12)
+Liens on property or assets or shares of any Person existing at the time such Person becomes a Subsidiary of the Issuers, the Parent Guarantor or any
+7
+Guarantor (or at the time the Issuers, the Parent Guarantor or any Guarantor acquires such property, other assets or shares of stock, including any acquisition by means of a merger, amalgamation, consolidation or other transaction);
+provided that
+such Liens were not incurred in contemplation of such Person becoming a Subsidiary of the Issuers, the Parent Guarantor or any Guarantor;
+provided further that
+such Liens are limited to all or part of the same property, other assets or stock (plus property and assets affixed or appurtenant thereto and additions, improvements, accessions, proceeds, dividends or distributions thereof, including after-acquired property that is (i) affixed or incorporated into the property or assets covered by such Lien, (ii) after-acquired property or assets subject to a Lien securing such indebtedness, the terms of which indebtedness require or include a pledge of after-acquired property or assets and (iii) the proceeds and products thereof);
+(13)
+Liens of sellers of goods to the Issuers, the Parent Guarantor or any Guarantor arising under Article 2 of the Uniform Commercial Code or similar provisions of applicable law in the ordinary course of business; and Liens on specific items of inventory or other goods and the proceeds thereof securing obligations in respect of documentary letters of credit or bankers’ acceptances issued or created for the account of the Issuers, the Parent Guarantor or any Subsidiary in the ordinary course of business to facilitate the purchase, shipment or storage of such inventory or other goods;
+(14)
+Liens on (i) goods the purchase price of which is financed by a documentary letter of credit issued for the account of the Issuers, the Parent Guarantor or any Guarantor or Liens on bills of lading, drafts or other documents of title arising by operation of law or pursuant to the standard terms of agreements relating to letters of credit, bank guarantees and other similar instruments and (ii) specific items of inventory or other goods and proceeds of any Person securing such Person’s obligations in respect of bankers’ acceptances or documentary letters of credit issued or created for the account of such Person to facilitate the purchase, shipment or storage of such inventory or other goods;
+(15)
+Liens in favor of customs and revenue authorities arising by operation of law to secure payment of customs duties in connection with the importation of goods;
+(16)
+Liens created or assumed in the ordinary course of business in connection with workmen’s compensation, payroll taxes, unemployment insurance laws, employers’ health tax and other social security laws or similar legislation or other insurance related obligations (including in respect of deductibles, self-insured retention amounts and premiums and adjustments thereto), including cash collateral for obligations in respect of letters of credit, guarantee obligations or similar instruments related to the foregoing and deposits securing liability insurance carriers under insurance or self-insurance arrangements in the ordinary course of business, or to secure the performance of bids, tenders or trade contracts (including, but not limited to, insurance contracts), leases, statutory obligations, surety and appeal bonds (or deposits made to otherwise secure an appeal, stay or discharge in the course of any legal proceeding), performance or completion bonds and other obligations of a like nature or other cash deposits required to be made, in each case in the ordinary course of business;
+8
+(17)
+Liens with respect to outstanding motor vehicle fines and Liens with respect to landlords’, carriers’, warehousemen’s, mechanics’, materialmen’s, suppliers’, processors’, workman’s, repairmen’s and other like Liens imposed by law, in each case (i) for amounts not overdue for a period of more than 60 days or, if more than 60 days overdue, are unfiled (or if filed have been discharged or stayed) and no other action has been taken to enforce such Liens or (ii) that are bonded or being contested in good faith by appropriate proceedings;
+(18)
+Liens arising out of litigation or judgments;
+(19)
+(a) Liens imposed by law for taxes, assessments or governmental charges or levies that are not yet overdue for a period of more than 60 days or not yet payable or subject to penalties for non-payment or that are being contested in good faith by appropriate proceedings or for which adequate reserves have been set aside in accordance with GAAP or other applicable accounting rules and (b) Liens imposed for property taxes on property of the Parent Guarantor or one of its Subsidiaries that the Parent Guarantor or such Subsidiary, as applicable, has determined to abandon if the sole recourse for such tax is to such property;
+(20)
+any interest or title of a lessor, sublessor, lessee, sublessee, licensee, sublicensee, licensor or sublicensor under any lease or license agreement (including for real property and intellectual property, software and other technology rights) not prohibited by the Indenture and in the ordinary course of business;
+(21)
+(a) Liens in favor of the United States or any state thereof, or in favor of any other country, or political subdivision thereof, to secure partial, progress, advance or other payments pursuant to any contract or statute or to secure any indebtedness incurred for the purpose of financing all or any part of the purchase price or improvements, or, in the case of real property, the cost of construction, of the assets subject to such Liens, including, without limitation, Liens incurred in connection with pollution control, industrial revenue or similar financing, or Liens in favor of any developer, landlord, public utility, municipality or other Governmental Authority when required by such developer, landlord, public utility, municipality or other Governmental Authority in connection with the operations of the Issuers, the Parent Guarantor or any Guarantor, (b) Liens in connection with grants or subsidies from a Governmental Authority, and (c) any condemnation or eminent domain proceedings affecting any real property;
+(22)
+encumbrances, charges, ground leases, easements (including reciprocal easement agreements), survey exceptions, restrictions, encroachments, protrusions, by-law, regulation, zoning restrictions or reservations of, or rights of others for, licenses, rights of way, servitudes, sewers, electric lines, drains, telegraph, telephone and cable television lines and other similar purposes, or zoning, building codes or other restrictions (including minor defects and irregularities in title and similar encumbrances) as to the use of real properties, exceptions on title policies insuring Liens granted on any mortgaged properties or any other collateral or Liens incidental to the conduct of the business of such Person or to the ownership of its properties, including servicing agreements, development agreements, site plan agreements, subdivision agreements, facilities sharing agreements, cost sharing agreements and other similar agreements, charges or encumbrances, which do not
+9
+materially interfere with the ordinary course conduct of the business of the Issuers, the Parent Guarantor and the Guarantors taken as a whole;
+(23)
+the reservations, limitations, provisos and conditions, if any, expressed in any original grant from the Crown over any real property located in Canada or any interest therein;
+(24)
+statutory Liens in respect of contributions to a Canadian pension plan or a Canadian multi-employer plan payable by any Person that are (i) not yet due, or (ii) immaterial and inadvertently delinquent as a result of reasonable error, provided that any contribution arrears described in this paragraph are rectified within sixty (60) days of the applicable Person becoming aware thereof;
+(25)
+(a) Liens in connection with Cash Management Obligations, and (b) Liens in connection with the operation of cash management programs and any statutory or common law provision relating to banker’s Liens, rights of set-off, revocation, refund, chargeback, overdraft or similar rights and remedies as to deposit, securities and commodities accounts or other funds maintained with a creditor depository institution or a securities or commodities intermediary in the ordinary course of business and not with the intent of granting security, including reasonable customary initial deposits and margin deposits and similar Liens attaching to commodity trading accounts or other brokerage accounts incurred in the ordinary course of business;
+(26)
+(a) Liens on insurance policies and the proceeds thereof securing the financing of the premiums with respect thereto, and (b) Liens, pledges, deposits made or other security provided to secure liabilities to, or indemnification obligations of (including obligations in respect of letters of credit or bank guarantees for the benefit of), insurance carriers in the ordinary course of business or consistent with past practice or consistent with industry practice;
+(27)
+(a) Liens on trusts, escrow arrangements and other funding arrangements, and any cash, cash equivalents, deposit accounts, securities accounts and trust accounts or other assets arising in connection with the defeasance (whether by covenant or legal defeasance), satisfaction and discharge or redemption of indebtedness, and (b) Liens on the cash proceeds (and the related escrow account, and any money market funds or securities in which such cash proceeds are invested during the applicable escrow period) of any issuance of indebtedness in connection with the cash proceeds of such indebtedness being placed into (and pending the release from) escrow;
+(28)
+Liens associated with the discounting or sale of letters of credit and accounts receivable;
+(29)
+Liens of a collection bank arising under Section 4-210 of the Uniform Commercial Code;
+(30)
+any extension, renewal or replacement (and successive extensions, renewals and replacements), in whole or in part, of any Lien that was previously so secured, and permitted to be secured under the Indenture;
+provided
+that (a) such extension,
+10
+renewal or replacement Lien is limited to the same property that secured the original Lien (plus improvements and accessions to such property) and (b) the principal amount of the indebtedness secured by the new Lien is not greater than the principal amount of any indebtedness secured by the Lien that is refinanced, replaced, refunded, renewed, exchanged, repaid or extended, plus accrued interest and any fees and expenses, including, without limitation, premium or defeasance costs payable in connection with any such refinancing, replacement, refunding, renewal, exchange, repayment or extension;
+(31)
+Liens arising from Uniform Commercial Code or PPSA financing statement filings, including precautionary financing statements (or similar filings in other applicable jurisdictions);
+(32)
+Settlement Liens;
+(33)
+rights of recapture of unused real property in favor of the seller of such property set forth in customary purchase agreements and related arrangements with any government, statutory or regulatory authority;
+(34)
+the rights reserved to or vested in any Person or government, statutory or regulatory authority by the terms of any lease, license, franchise, grant or permit held by the Parent Guarantor or any Subsidiary or by a statutory provision, to terminate any such lease, license, franchise, grant or permit, or to require annual or periodic payments as a condition to the continuance thereof;
+(35)
+Liens on property or assets under construction (and related rights) in favor of a contractor or developer or arising from progress or partial payments by a third party relating to such property or assets; and Liens on vehicles or equipment of the Issuers, the Parent Guarantor or any Guarantor granted in the ordinary course of business or consistent with past practice or industry practice;
+(36)
+Liens arising out of conditional sale, title retention, hire purchase, consignment or similar arrangements for the sale or purchase of goods entered into in the ordinary course of business;
+(37)
+Liens deemed to exist in connection with investments in repurchase agreements permitted under the Indenture;
+provided
+that such Liens do not extend to any assets other than those that are the subject of such repurchase agreement;
+(38)
+Liens on receivables and related assets (including proceeds thereof) incurred in connection with securitization financings, receivables financings or factoring arrangements;
+(39)
+Liens arising under, or deemed to exist in connection with, operating, construction, service, supply, purchase, sale or other agreements, in each case, only with respect to the assets that are the subject of such agreements or the payment rights arising thereunder or proceeds thereof;
+(40)
+(a) Liens granted in favor of a trustee to secure fees and other amounts owing to such trustee under an indenture or other agreement pursuant to which indebtedness not prohibited by the Indenture is incurred, and (b) Liens on the
+11
+Collateral in favor of any collateral agent for the benefit of the Holders relating to such collateral agent’s administrative expenses with respect to the Collateral;
+(41)
+Liens securing the Notes and the related Guarantees;
+(42)
+Liens granted pursuant to a security agreement between the Parent Guarantor or any of its Subsidiaries and a licensee of intellectual property to secure the damages, if any, of such licensee resulting from the rejection of the license of such licensee in a bankruptcy, reorganization or similar proceeding with respect to the Parent Guarantor or any of its Subsidiaries;
+(43)
+other Liens securing Indebtedness for Borrowed Money in an aggregate principal amount
+plus
+the aggregate amount of all Attributable Debt in respect of Sale and Lease Back Transactions entered into after the date of the IG Release Event relating to Principal Properties (excluding any Attributable Debt permitted to be incurred pursuant to the exceptions set forth in
+Section 4.02(a)
+) not to exceed at any one time outstanding the greater of (a) 15% of Consolidated Net Tangible Assets and (b) $1.0 billion;
+(44)
+Liens that may be deemed to exist by virtue of contractual provisions that restrict the ability of the Parent Guarantor or any of its Subsidiaries from granting or permitting to exist Liens on their respective assets;
+(45)
+with respect to any Foreign Subsidiary, other Liens and privileges arising mandatorily by law;
+(46)
+Liens created in connection with a project financed with, and created to secure, a Nonrecourse Obligation;
+(47)
+Liens on assets or property of a Subsidiary of the Parent Guarantor that is not a Guarantor securing Indebtedness for Borrowed Money and other obligations of any Subsidiary of the Parent Guarantor that is not a Guarantor;
+(48)
+exceptions and qualifications in Section 44(1) of the Land Titles Act (Ontario), similar Canadian provincial legislation in other Canadian provinces and comparable legislation in jurisdictions other than Canada;
+(49)
+Liens granted to landlords to secure the payment of arrears of rent in respect of leased properties in the Province of Quebec leased from such landlord; provided that such Liens are limited to the assets located at or about such leased premises;
+(50)
+Liens on shares of stock, indebtedness or other securities or assets of a Person that is not a Subsidiary of the Parent Guarantor;
+(51)
+Liens on assets securing any indebtedness owed to any Captive Insurance Subsidiary by the Issuers, the Parent Guarantor or any Guarantor; and
+(52)
+Liens on and pledges of the equity interests or assets of any Person that is an unrestricted subsidiary under any Credit Facility.
+12
+“
+Rating Event
+” means:
+(1)
+if the Notes are not rated Investment Grade by at least two of the Rating Agencies on the first day of the Trigger Period, the Notes are downgraded by at least one rating category (e.g., from BB+ to BB or Ba1 to Ba2) from the applicable rating of the Notes on the first day of the Trigger Period by at least two of such Rating Agencies on any date during the Trigger Period;
+(2)
+if the Notes are rated Investment Grade by at least two of the Rating Agencies on the first day of the Trigger Period, the Notes are downgraded to below Investment Grade (i.e., below BBB- or Baa3) by at least two of the Rating Agencies on any date during the Trigger Period; or
+(3)
+if the Notes are rated by only two Rating Agencies on the first day of the Trigger Period, one of which has rated the Notes Investment Grade (“
+Rating Agency 1
+”) and one of which has rated the Notes below Investment Grade (“
+Rating Agency 2
+”), the Notes are downgraded to below Investment Grade (i.e., below BBB- or Baa3) by Rating Agency 1 on any date during the Trigger Period and the Notes are downgraded by at least one rating category (e.g., from BB+ to BB or Ba1 to Ba2) from the applicable rating of the Notes on the first day of the Trigger Period by Rating Agency 2 on any date during the Trigger Period,
+provided
+, that a Rating Event otherwise arising by virtue of a particular downgrade in rating shall not be deemed to have occurred in respect of a particular Change of Control (and thus shall not be deemed a Rating Event for purposes of the definition of Change of Control Triggering Event in this First Supplemental Indenture) if the Rating Agency making the reduction in rating to which this definition would otherwise apply does not announce or publicly confirm or inform the Issuers that the reduction was the result, in whole or in part, of any event or circumstance comprised of or arising as a result of, or in respect of, the applicable Change of Control (whether or not the applicable Change of Control shall have occurred at the time of the Rating Event). For the avoidance of doubt, no Change of Control Triggering Event will be deemed to have occurred in connection with any particular Change of Control unless and until such Change of Control has actually been consummated.
+“
+Regular Record Dates
+” has the meaning provided in
+Section 2.05
+.
+“
+Sale and Lease Back Transaction
+” means any arrangement with any Person providing for the leasing by the Parent Guarantor or any Subsidiary of the Parent Guarantor of any Principal Property, whether now owned or hereafter acquired, which Principal Property has been or is to be sold or transferred by the Parent Guarantor or such Subsidiary to such Person and which lease is required under GAAP to be capitalized on the balance sheet of such lessee, except for leases between the Parent Guarantor and a Subsidiary of the Parent Guarantor or between Subsidiaries of the Parent Guarantor.
+“
+Settlement
+” means the transfer of cash or other property with respect to any credit or debit card charge, check or other instrument, electronic funds transfer, or other type of paper-based or electronic payment, transfer, or charge transaction for which a Person acts as a processor, remitter, funds recipient or funds transmitter in the ordinary course of its business.
+13
+“
+Settlement Asset
+” means any cash, receivable or other property, including a Settlement Receivable, due or conveyed to a Person in consideration for a Settlement made or arranged, or to be made or arranged, by such Person or an Affiliate of such Person.
+“
+Settlement Indebtedness
+” means any payment or reimbursement obligation in respect of a Settlement Payment.
+“
+Settlement Lien
+” means any Lien relating to any Settlement or Settlement Indebtedness (and may include, for the avoidance of doubt, the grant of a Lien in or other assignment of a Settlement Asset in consideration of a Settlement Payment, Liens securing intraday and overnight overdraft and automated clearing house exposure, and similar Liens).
+“
+Settlement Payment
+” means the transfer, or contractual undertaking (including by automated clearing house transaction) to effect a transfer, of cash or other property to effect a Settlement.
+“
+Settlement Receivable
+” means any general intangible, payment intangible, or instrument representing or reflecting an obligation to make payments to or for the benefit of a Person in consideration for a Settlement made or arranged, or to be made or arranged, by such Person.
+“
+Treasury Rate
+” means, with respect to any Redemption Date prior to the applicable Par Call Date pursuant to
+Section 3.01
+, the yield determined by the Issuers in accordance with the following two clauses:
+(a)
+The Treasury Rate applicable to the series of Notes being redeemed shall be determined by the Issuers after 4:15 p.m., New York City time (or after such time as yields on U.S. government securities are posted daily by the Board of Governors of the Federal Reserve System), on the third Business Day preceding the Redemption Date based upon the yield or yields for the most recent day that appear after such time on such day in the most recent statistical release published by the Board of Governors of the Federal Reserve System designated as “Selected Interest Rates (Daily)-H.15” (or any successor designation or publication) (“
+H.15
+”) under the caption “U.S. government securities-Treasury constant maturities-Nominal” (or any successor caption or heading) (“
+H.15 TCM
+”). In determining the applicable Treasury Rate, the Issuers shall select, as applicable: (1) the yield for the Treasury constant maturity on H.15 exactly equal to the period from the Redemption Date to the applicable Par Call Date (the “
+Remaining Life
+”); or (2) if there is no such Treasury constant maturity on H.15 exactly equal to the Remaining Life, the two yields-one yield corresponding to the Treasury constant maturity on H.15 immediately shorter than and one yield corresponding to the Treasury constant maturity on H.15 immediately longer than the Remaining Life and shall interpolate to the applicable Par Call Date, on a straight-line basis (using the actual number of days) using such yields and rounding the result to three decimal places; or (3) if there is no such Treasury constant maturity on H.15 shorter than or longer than the Remaining Life, the yield for the single Treasury constant maturity on H.15 closest to the Remaining Life. For purposes of this
+clause (a)
+, the applicable Treasury constant maturity or maturities on H.15 shall be deemed to have a maturity date equal to the relevant number of months or years, as applicable, of such Treasury constant maturity from such Redemption Date.
+(b)
+If on the third Business Day preceding the Redemption Date H.15 TCM or any successor designation or publication is no longer published or does not contain the yields required to calculate the applicable Treasury Rate, the Issuers shall calculate the Treasury Rate based on the rate per annum equal to the semi-annual equivalent yield to maturity at 11:00 a.m., New York City time, on the second Business Day preceding such Redemption Date of the United
+14
+States Treasury security maturing on, or with a maturity that is closest to, the applicable Par Call Date, as applicable. If there is no United States Treasury security maturing on the applicable Par Call Date, but there are two or more United States Treasury securities with a maturity date equally distant from the applicable Par Call Date, one with a maturity date preceding the applicable Par Call Date, and one with a maturity date following the applicable Par Call Date, the Issuers shall select the United States Treasury security with a maturity date preceding the applicable Par Call Date. If there are two or more United States Treasury securities maturing on the applicable Par Call Date, or two or more United States Treasury securities meeting the criteria of the preceding sentence, the Issuers shall select from among these two or more United States Treasury securities the United States Treasury security that is trading closest to par based upon the average of the bid and asked prices for such United States Treasury securities at 11:00 a.m., New York City time. In determining the Treasury Rate for the applicable series of Notes in accordance with the terms of this
+clause (b)
+, the semi-annual yield to maturity of the applicable United States Treasury security shall be based upon the average of the bid and asked prices (expressed as a percentage of principal amount) at 11:00 a.m., New York City time, of such United States Treasury security, and rounded to three decimal places.
+“
+Trigger Period
+” means the period commencing on the first public announcement by the Parent Guarantor or any Issuer of an arrangement that could reasonably result in a Change of Control until the end of the 60-day period following the public notice of the consummation of the Change of Control; provided, that if the rating of the Notes is under publicly announced consideration for possible downgrade by any of the Rating Agencies, such 60-day period shall be extended until the date that such Rating Agency announces the results of its review.
+“
+Trustee
+” has the meaning provided in the Preamble.
+“
+Voting Stock
+” of any specified Person as of any date means the Capital Stock of such Person that is at the time entitled to vote generally in the election of the board of directors or managers of such Person (or, if such Person is a partnership, the board of directors or other governing body of the general partner of such Person).
+Article II
+GENERAL TERMS AND CONDITIONS OF THE NOTES
+2.01
+Designation and Principal Amount; Series Treatment
+.
+(a)
+The Issuers hereby establish two series of Securities designated the “6.000% Senior Secured Notes due 2031” and the “6.400% Senior Secured Notes due 2036,” respectively, for issuance under the Indenture. Each series of Notes may be authenticated and delivered under the Indenture in an unlimited aggregate principal amount. The 2031 Notes issued on the date hereof pursuant to the terms of the Indenture shall be in an initial aggregate principal amount of $500,000,000. The 2036 Notes issued on the date hereof pursuant to the terms of the Indenture shall be in an initial aggregate principal amount of $500,000,000.
+(b)
+The Issuers may, from time to time, without the consent of, or notice to, the Holders of the Notes of any series, issue Additional Notes of such series, so that such Additional Notes and the Outstanding Notes of such series will be consolidated together and form a single series of Securities under the Indenture. Any increase in the aggregate principal amount of any series of Notes shall be evidenced by a written order and an Officer’s Certificate to be delivered to the Trustee.
+(c)
+Any Additional Notes issued under
+Section 2.01(b)
+shall have the same terms in all respects as the applicable series of Notes herein provided for, except for the issue date, the public offering price, the payment of interest accruing prior to the issue date or the first
+15
+Interest Payment Date of such Additional Notes;
+provided
+that, if such Additional Notes are not fungible with the Notes for U.S. Federal income tax purposes, such Additional Notes shall have a separate CUSIP number.
+2.02
+Maturity
+. Unless an earlier redemption has occurred, the principal amount of the 2031 Notes shall mature and be due and payable on November 15, 2031 (the “
+2031 Notes Maturity Date
+”) and the principal amount of the 2036 Notes shall mature and be due and payable on November 15, 2036 (the “
+2036 Notes Maturity Date
+” and together with the 2031 Notes Maturity Date, the “
+Maturity Dates
+” and each individually, a “
+Maturity Date
+”).
+2.03
+Form and Payment
+.
+(a)
+The Notes of each series shall be issued initially in the form of one or more Global Notes in fully registered, book-entry form, in minimum denominations of $2,000 and integral multiples of $1,000 in excess thereof.
+(b)
+The 2031 Notes (other than, with respect to any Additional Notes of such series, changes relating to the issue date, the public offering price, the payment of interest accruing prior to the issue date or the first Interest Payment Date of such Additional Notes) and the Trustee’s certificate of authentication to be endorsed thereon are to be substantially in the form of
+Exhibit A
+, which form is hereby incorporated in and made a part of this First Supplemental Indenture. The 2036 Notes (other than, with respect to any Additional Notes of such series, changes relating to the issue date, the public offering price, the payment of interest accruing prior to the issue date or the first Interest Payment Date of such Additional Notes) and the Trustee’s certificate of authentication to be endorsed thereon are to be substantially in the form of
+Exhibit B
+, which form is hereby incorporated in and made a part of this First Supplemental Indenture.
+(c)
+The Notes of any series may have such letters, numbers or other marks of identification and such notations, legends, endorsements or changes as may be required by the Depositary or as may be required to comply with any applicable law or with any rule or regulation made pursuant thereto or with any rule or regulation of any securities exchange or automated quotation system on which the Notes of such series may be listed, or to conform to usage, or to indicate any special limitations or restrictions to which any particular Notes of such series are subject, or as the Authorized Officers executing the same may approve (execution thereof to be conclusive evidence of such approval) and as are not inconsistent with the provisions of the Indenture.
+(d)
+The terms and provisions contained in the Notes of any series shall constitute, and are hereby expressly made, a part of this First Supplemental Indenture, and the Issuers, the Guarantors, the Trustee and the Collateral Agent, by their execution and delivery of this First Supplemental Indenture, expressly agree to such terms and provisions and to be bound thereby. Payments of principal, premium, if any, and/or interest, if any, on the Global Notes shall be made to the Depositary.
+2.04
+Depositary
+.
+(a)
+A Global Note deposited with the Depositary or with the Depositary Custodian may be transferred to the beneficial owners thereof in the form of Definitive Notes in an aggregate principal amount equal to the principal amount of such Global Note, in exchange for such Global Note, only if such transfer complies with
+Section 2.04(d)
+and (i) the Depositary (A) has notified the Issuers that it is unwilling or unable to continue as Depositary for such Global Note, or (B) has ceased to be a clearing agency registered under the Exchange Act and any other applicable statute or regulation at a time when the Depositary is required to be so registered to act as depositary, in each case, unless the Issuers have approved a successor Depositary within 90 days after receipt of such notice or after it has become aware of such cessation or ineligibility or (ii) the Issuers in their sole discretion determine that such Global Note will be so exchangeable or transferable.
+16
+(b)
+Any Global Note that is transferable to the beneficial owners thereof pursuant to this
+Section 2.04
+shall be surrendered by the Depositary to the Trustee, to be so transferred, in whole or from time to time in part, without charge, and the Trustee shall authenticate and deliver, upon such transfer of each portion of such Global Note, an equal aggregate principal amount of Definitive Notes of authorized denominations. Any portion of a Global Note transferred pursuant to this
+Section 2.04
+shall be executed, authenticated and delivered only in minimum denominations of $2,000 and integral multiples of $1,000 in excess thereof and registered in such names as the Depositary shall direct.
+(c)
+At such time as all beneficial interests in a Global Note have either been exchanged for Definitive Notes, transferred in exchange for an interest in another Global Note, redeemed, repurchased or canceled, such Global Note shall be returned by the Depositary to the Trustee for cancellation or retained and canceled by the Trustee. At any time prior to such cancellation, if any beneficial interest in a Global Note is exchanged for Definitive Notes, transferred in exchange for an interest in another Global Note, redeemed, repurchased or canceled, the principal amount of Notes represented by such Global Note shall be appropriately reduced or increased, and an adjustment shall be made on the books and records of the Trustee (if it is then the Depositary Custodian for such Global Note) with respect to such Global Note, by the Trustee or the Depositary Custodian, to reflect such reduction or increase. Notwithstanding anything to the contrary in this First Supplemental Indenture or in the Base Indenture, if any previously authenticated and delivered Global Notes are cancelled and Definitive Notes are authenticated and delivered in exchange therefor pursuant to this
+Section 2.04
+, the Issuers shall not be required to deliver any Officer’s Certificate(s) or Opinion of Counsel to the Trustee.
+(d)
+The transfer and exchange of Global Notes or beneficial interests therein shall be effected through the Depositary, in accordance with the Indenture and the Applicable Procedures. Definitive Notes shall be transferred and exchanged by the Holders thereof and the Trustee in accordance with the terms and conditions set forth in Section 3.05 of the Base Indenture.
+2.05
+Interest
+. The Issuers shall pay interest at the rate of 6.000% per annum on the 2031 Notes in cash in arrears on May 15 and November 15 of each year, with the first payment on May 15, 2027, to the Holders in whose names such 2031 Notes are registered at the close of business on May 1 and November 1, as the case may be (in each case, whether or not a Business Day), immediately preceding the related Interest Payment Date. The Issuers shall pay interest at the rate of 6.400% per annum on the 2036 Notes in cash in arrears on May 15 and November 15 of each year, with the first payment on May 15, 2027, to the Holders in whose names such 2036 Notes are registered at the close of business on May 1 and November 1, as the case may be (in each case, whether or not a Business Day), immediately preceding the related Interest Payment Date. Such interest payment dates and record dates for a series of Notes are the “
+Interest Payment Dates
+” and “
+Regular Record Dates
+,” respectively, for such series of Notes.
+Interest payable on the applicable Maturity Date of a series of Notes or any Redemption Date of a series of Notes shall be payable to the Holder to whom the principal of such series of Notes shall be payable; provided that installments of interest on any series of Notes that are due and payable on an Interest Payment Date falling on or prior to the applicable Maturity Date of such series of Notes or any Redemption Date of such series of Notes shall be payable on such Interest Payment Date to Holders as of the close of business on the relevant Regular Record Date immediately preceding such Interest Payment Date. Interest on each series of Notes shall be computed on the basis of a 360-day year of twelve 30-day months. The Issuers shall make payments of principal, premium, if any, and interest through the Trustee to the Depositary. If any of the Notes are no longer represented by a Global Note, payment of principal, premium, if any, and interest on Definitive Notes may, at the Issuers’ option, be made by check mailed directly to
+17
+Holders at their registered addresses appearing in the Security Register. Principal, premium, if any, and interest shall be considered paid on the date due if it has been deposited with the Trustee or Paying Agent in accordance with Section 5.05(c) of the Base Indenture.
+Interest payable on any Interest Payment Date, Redemption Date or Maturity Date shall be the amount of interest accrued from, and including, the next preceding Interest Payment Date in respect of which interest has been paid or duly provided for (or from and including the original issue date, if no interest has been paid or duly provided for with respect to the Notes) to, but excluding, such Interest Payment Date, Redemption Date or Maturity Date, as the case may be. If any Interest Payment Date, Redemption Date or Maturity Date is not a Business Day, the payment otherwise required to be made on such date will be made on the next succeeding Business Day with the same force and effect as if made on the Interest Payment Date, Redemption Date or Maturity Date, as applicable;
+provided
+that no additional interest shall accrue with respect to the payment due on such date for the period from and after such Interest Payment Date, Redemption Date or Maturity Date, as the case may be, to the next succeeding Business Day.
+2.06
+Other Terms and Conditions
+.
+(a)
+The Notes are not subject to or entitled to the benefit of any sinking fund.
+(b)
+The defeasance and covenant defeasance provisions of Section 13.02 of the Base Indenture will apply to the Notes, and the covenants set forth in Article IV of this First Supplemental Indenture shall be subject to the provisions of Section 13.02 of the Base Indenture. The provisions of Section 13.01 of the Base Indenture will apply to the Notes.
+(c)
+The Notes will be subject to Article VI of the Base Indenture.
+(d)
+The Trustee will initially be the Security Registrar and Paying Agent.
+(e)
+The Notes will be subject to the covenants provided in Article V of the Base Indenture, as supplemented by Article IV of this First Supplemental Indenture.
+(f)
+The place of payment for the Notes, and the place where notices and demand to or upon the Issuers in respect of the Notes and the Indenture may be served and Notes presented for registration of transfer or exchange, shall be the Corporate Trust Office of the Trustee, which office at the date hereof is located at 50 South Sixth Street, Suite 1290, Minneapolis, MN 55402, Attention: RBI Notes Administrator or such other address as the Trustee may designate from time to time by notice to the Holders and the Issuers, or the principal corporate trust office of any successor Trustee (or such other address as such successor Trustee may designate from time to time by notice to the Holders and the Issuers);
+provided
+, that no office of the Trustee shall be an office or agency of the Issuers or the Guarantors for purposes of service of legal process on the Issuers or the Guarantors.
+(g)
+Whenever the Indenture refers to, in any context, the payment of principal, premium, if any, interest or any other amount payable under or with respect to the Notes (including payments thereof made pursuant to any guarantee), such reference includes the payment of Additional Amounts, if applicable.
+18
+Article III
+REDEMPTION
+3.01
+Optional Redemption of the Notes
+.
+(a)
+Prior to the applicable Par Call Date for each series of Notes, the Issuers may redeem any series of Notes at their option, in whole or in part, at any time and from time to time, at a redemption price (expressed as a percentage of principal amount and rounded to three decimal places) equal to the greater of:
+(i)
+(A) the sum of the present values of the remaining scheduled payments of principal and interest thereon discounted to the Redemption Date (assuming the applicable series of Notes matured on the applicable Par Call Date) on a semi-annual basis (assuming a 360-day year consisting of twelve 30-day months) at the applicable Treasury Rate
+plus
+(x) 20 basis points in the case of the 2031 Notes and (y) 25 basis points in the case of the 2036 Notes,
+less
+(B) interest accrued to the Redemption Date; and
+(ii)
+100% of the principal amount of the Notes to be redeemed on the Redemption Date,
+(iii)
+plus
+, in either case, accrued and unpaid interest, if any, thereon to, but excluding, the Redemption Date.
+(b)
+On or after the applicable Par Call Date, the Issuers may redeem any series of Notes at their option, in whole or in part, at any time and from time to time, at a redemption price equal to 100% of the principal amount of the Notes being redeemed
+plus
+accrued and unpaid interest, if any, thereon to, but excluding, the Redemption Date.
+(c)
+In the case of a partial redemption of any series of Notes, selection of the Notes of such series for redemption will be made pro rata, by lot or by such other method as the Trustee in its sole discretion deems appropriate and fair. No Notes of a principal amount of $2,000 or less will be redeemed in part. If any Note is to be redeemed in part only, the notice of redemption that relates to the Note will state the portion of the principal amount of the Note being redeemed. Except in the case of Global Notes, a new Note in a principal amount equal to the unredeemed portion of the Note will be issued in the name of the Holder of the Note upon surrender for cancellation of the original Note. Notwithstanding the foregoing, for so long as the Notes are held by the Depositary, the redemption of the Notes shall be done in accordance with the Applicable Procedures.
+(d)
+Any redemption of the Notes may, at the Issuers’ discretion, be subject to one or more conditions precedent, including completion of a corporate transaction. In such event, any related written notice of redemption will describe such conditions precedent and, if applicable, will state that, in the Issuers’ discretion, (i) the Redemption Date may be delayed until such time (including by more than 60 days after the date the notice of redemption was mailed or delivered, including by electronic transmission) as any or all such conditions are satisfied (or waived by the Issuers in their sole discretion), or (ii) such redemption may not occur and such notice may be rescinded in the event that any or all such conditions will not have been satisfied or waived by the Issuers by the relevant Redemption Date, or by the Redemption Date as so delayed. In addition, the Issuers may provide in such notice that payment of the redemption price and performance of the Issuers’ obligations with respect to such redemption may be performed by another Person.
+19
+3.02
+Redemption for Tax Reasons
+.
+(a)
+The Issuers may, at their option, redeem the Notes, in whole but not in part, at any time upon not less than 10 days’ nor more than 60 days’ notice to the Holders (which notice shall be given in accordance with Section 4.02 of the Base Indenture, as supplemented by this Article III), at a redemption price equal to 100% of the principal amount thereof, plus accrued and unpaid interest thereon to, but excluding, the date fixed for redemption (a “
+Tax Redemption Date
+”) and all Additional Amounts, if any, then due and which will become due on the Tax Redemption Date as a result of the redemption or otherwise, if the Issuers determine in good faith that the Issuers are, or on the next date on which any amount would be payable in respect of the Notes, would be obligated to pay Additional Amounts in respect of the Notes pursuant to the terms and conditions thereof, which the Issuers cannot avoid by the use of reasonable measures available to them (including, without limitation, making payment through a payment agent located in another jurisdiction), as a result of:
+(i)
+any change in, or amendment to, the laws (or any regulations or rulings promulgated thereunder) of any Relevant Taxing Jurisdiction affecting taxation which becomes effective on or after the Issue Date or, in the case of a Relevant Taxing Jurisdiction that did not become a Relevant Taxing Jurisdiction until after the Issue Date, the date on which such Relevant Taxing Jurisdiction became a Relevant Taxing Jurisdiction under the Indenture; or
+(ii)
+any change in, or amendment to, the official application, administration, or interpretation of the laws, regulations or rulings of any Relevant Taxing Jurisdiction (including by virtue of a holding, judgment, or order by a court of competent jurisdiction or change in published practice or revenue guidance), on or after the Issue Date or, in the case of a Relevant Taxing Jurisdiction that did not become a Relevant Taxing Jurisdiction until after the Issue Date, the date on which such Relevant Taxing Jurisdiction became a Relevant Taxing Jurisdiction under this Indenture (each of the foregoing clauses (i) and (ii), a “
+Change in Tax Law
+”).
+(b)
+Notwithstanding the foregoing, the Issuers may not redeem the Notes under this
+Section 3.02
+if the Change in Tax Law obliging the Issuers to pay Additional Amounts was (i) officially announced by the Relevant Taxing Jurisdiction, the Relevant Taxing Jurisdiction’s tax authority or a court (including, for the avoidance of doubt, an announcement by or on behalf of the Minister of Finance (Canada) or any provincial or territorial counterpart) or (ii) validly enacted into law by the Relevant Taxing Jurisdiction, in each case, prior to the Issue Date or, in the case of a Relevant Taxing Jurisdiction that did not become a Relevant Taxing Jurisdiction until after the Issue Date, the date on which such Relevant Taxing Jurisdiction became a Relevant Taxing Jurisdiction under the Indenture.
+(c)
+Notwithstanding the foregoing, no such notice of redemption will be given (a) earlier than 90 days prior to the earliest date on which the Issuers would be obliged to make such payment of Additional Amounts or withholding if a payment in respect of the Notes were then due and (b) unless at the time such notice is given, the obligation to pay Additional Amounts remains in effect.
+(d)
+Prior to the sending of any notice of redemption pursuant to the foregoing, the Issuers will deliver to the Trustee:
+(i)
+an Officer’s Certificate stating that the Issuers are entitled to effect such redemption and setting forth a statement of facts showing that the conditions precedent to the right of the Issuers so to redeem have occurred (including that such obligation to pay such Additional Amounts cannot be avoided by the Issuers taking reasonable measures available to them); and
+20
+(ii)
+a written opinion of independent legal counsel of recognized standing qualified under the laws of the Relevant Taxing Jurisdiction and reasonably satisfactory to the Trustee to the effect that the Issuers are or would be obligated to pay such Additional Amounts as a result of a Change in Tax Law.
+(iii)
+The Trustee will accept, and shall be entitled to rely on, such
+Officer’s Certificate
+and
+Opinion of Counsel
+as sufficient evidence of the satisfaction of the conditions precedent described above, without further inquiry, in which event they will be conclusive and binding on the Holders.
+(e)
+This
+Section 3.02
+shall apply
+mutatis mutandis
+to any successor Person, after such successor Person becomes a party to this Indenture, with respect to a Change in Tax Law occurring after the time such successor Person becomes a party to this Indenture.
+3.03
+Additional Redemption Provisions
+.
+(a)
+The provisions of Article IV of the Base Indenture, as supplemented by the provisions of this First Supplemental Indenture, shall apply to the Notes.
+(b)
+Unless the Issuers default in payment of the redemption price, on and after any Redemption Date interest will cease to accrue on the Notes or portions thereof called for redemption.
+(c)
+In the event of any redemption of Notes, the Issuers shall not be required to (i) register the transfer of or exchange any Note during a period beginning at the opening of business 15 days before the mailing of notice of redemption of the Notes and ending at the close of business on the day of such mailing, or (ii) register the transfer of or exchange any Note so selected for redemption, in whole or in part, except the unredeemed portion of any Note being redeemed in part.
+(d)
+The Issuers’ actions and determinations in determining the redemption price shall be conclusive and binding for all purposes, absent manifest error. The Trustee shall have no duty to determine, or verify the calculation of, the redemption price.
+(e)
+Notwithstanding any provision of this Indenture to the contrary, installments of interest on any series of Notes that are due and payable on an Interest Payment Date falling on or prior to a Redemption Date will be payable on such Interest Payment Date to the Holders as of the close of business on the relevant Regular Record Date immediately preceding such Interest Payment Date.
+Article IV
+ADDITIONAL COVENANTS
+4.01
+Limitation on Liens
+. Prior to an IG Release Event, neither the Issuers nor any Guarantor will, directly or indirectly, create, incur or assume to exist any Lien, other than Permitted Liens, on any of their respective property or assets (including Capital Stock of any Subsidiary), whether now owned or hereafter acquired, that secures Indebtedness for Borrowed Money, unless the Notes are secured equally and ratably (or, at the Issuers’ option, on a senior basis to) with (or prior to) such Indebtedness for Borrowed Money for so long as such indebtedness is secured by such Lien.
+From and after an IG Release Event, none of the Issuers, the Parent Guarantor, the Partnership nor any Restricted Subsidiary will, directly or indirectly, create, incur or assume to exist (collectively, “incur”) any Lien, other than Permitted Liens, on any Principal Property or
+21
+any Capital Stock or Indebtedness for Borrowed Money of any Subsidiary of the Parent Guarantor that owns any Principal Property to secure any Indebtedness for Borrowed Money, unless the Notes are secured equally and ratably (or, at the Issuers’ option, on a senior basis to) with (or prior to) such Indebtedness for Borrowed Money for so long as such indebtedness is secured by such Lien.
+Any Lien created for the benefit of the Holders of the Notes pursuant to this
+Section 4.01
+will be required by its terms to provide that such Lien shall be automatically and unconditionally released and discharged upon the release and discharge of the Lien that gave rise to such Lien created for the benefit of the Holders of the Notes.
+For purposes of determining compliance with this
+Section 4.01
+, (x) a Lien need not be incurred solely by reference to one category of Permitted Liens, but may be incurred under any combination of such categories (including in part under one such category and in part under any other such category) and (y) in the event that a Lien (or any portion thereof) meets the criteria of one or more of such categories of Permitted Liens, the Issuers shall, in their sole discretion, divide or classify, and may subsequently reclassify at any time, such Lien (or any portion thereof) in any manner that complies with this “Limitation on Liens” covenant and the definition of “Permitted Liens.”
+This
+Section 4.01
+requires only equal and ratable treatment in the application of proceeds of Collateral and does not require that the Trustee or the Collateral Agent have any ability to control the Collateral or the enforcement of remedies.
+4.02
+Limitation on Sale and Lease Back Transactions
+.
+(a)
+From and after an IG Release Event, neither the Issuers nor any Restricted Subsidiary will enter into any Sale and Lease Back Transaction with respect to any Principal Property with any Person (other than the Issuers, the Parent Guarantor or another Guarantor). The foregoing restriction, however, will not apply to, and therefore will be excluded from any computation under Section 4.02(b) below and under clause (43) of the definition of “Permitted Liens,” any Sale and Lease Back Transaction (and any Attributable Debt relating thereto) if:
+(i)
+the Issuers or any Restricted Subsidiary are permitted to create Indebtedness for Borrowed Money secured by a Lien pursuant to any of the Permitted Liens (excluding, for the purposes of this clause (i), Permitted Liens that can be incurred pursuant to clause (43) of the definition of “Permitted Liens”) on the Principal Property involved in such Sale and Lease Back Transaction, in an amount at least equal to the Attributable Debt with respect to such Sale and Lease Back Transaction, without equally and ratably securing the Notes;
+(ii)
+the proceeds of such Sale and Lease Back Transaction are at least equal to the fair market value of the affected Principal Property (as determined in good faith by the Parent Guarantor’s Chief Executive Officer, Chief Financial Officer, Treasurer or Controller) and the Parent Guarantor or any Subsidiary of the Parent Guarantor applies an amount equal to the net proceeds of such Sale and Lease Back Transaction within 365 days thereof to the prepayment or retirement of Indebtedness for Borrowed Money of the Parent Guarantor or any Subsidiary of the Parent Guarantor (other than debt that is subordinated to the Notes or debt owed to the Parent Guarantor or any Subsidiary of the Parent Guarantor );
+(iii)
+the Parent Guarantor or any Subsidiary of the Parent Guarantor applies an amount equal to the net proceeds of such Sale and Lease Back Transaction within 365
+22
+days thereof to the purchase, construction, development, expansion or improvement of other property;
+(iv)
+such Sale and Lease Back Transaction involves a lease for a term, including renewals, of not more than three years or involves the extension, renewal or replacement (or successive extensions, renewals or replacements), in whole or in part, of a lease pursuant to a Sale and Lease Back Transaction otherwise permitted under this
+Section 4.02
+,
+provided
+that such extension, renewal or replacement is limited to all or any part of the same property leased under the lease so extended, renewed or replaced (plus improvements to such property);
+(v)
+such Sale and Lease Back Transaction is between the Parent Guarantor or the Issuers and any Subsidiary of the Parent Guarantor, or between any Subsidiaries of the Parent Guarantor;
+(vi)
+such Sale and Lease Back Transaction is executed at the time of, or within 12 months after the latest of, the acquisition, the completion of construction or improvement, or the commencement of substantial commercial operation, of the Principal Property covered thereby, or involves property of a Person existing at the time such Person is merged or amalgamated into or consolidated with, or acquired by, the Parent Guarantor or a Subsidiary of the Parent Guarantor , or at the time of a sale, lease or other disposition of the properties of such Person as an entirety or substantially as an entirety to the Parent Guarantor or a Subsidiary of the Parent Guarantor;
+(vii)
+the lease in such Sale and Lease Back Transaction secures or relates to industrial revenue or pollution control bonds; or
+(viii)
+the lease payment in such Sale and Lease Back Transaction is created in connection with a project financed with, and such obligation constitutes, a Nonrecourse Obligation.
+(b)
+Notwithstanding the restrictions in the first sentence of
+Section 4.02(a)
+, the Issuers or any Restricted Subsidiary may enter into any Sale and Lease Back Transaction with respect to any Principal Property which would otherwise be subject to such restrictions, provided that after giving effect thereto, the aggregate amount of all Attributable Debt with respect to all such Sale and Lease Back Transactions (not including any Attributable Debt permitted to be incurred pursuant to the exceptions set forth in the first paragraph above) plus the aggregate amount of all secured Indebtedness for Borrowed Money incurred pursuant to clause (43) of the definition of “Permitted Liens” does not exceed the greater of (i) 15% of Consolidated Net Tangible Assets and (ii) $1.0 billion.
+4.03
+Additional Subsidiary Guarantees
+.
+(a)
+Prior to an IG Release Event, subject to the defeasance and covenant defeasance provisions of Section 13.02 of the Base Indenture, the Issuers shall cause any wholly-owned Subsidiary of the Issuers, the Parent Guarantor or any other Guarantor (other than any Excluded Subsidiary (as defined in the Credit Agreement) or a Guarantor) that is or becomes an obligor with respect to any guarantee of any Equally and Ratably Secured Indebtedness to, in each case, within 90 days, (1) execute and deliver to the Trustee a supplemental indenture pursuant to which such Subsidiary will provide for a Guarantee by such Subsidiary, and (2) grant a first lien security interest in such Subsidiary’s property and assets (other than Excluded Property) to the Collateral Agent, for the benefit of itself, the Holders and the Trustee, by executing and delivering to the Collateral Agent a supplement or joinder to the applicable Collateral Documents, to the extent required pursuant to
+Section 4.01
+;
+provided
+that in no event shall a Subsidiary be required to provide a Guarantee under the Notes of any series if the Issuers reasonably determine that such Guarantee is prohibited by, or would be unduly burdensome
+23
+under, applicable laws or would result in adverse tax consequences to the Parent Guarantor or any of its Subsidiaries. Any such Guarantee or Lien of the Notes provided by a Subsidiary of the Parent Guarantor shall be subject to the release and other provisions under Article XIV and Article XV of the Base Indenture, in each case as supplemented by this First Supplemental Indenture.
+(b)
+The Parent Guarantor may elect, in its sole discretion, to cause or allow, as the case may be, any Subsidiary that is not otherwise required to be a Subsidiary Guarantor to become a Subsidiary Guarantor, in which case such Subsidiary shall not be required to comply with the 90-day period described in Section 4.03(a) hereof and such Guarantee may be released at any time upon the request of such Guarantor if such Guarantor would not then otherwise be required to Guarantee the Notes pursuant to the Indenture.
+4.04
+Change of Control
+.
+(a)
+Upon the occurrence of a Change of Control Triggering Event with respect to a series of Notes, unless the Issuers have exercised their right to redeem the Notes of such series pursuant to
+Article III
+of this First Supplemental Indenture, each Holder of Notes will have the right to require the Issuers to repurchase all or a portion (equal to $2,000 or integral multiples of $1,000 in excess thereof) of such Holder’s Notes of such series pursuant to an offer (the “
+Change of Control Offer
+”) at a purchase price in cash equal to 101% of the aggregate principal amount of Notes to be repurchased
+plus
+accrued and unpaid interest, if any, to, but excluding, the date of purchase (the “
+Change of Control Payment
+”), subject to the rights of Holders of Notes of such series on the relevant Regular Record Date to receive interest due on the relevant Interest Payment Date. Notwithstanding the foregoing, installments of interest on Notes of such series that are due and payable on Interest Payment Dates falling on or prior to a Change of Control Payment Date will be payable on the Interest Payment Date to the registered Holders as of the close of business on the relevant Regular Record Date.
+(b)
+Within 30 days following the date upon which the Change of Control Triggering Event with respect to a series of Notes occurred or, at the Issuers’ option, prior to and conditioned on the occurrence of, any Change of Control, but after public announcement of the transaction that constitutes or may constitute the Change of Control, the Issuers will be required to deliver a notice to each Holder of such Notes, with a copy to the Trustee, which notice shall govern the terms of the Change of Control Offer. Such notice shall state, among other things, the purchase date, which must be no earlier than 10 days nor (except to the extent such notice is conditioned upon the occurrence of a Change of Control Triggering Event) later than 60 days from the date such notice is sent and, if the notice is sent prior to the Change of Control, no earlier than the date of the occurrence of the Change of Control, other than as may be required by law (the “
+Change of Control Payment Date
+”). The Change of Control Payment Date may be designated by reference to the date that the Change of Control Triggering Event is satisfied, rather than a specific date. The notice will, if sent prior to the date of consummation of the Change of Control, state that the Change of Control Offer is conditioned on the Change of Control Triggering Event occurring on or prior to the Change of Control Payment Date.
+(c)
+On the Change of Control Payment Date, the Issuers will be required, to the extent lawful, to:
+(i)
+accept for payment all Notes properly tendered pursuant to the Change of Control Offer;
+(ii)
+deposit with the Paying Agent an amount equal to the Change of Control Payment in respect of all Notes or portions of Notes properly tendered; and
+(iii)
+deliver or cause to be delivered to the Trustee the Notes properly accepted together with an Officer’s Certificate stating the aggregate principal amount of Notes or portions of Notes being purchased.
+24
+(d)
+The Issuers shall not be required to make a Change of Control Offer with respect to a series of Notes if (i) a third party makes such an offer in the manner and at the times required and otherwise in compliance with the requirements applicable to such an offer had it been made by the Issuers, and such third party purchases all Notes of such series properly tendered and not withdrawn under its offer or (ii) a notice of redemption of all Outstanding Notes of such series has been given pursuant to
+Article III
+of this First Supplemental Indenture
+,
+unless and until there is a default in payment of the applicable redemption price.
+(e)
+If Holders of not less than 90% in aggregate principal amount of the Outstanding Notes of a series validly tender and do not withdraw such Notes in an offer to repurchase such Notes upon a Change of Control Triggering Event and the Issuers, or any third party making an offer to repurchase such Notes upon a Change of Control Triggering Event in lieu of the Issuers, as described in
+clause (d) above
+, purchase all of the Notes of such series validly tendered and not withdrawn by such Holders, then the Issuers shall have the right, upon not less than 10 days’ nor more than 60 days’ prior notice to each Holder of such Notes, with a copy to the Trustee, given not more than 30 days following the Change of Control Payment Date, to redeem all Notes of such series that remain Outstanding following such purchase at a redemption price in cash equal to 101% of the principal amount thereof,
+plus
+accrued and unpaid interest, if any, to, but excluding, the Redemption Date (subject to the right of the Holders of record on the relevant Regular Record Date to receive interest due on the relevant Interest Payment Date).
+(f)
+To the extent that the provisions of any securities laws or regulations, including Rule 14e-1 under the Exchange Act, conflict with the Change of Control Triggering Event provisions of the Indenture and the Notes, the Issuers shall not be deemed to have breached their obligations under the Indenture and the Notes by virtue of compliance with the securities laws and regulations. The Issuers may rely on any no-action letters issued by the Commission indicating that the staff of the Commission will not recommend enforcement action in the event a tender offer satisfies certain conditions.
+(g)
+The Issuers’ obligation to make a Change of Control Offer and/or a Change of Control Payment as a result of a Change of Control Triggering Event with respect to any series of Notes may be waived or modified with the written consent of Holders of a majority of the aggregate Outstanding principal amount of such series of Notes.
+(h)
+The Trustee shall not be responsible for monitoring the ratings of the Notes, any Rating Event or any Change of Control Triggering Event.
+4.05
+Additional Amounts
+.
+(a)
+All payments made by or on behalf of the Issuers under or with respect to the Notes and that any Guarantor makes under or with respect to any Guarantee will be made free and clear of and without withholding or deduction for or on account of any present or future tax, duty, levy, impost, assessment or other governmental charges (including, without limitation, penalties, interest and other similar liabilities related thereto) of whatever nature (collectively, “
+Taxes
+”) imposed or levied by or on behalf of Canada, the United States, or any other jurisdiction in which either Issuer or any Guarantor is incorporated, organized or otherwise resident or engaged in or carrying on business for tax purposes or from or through which either of the Issuers, any Guarantor or any of their paying agents makes any payment on the Notes or Guarantee, or by, in each case any political subdivision or taxing authority or agency thereof or therein (each, a “
+Relevant Taxing Jurisdiction
+”), unless withholding or deduction is then required by law. If either Issuer or any Guarantor or any other applicable withholding agent is required to withhold or deduct any amount for or on account of Taxes of a Relevant Taxing Jurisdiction from any payment made under or with respect to the Notes or any Guarantee, such Issuer or such Guarantor, as the case may be, will pay additional amounts (“
+Additional Amounts
+”) as may be necessary to ensure that the net amount received by each Holder or beneficial owner of the Notes after such withholding or deduction (including any withholding or deduction attributable to the
+25
+Additional Amounts) will be not less than the amount the Holder or beneficial owners would have received if such Taxes had not been required to be withheld or deducted.
+(b)
+Neither the Issuers nor any Guarantor will, however, pay Additional Amounts in respect or on account of:
+(A)
+any Taxes imposed by reason of the Holder or beneficial owner (or a fiduciary, settlor, beneficiary, member or shareholder of, or possessor of power over, such Holder or beneficial owner, if such Holder or beneficial owner is an estate, trust, partnership, limited liability company or corporation) being considered as having a present or former connection (including, but not limited to, citizenship, nationality, residence, domicile, incorporation, or existence of a business, a permanent establishment, a dependent agent, a place of business or a place of management present or deemed present within such Relevant Taxing Jurisdiction) to the Relevant Taxing Jurisdiction (other than any connection arising solely from the acquisition, ownership or disposition of the Notes, the receipt of payments under or with respect to the Notes or any Guarantee, or the exercise or enforcement of rights under or with respect to the Notes, the Indenture or any Guarantee);
+(B)
+any Taxes that are imposed or withheld by reason of the failure of the Holder or beneficial owner of the Notes, following the Issuers’ written request addressed to the Holder (and made at a time that would enable the Holder or beneficial owner acting reasonably to comply with that request, and in all events at least 30 calendar days before the relevant date on which payment under or with respect to the Notes or any Guarantee is due and payable) to comply with any certification or identification requirements, whether required or imposed by statute, regulation or administrative practice of a Relevant Taxing Jurisdiction, as a precondition to exemption from, or reduction in the rate of deduction or withholding of, Taxes imposed by the Relevant Taxing Jurisdiction (including, without limitation, a certification that the Holder or beneficial owner is not resident in the Relevant Taxing Jurisdiction), but in each case only to the extent that the Holder or beneficial owner, as the case may be, is legally eligible to provide such certification;
+(C)
+any estate, inheritance, gift, sales, transfer, personal property or similar Taxes;
+(D)
+any Tax which is payable otherwise than by deduction or withholding from payments made under or with respect to the Notes;
+(E)
+any Canadian Taxes paid or payable by reason of (i) the Holder, beneficial owner of the Notes or other recipient of the amount not dealing at arm’s length with an Issuer or a Guarantor for the purposes of the
+Income Tax Act
+(Canada) and the regulations thereunder (the “Canadian Tax Act”), or (ii) the Holder or beneficial owner of Notes being a “specified non-resident shareholder”, or not dealing at arm’s length with a “specified shareholder” of an Issuer for the purposes of subsection 18(5) of the Canadian Tax Act;
+(F)
+any Canadian Taxes to the extent such Taxes would not have been imposed but for such Holder, beneficial owner of the Notes or recipient of the amount being an entity in respect of which an Issuer or a Guarantor is a “specified entity” (as defined in subsection 18.4(1) of the Canadian Tax Act);
+26
+(G)
+any Tax imposed on or with respect to any payment by the Issuers or a Guarantor to the Holder if such Holder is a fiduciary or partnership or person other than the sole beneficial owner of such payment to the extent that Taxes would not have been imposed on such payment had the beneficiary, partner or other beneficial owner directly held the Note;
+(H)
+any Tax that is imposed or levied by reason of the presentation (where presentation is required in order to receive payment) of the Notes for payment on a date more than 30 days after the date on which such payment became due and payable or the date on which payment thereof is duly provided for, whichever is later, except to the extent that the beneficial owner or Holder thereof would have been entitled to Additional Amounts had the Notes been presented for payment on any date during such 30 day period;
+(I)
+any Tax that is imposed or levied on or with respect to a Note presented for payment on behalf of a Holder or beneficial owner who would have been able to avoid such withholding or deduction by presenting the relevant Note to another paying agent in a member state of the European Union;
+(J)
+any Taxes imposed pursuant to Sections 1471 through 1474 of the Internal Revenue Code of 1986, as amended (the “Code”) as of the Issue Date (and any amended or successor version that is substantially comparable), any regulations or other official guidance thereunder or agreements (including any intergovernmental agreements or any laws, rules or practices implementing such intergovernmental agreements) entered into in connection therewith; or
+(K)
+any backup withholding pursuant to Section 3406 of the Code.
+In addition, Additional Amounts will not be payable with respect to any Taxes that are imposed in respect of any combination of the above items.
+(c)
+The Issuers and each Guarantor, if they are applicable withholding agents (or are otherwise required to withhold amounts under applicable law), will (i) make such withholding or deduction required by applicable law and (ii) remit the full amount deducted or withheld to the relevant taxing authority in accordance with applicable law.
+(d)
+At least 30 calendar days prior to each date on which any payment under or with respect to the Notes is due and payable, if the Issuers or any Guarantor will be obligated to pay Additional Amounts with respect to such payment (unless such obligation to pay Additional Amounts arises after the 30th day prior to the date on which payment under or with respect to the Notes is due and payable, in which case it will be promptly thereafter), the Issuers will deliver to the Trustee an Officer’s Certificate stating that such Additional Amounts will be payable and the amounts so payable and will set forth such other information (other than the identities of Holders and beneficial owners) necessary to enable the Trustee or Paying Agent, as the case may be, to pay such Additional Amounts to Holders and beneficial owners on the relevant payment date. The Trustee will make such payments in the same manner as any other payments on the Notes. The Issuers will provide the Trustee with documentation reasonably satisfactory to the Trustee evidencing payment of such Additional Amounts.
+(e)
+Upon request, the Issuers or the relevant Guarantor will take reasonable efforts to furnish to the Trustee or a Holder within a reasonable time certified copies of tax
+27
+receipts or other evidence of the payment by the Issuers or such Guarantor, as the case may be, of any Taxes imposed or levied by a Relevant Taxing Jurisdiction.
+(f)
+The Issuers and each Guarantor will pay any present or future stamp, issue, registration, court documentation, excise or property taxes or other similar taxes, charges and duties, including interest, additions to tax and penalties with respect thereto, imposed by any Relevant Taxing Jurisdiction in respect of the receipt of any payment under or with respect to the Notes or any Guarantee, the execution, issue, delivery or registration of the Notes, any Guarantee or the Indenture or any other document or instrument referred to thereunder and any such taxes, charges, duties or similar levies imposed by any jurisdiction as a result of, or in connection with, the enforcement of the Notes, such Guarantee or the Indenture or any such other document or instrument following the occurrence of any Event of Default with respect to the Notes. Neither the Issuers nor any Guarantor will, however, pay such amounts that are imposed on or result from a sale or other transfer or disposition by a Holder or beneficial owner of a Note.
+(g)
+The obligations described under this
+Section 4.05
+will survive any termination, defeasance or discharge of the Indenture and shall apply
+mutatis mutandis
+to any jurisdiction in which any successor person to the Issuers or any Guarantor is organized, incorporated or otherwise resident or engaged in or carrying on business for tax purposes or any jurisdiction from or through which either of the Issuers, any Guarantor or any of their paying agents makes any payment on the Notes or Guarantee and any political subdivision or taxing authority or agency thereof or therein.
+Article V
+GUARANTEE; COLLATERAL AND SECURITY
+5.01
+Guarantee
+.
+(a)
+The guarantee provisions of Article XIV of the Base Indenture, as supplemented hereby, will apply to the Notes. Each Holder, by accepting the Notes and Guarantees of the applicable series, consents and agrees to each of the provisions of Article XIV of the Base Indenture, as supplemented hereby. In addition to the circumstances provided under Section 14.04 of the Base Indenture, a Guarantee provided by a Subsidiary Guarantor (other than the Partnership) shall be automatically and unconditionally released and discharged concurrently with the release or discharge of such Subsidiary Guarantor from its obligation to guarantee the Equally and Ratably Secured Indebtedness that gave rise to such Guarantee.
+(b)
+Notwithstanding anything to the contrary in the Base Indenture, if the Issuers exercise their option to effect defeasance or covenant defeasance with respect to a series of Notes pursuant to Section 13.02 of the Base Indenture, or satisfy and discharge the Indenture with respect to a series of Notes pursuant to Section 13.01 of the Base Indenture, (i) the Guarantees of such series of Notes by the Guarantors (other than the Parent Guarantor and the Partnership) shall cease to be of further effect and such Guarantors shall be automatically and unconditionally released and discharged from all of their obligations with respect to such Guarantees, and (ii) at the election of the Issuers, the Parent Guarantee and the Partnership Guarantee of such series of Notes shall cease to be of further effect and the Parent Guarantor and the Partnership shall be automatically released and discharged from all of their obligations with respect to such Guarantees.
+5.02
+Collateral and Security
+. The Notes and the Subsidiary Guarantees are secured by first-priority Liens on the Collateral, subject to the terms of the Collateral Documents and the Intercreditor Agreements. The provisions contained in Article XV of the Base Indenture will apply to each series of the Notes. Each Holder, by accepting the Notes and Guarantees of the applicable series, consents and agrees to each of the provisions of Article XV of the Base Indenture.
+28
+Article VI
+MISCELLANEOUS
+6.01
+Application of First Supplemental Indenture
+. The Base Indenture, as supplemented by this First Supplemental Indenture, is in all respects ratified and confirmed and all of the provisions contained in the Base Indenture in respect of the rights, privileges, immunities, powers and duties of the Trustee and the Collateral Agent shall be applicable in respect of this First Supplemental Indenture as fully and with like effect as if set forth herein in full. This First Supplemental Indenture shall be deemed part of the Base Indenture in the manner and to the extent herein and therein provided.
+6.02
+Trust Indenture Act
+. To the extent the Trust Indenture Act applies to the Indenture, the Notes, the Guarantees or the Collateral, if any provision of the Indenture limits, qualifies or conflicts with a provision of the Trust Indenture Act that is required under the Trust Indenture Act to be a part of and govern the Indenture, the latter provision shall control. To the extent the Trust Indenture Act applies to the Indenture, the Notes, the Guarantees or the Collateral, if any provision of the Indenture modifies or excludes any provision of the Trust Indenture Act that may be so modified or excluded, the latter provision shall be deemed to apply to the Indenture as so modified or to be excluded, as the case may be.
+6.03
+Conflict with Base Indenture
+. To the extent not expressly amended or modified by this First Supplemental Indenture, the Base Indenture shall remain in full force and effect. If any provision of this First Supplemental Indenture relating to the Notes, the Guarantees or the Collateral is inconsistent with any provision of the Base Indenture, the provision of this First Supplemental Indenture shall control.
+6.04
+Governing Law; Waiver of Trial by Jury; Submission to Jurisdiction
+. This First Supplemental Indenture, the Notes and the Guarantees shall be governed by, and construed in accordance with, the laws of the State of New York, as applied to contracts made and performed within the State of New York, without regard to principles of conflicts of law that would result in the application of the laws of another jurisdiction. Any legal suit, action or proceeding arising out of or based upon this First Supplemental Indenture or the transactions contemplated hereby may be instituted in any state or Federal court in the Borough of Manhattan, New York, New York, and any appellate court from any thereof, and each of the parties hereto and the Holders, by acceptance of the Notes, hereby irrevocably submits to the exclusive jurisdiction of such courts in any such suit, action or proceeding.
+EACH OF THE ISSUERS, THE GUARANTORS, THE TRUSTEE, THE COLLATERAL AGENT AND EACH HOLDER OF A NOTE, BY ITS ACCEPTANCE THEREOF, HEREBY IRREVOCABLY WAIVES, TO THE FULLEST EXTENT PERMITTED BY APPLICABLE LAW, ANY AND ALL RIGHT TO A TRIAL BY JURY IN ANY LEGAL PROCEEDING ARISING OUT OF OR RELATING TO THIS FIRST SUPPLEMENTAL INDENTURE, THE NOTES OR THE TRANSACTIONS CONTEMPLATED HEREBY.
+6.05
+Successors
+. All agreements of the Issuers in the Base Indenture, this First Supplemental Indenture and the Notes shall bind their respective successors. All agreements of the Trustee and the Collateral Agent in the Base Indenture and this First Supplemental Indenture shall bind their respective successors. All agreements of the Guarantors in the Base Indenture and this First Supplemental Indenture shall bind their respective successors.
+29
+6.06
+Counterparts
+. This First Supplemental Indenture may be executed in any number of counterparts, each of which so executed shall be deemed to be an original, but all such counterparts shall together constitute but one and the same instrument. The exchange of copies of this First Supplemental Indenture and of signature pages by PDF transmission will constitute effective execution and delivery of this First Supplemental Indenture as to the parties hereto and may be used in lieu of the original First Supplemental Indenture for all purposes. Signatures of the parties hereto transmitted by email transmission with PDF attachment will be deemed to be their original signatures for all purposes. For the avoidance of doubt, the words “execution,” “signed,” “signature,” “delivery” and words of like import in this First Supplemental Indenture shall be deemed to include images of manually executed signatures transmitted by electronic format (including, without limitation, “pdf”, “tif” or “jpg”) and other electronic signatures (including, without limitation, DocuSign and AdobeSign), deliveries or the keeping of records in electronic form, each of which shall be of the same legal effect, validity or enforceability as a manually executed signature, physical delivery thereof or the use of a paper based recordkeeping system, as the case may be, and the parties hereto consent to conduct the transactions contemplated hereunder by electronic means;
+provided that
+, notwithstanding anything herein to the contrary, neither the Trustee nor the Collateral Agent is under any obligation to agree to accept electronic signatures in any form or in any format unless expressly agreed to by the Trustee or the Collateral Agent, as applicable, pursuant to reasonable procedures approved by the Trustee or the Collateral Agent, respectively.
+6.07
+Trustee and Collateral Agent Disclaimer
+. Neither the Trustee nor the Collateral Agent makes any representation as to the validity, adequacy or sufficiency of this First Supplemental Indenture and the Notes other than as to the validity of the execution and delivery of the First Supplemental Indenture by the Trustee and the Collateral Agent and the authentication of the Notes by the Trustee or any Authenticating Agent. The recitals and statements herein and in the Notes are deemed to be those of the Issuers and not of the Trustee or the Collateral Agent and neither the Trustee nor the Collateral Agent assumes responsibility for the same and neither the Trustee nor the Collateral Agent makes any representation with respect to such matters. Neither the Trustee, the Collateral Agent nor any Authenticating Agent shall be accountable for the use or application by the Issuers of Notes or the proceeds thereof.
+[
+Remainder of page intentionally left blank
+]
+30
+IN WITNESS WHEREOF
+, the parties hereto have caused this First Supplemental Indenture to be duly executed as of the date first above written.
+1011778 B.C. UNLIMITED LIABILITY COMPANY, as the Issuer
+By:
+/s/ Joshua Kobza_____________
+Name: Joshua Kobza
+Title: Authorized Person
+NEW RED FINANCE, INC., as the Co-Issuer
+By:
+/s/ Joshua Kobza_____________
+Name: Joshua Kobza
+Title: Authorized Person
+RESTAURANT BRANDS INTERNATIONAL INC., as the Parent Guarantor
+By:
+/s/ Joshua Kobza_____________
+Name: Joshua Kobza
+Title: Chief Executive Officer
+[Signature Page to First Supplemental Indenture]
+BK Acquisition, Inc.,
+BK Whopper Bar, LLC,
+Burger King Capital Finance, Inc.,
+Burger King Interamerica, LLC, by its sole member Burger King Company LLC,
+Burger King International, LLC,
+Burger King Investments, Inc.,
+Burger King Company LLC,
+BK 7908 Frankfort IN LLC, by its sole manager Burger King Company LLC,
+Mirabile Investment Corporation,
+Tim Hortons (New England), Inc.,
+CAPITAL 94, LLC,
+Firehouse of America, LLC, by its sole member FRG, LLC,
+FRG, LLC,
+Tim Donut U.S. Limited, Inc.,
+Tim Hortons USA Inc.,
+Popeyes Louisiana Kitchen, Inc.,
+TH Jamestown LLC, by its sole manager Tim Donut U.S. Limited, Inc.,
+Nashville Quality, LLC,
+CARROLS CORPORATION,
+Carrols LLC, by its managing member CARROLS CORPORATION,
+Carrols Restaurant Group, LLC,
+New CFH, LLC,
+BKE US Finance LLC, by its sole member BK APAC IP GmbH,
+BKE US Finance LP, by its general partner BK APAC IP GmbH,
+1011778 Subco Holdings ULC,
+1013414 B.C. Unlimited Liability Company,
+1013421 B.C. Unlimited Liability Company,
+1014369 B.C. Unlimited Liability Company,
+1019334 B.C. Unlimited Liability Company,
+1028539 B.C. Unlimited Liability Company,
+1029261 B.C. Unlimited Liability Company,
+1057772 B.C. Unlimited Liability Company,
+1112090 B.C. Unlimited Liability Company,
+1112097 B.C. Unlimited Liability Company,
+1112100 B.C. Unlimited Liability Company,
+1112104 B.C. Unlimited Liability Company,
+1112106 B.C. Unlimited Liability Company,
+1432697 B.C. Unlimited Liability Company,
+12 LP Subco Holdings ULC,
+[Signature Page to First Supplemental Indenture]
+12-2019 Holdings ULC,
+12Kr Holdings ULC,
+12Krr Holdings ULC,
+12zz Holdings ULC,
+2097a Holdings ULC,
+2097aa Holdings ULC,
+2097b Holdings ULC,
+BC12Sub-Orange Holdings ULC,
+BCp US, LP, by its general partner, 1011778 B.C. Unlimited Liability Company,
+BCP-SUB, LLC, by its sole member Société en
+commandite Tarte 3 / Pie 3 Limited Partnership,
+BK Canada Service ULC,
+Firehouse Subs of Canada Ltd.,
+IPCoA Holdings ULC,
+IPCoAA Holdings ULC,
+IPCoB Holdings ULC,
+KR1 Holdings ULC,
+KR19TDL Holdings ULC,
+KR3 Holdings ULC,
+KR4 Holdings ULC,
+KR5 Holdings ULC,
+KR6 Holdings ULC,
+KR7 Holdings ULC,
+KR8 Holdings ULC,
+KR9 Holdings ULC,
+LAX Holdings ULC,
+Lax Subco 2 Holdings Inc.,
+LDTa Holdings ULC,
+LDTaa Holdings ULC,
+LDTc Holdings ULC,
+PBB Holdings ULC,
+PLK Enterprises of Canada, Inc.,
+RB Crispy Chicken Holdings ULC,
+RB OCS Holdings ULC,
+RB Timbit Holdings ULC,
+RBH Midco Holdings ULC,
+RBH Sub1 Holdings ULC,
+RBH Sub3 Holdings Corporation,
+RBH Subco 4 Holdings ULC,
+RBHzz Holdings ULC,
+TDLrr Subco Holdings ULC,
+The TDL Group Corp. / Groupe TDL Corporation,
+ZN1 Holdings ULC,
+ZN19TDL Holdings ULC,
+ZN3 Holdings ULC,
+[Signature Page to First Supplemental Indenture]
+ZN4 Holdings ULC,
+ZN5 Holdings ULC,
+ZN6 Holdings ULC,
+ZN7 Holdings ULC,
+ZN8 Holdings ULC,
+ZN9 Holdings ULC,
+Lax Subco Holdings ULC,
+Burger King Canada Holdings Inc. / Placements Burger King Canada Inc.,
+GPAir Limited,
+Orange Group International, Inc.,
+Restaurant Brands Holdings Corporation,
+Tim Hortons Canadian IP Holdings Corporation,
+Société en commandite 2097P / 2097P Limited Partnership, by its general partner, 1112097 B.C. Unlimited Liability Company,
+Société en commandite BC12 / BC12 Limited Partnership, by its general partner, 12-2019 Holdings ULC,
+Société en commandite BC12P / BC12P Limited Partnership, by its general partner, 12-2019 Holdings ULC,
+Société en commandite IPCO / IPCO Limited Partnership, by its general partner, Tim Hortons Canadian IP Holdings Corporation,
+Société en commandite LDTB / LDTB Limited Partnership, by its general partner, The TDL Group Corp. / Groupe TDL Corporation,
+Société en commandite P2019 / P2019 Limited Partnership, by its general partner, 1011778 B.C. Unlimited Liability Company,
+Société en commandite Tarte 3 / Pie 3 Limited Partnership, by its general partner, 1011778 B.C. Unlimited Liability Company,
+Société en commandite Tarte 4 / Pie 4 Limited Partnership, by its general partner, 12-2019 Holdings ULC,
+Société en commandite ZN4 / ZN4 Limited Partnership, by its general partner, ZN4 Holdings ULC,
+Blue Finance Holdings 4, LLC,
+Blue Holdco aka8, LLC,
+LLC-QQ, LLC,
+LLC-QZ, LLC,
+LLCxox, LLC,
+Orange Group, Inc.,
+[Signature Page to First Supplemental Indenture]
+Orange Intermediate, LLC,
+SBFD, LLC,
+WS Coinvest GP, Inc.,
+Restaurant Brands International US Services LLC,
+BK Delaware Holdings, LLC,
+North Pole Acquisition, LLC,
+NPFH Holdco, LLC,
+RB Kitchens, LLC,
+Restaurant Brands International Limited Partnership, by its general partner, Restaurant Brands International Inc., as the Subsidiary Guarantors
+By:
+/s/ Joshua Kobza_____________
+Name: Joshua Kobza
+Title: Authorized Person
+[Signature Page to First Supplemental Indenture]
+WILMINGTON TRUST, NATIONAL ASSOCIATION, as Trustee
+By:
+/s/ Karleen R. Bratland
+Name: Karleen R. Bratland
+Title: Assistant Vice President
+WILMINGTON TRUST, NATIONAL ASSOCIATION, as Collateral Agent
+By:
+/s/ Karleen R. Bratland
+Name: Karleen R. Bratland
+Title: Assistant Vice President
+[Signature Page to First Supplemental Indenture]
+Exhibit A
+FORM OF NOTE
+Each Global Note shall bear the following legend:
+THIS SECURITY IS A GLOBAL SECURITY WITHIN THE MEANING OF THE INDENTURE HEREINAFTER REFERRED TO AND IS REGISTERED IN THE NAME OF A DEPOSITARY OR A NOMINEE THEREOF. THIS SECURITY IS EXCHANGEABLE FOR SECURITIES REGISTERED IN THE NAME OF A PERSON OTHER THAN THE DEPOSITARY OR ITS NOMINEE ONLY IN THE LIMITED CIRCUMSTANCES DESCRIBED IN THE INDENTURE AND, UNLESS AND UNTIL IT IS EXCHANGED IN WHOLE OR IN PART FOR SECURITIES IN DEFINITIVE REGISTERED FORM, THIS SECURITY MAY NOT BE TRANSFERRED EXCEPT AS A WHOLE BY THE DEPOSITARY TO THE NOMINEE OF THE DEPOSITARY OR BY A NOMINEE OF THE DEPOSITARY TO THE DEPOSITARY OR ANOTHER NOMINEE OF THE DEPOSITARY OR BY THE DEPOSITARY OR ANY SUCH NOMINEE TO A SUCCESSOR DEPOSITARY OR TO A NOMINEE OF SUCH SUCCESSOR DEPOSITARY.
+Each Global Note having The Depository Trust Company as the Depositary shall have the following legend:
+UNLESS THIS SECURITY IS PRESENTED BY AN AUTHORIZED REPRESENTATIVE OF THE DEPOSITORY TRUST COMPANY, A NEW YORK CORPORATION (“DTC”), TO THE ISSUERS OR THEIR AGENT FOR REGISTRATION OF TRANSFER, EXCHANGE OR PAYMENT, AND ANY SECURITY ISSUED IS REGISTERED IN THE NAME OF [*], OR SUCH OTHER NAME AS REQUESTED BY AN AUTHORIZED REPRESENTATIVE OF DTC (AND ANY PAYMENT IS MADE TO [*] OR TO SUCH OTHER ENTITY AS IS REQUIRED BY AN AUTHORIZED REPRESENTATIVE OF DTC), ANY TRANSFER, PLEDGE OR OTHER USE HEREOF FOR VALUE OR OTHERWISE BY OR TO ANY PERSON IS WRONGFUL SINCE THE REGISTERED OWNER HEREOF, [*], HAS AN INTEREST HEREIN.
+1011778 B.C. UNLIMITED LIABILITY COMPANY
+NEW RED FINANCE, INC.
+6.000% Senior Secured Notes due 2031
+No. [*]
+CUSIP No.: 68245XAV1
+ISIN No.: US68245XAV10
+$[*]
+1011778 B.C. Unlimited Liability Company, an unlimited liability company organized under the laws of British Columbia, and New Red Finance, Inc., a Delaware corporation, jointly and severally, for value received, promises to pay to [*], or registered assigns, the principal sum of [*] DOLLARS (as may be adjusted by the increase or decrease as reflected on the Schedule of Increases or Decreases in the Global Note attached hereto) on November 15, 2031 (the “
+Maturity Date
+”).
+Interest Payment Dates: May 15 and November 15 (each, an “
+Interest Payment Date
+”), commencing on May 15, 2027, and upon the Maturity Date.
+Interest Record Dates: May 1 and November 1 (each, a “
+Regular Record Date
+”).
+Reference is made to the further provisions of this 2031 Note contained herein, which will for all purposes have the same effect as if set forth at this place.
+[
+Signature Page to 2031 Note
+]
+IN WITNESS WHEREOF, the Issuers have caused this 2031 Note to be duly executed.
+1011778 B.C. UNLIMITED LIABILITY COMPANY, as the Issuer
+By:
+Name: Joshua Kobza
+Title: Authorized Person
+NEW RED FINANCE, INC., as the Co-Issuer
+By:
+Name: Joshua Kobza
+Title: Authorized Person
+[
+Signature Page to 2031 Note
+]
+This is one of the Securities of the series designated therein issued under the within-mentioned Indenture.
+Dated:
+WILMINGTON TRUST, NATIONAL ASSOCIATION, as Trustee
+By:
+Authorized Signatory
+[
+Signature Page to 2031 Note
+]
+(REVERSE OF NOTE)
+1011778 B.C. UNLIMITED LIABILITY COMPANY
+NEW RED FINANCE, INC.
+6.000% Senior Secured Notes due 2031
+1.
+Interest
+. 1011778 B.C. Unlimited Liability Company, an unlimited liability company organized under the laws of British Columbia, and New Red Finance, Inc., a Delaware corporation (together, the “
+Issuers
+”), jointly and severally, promises to pay interest on the principal amount of this 2031 Note at the rate per annum set forth above. Interest on the 2031 Notes shall be computed on the basis of a 360-day year of twelve 30-day months. The Issuers shall pay interest on the 2031 Notes in cash in arrears on May 15 and November 15 of each year, with the first payment on May 15, 2027, to the Holders in whose names such 2031 Note is registered at the close of business on May 1 and November 1, as the case may be (in each case, whether or not a Business Day), immediately preceding the related Interest Payment Date. Interest payable on the Maturity Date of the 2031 Notes or any Redemption Date of the 2031 Notes shall be payable to the Holder to whom the principal of such 2031 Note shall be payable; provided that installments of interest on the 2031 Notes that are due and payable on an Interest Payment Date falling on or prior to the Maturity Date or a Redemption Date will be payable on such Interest Payment Date to the Holders as of the close of business on the relevant Regular Record Date immediately preceding such Interest Payment Date. Interest payable on any Interest Payment Date, Redemption Date or Maturity Date shall be the amount of interest accrued from, and including, the next preceding Interest Payment Date in respect of which interest has been paid or duly provided for (or from and including the original issue date, if no interest has been paid or duly provided for with respect to the 2031 Notes) to, but excluding, such Interest Payment Date, Redemption Date or Maturity Date, as the case may be. If any Interest Payment Date, Redemption Date or Maturity Date is not a Business Day, the payment otherwise required to be made on such date, will be made on the next succeeding Business Day with the same force and effect as if made on the Interest Payment Date, Redemption Date or Maturity Date, as applicable; provided that no additional interest shall accrue with respect to the payment due on such date for the period from and after such Interest Payment Date, Redemption Date or Maturity Date, as the case may be, to the next succeeding Business Day.
+Any interest on this 2031 Note that is payable, but is not punctually paid or duly provided for, on any Interest Payment Date (herein called “
+Defaulted Interest
+”) shall forthwith cease to be payable to the Holder at the close of business on the relevant Regular Record Date, and such Defaulted Interest shall be paid by the Issuers in accordance with the provisions of Section 3.07 of the Base Indenture.
+The Issuers shall pay interest on overdue principal and premium, if any, and (to the extent legally enforceable under applicable law) upon any overdue installments of interest at the same rate borne by this 2031 Note.
+2.
+Paying Agent
+. Initially, the Trustee (as defined below) will act as Paying Agent. The Issuers may at any time designate additional Paying Agents or rescind the designation of any Paying Agent.
+3.
+Indenture; Defined Terms
+. This 2031 Note is one of the 6.000% Senior Secured Notes due 2031 (the “
+2031 Notes
+”) issued under the Indenture, dated as of November 16, 2026 (as amended, modified or supplemented from time to time in accordance therewith, the “
+Base Indenture
+” and, as supplemented by the First Supplemental Indenture, dated as of November 24, 2026, the “
+Supplemental Indenture
+” and together with the Base Indenture, the “
+Indenture
+”), by
+and among the Issuers, the Guarantors party thereto and Wilmington Trust, National Association, as trustee (in such capacity, the “
+Trustee
+”) and as collateral agent (in such capacity, the “
+Collateral Agent
+”). This 2031 Note is a “Security” and the 2031 Notes are “Securities” under the Indenture.
+For purposes of this 2031 Note, unless otherwise defined herein, capitalized terms herein are used as defined in the Indenture. The terms of the 2031 Notes include those stated in the Indenture and those made part of the Indenture by reference to the Trust Indenture Act. Notwithstanding anything to the contrary herein, the 2031 Notes are subject to all such terms, and Holders of 2031 Notes are referred to the Indenture and the Trust Indenture Act for a statement of them. To the extent the terms of the Indenture and this 2031 Note are inconsistent, the terms of the Indenture shall govern.
+4.
+Denominations: Transfer: Exchange
+. The 2031 Notes are in registered form, without coupons, in minimum denominations of $2,000 and integral multiples of $1,000 in excess thereof. A Holder shall register the transfer or exchange of 2031 Notes in accordance with the Indenture. The Issuers or the Security Registrar may require a Holder, among other things, to furnish appropriate endorsements and transfer documents and to pay certain transfer taxes or similar governmental charges payable in connection therewith as permitted by the Indenture.
+5.
+Redemption
+. The 2031 Notes are subject to optional redemption as further described in the Indenture. There is no sinking fund applicable to the 2031 Notes.
+6.
+Offer to Purchase Upon Change of Control Triggering Event
+. Upon the occurrence of a Change of Control Triggering Event, unless the Issuers have exercised their optional redemption rights, each Holder of 2031 Notes will have the right to require that the Issuers repurchase all or a portion (equal to a minimum of $2,000 or an integral multiple of $1,000 in excess thereof) of such Holder’s 2031 Notes, as further described in the Indenture.
+7.
+Defaults and Remedies
+. If certain Events of Default with respect to the 2031 Notes occur and are continuing, then the Trustee or the Holders of not fewer than 30% in aggregate principal amount of the Outstanding 2031 Notes may declare the principal amount and accrued and unpaid interest, if any, of all the 2031 Notes to be due and immediately payable, by a notice in writing to the Issuers (and to the Trustee if given by Holders), and upon any such declaration such principal amount and such accrued and unpaid interest shall become immediately due and payable.
+8.
+CUSIP and ISIN Numbers
+. No representation is made as to the accuracy of CUSIP or ISIN numbers as printed on the 2031 Notes.
+9.
+Guarantee
+. To guarantee the due and punctual payment of the principal, premium, if any, and interest (including post-filing or post-petition interest) (including Additional Amounts, if any) on the 2031 Notes and all other amounts payable by the Issuers under the Indenture and the 2031 Notes when and as the same shall be due and payable, whether at maturity, by acceleration or otherwise, according to the terms of the 2031 Notes and the Indenture, the Guarantors will unconditionally guarantee (and future guarantors, jointly and severally with the Guarantors, will fully and unconditionally guarantee) such obligations pursuant to the terms of the Indenture.
+10.
+Governing Law
+. This 2031 Note shall be governed by and construed in accordance with the laws of the State of New York.
+11.
+Authentication
+. This 2031 Note shall not be valid until an authorized signatory of the Trustee (or an Authenticating Agent) manually signs the certificate of authentication on the other side of this 2031 Note.
+12.
+Security
+. This 2031 Note will be secured by the Collateral on the terms and subject to the conditions set forth in the Indenture, the Intercreditor Agreements and the Collateral Documents. The Collateral Agent holds the Collateral in trust for the benefit of the Holders of the 2031 Notes and the Trustee, in each case pursuant to the Collateral Documents and the Intercreditor Agreements. Each Holder, by accepting this 2031 Note, consents and agrees to the terms of the Collateral Documents (including the provisions providing for the foreclosure and release of Collateral) and the Intercreditor Agreements as the same may be in effect or may be amended from time to time in accordance with their terms and the Indenture and authorizes and directs the Collateral Agent to enter into the Collateral Documents and the Intercreditor Agreements (including by way of joinder thereto), and to perform its obligations and exercise its rights thereunder in accordance therewith.
+ASSIGNMENT FORM
+To assign this 2031 Note, fill in the form below:
+I or we assign and transfer this 2031 Note to
+(Print or type assignee’s name, address and zip code)
+(Insert assignee’s soc. sec. or tax I.D. No.)
+and irrevocably appoint agent to transfer this 2031 Note on the books of the Issuers. The agent may substitute another to act for her.
+Date:
+Your Signature:
+Sign exactly as your name appears on the other side of this 2031 Note.
+Signature
+Signature Guarantee:
+Signature must be guaranteed
+Signature
+Signatures must be guaranteed by an “eligible guarantor institution” meeting the requirements of the Security Registrar, which requirements include membership or participation in the Security Transfer Agent Medallion Program (“
+STAMP
+”) or such other “signature guarantee program” as may be determined by the Security Registrar in addition to, or in substitution for, STAMP, all in accordance with the United States Securities Exchange Act of 1934, as amended.
+OPTION OF HOLDER TO ELECT PURCHASE
+If you want to elect to have this Note purchased by the Issuers pursuant to
+Section 4.04
+of the First Supplemental Indenture, check the box:
+☐
+If you want to elect to have only part of this Note purchased by the Issuers pursuant to
+Section 4.04
+of the Supplemental Indenture, state the amount: $______.
+Date:
+Your Signature:
+(Sign exactly as your name appears on the other side of the Security)
+Tax I.D. number
+Signature Guarantee:
+(Signature must be guaranteed by a participant in a recognized signature guarantee medallion program)
+SCHEDULE OF INCREASES OR DECREASES IN THE GLOBAL NOTE*
+The following increases or decreases in this Global Note have been made.
+Date of
+Exchange
+Amount of
+decrease in
+principal amount
+of this Global
+Note
+Amount of
+increase in
+principal amount
+of this Global
+Note
+Principal amount
+of this Global Note
+following such
+decrease (or
+increase)
+Signature of
+authorized
+signatory of
+Trustee
+*
+This schedule should be included only if the Note is issued in global form.
+Exhibit B
+FORM OF NOTE
+Each Global Note shall bear the following legend:
+THIS SECURITY IS A GLOBAL SECURITY WITHIN THE MEANING OF THE INDENTURE HEREINAFTER REFERRED TO AND IS REGISTERED IN THE NAME OF A DEPOSITARY OR A NOMINEE THEREOF. THIS SECURITY IS EXCHANGEABLE FOR SECURITIES REGISTERED IN THE NAME OF A PERSON OTHER THAN THE DEPOSITARY OR ITS NOMINEE ONLY IN THE LIMITED CIRCUMSTANCES DESCRIBED IN THE INDENTURE AND, UNLESS AND UNTIL IT IS EXCHANGED IN WHOLE OR IN PART FOR SECURITIES IN DEFINITIVE REGISTERED FORM, THIS SECURITY MAY NOT BE TRANSFERRED EXCEPT AS A WHOLE BY THE DEPOSITARY TO THE NOMINEE OF THE DEPOSITARY OR BY A NOMINEE OF THE DEPOSITARY TO THE DEPOSITARY OR ANOTHER NOMINEE OF THE DEPOSITARY OR BY THE DEPOSITARY OR ANY SUCH NOMINEE TO A SUCCESSOR DEPOSITARY OR TO A NOMINEE OF SUCH SUCCESSOR DEPOSITARY.
+Each Global Note having The Depository Trust Company as the Depositary shall have the following legend:
+UNLESS THIS SECURITY IS PRESENTED BY AN AUTHORIZED REPRESENTATIVE OF THE DEPOSITORY TRUST COMPANY, A NEW YORK CORPORATION (“DTC”), TO THE ISSUERS OR THEIR AGENT FOR REGISTRATION OF TRANSFER, EXCHANGE OR PAYMENT, AND ANY SECURITY ISSUED IS REGISTERED IN THE NAME OF [*], OR SUCH OTHER NAME AS REQUESTED BY AN AUTHORIZED REPRESENTATIVE OF DTC (AND ANY PAYMENT IS MADE TO [*] OR TO SUCH OTHER ENTITY AS IS REQUIRED BY AN AUTHORIZED REPRESENTATIVE OF DTC), ANY TRANSFER, PLEDGE OR OTHER USE HEREOF FOR VALUE OR OTHERWISE BY OR TO ANY PERSON IS WRONGFUL SINCE THE REGISTERED OWNER HEREOF, [*], HAS AN INTEREST HEREIN.
+1011778 B.C. UNLIMITED LIABILITY COMPANY
+NEW RED FINANCE, INC.
+6.400% Senior Secured Notes due 2036
+No. [*]
+CUSIP No.: 68245XAW9
+ISIN No.: US68245XAW92
+$[*]
+1011778 B.C. Unlimited Liability Company, an unlimited liability company organized under the laws of British Columbia, and New Red Finance, Inc., a Delaware corporation, jointly and severally, for value received, promises to pay to [*], or registered assigns, the principal sum of [*] DOLLARS (as may be adjusted by the increase or decrease as reflected on the Schedule of Increases or Decreases in the Global Note attached hereto) on November 15, 2036 (the “
+Maturity Date
+”).
+Interest Payment Dates: May 15 and November 15 (each, an “
+Interest Payment Date
+”), commencing on May 15, 2027, and upon the Maturity Date.
+Interest Record Dates: May 1 and November 1 (each, a “
+Regular Record Date
+”).
+Reference is made to the further provisions of this 2036 Note contained herein, which will for all purposes have the same effect as if set forth at this place.
+IN WITNESS WHEREOF, the Issuers have caused this 2036 Note to be duly executed.
+1011778 B.C. UNLIMITED LIABILITY COMPANY, as the Issuer
+By:
+Name: Joshua Kobza
+Title: Authorized Person
+NEW RED FINANCE, INC., as the Co-Issuer
+By:
+Name: Joshua Kobza
+Title: Authorized Person
+[
+Signature Page to 2036 Note
+]
+This is one of the Securities of the series designated therein issued under the within-mentioned Indenture.
+Dated:
+WILMINGTON TRUST, NATIONAL ASSOCIATION, as Trustee
+By:
+Authorized Signatory
+[
+Signature Page to 2036 Note
+]
+(REVERSE OF NOTE)
+1011778 B.C. UNLIMITED LIABILITY COMPANY
+NEW RED FINANCE, INC.
+6.400% Senior Secured Notes due 2036
+1.
+Interest
+. 1011778 B.C. Unlimited Liability Company, an unlimited liability company organized under the laws of British Columbia, and New Red Finance, Inc., a Delaware corporation (together, the “
+Issuers
+”), jointly and severally, promises to pay interest on the principal amount of this 2036 Note at the rate per annum set forth above. Interest on the 2036 Notes shall be computed on the basis of a 360-day year of twelve 30-day months. The Issuers shall pay interest on the 2036 Notes in cash in arrears on May 15 and November 15 of each year, with the first payment on May 15, 2027, to the Holders in whose names such 2036 Note is registered at the close of business on May 1 and November 1, as the case may be (in each case, whether or not a Business Day), immediately preceding the related Interest Payment Date. Interest payable on the Maturity Date of the 2036 Notes or any Redemption Date of the 2036 Notes shall be payable to the Holder to whom the principal of such 2036 Note shall be payable; provided that installments of interest on the 2036 Notes that are due and payable on an Interest Payment Date falling on or prior to the Maturity Date or a Redemption Date will be payable on such Interest Payment Date to the Holders as of the close of business on the relevant Regular Record Date immediately preceding such Interest Payment Date. Interest payable on any Interest Payment Date, Redemption Date or Maturity Date shall be the amount of interest accrued from, and including, the next preceding Interest Payment Date in respect of which interest has been paid or duly provided for (or from and including the original issue date, if no interest has been paid or duly provided for with respect to the 2036 Notes) to, but excluding, such Interest Payment Date, Redemption Date or Maturity Date, as the case may be. If any Interest Payment Date, Redemption Date or Maturity Date is not a Business Day, the payment otherwise required to be made on such date, will be made on the next succeeding Business Day with the same force and effect as if made on the Interest Payment Date, Redemption Date or Maturity Date, as applicable; provided that no additional interest shall accrue with respect to the payment due on such date for the period from and after such Interest Payment Date, Redemption Date or Maturity Date, as the case may be, to the next succeeding Business Day.
+Any interest on this 2036 Note that is payable, but is not punctually paid or duly provided for, on any Interest Payment Date (herein called “
+Defaulted Interest
+”) shall forthwith cease to be payable to the Holder at the close of business on the relevant Regular Record Date, and such Defaulted Interest shall be paid by the Issuers in accordance with the provisions of Section 3.07 of the Base Indenture.
+The Issuers shall pay interest on overdue principal and premium, if any, and (to the extent legally enforceable under applicable law) upon any overdue installments of interest at the same rate borne by this 2036 Note.
+2.
+Paying Agent
+. Initially, the Trustee (as defined below) will act as Paying Agent. The Issuers may at any time designate additional Paying Agents or rescind the designation of any Paying Agent.
+3.
+Indenture; Defined Terms
+. This 2036 Note is one of the 6.400% Senior Secured Notes due 2036 (the “
+2036 Notes
+”) issued under the Indenture, dated as of November 16, 2026 (as amended, modified or supplemented from time to time in accordance therewith, the “
+Base Indenture
+” and, as supplemented by the First Supplemental Indenture, dated as of November 24, 2026, the “
+Supplemental Indenture
+” and together with the Base Indenture, the “
+Indenture
+”), by
+and among the Issuers, the Guarantors party thereto and Wilmington Trust, National Association, as trustee (in such capacity, the “
+Trustee
+”) and as collateral agent (in such capacity, the “
+Collateral Agent
+”). This 2036 Note is a “Security” and the 2036 Notes are “Securities” under the Indenture.
+For purposes of this 2036 Note, unless otherwise defined herein, capitalized terms herein are used as defined in the Indenture. The terms of the 2036 Notes include those stated in the Indenture and those made part of the Indenture by reference to the Trust Indenture Act. Notwithstanding anything to the contrary herein, the 2036 Notes are subject to all such terms, and Holders of 2036 Notes are referred to the Indenture and the Trust Indenture Act for a statement of them. To the extent the terms of the Indenture and this 2036 Note are inconsistent, the terms of the Indenture shall govern.
+4.
+Denominations: Transfer: Exchange
+. The 2036 Notes are in registered form, without coupons, in minimum denominations of $2,000 and integral multiples of $1,000 in excess thereof. A Holder shall register the transfer or exchange of 2036 Notes in accordance with the Indenture. The Issuers or the Security Registrar may require a Holder, among other things, to furnish appropriate endorsements and transfer documents and to pay certain transfer taxes or similar governmental charges payable in connection therewith as permitted by the Indenture.
+5.
+Redemption
+. The 2036 Notes are subject to optional redemption as further described in the Indenture. There is no sinking fund applicable to the 2036 Notes.
+6.
+Offer to Purchase Upon Change of Control Triggering Event
+. Upon the occurrence of a Change of Control Triggering Event, unless the Issuers have exercised their optional redemption rights, each Holder of 2036 Notes will have the right to require that the Issuers repurchase all or a portion (equal to a minimum of $2,000 or an integral multiple of $1,000 in excess thereof) of such Holder’s 2036 Notes, as further described in the Indenture.
+7.
+Defaults and Remedies
+. If certain Events of Default with respect to the 2036 Notes occur and are continuing, then the Trustee or the Holders of not fewer than 30% in aggregate principal amount of the Outstanding 2036 Notes may declare the principal amount and accrued and unpaid interest, if any, of all the 2036 Notes to be due and immediately payable, by a notice in writing to the Issuers (and to the Trustee if given by Holders), and upon any such declaration such principal amount and such accrued and unpaid interest shall become immediately due and payable.
+8.
+CUSIP and ISIN Numbers
+. No representation is made as to the accuracy of CUSIP or ISIN numbers as printed on the 2036 Notes.
+9.
+Guarantee
+. To guarantee the due and punctual payment of the principal, premium, if any, and interest (including post-filing or post-petition interest) (including Additional Amounts, if any) on the 2036 Notes and all other amounts payable by the Issuers under the Indenture and the 2036 Notes when and as the same shall be due and payable, whether at maturity, by acceleration or otherwise, according to the terms of the 2036 Notes and the Indenture, the Guarantors will unconditionally guarantee (and future guarantors, jointly and severally with the Guarantors, will fully and unconditionally guarantee) such obligations pursuant to the terms of the Indenture.
+10.
+Governing Law
+. This 2036 Note shall be governed by and construed in accordance with the laws of the State of New York.
+11.
+Authentication
+. This 2036 Note shall not be valid until an authorized signatory of the Trustee (or an Authenticating Agent) manually signs the certificate of authentication on the other side of this 2036 Note.
+12.
+Security
+. This 2036 Note will be secured by the Collateral on the terms and subject to the conditions set forth in the Indenture, the Intercreditor Agreements and the Collateral Documents. The Collateral Agent holds the Collateral in trust for the benefit of the Holders of the 2036 Notes and the Trustee, in each case pursuant to the Collateral Documents and the Intercreditor Agreements. Each Holder, by accepting this 2036 Note, consents and agrees to the terms of the Collateral Documents (including the provisions providing for the foreclosure and release of Collateral) and the Intercreditor Agreements as the same may be in effect or may be amended from time to time in accordance with their terms and the Indenture and authorizes and directs the Collateral Agent to enter into the Collateral Documents and the Intercreditor Agreements (including by way of joinder thereto), and to perform its obligations and exercise its rights thereunder in accordance therewith.
+ASSIGNMENT FORM
+To assign this 2036 Note, fill in the form below:
+I or we assign and transfer this 2036 Note to
+(Print or type assignee’s name, address and zip code)
+(Insert assignee’s soc. sec. or tax I.D. No.)
+and irrevocably appoint agent to transfer this 2036 Note on the books of the Issuers. The agent may substitute another to act for her.
+Date:
+Your Signature:
+Sign exactly as your name appears on the other side of this 2036 Note.
+Signature
+Signature Guarantee:
+Signature must be guaranteed
+Signature
+Signatures must be guaranteed by an “eligible guarantor institution” meeting the requirements of the Security Registrar, which requirements include membership or participation in the Security Transfer Agent Medallion Program (“
+STAMP
+”) or such other “signature guarantee program” as may be determined by the Security Registrar in addition to, or in substitution for, STAMP, all in accordance with the United States Securities Exchange Act of 1934, as amended.
+OPTION OF HOLDER TO ELECT PURCHASE
+If you want to elect to have this Note purchased by the Issuers pursuant to
+Section 4.04
+of the First Supplemental Indenture, check the box:
+☐
+If you want to elect to have only part of this Note purchased by the Issuers pursuant to
+Section 4.04
+of the Supplemental Indenture, state the amount: $______.
+Date:
+Your Signature:
+(Sign exactly as your name appears on the other side of the Security)
+Tax I.D. number
+Signature Guarantee:
+(Signature must be guaranteed by a participant in a recognized signature guarantee medallion program)
+SCHEDULE OF INCREASES OR DECREASES IN THE GLOBAL NOTE*
+The following increases or decreases in this Global Note have been made.
+Date of
+Exchange
+Amount of
+decrease in
+principal amount
+of this Global
+Note
+Amount of
+increase in
+principal amount
+of this Global
+Note
+Principal amount
+of this Global Note
+following such
+decrease (or
+increase)
+Signature of
+authorized
+signatory of
+Trustee
+*
+This schedule should be included only if the Note is issued in global form.

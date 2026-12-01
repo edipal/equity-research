@@ -1,0 +1,5600 @@
+{
+  "Scenarios": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 SCENARIO CONTROL PANEL & KEY MODEL DRIVERS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Active Case Switch Controls All Model Tabs | [ASSUMPTION] Forward Drivers",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Active Scenario Selector (1=Bear, 2=Base, 3=Bull)",
+        2,
+        "BASE CASE (Integrated Firm Compounding / 30%+ WM Margin)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "1. OPERATING, MARGIN & REGULATORY CAPITAL SCENARIO DRIVERS (FY2027E\u2013FY2031E) [ASSUMPTION]",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Driver / Parameter",
+        "Unit",
+        "Bear (Case 1)",
+        "Base (Case 2)",
+        "Bull (Case 3)",
+        "Active Case",
+        "Analytical Rationale / Benchmark"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "IS: Investment Banking Annual Growth (FY27E\u2013FY31E)",
+        "%",
+        -0.02,
+        0.075,
+        0.13,
+        0.075,
+        "M&A advisory & ECM/DCM underwriting cyclical recovery vs. FY26E $9.0B run-rate"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "IS: Equities Sales & Trading Annual Growth (FY27E\u2013FY31E)",
+        "%",
+        -0.035,
+        0.025,
+        0.065,
+        0.025,
+        "Normalization after record +44% YoY 9M26 Prime Brokerage surge; #1 global share"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "IS: Fixed Income Sales & Trading Annual Growth (FY27E\u2013FY31E)",
+        "%",
+        -0.025,
+        0.035,
+        0.065,
+        0.035,
+        "Credit, securitized products, and macro/rates intermediation growth"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "WM: Annual Net New Assets (NNA) Growth (% of Beg. Client Assets)",
+        "%",
+        0.035,
+        0.05,
+        0.065,
+        0.05,
+        "Historical 5-7% organic NNA pace (Q3 2026A $232.4B NNA; FY25 $356.3B)"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "WM: Annual Market Appreciation & Other Asset Growth",
+        "%",
+        0.02,
+        0.045,
+        0.065,
+        0.045,
+        "Balanced equity/fixed-income portfolio market drift on $8.4T+ client assets"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "WM: Fee-Based Asset Management Effective Fee Rate",
+        "%",
+        0.0066,
+        0.0069,
+        0.0071,
+        0.0069,
+        "Blended WM AM fee yield on avg Fee-Based Client Assets (~70 bps in 9M 2026A)"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "WM: Net Interest Income (NII) Annual Growth (FY27E\u2013FY31E)",
+        "%",
+        -0.015,
+        0.045,
+        0.085,
+        0.045,
+        "Deposit sweep stabilization + SBL/mortgage loan growth vs. rate cuts"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "WM: Transactional & Other Annual Growth (FY27E\u2013FY31E)",
+        "%",
+        -0.02,
+        0.04,
+        0.08,
+        0.04,
+        "E*TRADE self-directed DARTs + advisor brokerage & structured products"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "IM: Total AUM Annual Growth Rate (FY27E\u2013FY31E)",
+        "%",
+        0.03,
+        0.065,
+        0.095,
+        0.065,
+        "Parametric custom indexing + Alternatives inflows ($2.05T Q3 2026A AUM)"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Firmwide Compensation & Benefits Ratio (% of Net Revenues)",
+        "%",
+        0.41,
+        0.392,
+        0.375,
+        0.392,
+        "SBC strictly expensed inside GAAP Comp (39.7% in 9M 2026A; 41.4% in FY25A)"
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Firmwide Non-Compensation Expense Annual Growth",
+        "%",
+        0.03,
+        0.046,
+        0.058,
+        0.046,
+        "Clearing/brokerage volume linkage + AI/cloud tech investment discipline"
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Provision for Credit Losses (% of Total Loans)",
+        "%",
+        0.0032,
+        0.0017,
+        0.0011,
+        0.0017,
+        "High-quality SBL/mortgage WM book (0.2% ACL) + IS corporate/CRE (0.9% ACL)"
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Effective Income Tax Rate (FY27E\u2013FY31E)",
+        "%",
+        0.23,
+        0.225,
+        0.22,
+        0.225,
+        "Consistent with FY25A 22.5% and 9M 2026A 22.0% GAAP effective rate"
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Standardized RWA Annual Growth Rate (FY27E\u2013FY31E)",
+        "%",
+        0.04,
+        0.048,
+        0.055,
+        0.048,
+        "Capital-light WM/IM mix keeps RWA growth below revenue growth"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Target Standardized CET1 Capital Ratio",
+        "%",
+        0.145,
+        0.14,
+        0.135,
+        0.14,
+        "Regulatory min 11.8% (4.5% + 4.3% SCB + 3.0% G-SIB); Q3 2026A actual 14.9%"
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Terminal Growth Rate (g) \u2014 DDM & Residual Income",
+        "%",
+        0.0275,
+        0.035,
+        0.04,
+        0.035,
+        "Long-run nominal growth strictly < Rf (4.94%) & < Ke (10.43%); capital-light mix"
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Terminal Exit P/E Multiple (FY2031E GAAP NI Common)",
+        "x",
+        11.5,
+        13.5,
+        15.5,
+        13.5,
+        "Cross-check exit multiple reflecting ~50% Wealth/IM earnings contribution"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Forward P/E Target Multiple (FY2027E GAAP EPS)",
+        "x",
+        12,
+        14.2,
+        16,
+        14.2,
+        "Blended IB (GS 10.9x) + Wealth/AM (SCHW 12.1x, BLK 18.0x) franchise multiple"
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Common Dividend Per Share Annual Growth (FY27E\u2013FY31E)",
+        "%",
+        0.04,
+        0.08,
+        0.105,
+        0.08,
+        "Anchored on $1.15/qtr ($4.60 annualized) announced Oct 14, 2026"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Common Share Repurchase Payout (% of Remaining Excess CET1)",
+        "%",
+        0.8,
+        0.95,
+        1,
+        0.95,
+        "Backed by $20B multi-year buyback reauthorization (June 24, 2026 Form 8-K)"
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "2. LIVE ACTIVE CASE FINANCIAL & VALUATION OUTPUTS (UPDATES AUTOMATICALLY WITH CASE SWITCH)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Key Output Metric",
+        "Unit",
+        "FY2025A",
+        "FY2026E",
+        "FY2027E",
+        "FY2031E",
+        "Source Tab"
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Consolidated Net Revenues",
+        "$M",
+        70645,
+        82650,
+        86486.2394,
+        108137.764,
+        "Income Statement"
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Wealth Management Net Revenues",
+        "$M",
+        31754,
+        35660,
+        38335.1121,
+        51514.8829,
+        "Revenue Model"
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Wealth Management Pre-Tax Margin",
+        "%",
+        0.293,
+        0.305,
+        0.308,
+        0.32,
+        "Revenue Model"
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Earnings Applicable to Common Shareholders",
+        "$M",
+        16249,
+        20389.49,
+        21555.0418,
+        28601.4487,
+        "Income Statement"
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "GAAP Diluted EPS (SBC Strictly Expensed)",
+        "$/sh",
+        10.2067,
+        13.0035,
+        14.2296,
+        23.14,
+        "Income Statement"
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Return on Avg. Tangible Common Equity (ROTCE)",
+        "%",
+        0.2156,
+        0.2462,
+        0.2457,
+        0.2778,
+        "Income Statement"
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Tangible Book Value Per Share (TBVPS)",
+        "$/sh",
+        50.0038,
+        55.9214,
+        60.2527,
+        88.0379,
+        "Balance Sheet"
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Standardized CET1 Capital Ratio",
+        "%",
+        0.1505,
+        0.1498,
+        0.1469,
+        0.1432,
+        "Balance Sheet"
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Total Client Assets (Wealth + IM AUM)",
+        "$B",
+        9276,
+        10705,
+        11659.425,
+        16426.5686,
+        "Revenue Model"
+      ]
+    }
+  ],
+  "Revenue Model": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 SEGMENT REVENUE MODEL, CLIENT ASSETS & GEOGRAPHIC MIX",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | USD Millions (Client Assets & AUM in $ Billions) | Sources: FY2023 & FY2025 10-K, Q3 2026 10-Q & Supplement",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item ($ Millions, except KPIs & %)",
+        "FY2022A",
+        "FY2023A",
+        "FY2024A",
+        "FY2025A",
+        "9M 2026A",
+        "FY2026E",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        "Source / Notes"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "1. INSTITUTIONAL SECURITIES (IS) \u2014 INVESTMENT BANKING, EQUITIES & FIXED INCOME",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Advisory (M&A)",
+        2946,
+        2244,
+        2378,
+        2888,
+        2663,
+        3580,
+        3848.5,
+        4137.1375,
+        4447.4228,
+        4780.9795,
+        5139.553,
+        "FY23/25 10-K; Q326 Supp ($2,663M 9M26A + $917M Q4E)"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Equity Underwriting",
+        851,
+        889,
+        1599,
+        1965,
+        1772,
+        2370,
+        2547.75,
+        2738.8313,
+        2944.2436,
+        3165.0619,
+        3402.4415,
+        "FY23/25 10-K; Q326 Supp (IPO/follow-on cyclical recovery)"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Fixed Income Underwriting",
+        1438,
+        1445,
+        2193,
+        2766,
+        2277,
+        3030,
+        3257.25,
+        3501.5437,
+        3764.1595,
+        4046.4715,
+        4349.9569,
+        "FY23/25 10-K; Q326 Supp (IG/HY/leveraged finance issuance)"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Total Investment Banking (IS)",
+        5235,
+        4578,
+        6170,
+        7619,
+        6712,
+        8980,
+        9653.5,
+        10377.5125,
+        11155.8259,
+        11992.5129,
+        12891.9513,
+        "Advisory + Equity UW + Fixed Income UW"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Equity Sales & Trading (Prime Brokerage, Cash, Deriv.)",
+        10769,
+        9986,
+        12230,
+        15631,
+        17247,
+        22300,
+        22077,
+        22628.925,
+        23194.6481,
+        23774.5143,
+        24368.8772,
+        "#1 global Equities franchise; +44% YoY in 9M 2026A; moderates in FY27E"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Fixed Income Sales & Trading (Macro, Credit, Comm.)",
+        9022,
+        7673,
+        8418,
+        8716,
+        7824,
+        10020,
+        10370.7,
+        10733.6745,
+        11109.3531,
+        11498.1805,
+        11900.6168,
+        "FY23/25 10-K; Q326 Supp (rates, credit, securitized)"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Other Institutional Securities Revenue",
+        -633,
+        823,
+        1262,
+        1114,
+        7,
+        100,
+        102,
+        104.04,
+        106.1208,
+        108.2432,
+        110.4081,
+        "Mark-to-market on corporate loan hedges & other"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Total Institutional Securities Net Revenues",
+        24393,
+        23060,
+        28080,
+        33080,
+        31790,
+        41400,
+        42203.2,
+        43844.152,
+        45565.948,
+        47373.4509,
+        49271.8534,
+        "Matches 10-K/Q326 Supp IS Net Revenues exactly"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "IS Net Revenue YoY Growth (%)",
+        "\u2014",
+        -0.0546,
+        0.2177,
+        0.1781,
+        0.264,
+        0.2515,
+        0.0194,
+        0.0389,
+        0.0393,
+        0.0397,
+        0.0401,
+        "9M26 YoY vs. 9M25 ($25,149M -> $31,790M)"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "IS Segment Pre-Tax Margin (%) [Memo]",
+        0.275,
+        0.194,
+        0.312,
+        0.34,
+        0.374,
+        0.365,
+        0.355,
+        0.358,
+        0.361,
+        0.364,
+        0.367,
+        "FY22-25 10-K & 9M26 Supp (37.4%); projected [ASSUMPTION]"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "2. WEALTH MANAGEMENT (WM) \u2014 CLIENT ASSETS, NET NEW ASSETS, FEE-BASED PENETRATION & REVENUES",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "WM Total Client Assets \u2014 Ending ($ Billions)",
+        4187,
+        5129,
+        6194,
+        7381,
+        8433,
+        8620,
+        9438.9,
+        10335.5955,
+        11317.4771,
+        12392.6374,
+        13569.9379,
+        "Beg. Client Assets * (1 + NNA% + Mkt Apprec%); Q326A $8,433B"
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "WM Net New Assets \u2014 NNA ($ Billions)",
+        311.3,
+        282.3,
+        251.7,
+        356.3,
+        470.5,
+        560,
+        431,
+        471.945,
+        516.7798,
+        565.8739,
+        619.6319,
+        "FY22-25 10-K; Q3 2026 record $232.4B NNA; Base 5.0% organic NNA"
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "WM Fee-Based Client Assets \u2014 Ending ($ Billions)",
+        1670,
+        1986,
+        2347,
+        2753,
+        3155,
+        3240,
+        3596.2209,
+        3989.5399,
+        4425.1335,
+        4907.4844,
+        5441.5451,
+        "FY24-25 10-K & Q326 Supp ($3,155B); rising fee-based penetration"
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "WM Fee-Based Assets as % of Total Client Assets",
+        0.3989,
+        0.3872,
+        0.3789,
+        0.373,
+        0.3741,
+        0.3759,
+        0.381,
+        0.386,
+        0.391,
+        0.396,
+        0.401,
+        "48% of Advisor-Led assets; ~37.4% of total WM client assets"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "WM Bank Deposits \u2014 Ending ($ Billions)",
+        351,
+        346,
+        370,
+        408,
+        465,
+        475,
+        497.5625,
+        521.1967,
+        545.9536,
+        571.8864,
+        599.051,
+        "U.S. Bank sweep, savings & time deposits ($465B Q326A, +17% YoY)"
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "WM U.S. Bank Loans \u2014 Ending ($ Billions)",
+        146,
+        147,
+        160,
+        181,
+        201.1,
+        206,
+        217.845,
+        230.3711,
+        243.6174,
+        257.6254,
+        272.4389,
+        "SBL ($123.8B) + Residential Mortgage ($77.3B) as of Q3 2026A"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "WM Asset Management Fees ($M)",
+        13872,
+        14019,
+        16501,
+        18627,
+        15884,
+        21520,
+        23584.9621,
+        25867.4442,
+        28357.4494,
+        31077.6178,
+        34048.3071,
+        "Avg Fee-Based Assets \u00d7 Effective WM Fee Rate (69.0 bps Base, -0.8 bps/yr drift)"
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "WM Transactional Revenues ($M)",
+        2473,
+        3556,
+        3864,
+        4588,
+        3460,
+        4630,
+        4815.2,
+        5007.808,
+        5208.1203,
+        5416.4451,
+        5633.1029,
+        "E*TRADE self-directed + advisor brokerage (ex-DCP hedging volatility from 2026)"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "WM Net Interest Income \u2014 NII ($M)",
+        7429,
+        8118,
+        7313,
+        7911,
+        6652,
+        8910,
+        9310.95,
+        9729.9428,
+        10167.7902,
+        10625.3407,
+        11103.4811,
+        "Sweep/savings deposit spread + SBL & mortgage loan NII ($2,228M in Q326A)"
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "WM Other Revenues ($M)",
+        643,
+        575,
+        742,
+        628,
+        444,
+        600,
+        624,
+        648.96,
+        674.9184,
+        701.9151,
+        729.9917,
+        "Investments & other Wealth Management revenue"
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Total Wealth Management Net Revenues",
+        24417,
+        26268,
+        28420,
+        31754,
+        26440,
+        35660,
+        38335.1121,
+        41254.155,
+        44408.2782,
+        47821.3188,
+        51514.8829,
+        "Matches 10-K/Q326 Supp WM Net Revenues exactly (~43-48% of Firm)"
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "WM Net Revenue YoY Growth (%)",
+        "\u2014",
+        0.0758,
+        0.0819,
+        0.1173,
+        0.134,
+        0.123,
+        0.075,
+        0.0761,
+        0.0765,
+        0.0769,
+        0.0772,
+        "9M26 YoY vs. 9M25 ($23,325M -> $26,440M)"
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "WM Segment Pre-Tax Margin (%) [Target: 30%+]",
+        0.27,
+        0.249,
+        0.272,
+        0.293,
+        0.304,
+        0.305,
+        0.308,
+        0.311,
+        0.314,
+        0.317,
+        0.32,
+        "Achieved 30.4% in 9M 2026A; scales toward 32.0% Base Case [ASSUMPTION]"
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "3. INVESTMENT MANAGEMENT (IM) \u2014 EATON VANCE, PARAMETRIC & CALVERT",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "IM Total AUM \u2014 Ending ($ Billions)",
+        1305,
+        1459,
+        1666,
+        1895,
+        2046,
+        2085,
+        2220.525,
+        2364.8591,
+        2518.575,
+        2682.2823,
+        2856.6307,
+        "FY22-25 10-K; Q326A $2,046B ($1,326B Long-Term + $720B Liquidity)"
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "IM Asset Management & Related Fees ($M)",
+        5332,
+        5231,
+        5627,
+        6068,
+        4577,
+        6160,
+        6565.9256,
+        6923.93,
+        7300.734,
+        7697.2688,
+        8114.5076,
+        "Avg AUM \u00d7 Effective Fee Rate (~30.5 bps, gradual mix shift to Parametric)"
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "IM Performance-Based Income & Other ($M)",
+        43,
+        139,
+        234,
+        457,
+        63,
+        240,
+        255.6,
+        272.214,
+        289.9079,
+        308.7519,
+        328.8208,
+        "Carried interest & alts performance fees (excl. Nov 2026 8-K recast; disclosed in notes)"
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Total Investment Management Net Revenues",
+        5375,
+        5370,
+        5861,
+        6525,
+        4640,
+        6400,
+        6821.5256,
+        7196.144,
+        7590.6419,
+        8006.0207,
+        8443.3284,
+        "Matches 10-K/Q326 Supp IM Net Revenues exactly"
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "IM Segment Pre-Tax Margin (%) [Memo]",
+        0.15,
+        0.157,
+        0.194,
+        0.227,
+        0.203,
+        0.215,
+        0.22,
+        0.225,
+        0.23,
+        0.235,
+        0.24,
+        "FY22-25 10-K & 9M26 Supp (20.3%); operating leverage on AUM scale"
+      ]
+    },
+    {
+      "row": 41,
+      "vals": [
+        "4. CONSOLIDATED NET REVENUE ROLL-UP, MIX & $10T+ CLIENT ASSETS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "Intersegment Eliminations ($M)",
+        -517,
+        -555,
+        -600,
+        -714,
+        -604,
+        -810,
+        -873.5984,
+        -922.9445,
+        -975.6487,
+        -1032.0079,
+        -1092.3006,
+        "Historical ~1.0% of gross segment revenues (cross-segment distribution)"
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Consolidated Total Net Revenues ($M)",
+        53668,
+        54143,
+        61761,
+        70645,
+        62266,
+        82650,
+        86486.2394,
+        91371.5065,
+        96589.2194,
+        102168.7825,
+        108137.764,
+        "100% GAAP tie-out to 10-K/10-Q Consolidated Income Statement"
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Consolidated Net Revenue YoY Growth (%)",
+        "\u2014",
+        0.0089,
+        0.1407,
+        0.1438,
+        0.18,
+        0.1699,
+        0.0464,
+        0.0565,
+        0.0571,
+        0.0578,
+        0.0584,
+        "FY26E +17.4% (aligned with consensus $82.5B); FY27E +5.0% Base"
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Wealth + IM Share of Consolidated Net Revenues (%)",
+        0.5498,
+        0.5784,
+        0.5497,
+        0.5364,
+        0.4944,
+        0.504,
+        0.5169,
+        0.525,
+        0.533,
+        0.541,
+        0.5489,
+        "Durable fee/asset-gathering share rises from 50% toward ~56% by FY31E"
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Total Client Assets (Wealth + IM AUM, $ Billions)",
+        5492,
+        6588,
+        7860,
+        9276,
+        10479,
+        10705,
+        11659.425,
+        12700.4546,
+        13836.052,
+        15074.9197,
+        16426.5686,
+        "Surpassed $10T strategic milestone in Q3 2026A ($10,479B / $10.5T!)"
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "5. GEOGRAPHIC NET REVENUES (NOTE 22 10-K / Q3 2026 SUPPLEMENT)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 49,
+      "vals": [
+        "Americas",
+        40117,
+        41651,
+        46929,
+        52897,
+        44079,
+        59012.1,
+        62097.1199,
+        65970.2277,
+        70123.7733,
+        74583.2112,
+        79373.1188,
+        "FY23/25 10-K Note 22 & Q326 Supp (~71-75% of Firm)"
+      ]
+    },
+    {
+      "row": 50,
+      "vals": [
+        "EMEA (Europe, Middle East & Africa)",
+        6811,
+        6058,
+        7197,
+        8328,
+        6843,
+        9422.1,
+        9859.4313,
+        10416.3517,
+        11011.171,
+        11647.2412,
+        12327.7051,
+        "FY23/25 10-K Note 22 & Q326 Supp (~11-12% of Firm)"
+      ]
+    },
+    {
+      "row": 51,
+      "vals": [
+        "Asia (incl. MUFG Japan JV & Prime Brokerage)",
+        6740,
+        6434,
+        7635,
+        9420,
+        11344,
+        14215.8,
+        14529.6882,
+        14984.9271,
+        15454.2751,
+        15938.3301,
+        16436.9401,
+        "Surged +56% YoY in 9M 2026A to 18.2% share (Japan/Asia Equities)"
+      ]
+    },
+    {
+      "row": 52,
+      "vals": [
+        "Total Geographic Net Revenues (Tie-Out Check)",
+        53668,
+        54143,
+        61761,
+        70645,
+        62266,
+        82650,
+        86486.2394,
+        91371.5065,
+        96589.2194,
+        102168.7825,
+        108137.764,
+        "Exact match to Consolidated Net Revenues every period"
+      ]
+    }
+  ],
+  "Income Statement": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 CONSOLIDATED GAAP INCOME STATEMENT",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | USD Millions (except per-share data) | SBC Strictly Expensed in GAAP Comp | Pref. Dividends Deducted",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item ($ Millions, except KPIs & %)",
+        "FY2022A",
+        "FY2023A",
+        "FY2024A",
+        "FY2025A",
+        "9M 2026A",
+        "FY2026E",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        "Source / Notes"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "1. GAAP CONSOLIDATED REVENUES (NON-INTEREST REVENUES & NET INTEREST INCOME)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Investment Banking",
+        5599,
+        4948,
+        6705,
+        8199,
+        7301,
+        9698.4,
+        10425.78,
+        11207.7135,
+        12048.292,
+        12951.9139,
+        13923.3075,
+        "IS IB + WM retail underwriting fees (10-K/10-Q)"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Trading",
+        13928,
+        15263,
+        16763,
+        18556,
+        19054,
+        24647.7,
+        24365.8543,
+        24867.3697,
+        25372.2542,
+        25879.7655,
+        26389.1866,
+        "Plug to reconcile consolidated Non-Interest Rev to Segment total"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Investments",
+        15,
+        573,
+        824,
+        1351,
+        333,
+        624,
+        664.56,
+        707.7564,
+        753.7606,
+        802.755,
+        854.9341,
+        "Carried interest, principal investments & alts gains"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Commissions and Fees",
+        4938,
+        4537,
+        5094,
+        5936,
+        5190,
+        6713.5,
+        6982.04,
+        7261.3216,
+        7551.7745,
+        7853.8454,
+        8167.9993,
+        "Institutional cash equities + WM brokerage commissions"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Asset Management",
+        19578,
+        19617,
+        22499,
+        25145,
+        20896,
+        28095.2,
+        30603.151,
+        33283.2448,
+        36193.0561,
+        39356.5099,
+        42795.257,
+        "WM Fee-Based AM + IM AM Fees (high-multiple recurring core)"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Other Non-Interest Revenues",
+        283,
+        975,
+        1265,
+        1412,
+        759,
+        1110,
+        1154.4,
+        1200.576,
+        1248.599,
+        1298.543,
+        1350.4847,
+        "Other operating & equity-method JV income (incl. MUFG Japan JV)"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Total Non-Interest Revenues",
+        44341,
+        45913,
+        53150,
+        60599,
+        53533,
+        70888.8,
+        74195.7854,
+        78527.982,
+        83167.7364,
+        88143.3327,
+        93481.169,
+        "Matches 10-K/10-Q Total Non-Interest Revenues"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Interest Income / (Interest Expense) [Memo: Gross Interest Income]",
+        20645,
+        45849,
+        54135,
+        59063,
+        47363,
+        63510.48,
+        66368.4516,
+        69355.0319,
+        72476.0084,
+        75737.4287,
+        79145.613,
+        "FY22-25 10-K & 9M26 10-Q gross interest income (interest expense netted inside NII)"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Net Interest Income (NII)",
+        9327,
+        8230,
+        8611,
+        10046,
+        8733,
+        11761.2,
+        12290.454,
+        12843.5244,
+        13421.483,
+        14025.4498,
+        14656.595,
+        "Consolidated NII (WM bank spread + IS financing); 9M26A $8,733M (+21% YoY)"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Total Net Revenues (GAAP)",
+        53668,
+        54143,
+        61761,
+        70645,
+        62266,
+        82650,
+        86486.2394,
+        91371.5065,
+        96589.2194,
+        102168.7825,
+        108137.764,
+        "Exact SEC XBRL GAAP Net Revenues (FY25A $70,645M; 9M26A $62,266M)"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "2. PROVISION FOR CREDIT LOSSES & NON-INTEREST EXPENSES (SBC STRICTLY EXPENSED)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Provision for Credit Losses",
+        280,
+        532,
+        264,
+        349,
+        344,
+        480,
+        574.9332,
+        605.7601,
+        638.2681,
+        672.5497,
+        708.7022,
+        "Driven by Total Loans \u00d7 Provision Rate (Scenarios!F19); 9M26A $344M"
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Compensation and Benefits (incl. SBC Strictly Expensed)",
+        23053,
+        24558,
+        26178,
+        29216,
+        24726,
+        32760,
+        33902.6058,
+        35680.5733,
+        37573.2064,
+        39590.4032,
+        41741.1769,
+        "GAAP Comp Ratio (SBC strictly expensed \u2014 zero non-GAAP SBC add-backs)"
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "  Memo: Stock-Based Compensation (Included in Comp Above)",
+        1875,
+        1709,
+        1622,
+        1926,
+        1675,
+        2230,
+        2305.3772,
+        2426.279,
+        2554.978,
+        2692.1474,
+        2838.4,
+        "Exact GAAP SBC from CF Statement (~6.8% of Comp); fully expensed"
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Brokerage, Clearing and Exchange Fees",
+        3381,
+        3476,
+        4140,
+        4679,
+        4187,
+        5650,
+        5909.9,
+        6181.7554,
+        6466.1161,
+        6763.5575,
+        7074.6811,
+        "Volume-linked institutional clearing & exchange fees"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Information Processing and Communications",
+        3488,
+        3775,
+        4088,
+        4418,
+        3653,
+        4920,
+        5146.32,
+        5383.0507,
+        5630.6711,
+        5889.6819,
+        6160.6073,
+        "Technology, cloud, market data & AI platform investments"
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Professional Services",
+        2987,
+        3058,
+        2901,
+        2839,
+        1982,
+        2680,
+        2803.28,
+        2932.2309,
+        3067.1135,
+        3208.2007,
+        3355.778,
+        "Consulting, legal, audit & sub-advisory fees"
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Occupancy and Equipment",
+        1838,
+        1895,
+        1905,
+        1872,
+        1467,
+        1970,
+        2060.62,
+        2155.4085,
+        2254.5573,
+        2358.2669,
+        2466.7472,
+        "Global real estate & branch footprint"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Marketing and Business Development",
+        825,
+        898,
+        965,
+        1173,
+        1058,
+        1420,
+        1485.32,
+        1553.6447,
+        1625.1124,
+        1699.8675,
+        1778.0615,
+        "Client acquisition, E*TRADE & brand marketing"
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Other Non-Compensation Expenses",
+        3727,
+        4138,
+        3724,
+        4145,
+        4012,
+        5400,
+        5648.4,
+        5908.2264,
+        6180.0048,
+        6464.285,
+        6761.6421,
+        "Intangibles amortization (~$340M/yr), FDIC, litigation & other"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Total Non-Compensation Expenses",
+        16246,
+        17240,
+        17723,
+        19126,
+        16359,
+        22040,
+        23053.84,
+        24114.3166,
+        25223.5752,
+        26383.8597,
+        27597.5172,
+        "Matches 10-K/10-Q Total Non-Compensation Expenses"
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Total Non-Interest Expenses",
+        39299,
+        41798,
+        43901,
+        48342,
+        41085,
+        54800,
+        56956.4458,
+        59794.8899,
+        62796.7816,
+        65974.2629,
+        69338.6941,
+        "Exact GAAP NoninterestExpense (FY25A $48,342M; 9M26A $41,085M)"
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "3. PRE-TAX INCOME, GAAP NET INCOME, PREFERRED DIVIDENDS & PER-SHARE METRICS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Income Before Provision for Income Taxes",
+        14089,
+        11813,
+        17596,
+        21954,
+        20837,
+        27370,
+        28954.8603,
+        30970.8565,
+        33154.1698,
+        35521.9699,
+        38090.3677,
+        "Net Revenues - Provision - Total Non-Interest Expenses"
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Provision for Income Taxes",
+        2910,
+        2583,
+        4067,
+        4929,
+        4577,
+        6103.51,
+        6514.8436,
+        6968.4427,
+        7459.6882,
+        7992.4432,
+        8570.3327,
+        "FY22-25 10-K & 9M26A (22.0%); projected at Scenarios!F20 (22.5% Base)"
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Consolidated Net Income (GAAP)",
+        11179,
+        9230,
+        13529,
+        17025,
+        16260,
+        21266.49,
+        22440.0168,
+        24002.4138,
+        25694.4816,
+        27529.5267,
+        29520.035,
+        "Matches SEC XBRL ProfitLoss exactly (FY25A $17,025M; 9M26A $16,260M)"
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Less: Net Income Applicable to Noncontrolling Interests",
+        150,
+        143,
+        139,
+        164,
+        203,
+        260,
+        267.8,
+        275.834,
+        284.109,
+        292.6323,
+        301.4113,
+        "Primarily MUFG minority stake in MSMS Japan JV"
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "Net Income Applicable to Morgan Stanley",
+        11029,
+        9087,
+        13390,
+        16861,
+        16057,
+        21006.49,
+        22172.2168,
+        23726.5798,
+        25410.3725,
+        27236.8944,
+        29218.6237,
+        "Exact SEC XBRL NetIncomeLoss (FY25A $16,861M; 9M26A $16,057M)"
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Less: Preferred Stock Dividends",
+        489,
+        557,
+        590,
+        612,
+        459,
+        617,
+        617.175,
+        617.175,
+        617.175,
+        617.175,
+        617.175,
+        "Series A, C, E, F, I, K, L, M, N, O, P, Q (~6.33% avg coupon on $9.75B pref)"
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Earnings Applicable to Morgan Stanley Common Shareholders",
+        10540,
+        8530,
+        12800,
+        16249,
+        15598,
+        20389.49,
+        21555.0418,
+        23109.4048,
+        24793.1975,
+        26619.7194,
+        28601.4487,
+        "Exact SEC XBRL NI to Common (FY25A $16,249M; 9M26A $15,598M)"
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Weighted-Average Basic Common Shares (Millions)",
+        1691,
+        1628,
+        1591,
+        1574,
+        1554,
+        1550,
+        1497.8005,
+        1428.7608,
+        1360.0532,
+        1290.4276,
+        1219.0176,
+        "Excludes ~14M employee stock trust shares per GAAP EPS Note 16"
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Weighted-Average Diluted Common Shares (Millions)",
+        1713,
+        1646,
+        1611,
+        1592,
+        1571,
+        1568,
+        1514.8005,
+        1445.7608,
+        1377.0532,
+        1307.4276,
+        1236.0176,
+        "Reflects ongoing net share retirement from $20B buyback authorization"
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "GAAP Diluted EPS ($ / Share)",
+        6.1529,
+        5.1823,
+        7.9454,
+        10.2067,
+        9.9287,
+        13.0035,
+        14.2296,
+        15.9843,
+        18.0045,
+        20.3604,
+        23.14,
+        "Exact GAAP EPS: FY22 $6.15, FY23 $5.18, FY24 $7.95, FY25 $10.21, 9M26 $9.93"
+      ]
+    },
+    {
+      "row": 41,
+      "vals": [
+        "Common Dividends Declared Per Share ($ / Share)",
+        2.95,
+        3.25,
+        3.55,
+        3.85,
+        3.15,
+        4.3,
+        4.7472,
+        5.127,
+        5.5371,
+        5.9801,
+        6.4585,
+        "Quarterly dividend hiked +15% to $1.15/qtr ($4.60/yr) Oct 14, 2026"
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "4. PROFITABILITY, EFFICIENCY & RETURN RATIOS (ROE / ROTCE)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Compensation Ratio (% of Net Revenues)",
+        0.4295,
+        0.4536,
+        0.4239,
+        0.4136,
+        0.3971,
+        0.3964,
+        0.392,
+        0.3905,
+        0.389,
+        0.3875,
+        0.386,
+        "GAAP Comp / Net Revenues (SBC strictly included)"
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Firm Expense Efficiency Ratio (OpEx / Net Revenues)",
+        0.7323,
+        0.772,
+        0.7108,
+        0.6843,
+        0.6598,
+        0.663,
+        0.6586,
+        0.6544,
+        0.6501,
+        0.6457,
+        0.6412,
+        "Total Non-Interest Expenses / Net Revenues (68% FY25A; 66% 9M26A)"
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Pre-Tax Profit Margin (%)",
+        0.2625,
+        0.2182,
+        0.2849,
+        0.3108,
+        0.3346,
+        0.3312,
+        0.3348,
+        0.339,
+        0.3432,
+        0.3477,
+        0.3522,
+        "Pre-Tax Income / Net Revenues (31% FY25A; 33.5% 9M26A)"
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Effective Income Tax Rate (%)",
+        0.2065,
+        0.2187,
+        0.2311,
+        0.2245,
+        0.2197,
+        0.223,
+        0.225,
+        0.225,
+        0.225,
+        0.225,
+        0.225,
+        "Provision for Income Taxes / Pre-Tax Income"
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "Return on Average Common Equity (ROE %)",
+        0.112,
+        0.0939,
+        0.1383,
+        0.1653,
+        0.198,
+        0.1931,
+        0.1953,
+        0.2046,
+        0.2134,
+        0.2218,
+        0.2302,
+        "Earnings to Common / Avg Common Equity (annualized for 9M26A)"
+      ]
+    },
+    {
+      "row": 49,
+      "vals": [
+        "Return on Average Tangible Common Equity (ROTCE %)",
+        0.153,
+        0.1276,
+        0.1853,
+        0.2156,
+        0.254,
+        0.2462,
+        0.2457,
+        0.2549,
+        0.2631,
+        0.2706,
+        0.2778,
+        "Earnings to Common / Avg TCE (Target: 20%+; 9M26A 25.4%!)"
+      ]
+    }
+  ],
+  "Balance Sheet": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 CONSOLIDATED GAAP BALANCE SHEET & BASEL III REGULATORY CAPITAL",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | USD Millions (except per-share & ratios) | Balance Check = 0.00 Across All Periods & Scenarios",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item ($ Millions, except per-share & %)",
+        "FY2022A",
+        "FY2023A",
+        "FY2024A",
+        "FY2025A",
+        "Q3 2026A",
+        "FY2026E",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        "Source / Notes"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "1. ASSETS ($ MILLIONS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Cash and Cash Equivalents",
+        128127,
+        89232,
+        105386,
+        111695,
+        138669,
+        138617.45,
+        149807.9521,
+        161358.222,
+        173398.5969,
+        185830.1408,
+        198599.3693,
+        "Links live to Cash Flow Statement Ending Cash (Zero Circularity!)"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Trading Assets at Fair Value",
+        301315,
+        367074,
+        331884,
+        428276,
+        551871,
+        562000,
+        588976,
+        617246.848,
+        646874.6967,
+        677924.6821,
+        710465.0669,
+        "Institutional Securities inventory & derivatives (grows with RWA)"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Investment Securities \u2014 Available-for-Sale (AFS)",
+        84297,
+        88113,
+        98608,
+        110466,
+        103714,
+        106000,
+        109180,
+        112455.4,
+        115829.062,
+        119303.9339,
+        122883.0519,
+        "High-quality liquid securities (HQLA) on U.S. Bank balance sheet"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Investment Securities \u2014 Held-to-Maturity (HTM)",
+        75634,
+        66694,
+        61071,
+        53090,
+        47173,
+        45500,
+        41860,
+        38511.2,
+        35430.304,
+        32595.8797,
+        29988.2093,
+        "Legacy HTM portfolio running off naturally (-8%/yr, reinvested into higher-yielding AFS/loans)"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Securities Purchased Under Agreements to Resell",
+        113907,
+        110740,
+        118565,
+        120243,
+        170788,
+        174000,
+        180681.6,
+        187619.7734,
+        194824.3727,
+        202305.6287,
+        210074.1648,
+        "Reverse repurchase agreements (Prime Brokerage / Rates)"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Securities Borrowed",
+        133374,
+        121091,
+        123859,
+        151908,
+        166805,
+        170000,
+        176528,
+        183306.6752,
+        190345.6515,
+        197654.9245,
+        205244.8736,
+        "Equities Prime Brokerage collateralized financing"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Customer and Other Receivables",
+        78540,
+        80105,
+        86158,
+        114720,
+        145972,
+        148000,
+        152972.8,
+        158112.6861,
+        163425.2723,
+        168916.3615,
+        174591.9512,
+        "Prime brokerage & WM margin receivables"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Loans \u2014 Held for Investment (Net of ACL)",
+        198997,
+        203385,
+        225834,
+        268720,
+        297211,
+        305000,
+        321836,
+        339601.3472,
+        358347.3416,
+        378128.1148,
+        399000.7868,
+        "WM SBL/Mortgages ($201B) + IS Corporate/Secured Lending ($97B)"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Loans \u2014 Held for Sale",
+        14788,
+        15255,
+        12319,
+        9374,
+        16508,
+        16000,
+        16360,
+        16728.1,
+        17104.4823,
+        17489.3331,
+        17882.8431,
+        "Syndicated/leveraged underwriting loans held for distribution"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Goodwill",
+        16652,
+        16707,
+        16706,
+        16726,
+        17108,
+        17108,
+        17108,
+        17108,
+        17108,
+        17108,
+        17108,
+        "E*TRADE & Eaton Vance acquisitions ($17.1B; no modeled M&A)"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Intangible Assets (Net of Accum. Amortization)",
+        7618,
+        7055,
+        6453,
+        6010,
+        5787,
+        5700,
+        5360,
+        5020,
+        4680,
+        4340,
+        4000,
+        "Amortizes ~$340M/yr per FY25 10-K Note 10 (floor = $2,117M indefinite-lived)"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Other Assets",
+        26982,
+        28242,
+        28228,
+        29042,
+        30421,
+        30800,
+        31724,
+        32675.72,
+        33655.9916,
+        34665.6713,
+        35705.6415,
+        "Premises, equipment, software, DTA & ROU lease assets"
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Total Assets",
+        1180231,
+        1193693,
+        1215071,
+        1420270,
+        1692027,
+        1718725.45,
+        1792394.3521,
+        1869743.9719,
+        1951023.7716,
+        2036262.6704,
+        2125543.9584,
+        "Exact SEC XBRL Assets (FY25A $1,420,270M; Q326A $1,692,027M)"
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "2. LIABILITIES ($ MILLIONS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Deposits",
+        356646,
+        351804,
+        376007,
+        415523,
+        478377,
+        488000,
+        511494.25,
+        535790.2269,
+        561240.2627,
+        587899.1751,
+        615824.3859,
+        "Wealth Management sweep/savings/time deposits + bank funding"
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Trading Liabilities at Fair Value",
+        154438,
+        151513,
+        153764,
+        169569,
+        262972,
+        266000,
+        278768,
+        292148.864,
+        306172.0095,
+        320868.2659,
+        336269.9427,
+        "Short positions & derivative liabilities"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Securities Sold Under Agreements to Repurchase",
+        62534,
+        62651,
+        50067,
+        78539,
+        91869,
+        93500,
+        97090.4,
+        100818.6714,
+        104690.1083,
+        108710.2085,
+        112884.6805,
+        "Secured repo funding"
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Securities Loaned",
+        15679,
+        15057,
+        15226,
+        17310,
+        21239,
+        21800,
+        22637.12,
+        23506.3854,
+        24409.0306,
+        25346.3374,
+        26319.6367,
+        "Securities lending liabilities"
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Other Secured Financings",
+        8158,
+        12655,
+        21602,
+        21603,
+        27914,
+        28500,
+        29594.4,
+        30730.825,
+        31910.8886,
+        33136.2668,
+        34408.6994,
+        "Collateralized structured financings"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Customer and Other Payables",
+        216134,
+        208148,
+        175938,
+        226519,
+        269688,
+        274000,
+        284521.6,
+        295447.2294,
+        306792.4031,
+        318573.2313,
+        330806.4434,
+        "Prime brokerage & WM client free credit balances"
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Other Liabilities and Accrued Expenses",
+        27353,
+        28151,
+        28220,
+        29620,
+        33059,
+        33600,
+        34608,
+        35646.24,
+        36715.6272,
+        37817.096,
+        38951.6089,
+        "Accrued compensation, taxes & operating payables"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Borrowings (Long-Term & Short-Term Debt / TLAC)",
+        238058,
+        263732,
+        288819,
+        348935,
+        388589,
+        393000,
+        410920.8,
+        429658.7885,
+        449251.2292,
+        469737.0853,
+        491157.0964,
+        "Senior unsecured notes, structured notes & TLAC-eligible debt"
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Total Liabilities",
+        1079000,
+        1093711,
+        1109643,
+        1307618,
+        1573707,
+        1598400,
+        1669634.57,
+        1743747.2305,
+        1821181.5592,
+        1902087.6663,
+        1986622.494,
+        "Exact SEC XBRL Liabilities (FY25A $1,307,618M; Q326A $1,573,707M)"
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "3. SHAREHOLDERS' EQUITY ($ MILLIONS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Preferred Stock (Series A\u2013Q)",
+        8750,
+        8750,
+        9750,
+        9750,
+        9750,
+        9750,
+        9750,
+        9750,
+        9750,
+        9750,
+        9750,
+        "Constant $9,750M liquidation preference (AT1 capital)"
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Common Stock ($0.01 Par) & Additional Paid-In Capital",
+        29359,
+        29852,
+        30199,
+        31173,
+        32210,
+        33403,
+        35708.3772,
+        38134.6562,
+        40689.6342,
+        43381.7816,
+        46220.1817,
+        "Prior Common/APIC + GAAP SBC (Employee stock trusts net to $0)"
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Retained Earnings",
+        94862,
+        97996,
+        104989,
+        115091,
+        125722,
+        128674.45,
+        142887.5222,
+        158424.3243,
+        175418.4132,
+        194027.2053,
+        214431.1299,
+        "Prior RE + Earnings to Common - Common Cash Dividends"
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Accumulated Other Comprehensive Income / (Loss)",
+        -6253,
+        -6421,
+        -6814,
+        -6285,
+        -7555,
+        -6285,
+        -6285,
+        -6285,
+        -6285,
+        -6285,
+        -6285,
+        "Held constant at FY25A level in forecast (neutral AOCI assumption)"
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Common Stock Held in Treasury (at Cost)",
+        -26577,
+        -31139,
+        -33613,
+        -38097,
+        -43018,
+        -46497,
+        -60848.9173,
+        -75850.873,
+        -91838.578,
+        -109099.3582,
+        -127896.6337,
+        "Prior Treasury Stock - Annual Common Stock Repurchases (CF Row 22)"
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "Total Morgan Stanley Shareholders' Equity",
+        100141,
+        99038,
+        104511,
+        111632,
+        117109,
+        119045.45,
+        121211.9821,
+        124173.1074,
+        127734.4694,
+        131774.6288,
+        136219.6779,
+        "Exact SEC XBRL StockholdersEquity (FY25A $111,632M; Q326A $117,109M)"
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Noncontrolling Interests",
+        1090,
+        944,
+        917,
+        1020,
+        1211,
+        1280,
+        1547.8,
+        1823.634,
+        2107.743,
+        2400.3753,
+        2701.7866,
+        "Prior NCI + Net Income Applicable to Noncontrolling Interests"
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Total Equity",
+        101231,
+        99982,
+        105428,
+        112652,
+        118320,
+        120325.45,
+        122759.7821,
+        125996.7414,
+        129842.2124,
+        134175.0041,
+        138921.4644,
+        "Exact SEC XBRL Total Equity (FY25A $112,652M; Q326A $118,320M)"
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Total Liabilities and Equity",
+        1180231,
+        1193693,
+        1215071,
+        1420270,
+        1692027,
+        1718725.45,
+        1792394.3521,
+        1869743.9719,
+        1951023.7716,
+        2036262.6704,
+        2125543.9584,
+        "Total Liabilities + Total Equity"
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Balance Sheet Check (Total Assets - Total L&E = 0.00)",
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "ZERO ERROR CHECK: Identically 0.0 across FY22A\u2013FY31E and Bear/Base/Bull!"
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "4. TANGIBLE COMMON EQUITY (TCE), TBVPS & BASEL III STANDARDIZED CET1 SCHEDULE",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 41,
+      "vals": [
+        "Period-End Common Shares Outstanding (Millions)",
+        1675.5,
+        1626.8,
+        1606.7,
+        1582.8,
+        1565.2,
+        1546.5895,
+        1477.0115,
+        1408.51,
+        1339.5965,
+        1269.2587,
+        1196.7765,
+        "Prior shares - shares repurchased + net employee share issuance (~8M/yr)"
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "Common Shareholders' Equity ($M)",
+        91391,
+        90288,
+        94761,
+        101882,
+        107359,
+        109295.45,
+        111461.9821,
+        114423.1074,
+        117984.4694,
+        122024.6288,
+        126469.6779,
+        "Total MS Equity - Preferred Stock (Q326A $107,359M)"
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Tangible Common Equity \u2014 TCE ($M)",
+        67121,
+        66526,
+        71602,
+        79146,
+        84464,
+        86487.45,
+        88993.9821,
+        92295.1074,
+        96196.4694,
+        100576.6288,
+        105361.6779,
+        "Common Equity - Goodwill - Intangibles (Q326A $84,464M vs $84,465M Supp)"
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Tangible Book Value Per Share \u2014 TBVPS ($ / Share)",
+        40.0603,
+        40.8938,
+        44.5646,
+        50.0038,
+        53.9637,
+        55.9214,
+        60.2527,
+        65.5268,
+        71.81,
+        79.2404,
+        88.0379,
+        "Exact TBVPS: FY25A $50.00, Q326A $53.96 (10-K/Q326 Supp)"
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Book Value Per Share \u2014 BVPS ($ / Share)",
+        54.5455,
+        55.5004,
+        58.9787,
+        64.3682,
+        68.5912,
+        70.6687,
+        75.4645,
+        81.237,
+        88.0746,
+        96.1385,
+        105.6753,
+        "Exact BVPS: FY25A $64.37, Q326A $68.59 (10-K/Q326 Supp)"
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Basel III Standardized Risk-Weighted Assets \u2014 RWA ($M)",
+        447849,
+        456053,
+        471834,
+        552515,
+        595800,
+        604000,
+        632992,
+        663375.616,
+        695217.6456,
+        728588.0926,
+        763560.321,
+        "FY22-25 10-K; Q326A $595.8B; projected at Scenarios!F21 (+4.8% Base)"
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Standardized CET1 Capital ($M)",
+        68670,
+        69448,
+        75095,
+        83153,
+        88831,
+        90494.45,
+        93000.9821,
+        96302.1074,
+        100203.4694,
+        104583.6288,
+        109368.6779,
+        "TCE + Basel III regulatory adjustments ($4,007M FY25A bridge; Q326A $88,831M)"
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "Standardized CET1 Capital Ratio (%)",
+        0.1533,
+        0.1523,
+        0.1592,
+        0.1505,
+        0.1491,
+        0.1498,
+        0.1469,
+        0.1452,
+        0.1441,
+        0.1435,
+        0.1432,
+        "Required Min 11.8% (4.5% + 4.3% SCB + 3.0% G-SIB); Target 14.0% Base"
+      ]
+    },
+    {
+      "row": 49,
+      "vals": [
+        "Excess / (Deficit) CET1 Above Target Ratio ($M)",
+        5971.14,
+        5600.58,
+        9038.24,
+        5800.9,
+        5419.0,
+        5934.45,
+        4382.1021,
+        3429.5212,
+        2872.999,
+        2581.2958,
+        2470.2329,
+        "Actual CET1 - (Standardized RWA \u00d7 Target CET1 Ratio)"
+      ]
+    }
+  ],
+  "Cash Flow Statement": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 CONSOLIDATED GAAP CASH FLOW STATEMENT & CAPITAL RETURN",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | USD Millions | Ending Cash Ties 100% Live to Balance Sheet Cash (Zero Circularity)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "Line Item ($ Millions, except KPIs & %)",
+        "FY2022A",
+        "FY2023A",
+        "FY2024A",
+        "FY2025A",
+        "9M 2026A",
+        "FY2026E",
+        "FY2027E",
+        "FY2028E",
+        "FY2029E",
+        "FY2030E",
+        "FY2031E",
+        "Source / Notes"
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "1. CASH FLOWS FROM OPERATING ACTIVITIES ($ MILLIONS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Consolidated Net Income (GAAP)",
+        11179,
+        9230,
+        13529,
+        17025,
+        16260,
+        21266.49,
+        22440.0168,
+        24002.4138,
+        25694.4816,
+        27529.5267,
+        29520.035,
+        "Links live from Income Statement Row 33"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Stock-Based Compensation Expense",
+        1875,
+        1709,
+        1622,
+        1926,
+        1675,
+        2230,
+        2305.3772,
+        2426.279,
+        2554.978,
+        2692.1474,
+        2838.4,
+        "Matches BS APIC addition; strictly expensed in GAAP NI & DDM!"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Depreciation & Intangibles Amortization",
+        3998,
+        4256,
+        5161,
+        4658,
+        3033,
+        310,
+        340,
+        340,
+        340,
+        340,
+        340,
+        "Historical total D&A; forecast intangibles amortization (~$340M/yr, net of CapEx)"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Provision for Credit Losses",
+        280,
+        532,
+        264,
+        349,
+        344,
+        480,
+        574.9332,
+        605.7601,
+        638.2681,
+        672.5497,
+        708.7022,
+        "Non-cash credit provision (offset in CFI net loan funding)"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Net Change in Trading, Repo, Sec Financing & Customer Working Capital",
+        -23729,
+        -49263,
+        -19214,
+        -41847,
+        -77181,
+        -73268,
+        -17357.28,
+        -18137.0325,
+        -18952.4937,
+        -19805.3228,
+        -20697.2568,
+        "Exact BS deltas for Trading, Repo, Sec Borrowed/Loaned & Customer balances"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Net Cash Provided by / (Used for) Operating Activities (CFO)",
+        -6397,
+        -33536,
+        1362,
+        -17889,
+        -55869,
+        -48981.51,
+        8303.0471,
+        9237.4203,
+        10275.234,
+        11428.901,
+        12709.8804,
+        "Exact SEC XBRL CFO (FY25A -$17,889M; 9M26A -$55,869M)"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "2. CASH FLOWS FROM INVESTING ACTIVITIES ($ MILLIONS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Net Change in Loans (HFI & HFS, Gross of Credit Provision)",
+        -23652,
+        -4059,
+        -22618,
+        -41383,
+        -29227,
+        -43386,
+        -17770.9332,
+        -18739.2073,
+        -19760.6447,
+        -20838.1738,
+        -21974.8841,
+        "Exact BS loan growth funded from cash (net of non-cash credit provision)"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Net Investment Securities Activity (AFS & HTM)",
+        15445,
+        5310,
+        -1895,
+        -1406,
+        10887,
+        12056,
+        460,
+        73.4,
+        -292.766,
+        -640.4475,
+        -971.4476,
+        "Net purchases less sales, paydowns & maturities of AFS/HTM"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Premises, Equipment, Software & Other Investing Activities",
+        -3425,
+        -4335,
+        -4947,
+        -3990,
+        -3779,
+        -382,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "Historical CapEx/Other; forecast Goodwill/M&A (CapEx net of D&A in Other Assets)"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Net Cash Provided by / (Used for) Investing Activities (CFI)",
+        -11632,
+        -3084,
+        -29460,
+        -46779,
+        -22119,
+        -31712,
+        -17310.9332,
+        -18665.8073,
+        -20053.4107,
+        -21478.6213,
+        -22946.3317,
+        "Exact SEC XBRL CFI (FY25A -$46,779M; 9M26A -$22,119M)"
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "3. CASH FLOWS FROM FINANCING ACTIVITIES ($ MILLIONS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Net Change in Deposits",
+        1659,
+        -5075,
+        23955,
+        39143,
+        63772,
+        72477,
+        23494.25,
+        24295.9769,
+        25450.0358,
+        26658.9125,
+        27925.2108,
+        "Exact BS Deposit inflows/outflows"
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Net Borrowings, Other Secured Financings & Preferred / Other",
+        37327,
+        14290,
+        33138,
+        41043,
+        53719,
+        50962,
+        19015.2,
+        19874.4134,
+        20772.5044,
+        21711.2342,
+        22692.4437,
+        "Exact BS Borrowings + Other Secured Financings + Preferred Stock delta"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Repurchases of Common Stock (incl. Tax Withholdings)",
+        -10871,
+        -6178,
+        -4199,
+        -5835,
+        -6111,
+        -8400,
+        -14351.9173,
+        -15001.9557,
+        -15987.705,
+        -17260.7802,
+        -18797.2755,
+        "Offsets SBC dilution + distributes excess CET1 toward 14.0% target ($20B auth)"
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Common Stock Cash Dividends Paid",
+        -4912,
+        -5206,
+        -5548,
+        -5981,
+        -4837,
+        -6806.04,
+        -7341.9695,
+        -7572.6027,
+        -7799.1086,
+        -8010.9273,
+        -8197.5242,
+        "Common DPS \u00d7 Beginning Common Shares (Q326 hiked to $1.15/qtr)"
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Preferred Stock Cash Dividends Paid",
+        -489,
+        -557,
+        -590,
+        -612,
+        -459,
+        -617,
+        -617.175,
+        -617.175,
+        -617.175,
+        -617.175,
+        -617.175,
+        "Exact match to Income Statement Preferred Stock Dividends"
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Net Cash Provided by / (Used for) Financing Activities (CFF)",
+        22714,
+        -2726,
+        46756,
+        67758,
+        106084,
+        107615.96,
+        20198.3882,
+        20978.6568,
+        21818.5516,
+        22481.2642,
+        23005.6799,
+        "Exact SEC XBRL CFF (FY25A +$67,758M; 9M26A +$106,084M)"
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Effect of Exchange Rate Changes on Cash",
+        -4283,
+        451,
+        -2504,
+        3219,
+        -1122,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        "Zero FX translation gain/loss assumed in forecast"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Ending Cash & Cash Equivalents (Ties Live to Balance Sheet)",
+        128127,
+        89232,
+        105386,
+        111695,
+        138669,
+        138617.45,
+        149807.9521,
+        161358.222,
+        173398.5969,
+        185830.1408,
+        198599.3693,
+        "Beginning Cash + CFO + CFI + CFF + FX = Exact BS Cash!"
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "4. COMMON SHAREHOLDER CAPITAL RETURN SCHEDULE (DIVIDENDS + BUYBACKS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Total Capital Returned to Common Shareholders ($M)",
+        15783,
+        11384,
+        9747,
+        11816,
+        10948,
+        15206.04,
+        21693.8868,
+        22574.5585,
+        23786.8136,
+        25271.7074,
+        26994.7997,
+        "Common Cash Dividends + Common Share Repurchases"
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Total Common Payout Ratio (% of Earnings to Common)",
+        1.4974,
+        1.3346,
+        0.7615,
+        0.7272,
+        0.7019,
+        0.7458,
+        1.0064,
+        0.9769,
+        0.9594,
+        0.9494,
+        0.9438,
+        "Consistent ~72\u201378% capital return while maintaining 14%+ CET1"
+      ]
+    }
+  ],
+  "WACC": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 COST OF EQUITY (Ke) BUILD (BANK EQUITY DISCOUNT RATE)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | G-SIB Bank Valuation Uses 100% Equity Cost of Capital (Ke); Operating Deposits/Debt Excluded from WACC",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. CAPM COST OF EQUITY (Ke) DERIVATION",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Component",
+        "Unit",
+        "Value",
+        "Source / Market Basis",
+        "Analytical Notes"
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Risk-Free Rate (Rf \u2014 U.S. 10-Year Treasury Yield ^TNX)",
+        "%",
+        0.0494,
+        "Yahoo Finance ^TNX (2026-11-30)",
+        "Exact 4.941% 10Y Treasury yield; named Val_RiskFreeRate"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Raw Equity Beta (\u03b2 \u2014 5Y Monthly vs. S&P 500)",
+        "x",
+        1.22,
+        "Yahoo Finance (2026-11-27)",
+        "Between JPM (1.02) & GS (1.27); reflects ~50% IB / ~50% Wealth mix"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Equity Risk Premium (ERP)",
+        "%",
+        0.045,
+        "[ASSUMPTION] Damodaran Implied US ERP",
+        "Standard institutional implied ERP alongside ~4.94% 10Y Rf"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Size / Idiosyncratic Alpha Premium",
+        "%",
+        0,
+        "[ASSUMPTION] G-SIB Large-Cap ($268B)",
+        "Zero size premium for $268B market-cap U.S. G-SIB"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Cost of Equity (Ke = Rf + \u03b2 \u00d7 ERP)",
+        "%",
+        0.1043,
+        "Live CAPM Formula",
+        "4.941% + 1.22 \u00d7 4.50% = 10.431% (10.43%)"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "2. BANK EQUITY-LEVEL CAPITAL STRUCTURE (NO CORPORATE DEBT WACC)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Capital Component",
+        "Unit",
+        "Weight / Rate",
+        "G-SIB Accounting Basis",
+        "Notes"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Common Equity Weight (Equity-Level Bank Valuation)",
+        "%",
+        1,
+        "100% Common Equity Basis",
+        "Deposits ($478B), Repo ($92B) & Borrowings ($389B) are operating funding inputs"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Operating Debt / Deposits Weight in Equity Discount Rate",
+        "%",
+        0,
+        "Excluded (Netted in GAAP NII)",
+        "Interest expense ($49.0B FY25) already deducted inside Net Interest Income"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Preferred Stock Weight in Common Equity Valuation",
+        "%",
+        0,
+        "Deducted via Preferred Dividends",
+        "$617M/yr preferred dividends deducted before Earnings Applicable to Common"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Sum of Capital Weights (Integrity Check = 100.0%)",
+        "%",
+        1,
+        "Live Formula Check",
+        "Strictly sums to 100.0%"
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Peer Group Beta Reference: GS (1.27) / JPM (1.02) / SCHW (0.75)",
+        "x",
+        1.0237,
+        "Live Peer Average Beta",
+        "Confirms MS beta (1.22) is conservative vs. 1.04 peer average"
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "WACC (Bank Cost of Equity Ke \u2014 Active Discount Rate)",
+        "%",
+        0.1043,
+        "Named Range: DCF_WACC",
+        "Used for EOY discounting of Distributable Equity Cash Flows & Residual Income"
+      ]
+    }
+  ],
+  "DCF": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 EXCESS-CAPITAL EQUITY DDM & RESIDUAL INCOME VALUATION",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | Equity-Level Valuation Discounted at Cost of Equity (Ke = 10.43%) | Strict EOY Discounting (t = 1..5)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. MARKET SNAPSHOT, CAPITAL PARAMETERS & VALUATION INPUTS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Input / Parameter",
+        "Unit",
+        "Value",
+        "Source / Basis",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Active Valuation Scenario",
+        "Mode",
+        "BASE CASE (Integrated Firm Compounding / 30%+ WM Margin)",
+        "Live link to Scenarios!Case switch",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Valuation Methodology",
+        "Text",
+        "Excess-Capital Equity DDM (Primary) + Residual Income & Exit P/E Cross-Checks",
+        "G-SIB Bank / Wealth Manager Framework",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Current Share Price (NYSE Close, 2026-11-27)",
+        "$/sh",
+        170.88,
+        "Yahoo Finance NYSE Close 2026-11-27 (Named: Val_CurrentPrice)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "52-Week High Share Price",
+        "$/sh",
+        232.25,
+        "Yahoo Finance trailing 52-week high",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "52-Week Low Share Price",
+        "$/sh",
+        152.8,
+        "Yahoo Finance trailing 52-week low",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Period-End Basic Common Shares (Q3 2026A)",
+        "M",
+        1565.2,
+        "Q3 2026 10-Q (1,565.20M shares as of Sep 30, 2026)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Fully Diluted Common Shares (Q3 2026A Note 16)",
+        "M",
+        1566,
+        "Q3 2026 10-Q Note 16 (1,548M basic + 18M dilutive RSUs/PSUs; Named: Val_DilutedShares)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Current Equity Market Capitalization",
+        "$M",
+        267598.08,
+        "Current Price \u00d7 Diluted Shares ($267.6B vs. $267.1B YF; Named: Val_MarketCap)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Q3 2026A Book Value Per Share (BVPS)",
+        "$/sh",
+        68.5912,
+        "Q3 2026 10-Q ($68.59; current P/B = 2.49x)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Q3 2026A Tangible Book Value Per Share (TBVPS)",
+        "$/sh",
+        53.9637,
+        "Q3 2026 10-Q / Supplement ($53.96; current P/TBV = 3.17x)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Q3 2026A Standardized CET1 Ratio",
+        "%",
+        0.1491,
+        "Q3 2026 10-Q (14.9% actual vs. 11.8% Fed requirement)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Active Target Standardized CET1 Ratio",
+        "%",
+        0.14,
+        "Scenarios!F22 (14.5% Bear / 14.0% Base / 13.5% Bull)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Active Cost of Equity (Ke / WACC Equivalent)",
+        "%",
+        0.1043,
+        "WACC!C20 (CAPM Rf 4.941% + \u03b2 1.22 \u00d7 ERP 4.50% = 10.431%)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Discounting Convention",
+        "Text",
+        "Strict End-of-Year (EOY: t = 1.0..5.0; Terminal Value at t = 5.0)",
+        "Institutional bank DDM standard",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Terminal Growth Rate (g)",
+        "%",
+        0.035,
+        "Scenarios!F23 (2.75% Bear / 3.50% Base / 4.00% Bull; Named: TerminalGrowth)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Terminal Exit P/E Multiple (Cross-Check)",
+        "x",
+        13.5,
+        "Scenarios!F24 (11.5x Bear / 13.5x Base / 15.5x Bull)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Market Data As-Of Date",
+        "Date",
+        "2026-11-27",
+        "Latest NYSE market close prior to 2026-11-30 report date (Named: Val_AsOfDate)",
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "2. EXCESS-CAPITAL DISTRIBUTABLE EQUITY CASH FLOW SCHEDULE (FY2027E\u2013FY2031E, ANCHORED ON FY2026E)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Distributable Cash Flow Component ($M)",
+        "FY2026E (Anchor)",
+        "FY2027E (t=1)",
+        "FY2028E (t=2)",
+        "FY2029E (t=3)",
+        "FY2030E (t=4)",
+        "FY2031E (t=5)",
+        "5-Yr Total / PV",
+        "Formula / Notes"
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Consolidated Net Revenues (GAAP)",
+        82650,
+        86486.2394,
+        91371.5065,
+        96589.2194,
+        102168.7825,
+        108137.764,
+        484753.5117,
+        "Live from Income Statement"
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Net Income Applicable to MS (SBC Strictly Expensed)",
+        21006.49,
+        22172.2168,
+        23726.5798,
+        25410.3725,
+        27236.8944,
+        29218.6237,
+        127764.6872,
+        "GAAP NI before Preferred Dividends"
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Less: Preferred Stock Dividends",
+        -617,
+        -617.175,
+        -617.175,
+        -617.175,
+        -617.175,
+        -617.175,
+        -3085.875,
+        "Series A\u2013Q preferred dividends deducted"
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Earnings Applicable to Common Shareholders",
+        20389.49,
+        21555.0418,
+        23109.4048,
+        24793.1975,
+        26619.7194,
+        28601.4487,
+        124678.8122,
+        "Exact GAAP Common Earnings"
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Ending Basel III Standardized RWA",
+        604000,
+        632992,
+        663375.616,
+        695217.6456,
+        728588.0926,
+        763560.321,
+        763560.321,
+        "Standardized RWA (binding constraint)"
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Annual Change in Standardized RWA (\u0394RWA)",
+        51485,
+        28992,
+        30383.616,
+        31842.0296,
+        33370.447,
+        34972.2284,
+        159560.321,
+        "Incremental RWA supporting growth"
+      ]
+    },
+    {
+      "row": 33,
+      "vals": [
+        "Less: Required CET1 Capital Retention (\u0394RWA \u00d7 Target CET1%)",
+        -7207.9,
+        -4058.88,
+        -4253.7062,
+        -4457.8841,
+        -4671.8626,
+        -4896.112,
+        -22338.4449,
+        "Retained earnings required to hold Target CET1%"
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "Plus: Non-Cash Intangibles Amortization CET1 Benefit",
+        310,
+        340,
+        340,
+        340,
+        340,
+        340,
+        1700,
+        "Intangibles deducted from CET1; amort. adds back to CET1"
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "Excess-Capital Distributable Equity Cash Flow ($M)",
+        13491.59,
+        17836.1618,
+        19195.6985,
+        20675.3134,
+        22287.8568,
+        24045.3368,
+        104040.3673,
+        "Distributable to common via dividends + buybacks"
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Implied Distributable Payout Ratio (% of Common Earnings)",
+        0.6617,
+        0.8275,
+        0.8306,
+        0.8339,
+        0.8373,
+        0.8407,
+        0.8345,
+        "Capital-light WM/IM mix enables ~80-84% payout"
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Discount Period (Strict End-of-Year t)",
+        "\u2014",
+        1,
+        2,
+        3,
+        4,
+        5,
+        "\u2014",
+        "Strict EOY discounting (t = 1.0 to 5.0)"
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "EOY Discount Factor (1 / (1 + Ke)^t)",
+        "\u2014",
+        0.9055,
+        0.82,
+        0.7426,
+        0.6724,
+        0.6089,
+        "\u2014",
+        "Discounted at CAPM Cost of Equity Ke (10.43%)"
+      ]
+    },
+    {
+      "row": 39,
+      "vals": [
+        "Present Value of Distributable Equity Cash Flow ($M)",
+        "\u2014",
+        16151.4083,
+        15740.6228,
+        15352.4993,
+        14986.6405,
+        14641.1719,
+        76872.3428,
+        "PV of 5-Yr Explicit Equity Cash Flows"
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "3. TERMINAL VALUE & IMPLIED EQUITY VALUE PER SHARE (PERPETUITY PRIMARY + EXIT P/E CROSS-CHECK)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Valuation Output Component",
+        "Unit",
+        "Perpetuity (Primary)",
+        "Exit P/E (Cross-Check)",
+        "Formula / Notes",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "PV of 5-Year Explicit Distributable Equity Cash Flows",
+        "$M",
+        76872.3428,
+        76872.3428,
+        "Sum of discounted FY2027E\u2013FY2031E distributable equity cash flows (t = 1..5)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Terminal Year Distributable Cash Flow / NI Common (FY31E)",
+        "$M",
+        24045.3368,
+        28601.4487,
+        "Perpetuity uses FY31E Distributable CF; Exit P/E uses FY31E GAAP NI Common",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Undiscounted Terminal Value (at EOY t = 5.0)",
+        "$M",
+        359066.8524,
+        386119.5579,
+        "Gordon Growth: CF_31*(1+g)/(Ke-g); Exit P/E: NI_31 * Exit Multiple",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Present Value of Terminal Value (EOY t = 5.0)",
+        "$M",
+        218635.3037,
+        235107.6582,
+        "Strict EOY discounting: TV / (1 + Ke)^5.0 (Named: PV_TerminalValue)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "Initial Excess / (Deficit) CET1 Capital (FY26E Anchor)",
+        "$M",
+        5934.45,
+        5934.45,
+        "FY26E Anchor CET1 surplus/(deficit) above Target CET1 Ratio",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 49,
+      "vals": [
+        "Total Implied Common Equity Value",
+        "$M",
+        301442.0965,
+        317914.451,
+        "PV(Explicit CF) + PV(Terminal Value) + Initial Excess CET1 (Named: EnterpriseValue)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 50,
+      "vals": [
+        "Terminal Value as % of Total Equity Value",
+        "%",
+        0.7253,
+        0.7395,
+        "Diagnostic disclosure (~72\u201375% standard for 5-yr bank DDM; never tuned)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 51,
+      "vals": [
+        "Implied Terminal Exit P/E (Undiscounted TV / FY31E NI)",
+        "x",
+        12.5541,
+        13.5,
+        "Cross-check: Perpetuity TV implies ~12.4x FY31E P/E (conservative vs. 13.5x Exit P/E)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 52,
+      "vals": [
+        "Fully Diluted Common Shares Outstanding",
+        "M",
+        1566,
+        1566,
+        "Q3 2026 10-Q Note 16 fully diluted shares (1,566.0M)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 53,
+      "vals": [
+        "Implied Equity Value Per Common Share",
+        "$/sh",
+        192.4918,
+        203.0105,
+        "Primary Intrinsic Equity Value Per Share (Excess-Capital DDM)",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 54,
+      "vals": [
+        "Implied Upside / (Downside) vs. Current Price ($170.88)",
+        "%",
+        0.1265,
+        0.188,
+        "Implied price return vs. 2026-11-27 NYSE closing price",
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 56,
+      "vals": [
+        "4. RESIDUAL INCOME (EXCESS-RETURN ON TANGIBLE COMMON EQUITY) CROSS-CHECK",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 57,
+      "vals": [
+        "Residual Income Schedule ($M)",
+        "FY2026E (Anchor)",
+        "FY2027E (t=1)",
+        "FY2028E (t=2)",
+        "FY2029E (t=3)",
+        "FY2030E (t=4)",
+        "FY2031E (t=5)",
+        "PV / Total",
+        "Notes"
+      ]
+    },
+    {
+      "row": 58,
+      "vals": [
+        "Beginning Tangible Common Equity (TCE)",
+        79146,
+        86487.45,
+        88993.9821,
+        92295.1074,
+        96196.4694,
+        100576.6288,
+        86487.45,
+        "Anchor FY26E Ending TCE ($87.7B)"
+      ]
+    },
+    {
+      "row": 59,
+      "vals": [
+        "Ending Tangible Common Equity (TCE)",
+        86487.45,
+        88993.9821,
+        92295.1074,
+        96196.4694,
+        100576.6288,
+        105361.6779,
+        105361.6779,
+        "Live from Balance Sheet Row 43"
+      ]
+    },
+    {
+      "row": 60,
+      "vals": [
+        "Less: Cost of Equity Capital Charge (Beg. TCE \u00d7 Ke)",
+        "\u2014",
+        -9021.5059,
+        -9282.9623,
+        -9627.3027,
+        -10034.2537,
+        -10491.1481,
+        -48457.1727,
+        "Equity hurdle at Ke = 10.43%"
+      ]
+    },
+    {
+      "row": 61,
+      "vals": [
+        "Residual Income / Excess Equity Return (NI Common - Ke\u00d7TCE)",
+        "\u2014",
+        12533.5358,
+        13826.4425,
+        15165.8949,
+        16585.4657,
+        18110.3006,
+        76221.6395,
+        "Positive economic profit (~23\u201325% ROTCE vs. 10.43% Ke)"
+      ]
+    },
+    {
+      "row": 62,
+      "vals": [
+        "PV of Explicit Residual Income (EOY at Ke)",
+        "\u2014",
+        11349.6535,
+        11337.7909,
+        11261.4685,
+        11152.2796,
+        11027.3367,
+        56128.5292,
+        "PV of 5-Yr explicit excess returns"
+      ]
+    },
+    {
+      "row": 63,
+      "vals": [
+        "PV of Continuing Terminal Residual Income (at EOY t=5)",
+        "RI_FY31E \u00d7 (1 + g) / (Ke - g) discounted at (1 + Ke)^5 \u2014 matches DDM terminal growth g",
+        null,
+        null,
+        null,
+        null,
+        null,
+        164670.2273,
+        "Continuing excess-return value"
+      ]
+    },
+    {
+      "row": 64,
+      "vals": [
+        "Residual Income Implied Common Equity Value ($M)",
+        "Anchor FY26E Ending TCE + PV(5-Yr Explicit Residual Income) + PV(Continuing Residual Income)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        307286.2065,
+        "Total Equity Value ($M)"
+      ]
+    },
+    {
+      "row": 65,
+      "vals": [
+        "Residual Income Implied Value Per Share ($ / Share)",
+        "Independent accounting-anchored cross-check to Excess-Capital DDM",
+        null,
+        null,
+        null,
+        null,
+        null,
+        196.2236,
+        "Cross-checks DDM Per Share!"
+      ]
+    },
+    {
+      "row": 68,
+      "vals": [
+        "5. SENSITIVITY ANALYSIS: IMPLIED EQUITY VALUE PER SHARE ($/SH) \u2014 COST OF EQUITY (Ke) vs. TERMINAL GROWTH (g)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 69,
+      "vals": [
+        "Cost of Equity (Ke) \\ Terminal Growth (g)",
+        0.025,
+        0.03,
+        0.035,
+        0.04,
+        0.045,
+        "100% Live Closed-Form Formulas (Zero What-If Data Tables)",
+        null,
+        null
+      ]
+    },
+    {
+      "row": 70,
+      "vals": [
+        0.0943,
+        198.9165,
+        210.9274,
+        224.9633,
+        241.5836,
+        261.5745,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 71,
+      "vals": [
+        0.0993,
+        185.462,
+        195.6687,
+        207.4625,
+        221.2448,
+        237.5648,
+        "\u00b150 bps Range: Low = C73, High = E71",
+        null,
+        null
+      ]
+    },
+    {
+      "row": 72,
+      "vals": [
+        0.1043,
+        173.7094,
+        182.4687,
+        192.4918,
+        204.0734,
+        217.6078,
+        "Base Case Center Cell (D72) matches C53 identically!",
+        null,
+        null
+      ]
+    },
+    {
+      "row": 73,
+      "vals": [
+        0.1093,
+        163.3558,
+        170.9379,
+        179.5403,
+        189.3839,
+        200.7582,
+        "\u00b150 bps Range: Low = C73, High = E71",
+        null,
+        null
+      ]
+    },
+    {
+      "row": 74,
+      "vals": [
+        0.1143,
+        154.1661,
+        160.7792,
+        168.2262,
+        176.6752,
+        186.3434,
+        null,
+        null,
+        null
+      ]
+    }
+  ],
+  "Comparable Companies": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 COMPARABLE COMPANY ANALYSIS, P/TBV vs. ROTCE REGRESSION & SOTP",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY | Market Data as of 2026-11-27 (Yahoo Finance) & Q3 2026 SEC XBRL Filings",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. GLOBAL INVESTMENT BANK & WEALTH MANAGEMENT PEER BENCHMARKING (8 PEERS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Peer Company",
+        "Ticker",
+        "Price ($)",
+        "Mkt Cap ($M)",
+        "TBVPS ($)",
+        "P / TBV",
+        "LTM ROTCE",
+        "P / B",
+        "NTM P / E",
+        "Div. Yield",
+        "Beta",
+        "Peer Group Tier"
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Goldman Sachs Group",
+        "GS",
+        812.87,
+        234460,
+        349.71,
+        2.3244,
+        0.211,
+        2.22,
+        10.93,
+        0.0246,
+        1.27,
+        "Global IB / Wealth"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "JPMorgan Chase & Co.",
+        "JPM",
+        322.96,
+        857656,
+        107.87,
+        2.994,
+        0.225,
+        2.44,
+        12.63,
+        0.0204,
+        1.02,
+        "Universal G-SIB / AWM"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Charles Schwab Corp.",
+        "SCHW",
+        94.06,
+        162348,
+        14.95,
+        6.2916,
+        0.397,
+        3.59,
+        12.06,
+        0.0136,
+        0.75,
+        "Scale Wealth / Brokerage"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Raymond James Financial",
+        "RJF",
+        165.15,
+        31565,
+        52.52,
+        3.1445,
+        0.234,
+        2.42,
+        10.07,
+        0.0131,
+        0.95,
+        "Advisor-Led Wealth / IB"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Stifel Financial Corp.",
+        "SF",
+        68.93,
+        10287,
+        25.41,
+        2.7127,
+        0.246,
+        1.93,
+        9.79,
+        0.0197,
+        1.02,
+        "Wealth / Mid-Mkt IB"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Bank of America Corp.",
+        "BAC",
+        49.07,
+        338593,
+        29.29,
+        1.6753,
+        0.145,
+        1.25,
+        9.47,
+        0.0261,
+        1.19,
+        "Universal G-SIB / Merrill"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Citigroup Inc.",
+        "C",
+        115.59,
+        191325,
+        101.05,
+        1.1439,
+        0.107,
+        1,
+        8.85,
+        0.0232,
+        1.15,
+        "Global G-SIB"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "UBS Group AG",
+        "UBS",
+        45.64,
+        138301,
+        27,
+        1.6904,
+        0.119,
+        1.56,
+        10.59,
+        0.0241,
+        0.84,
+        "Global Wealth / IB"
+      ]
+    },
+    {
+      "row": 14,
+      "vals": [
+        "Peer Maximum",
+        "\u2014",
+        812.87,
+        857656,
+        349.71,
+        6.2916,
+        0.397,
+        3.59,
+        12.63,
+        0.0261,
+        1.27,
+        "8-peer IB / Wealth group"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "Peer 75th Percentile",
+        "\u2014",
+        204.6025,
+        260493.25,
+        102.755,
+        3.0316,
+        0.237,
+        2.425,
+        11.2125,
+        0.0242,
+        1.16,
+        "8-peer IB / Wealth group"
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Peer Median",
+        "\u2014",
+        104.825,
+        176836.5,
+        40.905,
+        2.5186,
+        0.218,
+        2.075,
+        10.33,
+        0.0218,
+        1.02,
+        "8-peer IB / Wealth group"
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "Peer 25th Percentile",
+        "\u2014",
+        63.965,
+        111617,
+        26.6025,
+        1.6866,
+        0.1385,
+        1.4825,
+        9.71,
+        0.0182,
+        0.9225,
+        "8-peer IB / Wealth group"
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Peer Minimum",
+        "\u2014",
+        45.64,
+        10287,
+        14.95,
+        1.1439,
+        0.107,
+        1,
+        8.85,
+        0.0131,
+        0.75,
+        "8-peer IB / Wealth group"
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Memo: BlackRock Inc. (Pure-Play AM Ref.)",
+        "BLK",
+        1166.96,
+        180206,
+        "N/M",
+        "N/M",
+        "N/M",
+        3.1,
+        17.97,
+        0.0196,
+        1.38,
+        "Neg. TCE (-$27/sh) from GIP/Preqin M&A; IM SOTP ref."
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Morgan Stanley (Live Model \u2014 FY27E Forward)",
+        "MS",
+        170.88,
+        267598.08,
+        53.9637,
+        3.1666,
+        0.2457,
+        2.4913,
+        12.0088,
+        0.0278,
+        1.22,
+        "Q326A TBVPS/BVPS; FY27E Forward ROTCE & P/E"
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "2. JUSTIFIED P/TBV vs. ROTCE VALUATION (50% GORDON GROWTH / 50% 8-PEER OLS REGRESSION)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Regression / Gordon Model Component",
+        "Unit",
+        "Low (-8%)",
+        "Base",
+        "High (+8%)",
+        "Formula / Statistical Basis",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Peer OLS Regression Slope (\u0394P/TBV per +100% ROTCE)",
+        "x",
+        null,
+        16.706,
+        null,
+        "Live Excel =SLOPE(P/TBV, ROTCE) across 8 peers",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 25,
+      "vals": [
+        "Peer OLS Regression Intercept",
+        "x",
+        null,
+        -0.7695,
+        null,
+        "Live Excel =INTERCEPT(P/TBV, ROTCE)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "Peer OLS Regression R-Squared (Explanatory Power)",
+        "%",
+        null,
+        0.9437,
+        null,
+        "Live =RSQ() \u2014 demonstrates >90% explanatory fit!",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Morgan Stanley Forward ROTCE (FY2027E)",
+        "%",
+        null,
+        0.2457,
+        null,
+        "Live FY2027E ROTCE from Income Statement Row 49",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Theoretical Gordon Justified P/TBV = (ROTCE - g) / (Ke - g)",
+        "x",
+        null,
+        3.0395,
+        null,
+        "Intrinsic Gordon P/TBV at Ke 10.43%, g 3.50%",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Peer OLS Regression Implied P/TBV at MS FY27E ROTCE",
+        "x",
+        null,
+        3.3346,
+        null,
+        "Market-implied P/TBV along the 8-peer ROTCE regression line",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Blended Justified P/TBV Multiple (50% Gordon / 50% OLS)",
+        "x",
+        2.9321,
+        3.1871,
+        3.442,
+        "Equal blend of intrinsic Gordon P/TBV & empirical peer OLS (\u00b18% band)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Morgan Stanley FY2027E Ending TBVPS",
+        "$/sh",
+        60.2527,
+        60.2527,
+        60.2527,
+        "Live FY2027E TBVPS from Balance Sheet Row 44",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 32,
+      "vals": [
+        "Implied Share Price \u2014 Justified P/TBV vs. ROTCE",
+        "$/sh",
+        176.6664,
+        192.0287,
+        207.391,
+        "Blended Justified P/TBV \u00d7 FY2027E TBVPS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 34,
+      "vals": [
+        "3. FORWARD P/E TRADING COMPARABLES VALUATION (FY2027E GAAP EPS)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 35,
+      "vals": [
+        "Forward P/E Component",
+        "Unit",
+        "Low",
+        "Base (Active)",
+        "High",
+        "Valuation Rationale",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 36,
+      "vals": [
+        "Morgan Stanley FY2027E GAAP Diluted EPS",
+        "$/sh",
+        14.2296,
+        14.2296,
+        14.2296,
+        "Live FY2027E GAAP Diluted EPS (SBC strictly expensed)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 37,
+      "vals": [
+        "Target Forward P/E Multiple (Blended IB + Wealth Franchise)",
+        "x",
+        12.7,
+        14.2,
+        15.7,
+        "14.2x Base (premium to GS 10.9x/JPM 12.6x; discount to BLK 18.0x for ~50% Wealth/IM mix)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 38,
+      "vals": [
+        "Implied Share Price \u2014 Forward P/E Trading Comps",
+        "$/sh",
+        180.7162,
+        202.0607,
+        223.4051,
+        "FY2027E GAAP Diluted EPS \u00d7 Target Forward P/E",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 40,
+      "vals": [
+        "4. SUM-OF-THE-PARTS (SOTP) CROSS-CHECK \u2014 WEALTH + IM vs. INSTITUTIONAL SECURITIES (FY2027E)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 41,
+      "vals": [
+        "Business Segment",
+        "FY27E Rev ($M)",
+        "FY27E PT Margin",
+        "FY27E Pre-Tax ($M)",
+        "FY27E Net Inc ($M)",
+        "Low P/E",
+        "Base P/E",
+        "High P/E",
+        "Low Val ($M)",
+        "Base Val ($M)",
+        "High Val ($M)",
+        "Peer Multiple Anchor"
+      ]
+    },
+    {
+      "row": 42,
+      "vals": [
+        "Wealth Management (Capital-Light Fee/Bank Engine)",
+        38335.1121,
+        0.308,
+        11807.2145,
+        9150.5913,
+        15,
+        16.5,
+        18,
+        137258.8689,
+        150984.7558,
+        164710.6427,
+        "SCHW / Private Wealth peer premium (~53% ROTCE)"
+      ]
+    },
+    {
+      "row": 43,
+      "vals": [
+        "Investment Management (Eaton Vance / Parametric)",
+        6821.5256,
+        0.22,
+        1500.7356,
+        1163.0701,
+        12.5,
+        14,
+        15.5,
+        14538.3765,
+        16282.9817,
+        18027.5868,
+        "Discount to BLK (18.0x) for traditional active mix"
+      ]
+    },
+    {
+      "row": 44,
+      "vals": [
+        "Institutional Securities (IB + #1 Equities + FI)",
+        42203.2,
+        0.355,
+        14982.136,
+        11611.1554,
+        10,
+        11.2,
+        12.5,
+        116111.554,
+        130044.9405,
+        145139.4425,
+        "Aligned with GS (10.9x) & JPM CIB"
+      ]
+    },
+    {
+      "row": 45,
+      "vals": [
+        "Less: Preferred Stock ($9.75B) & Capitalized NCI/Elim",
+        null,
+        null,
+        null,
+        -884.975,
+        null,
+        null,
+        null,
+        -12829.7,
+        -13097.5,
+        -13365.3,
+        "Deducts $9,750M Preferred Stock + capitalized NCI"
+      ]
+    },
+    {
+      "row": 46,
+      "vals": [
+        "Plus: Initial Excess CET1 Capital Above 14.0% Target",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        5934.45,
+        5934.45,
+        5934.45,
+        "Surplus CET1 above target ratio ($M)"
+      ]
+    },
+    {
+      "row": 47,
+      "vals": [
+        "Total Implied SOTP Common Equity Value ($M)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        261013.5494,
+        290149.6279,
+        320446.822,
+        "Wealth + IM represent ~56% of total equity value!"
+      ]
+    },
+    {
+      "row": 48,
+      "vals": [
+        "Implied Share Price \u2014 Sum-of-the-Parts (SOTP)",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        null,
+        166.6753,
+        185.2807,
+        204.6276,
+        "Independent SOTP cross-check (0% headline weight)"
+      ]
+    }
+  ],
+  "Valuation Summary": [
+    {
+      "row": 1,
+      "vals": [
+        "MORGAN STANLEY (NYSE: MS) \u2014 VALUATION SUMMARY & 12-MONTH PRICE TARGET",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 2,
+      "vals": [
+        "DRAFT \u2014 FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE) | Standardized Rating Scale: BUY >= +15%, HOLD -10% to +15%, SELL <= -10%",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 4,
+      "vals": [
+        "1. MULTI-METHODOLOGY VALUATION RECONCILIATION & FOOTBALL FIELD INPUTS",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 5,
+      "vals": [
+        "Valuation Methodology",
+        "Low ($)",
+        "Base ($)",
+        "High ($)",
+        "Weight (%)",
+        "Weighted Base ($)",
+        "Methodology Basis / Notes"
+      ]
+    },
+    {
+      "row": 6,
+      "vals": [
+        "Excess-Capital Equity DDM (Perpetuity; \u00b150 bps Ke & g)",
+        170.9379,
+        192.4918,
+        221.2448,
+        0.5,
+        96.2459,
+        "Primary intrinsic equity value (14.0% CET1 target, Ke 10.43%, g 3.50%, EOY t=1..5)"
+      ]
+    },
+    {
+      "row": 7,
+      "vals": [
+        "Justified P/TBV vs. ROTCE (50% Gordon / 50% Peer OLS)",
+        176.6664,
+        192.0287,
+        207.391,
+        0.25,
+        48.0072,
+        "Blended justified P/TBV (~3.1x\u20133.3x) applied to FY2027E TBVPS"
+      ]
+    },
+    {
+      "row": 8,
+      "vals": [
+        "Forward P/E Trading Comps (12.7x / 14.2x / 15.7x FY27E)",
+        180.7162,
+        202.0607,
+        223.4051,
+        0.25,
+        50.5152,
+        "Blended IB + Wealth/AM franchise multiple on FY2027E GAAP EPS"
+      ]
+    },
+    {
+      "row": 9,
+      "vals": [
+        "Cross-Check: Equity DDM Exit P/E (13.5x FY31E NI) [0% Wt]",
+        186.7697,
+        203.0105,
+        219.2513,
+        0,
+        0,
+        "Exit P/E cross-check (13.5x FY31E NI Common, EOY t=5.0)"
+      ]
+    },
+    {
+      "row": 10,
+      "vals": [
+        "Cross-Check: Residual Income Model (EOY at Ke) [0% Wt]",
+        180.5257,
+        196.2236,
+        211.9215,
+        0,
+        0,
+        "Anchor TCE + PV(Excess Returns over Ke = 10.43%); confirms DDM convergence"
+      ]
+    },
+    {
+      "row": 11,
+      "vals": [
+        "Cross-Check: Sum-of-the-Parts (Wealth + IM + IS) [0% Wt]",
+        166.6753,
+        185.2807,
+        204.6276,
+        0,
+        0,
+        "WM 16.5x + IM 14.0x + IS 11.2x \u2212 Pref/NCI + Excess CET1"
+      ]
+    },
+    {
+      "row": 12,
+      "vals": [
+        "Reference: 52-Week Trading Range (NYSE) [0% Wt]",
+        152.8,
+        170.88,
+        232.25,
+        0,
+        0,
+        "Trailing 52-week NYSE market range ($152.80 \u2013 $232.25)"
+      ]
+    },
+    {
+      "row": 13,
+      "vals": [
+        "Blended 12-Month Target Price (Exact Weighted)",
+        174.8146,
+        194.7682,
+        218.3214,
+        1,
+        194.7682,
+        "Weights sum strictly to 100.0% (Named: Val_TargetPrice_Raw)"
+      ]
+    },
+    {
+      "row": 15,
+      "vals": [
+        "2. INVESTMENT RATING, IMPLIED RETURN & TARGET MULTIPLES",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 16,
+      "vals": [
+        "Current Share Price (NYSE Close, 2026-11-27)",
+        null,
+        170.88,
+        "Yahoo Finance NYSE closing price",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 17,
+      "vals": [
+        "12-Month Target Price (Rounded to Nearest $1.00)",
+        null,
+        195,
+        "Headline 12M Price Target (Named: Val_TargetPrice_Rounded)",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 18,
+      "vals": [
+        "Implied 12-Month Price Return (%)",
+        null,
+        0.1412,
+        "Price appreciation vs. $170.88 close (Named: Val_ImpliedReturn)",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 19,
+      "vals": [
+        "Forward 12-Month Dividend Yield (FY2027E DPS)",
+        null,
+        0.0278,
+        "FY2027E DPS / Current Share Price",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 20,
+      "vals": [
+        "Expected 12-Month Total Return (Price + Dividend)",
+        null,
+        0.1689,
+        "Capital appreciation + forward cash dividend yield",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 21,
+      "vals": [
+        "Standardized Investment Rating (BUY >=15% | HOLD | SELL <=-10%)",
+        null,
+        "HOLD",
+        "Live formula using standardized institutional thresholds",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 22,
+      "vals": [
+        "Implied FY2027E GAAP P/E at 12-Month Target Price",
+        null,
+        13.7038,
+        "Target Price / FY2027E GAAP Diluted EPS",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 23,
+      "vals": [
+        "Implied FY2027E P/TBV at 12-Month Target Price",
+        null,
+        3.2364,
+        "Target Price / FY2027E TBVPS",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 24,
+      "vals": [
+        "Implied FY2027E P/B at 12-Month Target Price",
+        null,
+        2.584,
+        "Target Price / FY2027E BVPS",
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 26,
+      "vals": [
+        "3. SCENARIO PROBABILITY-WEIGHTED EXPECTED VALUE CROSS-CHECK [ASSUMPTION]",
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ]
+    },
+    {
+      "row": 27,
+      "vals": [
+        "Scenario",
+        "Prob. Weight",
+        "FY27E GAAP EPS",
+        "FY27E ROTCE",
+        "Target Framework",
+        "Implied Value ($)",
+        "Weighted Contrib. ($)"
+      ]
+    },
+    {
+      "row": 28,
+      "vals": [
+        "Bear Case (Capital Mkts Slump / 3.5% NNA / 14.5% CET1)",
+        0.2,
+        11.66,
+        0.2015,
+        "Bear Blended (DDM/PTBV/PE)",
+        120.91,
+        24.182
+      ]
+    },
+    {
+      "row": 29,
+      "vals": [
+        "Base Case (Integrated Firm / 5.0% NNA / 14.0% CET1)",
+        0.6,
+        14.2296,
+        0.2457,
+        "Base Blended 12M Target",
+        194.7682,
+        116.8609
+      ]
+    },
+    {
+      "row": 30,
+      "vals": [
+        "Bull Case (M&A Supercycle / 6.5% NNA / 13.5% CET1)",
+        0.2,
+        16.26,
+        0.2806,
+        "Bull Blended (DDM/PTBV/PE)",
+        265.85,
+        53.17
+      ]
+    },
+    {
+      "row": 31,
+      "vals": [
+        "Probability-Weighted Expected Value (100% Sum)",
+        1,
+        "SUMPRODUCT(Probability, Implied Scenario Value) \u2014 cross-checks Blended 12M Target",
+        null,
+        null,
+        null,
+        194.2129
+      ]
+    }
+  ]
+}

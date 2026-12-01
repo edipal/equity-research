@@ -1,0 +1,245 @@
+[
+  {
+    "ticker": "BX",
+    "name": "Blackstone Inc.",
+    "price": 121.96,
+    "mcap": 150544187392,
+    "shares": 751115317,
+    "impliedShares": 1234373478,
+    "beta": 1.534,
+    "divRate": 5.06,
+    "divYield": 4.15,
+    "trailingEps": 4.6,
+    "forwardEps": 7.36091,
+    "trailingPE": 26.513044,
+    "forwardPE": 16.568604,
+    "ee": {
+      "0q": 1.72348,
+      "+1q": 1.53607,
+      "0y": 5.93179,
+      "+1y": 7.36091
+    },
+    "re_est": {
+      "0q": 4269425000,
+      "+1q": 3992100000,
+      "0y": 14785285320,
+      "+1y": 18391530320
+    }
+  },
+  {
+    "ticker": "APO",
+    "name": "Apollo Global Management, Inc. ",
+    "price": 122.97,
+    "mcap": 72605491200,
+    "shares": 590432584,
+    "impliedShares": 590432584,
+    "beta": 1.495,
+    "divRate": 2.25,
+    "divYield": 1.83,
+    "trailingEps": -1.83,
+    "forwardEps": 10.59299,
+    "trailingPE": null,
+    "forwardPE": 11.608621,
+    "ee": {
+      "0q": 2.40015,
+      "+1q": 2.45053,
+      "0y": 8.55744,
+      "+1y": 10.59299
+    },
+    "re_est": {
+      "0q": 1425287500,
+      "+1q": 1468042860,
+      "0y": 5404287500,
+      "+1y": 6299187500
+    }
+  },
+  {
+    "ticker": "KKR",
+    "name": "KKR & Co. Inc.",
+    "price": 95.78,
+    "mcap": 87935090688,
+    "shares": 892139534,
+    "impliedShares": 918094436,
+    "beta": 1.715,
+    "divRate": 0.78,
+    "divYield": 0.81,
+    "trailingEps": 3.41,
+    "forwardEps": 7.18906,
+    "trailingPE": 28.087975,
+    "forwardPE": 13.323021,
+    "ee": {
+      "0q": 3.61188,
+      "+1q": 1.64153,
+      "0y": 8.41654,
+      "+1y": 7.18906
+    },
+    "re_est": {
+      "0q": 3987717340,
+      "+1q": 2559828000,
+      "0y": 11974125620,
+      "+1y": 12069240310
+    }
+  },
+  {
+    "ticker": "ARES",
+    "name": "Ares Management Corporation",
+    "price": 136.46,
+    "mcap": 45298749440,
+    "shares": 224138030,
+    "impliedShares": 331956235,
+    "beta": 1.507,
+    "divRate": 5.4,
+    "divYield": 3.96,
+    "trailingEps": 1.24,
+    "forwardEps": 6.97946,
+    "trailingPE": 110.04839,
+    "forwardPE": 19.551657,
+    "ee": {
+      "0q": 1.82011,
+      "+1q": 1.44469,
+      "0y": 5.64152,
+      "+1y": 6.97946
+    },
+    "re_est": {
+      "0q": 1408472000,
+      "+1q": 1278870570,
+      "0y": 4896595250,
+      "+1y": 5798247140
+    }
+  },
+  {
+    "ticker": "CG",
+    "name": "The Carlyle Group Inc.",
+    "price": 40.7,
+    "mcap": 14404330496,
+    "shares": 353914742,
+    "impliedShares": 353914742,
+    "beta": 1.83,
+    "divRate": 1.4,
+    "divYield": 3.44,
+    "trailingEps": 0.98,
+    "forwardEps": 4.83817,
+    "trailingPE": 41.530613,
+    "forwardPE": 8.4122715,
+    "ee": {
+      "0q": 0.548,
+      "+1q": 1.11708,
+      "0y": 3.6316,
+      "+1y": 4.83817
+    },
+    "re_est": {
+      "0q": 853993560,
+      "+1q": 1070128570,
+      "0y": 3691940850,
+      "+1y": 4597644950
+    }
+  },
+  {
+    "ticker": "TPG",
+    "name": "TPG Inc.",
+    "price": 48.59,
+    "mcap": 18702209024,
+    "shares": 167443419,
+    "impliedShares": 384898292,
+    "beta": 1.461,
+    "divRate": 2.34,
+    "divYield": 4.82,
+    "trailingEps": 0.88,
+    "forwardEps": 3.59828,
+    "trailingPE": 55.215908,
+    "forwardPE": 13.5036745,
+    "ee": {
+      "0q": 0.77239,
+      "+1q": 0.79043,
+      "0y": 2.79998,
+      "+1y": 3.59828
+    },
+    "re_est": {
+      "0q": 699099380,
+      "+1q": 696767880,
+      "0y": 2546904880,
+      "+1y": 3062629880
+    }
+  },
+  {
+    "ticker": "BN",
+    "name": "Brookfield Corporation",
+    "price": 41.37,
+    "mcap": 92086902784,
+    "shares": 2225849143,
+    "impliedShares": 2225934263,
+    "beta": 1.829,
+    "divRate": 0.28,
+    "divYield": 0.68,
+    "trailingEps": 1.03,
+    "forwardEps": 3.33,
+    "trailingPE": 40.16505,
+    "forwardPE": 12.423424,
+    "ee": {
+      "0q": 0.73,
+      "+1q": 0.81,
+      "0y": 2.78,
+      "+1y": 3.33
+    },
+    "re_est": {
+      "0q": 1886000000,
+      "+1q": 0,
+      "0y": 7333386600,
+      "+1y": 8680142080
+    }
+  },
+  {
+    "ticker": "OWL",
+    "name": "Blue Owl Capital Inc.",
+    "price": 9.37,
+    "mcap": 14767373312,
+    "shares": 692779154,
+    "impliedShares": 1576027050,
+    "beta": 1.274,
+    "divRate": 0.92,
+    "divYield": 9.77,
+    "trailingEps": 0.14,
+    "forwardEps": 0.97648,
+    "trailingPE": 66.92857,
+    "forwardPE": 9.595691,
+    "ee": {
+      "0q": 0.24254,
+      "+1q": 0.19608,
+      "0y": 0.89419,
+      "+1y": 0.97648
+    },
+    "re_est": {
+      "0q": 746681870,
+      "+1q": 756697120,
+      "0y": 2888846240,
+      "+1y": 3162629120
+    }
+  },
+  {
+    "ticker": "BAM",
+    "name": "Brookfield Asset Management Inc",
+    "price": 53.56,
+    "mcap": 85582356480,
+    "shares": 1597856916,
+    "impliedShares": 1597878196,
+    "beta": 1.322,
+    "divRate": 2.01,
+    "divYield": 3.75,
+    "trailingEps": 2.95,
+    "forwardEps": 2.15304,
+    "trailingPE": 18.155931,
+    "forwardPE": 24.876455,
+    "ee": {
+      "0q": 0.49604,
+      "+1q": 0.5125,
+      "0y": 1.85526,
+      "+1y": 2.17026
+    },
+    "re_est": {
+      "0q": 1653304580,
+      "+1q": 1705153540,
+      "0y": 6362632820,
+      "+1y": 7227925270
+    }
+  }
+]

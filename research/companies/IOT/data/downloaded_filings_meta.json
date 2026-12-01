@@ -1,0 +1,121 @@
+{
+  "latest_10k": {
+    "form": "10-K",
+    "filingDate": "2026-03-16",
+    "reportDate": "2026-01-31",
+    "accession": "0001628280-26-018167",
+    "primaryDocument": "iot-20260131.htm",
+    "desc": "FORM 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026018167/iot-20260131.htm"
+  },
+  "prior_10k": {
+    "form": "10-K",
+    "filingDate": "2025-03-25",
+    "reportDate": "2025-02-01",
+    "accession": "0001642896-25-000022",
+    "primaryDocument": "iot-20250201.htm",
+    "desc": "FORM 10-K",
+    "url": "https://www.sec.gov/Archives/edgar/data/1642896/000164289625000022/iot-20250201.htm"
+  },
+  "latest_10q_1": {
+    "form": "10-Q",
+    "filingDate": "2026-09-08",
+    "reportDate": "2026-08-01",
+    "accession": "0001628280-26-060909",
+    "primaryDocument": "iot-20260801.htm",
+    "desc": "FORM 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026060909/iot-20260801.htm"
+  },
+  "latest_10q_2": {
+    "form": "10-Q",
+    "filingDate": "2026-06-09",
+    "reportDate": "2026-05-02",
+    "accession": "0001628280-26-041893",
+    "primaryDocument": "iot-20260502.htm",
+    "desc": "FORM 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026041893/iot-20260502.htm"
+  },
+  "latest_10q_3": {
+    "form": "10-Q",
+    "filingDate": "2025-12-09",
+    "reportDate": "2025-11-01",
+    "accession": "0001628280-25-056069",
+    "primaryDocument": "iot-20251101.htm",
+    "desc": "FORM 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828025056069/iot-20251101.htm"
+  },
+  "latest_def14a": {
+    "form": "DEF 14A",
+    "filingDate": "2026-06-01",
+    "reportDate": "2026-07-22",
+    "accession": "0001628280-26-039492",
+    "primaryDocument": "iot-20260601.htm",
+    "desc": "FORM DEF 14A",
+    "url": "https://www.sec.gov/Archives/edgar/data/1642896/000162828026039492/iot-20260601.htm"
+  },
+  "recent_8ks": [
+    {
+      "form": "8-K",
+      "filingDate": "2026-09-03",
+      "reportDate": "2026-09-03",
+      "accession": "0001628280-26-060438",
+      "primaryDocument": "iot-20260903.htm",
+      "desc": "8-K",
+      "ex99_files": []
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-07-23",
+      "reportDate": "2026-07-22",
+      "accession": "0001628280-26-049446",
+      "primaryDocument": "iot-20260722.htm",
+      "desc": "FORM 8-K",
+      "ex99_files": []
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-04",
+      "reportDate": "2026-06-04",
+      "accession": "0001628280-26-040788",
+      "primaryDocument": "iot-20260604.htm",
+      "desc": "FORM 8-K",
+      "ex99_files": []
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-06-01",
+      "reportDate": "2026-06-01",
+      "accession": "0001628280-26-039465",
+      "primaryDocument": "iot-20260601.htm",
+      "desc": "FORM 8-K",
+      "ex99_files": []
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-05-01",
+      "reportDate": "2026-04-29",
+      "accession": "0001193125-26-201457",
+      "primaryDocument": "d69859d8k.htm",
+      "desc": "8-K",
+      "ex99_files": []
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-03-05",
+      "reportDate": "2026-03-05",
+      "accession": "0001628280-26-015170",
+      "primaryDocument": "iot-20260305.htm",
+      "desc": "FORM 8-K",
+      "ex99_files": []
+    },
+    {
+      "form": "8-K",
+      "filingDate": "2026-01-06",
+      "reportDate": "2026-01-06",
+      "accession": "0001628280-26-000886",
+      "primaryDocument": "iot-20260106.htm",
+      "desc": "FORM 8-K",
+      "ex99_files": []
+    }
+  ]
+}

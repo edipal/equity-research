@@ -1,0 +1,33 @@
+McDONALD'S CORPORATION (NYSE: MCD) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($282.62) | Target: $313.00 (HOLD)
+Total Charts Generated: 20 (including all 4 Core Priority Charts)
+============================================================================================
+
+GENERATED CHARTS:
+  - chart_01_stock_price_performance.png             | Figure 1     | 24-Month Share Price & Relative Performance (470 KB) [Source: Yahoo Finance (2026-11-27)]
+  - chart_02_revenue_and_growth.png                  | Figure 2     | Consolidated Revenue & YoY Growth (FY2022A–FY2030E) (338 KB) [Source: FY23-25 10-Ks & Financial Model]
+  - chart_03_revenue_by_product_stacked_area.png     | Figure 3 ⭐   | Revenue by Stream (Stacked Area) (291 KB) [Source: Revenue Model & 10-Ks]
+  - chart_04_revenue_by_geography_stacked_bar.png    | Figure 4 ⭐   | Revenue by Geography / Segment (Stacked Bar) (210 KB) [Source: Revenue Model & 10-Ks]
+  - chart_05_franchised_vs_coop_margins.png          | Figure 5     | Franchised vs. Company-Owned Restaurant Margins (282 KB) [Source: Income Statement & 10-Ks]
+  - chart_06_franchised_revenue_mix_and_take_rate.png | Figure 6     | Franchised Revenue Mix & Regional Take-Rates (270 KB) [Source: FY2025 Form 10-K]
+  - chart_07_global_restaurant_count_50k.png         | Figure 7     | Global Restaurant Expansion & 50,000-Unit Target (233 KB) [Source: Revenue Model & Q3 2026 Ex. 99.2]
+  - chart_08_systemwide_sales_and_comps.png          | Figure 8     | Systemwide Sales & Historical Comparable Sales (243 KB) [Source: 10-Ks, Q3 26 Ex. 99.1 & Model]
+  - chart_10_gross_and_ebit_margins.png              | Figure 10    | Gross Margin & GAAP Operating Margin Expansion (307 KB) [Source: Income Statement & 10-Ks]
+  - chart_11_ebitda_and_margin.png                   | Figure 11    | GAAP EBITDA & EBITDA Margin (290 KB) [Source: Income Statement & 10-Ks]
+  - chart_12_fcf_capex_conversion.png                | Figure 12    | CFO, CapEx, FCF & Conversion % (287 KB) [Source: Cash Flow Statement & 10-Ks]
+  - chart_13_eps_and_dividend_king.png               | Figure 13    | Diluted EPS & Dividend King Progression (248 KB) [Source: Income Statement & 10-Ks]
+  - chart_14_scenario_comparison_rev_ebit.png        | Figure 14    | Bear / Base / Bull Revenue & EBITDA Fan (379 KB) [Source: Scenarios Tab]
+  - chart_15_capital_allocation_and_leverage.png     | Figure 15    | Capital Allocation & Leverage Profile (285 KB) [Source: CF & Balance Sheet Tabs]
+  - chart_16_debt_maturity_schedule.png              | Figure 16    | Long-Term Debt Maturity Ladder (193 KB) [Source: FY2025 10-K & Nov 2026 8-K]
+  - chart_18_competitive_margin_vs_growth.png        | Figure 18    | Peer Positioning: EBITDA Margin vs. Revenue Growth (244 KB) [Source: Comparable Companies Tab]
+  - chart_28_dcf_sensitivity_heatmap.png             | Figure 28 ⭐  | DCF 5×5 Sensitivity Heatmap (WACC × g) (253 KB) [Source: DCF Tab]
+  - chart_29_dcf_value_bridge_waterfall.png          | Figure 29    | DCF Enterprise-to-Equity Value Bridge (195 KB) [Source: DCF Tab]
+  - chart_31_peer_multiples_bar.png                  | Figure 31    | Peer EV/EBITDA & Forward P/E Comparison (251 KB) [Source: Comparable Companies Tab]
+  - chart_32_valuation_football_field.png            | Figure 32 ⭐  | Valuation Football Field (306 KB) [Source: Valuation Summary Tab]
+
+DISCLOSURE-DRIVEN OMISSIONS (NO FABRICATION):
+  - Customer Cohort / Retention Charts (chart_09, chart_19, chart_20): Omitted — McDonald's does not
+    disclose individual loyalty cohort retention curves or LTV/CAC metrics in SEC Form 10-K/10-Q filings.
+  - Precedent M&A Transaction Multiples: Omitted — At $239B EV, strategic M&A is non-applicable (0% weight).
+  - Historical Multiples Time Series (chart_34): Omitted — Full 5Y historical forward consensus P/E series
+    unavailable via public free feeds without institutional MCP.

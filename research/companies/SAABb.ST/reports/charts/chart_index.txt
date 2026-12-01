@@ -1,0 +1,33 @@
+SAAB AB (SAABb.ST / STO: SAAB-B.ST) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 (SEK 643.10) | Rating: Sell | 12M Target: SEK 525.00 (-18.4%)
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+===============================================================================================
+Total Generated Charts: 22 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+
+01. chart_01_stock_price_performance.png | Section: Page 1 Summary | 24M Stock Price vs. OMXS30 & 12M Target | Source: Yahoo Finance (2026-11-27) | 2728x1625px (344 KB)
+02. chart_02_revenue_and_growth.png | Section: Financial Performance | Consolidated Revenue & YoY Growth (FY22A-FY30E) | Source: Saab AR 2023-2025 & Model | 2668x1507px (238 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Section: Financial Performance (CORE) | Revenue by Operating Segment (Stacked Area) | Source: Revenue Model Tab | 2729x1566px (229 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Performance (CORE) | Revenue by Geography (Stacked Bar) | Source: Revenue Model Tab | 2729x1566px (166 KB)
+05. chart_05_order_backlog_and_book_to_bill.png | Section: Company & Demand | Order Backlog & Book-to-Bill Normalization | Source: Revenue Model Tab | 2729x1566px (229 KB)
+06. chart_06_backlog_duration_profile.png | Section: Company & Demand | Q3 2026 Backlog Delivery Duration Profile | Source: Q3 2026 Interim Report p. 4 | 2670x1389px (174 KB)
+07. chart_07_segment_ebit_margin_comparison.png | Section: Company 101 | LTM Q3 2026 Segment Scale vs. EBIT Margin | Source: Q3 2026 Interim Report p. 24 | 2609x1448px (214 KB)
+08. chart_08_fte_headcount_growth.png | Section: Company 101 | Workforce Scaling (FY21A-Q3 26A FTEs) | Source: AR25 p. 226 & Q3 26 p. 24 | 2549x1389px (129 KB)
+09. chart_09_ownership_and_voting_structure.png | Section: Management & Governance | Dual-Class Ownership & Voting Structure | Source: Q3 2026 Interim Report p. 11 | 2820x1448px (201 KB)
+10. chart_10_gross_and_ebit_margin_trajectory.png | Section: Financial Performance | Gross, EBITDA & EBIT Margin Trajectory | Source: Income Statement Tab | 2671x1507px (258 KB)
+11. chart_11_opex_and_rd_leverage.png | Section: Financial Performance | SG&A Operating Leverage & R&D Intensity | Source: Income Statement Tab | 2669x1447px (252 KB)
+12. chart_12_fcf_vs_capex_and_advances.png | Section: Financial Performance | Headline FCF vs. Customer Advance ΔWC | Source: Cash Flow Statement Tab | 2728x1508px (144 KB)
+13. chart_13_contract_liabilities_vs_capex.png | Section: Financial Performance | Contract Liabilities vs. CapEx Intensity | Source: BS & CF Tabs | 2668x1478px (236 KB)
+14. chart_14_scenario_revenue_ebit_comparison.png | Section: Scenario Analysis | Bear / Base / Bull FY30E Revenue & Implied Price | Source: Scenarios Tab | 2818x1448px (257 KB)
+15. chart_15_defense_tam_evolution.png | Section: Industry & TAM | Serviceable Addressable Market (SAM) vs. Saab SOM | Source: SIPRI/NATO & Model | 2668x1448px (225 KB)
+16. chart_16_competitive_positioning_matrix.png | Section: Competitive Landscape | Growth vs. EBITDA Margin Matrix (12 Primes + Saab) | Source: Comparable Companies Tab | 2735x1567px (255 KB)
+17. chart_18_roce_roe_net_liquidity.png | Section: Financial Performance | ROCE, ROE & Net Liquidity Inflection | Source: AR25 p. 226 & Q3 26 p. 6 | 2667x1448px (227 KB)
+18. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation (CORE) | DCF 5x5 Sensitivity Heatmap (WACC x g) | Source: DCF Tab | 2538x1567px (243 KB)
+19. chart_29_dcf_value_bridge_waterfall.png | Section: Valuation | DCF Enterprise-to-Equity Value Bridge Waterfall | Source: DCF Tab | 2750x1478px (180 KB)
+20. chart_30_comps_growth_vs_multiple_scatter.png | Section: Valuation | Growth vs. FY+1 EV/EBITDA Regression Scatter | Source: Comparable Companies Tab | 2730x1537px (263 KB)
+21. chart_31_peer_multiples_comparison.png | Section: Valuation | Peer FY+1 EV/EBITDA & P/E Multiple Comparison | Source: Comparable Companies Tab | 2845x1596px (255 KB)
+22. chart_32_valuation_football_field.png | Section: Valuation (CORE) | Valuation Football Field (SEK/share) | Source: Valuation Summary Tab | 2817x1625px (270 KB)
+
+Omitted Supplemental Catalog Charts (Per No-Fabrication Guardrail):
+- SaaS/Cohort charts (chart_19, chart_20): Not applicable — sovereign defense prime does not report SaaS ARR or customer cohorts.
+- Precedent M&A chart: Omitted — Investor AB 47.5% Wallenberg voting control & Swedish sovereign mandate preclude hostile M&A (0% target weight).
+- Street Target Price Distribution (chart_35): Omitted — individual sell-side broker target table not freely available via primary filings.

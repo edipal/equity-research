@@ -1,0 +1,104 @@
+CHEMED CORPORATION (NYSE: CHE) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+==========================================================================================
+Total Generated Charts: 23
+
+ 1. chart_01_stock_price_performance.png
+    Title:   Figure 1 - CHE 24-Month Stock Price & Relative Performance
+    Section: Page 1 Summary | Size: 2608x1500 px (385.9 KB)
+    Source:  Yahoo Finance (yfinance) daily closes through 2026-11-27; internal draft target [ASSUMPTION].
+ 2. chart_02_consolidated_revenue_growth.png
+    Title:   Figure 2 - Consolidated Revenue & YoY Growth
+    Section: Financial Analysis | Size: 2669x1444 px (279.2 KB)
+    Source:  Chemed FY2023/FY2025 Form 10-K, Q3 2026 10-Q, internal draft model (Base Case [ASSUMPTION]).
+ 3. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Operating Segment (Stacked Area)
+    Section: Company 101 / Financial Analysis | Size: 2687x1444 px (219.5 KB)
+    Source:  Chemed FY2023/FY2025 Form 10-K (Note 2 & Note 5), internal draft model (Base Case [ASSUMPTION]).
+ 4. chart_04_revenue_by_geography_and_payor_stacked_bar.png
+    Title:   Figure 4 - U.S. Domestic Revenue Mix by Payor & Channel (Stacked Bar)
+    Section: Company 101 / Financial Analysis | Size: 2846x1473 px (208.6 KB)
+    Source:  Chemed FY2023/FY2025 Form 10-K (Note 2 & Note 5: >98% U.S. domestic; Canada immaterial & not disaggregated), internal draft model [ASSUMPTION].
+ 5. chart_05_vitas_adc_and_admissions.png
+    Title:   Figure 5 - VITAS ADC & Admissions Trajectory
+    Section: Company 101 / Segment KPIs | Size: 2669x1445 px (233.8 KB)
+    Source:  Chemed FY2023 10-K, Q4 2025 & Q3 2026 8-K (Q3 2026 ADC = 24,428), internal draft model [ASSUMPTION].
+ 6. chart_06_vitas_medicare_cap_turnaround.png
+    Title:   Figure 6 - VITAS Medicare Cap Turnaround
+    Section: Investment Thesis / Segment KPIs | Size: 2634x1388 px (195.4 KB)
+    Source:  Chemed FY2023/FY2025 10-K, Q3 2026 10-Q & 8-K Earnings Release, internal draft model [ASSUMPTION].
+ 7. chart_07_vitas_care_level_and_diagnosis_mix.png
+    Title:   Figure 7 - VITAS Care Level & Diagnosis Mix
+    Section: Company 101 / Products | Size: 2744x1388 px (239.1 KB)
+    Source:  Chemed Q3 2026 Form 8-K Operating Statistics (filed 2026-10-27). *Combined high-acuity average rate = $1,147.26/day.
+ 8. chart_08_rotorooter_service_line_breakdown.png
+    Title:   Figure 8 - Roto-Rooter Service Line Revenue Breakdown
+    Section: Company 101 / Products | Size: 2669x1444 px (187.0 KB)
+    Source:  Chemed FY2023/FY2025 10-K (Note 2), Q3 2026 10-Q, internal draft model (incl. FY26E-27E RotoCo wrap [ASSUMPTION]).
+ 9. chart_09_segment_operating_profit_mix.png
+    Title:   Figure 9 - Segment Operating Income Mix
+    Section: Financial Analysis | Size: 2662x1388 px (184.3 KB)
+    Source:  Chemed FY2025 Form 10-K (Note 5) & Q3 2026 Form 8-K Consolidating Statements of Income.
+10. chart_10_service_margin_and_cost_structure.png
+    Title:   Figure 10 - Service Contribution Margin & SG&A Ratio
+    Section: Financial Analysis | Size: 2670x1416 px (246.1 KB)
+    Source:  Chemed FY2023/FY2025 Form 10-K, internal draft model (Base Case [ASSUMPTION]).
+11. chart_11_ebitda_and_ebit_margins.png
+    Title:   Figure 11 - GAAP EBITDA & Margin Trajectory
+    Section: Financial Analysis | Size: 2669x1445 px (320.9 KB)
+    Source:  Chemed FY2023/FY2025 10-K & Earnings Releases, internal draft model (SBC strictly expensed in GAAP EBITDA [ASSUMPTION]).
+12. chart_12_free_cash_flow_and_conversion.png
+    Title:   Figure 12 - Free Cash Flow & Conversion
+    Section: Financial Analysis | Size: 2669x1445 px (263.6 KB)
+    Source:  Chemed FY2023/FY2025 10-K Cash Flow Statements, internal draft model (Base Case [ASSUMPTION]).
+13. chart_13_eps_compounding_and_share_shrink.png
+    Title:   Figure 13 - EPS Compounding vs. Share Count Shrink
+    Section: Financial Analysis | Size: 2743x1445 px (234.1 KB)
+    Source:  Chemed FY2023/FY2025 10-K, Q3 2026 8-K, internal draft model (Base Case buybacks $225M-$380M/yr [ASSUMPTION]).
+14. chart_14_scenario_revenue_and_ebitda.png
+    Title:   Figure 14 - Bear / Base / Bull Scenario Projections
+    Section: Scenario Analysis | Size: 2784x1417 px (346.0 KB)
+    Source:  CHE_Financial_Model_2026-11-30.xlsx (Scenarios Case 1/2/3 toggle [ASSUMPTION]).
+15. chart_15_tam_addressable_market.png
+    Title:   Figure 15 - TAM / SAM vs. Chemed Market Penetration
+    Section: Company 101 / Market Opportunity | Size: 2649x1359 px (239.0 KB)
+    Source:  Internal TAM/SAM estimates [ASSUMPTION] from CMS/MedPAC & trade benchmarks; Chemed Q3 2026 10-Q LTM Revenue.
+16. chart_16_capital_allocation_waterfall.png
+    Title:   Figure 16 - Capital Allocation Deployment Track Record
+    Section: Financial Analysis | Size: 2609x1416 px (192.9 KB)
+    Source:  Chemed FY2023/FY2025 Form 10-K & Q3 2026 Form 10-Q Consolidated Statements of Cash Flows.
+17. chart_17_balance_sheet_deleveraging.png
+    Title:   Figure 17 - Balance Sheet Liquidity & De-Leveraging Path
+    Section: Financial Analysis | Size: 2728x1416 px (219.1 KB)
+    Source:  Chemed FY2021-FY2025 10-K, Q3 2026 10-Q (Gross Debt $236.0M), internal draft model [ASSUMPTION].
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 18 - DCF Sensitivity 5x5 Heatmap (WACC vs. g)
+    Section: Valuation Analysis | Size: 2403x1558 px (252.8 KB)
+    Source:  CHE_Financial_Model_2026-11-30.xlsx (DCF tab, live SUMPRODUCT grid; center cell = $580.54 vs. $563.86 current price).
+19. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 19 - DCF Value Bridge Waterfall
+    Section: Valuation Analysis | Size: 2670x1416 px (192.5 KB)
+    Source:  CHE_Financial_Model_2026-11-30.xlsx (DCF tab; WACC = 8.04%, g = 3.00%, EOY discounting, SBC strictly expensed).
+20. chart_30_comps_margin_vs_multiple_scatter.png
+    Title:   Figure 20 - Comps Margin vs. EV/EBITDA Scatter
+    Section: Valuation Analysis | Size: 2610x1445 px (193.6 KB)
+    Source:  Yahoo Finance (2026-11-27 close) & CHE_Financial_Model_2026-11-30.xlsx (Comparable Companies tab).
+21. chart_31_peer_multiples_bar.png
+    Title:   Figure 21 - Peer Trading Multiples Comparison
+    Section: Valuation Analysis | Size: 2786x1476 px (244.1 KB)
+    Source:  Yahoo Finance (2026-11-27 close) & CHE_Financial_Model_2026-11-30.xlsx (Comparable Companies tab).
+22. chart_32_valuation_football_field.png
+    Title:   Figure 22 - Valuation Football Field
+    Section: Valuation Analysis | Size: 2708x1500 px (296.1 KB)
+    Source:  CHE_Financial_Model_2026-11-30.xlsx (Valuation Summary tab); Yahoo Finance 52W range through 2026-11-27.
+23. chart_33_sotp_and_scenario_targets.png
+    Title:   Figure 23 - SOTP Value Build & Bear/Base/Bull Targets
+    Section: Valuation Analysis | Size: 2791x1446 px (292.2 KB)
+    Source:  CHE_Financial_Model_2026-11-30.xlsx (SOTP Valuation & Valuation Summary tabs [ASSUMPTION]).
+
+==========================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / SaaS ARR / R&D Intensity: Not applicable to hospice or plumbing service models; R&D is immaterial per FY2025 Form 10-K Item 1.
+- International / Country-by-Country Revenue Split: Chemed discloses >98% U.S. domestic revenue (FY2025 10-K Note 5 & Q3 2026 10-Q Note 3) and does not disaggregate minor Canadian Roto-Rooter revenue; chart_04 therefore presents 100% filing-backed U.S. revenue mix by payor and delivery channel.
+- Private Funding Rounds / Precedent M&A Deal Multiples: Chemed is a 55-year-old public NYSE issuer with no active M&A takeover thesis; precedent transactions omitted from target weighting per Task 3 guardrails.

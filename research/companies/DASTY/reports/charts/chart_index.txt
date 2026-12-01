@@ -1,0 +1,39 @@
+DASSAULT SYSTÈMES SE (EPA: DSY.PA / OTCMKTS: DASTY) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+Total Generated Charts: 23 (Includes all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+===============================================================================================
+
+GENERATED CHARTS:
+Figure 01 | chart_01_stock_price_performance.png           | Page 1 Summary             | 2542x1569px (387 KB) | 24M Stock Price & Indexed Performance vs. CAC 40 / EURO STOXX 50 | Source: yfinance (as of 2026-11-27)
+Figure 02 | chart_02_revenue_and_growth.png                | Financial Performance      | 2627x1450px (271 KB) | Consolidated IFRS Revenue & YoY Growth (FY22A–FY30E) | Source: DASTY Financial Model (Income Statement)
+Figure 03 | chart_03_revenue_by_product_stacked_area.png   | Financial Performance (CORE) | 2810x1509px (242 KB) | Revenue by Product Line & Services (Stacked Area) | Source: DASTY Financial Model (Revenue Model)
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png  | Financial Performance (CORE) | 2833x1509px (229 KB) | Software Revenue by Geography (Stacked Bar) | Source: DASTY Financial Model (Revenue Model)
+Figure 05 | chart_05_recurring_cloud_mix_evolution.png     | Financial Performance      | 2854x1390px (312 KB) | Recurring Mix, Cloud Penetration & Group ARR Ramp | Source: DASTY Financial Model (Revenue Model)
+Figure 06 | chart_06_company_milestones_timeline.png       | Company 101                | 2789x1330px (224 KB) | 45-Year Strategic Evolution & M&A Milestones Timeline (1981–2026) | Source: Company Filings & Press Releases
+Figure 07 | chart_08_product_portfolio_mix.png             | Company 101                | 2773x1390px (311 KB) | Product Line & End-Market Revenue Diversification | Source: Q3 2026 Release & 2025 URD
+Figure 08 | chart_10_gross_margin_profile.png              | Financial Performance      | 2628x1420px (267 KB) | IFRS Gross Profit & Gross Margin Profile (FY22A–FY30E) | Source: DASTY Financial Model (Income Statement)
+Figure 09 | chart_11_ebit_ebitda_margins.png               | Financial Performance      | 2805x1451px (317 KB) | IFRS EBIT, IFRS EBITDA & Non-IFRS Operating Margins | Source: DASTY Financial Model (Income Statement)
+Figure 10 | chart_12_free_cash_flow_conversion.png         | Financial Performance      | 2688x1480px (264 KB) | IFRS CFO, Levered FCF & FCF Margin Trajectory | Source: DASTY Financial Model (Cash Flow Statement)
+Figure 11 | chart_13_eps_and_cash_returns.png              | Financial Performance      | 2806x1390px (314 KB) | IFRS vs. Non-IFRS Diluted EPS & Net Cash Evolution | Source: DASTY Financial Model (IS & Balance Sheet)
+Figure 12 | chart_14_scenario_revenue_ebit_paths.png       | Scenario Analysis          | 2783x1420px (350 KB) | Bear / Base / Bull Revenue & FY30E EBIT Margin Paths | Source: DASTY Financial Model (Scenarios)
+Figure 13 | chart_15_tam_sam_som_evolution.png             | Industry & Market          | 2810x1420px (273 KB) | Global Virtual Twin & Life Sciences TAM/SAM/SOM Expansion | Source: CMD 2026, ArisGlobal PR & Industry Synthesis [ASSUMPTION]
+Figure 14 | chart_16_competitive_positioning_matrix.png    | Competitive Landscape      | 2628x1626px (295 KB) | Competitive Positioning Matrix (Platform Breadth vs. Physics/AI Moat) | Source: Research Analysis & yfinance [ASSUMPTION]
+Figure 15 | chart_18_peer_operating_benchmark.png          | Competitive Landscape      | 2836x1480px (272 KB) | Global Peer Operating Profitability (EBITDA & FCF Margins) | Source: Comparable Companies Tab & yfinance
+Figure 16 | chart_23_opex_operating_leverage.png           | Financial Performance      | 2628x1420px (261 KB) | OpEx Intensity & Operating Leverage (R&D, M&S, G&A, SBC) | Source: DASTY Financial Model (Income Statement)
+Figure 17 | chart_25_roic_and_balance_sheet.png            | Financial Performance      | 2806x1390px (340 KB) | ROIC vs. WACC & Gross Debt / IFRS EBITDA Deleveraging | Source: DASTY Financial Model (Balance Sheet)
+Figure 18 | chart_28_dcf_sensitivity_heatmap.png           | Valuation (CORE)           | 2494x1570px (258 KB) | DCF 5×5 Sensitivity Heatmap (WACC vs. Terminal Growth g) | Source: DASTY Financial Model (DCF Tab)
+Figure 19 | chart_29_dcf_value_bridge_waterfall.png        | Valuation                  | 2747x1480px (177 KB) | Base Case DCF Enterprise-to-Equity Value Bridge Waterfall | Source: DASTY Financial Model (DCF Tab)
+Figure 20 | chart_30_comps_growth_vs_multiple_scatter.png  | Valuation                  | 2628x1511px (263 KB) | Peer Valuation Scatter: EV/EBITDA vs. Rule of 40 Score | Source: Comparable Companies Tab & yfinance
+Figure 21 | chart_31_peer_multiples_bar.png                | Valuation                  | 2866x1450px (272 KB) | Peer Trading Multiples Bar Chart (EV/EBITDA & Fwd P/E) | Source: Comparable Companies Tab & yfinance
+Figure 22 | chart_32_valuation_football_field.png          | Valuation (CORE)           | 3177x1481px (247 KB) | Valuation Football Field (All Methodologies vs. Target & Spot) | Source: DASTY Financial Model (Valuation Summary)
+Figure 23 | chart_33_scenario_implied_prices.png           | Valuation                  | 2656x1421px (205 KB) | Scenario Implied Prices & Probability-Weighted Expected Value | Source: DASTY Financial Model (Scenarios Tab)
+
+===============================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_07 (Leadership Org Chart): Executive bios & governance documented in prose/tables per 2025 URD; formal internal reporting tree not disclosed.
+- chart_09 (Customer Cohort Retention / NDR): Dassault Systèmes does not disclose annual customer cohort waterfalls, NDR, or GRR in IFRS filings.
+- chart_17 (Historical Multi-Year Market Share Time Series): Audited annual third-party CAD/PLM/CAE market share series not publicly disclosed across multi-year history.
+- chart_19 & chart_20 (Customer Acquisition Cost / LTV:CAC): SaaS unit economics (CAC, payback, logo churn) are not disclosed in Dassault Systèmes filings.
+- chart_26 (Granular Debt Maturity Bar): Summarized cleanly in Balance Sheet & Financial Risk tables (2029 €1.0B 0.375%, 2031 €1.0B 3.375%, NEU CP €652.7M).
+- chart_27 (Ownership Pie): Disclosed in Section 3 prose & governance table (GIMD 39.91% capital / >50% votes, ~49.4% free float).
+- chart_34 & chart_35 (Historical Multiples Band / Street Target Distribution): Omitted where multi-year historical forward-multiple series & individual broker target distributions are unavailable via free public feeds.

@@ -1,0 +1,121 @@
+{
+  "q3_2026_10q": {
+    "form": "10-Q",
+    "filingDate": "2026-11-03",
+    "reportDate": "2026-09-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926121838/ball-20260930x10q.htm",
+    "accession": "0001104659-26-121838"
+  },
+  "q2_2026_10q": {
+    "form": "10-Q",
+    "filingDate": "2026-08-04",
+    "reportDate": "2026-06-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926090226/ball-20260630x10q.htm",
+    "accession": "0001104659-26-090226"
+  },
+  "q1_2026_10q": {
+    "form": "10-Q",
+    "filingDate": "2026-05-05",
+    "reportDate": "2026-03-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926055460/ball-20260331x10q.htm",
+    "accession": "0001104659-26-055460"
+  },
+  "def14a_2026": {
+    "form": "DEF 14A",
+    "filingDate": "2026-03-17",
+    "reportDate": "2026-04-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926029499/tm2525516-2_def14a.htm",
+    "accession": "0001104659-26-029499"
+  },
+  "fy2025_10k": {
+    "form": "10-K",
+    "filingDate": "2026-02-19",
+    "reportDate": "2025-12-31",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926017410/ball-20251231x10k.htm",
+    "accession": "0001104659-26-017410"
+  },
+  "8k_20261103_121661": {
+    "form": "8-K",
+    "filingDate": "2026-11-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926121661/ball-20261103x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000110465926121661/ball-ex99d1.htm"
+    ]
+  },
+  "8k_20261019_116918": {
+    "form": "8-K",
+    "filingDate": "2026-10-19",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926116918/ball-20261019x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000110465926116918/ball-ex99d1.htm"
+    ]
+  },
+  "8k_20260909_106140": {
+    "form": "8-K",
+    "filingDate": "2026-09-09",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926106140/tm2625007d1_8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000110465926106140/tm2625007d1_ex99-1.htm"
+    ]
+  },
+  "8k_20260804_090074": {
+    "form": "8-K",
+    "filingDate": "2026-08-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465926090074/ball-20260804x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000110465926090074/ball-20260804xex99d1.htm"
+    ]
+  },
+  "8k_20260505_000107": {
+    "form": "8-K",
+    "filingDate": "2026-05-05",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000000938926000107/ball-20260505x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000000938926000107/ball-20260505xex99.htm"
+    ]
+  },
+  "8k_20260429_000075": {
+    "form": "8-K",
+    "filingDate": "2026-04-29",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000000938926000075/ball-20260429x8k.htm",
+    "exhibits": []
+  },
+  "8k_20260203_000039": {
+    "form": "8-K",
+    "filingDate": "2026-02-03",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000000938926000039/ball-20260203x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000000938926000039/ball-20260203xex99.htm"
+    ]
+  },
+  "8k_20251210_000058": {
+    "form": "8-K",
+    "filingDate": "2025-12-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000000938925000058/ball-20251210x8k.htm",
+    "exhibits": []
+  },
+  "8k_20251126_116089": {
+    "form": "8-K",
+    "filingDate": "2025-11-26",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000110465925116089/tm2532071d1_8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000110465925116089/tm2532071d1_ex99-1.htm"
+    ]
+  },
+  "8k_20251110_000051": {
+    "form": "8-K",
+    "filingDate": "2025-11-10",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000000938925000051/ball-20251110x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000000938925000051/ball-20251110xex99.htm"
+    ]
+  },
+  "8k_20251104_000048": {
+    "form": "8-K",
+    "filingDate": "2025-11-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/9389/000000938925000048/ball-20251104x8k.htm",
+    "exhibits": [
+      "https://www.sec.gov/Archives/edgar/data/9389/000000938925000048/ball-20251104xex99.htm"
+    ]
+  }
+}

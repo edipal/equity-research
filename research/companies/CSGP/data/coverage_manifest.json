@@ -1,0 +1,6 @@
+{
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "market_close_source": "yfinance:CSGP (2026-11-27 close = $34.92)",
+  "notes": "Declarative coverage metadata for verify_coverage.py; valuation anchored to 2026-11-27 market close per coverage instructions."
+}

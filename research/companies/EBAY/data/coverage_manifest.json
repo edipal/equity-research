@@ -1,0 +1,15 @@
+{
+  "ticker": "EBAY",
+  "company_name": "eBay Inc.",
+  "valuation_date": "2026-11-30",
+  "current_price": 109.39,
+  "target_price": 100.0,
+  "rating": "HOLD",
+  "currency": "USD",
+  "fiscal_year_end_month": 12,
+  "wacc": 0.1021,
+  "terminal_growth": 0.025,
+  "diluted_shares_millions": 448.0,
+  "market_cap_millions": 49006.7,
+  "enterprise_value_millions": 51593.7
+}

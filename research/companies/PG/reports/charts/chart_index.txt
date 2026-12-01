@@ -1,0 +1,32 @@
+PROCTER & GAMBLE (NYSE: PG) — CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+==========================================================================================
+Total Generated Charts: 20
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Section: Page 1 Summary | PG 24-Month Share Price & Relative Performance vs. S&P 500 / XLP | 2746x1747px (524.7 KB)
+02. chart_02_revenue_and_growth.png | Section: Financial Analysis | Consolidated Net Sales & YoY Growth (FY2022A–FY2031E) | 2747x1510px (301.4 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Section: Financial Analysis | Revenue by Reportable Segment (Stacked Area, FY2022A–FY2031E) | 2747x1569px (228.6 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Analysis | Revenue by Geography: United States vs. International (FY2022A–FY2031E) | 2747x1510px (209.3 KB)
+05. chart_05_q1fy27_organic_growth_drivers.png | Section: Company & Segment Deep-Dive | Q1 FY2027 Organic Sales Decomposition (Volume + Price + Mix) | 2747x1509px (207.2 KB)
+06. chart_06_segment_profitability_margins.png | Section: Company & Segment Deep-Dive | FY2026 Segment Revenue Scale vs. EBT & Net Margins | 2688x1480px (265.2 KB)
+07. chart_07_gross_margin_progression.png | Section: Financial Analysis | Gross Profit & Gross Margin Progression (FY2022A–FY2031E) | 2747x1480px (230.2 KB)
+08. chart_08_ebit_ebitda_margins.png | Section: Financial Analysis | Operating (EBIT), EBITDA & Net Margin Trajectory (FY2022A–FY2031E) | 2763x1480px (331.7 KB)
+09. chart_09_sga_advertising_rd_intensity.png | Section: Financial Analysis | SG&A, Advertising & R&D Intensity (% of Net Sales) | 2878x1450px (262.1 KB)
+10. chart_10_eps_trajectory_gaap_core.png | Section: Financial Analysis | GAAP Diluted EPS vs. Non-GAAP Core EPS Trajectory | 2747x1480px (205.0 KB)
+11. chart_11_fcf_and_productivity.png | Section: Cash Flow & Capital Allocation | Operating Cash Flow, CapEx, Levered FCF & FCF Productivity | 2757x1510px (273.7 KB)
+12. chart_12_capital_return_machine.png | Section: Cash Flow & Capital Allocation | Capital Return Machine: Dividends, Buybacks & Share Count | 2746x1509px (275.8 KB)
+13. chart_13_working_capital_cycle.png | Section: Balance Sheet & Liquidity | Working Capital Efficiency & Negative Cash Conversion Cycle | 2901x1480px (226.6 KB)
+14. chart_14_debt_maturity_schedule.png | Section: Balance Sheet & Liquidity | Long-Term Debt Maturity Ladder & Leverage Profile | 2806x1422px (262.7 KB)
+15. chart_15_scenarios_comparison.png | Section: Scenario Analysis | Bear / Base / Bull Revenue & Implied Valuation Scenarios | 2806x1452px (328.2 KB)
+16. chart_16_dcf_value_bridge_waterfall.png | Section: Valuation Analysis | DCF Enterprise-to-Equity Value Bridge Waterfall | 2806x1510px (192.3 KB)
+17. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation Analysis | DCF Sensitivity 2-Way Heatmap (WACC × Terminal Growth g) | 2582x1630px (270.5 KB)
+18. chart_30_peer_margin_vs_multiple_scatter.png | Section: Valuation Analysis | Peer Operating Margin vs. NTM EV/EBITDA Scatter | 2729x1570px (243.4 KB)
+19. chart_31_peer_multiples_comparison.png | Section: Valuation Analysis | Peer Trading Multiples Benchmark (NTM EV/EBITDA & Forward P/E) | 2806x1511px (216.1 KB)
+20. chart_32_valuation_football_field.png | Section: Valuation Analysis | Valuation Football Field Summary | 2815x1569px (286.4 KB)
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohort Retention / LTV-CAC / SaaS ARR Bridge: Not applicable to CPG/HPC business model; not disclosed in SEC filings.
+- Detailed Sub-Country Geographic Breakdown (e.g., China / Europe exact $M): FY2026 10-K Note 2 discloses United States vs. International only ('No country, other than the United States, exceeds 10% of consolidated net sales').
+- Precedent M&A Transactions Chart: Assigned 0% weight (P&G mega-cap $417B equity value makes take-private/M&A catalyst immaterial).
+- Street Analyst Target Distribution: Omitted to avoid unverified third-party distribution dispersion; headline consensus context cited in text only.

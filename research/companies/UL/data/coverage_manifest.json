@@ -1,0 +1,17 @@
+{
+  "ticker": "UL",
+  "company_name": "Unilever PLC",
+  "primary_listing": "UL",
+  "secondary_listing": "UNA.AS",
+  "lse_listing": "ULVR.L",
+  "trading_currency": "USD",
+  "reporting_currency": "EUR",
+  "fx_pair": "EURUSD=X",
+  "fx_quote_mode": "USD_PER_CCY",
+  "adr_ratio": 1.0,
+  "rf_benchmark": "German 10Y Bund",
+  "fiscal_year_end": "1231",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "notes": "NYSE: UL (1:1 USD ADR) primary trading ticker; IFRS reporting in EUR millions per FY2025 Form 20-F (filed 2026-03-12) and H1/Q3 2026 Form 6-Ks. Ice Cream demerged Dec 6, 2025 (8-for-9 share consolidation Dec 9, 2025); pending Foods + McCormick RMT expected to close mid-2027."
+}

@@ -1,0 +1,37 @@
+THE ESTÉE LAUDER COMPANIES INC. (NYSE: EL) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+Total Generated Charts: 25
+================================================================================================
+#    Filename                                         Section                  Source
+------------------------------------------------------------------------------------------------
+1    chart_01_stock_price_performance.png             Page 1 / Executive Summary yfinance (2026-11-30)
+2    chart_02_revenue_and_growth.png                  Financial Analysis       FY24/FY26 10-K & Model
+3    chart_03_revenue_by_product_stacked_area.png     Revenue Model            10-K Segment Notes & Model
+4    chart_04_revenue_by_geography_stacked_bar.png    Revenue Model            FY26 10-K Note 14 & Model
+5    chart_05_segment_operating_profitability.png     Company 101 / Products   FY26 10-K & Q1 FY27 8-K
+6    chart_06_company_milestones_timeline.png         Company History          FY26 10-K & CMD 8-K
+7    chart_07_prgp_restructuring_savings.png          Turnaround Analysis      FY26 10-K Note 7
+8    chart_08_gross_margin_rebuild.png                Financial Analysis       10-Ks, CMD & Model
+9    chart_09_gaap_vs_adjusted_operating_margin.png   Financial Analysis       10-Ks, 8-Ks & Model
+10   chart_10_sga_and_cost_structure.png              Financial Analysis       10-Ks & Model
+11   chart_11_ebitda_and_margin.png                   Financial Analysis       10-Ks & Model
+12   chart_12_eps_trajectory_gaap_vs_adj.png          Financial Analysis       10-Ks, Q1 8-K & Model
+13   chart_13_cash_flow_and_fcf_conversion.png        Cash Flow Analysis       10-Ks & Model
+14   chart_14_scenario_comparison_rev_ebit.png        Scenario Analysis        Model Scenarios Tab
+15   chart_15_china_prestige_market_and_cbeauty.png   Industry & TAM           CMD Exhibit 99.4 (2026-11-04)
+16   chart_16_travel_retail_market_structure.png      Industry & Go-to-Market  CMD Exhibit 99.10 (2026-11-04)
+17   chart_17_working_capital_and_inventory.png       Balance Sheet Analysis   10-Ks & Model
+18   chart_18_debt_maturity_and_deleveraging.png      Balance Sheet & Credit   FY26 10-K Note 11 & Model
+19   chart_19_capital_allocation_dividend_reset.png   Capital Structure        10-Ks & Model
+20   chart_20_governance_dual_class_voting.png        Governance               Q1 FY27 10-Q & DEF 14A
+21   chart_28_dcf_sensitivity_heatmap.png             Valuation Analysis       Model DCF Tab
+22   chart_29_dcf_value_bridge_waterfall.png          Valuation Analysis       Model DCF Tab
+23   chart_30_comps_growth_vs_multiple_scatter.png    Comparable Companies     Model Comps Tab
+24   chart_31_peer_multiples_comparison.png           Comparable Companies     Model Comps Tab
+25   chart_32_valuation_football_field.png            Valuation Summary        Model Valuation Summary Tab
+
+================================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Acquisition / Cohort Retention (chart_09/19/20): Not disclosed in EL Form 10-K/10-Q (prestige retail/wholesale CPG business, not subscription SaaS).
+- Precedent M&A Multiples Chart: Omitted as standalone valuation weight is 0% due to ~82% Lauder family Class B voting control.
+- Historical 5Y Forward Multiple Bands (chart_34): Omitted due to FY2025 negative GAAP earnings distortion and unavailable verified historical consensus time-series.

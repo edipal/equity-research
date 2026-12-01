@@ -1,0 +1,46 @@
+ROYAL BANK OF CANADA (NYSE: RY / TSX: RY.TO) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 20 (All primary-sourced & model-linked; zero fabricated cohorts)
+===============================================================================================
+01. chart_01_stock_price_performance.png           | RY.TO / RY 2-Year Stock Price, Moving Averages & 12M Target
+    Source: Yahoo Finance (as of 2026-11-27), RY Financial Model
+02. chart_02_relative_performance_benchmarks.png   | 3-Year Relative Performance: RY.TO vs. TSX, ZEB.TO & XLF
+    Source: Yahoo Finance (2023-11-27 to 2026-11-27)
+03. chart_03_revenue_by_segment.png                | Total Revenue by 5 Reorganized Operating Segments (Stacked Area)
+    Source: FY24/FY25 Form 40-F, Q3 FY26 6-K, RY Financial Model [ASSUMPTION]
+04. chart_04_revenue_by_geography.png              | Revenue by Geography (Canada, U.S., International — Stacked Bar)
+    Source: FY24/FY25 Form 40-F Note 31, RY Financial Model [ASSUMPTION]
+05. chart_05_nii_vs_nonii_mix.png                  | Net Interest Income vs. Non-Interest Income & Fee Mix
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model
+06. chart_06_net_interest_margin_trend.png         | Loans, Deposits & All-Bank NIM Trajectory
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model
+07. chart_07_efficiency_ratio_pppt.png             | PPPT Earnings & Efficiency Ratio Trajectory
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model
+08. chart_08_credit_quality_pcl_cycle.png          | Impaired vs. Performing PCL & Credit Loss Rate (bps)
+    Source: FY24/FY25 40-F, Q3 FY26 6-K Table #34, RY Financial Model
+09. chart_09_canadian_mortgage_book_ltv.png        | Canadian Residential Mortgage Portfolio by Region & Uninsured LTV
+    Source: Q3 FY2026 Report to Shareholders Tables #78 & #86 (as at July 31, 2026)
+10. chart_10_segment_net_income_roe.png            | 5-Segment 9M FY2026A Net Income & Segment ROE
+    Source: Q3 FY2026 Form 6-K Table #302 & FY2025 Form 40-F Segment MD&A
+11. chart_11_wealth_aum_aua_growth.png             | Total Bank AUM & AUA Compounding Trajectory
+    Source: FY24/FY25 40-F, Q3 FY26 6-K Table #9, RY Financial Model
+12. chart_12_net_income_eps_trajectory.png         | Net Income Available to Common & IFRS Diluted EPS Trajectory
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model [ASSUMPTION]
+13. chart_13_roe_rotce_vs_target.png               | Consolidated ROE & ROTCE vs. Management 17%+ Target
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model
+14. chart_14_osfi_cet1_rwa_bridge.png              | OSFI CET1 Capital Ratio vs. Regulatory Minimum & RWA Growth
+    Source: FY24/FY25 40-F, Q3 FY26 6-K Table #172, RY Financial Model
+15. chart_15_capital_returns_div_buybacks.png      | Common Dividends & NCIB Buybacks Capital Return Schedule
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model [ASSUMPTION]
+16. chart_16_bvps_tbvps_compounding.png            | BVPS & TBVPS Compounding Trajectory
+    Source: FY24/FY25 40-F, Q3 FY26 6-K, RY Financial Model
+17. chart_17_peer_ptbv_vs_rotce_regression.png     | 8-Bank Peer P/TBV vs. ROTCE Regression Scatter
+    Source: Yahoo Finance (2026-11-27), Q3 2026 Filings, RY Financial Model
+18. chart_18_peer_forward_pe_comparison.png        | Forward P/E Multiple Comparison Across 8 North American Peers
+    Source: Yahoo Finance (2026-11-27), RY Financial Model
+19. chart_28_ddm_sensitivity_heatmap.png           | Excess-Capital Equity DDM 5x5 Sensitivity Heatmap (CAD & USD)
+    Source: RY_Financial_Model_2026-11-30.xlsx (DCF Tab C69:G73)
+20. chart_32_valuation_football_field.png          | Valuation Football Field Across 5 Methodologies & Scenarios (CAD/USD)
+    Source: RY_Financial_Model_2026-11-30.xlsx (Valuation Summary Tab), Yahoo Finance
+===============================================================================================
+Omitted per No-Fabrication Guardrail: Private funding rounds, SaaS cohort NDR/LTV curves, and undisclosed sub-segment NIM bridges.

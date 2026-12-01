@@ -1,0 +1,2426 @@
+{
+  "annual": {
+    "Revenues": {
+      "2021": {
+        "val": 44538000000,
+        "filed": "2023-07-20",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 46710000000,
+        "filed": "2024-07-25",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 51217000000,
+        "filed": "2025-07-17",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 51362000000,
+        "filed": "2026-07-15",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 46309000000,
+        "filed": "2026-07-15",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 46398000000,
+        "filed": "2026-07-15",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      }
+    },
+    "CostOfGoodsAndServicesSold": {
+      "2021": {
+        "val": 24576000000,
+        "filed": "2023-07-20",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 25231000000,
+        "filed": "2024-07-25",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 28925000000,
+        "filed": "2025-07-17",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 28475000000,
+        "filed": "2026-07-15",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 26519000000,
+        "filed": "2026-07-15",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 26487000000,
+        "filed": "2026-07-15",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      }
+    },
+    "GrossProfit": {
+      "2021": {
+        "val": 19962000000,
+        "filed": "2023-07-20",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 21479000000,
+        "filed": "2024-07-25",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 22292000000,
+        "filed": "2025-07-17",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 22887000000,
+        "filed": "2026-07-15",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 19790000000,
+        "filed": "2026-07-15",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 19911000000,
+        "filed": "2026-07-15",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      }
+    },
+    "DemandCreation": {},
+    "SGandA": {
+      "2021": {
+        "val": 13025000000,
+        "filed": "2023-07-20",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 14804000000,
+        "filed": "2024-07-25",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 16377000000,
+        "filed": "2025-07-17",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 16576000000,
+        "filed": "2026-07-15",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 16088000000,
+        "filed": "2026-07-15",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 16114000000,
+        "filed": "2026-07-15",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      }
+    },
+    "OperatingIncome": {},
+    "InterestNet": {},
+    "OtherIncomeExpenseNet": {
+      "2021": {
+        "val": -14000000,
+        "filed": "2023-07-20",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 181000000,
+        "filed": "2024-07-25",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 280000000,
+        "filed": "2025-07-17",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 228000000,
+        "filed": "2026-07-15",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 76000000,
+        "filed": "2026-07-15",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 53000000,
+        "filed": "2026-07-15",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      }
+    },
+    "PretaxIncome": {
+      "2021": {
+        "val": 6661000000,
+        "filed": "2023-07-20",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 6651000000,
+        "filed": "2024-07-25",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 6201000000,
+        "filed": "2025-07-17",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 6700000000,
+        "filed": "2026-07-15",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 3885000000,
+        "filed": "2026-07-15",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 3900000000,
+        "filed": "2026-07-15",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      }
+    },
+    "IncomeTax": {
+      "2021": {
+        "val": 934000000,
+        "filed": "2023-07-20",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 605000000,
+        "filed": "2024-07-25",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 1131000000,
+        "filed": "2025-07-17",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 1000000000,
+        "filed": "2026-07-15",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 666000000,
+        "filed": "2026-07-15",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 792000000,
+        "filed": "2026-07-15",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      }
+    },
+    "NetIncome": {
+      "2021": {
+        "val": 5727000000,
+        "filed": "2023-07-20",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 6046000000,
+        "filed": "2024-07-25",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 5070000000,
+        "filed": "2025-07-17",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 5700000000,
+        "filed": "2026-07-15",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 3219000000,
+        "filed": "2026-07-15",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 3108000000,
+        "filed": "2026-07-15",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      }
+    },
+    "EPSBasic": {
+      "2021": {
+        "val": 3.64,
+        "filed": "2023-07-20",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2022": {
+        "val": 3.83,
+        "filed": "2024-07-25",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2023": {
+        "val": 3.27,
+        "filed": "2025-07-17",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2024": {
+        "val": 3.76,
+        "filed": "2026-07-15",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2025": {
+        "val": 2.17,
+        "filed": "2026-07-15",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2026": {
+        "val": 2.1,
+        "filed": "2026-07-15",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      }
+    },
+    "EPSDiluted": {
+      "2021": {
+        "val": 3.56,
+        "filed": "2023-07-20",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2022": {
+        "val": 3.75,
+        "filed": "2024-07-25",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2023": {
+        "val": 3.23,
+        "filed": "2025-07-17",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2024": {
+        "val": 3.73,
+        "filed": "2026-07-15",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2025": {
+        "val": 2.16,
+        "filed": "2026-07-15",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2026": {
+        "val": 2.1,
+        "filed": "2026-07-15",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      }
+    },
+    "SharesBasic": {
+      "2021": {
+        "val": 1573000000,
+        "filed": "2023-07-20",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2022": {
+        "val": 1578800000,
+        "filed": "2024-07-25",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2023": {
+        "val": 1551600000,
+        "filed": "2025-07-17",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2024": {
+        "val": 1517600000,
+        "filed": "2026-07-15",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2025": {
+        "val": 1484900000,
+        "filed": "2026-07-15",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2026": {
+        "val": 1479800000,
+        "filed": "2026-07-15",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      }
+    },
+    "SharesDiluted": {
+      "2021": {
+        "val": 1609400000,
+        "filed": "2023-07-20",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2022": {
+        "val": 1610800000,
+        "filed": "2024-07-25",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2023": {
+        "val": 1569800000,
+        "filed": "2025-07-17",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2024": {
+        "val": 1529700000,
+        "filed": "2026-07-15",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2025": {
+        "val": 1487600000,
+        "filed": "2026-07-15",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2026": {
+        "val": 1481000000,
+        "filed": "2026-07-15",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      }
+    },
+    "DividendsPerShare": {
+      "2021": {
+        "val": 1.07,
+        "filed": "2023-07-20",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2022": {
+        "val": 1.19,
+        "filed": "2024-07-25",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2023": {
+        "val": 1.325,
+        "filed": "2025-07-17",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2024": {
+        "val": 1.45,
+        "filed": "2026-07-15",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2025": {
+        "val": 1.57,
+        "filed": "2026-07-15",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2026": {
+        "val": 1.63,
+        "filed": "2026-07-15",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      }
+    },
+    "Depreciation": {
+      "2021": {
+        "val": 744000000,
+        "filed": "2023-07-20",
+        "tag": "Depreciation",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 717000000,
+        "filed": "2024-07-25",
+        "tag": "Depreciation",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 703000000,
+        "filed": "2024-07-25",
+        "tag": "Depreciation",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 796000000,
+        "filed": "2024-07-25",
+        "tag": "Depreciation",
+        "unit": "USD"
+      }
+    },
+    "SBC": {
+      "2021": {
+        "val": 611000000,
+        "filed": "2023-07-20",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 638000000,
+        "filed": "2024-07-25",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 755000000,
+        "filed": "2025-07-17",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 804000000,
+        "filed": "2026-07-15",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 709000000,
+        "filed": "2026-07-15",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 715000000,
+        "filed": "2026-07-15",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      }
+    },
+    "CFO": {
+      "2021": {
+        "val": 6657000000,
+        "filed": "2023-07-20",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 5188000000,
+        "filed": "2024-07-25",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 5841000000,
+        "filed": "2025-07-17",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 7429000000,
+        "filed": "2026-07-15",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 3698000000,
+        "filed": "2026-07-15",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2868000000,
+        "filed": "2026-07-15",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      }
+    },
+    "CapEx": {
+      "2021": {
+        "val": 695000000,
+        "filed": "2023-07-20",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 758000000,
+        "filed": "2024-07-25",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 969000000,
+        "filed": "2025-07-17",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 812000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 430000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 684000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      }
+    },
+    "DividendsPaid": {
+      "2021": {
+        "val": 1638000000,
+        "filed": "2023-07-20",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 1837000000,
+        "filed": "2024-07-25",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 2012000000,
+        "filed": "2025-07-17",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 2169000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 2300000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2407000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      }
+    },
+    "ShareRepurchases": {
+      "2021": {
+        "val": 608000000,
+        "filed": "2023-07-20",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 4014000000,
+        "filed": "2024-07-25",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 5480000000,
+        "filed": "2025-07-17",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 4250000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 2985000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 146000000,
+        "filed": "2026-07-15",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      }
+    },
+    "Cash": {
+      "2021": {
+        "val": 9889000000,
+        "filed": "2022-07-21",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 8574000000,
+        "filed": "2023-07-20",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 7441000000,
+        "filed": "2024-07-25",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 9860000000,
+        "filed": "2025-07-17",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 7464000000,
+        "filed": "2026-07-15",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 7563000000,
+        "filed": "2026-07-15",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      }
+    },
+    "ShortTermInvestments": {},
+    "AccountsReceivable": {
+      "2021": {
+        "val": 4463000000,
+        "filed": "2022-07-21",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 4667000000,
+        "filed": "2023-07-20",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 4131000000,
+        "filed": "2024-07-25",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 4427000000,
+        "filed": "2025-07-17",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 4717000000,
+        "filed": "2026-07-15",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 5931000000,
+        "filed": "2026-07-15",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      }
+    },
+    "Inventory": {},
+    "PrepaidOtherCurrent": {
+      "2021": {
+        "val": 1498000000,
+        "filed": "2022-07-21",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 2129000000,
+        "filed": "2023-07-20",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 1942000000,
+        "filed": "2024-07-25",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 1854000000,
+        "filed": "2025-07-17",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 2005000000,
+        "filed": "2026-07-15",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2144000000,
+        "filed": "2026-07-15",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      }
+    },
+    "CurrentAssets": {
+      "2021": {
+        "val": 26291000000,
+        "filed": "2022-07-21",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 28213000000,
+        "filed": "2023-07-20",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 25202000000,
+        "filed": "2024-07-25",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 25382000000,
+        "filed": "2025-07-17",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 23362000000,
+        "filed": "2026-07-15",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 24603000000,
+        "filed": "2026-07-15",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      }
+    },
+    "PPE": {
+      "2021": {
+        "val": 4904000000,
+        "filed": "2022-07-21",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 4791000000,
+        "filed": "2023-07-20",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 5081000000,
+        "filed": "2024-07-25",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 5000000000,
+        "filed": "2025-07-17",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 4828000000,
+        "filed": "2026-07-15",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 4796000000,
+        "filed": "2026-07-15",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      }
+    },
+    "ROUAssets": {
+      "2021": {
+        "val": 3113000000,
+        "filed": "2022-07-21",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 2926000000,
+        "filed": "2023-07-20",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 2923000000,
+        "filed": "2024-07-25",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 2718000000,
+        "filed": "2025-07-17",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 2712000000,
+        "filed": "2026-07-15",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2838000000,
+        "filed": "2026-07-15",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      }
+    },
+    "Intangibles": {
+      "2021": {
+        "val": 269000000,
+        "filed": "2022-07-21",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 286000000,
+        "filed": "2023-07-20",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 274000000,
+        "filed": "2024-07-25",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 259000000,
+        "filed": "2025-07-17",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 259000000,
+        "filed": "2026-07-15",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 259000000,
+        "filed": "2026-07-15",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      }
+    },
+    "Goodwill": {
+      "2021": {
+        "val": 242000000,
+        "filed": "2022-07-21",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 284000000,
+        "filed": "2023-07-20",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 281000000,
+        "filed": "2024-07-25",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 240000000,
+        "filed": "2025-07-17",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 240000000,
+        "filed": "2026-07-15",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 240000000,
+        "filed": "2026-07-15",
+        "tag": "Goodwill",
+        "unit": "USD"
+      }
+    },
+    "DeferredTaxOtherNonCurrentAssets": {
+      "2021": {
+        "val": 2921000000,
+        "filed": "2022-07-21",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 3821000000,
+        "filed": "2023-07-20",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 3770000000,
+        "filed": "2024-07-25",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 4511000000,
+        "filed": "2025-07-17",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 5178000000,
+        "filed": "2026-07-15",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 5674000000,
+        "filed": "2026-07-15",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "TotalAssets": {
+      "2021": {
+        "val": 37740000000,
+        "filed": "2022-07-21",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 40321000000,
+        "filed": "2023-07-20",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 37531000000,
+        "filed": "2024-07-25",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 38110000000,
+        "filed": "2025-07-17",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 36579000000,
+        "filed": "2026-07-15",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 38410000000,
+        "filed": "2026-07-15",
+        "tag": "Assets",
+        "unit": "USD"
+      }
+    },
+    "CurrentDebt": {
+      "2021": {
+        "val": 0,
+        "filed": "2022-07-21",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 500000000,
+        "filed": "2023-07-20",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 0,
+        "filed": "2024-07-25",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 1000000000,
+        "filed": "2025-07-17",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 0,
+        "filed": "2026-07-15",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2000000000,
+        "filed": "2026-07-15",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      }
+    },
+    "NotesPayable": {},
+    "AccountsPayable": {
+      "2021": {
+        "val": 2836000000,
+        "filed": "2022-07-21",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 3358000000,
+        "filed": "2023-07-20",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 2862000000,
+        "filed": "2024-07-25",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 2851000000,
+        "filed": "2025-07-17",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 3479000000,
+        "filed": "2026-07-15",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 3600000000,
+        "filed": "2026-07-15",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      }
+    },
+    "CurrentLeaseLiab": {
+      "2021": {
+        "val": 467000000,
+        "filed": "2022-07-21",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 420000000,
+        "filed": "2023-07-20",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 425000000,
+        "filed": "2024-07-25",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 477000000,
+        "filed": "2025-07-17",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 502000000,
+        "filed": "2026-07-15",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 478000000,
+        "filed": "2026-07-15",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      }
+    },
+    "AccruedLiabilities": {
+      "2021": {
+        "val": 6063000000,
+        "filed": "2022-07-21",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 6220000000,
+        "filed": "2023-07-20",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 5723000000,
+        "filed": "2024-07-25",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 5725000000,
+        "filed": "2025-07-17",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 5916000000,
+        "filed": "2026-07-15",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 6092000000,
+        "filed": "2026-07-15",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      }
+    },
+    "IncomeTaxesPayable": {
+      "2021": {
+        "val": 306000000,
+        "filed": "2022-07-21",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 222000000,
+        "filed": "2023-07-20",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 240000000,
+        "filed": "2024-07-25",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 534000000,
+        "filed": "2025-07-17",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 669000000,
+        "filed": "2026-07-15",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 377000000,
+        "filed": "2026-07-15",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      }
+    },
+    "CurrentLiabilities": {
+      "2021": {
+        "val": 9674000000,
+        "filed": "2022-07-21",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 10730000000,
+        "filed": "2023-07-20",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 9256000000,
+        "filed": "2024-07-25",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 10593000000,
+        "filed": "2025-07-17",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 10566000000,
+        "filed": "2026-07-15",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 12547000000,
+        "filed": "2026-07-15",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      }
+    },
+    "LongTermDebt": {
+      "2021": {
+        "val": 9413000000,
+        "filed": "2022-07-21",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 8920000000,
+        "filed": "2023-07-20",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 8927000000,
+        "filed": "2024-07-25",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 7903000000,
+        "filed": "2025-07-17",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 7961000000,
+        "filed": "2026-07-15",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 5942000000,
+        "filed": "2026-07-15",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "LongTermLeaseLiab": {
+      "2021": {
+        "val": 2931000000,
+        "filed": "2022-07-21",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 2777000000,
+        "filed": "2023-07-20",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 2786000000,
+        "filed": "2024-07-25",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 2566000000,
+        "filed": "2025-07-17",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 2550000000,
+        "filed": "2026-07-15",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2613000000,
+        "filed": "2026-07-15",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "DeferredTaxOtherNonCurrentLiab": {
+      "2021": {
+        "val": 2955000000,
+        "filed": "2022-07-21",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 2613000000,
+        "filed": "2023-07-20",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 2558000000,
+        "filed": "2024-07-25",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 2618000000,
+        "filed": "2025-07-17",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 2289000000,
+        "filed": "2026-07-15",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2443000000,
+        "filed": "2026-07-15",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "TotalLiabilities": {},
+    "StockholdersEquity": {
+      "2021": {
+        "val": 12767000000,
+        "filed": "2024-07-25",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 15281000000,
+        "filed": "2025-07-17",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 14004000000,
+        "filed": "2026-07-15",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 14430000000,
+        "filed": "2026-07-15",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 13213000000,
+        "filed": "2026-07-15",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 14865000000,
+        "filed": "2026-07-15",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      }
+    },
+    "RetainedEarnings": {
+      "2021": {
+        "val": 3179000000,
+        "filed": "2022-07-21",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 3476000000,
+        "filed": "2023-07-20",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 1358000000,
+        "filed": "2024-07-25",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 965000000,
+        "filed": "2025-07-17",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": -727000000,
+        "filed": "2026-07-15",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": -155000000,
+        "filed": "2026-07-15",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      }
+    },
+    "AOCI": {
+      "2021": {
+        "val": -380000000,
+        "filed": "2022-07-21",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 318000000,
+        "filed": "2023-07-20",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 231000000,
+        "filed": "2024-07-25",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 53000000,
+        "filed": "2025-07-17",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": -258000000,
+        "filed": "2026-07-15",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": -141000000,
+        "filed": "2026-07-15",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      }
+    },
+    "CapitalInExcess": {
+      "2021": {
+        "val": 9965000000,
+        "filed": "2022-07-21",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2022": {
+        "val": 11484000000,
+        "filed": "2023-07-20",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2023": {
+        "val": 12412000000,
+        "filed": "2024-07-25",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2024": {
+        "val": 13409000000,
+        "filed": "2025-07-17",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2025": {
+        "val": 14195000000,
+        "filed": "2026-07-15",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 15158000000,
+        "filed": "2026-07-15",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      }
+    }
+  },
+  "q1": {
+    "Revenues": {
+      "2025": {
+        "val": 11589000000,
+        "filed": "2025-10-01",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 11720000000,
+        "filed": "2026-10-02",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 11213000000,
+        "filed": "2026-10-02",
+        "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
+        "unit": "USD"
+      }
+    },
+    "CostOfGoodsAndServicesSold": {
+      "2025": {
+        "val": 6332000000,
+        "filed": "2025-10-01",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 6777000000,
+        "filed": "2026-10-02",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 6415000000,
+        "filed": "2026-10-02",
+        "tag": "CostOfGoodsAndServicesSold",
+        "unit": "USD"
+      }
+    },
+    "GrossProfit": {
+      "2025": {
+        "val": 5257000000,
+        "filed": "2025-10-01",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 4943000000,
+        "filed": "2026-10-02",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 4798000000,
+        "filed": "2026-10-02",
+        "tag": "GrossProfit",
+        "unit": "USD"
+      }
+    },
+    "DemandCreation": {},
+    "SGandA": {
+      "2025": {
+        "val": 4048000000,
+        "filed": "2025-10-01",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 4016000000,
+        "filed": "2026-10-02",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 3910000000,
+        "filed": "2026-10-02",
+        "tag": "SellingGeneralAndAdministrativeExpense",
+        "unit": "USD"
+      }
+    },
+    "OperatingIncome": {},
+    "InterestNet": {},
+    "OtherIncomeExpenseNet": {
+      "2025": {
+        "val": 55000000,
+        "filed": "2025-10-01",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": -23000000,
+        "filed": "2026-10-02",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 19000000,
+        "filed": "2026-10-02",
+        "tag": "OtherNonoperatingIncomeExpense",
+        "unit": "USD"
+      }
+    },
+    "PretaxIncome": {
+      "2025": {
+        "val": 1307000000,
+        "filed": "2025-10-01",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 922000000,
+        "filed": "2026-10-02",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 921000000,
+        "filed": "2026-10-02",
+        "tag": "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest",
+        "unit": "USD"
+      }
+    },
+    "IncomeTax": {
+      "2025": {
+        "val": 256000000,
+        "filed": "2025-10-01",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 195000000,
+        "filed": "2026-10-02",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 209000000,
+        "filed": "2026-10-02",
+        "tag": "IncomeTaxExpenseBenefit",
+        "unit": "USD"
+      }
+    },
+    "NetIncome": {
+      "2025": {
+        "val": 1051000000,
+        "filed": "2025-10-01",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 727000000,
+        "filed": "2026-10-02",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 712000000,
+        "filed": "2026-10-02",
+        "tag": "NetIncomeLoss",
+        "unit": "USD"
+      }
+    },
+    "EPSBasic": {
+      "2025": {
+        "val": 0.7,
+        "filed": "2025-10-01",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2026": {
+        "val": 0.49,
+        "filed": "2026-10-02",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      },
+      "2027": {
+        "val": 0.48,
+        "filed": "2026-10-02",
+        "tag": "EarningsPerShareBasic",
+        "unit": "USD/shares"
+      }
+    },
+    "EPSDiluted": {
+      "2025": {
+        "val": 0.7,
+        "filed": "2025-10-01",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2026": {
+        "val": 0.49,
+        "filed": "2026-10-02",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      },
+      "2027": {
+        "val": 0.48,
+        "filed": "2026-10-02",
+        "tag": "EarningsPerShareDiluted",
+        "unit": "USD/shares"
+      }
+    },
+    "SharesBasic": {
+      "2025": {
+        "val": 1497700000,
+        "filed": "2025-10-01",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2026": {
+        "val": 1476600000,
+        "filed": "2026-10-02",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      },
+      "2027": {
+        "val": 1483600000,
+        "filed": "2026-10-02",
+        "tag": "WeightedAverageNumberOfSharesOutstandingBasic",
+        "unit": "shares"
+      }
+    },
+    "SharesDiluted": {
+      "2025": {
+        "val": 1502000000,
+        "filed": "2025-10-01",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2026": {
+        "val": 1479000000,
+        "filed": "2026-10-02",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      },
+      "2027": {
+        "val": 1484200000,
+        "filed": "2026-10-02",
+        "tag": "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "unit": "shares"
+      }
+    },
+    "DividendsPerShare": {
+      "2025": {
+        "val": 0.37,
+        "filed": "2025-10-01",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2026": {
+        "val": 0.4,
+        "filed": "2026-10-02",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      },
+      "2027": {
+        "val": 0.41,
+        "filed": "2026-10-02",
+        "tag": "CommonStockDividendsPerShareDeclared",
+        "unit": "USD/shares"
+      }
+    },
+    "Depreciation": {
+      "2025": {
+        "val": 188000000,
+        "filed": "2024-10-07",
+        "tag": "Depreciation",
+        "unit": "USD"
+      }
+    },
+    "SBC": {
+      "2025": {
+        "val": 183000000,
+        "filed": "2025-10-01",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 185000000,
+        "filed": "2026-10-02",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 158000000,
+        "filed": "2026-10-02",
+        "tag": "ShareBasedCompensation",
+        "unit": "USD"
+      }
+    },
+    "CFO": {
+      "2025": {
+        "val": 394000000,
+        "filed": "2025-10-01",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 222000000,
+        "filed": "2026-10-02",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 135000000,
+        "filed": "2026-10-02",
+        "tag": "NetCashProvidedByUsedInOperatingActivities",
+        "unit": "USD"
+      }
+    },
+    "CapEx": {
+      "2025": {
+        "val": 120000000,
+        "filed": "2025-10-01",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 207000000,
+        "filed": "2026-10-02",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 199000000,
+        "filed": "2026-10-02",
+        "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+        "unit": "USD"
+      }
+    },
+    "DividendsPaid": {
+      "2025": {
+        "val": 558000000,
+        "filed": "2025-10-01",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 591000000,
+        "filed": "2026-10-02",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 610000000,
+        "filed": "2026-10-02",
+        "tag": "PaymentsOfDividendsCommonStock",
+        "unit": "USD"
+      }
+    },
+    "ShareRepurchases": {
+      "2025": {
+        "val": 1184000000,
+        "filed": "2025-10-01",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 126000000,
+        "filed": "2026-10-02",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 0,
+        "filed": "2026-10-02",
+        "tag": "PaymentsForRepurchaseOfCommonStock",
+        "unit": "USD"
+      }
+    },
+    "Cash": {
+      "2025": {
+        "val": 8485000000,
+        "filed": "2024-10-07",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 7024000000,
+        "filed": "2025-10-01",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 6903000000,
+        "filed": "2026-10-02",
+        "tag": "CashAndCashEquivalentsAtCarryingValue",
+        "unit": "USD"
+      }
+    },
+    "ShortTermInvestments": {},
+    "AccountsReceivable": {
+      "2025": {
+        "val": 4764000000,
+        "filed": "2024-10-07",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 4962000000,
+        "filed": "2025-10-01",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 5242000000,
+        "filed": "2026-10-02",
+        "tag": "AccountsReceivableNetCurrent",
+        "unit": "USD"
+      }
+    },
+    "Inventory": {},
+    "PrepaidOtherCurrent": {
+      "2025": {
+        "val": 1729000000,
+        "filed": "2024-10-07",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2247000000,
+        "filed": "2025-10-01",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 2217000000,
+        "filed": "2026-10-02",
+        "tag": "PrepaidExpenseAndOtherAssetsCurrent",
+        "unit": "USD"
+      }
+    },
+    "CurrentAssets": {
+      "2025": {
+        "val": 25040000000,
+        "filed": "2024-10-07",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 23898000000,
+        "filed": "2025-10-01",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 23673000000,
+        "filed": "2026-10-02",
+        "tag": "AssetsCurrent",
+        "unit": "USD"
+      }
+    },
+    "PPE": {
+      "2025": {
+        "val": 4948000000,
+        "filed": "2024-10-07",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 4861000000,
+        "filed": "2025-10-01",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 4887000000,
+        "filed": "2026-10-02",
+        "tag": "PropertyPlantAndEquipmentNet",
+        "unit": "USD"
+      }
+    },
+    "ROUAssets": {
+      "2025": {
+        "val": 2792000000,
+        "filed": "2024-10-07",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2727000000,
+        "filed": "2025-10-01",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 2947000000,
+        "filed": "2026-10-02",
+        "tag": "OperatingLeaseRightOfUseAsset",
+        "unit": "USD"
+      }
+    },
+    "Intangibles": {
+      "2025": {
+        "val": 259000000,
+        "filed": "2024-10-07",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 259000000,
+        "filed": "2025-10-01",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 259000000,
+        "filed": "2026-10-02",
+        "tag": "IntangibleAssetsNetExcludingGoodwill",
+        "unit": "USD"
+      }
+    },
+    "Goodwill": {
+      "2025": {
+        "val": 240000000,
+        "filed": "2024-10-07",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 240000000,
+        "filed": "2025-10-01",
+        "tag": "Goodwill",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 240000000,
+        "filed": "2026-10-02",
+        "tag": "Goodwill",
+        "unit": "USD"
+      }
+    },
+    "DeferredTaxOtherNonCurrentAssets": {
+      "2025": {
+        "val": 4588000000,
+        "filed": "2024-10-07",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 5349000000,
+        "filed": "2025-10-01",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 5788000000,
+        "filed": "2026-10-02",
+        "tag": "DeferredIncomeTaxesAndOtherAssetsNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "TotalAssets": {
+      "2025": {
+        "val": 37867000000,
+        "filed": "2024-10-07",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 37334000000,
+        "filed": "2025-10-01",
+        "tag": "Assets",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 37794000000,
+        "filed": "2026-10-02",
+        "tag": "Assets",
+        "unit": "USD"
+      }
+    },
+    "CurrentDebt": {
+      "2025": {
+        "val": 1000000000,
+        "filed": "2024-10-07",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 2000000000,
+        "filed": "2026-10-02",
+        "tag": "LongTermDebtCurrent",
+        "unit": "USD"
+      }
+    },
+    "NotesPayable": {},
+    "AccountsPayable": {
+      "2025": {
+        "val": 3357000000,
+        "filed": "2024-10-07",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 3772000000,
+        "filed": "2025-10-01",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 3420000000,
+        "filed": "2026-10-02",
+        "tag": "AccountsPayableCurrent",
+        "unit": "USD"
+      }
+    },
+    "CurrentLeaseLiab": {
+      "2025": {
+        "val": 491000000,
+        "filed": "2024-10-07",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 506000000,
+        "filed": "2025-10-01",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 473000000,
+        "filed": "2026-10-02",
+        "tag": "OperatingLeaseLiabilityCurrent",
+        "unit": "USD"
+      }
+    },
+    "AccruedLiabilities": {
+      "2025": {
+        "val": 5075000000,
+        "filed": "2024-10-07",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 5923000000,
+        "filed": "2025-10-01",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 5338000000,
+        "filed": "2026-10-02",
+        "tag": "AccruedLiabilitiesCurrent",
+        "unit": "USD"
+      }
+    },
+    "IncomeTaxesPayable": {
+      "2025": {
+        "val": 693000000,
+        "filed": "2024-10-07",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 706000000,
+        "filed": "2025-10-01",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 178000000,
+        "filed": "2026-10-02",
+        "tag": "AccruedIncomeTaxesCurrent",
+        "unit": "USD"
+      }
+    },
+    "CurrentLiabilities": {
+      "2025": {
+        "val": 10628000000,
+        "filed": "2024-10-07",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 10911000000,
+        "filed": "2025-10-01",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 11409000000,
+        "filed": "2026-10-02",
+        "tag": "LiabilitiesCurrent",
+        "unit": "USD"
+      }
+    },
+    "LongTermDebt": {
+      "2025": {
+        "val": 7998000000,
+        "filed": "2024-10-07",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 7996000000,
+        "filed": "2025-10-01",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 5893000000,
+        "filed": "2026-10-02",
+        "tag": "LongTermDebtNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "LongTermLeaseLiab": {
+      "2025": {
+        "val": 2625000000,
+        "filed": "2024-10-07",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2555000000,
+        "filed": "2025-10-01",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 2706000000,
+        "filed": "2026-10-02",
+        "tag": "OperatingLeaseLiabilityNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "DeferredTaxOtherNonCurrentLiab": {
+      "2025": {
+        "val": 2672000000,
+        "filed": "2024-10-07",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 2404000000,
+        "filed": "2025-10-01",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 2566000000,
+        "filed": "2026-10-02",
+        "tag": "DeferredIncomeTaxesAndOtherLiabilitiesNoncurrent",
+        "unit": "USD"
+      }
+    },
+    "TotalLiabilities": {},
+    "StockholdersEquity": {
+      "2025": {
+        "val": 13944000000,
+        "filed": "2025-12-30",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 13468000000,
+        "filed": "2026-10-02",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 15220000000,
+        "filed": "2026-10-02",
+        "tag": "StockholdersEquity",
+        "unit": "USD"
+      }
+    },
+    "RetainedEarnings": {
+      "2025": {
+        "val": 411000000,
+        "filed": "2024-10-07",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": -700000000,
+        "filed": "2025-10-01",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": -56000000,
+        "filed": "2026-10-02",
+        "tag": "RetainedEarningsAccumulatedDeficit",
+        "unit": "USD"
+      }
+    },
+    "AOCI": {
+      "2025": {
+        "val": -27000000,
+        "filed": "2024-10-07",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": -308000000,
+        "filed": "2025-10-01",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": -39000000,
+        "filed": "2026-10-02",
+        "tag": "AccumulatedOtherComprehensiveIncomeLossNetOfTax",
+        "unit": "USD"
+      }
+    },
+    "CapitalInExcess": {
+      "2025": {
+        "val": 13557000000,
+        "filed": "2024-10-07",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2026": {
+        "val": 14473000000,
+        "filed": "2025-10-01",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      },
+      "2027": {
+        "val": 15312000000,
+        "filed": "2026-10-02",
+        "tag": "AdditionalPaidInCapitalCommonStock",
+        "unit": "USD"
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "ticker": "BAES.L",
+  "company_name": "BAE Systems plc",
+  "primary_listing": "BA.L",
+  "exchange": "LSE",
+  "trading_currency": "GBP",
+  "reporting_currency": "GBP",
+  "yf_primary_pence": true,
+  "fx_pair": "GBPUSD=X",
+  "fx_quote_mode": "USD_PER_CCY",
+  "rf_benchmark": "UK 10Y Gilt",
+  "fiscal_year_end": "1231",
+  "as_of_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "accounting_standard": "UK-adopted IFRS",
+  "notes": "LSE primary ticker is BA.L (quoted in GBp/pence); canonical workspace directory ticker is BAES.L. Financial model and valuation Defined Names are expressed in GBP (£) with live x100 GBp (pence) display conversions."
+}

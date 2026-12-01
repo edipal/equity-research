@@ -1,0 +1,34 @@
+NORTHROP GRUMMAN CORPORATION (NYSE: NOC) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+============================================================================================
+Fig #   Filename                                       Section                    Data Source
+--------------------------------------------------------------------------------------------
+Fig 1   chart_01_stock_price_performance.png           Page 1 Summary             yfinance (2026-11-27) (2747x1749, 463 KB)
+Fig 2   chart_02_revenue_and_growth.png                Financial Analysis         Income Statement tab (2688x1452, 279 KB)
+Fig 3   chart_03_revenue_by_product_stacked_area.png   Financial Analysis [CORE]  Revenue Model tab (2688x1511, 235 KB)
+Fig 4   chart_04_revenue_by_geography_stacked_bar.png  Financial Analysis [CORE]  Revenue Model tab (2688x1511, 243 KB)
+Fig 5   chart_05_segment_backlog_evolution.png         Company 101 / Backlog      Revenue Model tab / Q3 26 10-Q (2806x1450, 285 KB)
+Fig 6   chart_06_product_vs_service_and_contract_mix.png Company 101 / Business Model FY2025 10-K Note 15 (2747x1390, 217 KB)
+Fig 7   chart_07_segment_margin_comparison.png         Financial Analysis         Income Statement tab (2688x1481, 264 KB)
+Fig 8   chart_08_fas_cas_ebit_bridge.png               Financial Analysis         Income Statement tab (2686x1450, 242 KB)
+Fig 9   chart_09_ebit_ebitda_margins.png               Financial Analysis         Income Statement tab (2688x1392, 271 KB)
+Fig 10  chart_10_eps_gaap_vs_mtm_adjusted.png          Financial Analysis         Income Statement tab (2688x1421, 176 KB)
+Fig 11  chart_11_capex_wave_and_fcf_inflection.png     Financial Analysis         Cash Flow Statement tab (2689x1511, 295 KB)
+Fig 12  chart_12_capital_allocation_history.png        Financial Analysis         Cash Flow Statement tab (2752x1420, 205 KB)
+Fig 13  chart_13_debt_maturity_and_leverage.png        Balance Sheet & Credit     Balance Sheet tab / 10-K Note 9 (2798x1420, 289 KB)
+Fig 14  chart_14_working_capital_days.png              Balance Sheet & Cash Flow  Balance Sheet tab (2688x1362, 210 KB)
+Fig 15  chart_15_scenarios_revenue_and_fcf.png         Scenario Analysis          Scenarios & Valuation Summary tabs (2805x1450, 314 KB)
+Fig 16  chart_16_peer_ev_ebitda_vs_margin.png          Valuation — Comps          Comparable Companies tab (2628x1451, 218 KB)
+Fig 17  chart_17_peer_multiples_comparison.png         Valuation — Comps          Comparable Companies tab (2806x1450, 195 KB)
+Fig 18  chart_18_dcf_value_bridge_waterfall.png        Valuation — DCF            DCF tab (2777x1450, 183 KB)
+Fig 19  chart_28_dcf_sensitivity_heatmap.png           Valuation — DCF [CORE]     DCF tab (2391x1570, 262 KB)
+Fig 20  chart_32_valuation_football_field.png          Valuation — Summary [CORE] Valuation Summary tab (2861x1570, 290 KB)
+
+============================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Acquisition / Cohort Retention / Unit Economics charts: Omitted — Northrop Grumman
+  is a sovereign defense prime (84% U.S. government); SaaS cohort/CAC metrics are non-applicable.
+- Private Funding History: Omitted — Public NYSE issuer since 1951 (reincorporated 1985).
+- Street Target Price Distribution: Omitted — Primary SEC filings and yfinance peer feeds used.
+Total Generated Charts: 20 (including all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32).

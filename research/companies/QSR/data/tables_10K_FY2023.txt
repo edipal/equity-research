@@ -1,0 +1,559 @@
+
+--- TABLE 7 (5 rows) ---
+Canada | 98-1202754
+(State or Other Jurisdiction of Incorporation or Organization) | (I.R.S. Employer Identification No.)
+130 King Street West, Suite 300 | M5X 1E1
+Toronto, | Ontario
+(Address of Principal Executive Offices) | (Zip Code)
+
+--- TABLE 13 (7 rows) ---
+Number of Restaurants
+Brand | U.S. and Canada | International | Global | Number of Countries and Territories | Global System Wide Sales ($ in millions)
+Tim Hortons | 4,525 | 1,308 | 5,833 | 19 | 7,845
+Burger King | 7,144 | 12,240 | 19,384 | 125 | 27,019
+Popeyes | 3,394 | 1,177 | 4,571 | 40 | 6,813
+Firehouse Subs | 1,265 | 17 | 1,282 | 5 | 1,209
+Consolidated | 16,328 | 14,742 | 31,070 | 42,886
+
+--- TABLE 15 (12 rows) ---
+Name | Age | Position
+J. Patrick Doyle | 60 | Executive Chairman
+Joshua Kobza | 37 | Chief Executive Officer
+Matthew Dunnigan | 40 | Chief Financial Officer
+Axel Schwan | 50 | President, Tim Hortons Canada & U.S.
+Thomas B. Curtis | 60 | President, Burger King U.S. & Canada
+Sami Siddiqui | 39 | President, Popeyes U.S. & Canada
+David Shear | 39 | President, International
+Duncan Fulton | 48 | Chief Corporate Officer
+Jeff Housman | 42 | Chief People & Services Officer
+Jill Granat | 58 | General Counsel and Corporate Secretary
+Jacqueline Friesner | 51 | Controller and Chief Accounting Officer
+
+--- TABLE 19 (40 rows) ---
+Key Business Metrics | 2023 | 2022 | 2021
+System-wide sales growth
+TH | 11.0 | 11.7 | 10.4
+BK | 6.9 | 2.8 | 4.2
+PLK | 10.5 | 5.6 | 4.8
+FHS (b) | 7.1 | N/A | N/A
+INTL (c) | 17.6 | 25.6 | 28.9
+Consolidated (a) | 12.2 | 12.9 | 13.8
+FHS (b) | N/A | 4.2 | 25.1
+System-wide sales ($ in millions)
+TH | 7,245 | 6,732 | 6,243
+BK | 11,474 | 10,747 | 10,475
+PLK | 5,886 | 5,338 | 5,086
+FHS (b) | 1,194 | 1,154 | N/A
+INTL (c) | 17,087 | 14,700 | 13,691
+Consolidated (a) | 42,886 | 38,671 | 35,495
+FHS (b) | N/A | N/A | 1,091
+Comparable sales
+TH | 10.4 | 10.4 | 10.6
+BK | 7.4 | 2.3 | 4.8
+PLK | 4.8 | (0.6) | (1.9)
+FHS (b) | 3.8 | N/A | N/A
+INTL (c) | 9.0 | 15.4 | 14.2
+Consolidated (a) | 8.1 | 7.9 | 7.9
+FHS (b) | N/A | 0.6 | 20.9
+Net restaurant growth
+TH | 0.1 | (1.1) | 0.5
+BK | (3.3) | (0.6) | 0.7
+PLK | 4.9 | 6.7 | 6.4
+FHS (b) | 3.0 | 2.4 | N/A
+INTL (c) | 8.9 | 9.1 | 7.8
+Consolidated (a) | 3.9 | 4.4 | 4.5
+FHS (b) | N/A | N/A | 1.6
+System Restaurant count
+TH | 4,525 | 4,519 | 4,571
+BK | 7,144 | 7,389 | 7,433
+PLK | 3,394 | 3,235 | 3,031
+FHS (b) | 1,265 | 1,242 | 1,213
+INTL (c) | 14,742 | 13,517 | 13,208
+Consolidated (d) | 31,070 | 29,902 | 29,456
+
+--- TABLE 20 (22 rows) ---
+2023 vs. 2022 | 2022 vs. 2021
+Consolidated | 2023 | 2022 | 2021 | Variance | FX Impact (a) | Variance Excluding FX Impact | Variance | FX Impact | Variance Excluding FX Impact
+Favorable / (Unfavorable)
+Revenues:
+Sales | 2,950 | 2,819 | 2,378 | 131 | (79) | 210 | 441 | (79) | 520
+Franchise and property revenues | 2,903 | 2,661 | 2,443 | 242 | (33) | 275 | 218 | (84) | 302
+Advertising revenues and other services | 1,169 | 1,025 | 918 | 144 | (6) | 150 | 107 | (11) | 118
+Total revenues | 7,022 | 6,505 | 5,739 | 517 | (118) | 635 | 766 | (174) | 940
+Operating costs and expenses:
+Cost of sales | 2,435 | 2,312 | 1,890 | (123) | 63 | (186) | (422) | 62 | (484)
+Franchise and property expenses | 512 | 518 | 489 | 6 | 11 | (5) | (29) | 12 | (41)
+Advertising expenses and other services | 1,273 | 1,077 | 986 | (196) | 7 | (203) | (91) | 13 | (104)
+General and administrative expenses | 704 | 631 | 484 | (73) | — | (73) | (147) | 10 | (157)
+(Income) loss from equity method investments | (8) | 44 | 4 | 52 | — | 52 | (40) | (1) | (39)
+Other operating expenses (income), net | 55 | 25 | 7 | (30) | — | (30) | (18) | (9) | (9)
+Total operating costs and expenses | 4,971 | 4,607 | 3,860 | (364) | 81 | (445) | (747) | 87 | (834)
+Income from operations | 2,051 | 1,898 | 1,879 | 153 | (37) | 190 | 19 | (87) | 106
+Interest expense, net | 582 | 533 | 505 | (49) | 1 | (50) | (28) | 1 | (29)
+Loss on early extinguishment of debt | 16 | — | 11 | (16) | — | (16) | 11 | — | 11
+Income before income taxes | 1,453 | 1,365 | 1,363 | 88 | (36) | 124 | 2 | (86) | 88
+Income tax (benefit) expense | (265) | (117) | 110 | 148 | 2 | 146 | 227 | 4 | 223
+Net income | 1,718 | 1,482 | 1,253 | 236 | (34) | 270 | 229 | (82) | 311
+
+--- TABLE 24 (16 rows) ---
+2023 vs. 2022 | 2022 vs. 2021
+TH Segment | 2023 | 2022 | 2021 | Variance | FX Impact (a) | Variance Excluding FX Impact | Variance | FX Impact | Variance Excluding FX Impact
+Favorable / (Unfavorable)
+Revenues:
+Sales | 2,725 | 2,631 | 2,249 | 94 | (79) | 173 | 381 | (78) | 460
+Franchise and property revenues | 955 | 905 | 853 | 50 | (28) | 79 | 52 | (29) | 81
+Advertising revenues and other services | 292 | 266 | 229 | 26 | (8) | 34 | 37 | (8) | 45
+Total revenues | 3,972 | 3,801 | 3,331 | 171 | (115) | 286 | 470 | (116) | 586
+Cost of sales | 2,231 | 2,131 | 1,765 | (100) | 63 | (163) | (366) | 62 | (428)
+Franchise and property expenses | 325 | 332 | 336 | 7 | 11 | (4) | 4 | 11 | (7)
+Advertising expenses and other services | 309 | 282 | 277 | (27) | 9 | (35) | (5) | 10 | (14)
+Segment G&A (a) | 168 | 151 | 133 | (17) | 5 | (22) | (18) | 4 | (22)
+Adjustments:
+Franchise agreement amortization (b) | 6 | 7 | 8 | — | — | — | (1) | — | (1)
+Cash distributions received from equity method investments | 14 | 13 | 17 | — | — | 1 | (4) | (1) | (3)
+Segment income | 958 | 925 | 845 | 33 | (28) | 61 | 80 | (30) | 110
+
+--- TABLE 25 (15 rows) ---
+2023 vs. 2022 | 2022 vs. 2021
+BK Segment | 2023 | 2022 | 2021 | Variance | FX Impact (a) | Variance Excluding FX Impact | Variance | FX Impact | Variance Excluding FX Impact
+Favorable / (Unfavorable)
+Revenues:
+Sales | 97 | 70 | 64 | 26 | — | 26 | 6 | — | 6
+Franchise and property revenues | 731 | 688 | 674 | 43 | (1) | 44 | 14 | (1) | 15
+Advertising revenues and other services | 470 | 438 | 419 | 32 | (1) | 32 | 19 | (1) | 20
+Total revenues | 1,297 | 1,196 | 1,156 | 101 | (2) | 103 | 40 | (2) | 42
+Cost of sales | 90 | 74 | 66 | (17) | — | (17) | (7) | — | (7)
+Franchise and property expenses | 144 | 144 | 137 | — | — | — | (7) | — | (8)
+Advertising expenses and other services | 543 | 467 | 433 | (75) | 1 | (76) | (35) | 1 | (35)
+Segment G&A (a) | 145 | 126 | 110 | (19) | — | (19) | (16) | — | (16)
+Adjustments:
+Franchise agreement amortization (b) | 11 | 11 | 11 | — | — | — | — | — | —
+Segment income | 386 | 396 | 421 | (10) | (1) | (9) | (25) | (1) | (24)
+
+--- TABLE 26 (15 rows) ---
+2023 vs. 2022 | 2022 vs. 2021
+PLK Segment | 2023 | 2022 | 2021 | Variance | FX Impact (a) | Variance Excluding FX Impact | Variance | FX Impact | Variance Excluding FX Impact
+Favorable / (Unfavorable)
+Revenues:
+Sales | 89 | 78 | 64 | 11 | — | 11 | 14 | — | 14
+Franchise and property revenues | 314 | 284 | 265 | 30 | (1) | 30 | 19 | (1) | 20
+Advertising revenues and other services | 289 | 256 | 230 | 32 | — | 32 | 26 | — | 26
+Total revenues | 692 | 619 | 559 | 73 | (1) | 74 | 60 | (1) | 60
+Cost of sales | 80 | 72 | 58 | (8) | — | (8) | (14) | — | (14)
+Franchise and property expenses | 12 | 11 | 8 | (1) | — | (1) | (3) | — | (3)
+Advertising expenses and other services | 295 | 261 | 233 | (34) | — | (34) | (28) | — | (28)
+Segment G&A (a) | 86 | 72 | 64 | (14) | — | (14) | (8) | — | (8)
+Adjustments:
+Franchise agreement amortization (b) | 2 | 2 | 2 | — | — | — | — | — | —
+Segment income | 221 | 205 | 198 | 16 | — | 16 | 7 | (1) | 8
+
+--- TABLE 27 (15 rows) ---
+2023 vs. 2022 | 2022 vs. 2021
+FHS Segment | 2023 | 2022 | 2021 | Variance | FX Impact (a) | Variance Excluding FX Impact | Variance | FX Impact | Variance Excluding FX Impact
+Favorable / (Unfavorable)
+Revenues:
+Sales | 39 | 40 | 1 | — | — | — | 38 | — | 38
+Franchise and property revenues | 99 | 85 | 4 | 14 | — | 14 | 82 | — | 82
+Advertising revenues and other services | 48 | 13 | — | 35 | — | 35 | 13 | — | 13
+Total revenues | 187 | 138 | 5 | 49 | — | 49 | 133 | — | 133
+Cost of sales | 34 | 35 | 1 | 1 | — | 1 | (34) | — | (34)
+Franchise and property expenses | 9 | 7 | 1 | (1) | — | (1) | (6) | — | (6)
+Advertising expenses and other services | 49 | 12 | — | (37) | — | (37) | (12) | — | (12)
+Segment G&A (a) | 58 | 52 | 1 | (6) | — | (6) | (51) | — | (51)
+Adjustments:
+Franchise agreement amortization (b) | 1 | 1 | — | — | — | — | 1 | — | 1
+Segment income | 38 | 33 | 2 | 5 | — | 5 | 31 | — | 31
+
+--- TABLE 28 (16 rows) ---
+2023 vs. 2022 | 2022 vs. 2021
+INTL Segment | 2023 | 2022 | 2021 | Variance | FX Impact (a) | Variance Excluding FX Impact | Variance | FX Impact | Variance Excluding FX Impact
+Favorable / (Unfavorable)
+Revenues:
+Sales | — | — | — | — | — | — | — | — | —
+Franchise and property revenues | 804 | 699 | 647 | 105 | (3) | 108 | 52 | (53) | 105
+Advertising revenues and other services | 70 | 51 | 41 | 19 | 3 | 17 | 10 | (3) | 13
+Total revenues | 874 | 750 | 688 | 124 | — | 124 | 62 | (55) | 118
+Cost of sales | — | — | — | — | — | — | — | — | —
+Franchise and property expenses | 22 | 24 | 7 | 2 | — | 2 | (17) | — | (17)
+Advertising expenses and other services | 77 | 54 | 43 | (23) | (3) | (19) | (11) | 3 | (14)
+Segment G&A (a) | 190 | 160 | 142 | (30) | (4) | (26) | (18) | 4 | (22)
+Adjustments:
+Franchise agreement amortization (b) | 11 | 10 | 11 | — | — | — | (1) | (1) | —
+Cash distributions received from equity method investments | — | 1 | 4 | (1) | — | (1) | (2) | — | (2)
+Segment income | 597 | 525 | 511 | 72 | (8) | 80 | 14 | (49) | 63
+
+--- TABLE 29 (16 rows) ---
+2023 | 2022 | 2021 | 2023 vs. 2022 | 2022 vs. 2021
+Favorable / (Unfavorable)
+Income from operations | 2,051 | 1,898 | 1,879 | 153 | 19
+Franchise agreement amortization | 31 | 32 | 32 | 1 | —
+FHS Transaction costs | 19 | 24 | 18 | 5 | (6)
+Corporate restructuring and advisory fees | 38 | 46 | 16 | 8 | (30)
+Impact of equity method investments (a) | 6 | 59 | 25 | 53 | (34)
+Other operating expenses (income), net | 55 | 25 | 7 | (30) | (18)
+Adjusted Operating Income | 2,200 | 2,084 | 1,977 | 116 | 107
+Segment income:
+TH | 958 | 925 | 845 | 33 | 80
+BK | 386 | 396 | 421 | (10) | (25)
+PLK | 221 | 205 | 198 | 16 | 7
+FHS | 38 | 33 | 2 | 5 | 31
+INTL | 597 | 525 | 511 | 72 | 14
+Adjusted Operating Income | 2,200 | 2,084 | 1,977 | 116 | 107
+
+--- TABLE 32 (37 rows) ---
+As of December 31,
+2023 | 2022
+ASSETS
+Current assets:
+Cash and cash equivalents | 1,139 | 1,178
+Accounts and notes receivable, net of allowance of $ 37 and $ 36 , respectively | 749 | 614
+Inventories, net | 166 | 133
+Prepaids and other current assets | 119 | 123
+Total current assets | 2,173 | 2,048
+Property and equipment, net of accumulated depreciation and amortization of $ 1,187 and $ 1,061 , respectively | 1,952 | 1,950
+Operating lease assets, net | 1,122 | 1,082
+Intangible assets, net | 11,107 | 10,991
+Goodwill | 5,775 | 5,688
+Other assets, net | 1,262 | 987
+Total assets | 23,391 | 22,746
+LIABILITIES AND SHAREHOLDERS’ EQUITY
+Current liabilities:
+Accounts and drafts payable | 790 | 758
+Other accrued liabilities | 1,005 | 1,001
+Gift card liability | 248 | 230
+Current portion of long-term debt and finance leases | 101 | 127
+Total current liabilities | 2,144 | 2,116
+Long-term debt, net of current portion | 12,854 | 12,839
+Finance leases, net of current portion | 312 | 311
+Operating lease liabilities, net of current portion | 1,059 | 1,027
+Other liabilities, net | 996 | 872
+Deferred income taxes, net | 1,296 | 1,313
+Total liabilities | 18,661 | 18,478
+Commitments and contingencies (Note 16)
+Shareholders’ equity:
+Common shares, no par value; Unlimited shares authorized at December 31, 2023 and December 31, 2022; 312,454,851 shares issued and outstanding at December 31, 2023; 307,142,436 shares issued and outstanding at December 31, 2022 | 1,973 | 2,057
+Retained earnings | 1,599 | 1,121
+Accumulated other comprehensive income (loss) | ( 706 ) | ( 679 )
+Total Restaurant Brands International Inc. shareholders’ equity | 2,866 | 2,499
+Noncontrolling interests | 1,864 | 1,769
+Total shareholders’ equity | 4,730 | 4,268
+Total liabilities and shareholders’ equity | 23,391 | 22,746
+
+--- TABLE 34 (28 rows) ---
+2023 | 2022 | 2021
+Revenues:
+Sales | 2,950 | 2,819 | 2,378
+Franchise and property revenues | 2,903 | 2,661 | 2,443
+Advertising revenues and other services | 1,169 | 1,025 | 918
+Total revenues | 7,022 | 6,505 | 5,739
+Operating costs and expenses:
+Cost of sales | 2,435 | 2,312 | 1,890
+Franchise and property expenses | 512 | 518 | 489
+Advertising expenses and other services | 1,273 | 1,077 | 986
+General and administrative expenses | 704 | 631 | 484
+(Income) loss from equity method investments | ( 8 ) | 44 | 4
+Other operating expenses (income), net | 55 | 25 | 7
+Total operating costs and expenses | 4,971 | 4,607 | 3,860
+Income from operations | 2,051 | 1,898 | 1,879
+Interest expense, net | 582 | 533 | 505
+Loss on early extinguishment of debt | 16 | — | 11
+Income before income taxes | 1,453 | 1,365 | 1,363
+Income tax (benefit) expense | ( 265 ) | ( 117 ) | 110
+Net income | 1,718 | 1,482 | 1,253
+Net income attributable to noncontrolling interests (Note 12) | 528 | 474 | 415
+Net income attributable to common shareholders | 1,190 | 1,008 | 838
+Earnings per common share:
+Basic | 3.82 | 3.28 | 2.71
+Diluted | 3.76 | 3.25 | 2.69
+Weighted average shares outstanding (in millions):
+Basic | 312 | 307 | 310
+Diluted | 456 | 455 | 464
+
+--- TABLE 36 (39 rows) ---
+Issued Common Shares | Retained Earnings | Accumulated Other Comprehensive Income (Loss) | Noncontrolling Interests | Total
+Shares | Amount
+Balances at December 31, 2020 | 304,718,749 | 2,399 | 622 | ( 854 ) | 1,554 | 3,721
+Stock option exercises | 1,594,146 | 60 | — | — | — | 60
+Share-based compensation | — | 88 | — | — | — | 88
+Issuance of shares | 1,839,941 | 12 | — | — | — | 12
+Dividends declared on common shares ($ 2.12 per share) | — | — | ( 658 ) | — | — | ( 658 )
+Dividend equivalents declared on restricted stock units | — | 11 | ( 11 ) | — | — | —
+Distributions declared by Partnership on partnership exchangeable units ($ 2.12 per unit) | — | — | — | — | ( 318 ) | ( 318 )
+Repurchase of RBI common shares | ( 9,247,648 ) | ( 551 ) | — | — | — | ( 551 )
+Exchange of Partnership exchangeable units for RBI common shares | 10,119,880 | 137 | — | ( 23 ) | ( 114 ) | —
+Restaurant VIE contributions (distributions) | — | — | — | — | ( 5 ) | ( 5 )
+Net income | — | — | 838 | — | 415 | 1,253
+Other comprehensive income (loss) | — | — | — | 167 | 84 | 251
+Balances at December 31, 2021 | 309,025,068 | 2,156 | 791 | ( 710 ) | 1,616 | 3,853
+Stock option exercises | 483,980 | 21 | — | — | — | 21
+Share-based compensation | — | 121 | — | — | — | 121
+Issuance of shares | 1,737,934 | 43 | — | — | — | 43
+Dividends declared on common shares ($ 2.16 per share) | — | — | ( 664 ) | — | — | ( 664 )
+Dividend equivalents declared on restricted stock units | — | 14 | ( 14 ) | — | — | —
+Distributions declared by Partnership on partnership exchangeable units ($ 2.16 per units) | — | — | — | — | ( 309 ) | ( 309 )
+Repurchase of RBI common shares | ( 6,101,364 ) | ( 326 ) | — | — | — | ( 326 )
+Exchange of Partnership exchangeable units for RBI common shares | 1,996,818 | 28 | — | ( 4 ) | ( 24 ) | —
+Restaurant VIE contributions (distributions) | — | — | — | — | ( 4 ) | ( 4 )
+Net income | — | — | 1,008 | — | 474 | 1,482
+Other comprehensive income (loss) | — | — | — | 35 | 16 | 51
+Balances at December 31, 2022 | 307,142,436 | 2,057 | 1,121 | ( 679 ) | 1,769 | 4,268
+Stock option exercises | 1,260,109 | 60 | — | — | — | 60
+Share-based compensation | — | 177 | — | — | — | 177
+Issuance of shares | 2,292,567 | 15 | — | — | — | 15
+Dividends declared on common shares ($ 2.20 per share) | — | — | ( 691 ) | — | — | ( 691 )
+Dividend equivalents declared on restricted stock units | — | 21 | ( 21 ) | — | — | —
+Distributions declared by Partnership on partnership exchangeable units ($ 2.20 per unit) | — | — | — | — | ( 302 ) | ( 302 )
+Repurchase of RBI common shares | ( 7,639,137 ) | ( 500 ) | — | — | — | ( 500 )
+Exchange of Partnership exchangeable units for RBI common shares | 9,398,876 | 143 | — | ( 18 ) | ( 125 ) | —
+Restaurant VIE contributions (distributions) | — | — | — | — | ( 3 ) | ( 3 )
+Net income | — | — | 1,190 | — | 528 | 1,718
+Other comprehensive income (loss) | — | — | — | ( 9 ) | ( 3 ) | ( 12 )
+Balances at December 31, 2023 | 312,454,851 | 1,973 | 1,599 | ( 706 ) | 1,864 | 4,730
+
+--- TABLE 37 (46 rows) ---
+2023 | 2022 | 2021
+Cash flows from operating activities:
+Net income | 1,718 | 1,482 | 1,253
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 191 | 190 | 201
+Premiums paid and non-cash loss on early extinguishment of debt | 5 | — | 11
+Amortization of deferred financing costs and debt issuance discount | 27 | 28 | 27
+(Income) loss from equity method investments | ( 8 ) | 44 | 4
+Loss (gain) on remeasurement of foreign denominated transactions | 20 | ( 4 ) | ( 76 )
+Net (gains) losses on derivatives | ( 151 ) | ( 9 ) | 87
+Share-based compensation and non-cash incentive compensation expense | 194 | 136 | 102
+Deferred income taxes | ( 430 ) | ( 60 ) | ( 5 )
+Other | 26 | 19 | ( 16 )
+Changes in current assets and liabilities, excluding acquisitions and dispositions:
+Accounts and notes receivable | ( 147 ) | ( 110 ) | 8
+Inventories and prepaids and other current assets | ( 43 ) | ( 61 ) | 12
+Accounts and drafts payable | 22 | 169 | 149
+Other accrued liabilities and gift card liability | 9 | 37 | 67
+Tenant inducements paid to franchisees | ( 32 ) | ( 26 ) | ( 20 )
+Other long-term assets and liabilities | ( 78 ) | ( 345 ) | ( 78 )
+Net cash provided by operating activities | 1,323 | 1,490 | 1,726
+Cash flows from investing activities:
+Payments for property and equipment | ( 120 ) | ( 100 ) | ( 106 )
+Net proceeds from disposal of assets, restaurant closures and refranchisings | 37 | 12 | 16
+Net payment for purchase of Firehouse Subs, net of cash acquired | — | ( 12 ) | ( 1,004 )
+Settlement/sale of derivatives, net | 112 | 71 | 5
+Other investing activities, net | ( 18 ) | ( 35 ) | ( 14 )
+Net cash provided by (used for) investing activities | 11 | ( 64 ) | ( 1,103 )
+Cash flows from financing activities:
+Proceeds from long-term debt | 55 | 2 | 1,335
+Repayments of long-term debt and finance leases | ( 92 ) | ( 94 ) | ( 889 )
+Payment of financing costs | ( 44 ) | — | ( 19 )
+Payment of dividends on common shares and distributions on Partnership exchangeable units | ( 990 ) | ( 971 ) | ( 974 )
+Repurchase of common shares | ( 500 ) | ( 326 ) | ( 551 )
+Proceeds from stock option exercises | 60 | 21 | 60
+Proceeds from issuance of common shares | — | 30 | —
+Proceeds (payments) from derivatives | 141 | 34 | ( 51 )
+Other financing activities, net | ( 4 ) | ( 3 ) | ( 4 )
+Net cash used for financing activities | ( 1,374 ) | ( 1,307 ) | ( 1,093 )
+Effect of exchange rates on cash and cash equivalents | 1 | ( 28 ) | ( 3 )
+(Decrease) increase in cash and cash equivalents | ( 39 ) | 91 | ( 473 )
+Cash and cash equivalents at beginning of period | 1,178 | 1,087 | 1,560
+Cash and cash equivalents at end of period | 1,139 | 1,178 | 1,087
+Supplemental cash flow disclosures:
+Interest paid | 761 | 487 | 404
+Income taxes paid, net | 290 | 275 | 256
+
+--- TABLE 41 (21 rows) ---
+As of December 31,
+2023 | 2022
+Gross | Accumulated Amortization | Net | Gross | Accumulated Amortization | Net
+Identifiable assets subject to amortization:
+Franchise agreements | 727 | ( 348 ) | 379 | 720 | ( 313 ) | 407
+Favorable leases | 81 | ( 54 ) | 27 | 90 | ( 57 ) | 33
+Subtotal | 808 | ( 402 ) | 406 | 810 | ( 370 ) | 440
+Indefinite-lived intangible assets:
+Tim Hortons brand | 6,423 | — | 6,423 | 6,292 | — | 6,292
+Burger King brand | 2,107 | — | 2,107 | 2,088 | — | 2,088
+Popeyes brand | 1,355 | — | 1,355 | 1,355 | — | 1,355
+Firehouse Subs brand | 816 | — | 816 | 816 | — | 816
+Subtotal | 10,701 | — | 10,701 | 10,551 | — | 10,551
+Intangible assets, net | 11,107 | 10,991
+Goodwill
+TH segment | 4,118 | 4,038
+BK segment | 232 | 231
+PLK segment | 844 | 844
+FHS segment | 193 | 193
+INTL segment | 388 | 382
+Total | 5,775 | 5,688
+
+--- TABLE 43 (8 rows) ---
+2023 | 2022 | 2021
+Revenues from affiliates:
+Royalties | 402 | 353 | 350
+Advertising revenues | 79 | 71 | 67
+Property revenues | 32 | 31 | 32
+Franchise fees and other revenue | 21 | 18 | 21
+Sales | 19 | 18 | 10
+Total | 553 | 491 | 480
+
+--- TABLE 45 (14 rows) ---
+As of December 31,
+2023 | 2022
+Term Loan B | 5,175 | 5,190
+Term Loan A | 1,275 | 1,250
+3.875 % First Lien Senior Notes due 2028 | 1,550 | 1,550
+3.50 % First Lien Senior Notes due 2029 | 750 | 750
+5.75 % First Lien Senior Notes due 2025 | 500 | 500
+4.375 % Second Lien Senior Notes due 2028 | 750 | 750
+4.00 % Second Lien Senior Notes due 2030 | 2,900 | 2,900
+TH Facility and other | 143 | 155
+Less: unamortized deferred financing costs and deferred issuance discount | ( 122 ) | ( 111 )
+Total debt, net | 12,921 | 12,934
+Less: current maturities of debt | ( 67 ) | ( 95 )
+Total long-term debt | 12,854 | 12,839
+
+--- TABLE 66 (15 rows) ---
+Fair Value as of December 31,
+2023 | 2022 | Balance Sheet Location
+Assets:
+Derivatives designated as cash flow hedges
+Interest rate | 190 | 280 | Other assets, net
+Foreign currency | — | 7 | Prepaids and other current assets
+Derivatives designated as net investment hedges
+Foreign currency | 7 | 78 | Other assets, net
+Total assets at fair value | 197 | 365
+Liabilities:
+Derivatives designated as cash flow hedges
+Foreign currency | 2 | — | Other accrued liabilities
+Derivatives designated as net investment hedges
+Foreign currency | 227 | 34 | Other liabilities, net
+Total liabilities at fair value | 229 | 34
+
+--- TABLE 74 (8 rows) ---
+2023
+TH | BK | PLK | FHS | INTL | Total
+Sales | 2,725 | 97 | 89 | 39 | — | 2,950
+Royalties | 324 | 483 | 291 | 69 | 753 | 1,920
+Property revenues | 609 | 227 | 13 | — | 2 | 851
+Franchise fees and other revenue | 22 | 20 | 10 | 31 | 49 | 132
+Advertising revenues and other services | 292 | 470 | 289 | 48 | 70 | 1,169
+Total revenues | 3,972 | 1,297 | 692 | 187 | 874 | 7,022
+
+--- TABLE 75 (8 rows) ---
+2022
+TH | BK | PLK | FHS | INTL | Total
+Sales | 2,631 | 70 | 78 | 40 | — | 2,819
+Royalties | 302 | 450 | 264 | 66 | 655 | 1,737
+Property revenues | 576 | 222 | 12 | — | 3 | 813
+Franchise fees and other revenue | 26 | 16 | 8 | 19 | 42 | 111
+Advertising revenues and other services | 266 | 438 | 257 | 13 | 51 | 1,025
+Total revenues | 3,801 | 1,196 | 619 | 138 | 751 | 6,505
+
+--- TABLE 76 (8 rows) ---
+2021
+TH | BK | PLK | FHS | INTL | Total
+Sales | 2,249 | 64 | 64 | 1 | — | 2,378
+Royalties | 278 | 435 | 247 | 2 | 599 | 1,561
+Property revenues | 556 | 221 | 13 | — | 3 | 793
+Franchise fees and other revenue | 19 | 18 | 5 | 2 | 45 | 89
+Advertising revenues and other services | 229 | 418 | 230 | — | 41 | 918
+Total revenues | 3,331 | 1,156 | 559 | 5 | 688 | 5,739
+
+--- TABLE 78 (13 rows) ---
+2023 | 2022 | 2021
+Revenues by operating segment:
+TH | 3,972 | 3,801 | 3,331
+BK | 1,297 | 1,196 | 1,156
+PLK | 692 | 619 | 559
+FHS | 187 | 138 | 5
+INTL | 874 | 751 | 688
+Total | 7,022 | 6,505 | 5,739
+Revenues by country (a):
+Canada | 3,630 | 3,484 | 3,048
+United States | 2,518 | 2,270 | 2,003
+Other | 874 | 751 | 688
+Total | 7,022 | 6,505 | 5,739
+
+--- TABLE 82 (7 rows) ---
+As of December 31,
+2023 | 2022
+By country:
+Canada | 1,545 | 1,531
+United States | 1,578 | 1,558
+Other | 41 | 25
+Total | 3,164 | 3,114
+
+--- TABLE 83 (18 rows) ---
+2023 | 2022 | 2021
+Segment income:
+TH | 958 | 925 | 845
+BK | 386 | 396 | 421
+PLK | 221 | 205 | 198
+FHS | 38 | 33 | 2
+INTL | 597 | 525 | 511
+Adjusted Operating Income | 2,200 | 2,084 | 1,977
+Franchise agreement amortization | 31 | 32 | 32
+FHS Transaction costs | 19 | 24 | 18
+Corporate restructuring and advisory fees | 38 | 46 | 16
+Impact of equity method investments (a) | 6 | 59 | 25
+Other operating expenses (income), net | 55 | 25 | 7
+Income from operations | 2,051 | 1,898 | 1,879
+Interest expense, net | 582 | 533 | 505
+Loss on early extinguishment of debt | 16 | — | 11
+Income tax (benefit) expense | ( 265 ) | ( 117 ) | 110
+Net income | 1,718 | 1,482 | 1,253
+
+--- TABLE 86 (14 rows) ---
+4.15 | Indenture, dated as of April 7, 2020, by and among 1011778 B.C. Unlimited Liability Company, as issuer, New Red Finance, Inc., as co-issuer, the guarantors from time to time party thereto and Wilmington Trust, National Association, as trustee and as collateral agent. | Incorporated by reference to Exhibit 4.15 to the Form 8-K of Registrant filed on April 7, 2020.
+4.15(a) | Form of 5.750% First Lien Senior Secured Note due 2025 (included as Exhibit A to Exhibit 4.15). | Incorporated by reference to Exhibit 4.15(a) to the Form 8-K of Registrant filed on April 7, 2020.
+4.16 | Indenture, dated as of October 5, 2020, by and among 1011778 B.C. Unlimited Liability Company, as issuer, New Red Finance, Inc., as co-issuer, the guarantors from time to time party thereto and Wilmington Trust, National Association, as trustee and collateral agent. | Incorporated by reference to Exhibit 4.16 to the Form 8-K of Registrant filed on October 13, 2020.
+4.16(a) | Form of 4.000% Second Lien Senior Secured Notes due 2030 (included as Exhibit A to Exhibit 4.16) | Incorporated by reference to Exhibit 4.16(a) to the Form 8-K of Registrant filed on October 13, 2020.
+4.17 | First Supplemental Indenture, dated as of November 2, 2020, by and among 1011778 B.C. Unlimited Liability Company, as issuer, New Red Finance, Inc., as co-issuer, the guarantors party thereto and Wilmington Trust, National Association, as trustee and collateral agent. | Incorporated by reference to Exhibit 4.18 to the Form 8-K of Registrant filed on November 2, 2020.
+4.18 | Indenture, dated as of November 9, 2020, by and among 1011778 B.C. Unlimited Liability Company, as issuer, New Red Finance, Inc., as co-issuer, the guarantors from time to time party thereto and Wilmington Trust, National Association, as trustee and collateral agent. | Incorporated by reference to Exhibit 4.18 to the Form 8-K of Registrant filed on November 9, 2020.
+4.18(a) | Form of 3.500% First Lien Senior Secured Notes due 2029 (included as Exhibit A to Exhibit 4.18) | Incorporated by reference to Exhibit 4.18(a) to the Form 8-K of Registrant filed on November 9, 2020.
+4.19 | Form of Supplemental Indenture, dated as of December 28, 2023, by and among Restaurant Brands International Limited Partnership, 1013414 B.C. Unlimited Liability Company, 1013421 B.C. Unlimited Liability Company, 1011778 B.C. Unlimited Liability Company, New Red Finance, Inc. and Wilmington Trust, national Association as trustee and collateral agent. | Incorporate by reference to Exhibit 4.19 to the Form 8-K of Registrant filed on January 4, 2024 .
+9.1 | Voting Trust Agreement, dated December 12, 2014, between Restaurant Brands International Inc., Restaurant Brands International Limited Partnership, and Computershare Trust Company of Canada. | Incorporated herein by reference to Exhibit 3.6 to the Form 8-K of Registrant filed on December 12, 2014.
+10.1* | Burger King Savings Plan, including all amendments thereto. | Incorporated herein by reference to Exhibit 10.40 to the Form S-8 of Burger King Holdings, Inc. (File No. 333-144592).
+10.2(a)* | 2011 Omnibus Incentive Plan, as amended effective December 12, 2014. | Incorporated herein by reference to Exhibit 99.4 to the Form S-8 of Registrant (File No. 333-200997).
+10.4(a)* | Amended and Restated 2012 Omnibus Incentive Plan, as amended effective December 12, 2014. | Incorporated herein by reference to Exhibit 99.2 to the Form S-8 of Registrant (File No. 333-200997).
+10.4(b)* | Form of Option Award Agreement under the Burger King Worldwide, Inc. 2012 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.25 to the Form 10-K of Burger King Worldwide, Inc. filed on February 22, 2013.
+10.4(c)* | Form of Matching Option Award Agreement under the Burger King Worldwide, Inc. 2012 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.26 to the Form 10-K of Burger King Worldwide, Inc. filed on February 22, 2013.
+
+--- TABLE 89 (20 rows) ---
+10.11(b)* | Form of Option Award Agreement under the 2014 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.11(b) to the Form 10-K of Registrant filed on March 2, 2015.
+10.11(c)* | Form of Base Matching Option Award Agreement under the 2014 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.11(c) to the Form 10-K of Registrant filed on March 2, 2015.
+10.11(d)* | Form of Additional Matching Option Award Agreement under the 2014 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.11(d) to the Form 10-K of Registrant filed on March 2, 2015.
+10.11(e)* | Form of Board Member Option Award Agreement under the 2014 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.11(e) to the Form 10-K of Registrant filed on March 2, 2015.
+10.11(f)* | Form of Board Member Restricted Stock Unit Award Agreement under the 2014 Omnibus Incentive Plan. | Incorporated herein by reference to Exhibit 10.11(f) to the Form 10-K of Registrant filed on March 2, 2015.
+10.12 | Amended and Restated Limited Partnership Agreement, dated December 31, 2023, between Restaurant Brands International Inc., 8997896 Canada Inc. and each person who is admitted as a Limited Partner in accordance with the terms of the agreement. | Filed herewith.
+10.13 | Restaurant Brands International Inc. Form of Director Indemnification Agreement. | Incorporated herein by reference to Exhibit 10.13 to the Form 10-K of Registrant filed on March 2, 2015.
+10.14(a)* | Restaurant Brands International Inc. 2023 Omnibus Incentive Plan | Incorporate herein by reference to Exhibit 99.1 to the Form S-8 of Registrant filed on August 8, 2023.
+10.14(b)* | Form of Board Member Restricted Stock Unit Award Agreement under the 2023 Omnibus Incentive Plan. | Filed herewith.
+10.14(c)* | Form of Performance Award Agreement under the 2023 Omnibus Incentive Plan. | Filed herewith.
+10.14(d)* | Form of Restricted Stock Unit Award Agreement under the 2023 Omnibus Incentive Plan. | Filed herewith.
+10.14(e)* | Form of Matching Restricted Stock Unit Award Agreement under the 2023 Omnibus Incentive Plan. | Filed herewith.
+10.17(a)* | 2012 Stock Incentive Plan, as amended effective December 12, 2014. | Incorporated herein by reference to Exhibit 99.3 to the Form S-8 of Registrant (File No. 333-200997).
+10.17(b)* | Tim Hortons Inc. Form of Nonqualified Stock Option Award Agreement under the 2012 Stock Incentive Plan (2012 Award). | Incorporated herein by reference to Exhibit 10(c) to the Form 10-Q of Tim Hortons Inc. filed on August 9, 2012.
+10.17(c)* | Tim Hortons Inc. Form of Nonqualified Stock Option Award Agreement under the 2012 Stock Incentive Plan (2013 Award). | Incorporated herein by reference to Exhibit 10(c) to the Form 10-Q of Tim Hortons Inc. filed on May 8, 2013.
+10.17(d)* | Tim Hortons Inc. Form of Nonqualified Stock Option Award Agreement under the 2012 Stock Incentive Plan (2014 Award). | Incorporated herein by reference to Exhibit 10(c) to the Form 10-Q of Tim Hortons Inc. filed on August 6, 2014.
+10.22(a)* | Employment and Post-Covenants Agreement dated as of February 3, 2015 between Restaurant Brands International Inc. and Joshua Kobza. | Incorporated herein by reference to Exhibit 10.22 to the Form 10-Q of Registrant filed on May 5, 2015.
+10.22(b)* | Amendment dated January 23, 2019 to Employment and Post-Covenants Agreement dated as of February 9, 2015 between Restaurant Brands International Inc. and Joshua Kobza. | Incorporated herein by reference to Exhibit 10.59 to the Form 10-Q of Registrant filed on April 29, 2019.
+10.22(c)* | Second Amendment dated March 1, 2023 to Employment and Post-Employment Covenants Agreement dated as of February 9, 2015 between Restaurant Brands International Inc. and Joshua Kobza. | Filed herewith.
+10.23(a)* | Employment and Post-Covenants Agreement dated as of February 3, 2015 between Burger King Corporation and Joshua Kobza. | Incorporated herein by reference to Exhibit 10.23 to the Form 10-Q of Registrant filed on May 5, 2015.
+
+--- TABLE 92 (20 rows) ---
+10.63* | Amended and Restated Performance Award Agreement dated as of May 17, 2019 by and between Restaurant Brands International Inc. and Daniel Schwartz. | Incorporated herein by reference to Exhibit 10.63 to the Form 10-Q of Registrant filed on August 2, 2019.
+10.64* | Form of Amended and Restated Base Matching Restricted Stock Unit Award Agreement dated as of May 17, 2019 by and between Restaurant Brands International Inc. and Daniel Schwartz. | Incorporated herein by reference to Exhibit 10.64 to the Form 10-Q of Registrant filed on August 2, 2019.
+10.65* | Form of Amended and Restated Additional Matching Restricted Stock Unit Award Agreement dated as of May 17, 2019 by and between Restaurant Brands International Inc. and Daniel Schwartz. | Incorporated herein by reference to Exhibit 10.65 to the Form 10-Q of Registrant filed on August 2, 2019.
+10.77* | Offer Letter dated February 26, 2021 between The TDL Group Corp. and Axel Schwan. | Incorporated herein by reference to Exhibit 10.77 to the Form 10-Q of Registrant filed on April 30, 2021.
+10.78* | Tax Equalization Agreement dated December 21, 2020 between Popeyes Louisiana Kitchen, Inc. and Sami Siddiqui. | Incorporated herein by reference to Exhibit 10.78 to the Form 10-Q of Registrant filed on April 30, 2021.
+10.80* | Offer Letter dated December 8, 2020 among Burger King Europe GmbH, PLK Europe GmbH, and Tim Hortons Restaurants International GmbH and David Shear. | Incorporated herein by reference to Exhibit 10.80 to the Form 10-Q of Registrant filed on May 3, 2022.
+10.81* | Tax Equalization Agreement dated April 30, 2021 between Burger King Europe GmbH and David Shear. | Incorporated here by reference to Exhibit 10.81 to the Form 10-Q of Registrant filed on May 3, 2022.
+10.82 | Stock Purchase Agreement, dated November 15, 2022, between Restaurant Brands International Inc. and Lodgepole 231 LLC | Incorporated here by reference to Exhibit 10.82 to the Form 8-K of Registrant filed on November 16, 2022.
+10.83* | Offer Letter, dated November 15, 2022, between J. Patrick Doyle and Restaurant Brands International US Services LLC | Incorporated here by reference to Exhibit 10.83 to the Form 8-K of Registrant filed on November 16, 2022.
+10.84* | Form of Options Award Agreement for J. Patrick Doyle. | Incorporated here by reference to Exhibit 10.84 to the Form 8-K of Registrant filed on November 16, 2022.
+10.85* | Form of Restricted Stock Unit Award Agreement for J. Patrick Doyle | Incorporated here by reference to Exhibit 10.85 to the Form 8-K of Registrant filed on November 16, 2022.
+10.86* | Form of Performance Award Agreement | Incorporated here by reference to Exhibit 10.86 to the Form 8-K of Registrant filed on November 16, 2022.
+10.87(a)* | Agreement dated February 13, 2023 terminating Employment Agreements between Jose E. Cil and each of Restaurant Brands International Inc. and The TDL Group Corp. | Incorporated here by reference to Exhibit 10.87(a) to the Form 10-K of Registrant filed on February 22, 2023.
+10.87(b)* | Amendment dated February 13, 2023 to Employment Agreement between Burger King Company LLC and Jose E. Cil | Incorporated here by reference to Exhibit 10.87(b) to the Form 10-K of Registrant filed on February 22, 2023.
+10.87(c)* | Separation Agreement dated February 13, 2023 between Burger King Company LLC and Jose E. Cil. | Incorporated here by reference to Exhibit 10.87(c) to the Form 10-K of Registrant filed on February 22, 2023.
+21.1 | List of Subsidiaries of the Registrant. | Filed herewith.
+23.1 | Consent of KPMG LLP. | Filed herewith.
+31.1 | Certification of Chief Executive Officer of Restaurant Brands International Inc. pursuant to Section 302 of the Sarbanes-Oxley Act of 2002. | Filed herewith.
+31.2 | Certification of Chief Financial Officer of Restaurant Brands International Inc. pursuant to Section 302 of the Sarbanes-Oxley Act of 2002. | Filed herewith.
+32.1 | Certification of Chief Executive Officer of Restaurant Brands International Inc. pursuant to Section 906 of the Sarbanes-Oxley Act of 2002. | Furnished herewith.

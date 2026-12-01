@@ -1,0 +1,40 @@
+KDDI CORPORATION (TSE: 9433.T / OTCMKTS: KDDIY) — CHART INDEX
+Generated: 2026-11-30 | Resolution: 300 DPI | Font: Calibri
+Total Generated Charts: 23
+========================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Section: Page 1 / Market Performance | 2831x1389px (281.8 KB) | Source: Yahoo Finance (yfinance) as of 2026-11-27 close & Analyst Estimates
+02. chart_02_revenue_growth.png | Section: Financial Analysis | 2615x1449px (232.3 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+03. chart_03_revenue_by_product_stacked_area.png | Section: Revenue Model / Core Priority | 2614x1508px (176.4 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+04. chart_05_new_3segment_momentum.png | Section: Company 101 / Segment Pivot | 2788x1458px (179.6 KB) | Source: KDDI FY2026 Yuho (filed 2026-06-25) & H1 FY2027 Presentation (2026-11-06)
+05. chart_06_business_growth_subverticals.png | Section: Products & Services | 3029x1389px (184.5 KB) | Source: KDDI FY2026 Yuho (filed 2026-06-25) & H1 FY2027 Presentation (2026-11-06)
+06. chart_07_personal_growth_subverticals.png | Section: Products & Services | 3053x1389px (169.4 KB) | Source: KDDI FY2026 Yuho (filed 2026-06-25) & H1 FY2027 Presentation (2026-11-06)
+07. chart_08_mobile_kpis_subs_churn.png | Section: Customers & GTM | 2822x1427px (256.7 KB) | Source: KDDI FY2026 Yuho (filed 2026-06-25) & H1 FY2027 Presentation (2026-11-06)
+08. chart_09_lawson_jv_economics.png | Section: Strategic Pillars / Lawson JV | 3366x1389px (196.8 KB) | Source: KDDI FY2026 Yuho (filed 2026-06-25) & H1 FY2027 Presentation (2026-11-06)
+09. chart_10_profitability_margins.png | Section: Financial Analysis | 2981x1419px (228.1 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+10. chart_11_ebitda_and_operating_income.png | Section: Financial Analysis | 2902x1419px (165.7 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+11. chart_12_fcf_capex_leases.png | Section: Cash Flow & Capital Intensity | 2943x1419px (152.4 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+12. chart_13_nonfin_vs_aufh_balance_sheet.png | Section: Balance Sheet & EV Bridge | 3126x1449px (235.6 KB) | Source: KDDI FY2026 Yuho (filed 2026-06-25) & H1 FY2027 Presentation (2026-11-06)
+13. chart_14_bear_base_bull_scenarios.png | Section: Scenario Analysis | 2781x1458px (346.2 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+14. chart_15_dividends_and_buybacks.png | Section: Capital Allocation | 2975x1419px (225.5 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+15. chart_16_eps_and_share_reduction.png | Section: Financial Analysis | 3087x1419px (226.2 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+16. chart_17_tam_market_opportunity.png | Section: Industry & TAM | 2929x1389px (225.2 KB) | Source: IMARC Group / Analyst [ASSUMPTION]
+17. chart_18_market_structure_and_ownership.png | Section: Competitive & Governance | 2853x1458px (261.7 KB) | Source: MMD Institute / FY26 Yuho
+18. chart_26_debt_maturity_schedule.png | Section: Credit & Balance Sheet | 2968x1389px (180.0 KB) | Source: FY26 Yuho Note 31
+19. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation / Core Priority | 3059x1567px (269.5 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+20. chart_29_dcf_value_bridge_waterfall.png | Section: Valuation / DCF Bridge | 3022x1449px (182.3 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+21. chart_31_peer_multiples_comparison.png | Section: Valuation / Trading Comps | 2839x1551px (229.8 KB) | Source: Yahoo Finance (yfinance) as of 2026-11-27 close & Analyst Estimates
+22. chart_32_valuation_football_field.png | Section: Valuation / Core Priority | 3023x1449px (277.8 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+23. chart_33_scenario_target_prices.png | Section: Valuation / Scenarios | 2719x1359px (197.1 KB) | Source: KDDI IFRS Filings (FY24A-H1 FY27A) & Analyst Financial Model [ASSUMPTION] as of 2026-11-30
+
+========================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- chart_04_revenue_by_geography_stacked_bar.png: OMITTED per KDDI FY2026 Annual Securities Report
+  ('Yukashoken-Hokokusho', filed 2026-06-25, Note 4(5) 'Information by region', p. 147), which
+  explicitly omits geographic revenue disaggregation under IFRS 8 because external revenue in Japan
+  accounts for the vast majority of consolidated revenue. Overseas Connectivity DC (Telehouse) revenue
+  (¥57.7B in H1 FY27, +18.2% YoY) is instead visualized accurately in chart_06_business_growth_subverticals.png.
+- chart_19 / chart_20 (SaaS Customer Cohorts / ARR / NDR): OMITTED — not applicable/disclosed for
+  integrated telecom carrier reporting.
+- chart_35 (Sell-Side Street Target Distribution): OMITTED — no institutional consensus feed connected.

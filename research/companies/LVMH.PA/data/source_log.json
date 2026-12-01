@@ -1,0 +1,83 @@
+{
+  "ticker": "LVMH.PA",
+  "exchange_ticker": "MC.PA",
+  "company_name": "LVMH Moët Hennessy Louis Vuitton SE",
+  "reporting_standard": "IFRS",
+  "reporting_currency": "EUR",
+  "trading_currency": "EUR",
+  "sec_filer": false,
+  "report_date": "2026-11-30",
+  "market_as_of_date": "2026-11-27",
+  "primary_sources": [
+    {
+      "id": "LVMH_FY25_FD",
+      "title": "LVMH Financial Documents — Fiscal Year Ended December 31, 2025 (Condensed Consolidated Financial Statements & Notes)",
+      "date": "2026-01-27",
+      "url": "https://assets.main.pro2.maf.media-server.com/d468eefc816c4023a2e9f62749613b98/Financial_documents_-_December_31_2025.pdf",
+      "data_extracted": "Audited FY2023-FY2025 Consolidated IS, BS, CF, SOCIE, Notes 7 (Leases), 15 (Cash/WC/CapEx), 16 (Shares/Dividends), 17 (Bonus Share Plans/SBC), 18 (Minority Interests/Diageo/DFS), 19 (Gross & Net Financial Debt), 21 (Purchase Commitments for Minority Interests), 24 (Business Group & Geographic Breakdown), 25 (Other Operating Items), 26 (Financial Result), 27 (Income Taxes & French Surtax), 28 (EPS & Diluted Shares)"
+    },
+    {
+      "id": "LVMH_FY25_PR",
+      "title": "LVMH 2025 Full-Year Results Press Release ('Solid performance in a disrupted global economic and geopolitical environment')",
+      "date": "2026-01-27",
+      "url": "https://www.lvmh.com/en/publications/solid-performance-in-a-disrupted-global-economic-and-geopolitical-environment",
+      "data_extracted": "FY2025 headline financial highlights, quarterly revenue by business group (FY24-FY25), organic growth, strategic highlights, LIFE 360 ESG metrics, dividend €13.00/sh"
+    },
+    {
+      "id": "LVMH_URD25",
+      "title": "LVMH 2025 Universal Registration Document (URD)",
+      "date": "2026-04-01",
+      "url": "https://urd.lvmh.com/en/2025",
+      "data_extracted": "Arnault family group shareholding (49.77% capital / 65.89% voting rights as of Dec 31, 2025), corporate governance, store footprint (6,280+ stores), workforce (211,000+ employees)"
+    },
+    {
+      "id": "LVMH_H126_PR",
+      "title": "LVMH 2026 First-Half Results Press Release & Condensed Consolidated Financial Statements ('Accelerating growth in the second quarter — Solid first-half results')",
+      "date": "2026-07-27",
+      "url": "https://ml-eu.globenewswire.com/Resource/Download/3d09f3a7-7d32-4080-bc06-531c67727433",
+      "data_extracted": "H1 2026 & H1 2025 Consolidated IS, BS (June 30, 2026), CF, SOCIE, segment revenue & PRO, diluted shares (494.96M), Net Financial Debt (€8,245M), Operating FCF (€4,100M), DFS & Marc Jacobs divestitures, €5.50 interim dividend"
+    },
+    {
+      "id": "LVMH_Q326_PR",
+      "title": "LVMH Third-Quarter & Nine-Month 2026 Revenue Release ('Continued growth in the third quarter of 2026')",
+      "date": "2026-10-12",
+      "url": "https://www.lvmh.com/en/publications/continued-growth-in-the-third-quarter-of-2026",
+      "data_extracted": "Q3 2026 (€18,504M, +1% organic) & 9M 2026 (€57,148M, +2% organic) revenue by business group, China fashion slowdown vs. US/Europe/Japan resilience, completion of Marc Jacobs sale (Sept 1, 2026) and majority of DFS businesses"
+    },
+    {
+      "id": "LVMH_KEY_FIGS",
+      "title": "LVMH Investor Relations — Key Figures & Governance",
+      "date": "2026-11-30",
+      "url": "https://www.lvmh.com/en/investors/key-figures",
+      "data_extracted": "Historical 2021-2025 revenue/PRO, Champagne & Cognac bottle volumes, Executive Committee & Board of Directors bios"
+    },
+    {
+      "id": "YF_MARKET_DATA",
+      "title": "Yahoo Finance (yfinance) Live Market Prices, FX & Benchmark Indices",
+      "date": "2026-11-27",
+      "url": "https://finance.yahoo.com/quote/MC.PA",
+      "data_extracted": "MC.PA close €400.95 (52W range €375.65-€643.80), EURUSD=X 1.0972, EURCHF=X 0.9155, EURHKD=X 8.5962, EURGBP=X 0.8369, EURJPY=X 174.72, ^FCHI, ^STOXX, 5Y monthly & 2Y weekly beta regressions, luxury peer closing prices"
+    },
+    {
+      "id": "BUND_OAT_RATES",
+      "title": "World Government Bonds / Deutsche Bundesbank / Trading Economics — German 10Y Bund & French 10Y OAT Yields",
+      "date": "2026-11-27",
+      "url": "https://www.worldgovernmentbonds.com/spread/france-10-years-vs-germany-10-years/",
+      "data_extracted": "Germany 10Y Bund yield 3.27% (3.268%), France 10Y OAT yield 4.71% (4.705%), OAT-Bund spread 143.7 bps"
+    },
+    {
+      "id": "BAIN_ALTAGAMMA_2026",
+      "title": "Bain & Company / Fondazione Altagamma Luxury Goods Worldwide Market Study (Fall 2026)",
+      "date": "2026-11-20",
+      "url": "https://worthbury.com/magazine/briefing/bain-altagamma-luxury-market-2035-forecast/",
+      "data_extracted": "Total luxury market €1.44T (2025) / €1.52T (2026E) / €2.6T (2035E); Personal Luxury Goods €358B (2025) / €367B (2026E); luxury consumer base 315M PLG / 450M total"
+    },
+    {
+      "id": "PEER_FILINGS",
+      "title": "Luxury Peer Primary Filings (Hermès FY25 PR, Richemont FY26 AR, Ferrari FY25 20-F, Kering FY25/H1-26 PR, Prada FY25 PR, Moncler FY25 AR, EssilorLuxottica FY25/H1-26 PR)",
+      "date": "2026-11-27",
+      "url": "https://finance.hermes.com",
+      "data_extracted": "Peer revenue, EBITDA, EBIT, net income, gross debt, cash, shares for Comparable Companies tab"
+    }
+  ]
+}

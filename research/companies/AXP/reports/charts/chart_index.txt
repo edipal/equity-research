@@ -1,0 +1,90 @@
+AMERICAN EXPRESS COMPANY (NYSE: AXP) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Generated Charts: 20
+==========================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+          Title : AXP 24-Month Stock Price Performance vs. S&P 500
+          Source: Yahoo Finance (yfinance) daily closes through 2026-11-27; internal draft model target.
+
+Figure 02 | chart_02_total_revenue_trajectory.png
+          Title : Total Revenues Net of Interest Expense & YoY Growth
+          Source: AXP FY2024/FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+          Title : Disaggregated Revenue Mix (Stacked Area)
+          Source: AXP FY2024/FY2025 Form 10-K, Q3 2026 Form 10-Q, internal draft model [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+          Title : Revenue by Geography (Stacked Bar)
+          Source: AXP FY2024/FY2025 Form 10-K Geographic Footnote, internal draft model [ASSUMPTION].
+
+Figure 05 | chart_05_segment_revenue_mix.png
+          Title : Revenue by Operating Segment (USCS, CS, ICS, GMNS)
+          Source: AXP FY2024/FY2025 Form 10-K Note 23, Q3 2026 Statistical Tables, internal draft model [ASSUMPTION].
+
+Figure 06 | chart_06_billed_business_and_discount_rate.png
+          Title : Proprietary Billed Business & Average Discount Rate
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 07 | chart_07_net_card_fees_subscription_engine.png
+          Title : Net Card Fees & Average Fee Per Proprietary Card
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 08 | chart_08_net_interest_income_and_yield.png
+          Title : Net Interest Income & Net Interest Yield
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 09 | chart_09_vce_and_opex_ratios.png
+          Title : VCE, Marketing & Operating Expense Ratios
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 10 | chart_10_credit_quality_provisions_nco.png
+          Title : Credit Quality: Provisions, ACL Reserve Ratio & NCO Rate
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, Nov 16 2026 8-K, internal draft model [ASSUMPTION].
+
+Figure 11 | chart_11_gaap_net_income_and_eps.png
+          Title : GAAP Net Income & Diluted EPS Trajectory
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION]. FY26E GAAP EPS $18.48 ($17.74 Adj.).
+
+Figure 12 | chart_12_card_balances_and_deposit_funding.png
+          Title : Gross Card Balances vs. Customer Deposits & Funding Ratio
+          Source: AXP FY2023–FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 13 | chart_13_cet1_capital_and_rwa.png
+          Title : Basel III Risk-Weighted Assets & CET1 Capital Ratio
+          Source: AXP FY2025 10-K Table 25, Q3 2026 10-Q Table 21, internal draft model [ASSUMPTION].
+
+Figure 14 | chart_14_roce_rotce_and_tbvps.png
+          Title : ROCE, ROTCE & Tangible Book Value Per Share
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 15 | chart_15_excess_capital_return_bridge.png
+          Title : Shareholder Capital Returns & Diluted Share Count
+          Source: AXP FY2024/FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+
+Figure 16 | chart_16_scenario_comparison_eps_rev.png
+          Title : Bear / Base / Bull Scenario EPS & Implied Valuation
+          Source: Internal draft model (AXP_Financial_Model_2026-11-30.xlsx, Scenarios & Valuation Summary tabs).
+
+Figure 17 | chart_17_peer_forward_pe_comparison.png
+          Title : Comparable Companies Forward P/E Multiples
+          Source: Yahoo Finance (yfinance) as of 2026-11-27; AXP based on FY2027E GAAP EPS ($19.68) [ASSUMPTION].
+
+Figure 18 | chart_18_peer_pb_vs_roe_scatter.png
+          Title : Peer P/B vs. ROE Valuation Regression Map
+          Source: Yahoo Finance (yfinance) as of 2026-11-27 (V/MA excluded as asset-light P/B outliers); AXP internal draft model.
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png
+          Title : Excess-Capital Equity DDM 2-Way Sensitivity Heatmap (Ke vs. g)
+          Source: Internal draft model (AXP_Financial_Model_2026-11-30.xlsx, DCF!B68:F72 live formulas).
+
+Figure 20 | chart_32_valuation_football_field.png
+          Title : Valuation Football Field Summary
+          Source: Internal draft model (AXP_Financial_Model_2026-11-30.xlsx, Valuation Summary tab); NYSE close 2026-11-27.
+
+==========================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- Customer cohort LTV/CAC retention curves and private funding rounds are not disclosed in AXP's
+  SEC Form 10-K/10-Q filings and are therefore omitted rather than fabricated.
+- Industrial EV/EBITDA & unlevered WACC charts are intentionally omitted because American Express
+  is a regulated U.S. Bank Holding Company valued strictly on Equity DDM, Forward P/E, P/TBV, and Residual Income.

@@ -1,0 +1,34 @@
+THE HERSHEY COMPANY (NYSE: HSY) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+All financial/valuation series extracted directly from HSY_Financial_Model_2026-11-30.xlsx (data_only=True).
+===============================================================================================
+
+GENERATED CHARTS (23 CHARTS):
+01. chart_01_stock_price_performance.png | Figure 1 - Stock Price Performance (24M vs. Benchmarks) | Section: Page 1 Summary | Source: Yahoo Finance (2026-11-27) | 2608x1416px (461 KB)
+02. chart_02_revenue_and_growth.png | Figure 2 - Consolidated Revenue & YoY Growth | Section: Financial Analysis | Source: SEC 10-K & Model | 2669x1474px (317 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Segment (Stacked Area) [CORE] | Section: Financial Analysis | Source: SEC 10-K Note 13 & Model | 2670x1532px (213 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Stacked Bar) [CORE] | Section: Financial Analysis | Source: SEC 10-K Note 13 & Model | 2808x1532px (213 KB)
+05. chart_05_cocoa_futures_and_margin_cycle.png | Figure 5 - Cocoa Futures Cycle vs. Gross Margin Recovery | Section: Investment Thesis | Source: Yahoo Finance CC=F & HSY Filings | 2730x1474px (361 KB)
+06. chart_08_segment_margin_evolution.png | Figure 6 - Segment Operating Margin Comparison | Section: Company 101 | Source: SEC 10-K / Q3 10-Q Note 13 | 2669x1444px (178 KB)
+07. chart_10_gross_margin_gaap_vs_nongaap.png | Figure 7 - GAAP vs Non-GAAP Gross Margin | Section: Financial Analysis | Source: SEC Filings & Model | 2670x1474px (293 KB)
+08. chart_11_ebit_and_ebitda_margins.png | Figure 8 - EBIT & EBITDA Margin Evolution | Section: Financial Analysis | Source: SEC 10-K & Model | 2670x1444px (300 KB)
+09. chart_12_free_cash_flow_and_capex.png | Figure 9 - CFO, CapEx & Levered Free Cash Flow | Section: Financial Analysis | Source: SEC 10-K & Model | 2701x1474px (216 KB)
+10. chart_13_eps_and_dividend_growth.png | Figure 10 - GAAP/Non-GAAP EPS & Dividends | Section: Financial Analysis | Source: SEC Filings & Model | 2693x1474px (234 KB)
+11. chart_14_scenario_revenue_and_ebitda.png | Figure 11 - Bear/Base/Bull Revenue & EBITDA Scenarios | Section: Scenario Analysis | Source: Model Scenarios Tab | 3031x1445px (304 KB)
+12. chart_15_tam_and_sam_sizing.png | Figure 12 - TAM / SAM Market Opportunity | Section: Market Opportunity | Source: Internal Estimates & Q3 10-Q | 2698x1415px (252 KB)
+13. chart_16_competitive_positioning_matrix.png | Figure 13 - Competitive Positioning Scatter | Section: Competitive Landscape | Source: Yahoo Finance & Q3 10-Q | 2603x1532px (192 KB)
+14. chart_18_peer_margin_benchmarking.png | Figure 14 - Peer Margin Benchmarking | Section: Competitive Landscape | Source: Yahoo Finance & Q3 10-Q | 2730x1474px (173 KB)
+15. chart_25_working_capital_cycle.png | Figure 15 - Working Capital Cycle (DSO/DIO/DPO) | Section: Financial Analysis | Source: SEC 10-K & Model | 2670x1444px (226 KB)
+16. chart_26_debt_maturity_profile.png | Figure 16 - Debt Maturity Profile (2027-2050) | Section: Financial Analysis | Source: Q3 2026 10-Q Note 4 | 2730x1415px (192 KB)
+17. chart_27_voting_vs_economic_ownership.png | Figure 17 - Dual-Class Governance & Voting Control | Section: Management & Governance | Source: 2026 DEF 14A | 2494x1357px (183 KB)
+18. chart_28_dcf_sensitivity_heatmap.png | Figure 18 - DCF 5x5 Sensitivity Heatmap [CORE] | Section: Valuation Analysis | Source: Model DCF Tab | 2451x1590px (261 KB)
+19. chart_29_dcf_value_bridge_waterfall.png | Figure 19 - DCF Value Bridge Waterfall | Section: Valuation Analysis | Source: Model DCF Tab | 2730x1474px (203 KB)
+20. chart_30_comps_multiple_vs_margin.png | Figure 20 - Comps EV/EBITDA vs EBITDA Margin Scatter | Section: Valuation Analysis | Source: Model Comps Tab | 2603x1474px (175 KB)
+21. chart_31_peer_multiples_comparison.png | Figure 21 - Peer EV/EBITDA & Forward P/E Multiples | Section: Valuation Analysis | Source: Model Comps Tab | 3090x1505px (193 KB)
+22. chart_32_valuation_football_field.png | Figure 22 - Valuation Football Field [CORE] | Section: Valuation Analysis | Source: Model Valuation Summary Tab | 2928x1474px (223 KB)
+23. chart_33_scenario_implied_prices.png | Figure 23 - Bear/Base/Bull Implied Share Prices | Section: Valuation Analysis | Source: Model Valuation Summary Tab | 2609x1415px (189 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort / Unit Economics / LTV-CAC / NDR charts: Omitted — HSY is a wholesale CPG confectionery & snacking manufacturer; customer-level cohorts and subscription unit economics are not applicable or disclosed in SEC filings.
+- Detailed Sub-Brand Revenue Breakdown (e.g., Reese's vs. Kisses vs. Kit Kat exact dollars): Omitted — HSY discloses revenue only by 3 reportable segments (NA Confectionery, NA Salty Snacks, International) and 2 geographies (U.S., All Other Countries) per ASC 280.
+- Wall Street Consensus Target Price Distribution: Omitted — proprietary consensus feed (FactSet/Bloomberg) not connected.

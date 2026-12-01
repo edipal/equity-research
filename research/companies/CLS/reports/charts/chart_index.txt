@@ -1,0 +1,36 @@
+CELESTICA INC. (NYSE: CLS) — INSTITUTIONAL CHART INDEX (TASK 4)
+Date: 2026-11-30 | Resolution: 300 DPI PNG | All values verified against CLS_Financial_Model_2026-11-30.xlsx
+===============================================================================================
+Total Generated Charts: 25
+
+ 1. chart_01_stock_price_performance.png           | Page 1 / Executive Summary         | 2727x1478 (350.9 KB) | yfinance daily prices (2024-11-30 to 2026-11-30)
+ 2. chart_02_revenue_and_growth_trajectory.png     | Financial Analysis                 | 2729x1508 (295.0 KB) | Income Statement tab (FY22A-FY31E)
+ 3. chart_03_revenue_by_product_stacked_area.png   | Financial Analysis [CORE PRIORITY] | 2729x1567 (247.3 KB) | Revenue Model tab (FY22A-FY31E)
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis [CORE PRIORITY] | 2729x1567 (202.4 KB) | Revenue Model tab (FY22A-FY31E)
+ 5. chart_05_hps_vs_non_hps_mix.png                | Company 101 / Products             | 2729x1478 (238.1 KB) | Revenue Model tab (HPS memo)
+ 6. chart_06_quarterly_momentum_2025_2026.png      | Financial Analysis                 | 2730x1477 (265.3 KB) | Q1-Q3 2026 10-Qs & Q4 26 guidance
+ 7. chart_07_customer_concentration_risk.png       | Customers & Risks                  | 2773x1477 (234.4 KB) | 10-K Note 21 & Q3 2026 10-Q Note 3
+ 8. chart_08_segment_margin_evolution.png          | Financial Analysis                 | 2731x1447 (307.4 KB) | Revenue Model tab (Segment Margins)
+ 9. chart_09_gaap_vs_nongaap_trs_bridge.png        | Financial Analysis / Accounting Quality | 2729x1477 (161.3 KB) | Income Statement tab (GAAP/Non-GAAP bridge)
+10. chart_10_gross_and_ebitda_margins.png          | Financial Analysis                 | 2731x1449 (269.8 KB) | Income Statement tab (Margins)
+11. chart_11_eps_growth_trajectory.png             | Financial Analysis                 | 2729x1477 (193.0 KB) | Income Statement tab (GAAP & Non-GAAP EPS)
+12. chart_12_free_cash_flow_and_capex.png          | Financial Analysis / Cash Flow     | 2729x1508 (212.9 KB) | Cash Flow Statement tab (FY22A-FY31E)
+13. chart_13_working_capital_and_deposits.png      | Working Capital & Risks            | 2729x1478 (239.4 KB) | 10-K/10-Q Notes 4, 5, 7 (Deposits & A/R Factoring)
+14. chart_14_scenario_revenue_and_margin.png       | Scenario Analysis                  | 2729x1508 (258.2 KB) | Scenarios tab (Bear/Base/Bull)
+15. chart_15_balance_sheet_liquidity_and_roic.png  | Balance Sheet & Capital Efficiency | 2849x1418 (192.0 KB) | Balance Sheet tab & Oct 27 8-K Ex 99.1
+16. chart_16_ai_tam_and_switch_share.png           | Industry & Market Opportunity      | 2839x1418 (242.2 KB) | Oct 27, 2026 Investor Day disclosures
+17. chart_17_competitive_positioning_matrix.png    | Competitive Landscape              | 2692x1567 (241.0 KB) | Comparable Companies tab
+18. chart_18_working_capital_cycle.png             | Working Capital Analysis           | 2730x1447 (293.9 KB) | Balance Sheet tab (DSO/DIO/DPO/CCC)
+19. chart_19_debt_and_liquidity_profile.png        | Balance Sheet & Credit             | 2669x1358 (158.4 KB) | Q3 2026 10-Q Note 8
+20. chart_28_dcf_sensitivity_heatmap.png           | Valuation [CORE PRIORITY]          | 2331x1625 (271.0 KB) | DCF tab 5x5 live sensitivity
+21. chart_29_dcf_value_bridge_waterfall.png        | Valuation / DCF Bridge             | 2729x1507 (173.5 KB) | DCF tab Equity Bridge
+22. chart_30_comps_growth_vs_multiple.png          | Valuation / Trading Comps          | 2730x1508 (228.9 KB) | Comparable Companies tab
+23. chart_31_peer_multiples_comparison.png         | Valuation / Trading Comps          | 2911x1508 (233.2 KB) | Comparable Companies tab
+24. chart_32_valuation_football_field.png          | Valuation Summary [CORE PRIORITY]  | 2768x1567 (252.9 KB) | Valuation Summary tab
+25. chart_33_scenario_implied_prices.png           | Valuation & Risk/Reward            | 2669x1447 (189.7 KB) | Valuation Summary tab
+
+Omitted Optional Catalog Charts (No-Fabrication Rule — Not Disclosed in Primary SEC Filings):
+- Customer Cohort Retention / ARR / NDR (not applicable; CLS is hardware ODM/EMS, not SaaS).
+- Private Venture Funding Rounds (publicly listed on NYSE/TSX since 1998).
+- Individual Country Breakdown <10% of Revenue (SEC 10-K Note 21 reports countries >=10%: Thailand, U.S., Malaysia; others grouped as Rest of World).
+- Unverified Third-Party Sell-Side Target Distribution (omitted to avoid unsourced consensus aggregation).

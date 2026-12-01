@@ -1,0 +1,143 @@
+NESTLÉ S.A. (SIX: NESN.SW / OTC: NSRGF) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+============================================================================
+
+GENERATED CHARTS (22 total):
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - Nestlé 24M Share Price Performance vs. SMI & L'Oréal
+    Section: Page 1 Summary
+    Source:  Yahoo Finance (2026-11-27)
+    Specs:   2609x1325 px (434.1 KB, 300 DPI)
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Revenue & Reported Growth (FY22A-FY30E)
+    Section: Financial Performance
+    Source:  Income Statement tab
+    Specs:   2667x1444 px (223.2 KB, 300 DPI)
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Product Category (Stacked Area)
+    Section: Financial Performance (Core Priority)
+    Source:  Revenue Model tab
+    Specs:   2670x1504 px (155.5 KB, 300 DPI)
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar)
+    Section: Financial Performance (Core Priority)
+    Source:  Revenue Model tab
+    Specs:   2670x1504 px (166.1 KB, 300 DPI)
+
+05. chart_05_developed_vs_emerging_mix.png
+    Title:   Figure 5 - Developed vs. Emerging Markets Mix
+    Section: Company 101 & Growth
+    Source:  Revenue Model tab
+    Specs:   2668x1385 px (207.3 KB, 300 DPI)
+
+06. chart_06_rig_pricing_inflection.png
+    Title:   Figure 6 - Sequential RIG vs. Pricing Inflection (FY24A-Q3 26A)
+    Section: Thesis & Operations
+    Source:  FY25/H1 26/9M 26 Filings
+    Specs:   2714x1444 px (221.0 KB, 300 DPI)
+
+07. chart_07_operating_segment_utop_margins.png
+    Title:   Figure 7 - Product & Segment UTOP Margins (FY25A vs H1 26A)
+    Section: Company 101 & Operations
+    Source:  2025 Restatements & H1 26
+    Specs:   2735x1475 px (224.6 KB, 300 DPI)
+
+08. chart_08_gross_and_utop_margin_trajectory.png
+    Title:   Figure 8 - Gross, UTOP & IFRS EBIT Margin Trajectory
+    Section: Financial Performance
+    Source:  Income Statement tab
+    Specs:   2670x1681 px (342.1 KB, 300 DPI)
+
+09. chart_09_marketing_reinvestment_and_efficiency.png
+    Title:   Figure 9 - Fuel for Growth Savings vs. Marketing Reinvestment
+    Section: Thesis & Projections
+    Source:  FY25/H1 26 Reports & Model
+    Specs:   2610x1386 px (228.4 KB, 300 DPI)
+
+10. chart_10_ebitda_and_margin_progression.png
+    Title:   Figure 10 - Adjusted Operating vs. IFRS EBITDA
+    Section: Financial Performance
+    Source:  Income Statement tab
+    Specs:   2668x1444 px (239.3 KB, 300 DPI)
+
+11. chart_11_eps_ifrs_vs_underlying.png
+    Title:   Figure 11 - Underlying EPS, IFRS EPS & CHF Dividend
+    Section: Financial Performance
+    Source:  Income Statement tab
+    Specs:   2669x1445 px (175.7 KB, 300 DPI)
+
+12. chart_12_free_cash_flow_and_conversion.png
+    Title:   Figure 12 - Free Cash Flow, CapEx & Dividend Coverage
+    Section: Cash Flow Analysis
+    Source:  Cash Flow Statement tab
+    Specs:   2669x1445 px (155.5 KB, 300 DPI)
+
+13. chart_13_deleveraging_and_net_debt_bridge.png
+    Title:   Figure 13 - Balance Sheet Deleveraging & Leverage Ratio
+    Section: Balance Sheet & Credit
+    Source:  Balance Sheet tab
+    Specs:   2729x1444 px (268.1 KB, 300 DPI)
+
+14. chart_14_working_capital_efficiency.png
+    Title:   Figure 14 - Working Capital Efficiency (DSO/DIO/DPO/CCC)
+    Section: Balance Sheet & Cash Flow
+    Source:  Balance Sheet tab
+    Specs:   2669x1386 px (201.7 KB, 300 DPI)
+
+15. chart_15_scenario_comparison_rev_ebit_fcf.png
+    Title:   Figure 15 - Bear / Base / Bull Scenario Analysis
+    Section: Scenario Analysis
+    Source:  Scenarios & Valuation Summary
+    Specs:   2730x1415 px (275.1 KB, 300 DPI)
+
+16. chart_16_loreal_stake_mtm_vs_book.png
+    Title:   Figure 16 - L'Oréal 20.2% Stake MTM vs. Book Value
+    Section: Valuation & L'Oréal Bridge
+    Source:  DCF tab & FY25 Note 14.1
+    Specs:   2611x1385 px (229.8 KB, 300 DPI)
+
+17. chart_17_sotp_value_breakdown.png
+    Title:   Figure 17 - Sum-of-the-Parts (SOTP) Valuation Waterfall
+    Section: Valuation Analysis
+    Source:  Valuation Summary tab
+    Specs:   2789x1474 px (187.5 KB, 300 DPI)
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 - Perpetuity DCF 5x5 Sensitivity Heatmap
+    Section: Valuation Analysis (Core Priority)
+    Source:  DCF tab
+    Specs:   2379x1564 px (233.5 KB, 300 DPI)
+
+19. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 29 - DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Source:  DCF tab
+    Specs:   2729x1444 px (180.1 KB, 300 DPI)
+
+20. chart_30_comps_growth_vs_multiple_scatter.png
+    Title:   Figure 30 - Global Staples Growth vs. EV/EBITDA Scatter
+    Section: Relative Valuation
+    Source:  Comparable Companies tab
+    Specs:   2648x1504 px (263.4 KB, 300 DPI)
+
+21. chart_31_peer_multiples_comparison.png
+    Title:   Figure 31 - Peer EV/EBITDA & Forward P/E Multiples
+    Section: Relative Valuation
+    Source:  Comparable Companies tab
+    Specs:   2850x1475 px (205.5 KB, 300 DPI)
+
+22. chart_32_valuation_football_field.png
+    Title:   Figure 32 - Institutional Valuation Football Field
+    Section: Valuation Summary (Core Priority)
+    Source:  Valuation Summary tab
+    Specs:   2790x1562 px (286.0 KB, 300 DPI)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Customer cohort / LTV-CAC retention charts (N/A: FMCG retail model; customer cohorts not disclosed).
+- Precedent M&A multiples chart (omitted as standalone valuation weighting is 0%; M&A is not an active takeover catalyst for CHF 225B mega-cap).
+- Private funding rounds / SaaS ARR charts (N/A: public Swiss blue-chip consumer staples issuer).
+- Consensus street target distribution chart (omitted: live institutional broker distribution feed unavailable; zero fabricated targets).

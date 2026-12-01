@@ -1,0 +1,34 @@
+VERTIV HOLDINGS CO (NYSE: VRT) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($178.71) | Target: $169 (HOLD)
+Total Generated Charts: 23 (all 300 DPI PNG)
+===============================================================================================
+
+chart_01_stock_price_performance.png | Figure 1 - Vertiv 24-Month Stock Price & Relative Performance | Section: Page 1 Summary | 2668x1627px (375 KB) | Source: Yahoo Finance daily closes through 2026-11-27; internal draft target [ASSUMPTION].
+chart_02_revenue_growth_trajectory.png | Figure 2 - Consolidated Revenue Trajectory & YoY Growth | Section: Financial Performance | 2668x1478px (250 KB) | Source: Vertiv FY2025 Form 10-K (filed 2026-02-13), Q3 2026 10-Q, internal draft model [ASSUMPTION].
+chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Product & Service Offering (Stacked Area) | Section: Financial Performance | 2669x1508px (221 KB) | Source: Vertiv FY2025 10-K Note 3, Q3 2026 10-Q Note 3, internal draft model [ASSUMPTION].
+chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by GAAP Geographic Segment (Stacked Bar) | Section: Financial Performance | 2669x1508px (188 KB) | Source: Vertiv FY2025 10-K Note 13, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+chart_05_segment_margin_evolution.png | Figure 5 - Geographic Segment Operating Margin Expansion | Section: Company 101 / Segments | 2610x1449px (225 KB) | Source: Vertiv FY2025 10-K Note 13 & Q3 2026 Earnings Release 8-K (filed 2026-10-28).
+chart_06_ma_strategic_timeline.png | Figure 6 - Vertiv 'Grid-to-Chip' Strategic M&A & Transformation Timeline | Section: Company 101 / History | 2970x1330px (211 KB) | Source: Vertiv SEC Form 10-K (FY2025) & 2025–2026 Form 8-K transaction filings.
+chart_07_backlog_deferred_revenue.png | Figure 7 - Cash-Backed Demand Visibility: Current Deferred Revenue Surge | Section: Customers & Demand | 2813x1448px (208 KB) | Source: Vertiv FY2025 10-K, Q3 2026 10-Q ($4,120.5M Q3 26 actual), SEC XBRL, internal draft model [ASSUMPTION].
+chart_08_sales_by_destination.png | Figure 8 - Net Sales by Geographic Destination (FY2023A vs. FY2025A) | Section: Company 101 / Geography | 2656x1389px (185 KB) | Source: Vertiv FY2025 Form 10-K Note 13 (filed 2026-02-13).
+chart_09_ai_rack_density_liquid_cooling.png | Figure 9 - AI Silicon Rack Power Density Inflection (Liquid Cooling & 800 VDC) | Section: Industry & Technology | 2669x1448px (216 KB) | Source: NVIDIA OCP Global Summit (Oct 2026), Vertiv-NVIDIA 800 VDC releases, TrendForce (Sept 2026).
+chart_10_gross_margin_trajectory.png | Figure 10 - GAAP Gross Profit & Gross Margin Expansion | Section: Financial Performance | 2668x1449px (181 KB) | Source: Vertiv FY2025 Form 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+chart_11_ebit_ebitda_margin_bridge.png | Figure 11 - GAAP EBIT, Non-GAAP Adjusted OP & GAAP EBITDA Margins | Section: Financial Performance | 2853x1447px (290 KB) | Source: Vertiv FY2025 10-K, Q3 2026 10-Q/8-K, internal draft model [ASSUMPTION]; SBC expensed in GAAP EBIT/EBITDA.
+chart_12_fcf_cash_conversion.png | Figure 12 - Operating Cash Flow, Levered FCF & FCF Margin | Section: Financial Performance | 2674x1447px (227 KB) | Source: Vertiv FY2025 10-K, Q3 2026 10-Q, internal draft model [ASSUMPTION].
+chart_13_eps_gaap_vs_adjusted.png | Figure 13 - GAAP Diluted EPS vs. Non-GAAP Adjusted Diluted EPS | Section: Financial Performance | 2680x1448px (178 KB) | Source: Vertiv FY2025 10-K, Q3 2026 8-K reconciliations, internal draft model [ASSUMPTION].
+chart_14_scenario_revenue_comparison.png | Figure 14 - Bear / Base / Bull Scenario Revenue Trajectories | Section: Scenario Analysis | 2669x1449px (243 KB) | Source: Vertiv FY2025 10-K & internal draft model Scenarios tab [ASSUMPTION].
+chart_15_tam_sam_evolution.png | Figure 15 - Data Center Infrastructure TAM, Vertiv SAM & Implied Share | Section: Market Opportunity | 2647x1447px (193 KB) | Source: Vertiv May 2026 Investor Day, Dell'Oro/Omdia benchmarks & internal draft estimates [ASSUMPTION].
+chart_16_competitive_positioning_matrix.png | Figure 16 - Competitive Positioning: Revenue Growth vs. EBITDA Margin | Section: Competitive Landscape | 2645x1507px (223 KB) | Source: Yahoo Finance (2026-11-27 closes) & Vertiv Comparable Companies tab.
+chart_25_working_capital_days.png | Figure 17 - Working Capital Efficiency (DSO, DIO, DPO & CCC) | Section: Balance Sheet & Liquidity | 2815x1418px (276 KB) | Source: Vertiv FY2025 10-K, Q3 2026 10-Q, internal draft Balance Sheet model [ASSUMPTION].
+chart_26_debt_maturity_net_cash.png | Figure 18 - Investment-Grade Debt Maturity Profile & Net Cash Trajectory | Section: Balance Sheet & Credit | 2969x1448px (251 KB) | Source: Vertiv Q3 2026 Form 10-Q Note 6 (March 2026 IG Senior Notes) & internal draft Balance Sheet [ASSUMPTION].
+chart_28_dcf_sensitivity_heatmap.png | Figure 19 - DCF Perpetuity Growth Sensitivity Heatmap (WACC vs. g) | Section: Valuation Analysis | 2567x1567px (236 KB) | Source: Vertiv DCF tab (live 5×5 SUMPRODUCT sensitivity grid, EOY discounting, post-UIG equity bridge) [ASSUMPTION].
+chart_29_dcf_value_bridge_waterfall.png | Figure 20 - DCF Enterprise-to-Equity Value Bridge Waterfall | Section: Valuation Analysis | 2729x1477px (170 KB) | Source: Vertiv DCF tab (WACC 13.24%, g 3.50%, 392.68M diluted shares, Oct 2026 UIG cash deducted) [ASSUMPTION].
+chart_30_comps_growth_vs_multiple.png | Figure 21 - Trading Comps: EBITDA Margin vs. EV/EBITDA | Section: Valuation Analysis | 2609x1477px (187 KB) | Source: Yahoo Finance (2026-11-27 closes) & Vertiv Comparable Companies tab.
+chart_31_peer_multiples_comparison.png | Figure 22 - Peer Trading Valuation Multiples Benchmark | Section: Valuation Analysis | 3029x1478px (260 KB) | Source: Yahoo Finance (2026-11-27 closes) & Vertiv Comparable Companies tab.
+chart_32_valuation_football_field.png | Figure 23 - Vertiv Valuation Football Field Summary | Section: Valuation Analysis | 2818x1567px (271 KB) | Source: Vertiv Valuation Summary tab (50% DCF PGM / 25% DCF Exit / 25% Comps) & Yahoo Finance (2026-11-27).
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer cohort retention / SaaS ARR unit economics charts: Omitted (Vertiv is an industrial hardware & field-services OEM, not a SaaS issuer; customer cohort tables are not disclosed in SEC 10-K/10-Q filings).
+- Quarterly dollar backlog / book-to-bill 2026 trend chart: Omitted as a standalone quarterly series because management discontinued quarterly dollar backlog disclosure starting Q1 2026; substituted with cash-backed Current Deferred Revenue (chart_07) per 10-Q Balance Sheets.
+- Precedent M&A transactions multiples chart: Omitted (near-term acquisition of Vertiv is unlikely at ~$70B market cap; precedent M&A assigned 0% weight).

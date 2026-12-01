@@ -1,0 +1,20 @@
+{
+  "ticker": "SU",
+  "company_name": "Suncor Energy Inc.",
+  "primary_listing": "SU.TO",
+  "exchange": "TSX / NYSE",
+  "trading_currency": "CAD",
+  "reporting_currency": "CAD",
+  "adr_ticker": "SU",
+  "secondary_currency": "USD",
+  "adr_ratio": 1.0,
+  "fx_pair": "CAD=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Canada 10Y GoC",
+  "fiscal_year_end": "1231",
+  "accounting_standard": "IFRS (IASB)",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "latest_reported_period": "Q3 2026 (nine months ended September 30, 2026; Form 6-K filed 2026-11-04)",
+  "notes": "Dual-listed Canadian integrated energy issuer (TSX: SU.TO home listing in CAD; NYSE: SU 1:1 common shares in USD). Audited IFRS financial statements reported natively in CAD millions per FY2025 Form 40-F (filed 2026-02-26) and Q3 2026 Form 6-K (filed 2026-11-04). Valuation anchored to 2026-11-27 market close (SU.TO C$93.55, NYSE: SU US$64.80, CAD=X 1.4245). Declarative market/currency metadata only."
+}

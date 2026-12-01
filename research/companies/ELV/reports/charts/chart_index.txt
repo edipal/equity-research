@@ -1,0 +1,73 @@
+ELEVANCE HEALTH, INC. (NYSE: ELV) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Charts Generated: 20
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+
+01. chart_01_stock_performance_vs_sp500.png
+    Title:   ELV 2-Year Stock Price Performance vs. S&P 500 & 12M Target ($513)
+    Section: Cover / Page 1
+02. chart_02_relative_return_vs_peers.png
+    Title:   5-Year Indexed Performance: ELV vs. UNH, CI, HUM, CNC & S&P 500
+    Section: Competitive Landscape
+03. chart_03_revenue_by_segment_stacked_area.png
+    Title:   Reportable Segment Gross Operating Revenue Mix (FY23A-FY30E)
+    Section: Company Overview / Revenue Model
+04. chart_04_health_benefits_mix_stacked_bar.png
+    Title:   Health Benefits Operating Revenue by Line of Business (FY23A-FY30E, >99% U.S.)
+    Section: Revenue Model / Products
+05. chart_05_medical_membership_mix.png
+    Title:   Medical Membership Breakdown by Payer Type (FY23A-FY30E, Millions)
+    Section: Company Overview / Health Benefits
+06. chart_06_ber_mlr_scenario_trajectory.png
+    Title:   Benefit Expense Ratio (BER / MLR) Trajectory — Bear vs. Base vs. Bull
+    Section: Financial Projections / Scenarios
+07. chart_07_carelon_flywheel_growth.png
+    Title:   Carelon Growth Flywheel: CarelonRx & Carelon Services Revenue (FY23A-FY30E)
+    Section: Products / Growth Drivers
+08. chart_08_segment_operating_gain_mix.png
+    Title:   Segment Operating Gain Mix: Health Benefits vs. Carelon (FY23A-9M26A)
+    Section: Segment Profitability
+09. chart_09_total_revenues_and_growth.png
+    Title:   Total Consolidated GAAP Revenues & YoY Growth (FY21A-FY30E)
+    Section: Income Statement
+10. chart_10_ebitda_and_margins.png
+    Title:   Operating Gain, Core EBITDA & Margin Recovery (FY23A-FY30E)
+    Section: Profitability
+11. chart_11_gaap_vs_adjusted_eps.png
+    Title:   GAAP vs. Adjusted Diluted EPS Trajectory (FY23A-FY30E)
+    Section: Earnings Power
+12. chart_12_cash_flow_and_fcf.png
+    Title:   Operating Cash Flow, Levered FCF & Distributable FCF (FY23A-FY30E)
+    Section: Cash Flow Analysis
+13. chart_13_capital_allocation_and_shares.png
+    Title:   Shareholder Returns (Buybacks + Dividends) & Diluted Share Reduction
+    Section: Capital Allocation
+14. chart_14_parent_cash_vs_regulated_float.png
+    Title:   MCO Balance Sheet Rigor: Parent Unrestricted Cash ($2.4B) vs. Regulated Float ($48.1B)
+    Section: Balance Sheet & MCO Rigor
+15. chart_15_debt_leverage_and_maturities.png
+    Title:   Debt-to-Capital Deleveraging & Long-Dated Senior Note Maturity Profile
+    Section: Balance Sheet / Credit
+16. chart_16_net_investment_income_float.png
+    Title:   Net Investment Income & Total Investment Float Portfolio (FY23A-FY30E)
+    Section: Float Economics
+17. chart_17_peer_forward_pe_benchmarking.png
+    Title:   Managed Care & Health Services Peer Forward P/E Benchmarking
+    Section: Comparable Companies
+18. chart_27_dcf_ev_to_equity_waterfall.png
+    Title:   Base Case DCF Enterprise Value to Equity Value Bridge ($B)
+    Section: DCF Valuation
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title:   DCF Sensitivity 2-Way Heatmap: WACC vs. Terminal Growth Rate (g)
+    Section: DCF Valuation / Sensitivity
+20. chart_32_valuation_football_field.png
+    Title:   Valuation Football Field — Multi-Methodology Range vs. Current & Target Price
+    Section: Valuation Summary
+
+========================================================================================
+NO-FABRICATION DISCLOSURE NOTES:
+- Geographic split chart_04 displays Health Benefits Operating Revenue by Line of Business
+  (>99% U.S. & Puerto Rico), as FY2025 Form 10-K Note 22 explicitly discloses that non-U.S.
+  consolidated revenue is immaterial.
+- Undisclosed private metrics (e.g., member-level cohort LTV/CAC, proprietary hospital rate
+  discounts, and private venture funding rounds) are intentionally omitted rather than fabricated.

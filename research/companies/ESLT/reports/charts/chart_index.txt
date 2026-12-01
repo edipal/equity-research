@@ -1,0 +1,94 @@
+ELBIT SYSTEMS LTD. (NASDAQ: ESLT) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+========================================================================================
+Total Charts Generated: 27
+
+01. chart_01_stock_price_performance.png (2732x1648px, 334 KB)
+    Section: Page 1 / Executive Summary | Title: 24M Indexed Price vs. S&P 500 & ITA
+    Source:  Yahoo Finance (2026-11-27)
+02. chart_02_revenue_growth_trajectory.png (2734x1474px, 302 KB)
+    Section: Financial Performance | Title: Consolidated Revenue & YoY Growth
+    Source:  Income Statement tab
+03. chart_03_revenue_by_product_stacked_area.png (2733x1532px, 248 KB)
+    Section: Financial Performance | Title: Revenue by Operating Segment (Stacked Area) [CORE]
+    Source:  Revenue Model tab
+04. chart_04_revenue_by_geography_stacked_bar.png (2733x1532px, 163 KB)
+    Section: Financial Performance | Title: Revenue by Geography (Stacked Bar) [CORE]
+    Source:  Revenue Model tab
+05. chart_05_backlog_and_book_to_bill.png (2822x1474px, 270 KB)
+    Section: Company 101 / Backlog | Title: Order Backlog ($B) & Book-to-Bill Ratio
+    Source:  Revenue Model tab
+06. chart_06_milestones_timeline.png (2956x1299px, 224 KB)
+    Section: Company 101 | Title: Corporate History & M&A Milestones Timeline
+    Source:  Form 20-F Item 4
+07. chart_07_segment_ebit_margins.png (2720x1474px, 280 KB)
+    Section: Financial Performance | Title: Segment Operating Income & Margin Turnaround
+    Source:  Revenue Model tab / 20-F Note 23
+08. chart_08_gross_and_operating_margins.png (2961x1417px, 379 KB)
+    Section: Financial Performance | Title: Gross, GAAP EBIT, Non-GAAP EBIT & EBITDA Margins
+    Source:  Income Statement tab
+09. chart_09_opex_intensity_leverage.png (2763x1415px, 253 KB)
+    Section: Financial Performance | Title: OpEx Intensity & R&D Spend Profile
+    Source:  Income Statement tab
+10. chart_10_eps_and_dividend_growth.png (2732x1474px, 234 KB)
+    Section: Financial Performance | Title: GAAP & Non-GAAP Diluted EPS and DPS
+    Source:  Income Statement tab
+11. chart_11_cfo_capex_fcf.png (2903x1475px, 182 KB)
+    Section: Financial Performance | Title: CFO, Capacity CapEx & Free Cash Flow
+    Source:  Cash Flow Statement tab
+12. chart_12_working_capital_customer_advances.png (2800x1475px, 259 KB)
+    Section: Financial Performance | Title: Working Capital: Customer Advances vs. AR & Inventory
+    Source:  Balance Sheet tab
+13. chart_13_balance_sheet_net_cash.png (2746x1475px, 211 KB)
+    Section: Financial Performance | Title: Balance Sheet Cash, Gross Debt & Net Cash
+    Source:  Balance Sheet tab
+14. chart_14_effective_tax_rate_pillar2.png (2626x1358px, 198 KB)
+    Section: Financial Performance | Title: Effective Tax Rate & OECD Pillar II Impact
+    Source:  Income Statement tab
+15. chart_15_scenarios_revenue_ebitda.png (3019x1446px, 344 KB)
+    Section: Scenario Analysis | Title: Bear / Base / Bull Revenue & EBITDA Fan Charts
+    Source:  Scenarios tab
+16. chart_16_defense_tam_sam_opportunity.png (2742x1445px, 231 KB)
+    Section: Industry & Market Opportunity | Title: Global Defense SAM by Domain (2026E vs 2030E)
+    Source:  Task 1 Market Sizing
+17. chart_17_competitive_growth_vs_margin.png (2896x1533px, 236 KB)
+    Section: Competitive Landscape | Title: Growth vs. EBITDA Margin Competitive Matrix
+    Source:  Comparable Companies tab
+18. chart_18_ownership_and_workforce_mix.png (3016x1417px, 225 KB)
+    Section: Company 101 / Governance | Title: Controlling Ownership & Global Workforce Mix
+    Source:  FY2025 20-F Items 6 & 7
+19. chart_28_dcf_sensitivity_heatmap.png (2409x1591px, 262 KB)
+    Section: Valuation Analysis | Title: DCF 5×5 Sensitivity Heatmap (WACC × Terminal g) [CORE]
+    Source:  DCF tab
+20. chart_29_dcf_value_bridge_waterfall.png (3031x1505px, 215 KB)
+    Section: Valuation Analysis | Title: DCF Enterprise-to-Equity Waterfall Bridge
+    Source:  DCF tab
+21. chart_30_comps_growth_vs_multiple.png (2731x1532px, 243 KB)
+    Section: Valuation Analysis | Title: Comps Growth vs. EV/EBITDA Valuation Scatter
+    Source:  Comparable Companies tab
+22. chart_31_peer_multiples_comparison.png (3274x1535px, 285 KB)
+    Section: Valuation Analysis | Title: Peer EV/EBITDA & Forward P/E Benchmark Bars
+    Source:  Comparable Companies tab
+23. chart_32_valuation_football_field.png (3087x1590px, 318 KB)
+    Section: Valuation Analysis | Title: Valuation Football Field [CORE]
+    Source:  Valuation Summary tab
+24. chart_33_scenario_implied_prices.png (2733x1444px, 209 KB)
+    Section: Valuation Analysis | Title: Bear / Base / Bull & Prob-Weighted Targets vs. Spot
+    Source:  Valuation Summary tab
+25. chart_19_multiples_at_spot_path.png (2966x1415px, 277 KB)
+    Section: Valuation Analysis | Title: Spot Valuation Multiples Compression Path (LTM–FY30E)
+    Source:  DCF & Comps tabs
+26. chart_20_exit_multiple_sensitivity_heatmap.png (2460x1562px, 254 KB)
+    Section: Valuation Analysis | Title: Exit Multiple DCF 5×5 Sensitivity Heatmap
+    Source:  DCF tab
+27. chart_21_debt_maturity_vs_liquidity.png (2768x1387px, 174 KB)
+    Section: Financial Performance / Credit | Title: Liquidity Cushion vs. Scheduled Debt Maturities
+    Source:  FY2025 20-F Notes 15-16
+
+========================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- SaaS / Customer Cohort Retention & LTV/CAC charts: Not applicable (sovereign defense prime).
+- Precedent M&A Transactions chart: Omitted / assigned 0% weight due to 41.5% Federmann family
+  control and pending Israeli Defense Entities Law restrictions on foreign control transfers.
+- Historical 5Y Sell-Side Consensus Target Distribution: Omitted (no live historical consensus feed).

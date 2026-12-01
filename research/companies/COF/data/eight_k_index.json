@@ -1,0 +1,141 @@
+[
+  {
+    "filingDate": "2026-11-16",
+    "accession": "0000927628-26-000160",
+    "files": [
+      "cof-20261113.htm",
+      "ex991october2026creditmetr.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000160/"
+  },
+  {
+    "filingDate": "2026-11-10",
+    "accession": "0000927628-26-000157",
+    "files": [
+      "cof-20261110.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000157/"
+  },
+  {
+    "filingDate": "2026-10-20",
+    "accession": "0000927628-26-000143",
+    "files": [
+      "cof-20261020.htm",
+      "ex991september2026creditme.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000143/"
+  },
+  {
+    "filingDate": "2026-10-20",
+    "accession": "0000927628-26-000142",
+    "files": [
+      "cof-20261020.htm",
+      "ex991q32026earningsrelease.htm",
+      "ex992q32026earningsrelease.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000142/"
+  },
+  {
+    "filingDate": "2026-09-15",
+    "accession": "0001193125-26-391921",
+    "files": [
+      "d458116d8k.htm",
+      "d458116dex11.htm",
+      "d458116dex43.htm",
+      "d458116dex44.htm",
+      "d458116dex45.htm",
+      "d458116dex51.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000119312526391921/"
+  },
+  {
+    "filingDate": "2026-09-15",
+    "accession": "0000927628-26-000134",
+    "files": [
+      "cof-20260915.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000134/"
+  },
+  {
+    "filingDate": "2026-09-15",
+    "accession": "0000927628-26-000132",
+    "files": [
+      "cof-20260914.htm",
+      "ex991august2026creditmetri.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000132/"
+  },
+  {
+    "filingDate": "2026-07-21",
+    "accession": "0000927628-26-000084",
+    "files": [
+      "cof-20260721.htm",
+      "ex991june2026creditmetrics.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000084/"
+  },
+  {
+    "filingDate": "2026-07-21",
+    "accession": "0000927628-26-000083",
+    "files": [
+      "cof-20260721.htm",
+      "ex991q22026earningsrelease.htm",
+      "ex992q22026earningsrelease.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000083/"
+  },
+  {
+    "filingDate": "2026-06-09",
+    "accession": "0001193125-26-263735",
+    "files": [
+      "d94250d8k.htm",
+      "d94250dex51.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000119312526263735/"
+  },
+  {
+    "filingDate": "2026-06-08",
+    "accession": "0000927628-26-000062",
+    "files": [
+      "cof-20260608.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762826000062/"
+  },
+  {
+    "filingDate": "2025-05-19",
+    "accession": "0001193125-25-122059",
+    "files": [
+      "d934475d8k.htm",
+      "d934475dex31.htm",
+      "d934475dex32.htm",
+      "d934475dex41.htm",
+      "d934475dex42.htm",
+      "d934475dex43.htm",
+      "d934475dex44.htm",
+      "d934475dex991.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000119312525122059/"
+  },
+  {
+    "filingDate": "2025-05-15",
+    "accession": "0000927628-25-000167",
+    "files": [
+      "cof-20250514.htm",
+      "ex991april2025creditmetrics.htm",
+      "R1.htm"
+    ],
+    "base": "https://www.sec.gov/Archives/edgar/data/927628/000092762825000167/"
+  }
+]

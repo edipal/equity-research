@@ -1,0 +1,31 @@
+ABBVIE INC. (NYSE: ABBV) — CHART INDEX (TASK 4 DELIVERABLES)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($291.88) | Target: $291.00 (HOLD)
+Total Charts Generated: 20 (All 300 DPI PNGs | Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+================================================================================================
+
+01. chart_01_stock_price_performance.png           | [Figure 1 / Tear Sheet] 3-Year Stock Price & Relative Performance (ABBV vs. S&P 500 & XLV)
+02. chart_02_total_revenue_trajectory.png          | [Financial Overview] Consolidated Net Revenues ($B) & YoY Growth (FY21A–FY30E)
+03. chart_03_revenue_by_product_stacked_area.png   | [Revenue Model] CORE PRIORITY: Revenue by Therapeutic Franchise (Stacked Area, FY21A–FY30E)
+04. chart_04_revenue_by_geography_stacked_bar.png  | [Revenue Model] CORE PRIORITY: Revenue by Geography (U.S. vs. International Stacked Bar, FY21A–FY30E)
+05. chart_05_immunology_transition.png             | [Franchise Deep-Dive] Immunology Post-Humira Pivot: Skyrizi + Rinvoq vs. Humira (FY21A–FY30E)
+06. chart_06_neuroscience_growth_engine.png        | [Franchise Deep-Dive] Neuroscience Franchise Breakdown & Growth Trajectory (FY21A–FY30E)
+07. chart_07_oncology_transformation.png           | [Franchise Deep-Dive] Oncology Portfolio Pivot: Imbruvica IRA Decline vs. Venclexta, Elahere, Epkinly & Etentamig
+08. chart_08_aesthetics_portfolio.png              | [Franchise Deep-Dive] Aesthetics Portfolio Breakdown: Botox Cosmetic, Juvederm & Other (FY21A–FY30E)
+09. chart_09_international_country_mix.png         | [Geographic Analysis] Top 10 International Country Markets (FY2025A Net Revenues)
+10. chart_10_gross_and_operating_margins.png       | [Profitability] GAAP vs. Adjusted Gross & Operating Margin Trajectory (FY21A–FY30E)
+11. chart_11_ebitda_and_margin_trajectory.png      | [Profitability] GAAP EBITDA ($B) & Margin Trajectory (SBC Expensed, FY21A–FY30E)
+12. chart_12_gaap_vs_adjusted_eps.png              | [Earnings Quality] GAAP Diluted EPS vs. Non-GAAP Adjusted Diluted EPS (FY21A–FY30E)
+13. chart_13_free_cash_flow_and_conversion.png     | [Cash Flow] Operating Cash Flow, Levered FCF & Skyrizi Royalty Cash Outflows (FY21A–FY30E)
+14. chart_14_capital_allocation_waterfall.png      | [Capital Allocation] Cumulative 5-Year Capital Allocation Priorities (FY26E–FY30E)
+15. chart_15_debt_deleveraging_and_cc.png          | [Balance Sheet] Post-Apogee Deleveraging & Skyrizi Contingent Consideration Trajectory (FY21A–FY30E)
+16. chart_16_dividend_king_growth.png              | [Capital Return] Dividend King Annual Cash Dividend Per Share Trajectory (FY21A–FY30E)
+17. chart_17_peer_growth_vs_margin.png             | [Comparable Companies] Large-Cap Biopharma Peer Positioning: Growth vs. EBITDA Margin
+18. chart_18_peer_valuation_multiples.png          | [Comparable Companies] Large-Cap Biopharma Peer Trading Multiples (LTM EV/EBITDA & NTM P/E)
+19. chart_28_dcf_sensitivity_heatmap.png           | [Valuation Analysis] CORE PRIORITY: DCF 5x5 Sensitivity Heatmap (WACC x Terminal Growth g)
+20. chart_32_valuation_football_field.png          | [Valuation Summary] CORE PRIORITY: Multi-Methodology Valuation Football Field
+
+================================================================================================
+OMISSIONS LOG (No-Fabrication Rule):
+- SaaS / Customer Cohort Retention / ARR / CAC Charts: Omitted — AbbVie is a global biopharmaceutical company
+  operating as a single pharmaceutical segment selling through three U.S. wholesalers; SaaS metrics do not apply.
+- Historical Private Funding Rounds Chart: Omitted — AbbVie has been a public NYSE issuer since Jan 1, 2013 spin-off.

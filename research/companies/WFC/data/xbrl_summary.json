@@ -1,0 +1,515 @@
+{
+  "annual": {
+    "InterestAndDividendIncomeOperating": {
+      "2021": 39694000000,
+      "2022": 54024000000,
+      "2023": 85118000000,
+      "2024": 90777000000,
+      "2025": 87314000000
+    },
+    "InterestExpense": {
+      "2021": 3915000000,
+      "2022": 9074000000,
+      "2023": 32743000000
+    },
+    "InterestIncomeExpenseNet": {
+      "2021": 35779000000,
+      "2022": 44950000000,
+      "2023": 52375000000,
+      "2024": 47676000000,
+      "2025": 47484000000
+    },
+    "NoninterestIncome": {
+      "2021": 43387000000,
+      "2022": 29418000000,
+      "2023": 30222000000,
+      "2024": 34620000000,
+      "2025": 36215000000
+    },
+    "RevenuesNetOfInterestExpense": {
+      "2021": 79166000000,
+      "2022": 74368000000,
+      "2023": 82597000000,
+      "2024": 82296000000,
+      "2025": 83699000000
+    },
+    "ProvisionForLoanLeaseAndOtherLosses": {
+      "2021": -4155000000,
+      "2022": 1534000000,
+      "2023": 5399000000,
+      "2024": 4334000000,
+      "2025": 3658000000
+    },
+    "NoninterestExpense": {
+      "2021": 53758000000,
+      "2022": 57205000000,
+      "2023": 55562000000,
+      "2024": 54598000000,
+      "2025": 54842000000
+    },
+    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": {
+      "2021": 29563000000,
+      "2022": 15629000000,
+      "2023": 21636000000,
+      "2024": 23364000000,
+      "2025": 25199000000
+    },
+    "IncomeTaxExpenseBenefit": {
+      "2021": 5764000000,
+      "2022": 2251000000,
+      "2023": 2607000000,
+      "2024": 3399000000,
+      "2025": 3841000000
+    },
+    "ProfitLoss": {
+      "2021": 23799000000,
+      "2022": 13378000000,
+      "2023": 19029000000
+    },
+    "NetIncomeLoss": {
+      "2021": 22109000000,
+      "2022": 13677000000,
+      "2023": 19142000000,
+      "2024": 19722000000,
+      "2025": 21338000000
+    },
+    "NetIncomeLossAvailableToCommonStockholdersBasic": {
+      "2021": 20818000000,
+      "2022": 12562000000,
+      "2023": 17982000000,
+      "2024": 18606000000,
+      "2025": 20285000000
+    },
+    "PreferredStockDividendsAndOtherAdjustments": {
+      "2021": 1291000000,
+      "2022": 1115000000,
+      "2023": 1160000000,
+      "2024": 1116000000,
+      "2025": 1053000000
+    },
+    "EarningsPerShareBasic": {
+      "2021": 5.13,
+      "2022": 3.3,
+      "2023": 4.88,
+      "2024": 5.43,
+      "2025": 6.34
+    },
+    "EarningsPerShareDiluted": {
+      "2021": 5.08,
+      "2022": 3.27,
+      "2023": 4.83,
+      "2024": 5.37,
+      "2025": 6.26
+    },
+    "WeightedAverageNumberOfSharesOutstandingBasic": {
+      "2021": 4061900000,
+      "2022": 3805200000,
+      "2023": 3688300000,
+      "2024": 3426100000,
+      "2025": 3201800000
+    },
+    "WeightedAverageNumberOfDilutedSharesOutstanding": {
+      "2021": 4096200000,
+      "2022": 3837000000,
+      "2023": 3720400000,
+      "2024": 3467600000,
+      "2025": 3242300000
+    },
+    "CommonStockDividendsPerShareDeclared": {
+      "2021": 0.6,
+      "2022": 1.1,
+      "2023": 1.3,
+      "2024": 1.5,
+      "2025": 1.7
+    },
+    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": {
+      "2021": 234230000000,
+      "2022": 159157000000,
+      "2023": 236052000000,
+      "2024": 201902000000,
+      "2025": 172593000000
+    },
+    "CashAndDueFromBanks": {
+      "2021": 24616000000,
+      "2022": 34596000000,
+      "2023": 33026000000,
+      "2024": 37080000000,
+      "2025": 39182000000
+    },
+    "InterestBearingDepositsInBanks": {
+      "2021": 209614000000,
+      "2022": 124561000000,
+      "2024": 166281000000,
+      "2025": 135028000000
+    },
+    "FederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell": {
+      "2024": 105330000000,
+      "2025": 193929000000
+    },
+    "TradingSecuritiesDebt": {
+      "2021": 88265000000,
+      "2022": 86155000000,
+      "2023": 97302000000,
+      "2024": 121205000000
+    },
+    "AvailableForSaleSecuritiesDebtSecurities": {
+      "2021": 177244000000
+    },
+    "HeldToMaturitySecurities": {
+      "2021": 272118000000
+    },
+    "LoansAndLeasesReceivableAllowance": {
+      "2021": 12490000000
+    },
+    "FinancingReceivableAllowanceForCreditLosses": {
+      "2021": 13788000000
+    },
+    "LoansAndLeasesReceivableNetReportedAmount": {
+      "2021": 882904000000
+    },
+    "Goodwill": {
+      "2021": 25180000000,
+      "2022": 25173000000,
+      "2023": 25175000000,
+      "2024": 25167000000,
+      "2025": 24967000000
+    },
+    "ServicingAssetAtFairValueAmount": {
+      "2021": 6920000000
+    },
+    "Assets": {
+      "2021": 1948068000000,
+      "2022": 1881020000000,
+      "2023": 1932468000000,
+      "2024": 1929845000000,
+      "2025": 2148631000000
+    },
+    "Deposits": {
+      "2021": 1482479000000,
+      "2022": 1383985000000,
+      "2023": 1358173000000,
+      "2024": 1371804000000,
+      "2025": 1426207000000
+    },
+    "NoninterestBearingDepositLiabilities": {
+      "2021": 527748000000,
+      "2022": 458010000000,
+      "2023": 360279000000,
+      "2024": 383616000000,
+      "2025": 365368000000
+    },
+    "InterestBearingDepositLiabilities": {
+      "2021": 954731000000,
+      "2022": 925975000000,
+      "2023": 997894000000,
+      "2024": 988188000000,
+      "2025": 1060839000000
+    },
+    "ShortTermBorrowings": {
+      "2021": 34409000000,
+      "2022": 51145000000,
+      "2023": 89559000000,
+      "2024": 2704000000,
+      "2025": 18323000000
+    },
+    "LongTermDebt": {
+      "2021": 160689000000,
+      "2022": 174870000000,
+      "2023": 207588000000,
+      "2024": 173078000000,
+      "2025": 174712000000
+    },
+    "Liabilities": {
+      "2021": 1757958000000,
+      "2022": 1698807000000,
+      "2023": 1745025000000,
+      "2024": 1748779000000,
+      "2025": 1965593000000
+    },
+    "PreferredStockValue": {
+      "2021": 20057000000,
+      "2022": 19448000000,
+      "2023": 19448000000,
+      "2024": 18608000000,
+      "2025": 16608000000
+    },
+    "CommonStockValue": {
+      "2021": 9136000000,
+      "2022": 9136000000,
+      "2023": 9136000000,
+      "2024": 9136000000,
+      "2025": 9136000000
+    },
+    "RetainedEarningsAccumulatedDeficit": {
+      "2021": 180322000000,
+      "2022": 187968000000,
+      "2023": 201136000000,
+      "2024": 214198000000,
+      "2025": 228873000000
+    },
+    "AccumulatedOtherComprehensiveIncomeLossNetOfTax": {
+      "2021": -1702000000,
+      "2022": -13362000000,
+      "2023": -11580000000,
+      "2024": -12176000000,
+      "2025": -6673000000
+    },
+    "StockholdersEquity": {
+      "2021": 187606000000,
+      "2022": 180227000000,
+      "2023": 185735000000,
+      "2024": 179120000000,
+      "2025": 181117000000
+    },
+    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": {
+      "2021": 189889000000,
+      "2022": 182213000000,
+      "2023": 187443000000,
+      "2024": 181066000000,
+      "2025": 183038000000
+    },
+    "MinorityInterest": {
+      "2021": 2504000000,
+      "2022": 1986000000,
+      "2023": 1708000000,
+      "2024": 1946000000,
+      "2025": 1921000000
+    },
+    "CommonStockSharesOutstanding": {
+      "2022": 3833800000,
+      "2023": 3598900000,
+      "2024": 3288900000,
+      "2025": 3092600000
+    },
+    "NetCashProvidedByUsedInOperatingActivities": {
+      "2021": -11525000000,
+      "2022": 27048000000,
+      "2023": 40358000000,
+      "2024": 3035000000,
+      "2025": -19001000000
+    },
+    "NetCashProvidedByUsedInInvestingActivities": {
+      "2021": -7619000000,
+      "2022": -42476000000,
+      "2023": 16043000000,
+      "2024": -15651000000,
+      "2025": -187895000000
+    },
+    "NetCashProvidedByUsedInFinancingActivities": {
+      "2021": -11238000000,
+      "2022": -59645000000,
+      "2023": 20494000000,
+      "2024": -21534000000,
+      "2025": 177587000000
+    },
+    "ShareBasedCompensation": {
+      "2021": 1005000000,
+      "2022": 978000000,
+      "2023": 1122000000,
+      "2024": 1281000000,
+      "2025": 1476000000
+    },
+    "DepreciationAndAmortization": {
+      "2021": 1400000000,
+      "2022": 1200000000,
+      "2023": 1300000000,
+      "2024": 1400000000,
+      "2025": 1700000000
+    },
+    "PaymentsForRepurchaseOfCommonStock": {
+      "2021": 14464000000,
+      "2022": 6033000000,
+      "2023": 11851000000,
+      "2024": 19448000000,
+      "2025": 17516000000
+    },
+    "PaymentsOfDividendsCommonStock": {
+      "2021": 2422000000,
+      "2022": 4178000000,
+      "2023": 4789000000,
+      "2024": 5133000000,
+      "2025": 5434000000
+    },
+    "PaymentsOfDividendsPreferredStockAndPreferenceStock": {
+      "2021": 1205000000,
+      "2022": 1115000000,
+      "2023": 1141000000,
+      "2024": 1099000000,
+      "2025": 1050000000
+    }
+  },
+  "ytd_9m": {
+    "InterestAndDividendIncomeOperating": {
+      "2025": 64712000000,
+      "2026": 69637000000
+    },
+    "InterestIncomeExpenseNet": {
+      "2025": 35153000000,
+      "2026": 36930000000
+    },
+    "NoninterestIncome": {
+      "2025": 27254000000,
+      "2026": 29008000000
+    },
+    "RevenuesNetOfInterestExpense": {
+      "2025": 62407000000,
+      "2026": 65938000000
+    },
+    "ProvisionForLoanLeaseAndOtherLosses": {
+      "2025": 2618000000,
+      "2026": 3078000000
+    },
+    "NoninterestExpense": {
+      "2025": 41116000000,
+      "2026": 41734000000
+    },
+    "IncomeLossFromContinuingOperationsBeforeIncomeTaxesExtraordinaryItemsNoncontrollingInterest": {
+      "2025": 18673000000,
+      "2026": 21126000000
+    },
+    "IncomeTaxExpenseBenefit": {
+      "2025": 2738000000,
+      "2026": 3254000000
+    },
+    "NetIncomeLoss": {
+      "2025": 15977000000,
+      "2026": 17611000000
+    },
+    "NetIncomeLossAvailableToCommonStockholdersBasic": {
+      "2025": 15171000000,
+      "2026": 16863000000
+    },
+    "PreferredStockDividendsAndOtherAdjustments": {
+      "2025": 806000000,
+      "2026": 748000000
+    },
+    "EarningsPerShareBasic": {
+      "2025": 4.69,
+      "2026": 5.54
+    },
+    "EarningsPerShareDiluted": {
+      "2025": 4.64,
+      "2026": 5.47
+    },
+    "WeightedAverageNumberOfSharesOutstandingBasic": {
+      "2025": 3231400000,
+      "2026": 3046400000
+    },
+    "WeightedAverageNumberOfDilutedSharesOutstanding": {
+      "2025": 3270300000,
+      "2026": 3081000000
+    },
+    "CommonStockDividendsPerShareDeclared": {
+      "2025": 1.25,
+      "2026": 1.4
+    },
+    "NetCashProvidedByUsedInOperatingActivities": {
+      "2025": -23122000000,
+      "2026": 24785000000
+    },
+    "NetCashProvidedByUsedInInvestingActivities": {
+      "2025": -102325000000,
+      "2026": -103900000000
+    },
+    "NetCashProvidedByUsedInFinancingActivities": {
+      "2025": 96061000000,
+      "2026": 85882000000
+    },
+    "PaymentsForRepurchaseOfCommonStock": {
+      "2025": 12516000000,
+      "2026": 9515000000
+    },
+    "PaymentsOfDividendsCommonStock": {
+      "2025": 4036000000,
+      "2026": 4261000000
+    },
+    "PaymentsOfDividendsPreferredStockAndPreferenceStock": {
+      "2025": 802000000,
+      "2026": 743000000
+    }
+  },
+  "instant_q3": {
+    "CashCashEquivalentsRestrictedCashAndRestrictedCashEquivalents": {
+      "2025": 172516000000,
+      "2026": 179360000000
+    },
+    "CashAndDueFromBanks": {
+      "2025": 34801000000,
+      "2026": 40556000000
+    },
+    "InterestBearingDepositsInBanks": {
+      "2025": 139524000000,
+      "2026": 140503000000
+    },
+    "FederalFundsSoldAndSecuritiesPurchasedUnderAgreementsToResell": {
+      "2026": 193106000000
+    },
+    "TradingSecuritiesDebt": {
+      "2025": 157229000000
+    },
+    "Goodwill": {
+      "2025": 25069000000,
+      "2026": 24963000000
+    },
+    "Assets": {
+      "2025": 2062926000000,
+      "2026": 2253291000000
+    },
+    "Deposits": {
+      "2025": 1367361000000,
+      "2026": 1502652000000
+    },
+    "NoninterestBearingDepositLiabilities": {
+      "2025": 366814000000,
+      "2026": 365666000000
+    },
+    "InterestBearingDepositLiabilities": {
+      "2025": 1000547000000,
+      "2026": 1136986000000
+    },
+    "ShortTermBorrowings": {
+      "2025": 230649000000,
+      "2026": 38192000000
+    },
+    "LongTermDebt": {
+      "2025": 177773000000,
+      "2026": 182851000000
+    },
+    "Liabilities": {
+      "2025": 1879914000000,
+      "2026": 2075414000000
+    },
+    "PreferredStockValue": {
+      "2025": 16608000000,
+      "2026": 17098000000
+    },
+    "CommonStockValue": {
+      "2025": 9136000000,
+      "2026": 9136000000
+    },
+    "RetainedEarningsAccumulatedDeficit": {
+      "2025": 225189000000,
+      "2026": 241397000000
+    },
+    "AccumulatedOtherComprehensiveIncomeLossNetOfTax": {
+      "2025": -7647000000,
+      "2026": -16512000000
+    },
+    "StockholdersEquity": {
+      "2025": 181154000000,
+      "2026": 175760000000
+    },
+    "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest": {
+      "2025": 183012000000,
+      "2026": 177877000000
+    },
+    "MinorityInterest": {
+      "2025": 1858000000,
+      "2026": 2117000000
+    },
+    "CommonStockSharesOutstanding": {
+      "2025": 3148900000,
+      "2026": 3001600000
+    }
+  }
+}

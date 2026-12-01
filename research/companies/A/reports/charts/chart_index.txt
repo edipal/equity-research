@@ -1,0 +1,25 @@
+AGILENT TECHNOLOGIES, INC. (NYSE: A) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY | Report Date: 2026-11-30 | Market Close: 2026-11-27
+Total Charts Generated: 20 (all 300 DPI PNGs; 4/4 Core Priority Charts included)
+Omitted Undisclosed Charts: SaaS ARR/cohort retention, customer LTV/CAC, and private funding rounds are N/A (not disclosed / non-SaaS analytical instruments issuer).
+--------------------------------------------------------------------------------------------------------------
+chart_01_stock_price_vs_sp500.png | Market Performance | 2-Year Share Price vs. S&P 500 & Target Price | Source: Yahoo Finance (2024-11 to 2026-11-27)
+chart_02_revenue_trajectory_10yr.png | Financial Forecast | 10-Year Revenue Trajectory & YoY Growth | Source: SEC 10-K, Q4 FY26 Form 8-K, Analyst Model
+chart_03_revenue_by_segment.png | Core Priority — Segments | Revenue by Reportable Segment (Stacked Area, FY23A–FY31E) | Source: FY25 Form 10-K Note 21, Q4 FY26 Form 8-K, Analyst Model
+chart_04_revenue_by_geography.png | Core Priority — Geography | Revenue by Geography & Country Mix (Stacked Bar) | Source: FY25 Form 10-K Notes 4 & 21
+chart_05_revenue_by_end_market.png | End Markets | Six End Markets Revenue Mix & 9M FY26 YoY Growth | Source: FY25 Form 10-K Note 4 & Q3 FY26 Form 10-Q Note 4
+chart_06_recurring_vs_instruments.png | Business Quality | Recurring Non-Instrumentation vs. Instrumentation Revenue Share | Source: FY25 Form 10-K Note 4 & Q3 FY26 Form 10-Q Note 4
+chart_07_segment_margins_fy23_26.png | Segment Profitability | Segment Non-GAAP Operating Margins (FY23A–FY26P) | Source: FY25 Form 10-K Note 21 & Q4 FY26 Form 8-K
+chart_08_gross_operating_margin_expansion.png | Profitability | 10-Year Margin Expansion Trajectory (FY22A–FY31E) | Source: SEC 10-K, Q4 FY26 Form 8-K, Analyst Model
+chart_09_gaap_vs_nongaap_ebit_bridge.png | Earnings Quality | FY2026P GAAP-to-Non-GAAP Operating Income Bridge | Source: Q4 FY26 Form 8-K Exhibit 99.1 (filed 2026-11-23)
+chart_10_eps_trajectory_gaap_vs_nongaap.png | Earnings Forecast | GAAP vs. Non-GAAP Diluted EPS Trajectory (FY22A–FY31E) | Source: SEC 10-K, Q4 FY26 Form 8-K, Analyst Model
+chart_11_fcf_and_conversion.png | Cash Flow | Free Cash Flow, CapEx & Net Income Conversion (FY22A–FY31E) | Source: SEC 10-K, Q4 FY26 Form 8-K, Analyst Model
+chart_12_capital_allocation_waterfall.png | Capital Allocation | 5-Year Capital Allocation Deployment (FY22A–FY26P) | Source: SEC 10-K & Q4 FY26 Form 8-K Statements of Cash Flows
+chart_13_balance_sheet_leverage_profile.png | Balance Sheet | Gross Debt, Cash & Net Leverage Trajectory (FY22A–FY31E) | Source: SEC 10-K, Q4 FY26 Form 8-K, Analyst Model
+chart_14_debt_maturity_schedule.png | Credit Profile | Senior Unsecured Notes Maturity Tower (2027–2034) | Source: FY25 Form 10-K, Q3 FY26 10-Q Note 16, Jun 25 2026 8-K
+chart_15_roic_vs_wacc_spread.png | Capital Efficiency | ROIC & ROE vs. WACC Economic Value Spread (FY22A–FY31E) | Source: SEC 10-K, Q4 FY26 Form 8-K, Analyst Model
+chart_16_peer_ev_ebitda_vs_margin.png | Peer Comps | Peer Regression: EV/EBITDA vs. EBITDA Margin | Source: Yahoo Finance & SEC Filings (as of 2026-11-27)
+chart_17_peer_valuation_multiples.png | Peer Comps | Peer Valuation Multiples: EV/EBITDA & NTM P/E | Source: Yahoo Finance & Analyst Model (as of 2026-11-27)
+chart_18_dcf_ufcf_and_ev_bridge.png | DCF Valuation | DCF Exit Multiple Enterprise-to-Equity Valuation Bridge | Source: Analyst Financial Model (A_Financial_Model_2026-11-30.xlsx)
+chart_28_dcf_sensitivity_heatmap.png | Core Priority — Valuation | DCF 2-Way Sensitivity Heatmaps (Exit Multiple & Perpetuity Growth) | Source: Analyst Financial Model (DCF Tab Rows 58–71)
+chart_32_valuation_football_field.png | Core Priority — Valuation | Valuation Football Field Across Methodologies & Scenarios | Source: Analyst Financial Model & Yahoo Finance (2026-11-27)

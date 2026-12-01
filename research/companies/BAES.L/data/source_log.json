@@ -1,0 +1,73 @@
+{
+  "issuer": "BAE Systems plc",
+  "canonical_ticker": "BAES.L",
+  "lse_ticker": "BA.L",
+  "report_date": "2026-11-30",
+  "market_close_date": "2026-11-27",
+  "sources": [
+    {
+      "id": "SRC-01",
+      "type": "Primary Filing / RNS",
+      "title": "BAE Systems plc Preliminary Results Announcement 2025 (FY ended 31 December 2025)",
+      "date": "2026-02-18",
+      "url": "https://www.baesystems.com/investors/dam/Documents/Investors/Results-Centre/2026-02-18-2025-Preliminary-Results/FY-2025-Preliminary-Results-Announcements-FINAL.pdf",
+      "notes": "Audited FY2025 & FY2024 Group Sales (£30,662m), Statutory IFRS Revenue (£28,336m), Underlying EBIT (£3,322m), Statutory Operating Profit (£2,925m), FCF (£2,158m), Order Backlog (£83.6bn), Net Debt ex-leases (£3,844m), and full segmental tables."
+    },
+    {
+      "id": "SRC-02",
+      "type": "Primary Filing / Annual Report",
+      "title": "BAE Systems plc Annual Report 2025 & Five-Year Summary (FY2021–FY2025)",
+      "date": "2026-03-24",
+      "url": "https://investors.baesystems.com/five-year-summary",
+      "notes": "Five-year re-presented segmental Sales and Underlying EBIT (FY2021–FY2025), IFRS Income Statement, Balance Sheet summary, Net Debt roll-forward, geographic sales mix (US 43%, UK 27%, Europe 12%, Saudi Arabia 9%, Australia 4%, RoW 5%), and workforce (111,400 incl. JVs; 104,000 excl. JVs)."
+    },
+    {
+      "id": "SRC-03",
+      "type": "Primary Filing / Interim Report",
+      "title": "BAE Systems plc Half-yearly Report 2026 (Six months ended 30 June 2026)",
+      "date": "2026-07-30",
+      "url": "https://investors.baesystems.com/dam/jcr:f84dc82f-4530-419c-b993-74ebb562bf97/HY-2026-Half-Yearly-Report-Final.pdf",
+      "notes": "H1 2026 Sales £15,772m (+9% cc), Statutory Revenue £14,615m (+8%), Underlying EBIT £1,701m (+11% cc), Operating Profit £1,504m (+13%), Underlying EPS 38.9p (+13% cc), FCF £1,791m, Order Backlog £84.0bn, Net Debt ex-leases £3,173m (Cash £4,200m, Gross Financial Debt £7,387m, IFRS 16 Leases £1,766m), Interim Dividend 15.0p (+11%)."
+    },
+    {
+      "id": "SRC-04",
+      "type": "Primary Filing / RNS Trading Statement",
+      "title": "BAE Systems plc Market Update (Trading Statement)",
+      "date": "2026-11-12",
+      "url": "https://www.baesystems.com/en/article/market-update-nov-2026",
+      "notes": "YTD order intake £33bn; reiterated upgraded FY2026 guidance (Sales +8% to +10%, Underlying EBIT +10% to +12%, Underlying EPS +11% to +13% at $1.32/£); upgraded FY2026 FCF guidance to c.£3.0bn (from >£2.0bn); confirmed c.£1.6bn FY26 shareholder returns (incl. c.£500m buybacks); FY26 preliminary results scheduled 19 February 2027."
+    },
+    {
+      "id": "SRC-05",
+      "type": "Corporate Governance",
+      "title": "BAE Systems plc Board of Directors & Leadership Biographies",
+      "date": "2026-11-30",
+      "url": "https://www.baesystems.com/en/leadership/board-of-directors",
+      "notes": "Official biographies and appointment dates for Cressida Hogg CBE (Chair), Dr. Charles Woodburn CBE (CEO), Brad Greve (CFO), Tom Arseneault (President & CEO, BAE Systems, Inc.), and independent NEDs."
+    },
+    {
+      "id": "SRC-06",
+      "type": "Credit Rating Agency",
+      "title": "Moody's Ratings Upgrades BAE Systems plc to A3 (Stable) from Baa1",
+      "date": "2026-02-05",
+      "url": "https://uk.investing.com/news/stock-market-news/bae-systems-upgraded-to-a3-by-moodys-on-strong-defense-market-93CH-4491751",
+      "notes": "Moody's long-term issuer/senior unsecured rating upgraded to A3 (Stable); confirms £2.0bn undrawn RCF maturing September 2030 and strong deleveraging post-Ball Aerospace acquisition."
+    },
+    {
+      "id": "SRC-07",
+      "type": "Market Data & Sovereign Rates",
+      "title": "Yahoo Finance (BA.L, Peer Multiples, FX GBPUSD=X / GBPEUR=X) & Trading Economics UK 10Y Gilt",
+      "date": "2026-11-27",
+      "url": "https://tradingeconomics.com/united-kingdom/government-bond-yield",
+      "notes": "BA.L close 1,929.0p (£19.29) on 2026-11-27 (intraday 1,946.0p on 2026-11-30); 52-week range 1,529p–2,360p; UK 10-Year Gilt yield 5.10% (2026-11-26/27); GBP/USD 1.3065; GBP/EUR 1.1976; European & US defense peer multiples."
+    },
+    {
+      "id": "SRC-08",
+      "type": "Joint Venture Release",
+      "title": "MBDA FY2025 Annual Results Release (37.5% BAE Systems Stake)",
+      "date": "2026-03-26",
+      "url": "https://growthmarketreports.com/report/missile-seeker-market",
+      "notes": "MBDA reported FY2025 revenue of €5.8bn, doubling missile production from 2023 to 2025 with a further 40% output rise targeted in 2026."
+    }
+  ]
+}

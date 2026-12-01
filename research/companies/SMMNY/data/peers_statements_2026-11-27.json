@@ -1,0 +1,498 @@
+{
+  "GEHC": {
+    "price_2026_11_27": 84.62000274658203,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Total Revenue": 21636000000.0,
+    "Gross Profit": 8641000000.0,
+    "EBITDA": 3831000000.0,
+    "Operating Income": 2884000000.0,
+    "Net Income": 2152000000.0,
+    "Diluted Average Shares": 453000000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      19672000000.0,
+      20625000000.0
+    ],
+    "fy_Gross Profit": [
+      8205000000.0,
+      8247000000.0
+    ],
+    "fy_EBITDA": [
+      3666000000.0,
+      3786000000.0
+    ],
+    "fy_Operating Income": [
+      2625000000.0,
+      2762000000.0
+    ],
+    "fy_Net Income": [
+      1993000000.0,
+      2084000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      459000000.0,
+      458000000.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 10407000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 2826000000.0,
+    "Cash And Cash Equivalents": 2826000000.0,
+    "Minority Interest": 251000000.0,
+    "Ordinary Shares Number": 452134981.0,
+    "LTM_FCF": 1889000000.0
+  },
+  "PHIA.AS": {
+    "price_2026_11_27": 27.459999084472656,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Total Revenue": 17756000000.0,
+    "Gross Profit": 8244000000.0,
+    "EBITDA": 2820000000.0,
+    "Operating Income": 1582000000.0,
+    "Net Income": 957000000.0,
+    "Diluted Average Shares": 989899000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      18021000000.0,
+      17834000000.0
+    ],
+    "fy_Gross Profit": [
+      7773000000.0,
+      8058000000.0
+    ],
+    "fy_EBITDA": [
+      1849000000.0,
+      2600000000.0
+    ],
+    "fy_Operating Income": [
+      513000000.0,
+      1449000000.0
+    ],
+    "fy_Net Income": [
+      -702000000.0,
+      895000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      933371000.0,
+      962503162.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 8139000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 2751000000.0,
+    "Cash And Cash Equivalents": 2751000000.0,
+    "Minority Interest": 29000000.0,
+    "Ordinary Shares Number": 977614000.0,
+    "LTM_FCF": 1825000000.0
+  },
+  "MDT": {
+    "price_2026_11_27": 95.41000366210938,
+    "ltm_cols": [
+      "2025-10-31",
+      "2026-01-31",
+      "2026-04-30",
+      "2026-07-31"
+    ],
+    "Total Revenue": 37541000000.0,
+    "Gross Profit": 24405000000.0,
+    "EBITDA": 10267000000.0,
+    "Operating Income": 7147000000.0,
+    "Net Income": 5231000000.0,
+    "Diluted Average Shares": 1285100000.0,
+    "fy_cols": [
+      "2025-04-30",
+      "2026-04-30"
+    ],
+    "fy_Total Revenue": [
+      33537000000.0,
+      36364000000.0
+    ],
+    "fy_Gross Profit": [
+      21905000000.0,
+      23643000000.0
+    ],
+    "fy_EBITDA": [
+      9218000000.0,
+      9809000000.0
+    ],
+    "fy_Operating Income": [
+      6540000000.0,
+      6828000000.0
+    ],
+    "fy_Net Income": [
+      4662000000.0,
+      4801000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      1289900000.0,
+      1288100000.0
+    ],
+    "bs_date": "2026-07-31",
+    "Total Debt": 28153000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 8819000000.0,
+    "Cash And Cash Equivalents": 1691000000.0,
+    "Minority Interest": 618000000.0,
+    "Ordinary Shares Number": 1280046863.0,
+    "LTM_FCF": 6132000000.0
+  },
+  "SYK": {
+    "price_2026_11_27": 334.2699890136719,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Total Revenue": 26300000000.0,
+    "Gross Profit": 17184000000.0,
+    "EBITDA": 6923000000.0,
+    "Operating Income": 5734000000.0,
+    "Net Income": 3623000000.0,
+    "Diluted Average Shares": 384700000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      22595000000.0,
+      25116000000.0
+    ],
+    "fy_Gross Profit": [
+      14440000000.0,
+      16065000000.0
+    ],
+    "fy_EBITDA": [
+      4951000000.0,
+      6314000000.0
+    ],
+    "fy_Operating Income": [
+      4666000000.0,
+      5059000000.0
+    ],
+    "fy_Net Income": [
+      2993000000.0,
+      3246000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      385600000.0,
+      386500000.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 14930000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 3271000000.0,
+    "Cash And Cash Equivalents": 3271000000.0,
+    "Ordinary Shares Number": 380691004.0,
+    "LTM_FCF": 4573000000.0
+  },
+  "BSX": {
+    "price_2026_11_27": 45.25,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Total Revenue": 21069000000.0,
+    "Gross Profit": 14567000000.0,
+    "EBITDA": 5463000000.0,
+    "Operating Income": 4338000000.0,
+    "Net Income": 3502000000.0,
+    "Diluted Average Shares": 1452000000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      16747000000.0,
+      20074000000.0
+    ],
+    "fy_Gross Profit": [
+      11490000000.0,
+      13853000000.0
+    ],
+    "fy_EBITDA": [
+      3856000000.0,
+      5102000000.0
+    ],
+    "fy_Operating Income": [
+      3002000000.0,
+      3971000000.0
+    ],
+    "fy_Net Income": [
+      1854000000.0,
+      2898000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      1485900000.0,
+      1494500000.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 11953000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 609000000.0,
+    "Cash And Cash Equivalents": 609000000.0,
+    "Minority Interest": 243000000.0,
+    "Preferred Stock": 0.0,
+    "Ordinary Shares Number": 1449465519.0,
+    "LTM_FCF": 1456000000.0
+  },
+  "ABT": {
+    "price_2026_11_27": 108.06999969482422,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Diluted Average Shares": 1738000000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      41950000000.0,
+      44328000000.0
+    ],
+    "fy_Gross Profit": [
+      23244000000.0,
+      25009000000.0
+    ],
+    "fy_EBITDA": [
+      10790000000.0,
+      12075000000.0
+    ],
+    "fy_Operating Income": [
+      6825000000.0,
+      8053000000.0
+    ],
+    "fy_Net Income": [
+      13402000000.0,
+      6524000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      1748000000.0,
+      1749000000.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 31159000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 4298000000.0,
+    "Cash And Cash Equivalents": 4052000000.0,
+    "Minority Interest": 596000000.0,
+    "Preferred Stock": 0.0,
+    "Ordinary Shares Number": 1731941601.0,
+    "LTM_FCF": 7057000000.0
+  },
+  "DHR": {
+    "price_2026_11_27": 228.88999938964844,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Total Revenue": 25608000000.0,
+    "Gross Profit": 15005000000.0,
+    "EBITDA": 7808000000.0,
+    "Operating Income": 5218000000.0,
+    "Net Income": 4331000000.0,
+    "Diluted Average Shares": 706800000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      23875000000.0,
+      24568000000.0
+    ],
+    "fy_Gross Profit": [
+      14206000000.0,
+      14523000000.0
+    ],
+    "fy_EBITDA": [
+      7276000000.0,
+      6945000000.0
+    ],
+    "fy_Operating Income": [
+      4863000000.0,
+      4690000000.0
+    ],
+    "fy_Net Income": [
+      3899000000.0,
+      3614000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      737200000.0,
+      716100000.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 26482000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 5682000000.0,
+    "Cash And Cash Equivalents": 5682000000.0,
+    "Minority Interest": 12000000.0,
+    "Ordinary Shares Number": 702900000.0,
+    "LTM_FCF": 5727000000.0
+  },
+  "TMO": {
+    "price_2026_11_27": 683.0399780273438,
+    "ltm_cols": [
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30",
+      "2026-09-30"
+    ],
+    "Total Revenue": 47351000000.0,
+    "Gross Profit": 19454000000.0,
+    "EBITDA": 12542000000.0,
+    "Operating Income": 8863000000.0,
+    "Net Income": 7072000000.0,
+    "Diluted Average Shares": 371000000.0,
+    "fy_cols": [
+      "2024-12-31",
+      "2025-12-31"
+    ],
+    "fy_Total Revenue": [
+      42879000000.0,
+      44557000000.0
+    ],
+    "fy_Gross Profit": [
+      17702000000.0,
+      18239000000.0
+    ],
+    "fy_EBITDA": [
+      11535000000.0,
+      11507000000.0
+    ],
+    "fy_Operating Income": [
+      7717000000.0,
+      8110000000.0
+    ],
+    "fy_Net Income": [
+      6335000000.0,
+      6704000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      383000000.0,
+      378000000.0
+    ],
+    "bs_date": "2026-09-30",
+    "Total Debt": 41370000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 6061000000.0,
+    "Cash And Cash Equivalents": 5461000000.0,
+    "Minority Interest": 134000000.0,
+    "Preferred Stock": 0.0,
+    "Ordinary Shares Number": 370515868.0,
+    "LTM_FCF": 7596000000.0
+  },
+  "BDX": {
+    "price_2026_11_27": 219.36000061035156,
+    "ltm_cols": [
+      "2025-09-30",
+      "2025-12-31",
+      "2026-03-31",
+      "2026-06-30"
+    ],
+    "Total Revenue": 20840000000.0,
+    "Gross Profit": 9679000000.0,
+    "EBITDA": 4411000000.0,
+    "Operating Income": 2866000000.0,
+    "Net Income": 941000000.0,
+    "Diluted Average Shares": 275158000.0,
+    "fy_cols": [
+      "2024-09-30",
+      "2025-09-30"
+    ],
+    "fy_Total Revenue": [
+      20178000000.0,
+      21840000000.0
+    ],
+    "fy_Gross Profit": [
+      9125000000.0,
+      9925000000.0
+    ],
+    "fy_EBITDA": [
+      4819000000.0,
+      4956000000.0
+    ],
+    "fy_Operating Income": [
+      2856000000.0,
+      2986000000.0
+    ],
+    "fy_Net Income": [
+      1705000000.0,
+      1678000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      291009000.0,
+      288509000.0
+    ],
+    "bs_date": "2026-06-30",
+    "Total Debt": 16808000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 709000000.0,
+    "Cash And Cash Equivalents": 708000000.0,
+    "Ordinary Shares Number": 272386800.0,
+    "LTM_FCF": 2534000000.0
+  },
+  "EKTA-B.ST": {
+    "price_2026_11_27": 61.900001525878906,
+    "ltm_cols": [
+      "2025-10-31",
+      "2026-01-31",
+      "2026-04-30",
+      "2026-07-31"
+    ],
+    "Total Revenue": 16607000000.0,
+    "Gross Profit": 6413000000.0,
+    "EBITDA": 1535000000.0,
+    "Operating Income": 278000000.0,
+    "Net Income": -362000000.0,
+    "Diluted Average Shares": 382135000.0,
+    "fy_cols": [
+      "2025-04-30",
+      "2026-04-30"
+    ],
+    "fy_Total Revenue": [
+      18016000000.0,
+      16718000000.0
+    ],
+    "fy_Gross Profit": [
+      6746000000.0,
+      6249000000.0
+    ],
+    "fy_EBITDA": [
+      2206000000.0,
+      1412000000.0
+    ],
+    "fy_Operating Income": [
+      900000000.0,
+      101000000.0
+    ],
+    "fy_Net Income": [
+      237000000.0,
+      -519000000.0
+    ],
+    "fy_Diluted Average Shares": [
+      382135000.0,
+      382216000.0
+    ],
+    "bs_date": "2026-07-31",
+    "Total Debt": 6830000000.0,
+    "Cash Cash Equivalents And Short Term Investments": 2305000000.0,
+    "Cash And Cash Equivalents": 2305000000.0,
+    "Minority Interest": 40000000.0,
+    "Ordinary Shares Number": 382083120.0,
+    "LTM_FCF": 1544000000.0
+  }
+}

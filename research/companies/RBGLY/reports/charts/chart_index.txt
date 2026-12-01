@@ -1,0 +1,127 @@
+RECKITT BENCKISER GROUP PLC (LSE: RKT.L / OTCMKTS: RBGLY) — CHART INDEX
+Report Date: 2026-11-30 | Valuation Date: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 23
+================================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - Reckitt (LSE: RKT.L) 24-Month Share Price vs. FTSE 100
+    Section: Page 1 Summary | Dimensions: 2614x1390px (363 KB)
+    Source:  Yahoo Finance / LSE closing prices through 2026-11-27 (adjusted for Feb 2026 24-for-25 consolidation); Reckitt RNS.
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Revenue Transition & Continuing Core + MJN Growth (FY22A–FY31E)
+    Section: Financial Performance | Dimensions: 2673x1451px (243 KB)
+    Source:  Reckitt AR 2025 Note 2, H1/Q3 2026 RNS, RBGLY_Financial_Model_2026-11-30.xlsx (Base Case [ASSUMPTION]).
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Core Reckitt Revenue by Product Category (FY2022A–FY2031E)
+    Section: Financial Performance | Dimensions: 2674x1510px (206 KB)
+    Source:  Reckitt AR 2025 Note 2 (p. 145), Q3 2026 RNS, internal draft model [ASSUMPTION].
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Core Reckitt Revenue by Geographic Area & EM Mix % (FY2022A–FY2031E)
+    Section: Financial Performance | Dimensions: 2694x1510px (200 KB)
+    Source:  Reckitt AR 2025 Note 2 (p. 145), Q3 2026 RNS, internal draft model [ASSUMPTION].
+
+05. chart_05_portfolio_transformation_mix.png
+    Title:   Figure 5 - Strategic Portfolio Transformation: Essential Home Divestiture Mix Shift
+    Section: Company 101 | Dimensions: 2596x1364px (252 KB)
+    Source:  Reckitt AR 2025 Note 2, Essential Home Divestiture RNS (2025-12-31), Base Case model [ASSUMPTION].
+
+06. chart_06_core_category_lfl_momentum.png
+    Title:   Figure 6 - Like-for-Like (LFL) Revenue Growth Momentum by Area & Category
+    Section: Company 101 | Dimensions: 2733x1421px (181 KB)
+    Source:  Reckitt FY2025 Annual Report (pp. 34–39) & Q3 2026 Trading Update RNS (2026-10-27, pp. 1, 4–7).
+
+07. chart_07_geographic_profitability_profile.png
+    Title:   Figure 7 - FY2025A Operating Segment Scale vs. Adjusted Operating Margin
+    Section: Company 101 | Dimensions: 2615x1390px (233 KB)
+    Source:  Reckitt Annual Report 2025 Note 2 (p. 145) & Financial Performance Review (pp. 35–39).
+
+08. chart_08_fuel_for_growth_fixed_costs.png
+    Title:   Figure 8 - Fuel for Growth: Fixed-Cost Compression Funding Brand Investment
+    Section: Investment Thesis | Dimensions: 2674x1420px (241 KB)
+    Source:  Reckitt FY2025 & H1 2026 Factsheets (p. 5), H1 2026 RNS (p. 36), Base Case model [ASSUMPTION].
+
+09. chart_10_gross_margin_trajectory.png
+    Title:   Figure 10 - Gross Profit & Gross Margin Expansion Post-Vestacy TSA Wind-Down
+    Section: Financial Performance | Dimensions: 2674x1391px (225 KB)
+    Source:  Reckitt AR 2025 (p. 133), H1 2026 RNS (p. 37), internal Base Case model [ASSUMPTION].
+
+10. chart_11_ebit_ebitda_margins.png
+    Title:   Figure 11 - Operating & EBITDA Margin Trajectory (GAAP/IFRS vs. Adjusted)
+    Section: Financial Performance | Dimensions: 2674x1420px (277 KB)
+    Source:  Reckitt AR 2025 (pp. 133, 208–209), internal Base Case model (SBC strictly expensed) [ASSUMPTION].
+
+11. chart_12_free_cash_flow_conversion.png
+    Title:   Figure 12 - Free Cash Flow Generation & Margin Expansion (FY2022A–FY2031E)
+    Section: Financial Performance | Dimensions: 2674x1390px (233 KB)
+    Source:  Reckitt AR 2025 (p. 136), internal Base Case model (Cash Flow Statement tab) [ASSUMPTION].
+
+12. chart_13_capital_allocation_waterfall.png
+    Title:   Figure 13 - Capital Allocation: CapEx, Progressive Dividends, Buybacks & Special Return
+    Section: Financial Performance | Dimensions: 2645x1421px (160 KB)
+    Source:  Reckitt AR 2025 (p. 136), H1 2026 RNS Note 10 (p. 26), Base Case model [ASSUMPTION].
+
+13. chart_14_scenario_revenue_fcf_comparison.png
+    Title:   Figure 14 - Bear / Base / Bull Scenario Operating & Valuation Outcomes
+    Section: Scenario Analysis | Dimensions: 2733x1364px (263 KB)
+    Source:  RBGLY_Financial_Model_2026-11-30.xlsx (Scenarios & Valuation Summary tabs) [ASSUMPTION].
+
+14. chart_16_competitive_margin_matrix.png
+    Title:   Figure 16 - Competitive Profitability Matrix: Gross Margin vs. EBITDA Margin
+    Section: Competitive Landscape | Dimensions: 2615x1510px (220 KB)
+    Source:  Yahoo Finance peer LTM data (2026-11-27), Reckitt FY2027E IFRS Base Case model [ASSUMPTION].
+
+15. chart_18_eps_and_share_count.png
+    Title:   Figure 18 - Adjusted EPS Compounding & Buyback-Driven Share Count Contraction
+    Section: Financial Performance | Dimensions: 2673x1391px (229 KB)
+    Source:  Reckitt AR 2025 (pp. 208–209), H1 2026 RNS Note 7 & 9 (24:25 consolidation), Base Case model [ASSUMPTION].
+
+16. chart_25_negative_working_capital.png
+    Title:   Figure 25 - Structural Negative Net Working Capital Advantage (FY2022A–FY2031E)
+    Section: Financial Performance | Dimensions: 2673x1362px (201 KB)
+    Source:  Reckitt AR 2025 Balance Sheet (p. 134), H1 2026 RNS (p. 38), Base Case model [ASSUMPTION].
+
+17. chart_26_leverage_and_debt_profile.png
+    Title:   Figure 26 - Net Debt & Leverage Trajectory Post-Special Dividend (FY2022A–FY2031E)
+    Section: Financial Performance | Dimensions: 2674x1391px (250 KB)
+    Source:  Reckitt AR 2025 Note 15 & 17, H1 2026 RNS (p. 38), Moody's A3 Stable (Mar 2025), Base Case model [ASSUMPTION].
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 - DCF Perpetuity Growth Sensitivity Matrix (LSE: RKT.L £ / Share)
+    Section: Valuation Analysis | Dimensions: 2227x1569px (247 KB)
+    Source:  RBGLY_Financial_Model_2026-11-30.xlsx (DCF tab live SUMPRODUCT sensitivity; Base center £64.56, current £57.68).
+
+19. chart_29_dcf_ev_to_equity_bridge.png
+    Title:   Figure 29 - DCF Base Case Enterprise-to-Equity Value Bridge (Perpetuity Growth)
+    Section: Valuation Analysis | Dimensions: 2733x1450px (167 KB)
+    Source:  RBGLY_Financial_Model_2026-11-30.xlsx (DCF tab); H1 2026 RNS Balance Sheet & Note 12; Base NEC reserve -£500m [ASSUMPTION].
+
+20. chart_30_comps_margin_vs_multiple.png
+    Title:   Figure 30 - Global Peer Valuation Regression: EBITDA Margin vs. EV/EBITDA
+    Section: Valuation Analysis | Dimensions: 2615x1480px (237 KB)
+    Source:  Yahoo Finance live peer multiples (2026-11-27), Reckitt FY2027E IFRS EBITDA multiple (Comparable Companies tab).
+
+21. chart_31_peer_multiples_bar.png
+    Title:   Figure 31 - Peer Group EV/EBITDA Comparison vs. Reckitt & Kenvue M&A Precedent
+    Section: Valuation Analysis | Dimensions: 2674x1451px (174 KB)
+    Source:  Yahoo Finance currency-aligned GBP peer multiples (2026-11-27); Kimberly-Clark / Kenvue deal (2026-11-02).
+
+22. chart_32_valuation_football_field.png
+    Title:   Figure 32 - Valuation Football Field Summary (LSE: RKT.L £ / Share)
+    Section: Valuation Analysis | Dimensions: 2733x1599px (243 KB)
+    Source:  RBGLY_Financial_Model_2026-11-30.xlsx (Valuation Summary tab; 50% PGR / 25% Exit / 25% Comps).
+
+23. chart_33_nec_litigation_sensitivity.png
+    Title:   Figure 33 - Mead Johnson NEC Litigation Reserve Sensitivity (£0.79/sh per £500M)
+    Section: Valuation Analysis | Dimensions: 2615x1362px (211 KB)
+    Source:  RBGLY_Financial_Model_2026-11-30.xlsx (Valuation Summary NEC table); MDL-3026 tracker (Nov 2026) [ASSUMPTION].
+
+================================================================================================
+OMITTED CATALOG CHARTS (NON-DISCLOSURE / NON-APPLICABILITY PER RESEARCH INTEGRITY RULE):
+- chart_09 (Customer Concentration): Omitted; Reckitt AR 2025 Note 2 (p. 146) discloses zero customers >10% of net revenue.
+- chart_17 (Granular Brand Market Share): Omitted; Reckitt discloses aggregate Top CMU share % (51% FY25 / 45% H1 26) rather than individual brand share time series.
+- chart_19 / chart_20 (SaaS Customer Acquisition / Cohorts): Not applicable to CPG retail/pharmacy model.
+- chart_35 (Sell-Side Target Distribution): Omitted; no live institutional consensus feed connected (zero fabrication rule).

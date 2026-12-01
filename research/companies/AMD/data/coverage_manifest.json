@@ -1,0 +1,17 @@
+{
+  "ticker": "AMD",
+  "company_name": "Advanced Micro Devices, Inc.",
+  "exchange": "NASDAQ",
+  "cik": "0000002488",
+  "sec_filer": true,
+  "is_financial_or_reit": false,
+  "is_otc_only": false,
+  "report_date": "2026-11-30",
+  "valuation_date": "2026-11-27",
+  "currency": "USD",
+  "headline_metrics": {
+    "rating": "Sell",
+    "current_price": 424.54,
+    "target_price": 329.0
+  }
+}

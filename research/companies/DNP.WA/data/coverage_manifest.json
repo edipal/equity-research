@@ -1,0 +1,28 @@
+{
+  "ticker": "DNP.WA",
+  "company_name": "Dino Polska S.A.",
+  "primary_listing": "DNP.WA",
+  "exchange": "Warsaw Stock Exchange (WSE)",
+  "trading_currency": "PLN",
+  "reporting_currency": "PLN",
+  "accounting_standard": "EU-IFRS",
+  "fiscal_year_end": "1231",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "fx_pair": "EURPLN=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Poland 10Y Gov",
+  "headline_metrics": {
+    "rating": "HOLD",
+    "current_price": 37.38,
+    "target_price": 38.50,
+    "target_price_raw": 38.62,
+    "implied_return": 0.0300,
+    "diluted_shares_m": 980.40,
+    "market_cap_m": 36647.35,
+    "enterprise_value_m": 36709.75,
+    "wacc": 0.0971,
+    "terminal_growth": 0.0300,
+    "risk_free_rate": 0.0611
+  }
+}

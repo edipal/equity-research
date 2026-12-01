@@ -1,0 +1,89 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+MONDELEZ INTERNATIONAL, INC. (NASDAQ: MDLZ) — CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI PNG | Total Charts Generated: 20
+========================================================================
+
+01. chart_01_stock_price_performance.png
+    Title : MDLZ 5-Year Share Price Performance & Relative Benchmarks
+    Source: Yahoo Finance (2021-11-29 to 2026-11-27); Internal Valuation Model
+
+02. chart_02_revenue_and_growth.png
+    Title : Consolidated Net Revenues & YoY Growth (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks, Q3 2026 10-Q; Internal Base Model [ASSUMPTION]
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title : Revenue by Product Category (Stacked Area, FY22A–FY30E)
+    Source: SEC FY24/FY25 10-K Note 18, Q3 26 10-Q Note 15; Internal Base Model [ASSUMPTION]
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title : Revenue by Geographic Segment (Stacked Bar, FY22A–FY30E)
+    Source: SEC FY24/FY25 10-K Note 18, Q3 26 10-Q Note 15; Internal Base Model [ASSUMPTION]
+
+05. chart_05_cocoa_futures_vs_gross_margin.png
+    Title : ICE Cocoa Futures vs. MDLZ GAAP & Adjusted Gross Margin Cycle
+    Source: Yahoo Finance (CC=F through 2026-11-27); SEC FY22-FY25 10-Ks & Q3 2026 ER
+
+06. chart_06_organic_volmix_vs_pricing.png
+    Title : Organic Net Revenue: Vol/Mix vs. Pricing Decomposition
+    Source: SEC FY2025 Form 10-K MD&A & Q3 FY2026 Form 8-K Earnings Release (2026-10-29)
+
+07. chart_07_segment_operating_margins.png
+    Title : Q3 FY2026 Segment Adjusted OI Margin & YoY Growth Inflection
+    Source: Q3 FY2026 Form 8-K Earnings Release Non-GAAP Reconciliation (2026-10-29)
+
+08. chart_08_gaap_vs_adjusted_ebit_bridge.png
+    Title : GAAP vs. Adjusted EBIT & MTM Derivative Swings (FY22A–FY28E)
+    Source: SEC FY24/FY25 10-Ks, Q3 2026 ER; Internal Base Model [ASSUMPTION]
+
+09. chart_09_profitability_margins_trajectory.png
+    Title : Gross, EBITDA & EBIT Margin Recovery Trajectory (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks; Internal Base Model [ASSUMPTION]
+
+10. chart_10_eps_gaap_vs_adjusted.png
+    Title : GAAP vs. Adjusted Diluted EPS Trajectory (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks, Q3 2026 ER Guidance; Internal Base Model [ASSUMPTION]
+
+11. chart_11_fcf_and_conversion.png
+    Title : CFO, CapEx, Levered FCF & FCF Margin (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks, Q3 2026 ER Guidance (~$3.0B FY26E); Internal Base Model [ASSUMPTION]
+
+12. chart_12_capital_allocation_returns.png
+    Title : Capital Allocation: Dividends, Share Buybacks & CapEx (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks; Internal Base Model [ASSUMPTION]
+
+13. chart_13_dividend_growth_and_yield.png
+    Title : Dividend Per Share Growth & FCF Payout Coverage (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks, Q3 2026 10-Q; Internal Base Model [ASSUMPTION]
+
+14. chart_14_debt_leverage_deleveraging.png
+    Title : Gross Debt, Net Debt & Net Debt / EBITDA Trajectory (FY22A–FY30E)
+    Source: SEC FY24/FY25 10-Ks, Q3 2026 10-Q; Internal Base Model [ASSUMPTION]
+
+15. chart_15_debt_maturity_wall.png
+    Title : Long-Term Debt Maturity Wall & Currency/Coupon Mix
+    Source: SEC FY2025 Form 10-K Note 8 (filed 2026-02-04)
+
+16. chart_16_working_capital_efficiency.png
+    Title : Working Capital Cycle: DSO, DIO, DPO & Cash Conversion Cycle
+    Source: SEC FY22-FY25 10-Ks; Internal Base Model [ASSUMPTION]
+
+17. chart_17_peer_multiples_comparison.png
+    Title : Peer Trading Multiples: EV/EBITDA & Forward P/E Benchmarking
+    Source: Yahoo Finance (2026-11-27); Internal Model Comparable Companies Tab
+
+18. chart_18_peer_margins_vs_valuation.png
+    Title : Peer Positioning: Gross Margin vs. EV/EBITDA Valuation
+    Source: Yahoo Finance (2026-11-27); Internal Model Comparable Companies Tab
+
+19. chart_28_dcf_sensitivity_heatmap.png
+    Title : DCF Sensitivity 2-Way Heatmap (WACC × Terminal Growth g)
+    Source: Audited MDLZ Financial Model (DCF!C54:G58, EOY t=5.0) [ASSUMPTION]
+
+20. chart_32_valuation_football_field.png
+    Title : Valuation Football Field & Scenario Range
+    Source: Audited MDLZ Financial Model (Valuation Summary Tab); Yahoo Finance (2026-11-27)
+
+OMITTED NON-DISCLOSED CHARTS (Per No-Fabrication Guardrail):
+- SaaS/Cohort charts (ARR, NDR, LTV/CAC, Rule of 40): Not applicable to CPG/snacking business model.
+- Private funding rounds / unit store economics: Public issuer; does not operate retail stores.
+- Customer concentration pie chart: No single customer >= 10% of consolidated revenue (FY2025 10-K Item 1).

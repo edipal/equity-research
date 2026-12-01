@@ -1,0 +1,75 @@
+{
+  "ticker": "IBE",
+  "exchange_ticker": "BME: IBE.MC",
+  "company": "Iberdrola, S.A.",
+  "as_of_date": "2026-11-30",
+  "market_close_date": "2026-11-27",
+  "primary_sources": [
+    {
+      "id": "IBE-9M26-PR",
+      "title": "Iberdrola 9M 2026 Financial Results Press Release & Presentation (Net Profit €5,816M, Adj. Net Profit €5,141M, Adj. EBITDA €11,891M, RAB €56B, Raised FY26 Guidance >= +10%)",
+      "date": "2026-10-21",
+      "url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-9m-2026-net-profit-up-10-to-5-8-billion-networks-growth-all-geographies"
+    },
+    {
+      "id": "IBE-9M26-RPT",
+      "title": "Iberdrola 9M 2026 Results Report & Presentation (CNMV Filing)",
+      "date": "2026-10-21",
+      "url": "https://www.iberdrola.com/documents/20125/6230700/report-269M.pdf"
+    },
+    {
+      "id": "SP-NOV26",
+      "title": "S&P Global Ratings Research Update: Iberdrola 'BBB+/A-2' Ratings Affirmed On Supportive Strategy Execution; Outlook Stable (FFO/Debt threshold lowered to >15%, Caruna & 2026-2030 credit forecast)",
+      "date": "2026-11-26",
+      "url": "https://www.spglobal.com/ratings/en/regulatory/article/-/view/type/HTML/id/3668335"
+    },
+    {
+      "id": "IBE-H126-PR",
+      "title": "Iberdrola H1 2026 Financial Results Press Release & Condensed Consolidated Interim Financial Statements (Limited Review)",
+      "date": "2026-07-22",
+      "url": "https://www.iberdrola.com/press-room/news/detail/investment-uk-us-brazil-electricity-networks-drives-increase-iberdrolas-reported-net-profit-4-point-34bn-h1-2026-22"
+    },
+    {
+      "id": "IBE-FY25-PR",
+      "title": "Iberdrola FY2025 Full-Year Results Press Release, Presentation & Audited Consolidated Annual Accounts (KPMG Auditores, S.L.)",
+      "date": "2026-02-25",
+      "url": "https://www.iberdrola.com/press-room/news/detail/investments-of-14-46-billion-drive-12-percent-growth-in-reported-net-profit"
+    },
+    {
+      "id": "IBE-CMD25",
+      "title": "Iberdrola Capital Markets Day 2025: Strategic Plan 2025-2028 (€58B Gross Investments, €37B Networks, RAB €70B by 2028)",
+      "date": "2025-09-24",
+      "url": "https://www.iberdrola.com/press-room/news/detail/iberdrola-invest-58-bn-to-2028-accelerate-growth-networks-us-uk"
+    },
+    {
+      "id": "IBE-CORP-OPS",
+      "title": "Iberdrola Main Corporate Operations (Caruna Finland €5B EV 80% Acquisition EC FSR Approved Nov 2026; Neoenergia 100% Buyout May 2026; Mexico Exit Apr 2026; ENW 88% UK Acquisition Oct 2024)",
+      "date": "2026-11-26",
+      "url": "https://www.iberdrola.com/shareholders-investors/operational-financial-information/corporate-operations"
+    },
+    {
+      "id": "IBE-FIN-STRAT",
+      "title": "Iberdrola Fixed Income Financial Strategy & Bonds Overview (9M 2026 Adjusted Net Debt €54.6B, Liquidity €23.0B, Perpetual Hybrid Bond Schedule €8.25B)",
+      "date": "2026-10-21",
+      "url": "https://www.iberdrola.com/shareholders-investors/investors/fixed-income/financial-strategy"
+    },
+    {
+      "id": "IBE-GOV",
+      "title": "Iberdrola Corporate Governance & Executive Biographies (Ignacio Sánchez Galán, Pedro Azagra Blázquez, José Sainz Armada, Santiago Martínez Garrido)",
+      "date": "2026-11-20",
+      "url": "https://www.iberdrola.com/about-us/management-team/executives"
+    },
+    {
+      "id": "YF-MKT",
+      "title": "Yahoo Finance Market Data & Peer Comparables (IBE.MC, ENEL.MI, ENGI.PA, EOAN.DE, RWE.DE, NG.L, SSE.L, EDP.LS, NEE, ^IBEX, ^STOXX50E, EURUSD=X, EURGBP=X)",
+      "date": "2026-11-27",
+      "url": "https://finance.yahoo.com/quote/IBE.MC"
+    },
+    {
+      "id": "BUND-YLD",
+      "title": "LSEG / Trading Economics Eurozone Sovereign Yields (German 10Y Bund 3.27%, Spanish 10Y Bono 3.84% as of 2026-11-27 close)",
+      "date": "2026-11-27",
+      "url": "https://tradingeconomics.com/germany/government-bond-yield"
+    }
+  ]
+}

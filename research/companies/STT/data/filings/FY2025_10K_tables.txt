@@ -1,0 +1,778 @@
+
+=== FY2025_10K.htm TABLE 3 (12 rows) ===
+  MA | 04-2456637
+  (State or other jurisdiction of incorporation) | (I.R.S. Employer Identification No.)
+  One Congress Street
+  Boston, | MA | 02114
+  (Address of principal executive offices) | (Zip Code)
+  (617) | 786-3000
+  (Registrant’s telephone number, including area code)
+  Securities registered pursuant to Section 12(b) of the Act:
+  Title of Each Class | Trading Symbol(s) | Name of each exchange on which registered
+  Common Stock, $1 par value per share | STT | New York Stock Exchange
+  Depositary Shares, each representing a 1/4,000th ownership interest in a share of | STT.PRG | New York Stock Exchange
+  Fixed-to-Floating Rate Non-Cumulative Perpetual Preferred Stock, Series G, without par value per share
+
+=== FY2025_10K.htm TABLE 6 (49 rows) ===
+  Page
+  Forward-Looking Statements | 4
+  Risk Factors Summary | 4
+  PART I
+  Item 1 | Business | 6
+  Item 1A | Risk Factors | 21
+  Item 1B | Unresolved Staff Comments | 52
+  Item 1C | Cybersecurity | 52
+  Item 2 | Properties | 53
+  Item 3 | Legal Proceedings | 53
+  Item 4 | Mine Safety Disclosures | 53
+  Supplemental Item | Information about our Executive Officers | 54
+  PART II
+  Item 5 | Market for Registrant’s Common Equity, Related Stockholder Matters and Issuer Purchases of Equity Securities | 56
+  Item 6 | [Reserved] | 59
+  Item 7 | Management’s Discussion and Analysis of Financial Condition and Results of Operations | 59
+  General | 59
+  Financial Results and Highlights | 60
+  Consolidated Results of Operations | 61
+  Total Revenue | 61
+  Net Interest Income | 68
+  Provision for Credit Losses | 71
+  Expenses | 71
+  Repositioning Charges | 72
+  Income Tax Expense | 72
+  Line of Business Information | 72
+  Investment Servicing | 72
+  Investment Management | 73
+  Financial Condition | 73
+  Investment Securities | 74
+  Loans | 77
+  Risk Management | 79
+  Credit and Counterparty Risk Management | 82
+  Liquidity Risk Management | 87
+  Operational Risk Management | 92
+  Information Technology Risk Management | 93
+  Market Risk Management | 94
+  Model Risk Management | 101
+  Strategic Risk Management | 102
+  Capital | 102
+  Off-Balance Sheet Arrangements | 112
+  Significant Accounting Estimates | 112
+  Recent Accounting Developments | 113
+  Item 7A | Quantitative and Qualitative Disclosures About Market Risk | 114
+  Item 8 | Financial Statements and Supplementary Data | 114
+  Report of Independent Registered Public Accounting Firm (PCAOB ID: 42 ) | 115
+  Consolidated Statement of Income | 117
+  Consolidated Statement of Comprehensive Income | 118
+  Consolidated Statement of Condition | 119
+
+=== FY2025_10K.htm TABLE 14 (28 rows) ===
+  TABLE 1: OVERVIEW OF FINANCIAL RESULTS
+  Years Ended December 31,
+  (Dollars in millions, except per share amounts) | 2025 | 2024 | 2023
+  Total fee revenue | 10,980 | 10,156 | 9,480
+  Net interest income | 2,960 | 2,923 | 2,759
+  Total other income | 4 | (79) | (294)
+  Total revenue | 13,944 | 13,000 | 11,945
+  Provision for credit losses | 59 | 75 | 46
+  Total expenses | 10,154 | 9,530 | 9,583
+  Income before income tax expense | 3,731 | 3,395 | 2,316
+  Income tax expense | 786 | 708 | 372
+  Net income | 2,945 | 2,687 | 1,944
+  Adjustments to net income:
+  Dividends on preferred stock (1) | (226) | (202) | (122)
+  Earnings allocated to participating securities (2) | (2) | (2) | (1)
+  Net income available to common shareholders | 2,717 | 2,483 | 1,821
+  Earnings per common share:
+  Basic | 9.55 | 8.33 | 5.65
+  Diluted | 9.40 | 8.21 | 5.58
+  Average common shares outstanding (in thousands):
+  Basic | 284,545 | 297,883 | 322,337
+  Diluted | 289,019 | 302,226 | 326,568
+  Cash dividends declared per common share | 3.20 | 2.90 | 2.64
+  Return on average common equity | 11.5 | 11.1 | 8.2
+  Pre-tax margin | 26.8 | 26.1 | 19.4
+  Return on average assets | 0.9 | 0.9 | 0.7
+  Common dividend payout | 34.0 | 35.3 | 47.3
+  Average common equity to average total assets | 6.9 | 7.2 | 8.1
+
+=== FY2025_10K.htm TABLE 16 (21 rows) ===
+  TABLE 2: TOTAL REVENUE
+  Years Ended December 31, | % Change 2025 vs. 2024 | % Change 2024 vs. 2023
+  (Dollars in millions) | 2025 | 2024 | 2023
+  Fee revenue:
+  Servicing fees | 5,324 | 5,016 | 4,922 | 6 | 2
+  Management fees | 2,398 | 2,124 | 1,876 | 13 | 13
+  Foreign exchange trading services | 1,614 | 1,401 | 1,265 | 15 | 11
+  Securities finance | 505 | 438 | 426 | 15 | 3
+  Front office software and data | 657 | 639 | 580 | 3 | 10
+  Lending related and other fees | 246 | 249 | 231 | (1) | 8
+  Software and processing fees | 903 | 888 | 811 | 2 | 9
+  Other fee revenue | 236 | 289 | 180 | (18) | 61
+  Total fee revenue | 10,980 | 10,156 | 9,480 | 8 | 7
+  Net interest income:
+  Interest income | 11,644 | 11,977 | 9,180 | (3) | 30
+  Interest expense | 8,684 | 9,054 | 6,421 | (4) | 41
+  Net interest income | 2,960 | 2,923 | 2,759 | 1 | 6
+  Other income:
+  Gains (losses) from sales of available-for-sale securities, net | 4 | (79) | (294) | nm | (73)
+  Total other income | 4 | (79) | (294) | nm | (73)
+  Total revenue | 13,944 | 13,000 | 11,945 | 7 | 9
+
+=== FY2025_10K.htm TABLE 18 (7 rows) ===
+  TABLE 3: ASSETS UNDER CUSTODY AND/OR ADMINISTRATION BY PRODUCT (1)(2)
+  (In billions) | December 31, 2025 | December 31, 2024 | December 31, 2023 | % Change 2025 vs. 2024 | % Change 2024 vs. 2023
+  Collective funds, including ETFs | 17,997 | 15,266 | 14,070 | 18 | 9
+  Mutual funds | 13,518 | 12,301 | 11,009 | 10 | 12
+  Pension products | 10,452 | 9,386 | 8,352 | 11 | 12
+  Insurance and other products | 11,833 | 9,604 | 8,379 | 23 | 15
+  Total | 53,800 | 46,557 | 41,810 | 16 | 11
+
+=== FY2025_10K.htm TABLE 19 (6 rows) ===
+  TABLE 4: ASSETS UNDER CUSTODY AND/OR ADMINISTRATION BY ASSET CLASS (2)
+  (In billions) | December 31, 2025 | December 31, 2024 | December 31, 2023 | % Change 2025 vs. 2024 | % Change 2024 vs. 2023
+  Equities | 31,879 | 27,535 | 24,317 | 16 | 13
+  Fixed-income | 13,830 | 11,933 | 11,043 | 16 | 8
+  Short-term and other investments | 8,091 | 7,089 | 6,450 | 14 | 10
+  Total | 53,800 | 46,557 | 41,810 | 16 | 11
+
+=== FY2025_10K.htm TABLE 20 (6 rows) ===
+  TABLE 5: ASSETS UNDER CUSTODY AND/OR ADMINISTRATION BY GEOGRAPHY (2)(3)
+  (In billions) | December 31, 2025 | December 31, 2024 | December 31, 2023 | % Change 2025 vs. 2024 | % Change 2024 vs. 2023
+  Americas | 37,422 | 33,284 | 29,951 | 12 | 11
+  Europe/Middle East/Africa | 12,918 | 10,179 | 8,913 | 27 | 14
+  Asia/Pacific | 3,460 | 3,094 | 2,946 | 12 | 5
+  Total | 53,800 | 46,557 | 41,810 | 16 | 11
+
+=== FY2025_10K.htm TABLE 29 (37 rows) ===
+  TABLE 10: AVERAGE BALANCES AND INTEREST RATES - FULLY TAXABLE-EQUIVALENT BASIS (1)
+  Years Ended December 31,
+  2025 | 2024 | 2023
+  (Dollars in millions; fully taxable-equivalent basis) | Average Balance | Interest Revenue/Expense | Rate | Average Balance | Interest Revenue/Expense | Rate | Average Balance | Interest Revenue/ Expense | Rate
+  Interest-bearing deposits with banks | 93,546 | 2,911 | 3.11 | 88,754 | 3,634 | 4.09 | 69,883 | 2,869 | 4.11
+  Securities purchased under resale agreements (2) | 8,232 | 672 | 8.16 | 6,789 | 686 | 10.10 | 1,764 | 312 | 17.67
+  Trading account assets | 807 | 4 | 0.45 | 782 | — | — | 711 | — | —
+  Investment securities:
+  Investment securities available-for-sale | 67,497 | 2,995 | 4.44 | 53,572 | 2,682 | 5.01 | 42,850 | 1,748 | 4.08
+  Investment securities held-to-maturity | 43,089 | 917 | 2.13 | 51,212 | 1,090 | 2.13 | 62,915 | 1,262 | 2.01
+  Total Investment securities | 110,586 | 3,912 | 3.54 | 104,784 | 3,772 | 3.60 | 105,765 | 3,010 | 2.85
+  Loans (3) | 45,789 | 2,287 | 5.00 | 39,660 | 2,272 | 5.73 | 34,800 | 1,863 | 5.35
+  Other interest-earning assets (4) | 35,754 | 1,859 | 5.20 | 25,300 | 1,616 | 6.39 | 18,098 | 1,131 | 6.25
+  Average total interest-earning assets | 294,714 | 11,645 | 3.95 | 266,069 | 11,980 | 4.50 | 231,021 | 9,185 | 3.98
+  Cash and due from banks | 4,134 | 3,674 | 3,925
+  Other non-interest-earning assets | 44,657 | 41,980 | 39,750
+  Total assets | 343,505 | 311,723 | 274,696
+  Interest-bearing deposits:
+  U.S. | 156,308 | 5,344 | 3.42 | 135,898 | 5,532 | 4.07 | 110,204 | 3,976 | 3.61
+  Non-U.S. | 71,904 | 1,038 | 1.44 | 64,144 | 1,095 | 1.71 | 62,689 | 1,015 | 1.62
+  Total interest-bearing deposits (5)(6) | 228,212 | 6,382 | 2.80 | 200,042 | 6,627 | 3.31 | 172,893 | 4,991 | 2.89
+  Securities sold under repurchase agreements | 2,198 | 95 | 4.32 | 3,163 | 156 | 4.93 | 3,904 | 34 | 0.87
+  Federal funds purchased | — | — | — | — | — | — | 65 | 3 | 4.82
+  Other short-term borrowings | 9,590 | 434 | 4.53 | 11,425 | 577 | 5.05 | 1,120 | 40 | 3.60
+  Long-term debt | 25,006 | 1,230 | 4.92 | 20,394 | 1,086 | 5.32 | 17,355 | 888 | 5.12
+  Other interest-bearing liabilities (7) | 4,027 | 543 | 13.47 | 4,826 | 608 | 12.59 | 3,891 | 465 | 11.96
+  Average total interest-bearing liabilities | 269,033 | 8,684 | 3.23 | 239,850 | 9,054 | 3.77 | 199,228 | 6,421 | 3.22
+  Non-interest-bearing deposits (5) | 24,790 | 25,569 | 32,218
+  Other non-interest-bearing liabilities | 22,621 | 21,192 | 19,073
+  Preferred shareholders’ equity | 3,486 | 2,773 | 1,976
+  Common shareholders’ equity | 23,575 | 22,339 | 22,201
+  Total liabilities and shareholders’ equity | 343,505 | 311,723 | 274,696
+  Interest rate spread | 0.72 | 0.73 | 0.75
+  Net interest income, fully taxable-equivalent basis | 2,961 | 2,926 | 2,764
+  Net interest margin, fully taxable-equivalent basis | 1.00 | 1.10 | 1.20
+  Tax-equivalent adjustment | (1) | (3) | (5)
+  Net interest income, GAAP basis | 2,960 | 2,923 | 2,759
+
+=== FY2025_10K.htm TABLE 33 (17 rows) ===
+  TABLE 13: INVESTMENT SERVICING LINE OF BUSINESS RESULTS
+  (Dollars in millions, except where otherwise noted) | Years Ended December 31, | % Change 2025 vs. 2024 | % Change 2024 vs. 2023
+  2025 | 2024 | 2023
+  Servicing fees | 5,324 | 5,016 | 4,922 | 6 | 2
+  Foreign exchange trading services | 1,441 | 1,248 | 1,140 | 15 | 9
+  Securities finance | 481 | 415 | 402 | 16 | 3
+  Software and processing fees | 927 | 888 | 811 | 4 | 9
+  Other fee revenue | 209 | 188 | 145 | 11 | 30
+  Total fee revenue | 8,382 | 7,755 | 7,420 | 8 | 5
+  Net interest income | 2,945 | 2,899 | 2,740 | 2 | 6
+  Total other income | 4 | 2 | — | nm | nm
+  Total revenue | 11,331 | 10,656 | 10,160 | 6 | 5
+  Provision for credit losses | 59 | 75 | 46 | (21) | 63
+  Total expenses | 8,056 | 7,687 | 7,413 | 5 | 4
+  Income before income tax expense | 3,216 | 2,894 | 2,701 | 11 | 7
+  Pre-tax margin | 28 | 27 | 27
+  Average assets (in billions) | 339.9 | 308.5 | 271.5
+
+=== FY2025_10K.htm TABLE 35 (14 rows) ===
+  TABLE 14: INVESTMENT MANAGEMENT LINE OF BUSINESS RESULTS
+  (Dollars in millions, except where otherwise noted) | Years Ended December 31, | % Change 2025 vs. 2024 | % Change 2024 vs. 2023
+  2025 | 2024 | 2023
+  Management fees (1) | 2,398 | 2,124 | 1,876 | 13 | 13
+  Foreign exchange trading services (2) | 170 | 138 | 125 | 23 | 10
+  Securities finance | 24 | 23 | 24 | 4 | (4)
+  Other fee revenue (3) | 27 | 35 | 35 | (23) | —
+  Total fee revenue | 2,619 | 2,320 | 2,060 | 13 | 13
+  Net interest income | 15 | 24 | 19 | (38) | 26
+  Total revenue | 2,634 | 2,344 | 2,079 | 12 | 13
+  Total expenses | 1,775 | 1,655 | 1,540 | 7 | 7
+  Income before income tax expense | 859 | 689 | 539 | 25 | 28
+  Pre-tax margin | 33 | 29 | 26
+  Average assets (in billions) | 3.6 | 3.2 | 3.2
+
+=== FY2025_10K.htm TABLE 66 (27 rows) ===
+  TABLE 35: REGULATORY CAPITAL STRUCTURE AND RELATED REGULATORY CAPITAL RATIOS
+  State Street Corporation | State Street Bank
+  (Dollars in millions) | Basel III Advanced Approaches December 31, 2025 | Basel III Standardized Approach December 31, 2025 | Basel III Advanced Approaches December 31, 2024 | Basel III Standardized Approach December 31,
+  Common shareholders’ equity:
+  Common stock and related surplus | 11,209 | 11,209 | 11,226 | 11,226 | 13,333 | 13,333 | 13,333 | 13,333
+  Retained earnings | 31,392 | 31,392 | 29,582 | 29,582 | 16,401 | 16,401 | 15,977 | 15,977
+  Accumulated other comprehensive income (loss) | (1,043) | (1,043) | (2,100) | (2,100) | (815) | (815) | (1,805) | (1,805)
+  Treasury stock, at cost | (17,276) | (17,276) | (16,198) | (16,198) | — | — | — | —
+  Total | 24,282 | 24,282 | 22,510 | 22,510 | 28,919 | 28,919 | 27,505 | 27,505
+  Regulatory capital adjustments:
+  Goodwill and other intangible assets, net of associated deferred tax liabilities | (8,921) | (8,921) | (8,320) | (8,320) | (8,342) | (8,342) | (8,054) | (8,054)
+  Other adjustments (1) | (549) | (549) | (391) | (391) | (419) | (419) | (278) | (278)
+  Common equity tier 1 capital | 14,812 | 14,812 | 13,799 | 13,799 | 20,158 | 20,158 | 19,173 | 19,173
+  Preferred stock | 3,559 | 3,559 | 2,816 | 2,816 | — | — | — | —
+  Tier 1 capital | 18,371 | 18,371 | 16,615 | 16,615 | 20,158 | 20,158 | 19,173 | 19,173
+  Qualifying subordinated long-term debt | 1,872 | 1,872 | 1,861 | 1,861 | 524 | 524 | 530 | 530
+  Adjusted allowance for credit losses | 18 | 203 | — | 183 | 18 | 203 | — | 183
+  Total capital | 20,261 | 20,446 | 18,476 | 18,659 | 20,700 | 20,885 | 19,703 | 19,886
+  Risk-weighted assets:
+  Credit risk (2) | 60,594 | 125,138 | 63,252 | 124,281 | 56,438 | 121,747 | 57,883 | 121,785
+  Operational risk (3) | 51,638 | NA | 49,350 | NA | 50,025 | NA | 47,538 | NA
+  Market risk | 2,125 | 2,125 | 2,000 | 2,000 | 2,125 | 2,125 | 2,000 | 2,000
+  Total risk-weighted assets | 114,357 | 127,263 | 114,602 | 126,281 | 108,588 | 123,872 | 107,421 | 123,785
+  Capital Ratios: | 2025 Minimum Requirements Including Capital Conservation Buffer and G-SIB Surcharge (4) | 2024 Minimum Requirements Including Capital Conservation Buffer and G-SIB Surcharge (4)
+  Common equity tier 1 capital | 8.0 | 8.0 | 13.0 | 11.6 | 12.0 | 10.9 | 18.6 | 16.3 | 17.8 | 15.5
+  Tier 1 capital | 9.5 | 9.5 | 16.1 | 14.4 | 14.5 | 13.2 | 18.6 | 16.3 | 17.8 | 15.5
+  Total capital | 11.5 | 11.5 | 17.7 | 16.1 | 16.1 | 14.8 | 19.1 | 16.9 | 18.3 | 16.1
+
+=== FY2025_10K.htm TABLE 68 (29 rows) ===
+  TABLE 36: CAPITAL ROLL-FORWARD
+  (In millions) | Basel III Advanced Approaches December 31, 2025 | Basel III Standardized Approach December, 31, 2025 | Basel III Advanced Approaches December 31, 2024 | Basel III Standardized Approach December 31, 2024
+  Common equity tier 1 capital:
+  Common equity tier 1 capital balance, beginning of period | 13,799 | 13,799 | 12,971 | 12,971
+  Net income | 2,945 | 2,945 | 2,687 | 2,687
+  Changes in treasury stock, at cost | (1,078) | (1,078) | (1,173) | (1,173)
+  Dividends declared | (1,135) | (1,135) | (1,062) | (1,062)
+  Goodwill and other intangible assets, net of associated deferred tax liabilities | (601) | (601) | 150 | 150
+  Accumulated other comprehensive income (loss) (1) | 1,057 | 1,057 | 254 | 254
+  Other adjustments (1) | (175) | (175) | (28) | (28)
+  Changes in common equity tier 1 capital | 1,013 | 1,013 | 828 | 828
+  Common equity tier 1 capital balance, end of period | 14,812 | 14,812 | 13,799 | 13,799
+  Additional tier 1 capital:
+  Tier 1 capital balance, beginning of period | 16,615 | 16,615 | 14,947 | 14,947
+  Changes in common equity tier 1 capital | 1,013 | 1,013 | 828 | 828
+  Net issuance (redemption) of preferred stock | 743 | 743 | 840 | 840
+  Changes in tier 1 capital | 1,756 | 1,756 | 1,668 | 1,668
+  Tier 1 capital balance, end of period | 18,371 | 18,371 | 16,615 | 16,615
+  Tier 2 capital:
+  Tier 2 capital balance, beginning of period | 1,861 | 2,044 | 1,870 | 2,020
+  Net issuance (redemption) and changes in long-term debt qualifying as tier 2 capital | 11 | 11 | (9) | (9)
+  Changes in allowance for credit losses | 18 | 20 | — | 33
+  Changes in tier 2 capital | 29 | 31 | (9) | 24
+  Tier 2 capital balance, end of period | 1,890 | 2,075 | 1,861 | 2,044
+  Total capital:
+  Total capital balance, beginning of period | 18,476 | 18,659 | 16,817 | 16,967
+  Changes in tier 1 capital | 1,756 | 1,756 | 1,668 | 1,668
+  Changes in tier 2 capital | 29 | 31 | (9) | 24
+  Total capital balance, end of period | 20,261 | 20,446 | 18,476 | 18,659
+
+=== FY2025_10K.htm TABLE 72 (22 rows) ===
+  TABLE 38: TIER 1 AND SUPPLEMENTARY LEVERAGE RATIOS
+  (Dollars in millions) | December 31, 2025 | December 31, 2024
+  State Street:
+  Tier 1 capital | 18,371 | 16,615
+  Average assets | 342,448 | 327,181
+  Less: adjustments for deductions from tier 1 capital and other | (9,470) | (8,711)
+  Adjusted average assets for tier 1 leverage ratio | 332,978 | 318,470
+  Additional SLR exposure | 43,235 | 38,659
+  Adjustments for deductions of qualifying central bank deposits | (91,545) | (87,496)
+  Total assets for SLR | 284,668 | 269,633
+  Tier 1 leverage ratio (1) | 5.5 | 5.2
+  Supplementary leverage ratio | 6.5 | 6.2
+  State Street Bank (2) :
+  Tier 1 capital | 20,158 | 19,173
+  Average assets | 336,795 | 323,086
+  Less: adjustments for deductions from tier 1 capital and other | (8,761) | (8,332)
+  Adjusted average assets for tier 1 leverage ratio | 328,034 | 314,754
+  Additional SLR exposure | 43,346 | 40,299
+  Adjustments for deductions of qualifying central bank deposits | (91,545) | (87,496)
+  Total assets for SLR | 279,835 | 267,557
+  Tier 1 leverage ratio (1) | 6.1 | 6.1
+  Supplementary leverage ratio | 7.2 | 7.2
+
+=== FY2025_10K.htm TABLE 76 (6 rows) ===
+  TABLE 40: PREFERRED STOCK ISSUED AND OUTSTANDING
+  Preferred Stock (1) : | Issuance Date | Depositary Shares Issued | Amount outstanding (in millions) | Ownership Interest Per Depositary Share | Liquidation Preference Per Share | Liquidation Preference Per Depositary Sha
+  Series G | April 2016 | 20,000,000 | 500 | 1/4,000th | 100,000 | 25 | 5.35% (3) | Quarterly: March, June, September and December | 493 | March 15, 2026
+  Series I | January 2024 | 1,500,000 | 1,500 | 1/100th | 100,000 | 1,000 | 6.700% through March 14, 2029; resets March 15, 2029 and every subsequent five year anniversary at five- year U.S. Treasury rate plus 2.613% | Qua
+  Series J | July 2024 | 850,000 | 850 | 1/100th | 100,000 | 1,000 | 6.700% through September 14, 2029; resets September 15, 2029 and every subsequent five year anniversary at the five-year U.S. Treasury rate plus 2.628% |
+  Series K | February 2025 | 750,000 | 750 | 1/100th | 100,000 | 1,000 | 6.450% through September 14, 2030; resets September 15, 2030 and every subsequent five year anniversary at the five- year U.S. Treasury rate plus 2.1
+
+=== FY2025_10K.htm TABLE 79 (12 rows) ===
+  Years Ended December 31,
+  2025 | 2024
+  (Dollars in millions, except per share amounts) | Dividends Declared per Share | Dividends Declared per Depositary Share | Total | Dividends Declared per Share | Dividends Declared per Depositary Share | Total
+  Preferred Stock:
+  Series D | — | — | — | 1,475 | 0.37 | 11
+  Series F | — | — | — | 2,336 | 23.36 | 6
+  Series G | 5,350 | 1.34 | 27 | 5,350 | 1.34 | 27
+  Series H | — | — | — | 6,251 | 62.51 | 31
+  Series I | 6,700 | 67.00 | 100 | 5,863 | 58.63 | 88
+  Series J | 6,700 | 67.00 | 57 | 2,643 | 26.43 | 22
+  Series K | 5,536 | 55.36 | 42 | — | — | —
+  Total | 226 | 185
+
+=== FY2025_10K.htm TABLE 83 (37 rows) ===
+  Years Ended December 31,
+  (Dollars in millions, except per share amounts) | 2025 | 2024 | 2023
+  Fee revenue:
+  Servicing fees | 5,324 | 5,016 | 4,922
+  Management fees | 2,398 | 2,124 | 1,876
+  Foreign exchange trading services | 1,614 | 1,401 | 1,265
+  Securities finance | 505 | 438 | 426
+  Software and processing fees | 903 | 888 | 811
+  Other fee revenue | 236 | 289 | 180
+  Total fee revenue | 10,980 | 10,156 | 9,480
+  Net interest income:
+  Interest income | 11,644 | 11,977 | 9,180
+  Interest expense | 8,684 | 9,054 | 6,421
+  Net interest income | 2,960 | 2,923 | 2,759
+  Other income:
+  Gains (losses) from sales of available-for-sale securities, net | 4 | ( 79 ) | ( 294 )
+  Total other income | 4 | ( 79 ) | ( 294 )
+  Total revenue | 13,944 | 13,000 | 11,945
+  Provision for credit losses | 59 | 75 | 46
+  Expenses:
+  Compensation and employee benefits | 5,035 | 4,697 | 4,744
+  Information systems and communications | 2,094 | 1,829 | 1,703
+  Transaction processing services | 1,050 | 998 | 957
+  Occupancy | 487 | 437 | 426
+  Other | 1,488 | 1,569 | 1,753
+  Total expenses | 10,154 | 9,530 | 9,583
+  Income before income tax expense | 3,731 | 3,395 | 2,316
+  Income tax expense | 786 | 708 | 372
+  Net income | 2,945 | 2,687 | 1,944
+  Net income available to common shareholders | 2,717 | 2,483 | 1,821
+  Earnings per common share:
+  Basic | 9.55 | 8.33 | 5.65
+  Diluted | 9.40 | 8.21 | 5.58
+  Average common shares outstanding (in thousands):
+  Basic | 284,545 | 297,883 | 322,337
+  Diluted | 289,019 | 302,226 | 326,568
+  Cash dividends declared per common share | 3.20 | 2.90 | 2.64
+
+=== FY2025_10K.htm TABLE 85 (42 rows) ===
+  December 31, 2025 | December 31, 2024
+  (Dollars in millions, except per share amounts)
+  Assets:
+  Cash and due from banks | 4,433 | 3,145
+  Interest-bearing deposits with banks | 126,930 | 112,957
+  Securities purchased under resale agreements | 6,812 | 6,679
+  Trading account assets | 827 | 768
+  Investment securities available-for-sale | 67,154 | 58,895
+  Investment securities held-to-maturity (fair value of $ 34,166 and $ 41,906 ) | 38,171 | 47,727
+  Loans (less allowance for credit losses on loans of $ 193 and $ 174 ) | 46,589 | 43,026
+  Premises and equipment (net of accumulated depreciation of $ 7,046 and $ 6,461 ) | 3,174 | 2,715
+  Accrued interest and fees receivable | 4,395 | 4,034
+  Goodwill | 8,159 | 7,691
+  Other intangible assets | 935 | 1,089
+  Other assets | 58,468 | 64,514
+  Total assets | 366,047 | 353,240
+  Liabilities:
+  Deposits:
+  Non-interest-bearing | 35,267 | 33,180
+  Interest-bearing - U.S. | 168,079 | 166,483
+  Interest-bearing - non-U.S. | 71,004 | 62,257
+  Total deposits | 274,350 | 261,920
+  Securities sold under repurchase agreements | 841 | 3,681
+  Other short-term borrowings | 3,821 | 9,840
+  Accrued expenses and other liabilities | 34,051 | 29,201
+  Long-term debt | 25,143 | 23,272
+  Total liabilities | 338,206 | 327,914
+  Commitments, guarantees and contingencies (Notes 12 and 13)
+  Shareholders’ equity:
+  Preferred stock, no par, 3,500,000 shares authorized:
+  Series G, 5,000 shares issued and outstanding | 493 | 493
+  Series I, 15,000 shares issued and outstanding | 1,481 | 1,481
+  Series J, 8,500 shares issued and outstanding | 842 | 842
+  Series K, 7,500 shares issued and outstanding | 743 | —
+  Common stock, $ 1 par, 750,000,000 shares authorized:
+  503,879,642 and 503,879,642 shares issued, and 279,077,907 and 288,766,452 shares outstanding | 504 | 504
+  Surplus | 10,705 | 10,722
+  Retained earnings | 31,392 | 29,582
+  Accumulated other comprehensive income (loss) | ( 1,043 ) | ( 2,100 )
+  Treasury stock, at cost ( 224,801,735 and 215,113,190 shares) | ( 17,276 ) | ( 16,198 )
+  Total shareholders’ equity | 27,841 | 25,326
+  Total liabilities and shareholders’ equity | 366,047 | 353,240
+
+=== FY2025_10K.htm TABLE 87 (53 rows) ===
+  Years Ended December 31,
+  (In millions) | 2025 | 2024 | 2023
+  Operating Activities:
+  Net income | 2,945 | 2,687 | 1,944
+  Adjustments to reconcile net income to net cash provided by operating activities:
+  Deferred income tax (benefit) | ( 89 ) | 145 | ( 184 )
+  Amortization of other intangible assets | 223 | 230 | 239
+  Other non-cash adjustments for depreciation, amortization and accretion, net | 331 | 375 | 643
+  (Gains) losses related to investment securities, net | ( 4 ) | 79 | 294
+  Provision for credit losses | 59 | 75 | 46
+  Change in trading account assets, net | ( 59 ) | 5 | ( 123 )
+  Change in accrued interest and fees receivable, net | ( 350 ) | ( 224 ) | ( 359 )
+  Change in collateral deposits, net | 6,611 | ( 12,109 ) | ( 2,246 )
+  Change in unrealized losses (gains) on foreign exchange derivatives, net | 5,512 | ( 7,191 ) | 2,146
+  Change in other assets, net | ( 2,524 ) | 1,672 | ( 1,839 )
+  Change in accrued expenses and other liabilities, net | ( 1,167 ) | 743 | ( 128 )
+  Other, net | 410 | 303 | 257
+  Net cash provided by (used in) operating activities | 11,898 | ( 13,210 ) | 690
+  Investing Activities:
+  Net (increase) decrease in interest-bearing deposits with banks | ( 12,998 ) | ( 25,292 ) | 13,928
+  Net (increase) decrease in securities purchased under resale agreements | ( 133 ) | 13 | ( 1,477 )
+  Proceeds from sales of available-for-sale securities | 15,999 | 10,973 | 4,917
+  Proceeds from maturities of available-for-sale securities | 29,040 | 18,517 | 15,703
+  Purchases of available-for-sale securities | ( 50,245 ) | ( 44,301 ) | ( 23,089 )
+  Proceeds from maturities of held-to-maturity securities | 9,858 | 9,330 | 9,474
+  Purchases of held-to-maturity securities | — | ( 5 ) | ( 1,582 )
+  Sale of loans | 1,068 | 246 | 506
+  Net increase in loans | ( 3,719 ) | ( 7,369 ) | ( 4,746 )
+  Business acquisitions, net of cash acquired | ( 286 ) | ( 194 ) | ( 61 )
+  Purchases of equity investments and other long-term assets | ( 1,164 ) | ( 143 ) | ( 136 )
+  Purchases of premises and equipment, net | ( 1,055 ) | ( 926 ) | ( 816 )
+  Other, net | 644 | ( 332 ) | 117
+  Net cash (used in) provided by investing activities | ( 12,991 ) | ( 39,483 ) | 12,738
+  Financing Activities:
+  Net (decrease) increase in time deposits | ( 3,108 ) | ( 19 ) | 2,820
+  Net increase (decrease) in all other deposits | 14,471 | 40,971 | ( 17,311 )
+  Net (decrease) increase in securities sold under repurchase agreements | ( 2,840 ) | 1,814 | 690
+  Net (decrease) increase in other short-term borrowings | ( 6,018 ) | 6,180 | 1,563
+  Proceeds from issuance of long-term debt, net of issuance costs | 5,722 | 6,523 | 6,221
+  Payments for long-term debt and obligations under finance leases | ( 4,143 ) | ( 2,046 ) | ( 2,545 )
+  Payments for redemption of preferred stock | — | ( 1,500 ) | —
+  Proceeds from issuance of preferred stock, net of issuance costs | 743 | 2,323 | —
+  Repurchases of common stock | ( 1,200 ) | ( 1,319 ) | ( 3,781 )
+  Repurchases of common stock for employee tax withholding | ( 106 ) | ( 83 ) | ( 95 )
+  Payments for cash dividends | ( 1,120 ) | ( 1,033 ) | ( 970 )
+  Other, net | ( 20 ) | ( 20 ) | 57
+  Net cash provided by (used in) financing activities | 2,381 | 51,791 | ( 13,351 )
+  Net increase (decrease) | 1,288 | ( 902 ) | 77
+  Cash and due from banks at beginning of period | 3,145 | 4,047 | 3,970
+  Cash and due from banks at end of period | 4,433 | 3,145 | 4,047
+  Supplemental disclosure:
+  Interest paid | 8,805 | 8,951 | 6,184
+  Income taxes paid, net | 594 | 451 | 423
+
+=== FY2025_10K.htm TABLE 97 (19 rows) ===
+  Fair Value Hierarchy
+  (In millions) | Carrying Value | Estimated Fair Value | Quoted Market Prices in Active Markets (Level 1) | Pricing Methods with Significant Observable Market Inputs (Level 2) | Pricing Methods with Significant Unobservab
+  December 31, 2025
+  Financial Assets:
+  Cash and due from banks | 4,433 | 4,433 | 4,433 | — | —
+  Interest-bearing deposits with banks | 126,930 | 126,930 | — | 126,930 | —
+  Securities purchased under resale agreements | 6,812 | 6,812 | — | 6,812 | —
+  Investment securities held-to-maturity | 38,171 | 34,166 | 563 | 33,603 | —
+  Net loans (1) | 46,589 | 46,417 | — | 44,862 | 1,555
+  Other (2) | 15,490 | 15,490 | — | 15,490 | —
+  Financial Liabilities:
+  Deposits:
+  Non-interest-bearing | 35,267 | 35,267 | — | 35,267 | —
+  Interest-bearing - U.S. | 168,079 | 168,079 | — | 168,079 | —
+  Interest-bearing - non-U.S. | 71,004 | 71,004 | — | 71,004 | —
+  Securities sold under repurchase agreements | 841 | 841 | — | 841 | —
+  Other short-term borrowings | 3,821 | 3,821 | — | 3,821 | —
+  Long-term debt | 25,143 | 25,253 | — | 25,130 | 123
+  Other (2) | 15,490 | 15,490 | — | 15,490 | —
+
+=== FY2025_10K.htm TABLE 99 (19 rows) ===
+  Fair Value Hierarchy
+  (In millions) | Carrying Value | Estimated Fair Value | Quoted Market Prices in Active Markets (Level 1) | Pricing Methods with Significant Observable Market Inputs (Level 2) | Pricing Methods with Significant Unobservab
+  December 31, 2024
+  Financial Assets:
+  Cash and due from banks | 3,145 | 3,145 | 3,145 | — | —
+  Interest-bearing deposits with banks | 112,957 | 112,957 | — | 112,957 | —
+  Securities purchased under resale agreements | 6,679 | 6,679 | — | 6,679 | —
+  Investment securities held-to-maturity | 47,727 | 41,906 | 5,354 | 36,552 | —
+  Net loans (1) | 43,026 | 42,839 | — | 41,097 | 1,742
+  Other (2) | 6,752 | 6,752 | — | 6,752 | —
+  Financial Liabilities:
+  Deposits:
+  Non-interest-bearing | 33,180 | 33,180 | — | 33,180 | —
+  Interest-bearing - U.S. | 166,483 | 166,483 | — | 166,483 | —
+  Interest-bearing - non-U.S. | 62,257 | 62,257 | — | 62,257 | —
+  Securities sold under repurchase agreements | 3,681 | 3,681 | — | 3,681 | —
+  Other short-term borrowings | 9,840 | 9,840 | — | 9,840 | —
+  Long-term debt | 23,272 | 23,078 | — | 22,882 | 196
+  Other (2) | 6,752 | 6,752 | — | 6,752 | —
+
+=== FY2025_10K.htm TABLE 119 (9 rows) ===
+  (In millions) | Investment Servicing | Investment Management | Total
+  Goodwill:
+  Ending balance December 31, 2023 | 7,346 | 265 | 7,611
+  Acquisitions (1) | 189 | — | 189
+  Foreign currency translation | ( 107 ) | ( 2 ) | ( 109 )
+  Ending balance December 31, 2024 | 7,428 | 263 | 7,691
+  Acquisitions | 243 | — | 243
+  Foreign currency translation | 220 | 5 | 225
+  Ending balance December 31, 2025 | 7,891 | 268 | 8,159
+
+=== FY2025_10K.htm TABLE 121 (11 rows) ===
+  (In millions) | Investment Servicing | Investment Management | Total
+  Other intangible assets:
+  Ending balance December 31, 2023 | 1,293 | 27 | 1,320
+  Acquisitions | 7 | 13 | 20
+  Amortization | ( 216 ) | ( 14 ) | ( 230 )
+  Foreign currency translation | ( 21 ) | — | ( 21 )
+  Ending balance December 31, 2024 | 1,063 | 26 | 1,089
+  Acquisitions | 34 | — | 34
+  Amortization | ( 216 ) | ( 7 ) | ( 223 )
+  Foreign currency translation | 35 | — | 35
+  Ending balance December 31, 2025 | 916 | 19 | 935
+
+=== FY2025_10K.htm TABLE 154 (5 rows) ===
+  Preferred Stock (1) : | Issuance Date | Depositary Shares Issued | Amount outstanding (In millions) | Ownership Interest Per Depositary Share | Liquidation Preference Per Share | Liquidation Preference Per Depositary Sha
+  Series G | April 2016 | 20,000,000 | 500 | 1/4,000th | 100,000 | 25 | 5.35 % (3) | Quarterly | 493 | March 15, 2026
+  Series I | January 2024 | 1,500,000 | 1,500 | 1/100th | 100,000 | 1,000 | 6.700 % through March 14, 2029; resets March 15, 2029 and every subsequent five year anniversary at the five- year U.S. Treasury rate plus 2.613 %
+  Series J | July 2024 | 850,000 | 850 | 1/100th | 100,000 | 1,000 | 6.700 % through September 14, 2029; resets September 15, 2029 and every subsequent five year anniversary at the five-year U.S. Treasury rate plus 2.628 %
+  Series K | February 2025 | 750,000 | 750 | 1/100th | 100,000 | 1,000 | 6.450 % through September 14, 2030; resets September 15, 2030 and every subsequent five year anniversary at the five- year U.S. Treasury rate plus 2.
+
+=== FY2025_10K.htm TABLE 156 (12 rows) ===
+  Years Ended December 31,
+  2025 | 2024
+  (Dollars in millions, except per share amounts) | Dividends Declared per Share | Dividends Declared per Depositary Share | Total | Dividends Declared per Share | Dividends Declared per Depositary Share | Total
+  Preferred Stock:
+  Series D | — | — | — | 1,475 | 0.37 | 11
+  Series F | — | — | — | 2,336 | 23.36 | 6
+  Series G | 5,350 | 1.34 | 27 | 5,350 | 1.34 | 27
+  Series H | — | — | — | 6,251 | 62.51 | 31
+  Series I | 6,700 | 67.00 | 100 | 5,863 | 58.63 | 88
+  Series J | 6,700 | 67.00 | 57 | 2,643 | 26.43 | 22
+  Series K | 5,536 | 55.36 | 42 | — | — | —
+  Total | 226 | 185
+
+=== FY2025_10K.htm TABLE 162 (28 rows) ===
+  State Street Corporation | State Street Bank
+  (Dollars in millions) | Basel III Advanced Approaches December 31, 2025 | Basel III Standardized Approach December 31, 2025 | Basel III Advanced Approaches December 31, 2024 | Basel III Standardized Approach December 31,
+  Common shareholders’ equity:
+  Common stock and related surplus | 11,209 | 11,209 | 11,226 | 11,226 | 13,333 | 13,333 | 13,333 | 13,333
+  Retained earnings | 31,392 | 31,392 | 29,582 | 29,582 | 16,401 | 16,401 | 15,977 | 15,977
+  Accumulated other comprehensive income (loss) | ( 1,043 ) | ( 1,043 ) | ( 2,100 ) | ( 2,100 ) | ( 815 ) | ( 815 ) | ( 1,805 ) | ( 1,805 )
+  Treasury stock, at cost | ( 17,276 ) | ( 17,276 ) | ( 16,198 ) | ( 16,198 ) | — | — | — | —
+  Total | 24,282 | 24,282 | 22,510 | 22,510 | 28,919 | 28,919 | 27,505 | 27,505
+  Regulatory capital adjustments:
+  Goodwill and other intangible assets, net of associated deferred tax liabilities | ( 8,921 ) | ( 8,921 ) | ( 8,320 ) | ( 8,320 ) | ( 8,342 ) | ( 8,342 ) | ( 8,054 ) | ( 8,054 )
+  Other adjustments (1) | ( 549 ) | ( 549 ) | ( 391 ) | ( 391 ) | ( 419 ) | ( 419 ) | ( 278 ) | ( 278 )
+  Common equity tier 1 capital | 14,812 | 14,812 | 13,799 | 13,799 | 20,158 | 20,158 | 19,173 | 19,173
+  Preferred stock | 3,559 | 3,559 | 2,816 | 2,816 | — | — | — | —
+  Tier 1 capital | 18,371 | 18,371 | 16,615 | 16,615 | 20,158 | 20,158 | 19,173 | 19,173
+  Qualifying subordinated long-term debt | 1,872 | 1,872 | 1,861 | 1,861 | 524 | 524 | 530 | 530
+  Adjusted allowance for credit losses | 18 | 203 | — | 183 | 18 | 203 | — | 183
+  Total capital | 20,261 | 20,446 | 18,476 | 18,659 | 20,700 | 20,885 | 19,703 | 19,886
+  Risk-weighted assets:
+  Credit risk (2) | 60,594 | 125,138 | 63,252 | 124,281 | 56,438 | 121,747 | 57,883 | 121,785
+  Operational risk (3) | 51,638 | NA | 49,350 | NA | 50,025 | NA | 47,538 | NA
+  Market risk | 2,125 | 2,125 | 2,000 | 2,000 | 2,125 | 2,125 | 2,000 | 2,000
+  Total risk-weighted assets | 114,357 | 127,263 | 114,602 | 126,281 | 108,588 | 123,872 | 107,421 | 123,785
+  Adjusted quarterly average assets | 332,978 | 332,978 | 318,470 | 318,470 | 328,034 | 328,034 | 314,754 | 314,754
+  Capital Ratios: | 2025 Minimum Requirements (4) | 2024 Minimum Requirements (4)
+  Common equity tier 1 capital | 8.0 | 8.0 | 13.0 | 11.6 | 12.0 | 10.9 | 18.6 | 16.3 | 17.8 | 15.5
+  Tier 1 capital | 9.5 | 9.5 | 16.1 | 14.4 | 14.5 | 13.2 | 18.6 | 16.3 | 17.8 | 15.5
+  Total capital | 11.5 | 11.5 | 17.7 | 16.1 | 16.1 | 14.8 | 19.1 | 16.9 | 18.3 | 16.1
+  Tier 1 leverage (5) | 4.0 | 4.0 | 5.5 | 5.5 | 5.2 | 5.2 | 6.1 | 6.1 | 6.1 | 6.1
+
+=== FY2025_10K.htm TABLE 164 (22 rows) ===
+  Years Ended December 31,
+  (In millions) | 2025 | 2024 | 2023
+  Interest income:
+  Interest-bearing deposits with banks | 2,911 | 3,634 | 2,869
+  Investment securities:
+  Investment securities available-for-sale | 2,995 | 2,680 | 1,744
+  Investment securities held-to-maturity | 917 | 1,090 | 1,262
+  Total investment securities | 3,912 | 3,770 | 3,006
+  Securities purchased under resale agreements | 672 | 686 | 312
+  Trading account assets | 4 | — | —
+  Loans | 2,286 | 2,271 | 1,862
+  Other interest-earning assets | 1,859 | 1,616 | 1,131
+  Total interest income | 11,644 | 11,977 | 9,180
+  Interest expense:
+  Interest-bearing deposits | 6,382 | 6,627 | 4,991
+  Securities sold under repurchase agreements | 95 | 156 | 34
+  Federal funds purchased | — | — | 3
+  Other short-term borrowings | 434 | 577 | 40
+  Long-term debt | 1,230 | 1,086 | 888
+  Other interest-bearing liabilities | 543 | 608 | 465
+  Total interest expense | 8,684 | 9,054 | 6,421
+  Net interest income | 2,960 | 2,923 | 2,759
+
+=== FY2025_10K.htm TABLE 185 (24 rows) ===
+  Years Ended December 31,
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | 2025 | 2024 | 2023 | 2025 | 2024 | 2023 | 2025 | 2024 | 2023 | 2025 | 2024 | 2023
+  Revenue:
+  Servicing fees | 5,324 | 5,016 | 4,922 | — | — | — | — | — | — | 5,324 | 5,016 | 4,922
+  Management fees | — | — | — | 2,398 | 2,124 | 1,876 | — | — | — | 2,398 | 2,124 | 1,876
+  Foreign exchange trading services | 1,441 | 1,248 | 1,140 | 170 | 138 | 125 | 3 | 15 | — | 1,614 | 1,401 | 1,265
+  Securities finance | 481 | 415 | 402 | 24 | 23 | 24 | — | — | — | 505 | 438 | 426
+  Software and processing fees | 927 | 888 | 811 | — | — | — | ( 24 ) | — | — | 903 | 888 | 811
+  Other fee revenue | 209 | 188 | 145 | 27 | 35 | 35 | — | 66 | — | 236 | 289 | 180
+  Total fee revenue | 8,382 | 7,755 | 7,420 | 2,619 | 2,320 | 2,060 | ( 21 ) | 81 | — | 10,980 | 10,156 | 9,480
+  Net interest income | 2,945 | 2,899 | 2,740 | 15 | 24 | 19 | — | — | — | 2,960 | 2,923 | 2,759
+  Total other income | 4 | 2 | — | — | — | — | — | ( 81 ) | ( 294 ) | 4 | ( 79 ) | ( 294 )
+  Total revenue | 11,331 | 10,656 | 10,160 | 2,634 | 2,344 | 2,079 | ( 21 ) | — | ( 294 ) | 13,944 | 13,000 | 11,945
+  Provision for credit losses | 59 | 75 | 46 | — | — | — | — | — | — | 59 | 75 | 46
+  Expenses:
+  Compensation and employee benefits | 4,220 | 4,078 | 4,033 | 604 | 555 | 520 | 211 | 64 | 191 | 5,035 | 4,697 | 4,744
+  Information systems and communications | 1,960 | 1,743 | 1,568 | 92 | 86 | 94 | 42 | — | 41 | 2,094 | 1,829 | 1,703
+  Transaction processing services | 875 | 825 | 777 | 175 | 173 | 180 | — | — | — | 1,050 | 998 | 957
+  Other | 1,001 | 1,041 | 1,035 | 904 | 841 | 746 | 70 | 124 | 398 | 1,975 | 2,006 | 2,179
+  Total expenses | 8,056 | 7,687 | 7,413 | 1,775 | 1,655 | 1,540 | 323 | 188 | 630 | 10,154 | 9,530 | 9,583
+  Income before income tax expense | 3,216 | 2,894 | 2,701 | 859 | 689 | 539 | ( 344 ) | ( 188 ) | ( 924 ) | 3,731 | 3,395 | 2,316
+  Pre-tax margin | 28 | 27 | 27 | 33 | 29 | 26 | 27 | 26 | 19
+  Average assets (in billions) | 339.9 | 308.5 | 271.5 | 3.6 | 3.2 | 3.2 | 343.5 | 311.7 | 274.7
+
+=== FY2025_10K.htm TABLE 188 (39 rows) ===
+  Year Ended December 31, 2025
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2025
+  Servicing fees | 5,324 | — | 5,324 | — | — | — | — | — | — | 5,324
+  Management fees | — | — | — | 2,398 | — | 2,398 | — | — | — | 2,398
+  Foreign exchange trading services | 414 | 1,027 | 1,441 | 170 | — | 170 | — | 3 | 3 | 1,614
+  Securities finance | 212 | 269 | 481 | — | 24 | 24 | — | — | — | 505
+  Software and processing fees | 731 | 196 | 927 | — | — | — | ( 24 ) | — | ( 24 ) | 903
+  Other fee revenue | — | 209 | 209 | — | 27 | 27 | — | — | — | 236
+  Total fee revenue | 6,681 | 1,701 | 8,382 | 2,568 | 51 | 2,619 | ( 24 ) | 3 | ( 21 ) | 10,980
+  Net interest income | — | 2,945 | 2,945 | — | 15 | 15 | — | — | — | 2,960
+  Total other income | — | 4 | 4 | — | — | — | — | — | — | 4
+  Total revenue | 6,681 | 4,650 | 11,331 | 2,568 | 66 | 2,634 | ( 24 ) | 3 | ( 21 ) | 13,944
+  Year Ended December 31, 2024
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2024
+  Servicing fees | 5,016 | — | 5,016 | — | — | — | — | — | — | 5,016
+  Management fees | — | — | — | 2,124 | — | 2,124 | — | — | — | 2,124
+  Foreign exchange trading services | 386 | 862 | 1,248 | 138 | — | 138 | — | 15 | 15 | 1,401
+  Securities finance | 185 | 230 | 415 | — | 23 | 23 | — | — | — | 438
+  Software and processing fees | 685 | 203 | 888 | — | — | — | — | — | — | 888
+  Other fee revenue | — | 188 | 188 | — | 35 | 35 | — | 66 | 66 | 289
+  Total fee revenue | 6,272 | 1,483 | 7,755 | 2,262 | 58 | 2,320 | — | 81 | 81 | 10,156
+  Net interest income | — | 2,899 | 2,899 | — | 24 | 24 | — | — | — | 2,923
+  Total other income | — | 2 | 2 | — | — | — | — | ( 81 ) | ( 81 ) | ( 79 )
+  Total revenue | 6,272 | 4,384 | 10,656 | 2,262 | 82 | 2,344 | — | — | — | 13,000
+  Year Ended December 31, 2023
+  Investment Servicing | Investment Management | Other | Total
+  (Dollars in millions) | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | Topic 606 revenue | All other revenue | Total | 2023
+  Servicing fees | 4,922 | — | 4,922 | — | — | — | — | — | — | 4,922
+  Management fees | — | — | — | 1,876 | — | 1,876 | — | — | — | 1,876
+  Foreign exchange trading services | 344 | 796 | 1,140 | 125 | — | 125 | — | — | — | 1,265
+  Securities finance | 225 | 177 | 402 | — | 24 | 24 | — | — | — | 426
+  Software and processing fees | 627 | 184 | 811 | — | — | — | — | — | — | 811
+  Other fee revenue | — | 145 | 145 | — | 35 | 35 | — | — | — | 180
+  Total fee revenue | 6,118 | 1,302 | 7,420 | 2,001 | 59 | 2,060 | — | — | — | 9,480
+  Net interest income | — | 2,740 | 2,740 | — | 19 | 19 | — | — | — | 2,759
+  Total other income | — | — | — | — | — | — | — | ( 294 ) | ( 294 ) | ( 294 )
+  Total revenue | 6,118 | 4,042 | 10,160 | 2,001 | 78 | 2,079 | — | ( 294 ) | ( 294 ) | 11,945
+
+=== FY2025_10K.htm TABLE 194 (39 rows) ===
+  Years Ended December 31,
+  2025 | 2024 | 2023
+  (Dollars in millions; fully taxable-equivalent basis) | Average Balance | Interest | Average Rate | Average Balance | Interest | Average Rate | Average Balance | Interest | Average Rate
+  Assets:
+  Interest-bearing deposits with non-U.S. banks | 52,533 | 1,122 | 2.14 | 49,279 | 1,533 | 3.11 | 39,071 | 1,260 | 3.22
+  Interest-bearing deposits with U.S. banks | 41,013 | 1,789 | 4.36 | 39,475 | 2,101 | 5.32 | 30,812 | 1,609 | 5.22
+  Securities purchased under resale agreements | 8,232 | 672 | 8.16 | 6,789 | 686 | 10.10 | 1,764 | 312 | 17.67
+  Trading account assets | 807 | 4 | 0.45 | 782 | — | — | 711 | — | —
+  Investment securities:
+  U.S. Treasury and federal agencies (1) | 76,512 | 2,440 | 3.19 | 70,914 | 2,013 | 2.84 | 69,890 | 1,594 | 2.28
+  State and political subdivisions (1) | 34 | 1 | 2.70 | 265 | 9 | 3.52 | 621 | 14 | 2.33
+  Other investments | 34,040 | 1,471 | 4.32 | 33,605 | 1,750 | 5.21 | 35,254 | 1,402 | 3.98
+  Loans | 45,789 | 2,287 | 5.00 | 39,660 | 2,272 | 5.73 | 34,800 | 1,863 | 5.35
+  Other interest-earning assets | 35,754 | 1,859 | 5.20 | 25,300 | 1,616 | 6.39 | 18,098 | 1,131 | 6.25
+  Total interest-earning assets (1) | 294,714 | 11,645 | 3.95 | 266,069 | 11,980 | 4.50 | 231,021 | 9,185 | 3.98
+  Cash and due from banks | 4,134 | 3,674 | 3,925
+  Other assets | 44,657 | 41,980 | 39,750
+  Total assets | 343,505 | 311,723 | 274,696
+  Liabilities and shareholders’ equity:
+  Interest-bearing deposits:
+  Time | 4,951 | 228 | 4.61 | 2,103 | 116 | 5.51 | 4,352 | 243 | 5.59
+  Savings | 151,357 | 5,116 | 3.38 | 133,795 | 5,416 | 4.05 | 105,852 | 3,733 | 3.53
+  Non-U.S. | 71,904 | 1,038 | 1.44 | 64,144 | 1,095 | 1.71 | 62,689 | 1,015 | 1.62
+  Total interest-bearing deposits | 228,212 | 6,382 | 2.80 | 200,042 | 6,627 | 3.31 | 172,893 | 4,991 | 2.89
+  Securities sold under repurchase agreements | 2,198 | 95 | 4.32 | 3,163 | 156 | 4.93 | 3,904 | 34 | 0.87
+  Federal funds purchased | — | — | — | — | — | — | 65 | 3 | 4.82
+  Other short-term borrowings | 9,590 | 434 | 4.53 | 11,425 | 577 | 5.05 | 1,120 | 40 | 3.60
+  Long-term debt | 25,006 | 1,230 | 4.92 | 20,394 | 1,086 | 5.32 | 17,355 | 888 | 5.12
+  Other interest-bearing liabilities | 4,027 | 543 | 13.47 | 4,826 | 608 | 12.59 | 3,891 | 465 | 11.96
+  Total interest-bearing liabilities | 269,033 | 8,684 | 3.23 | 239,850 | 9,054 | 3.77 | 199,228 | 6,421 | 3.22
+  Non-interest-bearing deposits:
+  Demand | 22,394 | 23,695 | 30,065
+  Non-U.S. (2) | 2,396 | 1,874 | 2,153
+  Other liabilities | 22,621 | 21,192 | 19,073
+  Shareholders’ equity | 27,061 | 25,112 | 24,177
+  Total liabilities and shareholders’ equity | 343,505 | 311,723 | 274,696
+  Net interest income, fully taxable-equivalent basis | 2,961 | 2,926 | 2,764
+  Excess of rate earned over rate paid | 0.72 | 0.73 | 0.75
+  Net interest margin (3) | 1.00 | 1.10 | 1.20
+
+=== FY2025_10K.htm TABLE 197 (50 rows) ===
+  ACRONYMS
+  ABS | Asset-backed securities | HQLA (1) | High-quality liquid assets
+  AFS | Available-for-sale | HRC | Human Resources Committee
+  AML | Anti-money laundering | HTM | Held-to-maturity
+  AOCI | Accumulated other comprehensive income (loss) | IDI | Insured Depository Institution
+  ASU | Accounting Standards Update | LCR (1) | Liquidity coverage ratio
+  AUC/A | Assets under custody and/or administration | LDA model | Loss distribution approach model
+  AUM | Assets under management | LIBOR | London Interbank Offered Rate
+  BCCC | Business Conduct and Compliance Committee | LTD | Long-term debt
+  bps | Basis points | MBS | Mortgage-backed securities
+  CAP | Capital adequacy process | MRC | Model Risk Committee
+  CCB | Capital conservation buffer | MRM | Model Risk Management
+  CECL | Current Expected Credit Loss | MVG | Model Validation Group
+  CET1 (1) | Common equity tier 1 | NII | Net interest income
+  CFTC | Commodity Futures Trading Commission | NIM | Net interest margin
+  CLO | Collateralized loan obligation | NOL | Net Operating Loss
+  CMBS | Commercial mortgage-backed securities | NSFR (1) | Net stable funding ratio
+  CMRC | Credit and Market Risk Committee | OCC | Office of the Comptroller of the Currency
+  CODM | Chief Operating Decision Maker | OFAC | Office of Foreign Assets Control
+  COSO | Committee of Sponsoring Organizations of the Treadway Commission | ORM | Operational risk management
+  CC | Credit Committee | OTC | Over-the-counter
+  CRD | Charles River Development | PCA | Prompt corrective action
+  CRO | Chief Risk Officer | PCAOB | Public Company Accounting Oversight Board
+  CVA | Credit valuation adjustment | PD (1) | Probability-of-default
+  DFAST | Dodd-Frank Act Stress Test | P&L | Profit-and-loss
+  Dodd-Frank Act | Dodd-Frank Wall Street Reform and Consumer Protection Act of 2010 | RC | Risk Committee
+  DORA | Digital Operational Resilience Act | RMBS | Residential mortgage-backed securities
+  E&A Committee | Examining and Audit Committee | RWA (1) | Risk-weighted assets
+  ECB | European Central Bank | SA-CCR | Standardized approach for counterparty credit risk
+  EGRRCPA | Economic Growth, Regulatory Relief, and Consumer Protection Act | SaaS | Software as a service
+  EPS | Earnings per share | SCB | Stress Capital Buffer
+  ERC | Enterprise Risk Committee | SEC | Securities and Exchange Commission
+  ERM | Enterprise Risk Management | SIFI | Systemically important financial institutions
+  ESG | Environmental, social and governance | SLB | Stress Leverage Buffer
+  eSLR (1) | Enhanced supplementary leverage ratio | SLR (1) | Supplementary leverage ratio
+  ETF | Exchange-Traded Fund | SOFR | Secured Overnight Financing Rate
+  EURIBOR | Euro Interbank Offered Rate | SPDR | Spider; Standard and Poor's depository receipt
+  E.U. | European Union | SPOE Strategy | Single Point of Entry Strategy
+  EVE | Economic value of equity | SSIF | State Street Intermediate Funding, LLC
+  FDIC | Federal Deposit Insurance Corporation | TLAC (1) | Total loss-absorbing capacity
+  FHLB | Federal Home Loan Bank of Boston | TMRC | Trading and Markets Risk Committee
+  FICC | Fixed Income Clearing Corporation | TOPS | Technology and Operations Committee
+  FTE | Fully taxable-equivalent | TORC | Technology and Operational Risk Committee
+  FSOC | Financial Stability Oversight Council | UCITS | Undertakings for Collective Investments in Transferable Securities
+  FX | Foreign exchange | U.K. | United Kingdom
+  GAAP | Generally accepted accounting principles | UOM | Unit of measure
+  GBP | British Pound Sterling | U.S. | United States of America
+  GCR | Global credit review | USD | U.S. dollar
+  GDPR | General data protection regulation | VaR | Value-at-Risk
+  G-SIB | Global systemically important bank | VIE | Variable interest entity
+
+=== FY2025_10K.htm TABLE 204 (14 rows) ===
+  10.5 † | State Street’s Rabbi Trust Agreement applicable to the MSSP dated June 1, 2002 (filed as Exhibit 10.2 to State Street’s Quarterly Report on Form 10-Q (File No. 001-07511) for the quarter ended September 30, 2024
+  10.6† | Pen sion Plan for the Employe es of S tate Street GmbH Munich and letter agree ments entered into with Joerg Ambrosius dated Jan uary 24, 2011 and March 25, 20 19 (filed as Exhibit 10.3 to State Street ’ s Quarte
+  10. 7 † | Deferred Compensation Plan for Directors of State Street Corporation, Restated January 1, 2007, as amended (filed as Exhibit 10.12 to State Street ’ s Annual Report on Form 10-K (File No. 001-07511) for the yea
+  10. 8 † | Deferred Compensation Plan for Directors of State Street Corporation, Restated January 1, 2021, as amended (filed as Exhibit 10.1 to State Street ’ s Quarterly Report on Form 10-Q (File No. 001-07511) for the q
+  10. 9 † | Description of compensation arrangements for non-employee directors filed as Exhibit 10.2 to State Street ’ s Quarterly Report on Form 10-Q (File No. 001-07511) for the quarter ended June 30, 202 5 filed with t
+  10.1 0 † | State Street’s Rabbi Trust Agreement applicable to various nonqualified deferred compensation plans, dated June 1, 200 2 , as amended effective January 1, 2013 (filed as Exhibit 10.22 to State Street ’ s Annua
+  10.1 1 A † | Form of Indemnification Agreement between State Street Corporation and each of its directors (filed as Exhibit 10.18A to State Street ’ s Annual Report on Form 10-K (File No. 001-07511) for the year ended De
+  10.1 1 B† | Form of Indemnification Agreement between State Street Corporation and each of its executive officers (filed as Exhibit 10.18B to State Street ’ s Annual Report on Form 10-K (File No. 001-07511) for the year 
+  10.1 1 C† | Form of Indemnification Agreement between State Street Bank and Trust Company and each of its directors (filed as Exhibit 10.18C to State Street ’ s Annual Report on Form 10-K (File No. 001-07511) for the yea
+  10.1 1 D† | Form of Indemnification Agreement between State Street Bank and Trust Company and each of its executive officers (filed as Exhibit 10.18D to State Street ’ s Annual Report on Form 10-K (File No. 001-07511) fo
+  10.1 2 † | Form of employment agreement for executive officers in the United States and Germany (filed as Exhibit 10.13) to State Street ’ s Annual Report on Form 10-K (File No. 001-07511) for the year ended December 31,
+  10.1 3 † | Employment Letter Agreement entered into with Bradford Hu dated October 20, 2021 (filed as Exhibit 10.3 to State Street’s Quarterly Report on Form 10-Q (File No. 001-07511) for the quarter ended March 31, 2024
+  10.14† | Employment Letter Agreement entered into with Joerg Ambrosius on October 29, 2025 and effective January 1, 2025 (filed as Exhibit 10.1 to State Street ’ s Quarterly Report on Form 10-Q (File No. 001-07 511) for 
+  10.15† | Role-Based Allowance Agreement entered into with Joerg Ambrosius on October 29, 2025 and effective January 1, 2025 (filed as Exhibit 10.3 to State Street’s Quarterly Report on Form 10-Q (File No. 001-07511) for 

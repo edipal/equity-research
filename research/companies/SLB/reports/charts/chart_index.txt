@@ -1,0 +1,119 @@
+SLB N.V. (NYSE: SLB) — INITIATING COVERAGE CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 22
+============================================================================================
+
+Figure 01 | chart_01_stock_performance.png
+  Title:   SLB 24-Month Indexed Stock Performance vs. S&P 500, XLE & OIH
+  Section: Page 1 / Executive Summary
+  Source:  Yahoo Finance through 2026-11-27
+
+Figure 02 | chart_02_commodities_brent_wti_ng.png
+  Title:   3-Year Commodity Backdrop: Brent, WTI & Henry Hub vs. Scenario Decks
+  Section: Industry Overview
+  Source:  Yahoo Finance through 2026-11-27
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+  Title:   SLB Revenue by Operating Division (FY2023A–FY2030E Stacked Area)
+  Section: Financial Projections
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+  Title:   SLB Revenue by Geography & International Share % (FY2023A–FY2030E)
+  Section: Financial Projections
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 05 | chart_05_division_margins_profile.png
+  Title:   Division Pretax Operating Margin Benchmarking (FY2023A–LTM Q3 2026A)
+  Section: Company Overview / Financials
+  Source:  SLB FY2025 10-K & Q3 2026 10-Q
+
+Figure 06 | chart_06_digital_growth_arr.png
+  Title:   Standalone Digital Division Revenue & Mix Shift (FY2023A–FY2030E)
+  Section: Products & Projections
+  Source:  SLB 10-K/Q3'26 Release & Draft Model
+
+Figure 07 | chart_07_production_systems_championx.png
+  Title:   Production Systems Revenue & Share Expansion (ChampionX + OneSubsea)
+  Section: Products & Projections
+  Source:  SLB 10-K/Q3'26 & Draft Model
+
+Figure 08 | chart_08_all_other_dcs_kelvion.png
+  Title:   All Other Standalone Forecast vs. Pro-Forma Kelvion DCS 2028 Targets
+  Section: Growth Drivers / M&A
+  Source:  SLB Form 8-K (2026-08-31) & Draft Model
+
+Figure 09 | chart_09_consolidated_revenue_growth.png
+  Title:   Consolidated Revenue & YoY Growth % (FY2023A–FY2030E)
+  Section: Financial Analysis
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 10 | chart_10_gross_ebit_ebitda_margins.png
+  Title:   GAAP Gross, EBIT, EBITDA & Adjusted EBITDA Margin Progression
+  Section: Financial Analysis
+  Source:  SLB 10-K & Draft Model
+
+Figure 11 | chart_11_net_income_diluted_eps.png
+  Title:   Net Income Attributable to SLB & GAAP Diluted EPS Trajectory
+  Section: Financial Analysis
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 12 | chart_12_cfo_capinv_fcf.png
+  Title:   Operating Cash Flow, Capital Investments & Free Cash Flow Reconciliation
+  Section: Financial Analysis
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 13 | chart_13_capital_returns_share_count.png
+  Title:   Annual Dividends, Share Repurchases & Diluted Share Count Trajectory
+  Section: Capital Allocation
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 14 | chart_14_balance_sheet_leverage.png
+  Title:   Gross Debt, Cash, Net Debt & Net Debt/EBITDA Leverage Trajectory
+  Section: Balance Sheet & Credit
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 15 | chart_15_debt_maturity_ladder.png
+  Title:   Investment-Grade Senior Notes Maturity Ladder & Liquidity Coverage
+  Section: Balance Sheet & Credit
+  Source:  SLB Q3 2026 10-Q Note 9
+
+Figure 16 | chart_16_working_capital_efficiency.png
+  Title:   Working Capital Days (DSO, DIO, DPO & Cash Conversion Cycle)
+  Section: Financial Projections
+  Source:  SLB 10-K/10-Q & Draft Model
+
+Figure 17 | chart_17_scenario_revenue_ebitda.png
+  Title:   Bear / Base / Bull Scenario Operating Outcomes & Implied Share Prices
+  Section: Scenario Analysis
+  Source:  SLB Draft Financial Model
+
+Figure 18 | chart_18_peer_ev_ebitda_vs_margin.png
+  Title:   Global OFS Peer Scatter: EV/EBITDA vs. EBITDA Margin
+  Section: Comparable Companies
+  Source:  Yahoo Finance (2026-11-27) & Draft Model
+
+Figure 19 | chart_19_peer_multiples_comparison.png
+  Title:   Peer Multiples Comparison: EV/EBITDA & Forward P/E
+  Section: Comparable Companies
+  Source:  Yahoo Finance (2026-11-27) & Draft Model
+
+Figure 20 | chart_20_dcf_ev_equity_bridge.png
+  Title:   Base Case DCF Enterprise Value to Equity Value Bridge ($60.60/sh)
+  Section: Valuation Analysis
+  Source:  SLB Q3 2026 10-Q & Draft Model
+
+Figure 21 | chart_28_dcf_sensitivity_heatmap.png
+  Title:   DCF 5x5 Sensitivity Heatmap: WACC vs. Terminal Growth Rate (g)
+  Section: Valuation Analysis
+  Source:  SLB Draft Model (DCF tab)
+
+Figure 22 | chart_32_valuation_football_field.png
+  Title:   Valuation Football Field: DCF, Comps, Scenarios & 52W Range vs. $59.00 Target
+  Section: Valuation Summary
+  Source:  SLB Draft Model & Yahoo Finance
+
+DISCLOSURE-DRIVEN OMISSIONS:
+- Customer cohort retention / SaaS NDR waterfall omitted: SLB reports Digital ARR ($1.04B, +13% YoY)
+  and 4 Digital revenue categories but does not disclose SaaS cohort NDR/GRR or CAC in SEC filings.
+- Precedent M&A multiples chart omitted: Precedent transactions carry 0% target weight (standalone thesis).

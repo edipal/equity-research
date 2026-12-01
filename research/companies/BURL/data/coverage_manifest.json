@@ -1,0 +1,15 @@
+{
+  "ticker": "BURL",
+  "company_name": "Burlington Stores, Inc.",
+  "valuation_date": "2026-11-30",
+  "current_price": 240.51,
+  "target_price": 281.00,
+  "rating": "BUY",
+  "currency": "USD",
+  "fiscal_year_end_month": 1,
+  "wacc": 0.1051,
+  "terminal_growth": 0.0275,
+  "diluted_shares_millions": 63.966,
+  "market_cap_millions": 15384.4,
+  "enterprise_value_millions": 16898.9
+}

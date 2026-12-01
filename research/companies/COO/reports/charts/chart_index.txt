@@ -1,0 +1,35 @@
+THE COOPER COMPANIES, INC. (NASDAQ: COO) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 22
+===============================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png           |  477.1 KB | Page 1 Summary           | Figure 1 - COO 24-Month Stock Price & Relative Performance [Src: Yahoo Finance (2026-11-27)]
+02. chart_02_revenue_growth_trajectory.png         |  274.6 KB | Financial Performance    | Figure 2 - Consolidated Revenue & YoY Growth Trajectory [Src: COO 10-K/10-Q & Draft Model]
+03. chart_03_revenue_by_product_stacked_area.png   |  223.2 KB | Core Financial (Priority ⭐) | Figure 3 - Revenue by Product / Segment (Stacked Area) [Src: Revenue Model Tab]
+04. chart_04_revenue_by_geography_stacked_bar.png  |  202.8 KB | Core Financial (Priority ⭐) | Figure 4 - Consolidated Revenue by Geography (Stacked Bar) [Src: Revenue Model Tab]
+05. chart_05_segment_mix_cvi_vs_csi.png            |  196.3 KB | Company 101              | Figure 5 - Dual-Segment Revenue & GAAP Operating Income (CVI vs. CSI) [Src: FY25 10-K & Q3 FY26 10-Q]
+06. chart_06_cvi_regional_performance.png          |  166.4 KB | Company 101              | Figure 6 - CooperVision Regional Performance (Americas / EMEA / APAC) [Src: 10-K & Q3 FY26 10-Q]
+07. chart_07_cvi_specialty_mix_shift.png           |  252.7 KB | Company 101              | Figure 7 - CooperVision Toric & Multifocal Mix Shift [Src: Revenue Model Tab]
+08. chart_08_corporate_timeline_milestones.png     |  170.8 KB | Company 101              | Figure 8 - Corporate Milestones & 2025-2026 Activist/Governance Timeline [Src: SEC 10-K & 8-K Filings]
+09. chart_10_gross_margin_trajectory.png           |  220.5 KB | Financial Performance    | Figure 9 - GAAP Gross Margin Trajectory [Src: Income Statement Tab]
+10. chart_11_ebit_ebitda_margins.png               |  301.3 KB | Financial Performance    | Figure 10 - GAAP EBIT, Non-GAAP EBIT & EBITDA Margin Trajectory [Src: Income Statement Tab]
+11. chart_12_fcf_capex_inflection.png              |  310.8 KB | Financial Performance    | Figure 11 - CapEx Peak & Free Cash Flow Inflection [Src: Cash Flow Statement Tab]
+12. chart_13_gaap_to_nongaap_eps_bridge.png        |  169.9 KB | Financial Performance    | Figure 12 - GAAP vs. Non-GAAP Diluted EPS Bridge [Src: Income Statement Tab]
+13. chart_14_scenario_revenue_fcf.png              |  236.5 KB | Scenarios & Valuation    | Figure 13 - Bear / Base / Bull Scenario Outcomes [Src: Scenarios & Val Summary Tabs]
+14. chart_15_tam_addressable_market.png            |  185.0 KB | Market Opportunity       | Figure 14 - Addressable Market Sizing (TAM / SAM / SOM) [Src: Task 1 Research [ASSUMPTION]]
+15. chart_16_competitive_positioning_matrix.png    |  204.9 KB | Competitive & Comps      | Figure 15 - Competitive Positioning Matrix (EBITDA Margin vs. EV/EBITDA) [Src: Comparable Companies Tab]
+16. chart_17_contact_lens_oligopoly_share.png      |  193.4 KB | Industry Overview        | Figure 16 - Global Soft Contact Lens 4-Player Oligopoly Market Share [Src: Task 1 & Peer Filings [ASSUMPTION]]
+17. chart_25_working_capital_cycle.png             |  219.7 KB | Financial Analysis       | Figure 17 - Working Capital Cycle Efficiency (DSO / DIO / DPO) [Src: Balance Sheet Tab]
+18. chart_26_deleveraging_share_buybacks.png       |  266.0 KB | Capital Allocation       | Figure 18 - Deleveraging & Share Count Reduction Trajectory [Src: Balance Sheet Tab]
+19. chart_28_dcf_sensitivity_heatmap.png           |  255.3 KB | Valuation (Priority ⭐)   | Figure 19 - DCF 5x5 Sensitivity Heatmap (WACC vs. g) [Src: DCF Tab]
+20. chart_29_dcf_value_bridge_waterfall.png        |  163.3 KB | Valuation                | Figure 20 - DCF Enterprise-to-Equity Value Bridge Waterfall [Src: DCF Tab]
+21. chart_31_peer_multiples_comparison.png         |  231.0 KB | Valuation                | Figure 21 - Peer Trading Multiples Comparison (EV/EBITDA & Forward P/E) [Src: Comparable Companies Tab]
+22. chart_32_valuation_football_field.png          |  297.4 KB | Valuation (Priority ⭐)   | Figure 22 - Valuation Football Field [Src: Valuation Summary Tab]
+
+===============================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_09 (Customer Concentration / Top 10 Customers): Not disaggregated in FY25 10-K (no single customer >10% of revenue).
+- chart_19 / chart_20 (SaaS Cohort Retention / Unit Economics ARR): Not applicable to medical device consumables business model.
+- chart_27 (Detailed Debt Maturity Waterfall by Year): Debt consists primarily of 2024 Revolver ($966.7M due May 2029) & Term Loans ($550M due Dec 2026, $950M due Feb 2031); covered in narrative & Balance Sheet credit chart (chart_26).
+- chart_34 / chart_35 (Historical Consensus Multiple Bands / Street Target Distribution): Paid consensus history feed unavailable; disclosed rather than estimated.

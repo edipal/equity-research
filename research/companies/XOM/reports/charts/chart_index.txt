@@ -1,0 +1,32 @@
+EXXONMOBIL HOLDINGS CORPORATION (NYSE: XOM) — CHART INDEX
+Report Date: 2026-11-30 | Resolution: 300 DPI PNG | Status: DRAFT — INTERNAL REVIEW ONLY
+===============================================================================================
+Total Charts Generated: 20 (Includes all 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Section: Page 1 / Executive Summary | 24M Stock Performance vs. XLE & S&P 500 | Source: yfinance through 2026-11-27 | (2559x1395px, 360 KB)
+02. chart_02_revenue_and_growth.png | Section: Financial Analysis | Consolidated Revenue & YoY Growth | Source: XOM_Financial_Model (Income Statement) | (2627x1454px, 243 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Section: Financial Analysis (Core Priority) | Revenue by Operating Segment (Stacked Area) | Source: XOM_Financial_Model (Revenue Model) | (2688x1514px, 232 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Analysis (Core Priority) | Revenue by Geography (Stacked Bar) | Source: XOM_Financial_Model (Revenue Model) | (2767x1514px, 219 KB)
+05. chart_05_segment_gaap_earnings.png | Section: Company 101 / Segments | Historical Segment GAAP Earnings | Source: FY25 10-K & Q3'26 Release | (2569x1454px, 159 KB)
+06. chart_06_brent_wti_crude_macro.png | Section: Industry & Macro | Brent Crude Scenario Paths | Source: yfinance BZ=F & Scenarios Tab | (2712x1395px, 265 KB)
+07. chart_07_upstream_production_ramp.png | Section: Company 101 / Upstream | Upstream Production Ramp (Mboe/d) | Source: FY25 10-K & Scenarios Tab | (2654x1454px, 198 KB)
+08. chart_08_structural_cost_savings.png | Section: Investment Thesis / Cost | Cumulative Structural Cost Savings | Source: Q3'26 Earnings Release & Corporate Plan | (2706x1366px, 162 KB)
+09. chart_09_ebit_ebitda_margins.png | Section: Financial Analysis | EBITDA, EBIT & Margin Evolution | Source: XOM_Financial_Model (Income Statement) | (2628x1454px, 228 KB)
+10. chart_10_net_income_diluted_eps.png | Section: Financial Analysis | Net Income & Diluted EPS | Source: XOM_Financial_Model (Income Statement) | (2627x1454px, 245 KB)
+11. chart_11_cfo_capex_fcf.png | Section: Financial Analysis | CFO, CapEx & Free Cash Flow | Source: XOM_Financial_Model (Cash Flow Statement) | (2623x1454px, 178 KB)
+12. chart_12_shareholder_returns.png | Section: Capital Allocation | Shareholder Distributions & DPS Growth | Source: XOM_Financial_Model (CF & IS) | (2747x1455px, 239 KB)
+13. chart_13_balance_sheet_leverage.png | Section: Balance Sheet / Credit | Debt, Cash & Net Leverage | Source: XOM_Financial_Model (Balance Sheet) | (2687x1454px, 209 KB)
+14. chart_14_debt_maturity_profile.png | Section: Balance Sheet / Credit | Long-Term Debt Maturity Wall | Source: FY2025 Form 10-K Note 12 | (2509x1335px, 117 KB)
+15. chart_15_scenario_comparison.png | Section: Scenario Analysis | Bear / Base / Bull Outcomes & Implied DCF | Source: XOM_Financial_Model (Scenarios & Val Summary) | (2840x1427px, 277 KB)
+16. chart_28_dcf_sensitivity_heatmap.png | Section: Valuation (Core Priority) | DCF Sensitivity 2-Way Heatmap (5x5) | Source: XOM_Financial_Model (DCF Tab) | (2287x1574px, 259 KB)
+17. chart_29_dcf_value_bridge.png | Section: Valuation | DCF Enterprise-to-Equity Value Bridge | Source: XOM_Financial_Model (DCF Tab) | (2747x1454px, 170 KB)
+18. chart_30_comps_margin_vs_multiple.png | Section: Valuation / Comps | Peer EBITDA Margin vs. EV/EBITDA Scatter | Source: XOM_Financial_Model (Comparable Companies) | (2623x1515px, 170 KB)
+19. chart_31_peer_multiples_comparison.png | Section: Valuation / Comps | Peer EV/EBITDA & Forward P/E Bar Chart | Source: XOM_Financial_Model (Comparable Companies) | (2985x1427px, 216 KB)
+20. chart_32_valuation_football_field.png | Section: Valuation (Core Priority) | Valuation Football Field | Source: XOM_Financial_Model (Valuation Summary) | (2806x1575px, 265 KB)
+
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohorts / SaaS ARR / NDR / CAC Payback: Not applicable to integrated oil, gas & chemicals.
+- Country-Level Revenue Breakdown beyond U.S. & Canada: FY2025 10-K Note 3 explicitly states attribution to other individual countries is not practicable.
+- Precedent M&A Transactions Chart: Omitted (0% weight) as an acquisition of a $653B supermajor is not an active catalyst.
+- Historical Multiples Time Series (chart_34): Omitted to avoid unverified historical consensus backfill.

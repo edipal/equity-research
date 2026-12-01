@@ -1,0 +1,410 @@
+
+======================================================================
+FY25 NOTE V.1 MONETARY FUNDS | fy2025_annual_results_hkex.txt | pat='1\.\s+Monetary funds' | hits=[]
+======================================================================
+
+======================================================================
+FY25 NOTE V.25-26 BILLS & TRADE PAYABLES | fy2025_annual_results_hkex.txt | pat='25\.\s+Bills payables' | hits=[14559]
+======================================================================
+14560: 25.   Bills payables                                             25.   應付票據
+14562:                                                                                       2025              2024
+14563:                                                                                  二零二五年           二零二四年
+14566:       Commercial acceptance bills                       商業承兌匯票                  10,414,044        1,257,930
+14567:       Bank acceptance bills                             銀行承兌匯票                  12,049,839        1,126,066
+14570:       Total                                             合計                      22,463,883        2,383,996
+14573:       As at 31 December 2025, the outstanding balance of bills         於二零二五年十二月三十一日，由於持票人
+14574:       payables due of the Group was RMB7,109,000 (2024:                未發起到期托收，本集團尚有餘額為人民
+14575:       RMB7,107,000) due to the fact that the bearer did not            幣7,109 千元（二零二四年：人民幣7,107 千
+14576:       make collection at maturity.                                     元）的應付票據到期未付。
+14578:       BYD Company Limited
+14579: 266   比亞迪股份有限公司
+14584:       Notes to Financial Statements
+14585:       財務報表附註
+14586:       RMB’000
+14587:       人民幣千元
+14590:       V.      NOTES TO KEY ITEMS OF THE CONSOLIDATED                           五、 合併財務報表主要項目註釋（續）
+14591:               FINANCIAL STATEMENTS (CONTINUED)
+14592:       26.     Trade payables                                                   26.   應付賬款
+14594:                                                                                                     2025          2024
+14595:                                                                                                二零二五年         二零二四年
+14598:               Within 1 year                                    1年以內                         185,250,981     240,418,157
+14599:               1 to 2 years                                     1年至2年                             910,151       667,782
+14600:               2 to 3 years                                     2年至3年                             220,938       199,805
+14601:               Over 3 years                                     3年以上                              360,305       357,680
+14604:               Total                                            合計                           186,742,375     241,643,424
+14607:               Trade payables are non-interest-bearing and are normally               應付賬款不計息，並通常在一年以內清償。
+14608:               settled within one year. The aging of trade payables is                應付賬款的賬齡是以購買材料、商品或接受
+14609:               based on the time of recognising the purchase of materials             勞務等確認的時間為基準。
+14610:               and goods or accepting services.
+14613:               As at 31 December 2025 and 31 December 2024, the                       於二零二五年十二月三十一日及二零二四年
+14614:               Group had no significant trade payables that were aged                 十二月三十一日，本集團無賬齡超過 1 年或
+14615:               over one year or overdue.                                              逾期的重要應付賬款。
+14618:       27.     Contract liabilities                                             27.   合同負債
+14620:                                                                                                     2025          2024
+14621:                                                                                                二零二五年         二零二四年
+14624:               Advance receipts from the sale of housing        預收購房款（附註五、10）
+
+======================================================================
+FY25 NOTE V.32-33 CURR LT DEBT & OTHER CURR LIAB | fy2025_annual_results_hkex.txt | pat='32\.\s+Non-current liabilities due within one year' | hits=[14809]
+======================================================================
+14810: 32.   Non-current liabilities due within one year                 32.   一年內到期的非流動負債
+14811:                                                                                           2025              2024
+14812:                                                                                        二零二五年             二零二四年
+14815:       Long-term borrowings due within one year           一年內到期的長期借款
+14816:         (Note V.34)                                      （附註五、34）                       4,184,334         7,031,370
+14817:       Bond payables due within one year                  一年內到期的應付債券
+14818:         (Note V.35)                                      （附註五、35）                          31,663         1,191,601
+14819:       Lease liabilities due within one year              一年內到期的租賃負債
+14820:         (Note V.36)                                      （附註五、36）                       2,095,967         1,999,604
+14821:                                                                                                 –
+14822:       Total                                              合計                             6,311,964       10,222,575
+14824:       BYD Company Limited
+14825: 270   比亞迪股份有限公司
+14830:       Notes to Financial Statements
+14831:       財務報表附註
+14832:       RMB’000
+14833:       人民幣千元
+14836:       V.          NOTES TO KEY ITEMS OF THE CONSOLIDATED                                          五、 合併財務報表主要項目註釋（續）
+14837:                   FINANCIAL STATEMENTS (CONTINUED)
+14838:       33.         Other current liabilities                                                       33.       其他流動負債
+14840:                                                                                                                                            2025                    2024
+14841:                                                                                                                                     二零二五年                二零二四年
+14844:                   Output tax to be transferred                               待轉銷項稅                                                   1,944,113                3,071,548
+14845:                   Unearned premium reserve                                   未到期責任準備金                                                1,574,762                1,215,998
+14846:                   Outstanding claims reserve                                 未決賠款準備金                                                 1,275,642                 334,217
+14847:                   Shareholder’s redemption right                             股東投資回購權                                                   636,152                 621,362
+14848:                   Super & short-term commercial paper                        超短期融資券                                                  5,031,145                              –
+14849:                   Others                                                     其他                                                        356,130                 180,736
+14852:                   Total                                                      合計                                                     10,817,944                5,423,861
+14855:                   Information about super & short-term commercial paper is                                  超短期融資券相關信息列示如下：
+14856:                   presented as follows:
+14859:                                                                                                                         Interests
+14860:                                                                                                               Issued    provided                    Repaid
+14861:                                         Nominal   Coupon       Date of    Term of       Issue    Opening      during      during Amortisation       during       Closing
+14862:                                           value   rate (%)       issue     bonds      amount     balance     the year   the year    of discount    the year      balance
+14863:                                                      票面                                                                     本年
+14864:                                            面值     利率(%)        發行日期      債券期限         發行金額       年初餘額        本年發行       計提利息           折價攤銷        本年償還          年末餘額
+
+======================================================================
+FY25 NOTE V.34-36 LT DEBT, BONDS, LEASES | fy2025_annual_results_hkex.txt | pat='34\.\s+Long-term borrowings' | hits=[14896]
+======================================================================
+14896:        FINANCIAL STATEMENTS (CONTINUED)
+14897: 34.    Long-term borrowings                                    34.   長期借款
+14899:                                                                                    2025             2024
+14900:                                                                               二零二五年          二零二四年
+14903:       Credit borrowings                             信用借款                      64,889,903    15,289,156
+14906:       Less: Long-term borrowings due within one     減：一年內到期的長期借款
+14907:         year                                                                   4,184,334      7,031,370
+14910:                                                                               60,705,569      8,257,786
+14913:        As at 31 December 2025, the annual interest rate of           於二零二五年十二月三十一日，上述借款
+14914:        the above borrowings ranged from 1.5% to 2.98% (31            的年利率為1.5%-2.98%（二零二四年十二
+14915:        December 2024: 1.85% to 2.98%).                               月三十一日：1.85%-2.98%）。
+14918:        As at 31 December 2025 and 31 December 2024, the              於二零二五年十二月三十一日及二零二四
+14919:        Group has no long-term borrowings matured but not yet         年十二月三十一日，本集團無已到期但尚
+14920:        repaid.                                                       未償還的長期借款。
+14922:        #Aging profile of long-/short-term bank borrowings            #長 ╱ 短期銀行借款賬齡
+14924:                                                                                    2025             2024
+14925:                                                                               二零二五年          二零二四年
+14928:       Listed as:                                    列示為：
+14929:       Bank loans repayables                         應償付的銀行貸款
+14930:         In one year                                    一年之內                   42,669,044    19,134,642
+14931:         In the second year                             第二年內                    1,232,985      6,979,176
+14932:         In the third to fifth years, inclusive         第三至第五年內，包括首尾兩年         59,472,584      1,278,610
+14935:                                                                              103,374,613    27,392,428
+14938:       Bonds payable                                 應付債券
+14939:         Within one year                                一年之內                      31,663       1,191,601
+14940:         In the second to fifth years, inclusive        第二至第五年內，包括首尾兩年          4,997,910                 –
+14943:                                                                                5,029,573      1,191,601
+14946:                                                                              108,404,186    28,584,029
+14948:       BYD Company Limited
+14949: 272   比亞迪股份有限公司
+14954:       Notes to Financial Statements
+14955:       財務報表附註
+14956:       RMB’000
+
+======================================================================
+FY25 NOTE V.62 CF SUPPLEMENTAL (D&A, SBC, WC) | fy2025_annual_results_hkex.txt | pat='62\.\s+Supplementary information to the cash flow statement' | hits=[]
+======================================================================
+
+======================================================================
+FY25 NOTE V.45 REVENUE & COGS BY SEGMENT | fy2025_annual_results_hkex.txt | pat='45\.\s+Operating revenue and operating costs' | hits=[15581, 15637, 15683, 15731, 15790]
+======================================================================
+15581:       FINANCIAL STATEMENTS (CONTINUED)
+15582: 45.   Operating revenue and operating costs                       45.      營業收入和營業成本
+15584:       (1)   Operating revenue and operating costs                          (1)   營業收入和營業成本情況
+15586:                                                                     2025                          2024
+15587:                                                                  二零二五年                         二零二四年
+15588:                                                              Revenue             Cost      Revenue                Cost
+15589:                                                                  收入              成本            收入                 成本
+15592:             Revenue from principal     主營業務收入             785,675,542   647,135,552     761,135,162     614,031,918
+15593:               operations
+15594:             Other operating revenue    其他業務收入              18,289,416      14,169,609    15,967,293      12,014,698
+15597:             Total                      合計                 803,964,958   661,305,161     777,102,455     626,046,616
+15600:             Disaggregation of operating revenue is as follows:                   營業收入列示如下：
+15603:                                                                                               2025               2024
+15604:                                                                                          二零二五年            二零二四年
+15607:             Revenue from contracts with             與客戶之間合同產生的收入
+15608:               customers
+15609:               Mobile handset components,              手機部件、組裝及其他產品                      155,186,689     159,568,013
+15610:                 assembly and other products
+15611:               Automobiles, and related products       汽車、汽車相關產品及其他產品                    648,393,278     617,147,559
+15612:                 and other products
+15613:             Others                                    其他                                    81,667           110,375
+15616:                                                                                         803,661,634     776,825,947
+15619:             Rental income                           租賃收入                                   303,324           276,508
+15622:             Total                                   合計                                  803,964,958     777,102,455
+15624:       BYD Company Limited
+15625: 284   比亞迪股份有限公司
+15630:       Notes to Financial Statements
+15631:       財務報表附註
+15632:       RMB’000
+15633:       人民幣千元
+15636:       V.      NOTES TO KEY ITEMS OF THE CONSOLIDATED               五、 合併財務報表主要項目註釋（續）
+15637:               FINANCIAL STATEMENTS (CONTINUED)
+15638:       45.     Operating revenue and operating costs (continued)    45.      營業收入和營業成本（續）
+15640:               (2)     Disaggregation of operating revenue                   (2)     營業收入分解信息
+
+======================================================================
+FY25 GEOGRAPHICAL | fy2025_annual_results_hkex.txt | pat='Geographical information' | hits=[19291]
+======================================================================
+19290:      (2)   Other information                                           (2)   其他信息
+19292:            Geographical information                                          地區信息
+19294:            Operating revenue                                                 營業收入
+19297:                                                                                          2025               2024
+19298:                                                                                     二零二五年            二零二四年
+19301:            PRC (including Hong Kong,        中國（包括港澳台地區）                          493,223,970       555,217,682
+19302:              Macau and Taiwan)
+19303:            Overseas                         境外                                   310,740,988       221,884,773
+19306:            Total                            合計                                   803,964,958       777,102,455
+19309:            Revenue from external trading is attributed to the                對外交易收入按客戶所處區域統計。
+19310:            location of customers.
+19313:            Total non-current assets                                          非流動資產總額
+19316:                                                                                          2025               2024
+19317:                                                                                     二零二五年            二零二四年
+19320:            PRC (including Hong Kong,        中國（包括港澳台地區）                          435,904,638       363,092,866
+19321:            Macau and Taiwan)
+19322:            Overseas                         境外                                      31,825,140      15,341,210
+19325:            Total                            合計                                   467,729,778       378,434,076
+19328:            Non-current assets exclude goodwill, other equity                 非流動資產按該資產所處區域統計，
+19329:            instrument investments, other non-current financial               不包括商譽、其他權益工具投資、其
+19330:            assets, long-term receivables and deferred income                 他非流動金融資產、長期應收款和遞
+19331:            tax assets attributed to the region where the assets              延所得稅資產。
+19332:            are located.
+19335:            Information about major customers                                 主要客戶信息
+
+======================================================================
+FY25 NOTE XIII SBC | fy2025_annual_results_hkex.txt | pat='XIII\.\s+SHARE-BASED PAYMENT' | hits=[18683, 18733, 18789, 18850, 18918, 18960]
+======================================================================
+18684:       XIII. SHARE-BASED PAYMENTS                                               十三、股份支付
+18685:       1.      Equity instruments                                               1.   各項權益工具
+18687:               (1)     2022 Employee Share Ownership Plan of the Group               (1)   二零二二年本集團之員工持股計劃
+18689:                       On 22 April 2022, BYD Company Limited held the                      二零二二年四月二十二日，比亞迪股
+18690:                       twenty-first meeting of the Seventh Session of the                  份有限公司召開比亞迪股份有限公
+18691:                       Board of Directors of BYD Company Limited (the                      司（以下簡稱「公司」）第七屆董事會
+18692:                       “Company”), at which the resolution in relation to the              第二十一次會議，審議通過了《比亞
+18693:                       2022 Employee Share Ownership Plan (Draft) of BYD                   迪股份有限公司二零二二年員工持股
+18694:                       Company Limited and its summary was considered                      計劃（草案）》及其摘要的議案，擬對
+18695:                       and approved. It was proposed to implement the                      比亞迪股份有限公司職工代表監事、
+18696:                       2022 Employee Share Ownership Plan of BYD                           高級管理人員以及比亞迪集團的中層
+18697:                       Company Limited (the “Employee Share Ownership                      管理人員、核心骨幹員工實施《比亞
+18698:                       Plan”) for the employee representative supervisors                  迪股份有限公司二零二二年員工持股
+18699:                       and senior management of BYD Company Limited                        計劃》
+18700:                                                                                             （以下簡稱「員工持股計劃」）。
+18701:                       and the mid-level management and core backbone                      公司於二零二二年五月二十七日召開
+18702:                       employees of BYD Group. The Employee Share                          二零二二年第一次臨時股東大會，
+18703:                       Ownership Plan was considered and approved at                       審議通過了員工持股計劃。公司通
+18704:                       the 2022 First Extraordinary General Meeting of                     過回購專用證券賬戶以集中競價交
+18705:                       the Company held on 27 May 2022. The Company                        易的方式累計回購A股股份的數量為
+18706:                       repurchased a total of 5,511,024 A shares through                   5,511,024 股，佔公司於本報告之日
+18707:                       the designated securities account for repurchase by                 已發行股本的0.1813%，並於二零二
+18708:                       way of centralised bidding transactions, accounting                 二年六月完成回購，二零二二年七月
+18709:                       for approximately 0.1813% of the issued share                       完成過戶登記。本員工持股計劃認購
+18710:                       capital of the Company as at the date of this report.               價0 元 ╱ 股，參與對象無需出資。本
+18711:                       The repurchase was completed in June 2022 and                       員工持股計劃的存續期為48個月，自
+18712:                       the transfer registration was completed in July                     本員工持股計劃經股東大會審議通過
+18713:                       2022. The subscription price of the Employee                        且公司公告最後一筆標的股票過戶至
+18714:                       Share Ownership Plan is RMB0 per share, and                         本員工持股計劃名下之日起算。
+18715:                       no capital contribution is required to be made by
+18716:                       the participants. The term of the Employee Share
+18717:                       Ownership Plan shall be 48 months from the date
+18718:                       on which the Employee Share Ownership Plan is
+18719:                       considered and approved at the general meeting
+18720:                       and the Company announces that the last batch of
+18721:                       the underlying shares is transferred to the Employee
+18722:                       Share Ownership Plan.
+18724:                                                                                              Annual Report 2025
+18725:                                                                                                  二零二五年年報          339
+18728:                                                     Notes to Financial Statements
+18729:                                                                      財務報表附註
+18730:                                                                                                  RMB’000
+18731:                                                                                                 人民幣千元
+18734: XIII. SHARE-BASED PAYMENTS (CONTINUED)                          十三、股份支付（續）
+18735: 1.   Equity instruments (continued)                             1.   各項權益工具（續）
+18737:      (2)   2025 Employee Share Ownership Plan of the Group           (2)   二零二五年本集團之員工持股計劃
+
+======================================================================
+H1 26 MONETARY FUNDS | h1_2026_interim_hkex.txt | pat='1\.\s+Monetary funds|Monetary funds' | hits=[341, 2157, 3123, 5408]
+======================================================================
+ 2157: gearing ratio as low as possible. Net debt includes debt capital        債比率。負債淨額包括債務資本減去貨幣資金。權
+ 2158: less monetary funds. Equity represents equity attributable to           益為母公司擁有人應佔權益。故本集團於二零二六
+ 2159: owners of the parent company. Therefore, the Group’s gearing            年六月三十日及二零二五年十二月三十一日的資本
+ 2160: ratio as at 30 June 2026 and 31 December 2025 was 31% and               負債比率為31%和25%。
+ 2161: 25%, respectively.
+ 2164: As at 30 June 2026 and 31 December 2025, there were no                  於二零二六年六月三十日及二零二五年十二月三十
+ 2165: assets of the Group which were pledged as collateral for long-          一日，本集團均無以任何資產作為抵押取得長期借
+ 2166: term borrowings. As at 30 June 2026, the Group had cash and             款。於二零二六年六月三十日，本集團有人民幣約
+ 2167: bank balances of approximately RMB481,451,000 (31 December              481,451千元（二零二五年十二月三十一日：人民幣
+ 2168: 2025: RMB2,029,690,000) which were subject to restrictions              2,029,690千元）的貨幣資金作為銀行承兌匯票出票
+ 2169: as deposits of bank acceptance bills and cash and bank                  保證金而受限，另有人民幣約2,400,367千元（二零
+ 2170: balances of approximately RMB2,400,367,000 (31 December                 二五年十二月三十一日：人民幣4,667,860千元）作
+ 2171: 2025: RMB4,667,860,000) which were subject to restrictions as           為信用保證金、投標保證金及其他受限性質而受限。
+ 2172: guarantee deposits, bid bond and others.
+ 2175: Exposure to Foreign Exchange Risk                                       外匯風險
+ 2177: Most of the Group’s income and expenditure are settled in RMB           本集團大部分收入及開支以人民幣及美元結算。本
+ 2178: and US dollars. The derivative financial instruments contracts          集團與銀行訂立了衍生金融工具合同，為外匯遠期
+ 2179: entered into by the Group are the foreign currency forward              合同，以減低其匯率風險敞口。有關詳情，請參閱
+ 2180: contracts with banks to reduce its exchange rate risk exposure.         本報告財務報表附註15.(3)。期內，本集團並無因貨
+ 2181: For details, please refer to note 15.(3) to the financial statements    幣匯率的波動而令其營運或流動資金出現任何重大
+ 2182: in this report. During the Period, the Group did not experience any     困難或影響。董事相信，本集團將有充足外幣應付
+ 2183: significant difficulties in or impacts on its operations or liquidity   其外匯需要，並將採取切實有效的方法防範外匯匯
+ 2184: due to fluctuations in currency exchange rates. The Directors           兌風險。
+ 2185: believe that the Group has sufficient foreign exchange to meet
+ 2186: its own foreign exchange requirements and will adopt practical
+ 2187: measures to prevent exposure to exchange rate risk.
+ 2190: Employment, Training and Development                                    僱用、培訓及發展
+ 2192: As at 30 June 2026, the Group had approximately 911.9                   於二零二六年六月三十日，本集團僱用約 91.19 萬
+
+======================================================================
+H1 26 REV & COGS BY SEGMENT | h1_2026_interim_hkex.txt | pat='Operating revenue and operating costs|45\.\s+Operating revenue|Revenue and Cost' | hits=[4128, 4129, 4155, 4156, 4199, 4239, 4281, 4344]
+======================================================================
+ 4129:      4.      REVENUE AND COST OF OPERATING                                 4、         營業收入及成本
+ 4130:      (1)     Operating revenue and operating costs                         (1)        營業收入和營業成本情況
+ 4132:                                                                         For the six months ended      For the six months ended
+ 4133:                                                                         30 June 2026 (Unaudited)     30 June 2025 (Unaudited)
+ 4134:                                                                         截至二零二六年六月三十日                 截至二零二五年六月三十日
+ 4135:                                                                          止六個月期間（未經審計）                 止六個月期間（未經審計）
+ 4136:                                                                           Revenue            Cost       Revenue             Cost
+ 4137:                                                                                  收入           成本            收入              成本
+ 4140:              Revenue from principal operations   主營業務收入                 336,101,513    273,410,522   362,287,018     297,763,090
+ 4141:              Other operating revenue             其他業務收入                   8,713,908      6,416,337     8,993,930       6,651,999
+ 4144:              Total                               合計                     344,815,421    279,826,859   371,280,948     304,415,089
+ 4146:                                                                                     Interim Report 2026
+ 4147:                                                                                      二零二六年中期報告            79
+ 4150:                                                      Notes to Financial Statements
+ 4151:                                                                       財務報表附註
+ 4152:                                                                                  30 June 2026
+ 4153:                                                                              二零二六年六月三十日
+ 4154:                                                                                      RMB’000
+ 4155:                                                                                    人民幣千元
+ 4156: 4.    REVENUE AND COST OF OPERATING (CONTINUED)            4、    營業收入及成本（續）
+ 4157: (1)   Operating revenue and operating costs (continued)    (1)   營業收入和營業成本情況（續）
+ 4159:       Operating revenue is as follows:                           營業收入列示如下：
+ 4162:                                                                           For the            For the
+ 4163:                                                                       six months        six months
+ 4164:                                                                            ended              ended
+ 4165:                                                                      30 June 2026   30 June 2025
+ 4166:                                                                      截至二零二六年        截至二零二五年
+ 4167:                                                                        六月三十日            六月三十日
+ 4168:                                                                       止六個月期間         止六個月期間
+ 4169:                                                                       (Unaudited)     (Unaudited)
+ 4170:                                                                       （未經審計）          （未經審計）
+ 4173:       Revenue from contracts with customers     與客戶之間合同產生的收入
+ 4174:         Electronics and other products           電子及其他產品               69,375,150      68,720,248
+ 4175:         Automobiles and related products, and    汽車、汽車相關產品及其他
+ 4176:           other products                             產品               275,068,371     302,397,892
+ 4177:       Others                                    其他                         67,852            30,192
+ 4180:                                                                       344,511,373     371,148,332
+ 4183:       Rental income                             租賃收入                      304,048           132,616
+
+======================================================================
+H1 26 CURR LT DEBT | h1_2026_interim_hkex.txt | pat='Non-current liabilities due within one year' | hits=[3198]
+======================================================================
+
+======================================================================
+FY23-22 REV & COGS BY SEGMENT | fy2023_annual_results_hkex.txt | pat='Operating revenue and operating costs' | hits=[12854, 12904, 12961, 13018, 13073, 13136]
+======================================================================
+12854:                FINANCIAL STATEMENTS (CONTINUED)
+12855:       45.      Operating revenue and operating costs                    45.
+12858:                                                                               2023                            2022
+12860:                                                                       Revenue           Cost        Revenue             Cost
+12865:                Revenue from principal operations                    590,468,270   471,355,849    414,781,240    344,840,310
+12866:                Other operating revenue                               11,847,084     9,202,501      9,279,395      6,975,370
+12869:                                                                     602,315,354   480,558,350    424,060,635    351,815,680
+12872:                Disaggregation of operating revenue is as follows:
+12874:                                                                                                       2023             2022
+12879:                Revenue from contracts with customers
+12880:                  Sale of goods and construction services                                        597,862,811     421,658,484
+12881:                  Rendering of services                                                            4,222,649       2,149,657
+12884:                                                                                                 602,085,460     423,808,141
+12887:                Rental income                                                                       229,894           252,494
+12890:                Total                                                                            602,315,354     424,060,635
+12892:                                                                                                        Annual Report 2023
+12893:                                                                                                                             251
+12896:                                                    Notes to Financial Statements
+12898:                                                                                                            RMB’000
+12903: V.    NOTES TO KEY ITEMS OF THE CONSOLIDATED
+12904:       FINANCIAL STATEMENTS (CONTINUED)
+12905: 45.   Operating revenue and operating costs (continued)           45.
+12907:       Disaggregation of operating revenue from contracts with
+12908:       customers is as follows:
+
+======================================================================
+FY23-22 GEOGRAPHICAL | fy2023_annual_results_hkex.txt | pat='Geographical information' | hits=[17129]
+======================================================================
+17128:                Other information
+17130:                Geographical information
+17132:                Operating revenue
+17134:                                                                                                         2023          2022
+17138:                PRC (including Hong Kong,
+17139:                  Macau and Taiwan)                                                                442,093,854   332,607,435
+17140:                Overseas                                                                           160,221,500    91,453,200
+17143:                                                                                                   602,315,354   424,060,635
+17146:                Revenue from external trading is attributed to the location of
+17147:                customers.
+17149:                Total non-current assets
+17151:                                                                                                         2023          2022
+17156:                PRC (including Hong Kong,
+17157:                  Macau and Taiwan)                                                                343,398,654   238,541,045
+17158:                Overseas                                                                             6,753,730     3,078,914
+17161:                                                                                                   350,152,384   241,619,959
+17164:                Non-current assets exclude goodwill, other equity instrument
+17165:                investments, other non-current financial assets, long-term
+17166:                receivables and deferred income tax assets attributed to the
+17167:                region where the assets are located.
+17169:                Information about major customers
+
+======================================================================
+FY23-22 CF SUPPLEMENTAL | fy2023_annual_results_hkex.txt | pat='Supplementary information to the cash flow' | hits=[]
+======================================================================
+
+======================================================================
+FY22-21 REV & COGS BY SEGMENT | fy2022_annual_results_hkex.txt | pat='Operating revenue and operating costs' | hits=[]
+======================================================================
+
+======================================================================
+FY22-21 GEOGRAPHICAL | fy2022_annual_results_hkex.txt | pat='Geographical information' | hits=[17968, 18004]
+======================================================================
+17967:                Other information
+17969:                Geographical information
+17971:                Operating revenue
+17974:                                                                                                                        2022              2021
+17978:                PRC (including Hong Kong, Macau and
+17979:                  Taiwan)                                                                                        332,607,435       152,235,378
+17980:                Overseas                                                                                          91,453,200        63,907,017
+17983:                                                                                                                 424,060,635       216,142,395
+17986:                Revenue from external transactions is attributed to the location
+17987:                of customers.
+17989:                                                                                                               Annual Report 2022
+17990:                                                                                                                                    335
+17993:                                                        Notes to Financial Statements
+17995:                                                                                                      31 December 2022
+17997:                                                                                                                   RMB’000
+18000: XIV. OTHER SIGNIFICANT MATTERS (CONTINUED)
+18001: 1.   Segment reporting (continued)                                     1.
+18003:      Other information (continued)
+18005:      Geographical information (continued)
+18007:      Total non-current assets
+
+======================================================================
+FY22-21 CF SUPPLEMENTAL | fy2022_annual_results_hkex.txt | pat='Supplementary information to the cash flow' | hits=[]
+======================================================================

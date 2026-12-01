@@ -1,0 +1,31 @@
+REGENERON PHARMACEUTICALS, INC. (NASDAQ: REGN) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | DPI: 300 | Status: DRAFT
+======================================================================================
+Total Charts Generated: 21 (All 4 Core Priority Charts Included: chart_03, chart_04, chart_28, chart_32)
+
+ 1. chart_01_stock_price_1y.png                    | Executive Summary / Tear Sheet | REGN 1-Year Share Price & Volume vs. 12M Price Target
+ 2. chart_02_relative_performance_1y.png           | Executive Summary / Market Context | 1-Year Relative Performance: REGN vs. IBB & S&P 500
+ 3. chart_03_revenue_by_product_stacked_area.png   | Revenue Model & Forecasts      | Consolidated GAAP Revenue by Product & Collaboration (Stacked Area)
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Revenue Model & Forecasts      | Consolidated Revenue by Geographic Attribution (U.S. vs. ROW)
+ 5. chart_05_dupixent_sanofi_bridge.png            | Franchise Deep Dive            | Global Dupixent Sales vs. REGN Sanofi Collaboration Profit Share
+ 6. chart_06_eylea_hd_transition.png               | Franchise Deep Dive            | U.S. EYLEA HD (8 mg) vs. Legacy EYLEA (2 mg) Franchise Crossover
+ 7. chart_07_libtayo_new_launches.png              | Franchise Deep Dive            | Libtayo Global Expansion & New Commercial Launches Trajectory
+ 8. chart_08_margin_expansion.png                  | Financial Analysis             | GAAP Margin Trajectory: Gross, EBITDA, EBIT & Net Margins
+ 9. chart_09_rd_and_sbc_intensity.png              | Financial Analysis             | R&D Intensity & Stock-Based Compensation as % of Revenue
+10. chart_10_gaap_vs_nongaap_eps.png               | Financial Analysis             | GAAP vs. Non-GAAP Diluted EPS Trajectory
+11. chart_11_cash_flow_and_fcf.png                 | Cash Flow & Capital Allocation | Operating Cash Flow, CapEx & Levered Free Cash Flow
+12. chart_12_capital_allocation_buybacks.png       | Cash Flow & Capital Allocation | Share Repurchases, Dividends & Diluted Share Count Reduction
+13. chart_13_balance_sheet_net_cash.png            | Balance Sheet & Liquidity      | Fortress Balance Sheet: Cash & Marketable Securities vs. Gross Debt
+14. chart_14_q3_2026_inflection.png                | Recent Performance             | Q3 2026 vs. Q3 2025 Operating Inflection Snapshot
+15. chart_15_comps_growth_vs_multiple.png          | Comparable Companies           | Peer Valuation vs. Growth: EV/EBITDA vs. Revenue Growth
+16. chart_16_peer_forward_pe_bars.png              | Comparable Companies           | Large-Cap Biopharma Forward P/E Multiple Comparison
+17. chart_17_dcf_valuation_bridge.png              | Valuation Analysis             | Base Case DCF Enterprise-to-Equity Valuation Waterfall
+18. chart_28_dcf_sensitivity_heatmap.png           | Valuation Sensitivity          | DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth Rate)
+19. chart_29_dcf_exit_mult_heatmap.png             | Valuation Sensitivity          | DCF 5x5 Sensitivity Heatmap (WACC vs. Exit EV/EBITDA Multiple)
+20. chart_30_scenario_payoff.png                   | Scenario Analysis              | Bear / Base / Bull Scenario Valuation Payoff & Expected Value
+21. chart_32_valuation_football_field.png          | Valuation Summary              | Valuation Football Field Across All Methodologies
+
+Documented Omissions (No-Fabrication Compliance per initiating-coverage Task 4):
+- Customer/Patient Cohort Retention Curves: Not disclosed in primary SEC 10-K/10-Q filings; omitted rather than estimated.
+- Private Venture Funding History: Regeneron has been public since 1991 (NASDAQ: REGN); N/A.
+- Precedent M&A Transaction Multiples Chart: Assigned 0% valuation weight (mega-cap founder-led standalone thesis); omitted.

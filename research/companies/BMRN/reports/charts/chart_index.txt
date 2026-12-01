@@ -1,0 +1,129 @@
+BIOMARIN PHARMACEUTICAL INC. (NASDAQ: BMRN) — CHART INDEX
+Date: 2026-11-30 | Resolution: 300 DPI | Total Generated Charts: 24
+================================================================================
+
+01. chart_01_stock_price_performance.png (462 KB)
+    Title:   Figure 1 — BMRN 24-Month Stock Price & Relative Performance
+    Section: Page 1 Summary
+    Source:  Yahoo Finance (yfinance) daily closes through 2026-11-30; Company SEC Form 8-K filings.
+
+02. chart_02_total_revenue_and_growth.png (330 KB)
+    Title:   Figure 2 — Consolidated Revenue Trajectory & YoY Growth
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K, Q3 2026 Form 10-Q; Analyst Model [ASSUMPTION] FY2026E–FY2031E.
+
+03. chart_03_revenue_by_product_stacked_area.png (327 KB)
+    Title:   Figure 3 — Revenue by Commercial Product (Stacked Area)
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+04. chart_04_revenue_by_geography_stacked_bar.png (255 KB)
+    Title:   Figure 4 — Revenue by Geographic Region (Stacked Bar)
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+05. chart_05_portfolio_diversification_shift.png (222 KB)
+    Title:   Figure 5 — Portfolio Diversification Shift (FY25A vs FY27E)
+    Section: Company Overview
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+06. chart_06_voxzogo_trajectory_scenarios.png (337 KB)
+    Title:   Figure 6 — VOXZOGO Bear/Base/Bull & Yuviwel Royalty Hedge
+    Section: Competitive Landscape
+    Source:  BioMarin SEC Filings (FY2023–FY2025 10-K, Aug 31, 2026 Ascendis 8-K); Analyst Model Scenarios [ASSUMPTION].
+
+07. chart_07_amicus_commercial_ramp.png (198 KB)
+    Title:   Figure 7 — Amicus Commercial Franchise Ramp (GALAFOLD + POMBILITI)
+    Section: Products & Services
+    Source:  Q3 2026 Form 10-Q Note 11 (*FY2026E reflects ~8 mos post-April 27, 2026 close); Analyst Model [ASSUMPTION].
+
+08. chart_08_gross_margin_trajectory.png (293 KB)
+    Title:   Figure 8 — GAAP Gross Profit & Margin Trajectory
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+09. chart_09_gaap_vs_nongaap_margin_bridge.png (340 KB)
+    Title:   Figure 9 — GAAP vs. Non-GAAP Operating Margin Inflection
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+10. chart_10_opex_operating_leverage.png (316 KB)
+    Title:   Figure 10 — Operating Expense & SBC Leverage
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+11. chart_11_ebitda_and_eps_growth.png (301 KB)
+    Title:   Figure 11 — GAAP EBITDA & GAAP/Non-GAAP EPS Growth
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+12. chart_12_free_cash_flow_and_conversion.png (279 KB)
+    Title:   Figure 12 — CFO & Levered Free Cash Flow Generation
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+13. chart_13_debt_maturity_and_deleveraging.png (309 KB)
+    Title:   Figure 13 — Debt Maturity & Deleveraging Trajectory
+    Section: Financial Analysis
+    Source:  BioMarin Q3 2026 Form 10-Q Note 7 (Debt); Analyst Model Deleveraging Schedule [ASSUMPTION].
+
+14. chart_14_working_capital_efficiency.png (295 KB)
+    Title:   Figure 14 — Working Capital Cycle (DSO / DIO / DPO)
+    Section: Financial Analysis
+    Source:  BioMarin FY2023–FY2025 Form 10-K Note 12, Q3 2026 Form 10-Q Note 11; Analyst Model [ASSUMPTION].
+
+15. chart_15_scenario_revenue_ebitda_comparison.png (255 KB)
+    Title:   Figure 15 — Bear / Base / Bull Scenario Outcomes
+    Section: Scenario Analysis
+    Source:  BioMarin Integrated Financial Model (Scenarios tab recalculated across Cases 1, 2, 3) [ASSUMPTION].
+
+16. chart_16_patent_and_exclusivity_runway.png (229 KB)
+    Title:   Figure 16 — Patent & Exclusivity Runway
+    Section: Products & Services
+    Source:  BioMarin FY2025 Form 10-K Item 1 (Patents), Q3 2026 Form 10-Q Note 2 (Amicus PPA), Aug 31, 2026 Form 8-K.
+
+17. chart_17_institutional_ownership.png (171 KB)
+    Title:   Figure 17 — Beneficial Ownership Structure
+    Section: Management & Governance
+    Source:  BioMarin 2026 Definitive Proxy Statement (DEF 14A, filed April 21, 2026; as of April 7, 2026).
+
+18. chart_18_catalyst_timeline.png (199 KB)
+    Title:   Figure 18 — Regulatory, Clinical & Financial Catalyst Roadmap
+    Section: Valuation & Catalysts
+    Source:  BioMarin Q3 2026 Earnings Release (Form 8-K, Nov 2, 2026) & Q3 2026 Form 10-Q.
+
+19. chart_28_dcf_sensitivity_heatmap.png (259 KB)
+    Title:   Figure 28 — DCF Sensitivity Heatmap (WACC × Terminal g)
+    Section: Valuation Analysis
+    Source:  BioMarin Financial Model (DCF tab, Base Case WACC 8.70%, Terminal g 2.00%; Center = $93.24) [ASSUMPTION].
+
+20. chart_29_dcf_value_bridge_waterfall.png (183 KB)
+    Title:   Figure 29 — DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Source:  BioMarin Financial Model (DCF tab, Base Case WACC 8.70%, Terminal g 2.00%; Center = $93.24) [ASSUMPTION].
+
+21. chart_30_comps_growth_vs_multiple_scatter.png (194 KB)
+    Title:   Figure 30 — Peer Positioning: EBITDA Margin vs. Forward P/E
+    Section: Valuation Analysis
+    Source:  Yahoo Finance (yfinance) as of 2026-11-30; BMRN FY2027E from audited Financial Model [ASSUMPTION].
+
+22. chart_31_peer_multiples_benchmarking.png (249 KB)
+    Title:   Figure 31 — Peer Multiples Benchmarking (Fwd P/E & EV/EBITDA)
+    Section: Valuation Analysis
+    Source:  Yahoo Finance (yfinance) as of 2026-11-30; BMRN FY2027E from audited Financial Model [ASSUMPTION].
+
+23. chart_32_valuation_football_field.png (299 KB)
+    Title:   Figure 32 — Valuation Football Field
+    Section: Valuation Analysis
+    Source:  BioMarin Financial Model (Valuation Summary tab); Market Price as of 2026-11-30 [ASSUMPTION].
+
+24. chart_33_scenario_implied_prices.png (214 KB)
+    Title:   Figure 33 — Bear / Base / Bull Implied Share Prices & Risk/Reward
+    Section: Valuation Analysis
+    Source:  BioMarin Financial Model (Valuation Summary tab); Market Price as of 2026-11-30 [ASSUMPTION].
+
+================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort retention / ARR / NRR / CAC payback charts: Not applicable to rare-disease biopharma (non-SaaS business model; patient-level cohorts not disclosed in Form 10-K/10-Q).
+- Precedent M&A multiples chart: Omitted as BioMarin is currently an acquirer integrating Amicus Therapeutics (0% M&A weight in standalone valuation).
+- Historical 5Y forward P/E time-series & sell-side street target distribution: Omitted because point-in-time historical consensus estimate series are unavailable without a Bloomberg/FactSet MCP feed (no synthetic consensus fabricated).

@@ -1,0 +1,30 @@
+CITIGROUP INC. (NYSE: C) — INSTITUTIONAL CHART INDEX (22 CHARTS @ 300 DPI)
+Date Stamp: 2026-11-30 | Market Anchor: $117.12 | 12M Target: $143.00 (BUY, +22.1%)
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+====================================================================================================
+Filename | Chart Title | Analytical Coverage
+----------------------------------------------------------------------------------------------------
+chart_01_stock_performance_indexed.png | 5-Year Relative Indexed Total Return | C vs. S&P 500, XLF, and KBE indexed to 100.
+chart_02_price_52w_and_volume.png | 1-Year Share Price, Technicals & Target | Daily price vs. 50/200 DMA, $101.59 TBVPS, and $143 Target.
+chart_03_revenue_by_segment.png | Revenue by 5 Reportable Segments | Stacked bar showing Services, Markets, USCC, Wealth, Banking, and shrinking All Other.
+chart_04_geographic_revenue_mix.png | Geographic Revenue Mix & Clusters | North America vs. International revenues and 6 international cluster shares.
+chart_05_nii_vs_nir_trajectory.png | NII vs. NIR Mix & Consolidated NIM | NII/NIR stacked revenue bars with NIM % trend.
+chart_06_efficiency_ratio_and_ppnr.png | Operating Expenses, PPNR & Efficiency Ratio | Structural efficiency compression from 71.7% (FY23) to 55.6% (FY31E).
+chart_07_rotce_inflection_path.png | RoTCE Inflection vs. Cost of Equity (Ke) | RoTCE crossing above 10.64% Ke in FY26E and compounding to 13.4% by FY31E.
+chart_08_segment_rotce_vs_tce.png | Segment RoTCE vs. Allocated TCE | All 5 core operating segments earn 12.3%–31.2% RoTCE while All Other drags.
+chart_09_services_crown_jewel.png | Services Crown Jewel Growth & >30% RoTCE | Services revenue doubling FY21–FY27E with RoTCE exceeding 30%.
+chart_10_wealth_turnaround.png | Wealth Turnaround & Margin Expansion | Wealth efficiency drops from 104% (FY23) to 75% (3Q26) as NNIA hits $38B.
+chart_11_uscc_cards_economics.png | USCC Credit Cards Economics & NCLs | USCC net revenue, NCL rate normalization from 4.51% peak, and 21.8% RoTCE.
+chart_12_markets_and_banking_cycle.png | Markets & Banking Revenue Cycle | Markets Prime growth and Banking IB fee rebound FY21A–FY27E.
+chart_13_credit_provision_and_acll.png | Credit Provision & Credit Cost (bps) | Annual credit provisions and credit cost normalizing ~125–128 bps of loans.
+chart_14_balance_sheet_composition.png | Balance Sheet & Liquidity Composition | $2.94T asset and funding breakdown highlighting 54.5% loan-to-deposit ratio.
+chart_15_cet1_capital_and_rwa.png | Standardized CET1 Ratio & RWA | CET1 ratio consistently above 11.60% regulatory minimum and 12.25% management floor.
+chart_16_capital_return_and_share_shrink.png | Capital Return & Share Retirement | Dividends + buybacks shrinking EOP share count from 1,903M (FY23) to 1,212M (FY31E).
+chart_17_tbvps_and_eps_compounding.png | TBVPS & GAAP Diluted EPS Compounding | Accretive buybacks + RoTCE expansion compounding TBVPS to $173.45 and EPS to $21.21.
+chart_18_peer_ptbv_vs_rotce_regression.png | P/TBV vs. RoTCE Peer OLS Regression | 86.0% R² peer regression showing Citigroup's steep discount to justified P/TBV.
+chart_19_peer_forward_pe_and_efficiency.png | Peer Forward P/E & Efficiency Ratio | C at 8.95x FY27E P/E vs. 10.4x peer median despite 58.2% efficiency beating 61.9% median.
+chart_20_ddm_and_ri_value_bridge.png | DDM & Residual Income Value Bridges | Waterfall decomposition of Excess-Capital DDM ($148.72) and Residual Income ($139.18).
+chart_28_dcf_sensitivity_heatmap.png | DDM 5x5 Sensitivity Heatmap (Ke x g) | 2-way heatmap formatted with float $.2f across Ke 9.64%–11.64% and g 1.75%–3.75%.
+chart_32_valuation_football_field.png | Valuation Football Field & Scenario Range | Horizontal range comparison across 4 equity-level valuation methods, Exit P/E, Bear/Base/Bull, and 52W range.
+----------------------------------------------------------------------------------------------------
+Omitted Template Charts (No-Fabrication Rule): Undisclosed SaaS cohorts, private VC rounds, and industrial EV/EBITDA charts omitted because Citigroup is a regulated G-SIB bank valued 100% at the equity level (Ke).

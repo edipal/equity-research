@@ -1,0 +1,33 @@
+METLEN ENERGY & METALS PLC (LSE: MTLN.L / ASE: MTLN.AT / Watchlist: MTLNr)
+INSTITUTIONAL CHART INDEX — INITIATING COVERAGE (2026-11-30)
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 24 (300 DPI PNGs, single-source-of-truth from MTLNr_Financial_Model_2026-11-30.xlsx)
+===============================================================================================
+01. chart_01_stock_performance.png             | Stock Performance vs. FTSE 100 & EURO STOXX 50 (Rebased Aug 2025 – Nov 2026)
+02. chart_02_revenue_growth.png                | Consolidated IFRS Revenue (€M) & YoY Growth (%) FY2021A–FY2030E
+03. chart_03_revenue_by_segment.png            | Revenue Mix by Operating Sector (Energy, Metals, Infrastructure) FY2021A–FY2030E
+04. chart_04_revenue_by_geography.png          | Geographic Revenue Diversification (Greece, EU ex-Greece, RoW) FY2021A–FY2030E
+05. chart_05_segment_ebitda_evolution.png      | Operating Sector EBITDA Evolution & FY2025 Legacy MPP Trough vs. Recovery
+06. chart_06_cmd_ebitda_bridge.png             | EBITDA Bridge FY2025A to FY2030E Base Model vs. €2.0B CMD Organic Target
+07. chart_07_margin_trajectory.png             | Gross Profit, IFRS EBIT & Group EBITDA Margin Trajectory (FY2021A–FY2030E)
+08. chart_08_ebitda_and_eps.png                | Group EBITDA (€M) & Diluted EPS (€/sh) Compounding Trajectory (FY2021A–FY2030E)
+09. chart_09_cash_flow_turnaround.png          | Operating Cash Flow, Organic CapEx & Levered FCF Inflection (FY2021A–FY2030E)
+10. chart_10_leverage_deleveraging.png         | Gross vs. Adjusted Net Debt & Deleveraging Trajectory to Investment Grade
+11. chart_11_debt_maturity_profile.png         | Senior Eurobond Maturity Wall (€2.35B) vs. H1 2026 Unrestricted Cash Buffer
+12. chart_12_protergia_market_share.png        | Protergia Greek Retail Electricity Share Toward 30% & Power Generation (TWh)
+13. chart_13_res_pipeline_bess.png             | M Renewables Global Operational & Mature RES/BESS Portfolio Expansion (GW)
+14. chart_14_metals_gallium_ramp.png           | Metals Sector EBITDA Expansion & EU Strategic Gallium Ramp (50 tpa)
+15. chart_15_infra_metka_growth.png            | Infrastructure & Concessions (METKA Group) Revenue, EBITDA & Margin Scaling
+16. chart_16_scenario_ebitda_fan.png           | Bear / Base / Bull Group EBITDA Trajectory & Scenario Envelope (FY2025A–FY2030E)
+17. chart_17_commodity_sensitivities.png       | Commodity & Macro EBITDA Sensitivity Tornado Chart (Hedged vs. Unhedged)
+18. chart_18_dcf_value_bridge.png              | DCF Enterprise-to-Equity Valuation Bridge Waterfall (€60.54/sh Base)
+19. chart_19_dcf_sensitivity_heatmap.png       | DCF 5×5 Sensitivity Heatmap — WACC vs. Perpetuity Terminal Growth (g)
+20. chart_20_dcf_exit_heatmap.png              | DCF Cross-Check 5×5 Sensitivity Heatmap — WACC vs. Terminal Exit EV/EBITDA
+21. chart_21_peer_scatter_ebitda.png           | European Peer Valuation Scatter — EBITDA Margin (%) vs. EV/EBITDA (x)
+22. chart_22_peer_multiples_bars.png           | Relative Trading Multiples Benchmark — EV/EBITDA & Forward P/E vs. 9 Peers
+23. chart_23_sotp_valuation_bridge.png         | Sum-of-the-Parts (SOTP) Enterprise & Equity Value Breakdown (€53.47/sh Base)
+24. chart_24_valuation_football_field.png      | Valuation Football Field & Bear/Base/Bull Triangulation vs. €42.16 Spot & €57.00 Target
+===============================================================================================
+Omitted Generic Catalog Charts (Not Applicable to Integrated Energy & Aluminum Industrial Issuer):
+  - SaaS ARR / Cohort Retention / NDR / LTV-CAC / Rule-of-40 charts (replaced with Protergia Share,
+    Global 12.1 GW RES/BESS Pipeline, EU Strategic Gallium Ramp, METKA Backlog, and Commodity Tornado).

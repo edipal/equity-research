@@ -1,0 +1,28 @@
+{
+  "ticker": "NTDOY",
+  "company_name": "Nintendo Co., Ltd.",
+  "primary_listing": "7974.T",
+  "trading_currency": "JPY",
+  "reporting_currency": "JPY",
+  "adr_ticker": "NTDOY",
+  "secondary_currency": "USD",
+  "adr_ratio": 0.25,
+  "fx_pair": "JPY=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Japan 10Y JGB",
+  "fiscal_year_end": "0331",
+  "as_of_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "BUY",
+    "current_price": 9034.0,
+    "current_price_currency": "JPY",
+    "current_price_adr_usd": 14.29,
+    "target_price": 10600.0,
+    "target_price_currency": "JPY",
+    "target_price_adr_usd": 16.64,
+    "implied_return": 0.1733,
+    "wacc": 0.0775,
+    "terminal_growth": 0.02
+  }
+}

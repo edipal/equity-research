@@ -1,0 +1,31 @@
+CONSTELLATION SOFTWARE INC. (OTCMKTS: CNSWF / TSX: CSU.TO) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+Total Charts Generated: 20 (All 4 Core Priority Charts Included: chart_03, chart_04, chart_28, chart_32)
+
+01. chart_01_stock_price_vs_benchmarks.png         | 5-Year CNSWF Stock Price & 12M Target [Page 1 Tear Sheet & Valuation]
+02. chart_02_relative_performance_spinouts.png     | 3-Year Relative Performance vs. Spin-Outs & Indices [Company Overview]
+03. chart_03_revenue_by_product_stacked_area.png   | CORE: Revenue by Type Stacked Area (FY21A–FY30E) [Revenue Model]
+04. chart_04_revenue_by_geography_stacked_bar.png  | CORE: Revenue by Geography Stacked Bar (FY21A–FY30E) [Revenue Model]
+05. chart_05_revenue_growth_organic_vs_ma.png      | Organic vs. Inorganic Revenue Growth Attribution [Projection Assumptions]
+06. chart_06_ma_capital_deployment.png             | Annual Net Cash M&A Deployment (FY21A–FY30E) [Capital Allocation]
+07. chart_07_quarterly_revenue_and_fcfa2s.png      | Quarterly Revenue, CFO & FCFA2S Seasonality [Historical Performance]
+08. chart_08_entity_mix_topicus_lumine.png         | Operating Entity Mix (CSI Core, Topicus, Lumine) [Business Structure]
+09. chart_09_organic_growth_core_vs_altera.png     | FX-Adjusted Organic Maintenance Growth: Core vs. Altera [Thesis & AI Debate]
+10. chart_10_profitability_margins.png             | EBITDA, Adjusted EBITA & EBIT Margin Trajectory [Income Statement]
+11. chart_11_opex_structure_staff_leverage.png     | Cash OpEx Structure & Staff Leverage [Margin Drivers]
+12. chart_12_cfo_fcf_fcfa2s_compounding.png        | CFO, FCFA2S & Per-Share Compounding [Cash Flow Analysis]
+13. chart_13_deferred_revenue_float.png            | Deferred Revenue Customer-Funded Float [Balance Sheet]
+14. chart_14_capital_structure_debt_maturity.png   | Debt Structure, Cash & Net Leverage [Balance Sheet & Credit]
+15. chart_15_ev_bridge_economic_vs_ifrs.png        | Enterprise Value Bridge: MV-NCI vs. IFRS Book [Valuation Bridge]
+16. chart_16_peer_ev_ebitda_comparison.png         | Peer EV/EBITDA Multiples Comparison [Comparable Companies]
+17. chart_17_peer_growth_vs_multiple_scatter.png   | Peer Revenue Growth vs. EV/EBITDA Regression [Comparable Companies]
+18. chart_18_dcf_ufcf_reinvestment_bridge.png      | Reinvestment-Adjusted DCF UFCF Bridge [DCF Valuation]
+19. chart_28_dcf_sensitivity_heatmap.png           | CORE: Dual 5×5 DCF Sensitivity Heatmaps [DCF Valuation]
+20. chart_32_valuation_football_field.png          | CORE: Valuation Football Field Summary [Valuation Summary]
+
+Omitted Non-Disclosed Charts (Per No-Fabrication Guardrail):
+- Standalone Operating Group P&Ls (Volaris/Harris/Jonas/Vela/Perseus/Modaxo/Andromeda): Aggregated into one IFRS 8 reportable segment; only Topicus, Lumine & Altera disclosed.
+- Customer Cohort Retention / LTV-CAC Waterfalls: Not disclosed in Constellation Software IFRS filings.
+- Precedent M&A Transactions Football Field Bar: Excluded from target weighting (0%) as CSI is a permanent acquirer, not a takeover candidate.

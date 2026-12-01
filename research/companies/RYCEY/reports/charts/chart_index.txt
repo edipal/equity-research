@@ -1,0 +1,33 @@
+ROLLS-ROYCE HOLDINGS PLC (OTCMKTS: RYCEY | LSE: RR.L) — CHART INDEX
+Report Date: 2026-11-30 | Valuation Date: 2026-11-27 | Resolution: 300 DPI
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Charts Generated: 22
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | 2623x1533px (318 KB) | Section: Page 1 Tear Sheet / Stock Performance | Source: yfinance daily OHLCV (as of 2026-11-27)
+02. chart_02_revenue_and_growth.png | 2608x1415px (231 KB) | Section: Financial Analysis — Revenue Growth | Source: Income Statement tab
+03. chart_03_revenue_by_product_stacked_area.png | 2670x1475px (199 KB) | Section: Core Priority — Divisional Revenue Mix | Source: Revenue Model tab
+04. chart_04_revenue_by_geography_stacked_bar.png | 2670x1475px (155 KB) | Section: Core Priority — Geographic Revenue Breakdown | Source: Revenue Model tab / AR25 Note 2
+05. chart_05_oe_vs_aftermarket_mix.png | 2609x1386px (222 KB) | Section: Company 101 / Business Model — Services Mix | Source: Revenue Model tab
+06. chart_06_civil_efh_and_shop_visits.png | 2608x1387px (260 KB) | Section: Civil Aerospace KPIs — EFH & Shop Visits | Source: Revenue Model tab / H1 2026 PR
+07. chart_07_trent_fleet_and_backlog.png | 2709x1416px (213 KB) | Section: Company 101 / Products — Trent Fleet & Backlog | Source: H1 2026 Appendices p. 8
+08. chart_08_power_systems_backlog_surge.png | 2664x1387px (166 KB) | Section: Power Systems AI Data Center Inflection | Source: Revenue Model tab / Nov 2026 TU
+09. chart_09_divisional_margin_expansion.png | 2673x1387px (190 KB) | Section: Divisional Profitability Inflection | Source: FY22–H1 26 Primary Releases
+10. chart_10_gross_and_ebit_margins.png | 2609x1386px (248 KB) | Section: Margin Expansion & Operating Leverage | Source: Income Statement tab
+11. chart_11_ebitda_and_margin.png | 2608x1386px (211 KB) | Section: EBITDA & Margin Progression | Source: Income Statement tab
+12. chart_12_fcf_and_ltsa_decomposition.png | 2721x1445px (186 KB) | Section: Cash Quality — Core FCF vs. Civil LTSA | Source: Cash Flow Statement tab
+13. chart_13_statutory_vs_underlying_bridge.png | 2661x1387px (156 KB) | Section: Accounting Rigor — Statutory vs. Underlying IFRS | Source: Income Statement tab / Note 2
+14. chart_14_scenarios_ebit_and_fcf.png | 2790x1415px (260 KB) | Section: Scenario Analysis — Bear/Base/Bull Projections | Source: Scenarios tab (Cases 1–3)
+15. chart_15_net_cash_and_capital_return.png | 2789x1415px (285 KB) | Section: Balance Sheet & Capital Allocation | Source: Balance Sheet & Cash Flow tabs
+16. chart_16_eps_and_dps_trajectory.png | 2608x1358px (239 KB) | Section: Per-Share Compounding — EPS & DPS | Source: Income Statement tab
+17. chart_28_dcf_sensitivity_heatmap.png | 2309x1591px (321 KB) | Section: Core Priority — DCF Sensitivity 5×5 Heatmap | Source: DCF tab rows 65–78
+18. chart_29_dcf_value_bridge_waterfall.png | 2729x1416px (163 KB) | Section: Valuation — DCF Value Bridge Waterfall | Source: DCF tab rows 44–55
+19. chart_30_comps_margin_vs_multiple.png | 2559x1416px (221 KB) | Section: Valuation — Comps Margin vs. Multiple Scatter | Source: Comparable Companies tab
+20. chart_31_peer_multiples_bar.png | 2850x1445px (263 KB) | Section: Valuation — Peer Multiples Bar Chart | Source: Comparable Companies tab
+21. chart_32_valuation_football_field.png | 2800x1590px (319 KB) | Section: Core Priority — Valuation Football Field | Source: Valuation Summary tab rows 13–18
+22. chart_33_scenario_implied_prices.png | 2549x1387px (186 KB) | Section: Valuation — Scenario Implied Share Prices | Source: Valuation Summary tab rows 30–33
+
+DISCLOSURE-DRIVEN OMISSIONS (NO FABRICATION):
+- Customer cohort / LTV-CAC / SaaS NDR charts omitted: Rolls-Royce is an industrial propulsion/defense OEM reporting contract backlog and EFH rather than SaaS customer cohorts.
+- Precedent M&A multiples chart omitted: UK Government £1 Special Share enforces a 15% foreign ownership limit and nuclear propulsion veto, precluding hostile takeover M&A (0% valuation weight).
+- Sell-side street target distribution omitted: Paid consensus feeds (FactSet/Bloomberg) not connected; valuation anchored to primary IFRS filings and live yfinance peer multiples.

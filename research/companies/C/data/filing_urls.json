@@ -1,0 +1,436 @@
+{
+  "fy25_10k": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000011/c-20251231.htm",
+  "q3_26_10q": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000056/c-20260930.htm",
+  "q2_26_10q": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000045/c-20260630.htm",
+  "q1_26_10q": "https://www.sec.gov/Archives/edgar/data/831001/000083100126000019/c-20260331.htm",
+  "def14a_2026": "https://www.sec.gov/Archives/edgar/data/831001/000120677426000185/citi4583461-def14a.htm",
+  "eight_ks": [
+    {
+      "filingDate": "2026-11-27",
+      "accession": "0001193125-26-480258",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861d8k.htm",
+      "files": [
+        [
+          "d227861d8k.htm",
+          2459,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861d8k.htm"
+        ],
+        [
+          "d227861dex51.htm",
+          3555,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861dex51.htm"
+        ],
+        [
+          "d227861dex9901.htm",
+          2238,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526480258/d227861dex9901.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-10-26",
+      "accession": "0001193125-26-431962",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526431962/d179323d8k.htm",
+      "files": [
+        [
+          "d179323d8k.htm",
+          2457,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526431962/d179323d8k.htm"
+        ],
+        [
+          "d179323dex501.htm",
+          3406,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526431962/d179323dex501.htm"
+        ],
+        [
+          "d179323dex9901.htm",
+          1989,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526431962/d179323dex9901.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-10-22",
+      "accession": "0001104659-26-118193",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/c-20261021x8k.htm",
+      "files": [
+        [
+          "c-20261021x8k.htm",
+          4333,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/c-20261021x8k.htm"
+        ],
+        [
+          "c-20261021xex99d2.htm",
+          2041,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/c-20261021xex99d2.htm"
+        ],
+        [
+          "c-ex99d1.htm",
+          3356,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926118193/c-ex99d1.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-10-13",
+      "accession": "0001104659-26-115323",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-20261013x8k.htm",
+      "files": [
+        [
+          "c-20261013x8k.htm",
+          3749,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-20261013x8k.htm"
+        ],
+        [
+          "c-20261013xex99d3.htm",
+          2051,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-20261013xex99d3.htm"
+        ],
+        [
+          "c-ex99d1.htm",
+          38876,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d1.htm"
+        ],
+        [
+          "c-ex99d2.htm",
+          141129,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926115323/c-ex99d2.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-09-24",
+      "accession": "0001193125-26-401022",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526401022/d155919d8k.htm",
+      "files": [
+        [
+          "d155919d8k.htm",
+          2461,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526401022/d155919d8k.htm"
+        ],
+        [
+          "d155919dex501.htm",
+          3624,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526401022/d155919dex501.htm"
+        ],
+        [
+          "d155919dex9901.htm",
+          2241,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526401022/d155919dex9901.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-07-14",
+      "accession": "0001104659-26-083383",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926083383/c-20260714x8k.htm",
+      "files": [
+        [
+          "c-20260714x8k.htm",
+          3720,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926083383/c-20260714x8k.htm"
+        ],
+        [
+          "c-20260714xex99d1.htm",
+          39079,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926083383/c-20260714xex99d1.htm"
+        ],
+        [
+          "c-20260714xex99d2.htm",
+          139920,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926083383/c-20260714xex99d2.htm"
+        ],
+        [
+          "c-20260714xex99d3.htm",
+          2300,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926083383/c-20260714xex99d3.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-05-21",
+      "accession": "0001104659-26-065155",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm",
+      "files": [
+        [
+          "c-20260520x8k.htm",
+          5912,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520x8k.htm"
+        ],
+        [
+          "c-20260520xex10d1.htm",
+          55960,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520xex10d1.htm"
+        ],
+        [
+          "c-20260520xex99d1.htm",
+          2293,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926065155/c-20260520xex99d1.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-04-14",
+      "accession": "0001104659-26-042942",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926042942/c-20260414x8k.htm",
+      "files": [
+        [
+          "c-20260414x8k.htm",
+          3728,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926042942/c-20260414x8k.htm"
+        ],
+        [
+          "c-20260414xex99d1.htm",
+          41470,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926042942/c-20260414xex99d1.htm"
+        ],
+        [
+          "c-20260414xex99d2.htm",
+          131066,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926042942/c-20260414xex99d2.htm"
+        ],
+        [
+          "c-20260414xex99d3.htm",
+          2301,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926042942/c-20260414xex99d3.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-04-03",
+      "accession": "0001104659-26-039663",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926039663/c-20260403x8k.htm",
+      "files": [
+        [
+          "c-20260403x8k.htm",
+          5139,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926039663/c-20260403x8k.htm"
+        ],
+        [
+          "c-20260403xex99d1.htm",
+          330137,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926039663/c-20260403xex99d1.htm"
+        ],
+        [
+          "c-20260403xex99d2.htm",
+          2302,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926039663/c-20260403xex99d2.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-02-12",
+      "accession": "0001104659-26-014378",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926014378/c-20260211x8k.htm",
+      "files": [
+        [
+          "c-20260211x8k.htm",
+          7417,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926014378/c-20260211x8k.htm"
+        ],
+        [
+          "c-20260211xex99d1.htm",
+          2296,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926014378/c-20260211xex99d1.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-02-12",
+      "accession": "0001193125-26-048689",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338d8k.htm",
+      "files": [
+        [
+          "d881338d8k.htm",
+          4059,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338d8k.htm"
+        ],
+        [
+          "d881338dex11.htm",
+          79698,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338dex11.htm"
+        ],
+        [
+          "d881338dex31.htm",
+          49098,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338dex31.htm"
+        ],
+        [
+          "d881338dex41.htm",
+          145511,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338dex41.htm"
+        ],
+        [
+          "d881338dex51.htm",
+          15102,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338dex51.htm"
+        ],
+        [
+          "d881338dex991.htm",
+          2237,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526048689/d881338dex991.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-02-03",
+      "accession": "0001193125-26-035604",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362d8k.htm",
+      "files": [
+        [
+          "d56362d8k.htm",
+          3987,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362d8k.htm"
+        ],
+        [
+          "d56362dex11.htm",
+          82080,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362dex11.htm"
+        ],
+        [
+          "d56362dex31.htm",
+          45034,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362dex31.htm"
+        ],
+        [
+          "d56362dex41.htm",
+          141634,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362dex41.htm"
+        ],
+        [
+          "d56362dex51.htm",
+          15127,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362dex51.htm"
+        ],
+        [
+          "d56362dex991.htm",
+          2048,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526035604/d56362dex991.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-01-14",
+      "accession": "0001104659-26-003604",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114x8k.htm",
+      "files": [
+        [
+          "c-20260114x8k.htm",
+          3774,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114x8k.htm"
+        ],
+        [
+          "c-20260114xex99d1.htm",
+          50274,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114xex99d1.htm"
+        ],
+        [
+          "c-20260114xex99d2.htm",
+          152960,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114xex99d2.htm"
+        ],
+        [
+          "c-20260114xex99d3.htm",
+          2069,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465926003604/c-20260114xex99d3.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2026-01-12",
+      "accession": "0001193125-26-010408",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358d8k.htm",
+      "files": [
+        [
+          "d203358d8k.htm",
+          3315,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358d8k.htm"
+        ],
+        [
+          "d203358dex41.htm",
+          4338,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358dex41.htm"
+        ],
+        [
+          "d203358dex42.htm",
+          4882,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358dex42.htm"
+        ],
+        [
+          "d203358dex43.htm",
+          4801,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358dex43.htm"
+        ],
+        [
+          "d203358dex44.htm",
+          4329,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358dex44.htm"
+        ],
+        [
+          "d203358dex45.htm",
+          4906,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358dex45.htm"
+        ],
+        [
+          "d203358dex991.htm",
+          2044,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312526010408/d203358dex991.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2025-12-29",
+      "accession": "0001104659-25-124865",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000110465925124865/c-20251229x8k.htm",
+      "files": [
+        [
+          "c-20251229x8k.htm",
+          5691,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465925124865/c-20251229x8k.htm"
+        ],
+        [
+          "c-20251229xex99d1.htm",
+          2062,
+          "https://www.sec.gov/Archives/edgar/data/831001/000110465925124865/c-20251229xex99d1.htm"
+        ]
+      ]
+    },
+    {
+      "filingDate": "2025-12-10",
+      "accession": "0001193125-25-314169",
+      "url": "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770d8k.htm",
+      "files": [
+        [
+          "d49770d8k.htm",
+          4054,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770d8k.htm"
+        ],
+        [
+          "d49770dex11.htm",
+          76190,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770dex11.htm"
+        ],
+        [
+          "d49770dex31.htm",
+          49258,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770dex31.htm"
+        ],
+        [
+          "d49770dex41.htm",
+          145574,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770dex41.htm"
+        ],
+        [
+          "d49770dex51.htm",
+          14952,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770dex51.htm"
+        ],
+        [
+          "d49770dex991.htm",
+          2044,
+          "https://www.sec.gov/Archives/edgar/data/831001/000119312525314169/d49770dex991.htm"
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+LOCKHEED MARTIN CORPORATION (NYSE: LMT) — CHART INDEX
+Report Date: 2026-11-30 | Market Data as of 2026-11-27 Close | All PNGs 300 DPI
+============================================================================================
+
+Figure  1 | chart_01_stock_performance.png                   | LMT 24-Month Stock Price & Relative Performance vs. S&P 500 and ITA ETF [Page 1 Tear Sheet]
+Figure  2 | chart_02_revenue_and_growth.png                  | Consolidated Revenue Trajectory & YoY Growth (FY2022A–FY2030E)
+Figure  3 | chart_03_revenue_by_product_stacked_area.png     | Revenue by Business Segment Stacked Area (FY2022A–FY2030E) [CORE PRIORITY]
+Figure  4 | chart_04_revenue_by_geography_stacked_bar.png    | Revenue by Geographic Region & International Mix (FY2022A–FY2030E) [CORE PRIORITY]
+Figure  5 | chart_05_segment_backlog_surge.png               | Record Backlog Expansion by Segment (FY2023A–Q3 2026A–FY2030E)
+Figure  6 | chart_06_segment_operating_margins.png           | Business Segment Operating Margin Trajectory (FY2022A–FY2030E)
+Figure  7 | chart_07_fas_cas_ebit_bridge.png                 | Segment OP to Consolidated GAAP EBIT Reconciliation Bridge (FAS/CAS & Unallocated)
+Figure  8 | chart_08_gross_ebit_ebitda_margins.png           | Consolidated GAAP Gross, EBIT, EBITDA & Net Margins (FY2022A–FY2030E)
+Figure  9 | chart_09_diluted_eps_trajectory.png              | GAAP Diluted EPS Trajectory vs. FY26E Guidance (FY2022A–FY2030E)
+Figure 10 | chart_10_cfo_capex_fcf.png                       | CFO, CapEx Surge & Levered Free Cash Flow (FY2022A–FY2030E)
+Figure 11 | chart_11_capital_allocation_eo14372.png          | Capital Allocation Shift Under EO 14372: CapEx, Dividends, Buybacks & M&A
+Figure 12 | chart_12_balance_sheet_leverage.png              | Gross Debt, Cash Balance & Net Debt / EBITDA Leverage (FY2022A–FY2030E)
+Figure 13 | chart_13_working_capital_contract_assets.png     | Contract Assets vs. Contract Liabilities Working Capital Dynamics
+Figure 14 | chart_14_contract_type_product_mix.png           | FY2025A Revenue Disaggregation by Offering, Contract Type & Customer
+Figure 15 | chart_15_scenario_revenue_eps.png                | Bear / Base / Bull Revenue & Diluted EPS Trajectories (FY2026E–FY2030E)
+Figure 16 | chart_16_peer_ev_ebitda_vs_margin.png            | Core Defense Primes: EV / FY27E EBITDA vs. EBITDA Margin Positioning
+Figure 17 | chart_17_peer_multiples_comparison.png           | Core Defense Prime EV / FY27E EBITDA & FY27E P/E Multiples Comparison
+Figure 18 | chart_18_ufcf_pv_waterfall.png                   | DCF Enterprise-to-Equity Valuation Bridge Waterfall
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png             | DCF 5x5 Two-Way Sensitivity Heatmap (WACC vs. Terminal Growth g) [CORE PRIORITY]
+Figure 20 | chart_32_valuation_football_field.png            | Multi-Methodology Valuation Football Field (Current $605.88 vs. Target $664) [CORE PRIORITY]
+
+OMISSIONS / DISCLOSURE NOTES (NO-FABRICATION COMPLIANCE):
+- Unit/cohort retention, SaaS ARR, and sub-platform F-35 Block 4 unit pricing charts omitted as not applicable or undisclosed in LMT Form 10-K/10-Q filings.
+- Historical P/E and EV/EBITDA multi-year daily time-series omitted because yfinance provides point-in-time consensus multiples rather than audited historical forward consensus series.
