@@ -1,0 +1,11 @@
+{
+  "ticker": "CRL",
+  "company_name": "Charles River Laboratories International, Inc.",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "SELL",
+    "current_price": 337.39,
+    "target_price": 227
+  }
+}

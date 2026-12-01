@@ -1,0 +1,34 @@
+EVOLUTION AB (publ) (FRA: E3G1.F / STO: EVO.ST) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 23 (including all 4 core priority charts: chart_03, chart_04, chart_28, chart_32)
+===============================================================================================
+#    Filename                                         Section                Title
+-----------------------------------------------------------------------------------------------
+1    chart_01_stock_price_vs_benchmarks.png           Cover / Performance    24M Relative Stock Price vs. DAX & OMX 30
+2    chart_02_stock_price_volume_52w.png              Cover / Page 1         12-Month Share Price, Volume & 12M Target Price (€86.00)
+3    chart_03_revenue_by_product_stacked_area.png     Business / Revenue     CORE: Net Revenues by Product Vertical (Live vs. RNG)
+4    chart_04_revenue_by_geography_stacked_bar.png    Business / Revenue     CORE: Net Revenues by Geography (Player IP Basis)
+5    chart_05_regulated_vs_unregulated_mix.png        Regulatory / Risk      Regulated vs. Non-Regulated (Grey) Market Revenue Mix
+6    chart_06_quarterly_revenue_margin_trend.png      Financial Performance  9-Quarter Actual Revenue & Adjusted EBITDA Margin Trend
+7    chart_07_regional_yoy_growth_q3_2026.png         Business / Regional    Q3 2026 Regional Revenue Growth Divergence
+8    chart_08_profitability_margins_trajectory.png    Financial Performance  EBITDA, Core EBIT & Net Profit Margins Trajectory
+9    chart_09_opex_structure_pct_revenue.png          Financial Performance  Operating Expense Structure (% of Net Revenues)
+10   chart_10_pillar_two_tax_rate_stepup.png          Tax & Regulatory       OECD Pillar Two Effective Tax Rate Step-Up
+11   chart_11_eps_growth_buyback_compounding.png      Capital Allocation     Diluted EPS Growth & Buyback Share-Count Reduction
+12   chart_12_fcf_and_cash_conversion.png             Cash Flow              Operating Cash Flow, Levered FCF & Cash Conversion
+13   chart_13_capex_intensity_breakdown.png           Cash Flow              CapEx Breakdown: Intangible vs. Tangible Intensity
+14   chart_14_capital_allocation_dividends_buybacks.png Capital Allocation     Capital Allocation: Dividends vs. Share Buybacks
+15   chart_15_balance_sheet_net_cash_fortress.png     Balance Sheet          Fortress Balance Sheet: Cash, Lease Debt & Net Cash
+16   chart_16_ownership_structure_post_offer.png      Governance / Ownership Ownership Structure Post-Candle Lake Offer
+17   chart_17_scenario_revenue_ebitda_comparison.png  Scenario Analysis      Bear / Base / Bull Revenue & Implied Share Price Scenarios
+18   chart_18_wacc_component_waterfall.png            Valuation / WACC       EUR Nominal WACC Component Waterfall (10.25%)
+19   chart_19_dcf_ev_to_equity_bridge.png             Valuation / DCF        Base DCF Enterprise Value to Equity Value Bridge
+20   chart_20_peer_ev_ebitda_vs_margin_scatter.png    Valuation / Comps      Peer LTM EV/EBITDA vs. EBITDA Margin Scatter
+21   chart_21_peer_valuation_multiples_bars.png       Valuation / Comps      Peer LTM EV/EBITDA & Forward P/E Bar Comparison
+22   chart_28_dcf_sensitivity_heatmap.png             Valuation / Sensitivity CORE: DCF 2-Way Sensitivity Heatmap (WACC × Terminal Growth)
+23   chart_32_valuation_football_field.png            Valuation / Summary    CORE: Multi-Methodology Valuation Football Field
+-----------------------------------------------------------------------------------------------
+Omission Log (No-Fabrication Rule):
+  - Customer Cohort / Net Dollar Retention charts: Omitted — Evolution AB does not disclose B2B operator cohort retention or ARPU/LTV in IFRS filings.
+  - Historical Private Funding / VC Valuation charts: Omitted — Evolution AB has been publicly listed on Nasdaq Stockholm since March 2015.
+  - Studio-Level P&L / Table-by-Table Yield charts: Omitted — Evolution reports a single consolidated IFRS operating segment (Note 4).

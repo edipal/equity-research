@@ -1,0 +1,34 @@
+HAMILTON LANE INCORPORATED (NASDAQ: HLNE) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($87.40) | Resolution: 300 DPI
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+================================================================================
+Total Generated Charts: 23
+
+ 1. chart_01_stock_price_performance.png | Figure 1 - HLNE 24M Stock Price Performance vs. S&P 500 & XLF | Section: Page 1 Summary | Size: 2679x1388 (331.2 KB) | Source: Yahoo Finance through 2026-11-27
+ 2. chart_02_revenue_and_growth.png | Figure 2 - Total GAAP Revenue & YoY Growth | Section: Financial Performance | Size: 2668x1447 (292.8 KB) | Source: FY24/FY26 10-K & Draft Model
+ 3. chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by Product / Fee Stream (Stacked Area) | Section: Financial Performance (Core) | Size: 2728x1508 (265.2 KB) | Source: 10-K Note 3 & Draft Model
+ 4. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Stacked Bar) | Section: Financial Performance (Core) | Size: 2668x1449 (204.0 KB) | Source: 10-K Note 2 & Draft Model
+ 5. chart_05_asset_footprint_aum_aua.png | Figure 5 - Total Asset Footprint (AUM + AUA) | Section: Company 101 | Size: 2668x1447 (223.6 KB) | Source: HLNE Earnings Presentations & Draft Model
+ 6. chart_06_feaum_mix_and_evergreen.png | Figure 6 - FEAUM Mix Shift (CSA vs. Closed-End vs. Evergreen) | Section: Company 101 / Products | Size: 2668x1447 (232.7 KB) | Source: HLNE ER & Draft Model
+ 7. chart_07_blended_fee_rate_expansion.png | Figure 7 - Blended Management Fee Rate Expansion vs. Mix Shift | Section: Products & Fee Architecture | Size: 2668x1388 (276.6 KB) | Source: HLNE ER & Draft Model
+ 8. chart_08_unrealized_carry_backlog.png | Figure 8 - $1.59B Unrealized Carried Interest by Strategy & Vintage | Section: Products & Fee Architecture | Size: 2712x1388 (263.6 KB) | Source: Q2 FY27 ER p.11 & p.16
+ 9. chart_09_cobalt_and_fee_diversification.png | Figure 9 - Reporting, Monitoring & Cobalt LP Data Analytics Revenue | Section: Products & Technology | Size: 2631x1358 (185.6 KB) | Source: 10-K Note 3 & Draft Model
+10. chart_10_fre_vs_economic_fre.png | Figure 10 - Management Reported FRE vs. SBC-Expensed Economic FRE | Section: Financial Performance | Size: 2728x1477 (256.8 KB) | Source: 10-K / ER & Draft Model
+11. chart_11_gaap_ebit_and_sbc_trend.png | Figure 11 - GAAP EBIT Margin & SBC Intensity | Section: Financial Performance | Size: 2668x1417 (242.5 KB) | Source: 10-K/10-Q & Draft Model
+12. chart_12_ufcf_and_capital_return.png | Figure 12 - Unlevered FCF, NOPAT & Dividend Growth | Section: Financial Performance | Size: 2609x1388 (219.3 KB) | Source: Q2 FY27 ER & Draft Model
+13. chart_13_eps_comparison_nongaap_vs_econ.png | Figure 13 - Non-GAAP Diluted EPS vs. Core Economic Operating EPS | Section: Financial Performance | Size: 2717x1388 (258.1 KB) | Source: HLNE ER & Draft Model
+14. chart_14_scenario_comparison_rev_fre.png | Figure 14 - Bear / Base / Bull Target Price & FY28E EPS Comparison | Section: Scenario Analysis | Size: 2789x1431 (223.7 KB) | Source: Draft Model Scenarios Tab
+15. chart_15_private_markets_tam_growth.png | Figure 15 - Global Private Markets TAM & Evergreen Wealth Expansion | Section: Industry & Market Opportunity | Size: 2609x1388 (237.1 KB) | Source: Preqin / Bain / Draft Estimates
+16. chart_16_balance_sheet_investments_and_leverage.png | Figure 16 - Corporate Balance Sheet: Cash & Investments vs. Debt & TRA | Section: Balance Sheet & Capital Structure | Size: 2757x1418 (185.6 KB) | Source: 10-K / Q2 FY27 10-Q
+17. chart_17_debt_maturity_schedule.png | Figure 17 - Corporate Debt Maturity Schedule vs. Cash | Section: Balance Sheet & Liquidity | Size: 2549x1328 (153.0 KB) | Source: FY26 10-K Note 8 & Q2 FY27 10-Q
+18. chart_18_upc_ownership_structure.png | Figure 18 - Up-C Economic Ownership vs. Dual-Class Voting Control | Section: Governance & Up-C Structure | Size: 2775x1388 (247.7 KB) | Source: FY2026 DEF 14A
+19. chart_28_dcf_sensitivity_heatmap.png | Figure 28 - DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal g) | Section: Valuation Analysis (Core) | Size: 2386x1566 (247.2 KB) | Source: Draft Model DCF Tab
+20. chart_29_dcf_and_sotp_bridge.png | Figure 29 - DCF Enterprise-to-Equity Value Bridge Waterfall | Section: Valuation Analysis | Size: 2796x1447 (187.8 KB) | Source: Draft Model DCF Tab
+21. chart_30_comps_margin_vs_pe.png | Figure 30 - Alt-Manager Comps: Operating Margin vs. Forward P/E | Section: Valuation Analysis | Size: 2623x1447 (180.3 KB) | Source: yfinance 2026-11-27 & Draft Model
+22. chart_31_peer_forward_pe_bar.png | Figure 31 - Peer Forward P/E Comparison Bar Chart | Section: Valuation Analysis | Size: 2663x1448 (156.2 KB) | Source: yfinance 2026-11-27 & Draft Model
+23. chart_32_valuation_football_field.png | Figure 32 - Valuation Football Field Summary | Section: Valuation Analysis (Core) | Size: 2847x1567 (258.8 KB) | Source: Draft Model Valuation Summary
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer cohort retention / LTV-CAC charts: Not disclosed in HLNE SEC 10-K/10-Q filings (institutional LP/CSA re-up rate >80% discussed qualitatively).
+- Precedent M&A transactions bar chart: Excluded from target weighting (0% weight) as HLNE is a controlled company (~74% HLAI voting power) with no near-term M&A catalyst.
+- Private funding rounds chart: Not applicable (public company since March 2017 IPO).

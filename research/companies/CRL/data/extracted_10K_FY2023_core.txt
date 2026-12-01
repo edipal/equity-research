@@ -1,0 +1,129 @@
+=== TABLE 22 (28 rows) ===
+Fiscal Year
+2023 | 2022 | 2021
+Service revenue | $ | 3,440,019 | $ | 3,216,904 | $ | 2,755,579
+Product revenue | 689,390 | 759,156 | 784,581
+Total revenue | 4,129,409 | 3,976,060 | 3,540,160
+Costs and expenses:
+Cost of services provided (excluding amortization of intangible assets) | 2,295,983 | 2,143,318 | 1,837,487
+Cost of products sold (excluding amortization of intangible assets) | 330,870 | 370,091 | 368,035
+Selling, general and administrative | 747,855 | 665,098 | 619,919
+Amortization of intangible assets | 137,440 | 146,578 | 124,857
+Operating income | 617,261 | 650,975 | 589,862
+Other income (expense):
+Interest income | 5,196 | 780 | 652
+Interest expense | ( 136,710 ) | ( 59,291 ) | ( 73,910 )
+Other income (expense), net | 95,537 | 30,523 | ( 35,894 )
+Income before income taxes | 581,284 | 622,987 | 480,710
+Provision for income taxes | 100,914 | 130,379 | 81,873
+Net income | 480,370 | 492,608 | 398,837
+Less: Net income attributable to noncontrolling interests | 5,746 | 6,382 | 7,855
+Net income attributable to common shareholders | $ | 474,624 | $ | 486,226 | $ | 390,982
+Earnings per common share
+Net income attributable to common shareholders:
+Basic | $ | 9.27 | $ | 9.57 | $ | 7.77
+Diluted | $ | 9.22 | $ | 9.48 | $ | 7.60
+Weighted-average number of common shares outstanding:
+Basic | 51,227 | 50,812 | 50,293
+Diluted | 51,451 | 51,301 | 51,425
+See Notes to Consolidated Financial Statements.
+
+=== TABLE 24 (44 rows) ===
+December 30, 2023 | December 31, 2022
+Assets
+Current assets:
+Cash and cash equivalents | $ | 276,771 | $ | 233,912
+Trade receivables and contract assets, net of allowances for credit losses of $ 25,722 and $ 11,278 , respectively | 780,375 | 752,390
+Inventories | 380,259 | 255,809
+Prepaid assets | 87,879 | 89,341
+Other current assets | 83,378 | 107,580
+Total current assets | 1,608,662 | 1,439,032
+Property, plant and equipment, net | 1,639,741 | 1,465,655
+Venture capital and strategic equity investments | 243,811 | 311,602
+Operating lease right-of-use assets, net | 394,029 | 391,762
+Goodwill | 3,095,045 | 2,849,903
+Intangible assets, net | 864,051 | 955,275
+Deferred tax assets | 40,279 | 41,262
+Other assets | 309,383 | 148,279
+Total assets | $ | 8,195,001 | $ | 7,602,770
+Liabilities, Redeemable Noncontrolling Interests and Equity
+Current liabilities:
+Accounts payable | $ | 168,937 | $ | 205,915
+Accrued compensation | 213,290 | 197,078
+Deferred revenue | 241,820 | 264,259
+Accrued liabilities | 227,825 | 219,758
+Other current liabilities | 203,210 | 204,575
+Total current liabilities | 1,055,082 | 1,091,585
+Long-term debt, net and finance leases | 2,647,147 | 2,707,531
+Operating lease right-of-use liabilities | 419,234 | 389,745
+Deferred tax liabilities | 191,349 | 215,582
+Other long-term liabilities | 223,191 | 174,822
+Total liabilities | 4,536,003 | 4,579,265
+Commitments and contingencies (Notes 2, 11, 13, 14 and 18)
+Redeemable noncontrolling interest | 56,722 | 42,427
+Equity:
+Preferred stock, $ 0.01 par value; 20,000 shares authorized; no shares issued and outstanding | — | —
+Common stock, $ 0.01 par value; 120,000 shares authorized; 51,338 shares issued and outstanding as of December 30, 2023 and 50,944 shares issued and outstanding as of December 31, 2022 | 513 | 509
+Additional paid-in capital | 1,905,578 | 1,804,940
+Retained earnings | 1,887,218 | 1,432,901
+Treasury stock, at cost, zero shares as of December 30, 2023 and December 31, 2022 | — | —
+Accumulated other comprehensive loss | ( 196,427 ) | ( 262,057 )
+Total equity attributable to common shareholders | 3,596,882 | 2,976,293
+Noncontrolling interests (nonredeemable) | 5,394 | 4,785
+Total equity | 3,602,276 | 2,981,078
+Total liabilities, redeemable noncontrolling interests and equity | $ | 8,195,001 | $ | 7,602,770
+See Notes to Consolidated Financial Statements.
+
+=== TABLE 25 (47 rows) ===
+Fiscal Year
+2023 | 2022 | 2021
+Cash flows relating to operating activities
+Net income | $ | 480,370 | $ | 492,608 | $ | 398,837
+Adjustments to reconcile net income to net cash provided by operating activities:
+Depreciation and amortization | 314,124 | 303,870 | 265,540
+Stock-based compensation | 72,048 | 73,617 | 71,474
+Loss on debt extinguishment and amortization of other financing costs | 3,967 | 4,118 | 29,964
+Deferred income taxes | ( 50,903 ) | ( 35,884 ) | ( 24,006 )
+Long-lived asset impairment charges | 41,911 | 5,816 | 733
+(Gain) loss on venture capital and strategic equity investments, net | ( 97,827 ) | 26,775 | 30,420
+Provision for credit losses | 18,225 | 6,706 | 1,657
+Loss (gain) on divestitures, net | 961 | ( 123,405 ) | ( 25,026 )
+Changes in fair value of contingent consideration arrangements | 1,810 | ( 3,753 ) | ( 34,303 )
+Other, net | 1,592 | 21,726 | 2,567
+Changes in assets and liabilities:
+Trade receivables and contract assets, net | ( 33,434 ) | ( 150,570 ) | ( 26,633 )
+Inventories | ( 62,301 ) | ( 78,523 ) | ( 25,159 )
+Accounts payable | ( 20,427 ) | ( 2,652 ) | 44,901
+Accrued compensation | 12,447 | ( 42,164 ) | 44,304
+Deferred revenue | ( 21,743 ) | 57,658 | ( 13,402 )
+Customer contract deposits | ( 15,564 ) | 30,457 | 16,925
+Other assets and liabilities, net | 38,642 | 33,240 | 2,006
+Net cash provided by operating activities | 683,898 | 619,640 | 760,799
+Cash flows relating to investing activities
+Acquisition of businesses and assets, net of cash acquired | ( 194,785 ) | ( 283,392 ) | ( 1,293,095 )
+Capital expenditures | ( 318,528 ) | ( 324,733 ) | ( 228,772 )
+Purchases of investments and contributions to venture capital investments | ( 54,215 ) | ( 158,274 ) | ( 45,555 )
+Proceeds from sale of investments | 6,667 | 4,549 | 6,532
+Proceeds from sale of businesses, net | — | 163,275 | 122,694
+Other, net | ( 2,294 ) | ( 9,347 ) | 264
+Net cash used in investing activities | ( 563,155 ) | ( 607,922 ) | ( 1,437,932 )
+Cash flows relating to financing activities
+Proceeds from long-term debt and revolving credit facility | 776,353 | 2,952,430 | 6,951,113
+Proceeds from exercises of stock options | 25,597 | 25,110 | 45,652
+Payments on long-term debt, revolving credit facility, and finance lease obligations | ( 851,676 ) | ( 2,932,636 ) | ( 6,242,877 )
+Purchase of treasury stock | ( 24,155 ) | ( 38,651 ) | ( 40,707 )
+Payment of debt extinguishment and financing costs | — | — | ( 38,255 )
+Payments of contingent consideration | ( 2,711 ) | ( 10,356 ) | ( 2,328 )
+Purchases of additional equity interests, net | ( 4,784 ) | ( 30,533 ) | —
+Other, net | ( 4,145 ) | ( 7,761 ) | —
+Net cash (used in) provided by financing activities | ( 85,521 ) | ( 42,397 ) | 672,598
+Effect of exchange rate changes on cash, cash equivalents, and restricted cash | 8,044 | 25,579 | 17,730
+Net change in cash, cash equivalents, and restricted cash | 43,266 | ( 5,100 ) | 13,195
+Cash, cash equivalents, and restricted cash, beginning of period | 241,214 | 246,314 | 233,119
+Cash, cash equivalents, and restricted cash, end of period | $ | 284,480 | $ | 241,214 | $ | 246,314
+See Notes to Consolidated Financial Statements.
+
+=== TABLE 36 (3 rows) ===
+2023 | 2022 | 2021
+(in thousands) | Affected Line Item in the Consolidated Statements of Income
+Lease revenue | $ | 93,103 | $ | 60,118 | $ | 18,118 | Service revenue

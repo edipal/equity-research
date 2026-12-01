@@ -1,0 +1,38 @@
+{
+  "ticker": "MKCv",
+  "company_name": "McCormick & Company, Incorporated",
+  "report_date": "2026-11-30",
+  "valuation_date": "2026-11-27",
+  "reporting_currency": "USD",
+  "trading_currency": "USD",
+  "rating": "Buy",
+  "current_price": 49.66,
+  "target_price_raw": 67.11,
+  "target_price_rounded": 67.00,
+  "implied_return_pct": 0.3492,
+  "week52_low": 43.25,
+  "week52_high": 72.41,
+  "diluted_shares_millions": 269.771,
+  "market_cap_millions": 13396.8,
+  "gross_debt_millions": 5018.2,
+  "cash_and_st_inv_millions": 331.1,
+  "nci_millions": 583.8,
+  "equity_investments_millions": 71.4,
+  "current_ev_millions": 18596.3,
+  "risk_free_rate": 0.04936,
+  "wacc": 0.0759,
+  "terminal_growth": 0.0250,
+  "exit_multiple_ev_ebitda": 13.0,
+  "scenarios": {
+    "bear": 44.03,
+    "base": 67.11,
+    "bull": 93.97,
+    "probability_weighted": 68.06
+  },
+  "sources": {
+    "latest_10k": "FY2025 Form 10-K (filed 2026-01-22)",
+    "latest_10q": "Q3 FY2026 Form 10-Q (filed 2026-10-01)",
+    "latest_proxy": "2026 DEF 14A (filed 2026-02-18)",
+    "market_data": "Yahoo Finance market close 2026-11-27 (MKC $49.66, MKC-V $49.84)"
+  }
+}

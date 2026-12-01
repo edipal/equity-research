@@ -1,0 +1,18 @@
+{
+  "ticker": "E3G1.F",
+  "company_name": "Evolution AB (publ)",
+  "primary_listing": "E3G1.F",
+  "exchange": "Frankfurt Stock Exchange (Primary Home Listing: Nasdaq Stockholm EVO.ST)",
+  "isin": "SE0012673267",
+  "trading_currency": "EUR",
+  "reporting_currency": "EUR",
+  "accounting_standard": "IFRS",
+  "fiscal_year_end": "1231",
+  "valuation_date": "2026-11-27",
+  "as_of_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "fx_pair": "EURSEK=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "German 10Y Bund",
+  "notes": "Non-SEC Swedish B2B online casino supplier reporting audited IFRS strictly in EUR. Frankfurt listing E3G1.F trades in EUR matching reporting currency directly (primary listing Nasdaq Stockholm EVO.ST trades in SEK). Declarative market/currency metadata only."
+}

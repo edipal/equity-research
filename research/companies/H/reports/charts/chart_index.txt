@@ -1,0 +1,120 @@
+HYATT HOTELS CORPORATION (NYSE: H) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+Total Generated Charts: 22 (Includes Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+====================================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png | 2568x1397 px (314 KB)
+          Title:   Hyatt Hotels (NYSE: H) 24-Month Share Price vs. S&P 500
+          Section: Page 1 Summary
+          Source:  Yahoo Finance (close Nov 27, 2026)
+
+Figure 02 | chart_02_revenue_and_gross_fees_growth.png | 2748x1485 px (284 KB)
+          Title:   Net Operating Revenue & Gross Fees Expansion (FY22A–FY31E)
+          Section: Financial Performance
+          Source:  10-K / Model
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | 2817x1484 px (235 KB)
+          Title:   Net Operating Revenue by Stream (Stacked Area)
+          Section: Financial Performance (Core)
+          Source:  10-K / Revenue Model
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | 2747x1484 px (225 KB)
+          Title:   Total GAAP Revenue by Geography (Stacked Bar)
+          Section: Financial Performance (Core)
+          Source:  10-K Note 20 / Revenue Model
+
+Figure 05 | chart_05_asc606_reimbursed_vs_net_revenue.png | 2861x1427 px (228 KB)
+          Title:   ASC 606 Economic Revenue vs. Reimbursed Costs
+          Section: Business Model
+          Source:  10-K / Revenue Model
+
+Figure 06 | chart_06_asset_light_transformation.png | 2688x1426 px (240 KB)
+          Title:   Multi-Year Asset-Light Earnings Mix Transformation
+          Section: Company Overview
+          Source:  Q3 26 Supplemental / IS
+
+Figure 07 | chart_07_systemwide_rooms_and_pipeline.png | 2749x1484 px (255 KB)
+          Title:   System-wide Rooms, Pipeline & NUG
+          Section: Growth Drivers
+          Source:  Q3 26 Supplemental / Revenue Model
+
+Figure 08 | chart_08_world_of_hyatt_loyalty_moat.png | 3058x1454 px (230 KB)
+          Title:   World of Hyatt Loyalty Scaling & Member Density vs. Peers
+          Section: Competitive Moat
+          Source:  Q3 26 Supplemental Slide 6
+
+Figure 09 | chart_09_brand_portfolio_chain_scale.png | 2866x1426 px (217 KB)
+          Title:   System-wide Rooms by Chain Scale & Contract Type
+          Section: Products & Brands
+          Source:  Q3 26 ER Schedule A-5
+
+Figure 10 | chart_10_regional_revpar_performance.png | 2835x1455 px (312 KB)
+          Title:   Q3 2026 Comparable RevPAR & YoY Growth by Region
+          Section: Operating Performance
+          Source:  Q3 26 ER Schedule A-2
+
+Figure 11 | chart_11_margin_expansion_gaap_vs_adj.png | 2759x1485 px (322 KB)
+          Title:   Margin Expansion: GAAP EBIT vs. Adjusted EBITDA
+          Section: Financial Performance
+          Source:  Income Statement
+
+Figure 12 | chart_12_fcf_inflection_gaap_vs_adj.png | 2745x1485 px (277 KB)
+          Title:   Free Cash Flow Inflection & CapEx Intensity
+          Section: Cash Flow Analysis
+          Source:  Cash Flow Statement
+
+Figure 13 | chart_13_loyalty_float_vs_key_money.png | 2764x1427 px (251 KB)
+          Title:   World of Hyatt Loyalty Float vs. Key Money Payments
+          Section: Cash Flow Quality
+          Source:  Cash Flow Statement
+
+Figure 14 | chart_14_scenario_comparison_ebitda_eps.png | 3026x1454 px (373 KB)
+          Title:   Bear / Base / Bull Scenario Trajectories
+          Section: Scenario Analysis
+          Source:  Scenarios Tab
+
+Figure 15 | chart_15_str_whitespace_expansion.png | 3044x1454 px (262 KB)
+          Title:   STR Global & U.S. Market Whitespace vs. Peers
+          Section: Market Opportunity
+          Source:  Q3 26 Supplemental Slides 7-8
+
+Figure 16 | chart_16_debt_maturity_and_deleveraging.png | 3103x1454 px (308 KB)
+          Title:   Pro Forma Debt Maturities & Net Leverage Path
+          Section: Balance Sheet & Credit
+          Source:  Q3 26 10-Q / Nov 26 8-K
+
+Figure 17 | chart_17_capital_allocation_share_count.png | 2746x1455 px (268 KB)
+          Title:   Capital Returns & Diluted Share Count Trajectory
+          Section: Capital Allocation
+          Source:  Cash Flow & IS
+
+Figure 18 | chart_28_dcf_sensitivity_heatmap.png | 2454x1602 px (248 KB)
+          Title:   Perpetuity DCF 5x5 Sensitivity Heatmap (WACC x g)
+          Section: Valuation Analysis (Core)
+          Source:  DCF Tab
+
+Figure 19 | chart_29_dcf_value_bridge_waterfall.png | 2836x1484 px (210 KB)
+          Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+          Section: Valuation Analysis
+          Source:  DCF Tab
+
+Figure 20 | chart_30_comps_ev_ebitda_vs_growth.png | 2628x1484 px (207 KB)
+          Title:   Hospitality Comps: NTM EV/EBITDA vs. Growth Scatter
+          Section: Comparable Companies
+          Source:  Comps Tab
+
+Figure 21 | chart_31_peer_multiples_comparison.png | 3103x1485 px (208 KB)
+          Title:   Global Hotel Peer Multiples Benchmark
+          Section: Comparable Companies
+          Source:  Comps Tab
+
+Figure 22 | chart_32_valuation_football_field.png | 3054x1602 px (308 KB)
+          Title:   Valuation Football Field & 12M Target Reconciliation
+          Section: Valuation Summary (Core)
+          Source:  Valuation Summary Tab
+
+====================================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — NO FABRICATION RULE):
+- Customer Cohort Retention / LTV-CAC (chart_09_cohorts / chart_20): Not disclosed by Hyatt in SEC 10-K/10-Q filings.
+- Private Funding History: Not applicable (Hyatt has been NYSE-listed since November 2009).
+- Precedent M&A Transactions Target Bar: Excluded from target weighting (0%) as M&A takeover is not an active catalyst given 89% Pritzker voting control.

@@ -1,0 +1,81 @@
+STATE STREET CORPORATION (NYSE: STT) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($164.69) | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+==========================================================================================
+Total Charts Generated: 23
+
+01. chart_01_stock_price_history.png
+    Title : State Street (NYSE: STT) — 1-Year Share Price Performance vs. 12M Target
+    Source: Yahoo Finance NYSE market data through 2026-11-27; Analyst Model [ASSUMPTION]
+02. chart_02_relative_performance.png
+    Title : 3-Year Relative Share Price Performance — STT vs. Custody Peers & Benchmarks
+    Source: Yahoo Finance historical closing prices through 2026-11-27
+03. chart_03_revenue_by_product_stacked_area.png
+    Title : Consolidated Revenue Mix by Product & Fee Line (FY2023A–FY2031E)
+    Source: FY2025 Form 10-K; Q3 2026 Form 10-Q & Addendum; Analyst Model [ASSUMPTION]
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title : Geographic Revenue Composition — United States vs. Non-U.S. (FY2023A–FY2031E)
+    Source: FY2025 Form 10-K Note 26 (Non-U.S. Activities); Analyst Model [ASSUMPTION]
+05. chart_05_segment_revenue_and_margins.png
+    Title : Reportable Segments — Revenue Trajectory & 2026 Pre-Tax Margin Expansion
+    Source: FY2025 Form 10-K Note 24; Q3 2026 Financial Addendum Table 14; Analyst Model [ASSUMPTION]
+06. chart_06_auca_aum_scale.png
+    Title : Global Client Asset Scale — AUC/A ($59.2T) & SSIM AUM ($6.3T) Trajectory
+    Source: Q3 2026 Financial Addendum Tables 1, 11, 12; Analyst Model [ASSUMPTION]
+07. chart_08_ssim_quarterly_flows.png
+    Title : State Street Investment Management — Quarterly Net Asset Flows (1Q25–3Q26)
+    Source: Q3 2026 Financial Addendum Table 13 (Oct 14, 2026)
+08. chart_09_nii_and_nim.png
+    Title : Net Interest Income ($B) & FTE Net Interest Margin Trajectory (FY2023A–FY2031E)
+    Source: FY2025 10-K; Q3 2026 Addendum Tables 1, 5, 8; Analyst Model [ASSUMPTION]
+09. chart_10_deposit_mix_and_beta.png
+    Title : Institutional Custody Deposit Mix & Interest-Bearing Funding Cost (1Q25–3Q26)
+    Source: Q3 2026 Financial Addendum Table 5 (Average Statement of Condition, Oct 14, 2026)
+10. chart_11_nii_rate_sensitivity.png
+    Title : 12-Month Net Interest Income Sensitivity to ±100 bps Yield Curve Shocks
+    Source: Q3 2026 Form 10-Q Market Risk / Interest Rate Sensitivity Disclosure (filed Oct 28, 2026)
+11. chart_12_efficiency_and_pretax_margin.png
+    Title : Operating Leverage Inflection — Efficiency Ratio & GAAP Pre-Tax Margin
+    Source: FY2025 10-K; Q3 2026 10-Q; Analyst Model [ASSUMPTION]
+12. chart_13_eps_and_net_income.png
+    Title : GAAP Net Income Available to Common ($B) & Diluted EPS Compounding
+    Source: FY2025 10-K; Q3 2026 10-Q; Analyst Model [ASSUMPTION]
+13. chart_14_roe_rotce_vs_ke.png
+    Title : Profitability & Value Creation — ROE & ROTCE vs. Cost of Equity (Ke)
+    Source: Q3 2026 Addendum Table 16; Analyst Model [ASSUMPTION]
+14. chart_15_regulatory_capital_ratios.png
+    Title : Dual Regulatory Capital Engine — Standardized CET1 & Binding Tier 1 Leverage
+    Source: Federal Reserve June 2026 Capital Requirements; Q3 2026 Addendum Table 15; Analyst Model [ASSUMPTION]
+15. chart_16_capital_return_and_payout.png
+    Title : Common Shareholder Capital Return — Dividends, Excess-Capital Buybacks & Payout
+    Source: FY2025 10-K; Q3 2026 10-Q; Analyst Model Cash Flow & RegCapital Tabs [ASSUMPTION]
+16. chart_17_bvps_tbvps_compounding.png
+    Title : Intrinsic Capital Accretion — BVPS & TBVPS Compounding (FY2023A–FY2031E)
+    Source: Q3 2026 Addendum Table 16; Analyst Model Balance Sheet [ASSUMPTION]
+17. chart_18_balance_sheet_profile.png
+    Title : Custody Bank Balance Sheet Architecture — Ultra-Liquid Assets & Deposit Funding
+    Source: Q3 2026 Form 10-Q Consolidated Statement of Condition (as of Sep 30, 2026)
+18. chart_19_ptbv_vs_rotce_regression.png
+    Title : Custody & G-SIB Bank Valuation Regression — P/TBV vs. ROTCE (R² = 96.4%)
+    Source: SEC Q3 2026 10-Q XBRL; Yahoo Finance 2026-11-27 closes; Analyst Model Comps Tab
+19. chart_20_peer_pe_and_efficiency.png
+    Title : Peer Valuation & Efficiency Spread — Forward P/E & LTM Efficiency Ratio
+    Source: Yahoo Finance 2026-11-27; SEC Q3 2026 10-Q XBRL; Analyst Model
+20. chart_24_intrinsic_valuation_bridges.png
+    Title : Intrinsic Equity Valuation Decomposition — Excess-Capital DDM vs. Residual Income
+    Source: Analyst Model DCF Tab (STT_Financial_Model_2026-11-30.xlsx) [ASSUMPTION]
+21. chart_28_dcf_sensitivity_heatmap.png
+    Title : Excess-Capital Equity DDM Sensitivity Matrix — Cost of Equity (Ke) vs. Terminal g
+    Source: Analyst Model DCF Tab Live SUMPRODUCT 5×5 Sensitivity Grid [ASSUMPTION]
+22. chart_31_scenario_analysis.png
+    Title : Bear / Base / Bull Scenario Valuation & FY2027E Earnings Dispersion
+    Source: Analyst Model Scenarios & Valuation Summary Tabs [ASSUMPTION]
+23. chart_32_valuation_football_field.png
+    Title : State Street (NYSE: STT) — Valuation Football Field Summary
+    Source: Analyst Model Valuation Summary Tab (STT_Financial_Model_2026-11-30.xlsx) [ASSUMPTION]
+
+==========================================================================================
+Omitted Charts (No-Fabrication Compliance):
+- Customer Cohort Retention / LTV-CAC / Private Funding Charts: Omitted — STT is a 234-year-old
+  public G-SIB custody bank that does not disclose SaaS cohort retention tables or VC rounds.
+- Industrial EV/EBITDA & Net Debt Charts: Intentionally omitted — analytically invalid for banks.

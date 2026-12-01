@@ -1,0 +1,60 @@
+BECTON, DICKINSON AND COMPANY (NYSE: BDX) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($219.36) | 12M Target: $246.00 (Hold)
+Total Generated Charts: 23 (All 300 DPI PNG, verified via Pillow)
+============================================================================================
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png | Figure 1 - BDX 24-Month Share Price Performance vs. S&P 500 | Section: Page 1 Summary | 2714x1449px (346 KB)
+    Source: yfinance daily closing prices (2024-11-27 to 2026-11-27); Analyst Target Price [ASSUMPTION].
+ 2. chart_02_revenue_and_growth.png | Figure 2 - New BD Continuing Operations Revenue & YoY Growth | Section: Financial Analysis | 2674x1508px (304 KB)
+    Source: BD FY2026 Form 10-K (FY24A–FY26A Continuing Ops); Base Case Model [ASSUMPTION] (FY27E–FY31E). FY25A boosted by APM acquisition.
+ 3. chart_03_revenue_by_product_stacked_area.png | Figure 3 - Revenue by New BD Segment (Stacked Area) [CORE] | Section: Financial Analysis | 2671x1567px (213 KB)
+    Source: BD FY2026 Form 10-K Note 8 (FY24A–FY26A recast); Base Case Model [ASSUMPTION] (FY27E–FY31E).
+ 4. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 - Revenue by Geography (Stacked Bar) [CORE] | Section: Financial Analysis | 2671x1567px (225 KB)
+    Source: BD FY2026 Form 10-K Note 8 Geographic Information (FY24A–FY26A); Base Case Model [ASSUMPTION] (FY27E–FY31E).
+ 5. chart_05_segment_growth_and_mix.png | Figure 5 - New BD Segment Growth, Margin & Scale Matrix | Section: Company 101 | 2614x1508px (249 KB)
+    Source: BD FY2026 Form 10-K Note 8 & Item 7 MD&A (filed 2026-11-24). Bubble area proportional to FY2026A revenue.
+ 6. chart_06_company_milestones_timeline.png | Figure 6 - BD Strategic Evolution Timeline (1897–2026) | Section: Company 101 | 3120x1330px (200 KB)
+    Source: BD FY2026 Form 10-K (filed 2026-11-24), Q4 FY26 Form 8-K (2026-11-05), and corporate history.
+ 7. chart_07_unit_revenue_breakdown.png | Figure 7 - FY2026A Revenue & FXN Growth by Organizational Unit | Section: Company 101 | 2758x1508px (266 KB)
+    Source: BD FY2026 Form 10-K Note 8 & Item 7 MD&A (filed 2026-11-24). Colors group parent segments (ME, CC, BP, INT).
+ 8. chart_08_segment_operating_margins.png | Figure 8 - Segment Operating Income Margins (FY24A–FY26A) | Section: Company 101 | 2688x1449px (183 KB)
+    Source: BD FY2026 Form 10-K Note 8 (filed 2026-11-24). Excludes unallocated corporate overhead and specified items.
+ 9. chart_10_gross_margin_trajectory.png | Figure 10 - GAAP vs. Adjusted Gross Margin & Amortization Roll-Off | Section: Financial Analysis | 2676x1508px (340 KB)
+    Source: BD FY2026 Form 10-K Note 13 amortization schedule; Base Case Model [ASSUMPTION] (FY27E–FY31E).
+10. chart_11_ebit_ebitda_margins.png | Figure 11 - GAAP EBIT vs. Adjusted EBIT & EBITDA Margins | Section: Financial Analysis | 2674x1508px (339 KB)
+    Source: BD FY2026 Form 10-K (FY24A–FY26A); Base Case Model [ASSUMPTION] (FY27E–FY31E). SBC expensed in all series.
+11. chart_12_free_cash_flow_conversion.png | Figure 12 - Continuing CFO, CapEx & FCF Conversion | Section: Financial Analysis | 2678x1508px (304 KB)
+    Source: BD FY2026 Form 10-K (FY24A–FY26A); Base Case Model [ASSUMPTION] (FY27E–FY31E). Reflects $3B U.S. manufacturing expansion.
+12. chart_13_eps_and_dividend_king.png | Figure 13 - GAAP vs. Adjusted Diluted EPS & Dividend King DPS | Section: Financial Analysis | 2674x1508px (304 KB)
+    Source: BD FY2026 Form 10-K & Q4 FY26 Ex-99.1; Base Case Model [ASSUMPTION] (FY27E Adj EPS $12.98 vs $13.10–$13.30 guide).
+13. chart_14_scenario_revenue_ebitda.png | Figure 14 - Bear / Base / Bull Scenario Outcomes (FY2031E) | Section: Scenarios | 2790x1420px (239 KB)
+    Source: BDX_Financial_Model_2026-11-30.xlsx (Scenarios tab — Case 1/2/3 live toggle) [ASSUMPTION].
+14. chart_15_tam_market_opportunity.png | Figure 15 - New BD Global SAM vs. FY2026A Market Share | Section: Industry & TAM | 2612x1449px (218 KB)
+    Source: BD FY2026 Form 10-K Note 8; Global SAM & share estimates [ASSUMPTION] from Task 1 industry research.
+15. chart_18_peer_margin_benchmarking.png | Figure 18 - Large-Cap MedTech Margin Benchmarking | Section: Competitive Landscape | 2824x1508px (227 KB)
+    Source: yfinance peer LTM financials as of 2026-11-27; BDX reflects FY2026A Adjusted GM (54.9%) & Adjusted EBITDA Margin (28.5%).
+16. chart_25_working_capital_cycle.png | Figure 25 - Working Capital Cycle (DSO / DIO / DPO / CCC) | Section: Financial Analysis | 2681x1449px (268 KB)
+    Source: BD FY2026 Form 10-K Balance Sheet (FY24A–FY26A); Base Case Model [ASSUMPTION] (FY27E–FY31E).
+17. chart_26_deleveraging_and_debt_maturities.png | Figure 26 - Post-RMT Deleveraging & Debt Maturity Wall | Section: Financial Analysis | 3030x1449px (310 KB)
+    Source: BD FY2026 Form 10-K Note 16 (p. 109) & Base Case Model [ASSUMPTION].
+18. chart_28_dcf_sensitivity_heatmap.png | Figure 28 - DCF 5x5 Sensitivity Heatmap (WACC x g) [CORE] | Section: Valuation | 2492x1627px (268 KB)
+    Source: BDX_Financial_Model_2026-11-30.xlsx (DCF tab, live SUMPRODUCT formulas; EOY discounting, Gross-Cap WACC 7.39%).
+19. chart_29_dcf_value_bridge_waterfall.png | Figure 29 - DCF Enterprise-to-Equity Value Bridge Waterfall | Section: Valuation | 2763x1508px (187 KB)
+    Source: BDX_Financial_Model_2026-11-30.xlsx (DCF tab). Divided by 275.504M TSM diluted shares = $263.46/sh.
+20. chart_30_comps_margin_vs_multiple_scatter.png | Figure 30 - Peer EBITDA Margin vs. EV/EBITDA Scatter | Section: Valuation | 2612x1508px (228 KB)
+    Source: yfinance live market data as of 2026-11-27 close; BDX uses FY26A Continuing Adjusted EBITDA ($5,547M).
+21. chart_31_peer_multiples_comparison.png | Figure 31 - Peer Trading Multiples Bar Comparison | Section: Valuation | 3032x1449px (273 KB)
+    Source: BDX_Financial_Model_2026-11-30.xlsx (Comparable Companies tab) & yfinance 2026-11-27 close.
+22. chart_32_valuation_football_field.png | Figure 32 - Valuation Football Field [CORE] | Section: Valuation | 3017x1567px (267 KB)
+    Source: BDX_Financial_Model_2026-11-30.xlsx (Valuation Summary tab). White markers indicate base/midpoint value.
+23. chart_33_scenario_implied_prices.png | Figure 33 - Bear / Base / Bull Implied Share Prices & PWV | Section: Valuation | 2673x1449px (207 KB)
+    Source: BDX_Financial_Model_2026-11-30.xlsx (Valuation Summary & Scenarios tabs; 50% PG / 25% EM / 25% Comps).
+
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_09 (Customer Segmentation), chart_19 (Customer Acquisition Trends), chart_20 (SaaS Unit Economics):
+  BDX is a diversified MedTech manufacturer distributing through GPOs/wholesalers and direct clinical sales;
+  customer cohort/ARR/CAC metrics are not applicable and not disclosed in the FY2026 Form 10-K.
+- chart_34 (10-Year Historical Multiples) & chart_35 (Street Target Distribution):
+  Pre-2026 historical multiples reflect pre-Waters RMT conglomerate perimeter (non-comparable to New BD);
+  only live yfinance consensus mean target ($226.14) is cited in prose rather than fabricating an analyst distribution.

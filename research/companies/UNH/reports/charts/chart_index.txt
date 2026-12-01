@@ -1,0 +1,95 @@
+UNITEDHEALTH GROUP INCORPORATED (NYSE: UNH) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Total Charts: 22 (All 300 DPI PNG)
+==========================================================================================
+
+01. chart_01_stock_price_vs_benchmarks.png
+    Title:  UNH 5-Year Stock Price History vs. S&P 500 & XLV
+    Source: yfinance market data through 2026-11-27; Analyst 12M Target
+
+02. chart_02_consolidated_revenue_growth.png
+    Title:  Consolidated GAAP Revenue & YoY Growth (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K; Base Case Model [ASSUMPTION]
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:  Revenue by Operating Platform (Stacked Area, Core Priority)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:  Revenue by Geography (Stacked Bar, Core Priority)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q Note 8; Base Case Model [ASSUMPTION]
+
+05. chart_05_uhc_subsegment_revenue_mix.png
+    Title:  UnitedHealthcare Revenue by Business Line (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+06. chart_06_optum_subsegment_revenue_mix.png
+    Title:  Optum Gross Segment Revenue Breakdown (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+07. chart_07_mcr_and_ocr_trajectory.png
+    Title:  Medical Care Ratio (MCR) & Operating Cost Ratio (OCR) Trajectory
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+08. chart_08_segment_ebit_evolution.png
+    Title:  Segment Operating Earnings (EBIT) Evolution (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+09. chart_09_segment_operating_margins.png
+    Title:  Segment Operating Margin Comparison (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+10. chart_10_gaap_vs_adjusted_eps.png
+    Title:  GAAP vs. Non-GAAP Adjusted Diluted EPS (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 ER; Base Case Model [ASSUMPTION]
+
+11. chart_11_uhc_membership_profile.png
+    Title:  UnitedHealthcare Medical Membership Profile (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 ER; Base Case Model [ASSUMPTION]
+
+12. chart_12_optum_rx_scripts_and_pmpm.png
+    Title:  Optum Rx Adjusted Scripts & UHC Revenue PMPM
+    Source: UNH FY24/FY25 10-K, Q3 2026 ER; Base Case Model [ASSUMPTION]
+
+13. chart_13_cfo_capex_and_fcf.png
+    Title:  Operating Cash Flow & Levered Free Cash Flow (FY22A–FY30E)
+    Source: UNH FY24/FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+14. chart_14_capital_allocation_returns.png
+    Title:  Capital Allocation: Dividends, Buybacks & Debt/Cap Ratio
+    Source: UNH FY25 10-K, Q3 2026 10-Q; Base Case Model [ASSUMPTION]
+
+15. chart_15_statutory_float_vs_parent_cash.png
+    Title:  Statutory Float vs. Parent Unrestricted Cash Bridge
+    Source: UNH Q3 2026 Form 10-Q (p. 24) & FY2025 Form 10-K (Note 10)
+
+16. chart_16_peer_fwd_pe_comparison.png
+    Title:  Managed Care Peer Group Forward P/E Comparison
+    Source: yfinance live data (2026-11-30); UNH on Base FY27E GAAP EPS
+
+17. chart_17_peer_ev_ebitda_vs_margin.png
+    Title:  Peer Economic EV/EBITDA vs. EBITDA Margin Scatter
+    Source: yfinance (2026-11-30); Parent-Cash Economic EV basis; MOH 40.2x excluded from axis
+
+18. chart_18_wacc_and_capital_structure.png
+    Title:  Gross-Capitalization WACC Build & Capital Structure
+    Source: yfinance ^TNX (4.94%), 5Y Blume Beta (0.71), A2/A+ Kd (5.75%)
+
+19. chart_19_ufcf_bridge_and_pv.png
+    Title:  5-Year Explicit UFCF & EOY Present Value
+    Source: UNH Integrated DCF Model [ASSUMPTION]; SBC Strictly Expensed
+
+20. chart_20_sotp_ev_breakdown.png
+    Title:  UHC vs. Optum SOTP Enterprise-to-Equity Waterfall
+    Source: UNH Valuation Summary Tab [ASSUMPTION]; Parent Cash $1.2B Only
+
+21. chart_28_dcf_sensitivity_heatmap.png
+    Title:  DCF 5x5 Sensitivity Heatmap: WACC vs. Terminal Growth (Core Priority)
+    Source: UNH DCF Tab Live SUMPRODUCT Formulas; Center = $529.46 (EOY)
+
+22. chart_32_valuation_football_field.png
+    Title:  Valuation Football Field (Core Priority)
+    Source: UNH Valuation Summary Tab & yfinance 52-Week Range
+
+OMISSIONS LOG (No-Fabrication Rule):
+- Customer cohort retention / SaaS LTV-CAC charts omitted: UNH is a managed care & healthcare services issuer that does not disclose SaaS ARR or member-cohort LTV/CAC schedules in primary SEC filings.
+- Private funding / venture round charts omitted: UNH has been publicly traded on NYSE since 1984.

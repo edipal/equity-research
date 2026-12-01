@@ -1,0 +1,121 @@
+DIGITAL REALTY TRUST, INC. (NYSE: DLR) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($167.16)
+Total Generated Charts: 22 (All 300 DPI PNG, verified via Pillow)
+===============================================================================================
+
+01. chart_01_stock_price_performance.png
+    Section: Page 1 Summary | Title: 24M Stock Price vs. S&P 500 & EQIX
+    Source:  Yahoo Finance market data through Nov 27, 2026 close.
+    Spec:    2687x1627px, 429 KB
+
+02. chart_02_revenue_and_growth.png
+    Section: Financial Performance | Title: Total Revenue & YoY Growth
+    Source:  DLR FY2025 10-K, Q3 2026 10-Q; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1508px, 307 KB
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Section: Financial Performance | Title: Revenue by Product Category (Core)
+    Source:  DLR 10-K/10-Q & Q3 2026 Supplemental mix; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1567px, 212 KB
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Section: Financial Performance | Title: Revenue by Geography (Core)
+    Source:  DLR FY2025 10-K Note 20 & Q3 2026 Supplemental T#132; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1567px, 208 KB
+
+05. chart_05_global_portfolio_it_load_occupancy.png
+    Section: Company 101 | Title: Top 12 Global Metros IT Load & Occupancy
+    Source:  DLR Q3 2026 Supplemental Operating & Financial Data (Table 132, as of Sept 30, 2026).
+    Spec:    2747x1508px, 292 KB
+
+06. chart_06_top_customers_concentration.png
+    Section: Company 101 | Title: Top 10 Customers & WALT
+    Source:  DLR Q3 2026 Supplemental Operating & Financial Data (Table 129; Top 20 = 53.5% ARR).
+    Spec:    2851x1567px, 289 KB
+
+07. chart_07_leasing_bookings_backlog_inflection.png
+    Section: Operating Metrics | Title: Leasing Backlog & Active Pipeline
+    Source:  DLR Q3 2026 Presentation & Supplemental T#137; FY26E-30E Model [ASSUMPTION].
+    Spec:    2687x1508px, 219 KB
+
+08. chart_08_cash_renewal_spreads_samecap_noi.png
+    Section: Operating Metrics | Title: Cash Renewal Spreads & Same-Capital NOI
+    Source:  DLR Q3 2026 Supplemental T#108 & T#114; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1478px, 222 KB
+
+09. chart_10_ebitda_margins_expansion.png
+    Section: Financial Performance | Title: GAAP vs Adjusted EBITDA & Margins
+    Source:  DLR 10-K/10-Q & Q3 2026 Supplemental T#169; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1508px, 274 KB
+
+10. chart_11_core_ffo_affo_per_share.png
+    Section: Financial Performance | Title: Core FFO, AFFO & Dividend per Share
+    Source:  DLR Q4 2025 & Q3 2026 Supplementals; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1537px, 290 KB
+
+11. chart_12_capex_recycling_fcf_bridge.png
+    Section: Financial Performance | Title: CFO, CapEx & Net-of-Recycling FCF
+    Source:  DLR FY2025 10-K & Q3 2026 10-Q; FY26E-30E Model [ASSUMPTION].
+    Spec:    2688x1508px, 230 KB
+
+12. chart_13_development_pipeline_yield_by_region.png
+    Section: Operating Metrics | Title: Active Development Pipeline & Yield on Cost
+    Source:  DLR Q3 2026 Supplemental Operating & Financial Data (Table 137, as of Sept 30, 2026).
+    Spec:    2688x1508px, 274 KB
+
+13. chart_14_scenario_comparison_bear_base_bull.png
+    Section: Scenarios | Title: Bear / Base / Bull Revenue & Core FFO Scenarios
+    Source:  DLR_Financial_Model_2026-11-30.xlsx (Cases 1/2/3 live LibreOffice audit) [ASSUMPTION].
+    Spec:    2800x1420px, 316 KB
+
+14. chart_15_global_dc_tam_sam_growth.png
+    Section: Industry & TAM | Title: Global Data Center Power & MTDC SAM
+    Source:  Industry estimates synthesized from Synergy Research, CBRE, McKinsey [ASSUMPTION].
+    Spec:    2687x1448px, 216 KB
+
+15. chart_18_debt_maturity_ladder.png
+    Section: Balance Sheet & Credit | Title: Pro Forma Debt Maturity Schedule
+    Source:  DLR Q3 2026 Presentation Slide 14 (pro forma Oct 2026 CHF 510M & €1.0B note issuances).
+    Spec:    2688x1448px, 169 KB
+
+16. chart_19_capital_structure_leverage_trajectory.png
+    Section: Balance Sheet & WACC | Title: Leverage Trajectory & 3-Tranche WACC
+    Source:  DLR 10-K/10-Q & DLR_Financial_Model_2026-11-30.xlsx (WACC & Balance Sheet tabs).
+    Spec:    2779x1391px, 297 KB
+
+17. chart_28_dcf_sensitivity_heatmap.png
+    Section: Valuation Analysis | Title: DCF Perpetuity 5x5 Sensitivity Heatmap (Core)
+    Source:  DLR_Financial_Model_2026-11-30.xlsx (DCF!B48:G53 live SUMPRODUCT; Base Center = $130.22).
+    Spec:    2275x1627px, 247 KB
+
+18. chart_29_dcf_value_bridge_waterfall.png
+    Section: Valuation Analysis | Title: DCF Value Bridge Waterfall
+    Source:  DLR_Financial_Model_2026-11-30.xlsx (DCF tab; 381.976M Diluted Common + OP Units).
+    Spec:    2747x1508px, 165 KB
+
+19. chart_30_cap_rate_nav_bridge_and_sensitivity.png
+    Section: Valuation Analysis | Title: Cap-Rate NAV Bridge & Sensitivity
+    Source:  DLR Q3 2026 Supplemental T#91 & DLR_Financial_Model_2026-11-30.xlsx (Cap-Rate NAV tab).
+    Spec:    2866x1479px, 279 KB
+
+20. chart_31_peer_valuation_multiples_comparison.png
+    Section: Valuation Analysis | Title: Peer Trading Multiples Comparison
+    Source:  Yahoo Finance (Nov 27, 2026) & Q3 2026 Peer Guidance (*DLR EV/LTM Adj. EBITDA = 22.7x).
+    Spec:    2806x1479px, 219 KB
+
+21. chart_32_valuation_football_field.png
+    Section: Valuation Analysis | Title: 4-Method Valuation Football Field (Core)
+    Source:  DLR_Financial_Model_2026-11-30.xlsx (Valuation Summary tab; white dots = Base Case).
+    Spec:    2839x1567px, 289 KB
+
+22. chart_33_scenario_implied_prices_prob_weighted.png
+    Section: Valuation Analysis | Title: Bear / Base / Bull & Probability-Weighted Target
+    Source:  DLR_Financial_Model_2026-11-30.xlsx (Valuation Summary tab).
+    Spec:    2569x1389px, 174 KB
+
+===============================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohort / Vintage LTV-CAC (chart_19/20): Not disclosed in DLR 10-K/10-Q/Supplemental.
+- Private Funding Rounds (chart_21): Public NYSE REIT since Nov 2004 IPO.
+- Precedent M&A Football Field Bar: Omitted from target weighting (0% weight; large-cap M&A unlikely).
+- Street Consensus Target Distribution (chart_35): Institutional consensus feed unavailable; omitted.

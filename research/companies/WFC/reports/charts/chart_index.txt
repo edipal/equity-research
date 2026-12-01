@@ -1,0 +1,36 @@
+WELLS FARGO & COMPANY (NYSE: WFC) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($82.28) | Rating: BUY ($103.00 Target)
+============================================================================================
+Total Charts Generated: 23
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png           | Page 1 / Summary             | 2746x1627px (443 KB) | Source: Yahoo Finance (2024-11-27 to 2026-11-27)
+02. chart_02_total_revenue_trajectory.png          | Financial Analysis           | 2687x1478px (234 KB) | Source: Income Statement tab (FY23A–FY31E)
+03. chart_03_revenue_by_product_stacked_area.png   | Core Priority / Segments     | 2688x1508px (224 KB) | Source: Revenue Model tab (ASC 280 segments)
+04. chart_04_revenue_by_geography_stacked_bar.png  | Core Priority / Geography    | 2709x1478px (220 KB) | Source: Revenue Model tab & FY25 10-K Table 3.2
+05. chart_05_post_asset_cap_balance_sheet.png      | Thesis / Post-Cap Catalyst   | 2747x1449px (194 KB) | Source: SEC 10-K/10-Q & Balance Sheet tab
+06. chart_06_nii_and_nim_trajectory.png            | Financial Analysis / NII     | 2689x1478px (289 KB) | Source: Revenue Model tab (FY23A–FY31E)
+07. chart_07_noninterest_fee_mix.png               | Financial Analysis / Fees    | 2688x1508px (197 KB) | Source: Revenue Model tab
+08. chart_08_segment_profitability_roac.png        | Company 101 / Segments       | 2785x1419px (227 KB) | Source: Q3 2026 Supplement Segment Tables
+09. chart_09_cbl_consumer_engine.png               | Company 101 / CBL            | 2689x1449px (188 KB) | Source: Q3 2026 Supplement p. 10
+10. chart_10_cib_markets_ib_expansion.png          | Company 101 / CIB            | 2810x1449px (198 KB) | Source: Q3 2026 Supplement p. 14-15
+11. chart_11_wim_client_assets_and_fees.png        | Company 101 / WIM            | 2807x1419px (261 KB) | Source: Q3 2026 Supplement p. 16
+12. chart_12_efficiency_and_operating_leverage.png | Financial Analysis / OpEx    | 2688x1478px (268 KB) | Source: Income Statement tab (FY23A–FY31E)
+13. chart_13_credit_quality_provisions_nco.png     | Credit Quality               | 2781x1449px (226 KB) | Source: Income Statement & RegCapital tabs
+14. chart_14_cre_office_and_card_credit.png        | Credit Quality / Risks       | 2890x1418px (334 KB) | Source: Q3 2026 Supplement & RegCapital tab
+15. chart_15_gaap_eps_and_share_shrinkage.png      | Financial Analysis / EPS     | 2689x1478px (254 KB) | Source: Income Statement tab
+16. chart_16_loans_and_deposits_growth.png         | Balance Sheet / Liquidity    | 2688x1449px (217 KB) | Source: Balance Sheet tab
+17. chart_17_cet1_rwa_and_regulatory_buffer.png    | Regulatory Capital           | 2688x1449px (258 KB) | Source: RegCapital tab
+18. chart_18_rotce_and_tbvps_compounding.png       | Profitability / ROTCE        | 2688x1478px (271 KB) | Source: Income Statement & Balance Sheet tabs
+19. chart_19_excess_capital_return_bridge.png      | Capital Allocation           | 2690x1449px (178 KB) | Source: Cash Flow Statement & RegCapital tabs
+20. chart_20_peer_ptbv_vs_rotce_regression.png     | Valuation / Comps            | 2687x1538px (306 KB) | Source: Comparable Companies tab (OLS R²=87.5%)
+21. chart_21_peer_forward_pe_benchmark.png         | Valuation / Comps            | 2879x1449px (180 KB) | Source: Comparable Companies & Valuation Summary tabs
+22. chart_28_dcf_sensitivity_heatmap.png           | Core Priority / Valuation    | 2418x1566px (242 KB) | Source: DCF tab 5x5 live sensitivity table
+23. chart_32_valuation_football_field.png          | Core Priority / Valuation Summary | 3208x1627px (334 KB) | Source: Valuation Summary tab
+
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION RULE):
+- Industrial EV/EBITDA, Gross Margin, CapEx/Working Capital (DSO/DIO/DPO), and SaaS Cohort/ARR charts
+  are intentionally omitted because Wells Fargo is a G-SIB commercial bank where deposits and funding
+  liabilities are operating raw materials; replaced with institutional bank charts (Post-Asset-Cap Balance
+  Sheet, NII/NIM, 4-Segment ROAC, CRE Office & Credit Card Credit Quality, Basel III CET1/RWA, ROTCE/TBVPS,
+  Excess-Capital Return Bridge, and Peer P/TBV vs. ROTCE Regression).

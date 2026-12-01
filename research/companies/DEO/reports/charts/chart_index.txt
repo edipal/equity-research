@@ -1,0 +1,35 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+DIAGEO PLC (NYSE: DEO / LSE: DGE.L) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 22
+===============================================================================================
+
+GENERATED CHARTS:
+ 1. chart_01_stock_price_performance.png | Page 1 / Executive Summary | 2-Year DEO Stock Price vs. S&P 500 & XLP with Turnaround Events | 2728x1444px (393.5 KB) | Source: Yahoo Finance (2026-11-27), SEC 6-Ks
+ 2. chart_02_net_sales_and_growth.png | Financial Analysis | Consolidated Net Sales ($B) & YoY Growth (FY23A-FY31E) | 2668x1444px (274.9 KB) | Source: Form 20-F & Model IS
+ 3. chart_03_revenue_by_product_stacked_area.png | Financial Analysis [CORE] | Net Sales by Product Category — Stacked Area (FY23A-FY31E) | 2789x1563px (254.3 KB) | Source: Form 20-F & Revenue Model
+ 4. chart_04_revenue_by_geography_stacked_bar.png | Financial Analysis [CORE] | Net Sales by GAAP Geographic Region — Stacked Bar (FY23A-FY31E) | 2729x1563px (210.3 KB) | Source: Form 20-F Note 2 & Revenue Model
+ 5. chart_05_category_organic_growth_fy26.png | Company 101 / Products | FY2026A Organic Net Sales Growth by Brand & Category | 2833x1622px (218.9 KB) | Source: FY2026 Form 20-F p. F-9
+ 6. chart_06_regional_ebit_margin_comparison.png | Company 101 / Regions | FY2026A Regional Operating Profit & Margin Profile | 2608x1385px (215.6 KB) | Source: FY2026 Form 20-F Note 2(a)
+ 7. chart_07_q1_fy27_regional_inflection.png | Financial Analysis / Recent Trends | Q1 FY2027 Organic Volume, Price/Mix & Net Sales by Region | 2728x1444px (184.6 KB) | Source: Q1 FY27 Form 6-K (2026-11-05)
+ 8. chart_08_gross_vs_ebitda_margins.png | Financial Analysis | Gross, Adjusted EBITDA, Pre-Exc EBIT & IFRS EBIT Margins (FY23A-FY31E) | 2732x1444px (276.7 KB) | Source: Form 20-F & Model IS
+ 9. chart_09_marketing_and_opex_leverage.png | Financial Analysis | Marketing & Pre-Exceptional Overhead Cost Leverage (FY23A-FY31E) | 2654x1385px (262.1 KB) | Source: Form 20-F & Model IS
+10. chart_10_eps_and_dps_trajectory.png | Financial Analysis | 4:1 ADR Diluted EPS (IFRS & Pre-Exc) and Reset Dividend Trajectory | 2784x1444px (248.7 KB) | Source: Form 20-F & Model IS
+11. chart_11_fcf_and_capex_discipline.png | Financial Analysis / Cash Flow | CFO, CapEx Step-Down & Levered FCF Inflection (FY23A-FY31E) | 2837x1444px (192.9 KB) | Source: Form 20-F & Model CF
+12. chart_12_deleveraging_trajectory.png | Financial Analysis / Credit | Gross Debt, Net Debt & Net Debt / Adj. EBITDA vs Target Band | 2710x1444px (278.7 KB) | Source: Form 20-F Note 17 & Model BS
+13. chart_13_debt_maturity_wall.png | Financial Analysis / Credit | FY2026A Debt Maturity Ladder (Note 17) | 2658x1327px (161.3 KB) | Source: FY2026 Form 20-F Note 17
+14. chart_14_working_capital_cycle.png | Financial Analysis / Working Capital | DIO (Maturing Spirits), DSO, DPO & Cash Conversion Cycle | 2662x1385px (234.6 KB) | Source: Form 20-F & Model BS
+15. chart_15_moet_hennessy_contribution.png | Company 101 / Non-Operating | 34% Moet Hennessy Equity Earnings, Dividends & Carrying Value | 2598x1356px (232.0 KB) | Source: Form 20-F Note 6
+16. chart_16_scenario_net_sales_ebitda.png | Scenario Analysis | Bear / Base / Bull Net Sales & Adjusted EBITDA Trajectories | 3017x1398px (329.5 KB) | Source: Model Scenarios Tab (Case 1/2/3)
+17. chart_28_dcf_sensitivity_heatmap.png | Valuation Analysis [CORE] | DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth Rate) | 2427x1564px (258.8 KB) | Source: Model DCF Tab (B60:G65)
+18. chart_29_dcf_value_bridge_waterfall.png | Valuation Analysis | DCF Enterprise-to-Equity Value Bridge Waterfall ($B) | 2849x1503px (172.8 KB) | Source: Model DCF Tab
+19. chart_30_comps_margin_vs_multiple.png | Valuation / Comps | EBITDA Margin vs. LTM EV/EBITDA Scatter Across 9 Beverage Peers | 2701x1505px (230.2 KB) | Source: Model Comparable Companies
+20. chart_31_peer_multiples_comparison.png | Valuation / Comps | Peer Trading Multiples Bar Chart (EV/EBITDA & Forward P/E) | 3082x1459px (254.5 KB) | Source: Model Comparable Companies
+21. chart_32_valuation_football_field.png | Valuation Analysis [CORE] | Valuation Football Field Across All Methodologies | 2814x1563px (307.4 KB) | Source: Model Valuation Summary
+22. chart_33_bear_base_bull_targets.png | Valuation / Scenarios | Bear / Base / Bull Implied ADR Prices & Probability-Weighted Value | 2609x1386px (186.2 KB) | Source: Model Valuation Summary
+
+===============================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohorts / SaaS Unit Economics (chart_19, chart_20): Not applicable to consumer beverage alcohol (B2B2C distributor/retail model; no subscriber cohorts disclosed in Form 20-F).
+- R&D Intensity Trend (chart_23): Immaterial for beverage alcohol ($71M or 0.36% of FY2026 net sales per Form 20-F Note 4a).
+- Street Analyst Price Target Distribution (chart_35): Omitted due to unavailable institutional consensus distribution feed.

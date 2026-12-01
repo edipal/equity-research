@@ -1,0 +1,11 @@
+{
+  "ticker": "SBUX",
+  "company_name": "Starbucks Corporation",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "headline_metrics": {
+    "rating": "SELL",
+    "current_price": 108.80,
+    "target_price": 70.00
+  }
+}

@@ -1,0 +1,36 @@
+STARBUCKS CORPORATION (NASDAQ: SBUX) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($108.80) | Rating: SELL | 12M Target: $70.00
+Total Generated Charts: 23 (All 300 DPI PNGs)
+================================================================================================
+
+ 1. chart_01_stock_price_performance.png           | Page 1 / Executive Summary       | 2704x1627 (427.8 KB) | Source: yfinance daily prices (2024-11-27 to 2026-11-27)
+ 2. chart_02_revenue_and_growth.png                | Financial Analysis               | 2668x1508 (291.1 KB) | Source: Income Statement tab (FY22A–FY31E)
+ 3. chart_03_revenue_by_product_stacked_area.png   | Financial Analysis (CORE)        | 2669x1538 (230.4 KB) | Source: Revenue Model tab Section A (Segments)
+ 4. chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis (CORE)        | 2669x1538 (191.1 KB) | Source: Revenue Model tab Section C (Geography)
+ 5. chart_05_revenue_by_product_type.png           | Products & Services              | 2669x1478 (178.5 KB) | Source: Revenue Model tab Section D
+ 6. chart_06_global_store_portfolio.png            | Company Overview / Store Economics | 2727x1536 (251.5 KB) | Source: Revenue Model tab Section E
+ 7. chart_07_comparable_sales_trend.png            | Operational Turnaround KPIs      | 2669x1478 (238.6 KB) | Source: Revenue Model tab Section E
+ 8. chart_08_na_auv_and_rewards.png                | Customers & Go-to-Market         | 2669x1478 (282.9 KB) | Source: Revenue Model tab Section E
+ 9. chart_09_segment_operating_margins.png         | Segment Profitability            | 2657x1478 (268.8 KB) | Source: FY2024–FY2026 Form 10-K Note 17 & Q4 FY26 8-K
+10. chart_10_gross_and_store_margins.png           | Cost Structure & Margins         | 2748x1477 (250.3 KB) | Source: Income Statement tab
+11. chart_11_ebit_and_ebitda_margins.png           | Margin Expansion Path            | 2770x1507 (351.6 KB) | Source: Income Statement tab
+12. chart_12_free_cash_flow_and_capex.png          | Cash Flow & Capital Intensity    | 2669x1508 (246.2 KB) | Source: Cash Flow Statement tab
+13. chart_13_capital_allocation_and_leverage.png   | Capital Allocation & Balance Sheet | 2669x1508 (288.2 KB) | Source: Cash Flow & Balance Sheet tabs
+14. chart_14_scenario_comparison_rev_ebit.png      | Scenario Analysis                | 2549x1478 (217.0 KB) | Source: Valuation Summary & Scenarios tabs
+15. chart_15_tam_sam_som_breakdown.png             | Market Opportunity (TAM)         | 2660x1389 (180.6 KB) | Source: Task 1 Research Document Section 8 [ASSUMPTION]
+16. chart_16_competitive_positioning_matrix.png    | Competitive Landscape            | 2734x1536 (231.3 KB) | Source: Comparable Companies tab
+17. chart_17_debt_maturity_schedule.png            | Balance Sheet & Credit Profile   | 2733x1448 (163.5 KB) | Source: FY2026 Form 10-K Note 9
+18. chart_18_stored_value_card_float.png           | Working Capital & Loyalty Float  | 2612x1446 (178.1 KB) | Source: Balance Sheet tab & FY2026 Form 10-K Note 11
+19. chart_28_dcf_sensitivity_heatmap.png           | Valuation — DCF (CORE)           | 2355x1566 (232.4 KB) | Source: DCF tab Sensitivity Table A
+20. chart_29_dcf_value_bridge_waterfall.png        | Valuation — DCF Bridge           | 2669x1508 (167.9 KB) | Source: DCF tab Section 3
+21. chart_30_comps_ebitda_margin_vs_multiple.png   | Valuation — Comps                | 2668x1507 (202.8 KB) | Source: Comparable Companies tab
+22. chart_31_peer_valuation_multiples_bar.png      | Valuation — Peer Benchmarking    | 2964x1464 (230.2 KB) | Source: Comparable Companies tab
+23. chart_32_valuation_football_field.png          | Valuation Summary (CORE)         | 2800x1538 (226.6 KB) | Source: Valuation Summary tab Section 4
+
+================================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Cohort Retention / Customer LTV Curves: Starbucks does not disclose individual Rewards cohort retention curves or CAC in Form 10-K/10-Q filings.
+- Precedent M&A Transactions Chart: Omitted as standalone valuation driver (0% weight; mega-cap $125B market cap makes near-term control M&A unlikely).
+- Historical Forward Multiple Time Series (5Y Daily): Omitted because verified daily historical NTM consensus EPS history is not available via public SEC/yfinance feeds.
+
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE).

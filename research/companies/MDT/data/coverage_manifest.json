@@ -1,0 +1,19 @@
+{
+  "schema_version": "1.0",
+  "ticker": "MDT",
+  "company_name": "Medtronic plc",
+  "report_date": "2026-11-30",
+  "valuation_date": "2026-11-27",
+  "rating": "Buy",
+  "current_price": 95.41,
+  "target_price": 113.0,
+  "target_price_raw": 112.50,
+  "implied_return_pct": 18.44,
+  "wacc_pct": 7.77,
+  "terminal_growth_pct": 2.75,
+  "exit_multiple_x": 14.0,
+  "bear_price": 80.0,
+  "base_price": 113.0,
+  "bull_price": 146.0,
+  "notes": "Post-MiniMed split-off (completed Oct 15, 2026; 55.03M MDT shares retired; 0% retained MMED stake). Q2 FY2027 earnings released via Form 8-K on Nov 24, 2026."
+}

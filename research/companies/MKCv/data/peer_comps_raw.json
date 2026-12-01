@@ -1,0 +1,1564 @@
+{
+  "fx_rates": {
+    "EURUSD=X": {
+      "date": "2026-11-30",
+      "close": 1.0892059803009033
+    },
+    "USDCHF=X": {
+      "date": "2026-11-30",
+      "close": 0.8410599827766418
+    },
+    "USDEUR=X": {
+      "date": "2026-11-30",
+      "close": 0.9180999994277954
+    }
+  },
+  "companies": {
+    "MKC": {
+      "symbol": "MKC",
+      "shortName": "McCormick & Company, Incorporat",
+      "longName": "McCormick & Company, Incorporated",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 47.839900970458984,
+      "lastDate": "2026-11-30",
+      "currentPrice": 47.8399,
+      "previousClose": 49.66,
+      "fiftyTwoWeekLow": 42.79453689129231,
+      "fiftyTwoWeekHigh": 70.3767235182283,
+      "marketCap": 12872017920,
+      "enterpriseValue": 18632642560,
+      "sharesOutstanding": 254541615,
+      "impliedSharesOutstanding": 269064479,
+      "totalRevenue": 7685700096,
+      "revenueGrowth": 0.174,
+      "grossMargins": 0.38914,
+      "ebitda": 1504099968,
+      "ebitdaMargins": 0.19569999,
+      "operatingMargins": 0.16343,
+      "profitMargins": 0.19393,
+      "totalCash": 331100000,
+      "totalDebt": 5018200064,
+      "freeCashflow": 742000000,
+      "operatingCashflow": 1140800000,
+      "trailingEps": 5.51,
+      "forwardEps": 3.21389,
+      "trailingPE": 8.682377,
+      "forwardPE": 14.885357,
+      "enterpriseToRevenue": 2.424,
+      "enterpriseToEbitda": 12.388,
+      "dividendRate": 2.04,
+      "dividendYield": 4.11,
+      "beta": 0.669,
+      "targetMeanPrice": 54.09786,
+      "recommendationKey": "buy",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 2107090160,
+          "+1q": 1960205940,
+          "0y": 7928672560,
+          "+1y": 8155409640
+        },
+        "low": {
+          "0q": 2075400000,
+          "+1q": 1949690000,
+          "0y": 7777960000,
+          "+1y": 8057606900
+        },
+        "high": {
+          "0q": 2146060000,
+          "+1q": 1976797500,
+          "0y": 7980660000,
+          "+1y": 8307000000
+        },
+        "numberOfAnalysts": {
+          "0q": 9,
+          "+1q": 4,
+          "0y": 15,
+          "+1y": 12
+        },
+        "yearAgoRevenue": {
+          "0q": 1850400000,
+          "+1q": 1873900000,
+          "0y": 6840300000,
+          "+1y": 7928672560
+        },
+        "growth": {
+          "0q": 0.1387,
+          "+1q": 0.0461,
+          "0y": 0.1591,
+          "+1y": 0.0286
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.77814,
+          "+1q": 0.648,
+          "0y": 3.08974,
+          "+1y": 3.21389
+        },
+        "low": {
+          "0q": 0.75235,
+          "+1q": 0.61,
+          "0y": 3.0714,
+          "+1y": 3.12
+        },
+        "high": {
+          "0q": 0.86,
+          "+1q": 0.68,
+          "0y": 3.11,
+          "+1y": 3.42
+        },
+        "yearAgoEps": {
+          "0q": 0.86,
+          "+1q": 0.66,
+          "0y": 3.0,
+          "+1y": 3.08974
+        },
+        "numberOfAnalysts": {
+          "0q": 11,
+          "+1q": 5,
+          "0y": 14,
+          "+1y": 12
+        },
+        "growth": {
+          "0q": -0.0952,
+          "+1q": -0.0182,
+          "0y": 0.0299,
+          "+1y": 0.0402
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "MKC-V": {
+      "symbol": "MKC-V",
+      "shortName": "McCormick & Company, Incorporat",
+      "longName": "McCormick & Company, Incorporated",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 48.0099983215332,
+      "lastDate": "2026-11-30",
+      "currentPrice": 48.01,
+      "previousClose": 49.75,
+      "fiftyTwoWeekLow": 43.45123326314728,
+      "fiftyTwoWeekHigh": 70.13212169723313,
+      "marketCap": 12917785600,
+      "enterpriseValue": 18681073664,
+      "sharesOutstanding": 14522864,
+      "impliedSharesOutstanding": 269064479,
+      "totalRevenue": 7685700096,
+      "revenueGrowth": 0.174,
+      "grossMargins": 0.38914,
+      "ebitda": 1504099968,
+      "ebitdaMargins": 0.19569999,
+      "operatingMargins": 0.16343,
+      "profitMargins": 0.19393,
+      "totalCash": 331100000,
+      "totalDebt": 5018200064,
+      "freeCashflow": 742000000,
+      "operatingCashflow": 1140800000,
+      "trailingEps": 5.49,
+      "forwardEps": null,
+      "trailingPE": 8.744991,
+      "forwardPE": null,
+      "enterpriseToRevenue": 2.431,
+      "enterpriseToEbitda": 12.42,
+      "dividendRate": 1.92,
+      "dividendYield": 3.85,
+      "beta": 0.669,
+      "targetMeanPrice": null,
+      "recommendationKey": "none",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 2107090160,
+          "+1q": 1960205940,
+          "0y": 7928672560,
+          "+1y": 8155409640
+        },
+        "low": {
+          "0q": 2075400000,
+          "+1q": 1949690000,
+          "0y": 7777960000,
+          "+1y": 8057606900
+        },
+        "high": {
+          "0q": 2146060000,
+          "+1q": 1976797500,
+          "0y": 7980660000,
+          "+1y": 8307000000
+        },
+        "numberOfAnalysts": {
+          "0q": 9,
+          "+1q": 4,
+          "0y": 15,
+          "+1y": 12
+        },
+        "yearAgoRevenue": {
+          "0q": 1850400000,
+          "+1q": 1873900000,
+          "0y": 6840300000,
+          "+1y": 7928672560
+        },
+        "growth": {
+          "0q": 0.1387,
+          "+1q": 0.0461,
+          "0y": 0.1591,
+          "+1y": 0.0286
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      }
+    },
+    "IFF": {
+      "symbol": "IFF",
+      "shortName": "International Flavors & Fragran",
+      "longName": "International Flavors & Fragrances Inc.",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 84.44000244140625,
+      "lastDate": "2026-11-30",
+      "currentPrice": 84.44,
+      "previousClose": 85.22,
+      "fiftyTwoWeekLow": 60.70849789308868,
+      "fiftyTwoWeekHigh": 95.2699966430664,
+      "marketCap": 21143042048,
+      "enterpriseValue": 27925346304,
+      "sharesOutstanding": 250391293,
+      "impliedSharesOutstanding": 250391293,
+      "totalRevenue": 10853999616,
+      "revenueGrowth": 0.039,
+      "grossMargins": 0.36271998,
+      "ebitda": 1867000064,
+      "ebitdaMargins": 0.17201,
+      "operatingMargins": 0.08126,
+      "profitMargins": 0.01677,
+      "totalCash": 272000000,
+      "totalDebt": 6828000256,
+      "freeCashflow": -2204375040,
+      "operatingCashflow": 1138000000,
+      "trailingEps": 0.35,
+      "forwardEps": 3.86572,
+      "trailingPE": 241.25716,
+      "forwardPE": 21.843279,
+      "enterpriseToRevenue": 2.573,
+      "enterpriseToEbitda": 14.957,
+      "dividendRate": 1.6,
+      "dividendYield": 1.88,
+      "beta": 0.876,
+      "targetMeanPrice": 98.70588,
+      "recommendationKey": "buy",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 1820346930,
+          "+1q": 1949305800,
+          "0y": 7612509450,
+          "+1y": 7815038660
+        },
+        "low": {
+          "0q": 1759900000,
+          "+1q": 1924000000,
+          "0y": 7548930840,
+          "+1y": 7485000000
+        },
+        "high": {
+          "0q": 1874000000,
+          "+1q": 1989744820,
+          "0y": 7654783220,
+          "+1y": 7998525530
+        },
+        "numberOfAnalysts": {
+          "0q": 13,
+          "+1q": 6,
+          "0y": 14,
+          "+1y": 17
+        },
+        "yearAgoRevenue": {
+          "0q": 2589000000,
+          "+1q": 2741000000,
+          "0y": 10890000000,
+          "+1y": 7612509450
+        },
+        "growth": {
+          "0q": -0.2969,
+          "+1q": -0.2888,
+          "0y": -0.301,
+          "+1y": 0.026600001
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.63734,
+          "+1q": 0.92508,
+          "0y": 3.23911,
+          "+1y": 3.85748
+        },
+        "low": {
+          "0q": 0.53644,
+          "+1q": 0.78,
+          "0y": 3.04,
+          "+1y": 3.4
+        },
+        "high": {
+          "0q": 0.81,
+          "+1q": 0.99455,
+          "0y": 4.07,
+          "+1y": 4.69
+        },
+        "yearAgoEps": {
+          "0q": 0.8,
+          "+1q": 1.25,
+          "0y": 4.2,
+          "+1y": 3.23911
+        },
+        "numberOfAnalysts": {
+          "0q": 14,
+          "+1q": 7,
+          "0y": 14,
+          "+1y": 17
+        },
+        "growth": {
+          "0q": -0.2033,
+          "+1q": -0.2599,
+          "0y": -0.2288,
+          "+1y": 0.1909
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "GIVN.SW": {
+      "symbol": "GIVN.SW",
+      "shortName": "GIVAUDAN N",
+      "longName": "Givaudan SA",
+      "currency": "CHF",
+      "financialCurrency": "CHF",
+      "lastClose": 4091.0,
+      "lastDate": "2026-11-30",
+      "currentPrice": 4091.0,
+      "previousClose": 4069.0,
+      "fiftyTwoWeekLow": 2566.0,
+      "fiftyTwoWeekHigh": 4148.0,
+      "marketCap": 37765316608,
+      "enterpriseValue": 42191228928,
+      "sharesOutstanding": 9231317,
+      "impliedSharesOutstanding": 9231317,
+      "totalRevenue": 7407000064,
+      "revenueGrowth": -0.017,
+      "grossMargins": 0.43729,
+      "ebitda": 1582000000,
+      "ebitdaMargins": 0.21358,
+      "operatingMargins": 0.17888,
+      "profitMargins": 0.1288,
+      "totalCash": 316000000,
+      "totalDebt": 4912000000,
+      "freeCashflow": 605625024,
+      "operatingCashflow": 1448000000,
+      "trailingEps": 102.7,
+      "forwardEps": 135.40343,
+      "trailingPE": 39.83447,
+      "forwardPE": 30.213415,
+      "enterpriseToRevenue": 5.696,
+      "enterpriseToEbitda": 26.67,
+      "dividendRate": 72.0,
+      "dividendYield": 1.77,
+      "beta": 0.636,
+      "targetMeanPrice": 3855.811,
+      "recommendationKey": "hold",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 0,
+          "+1q": 0,
+          "0y": 7772506820,
+          "+1y": 8300128530
+        },
+        "low": {
+          "0q": 0,
+          "+1q": 0,
+          "0y": 7660191130,
+          "+1y": 7839000000
+        },
+        "high": {
+          "0q": 0,
+          "+1q": 0,
+          "0y": 7842886390,
+          "+1y": 8511000000
+        },
+        "numberOfAnalysts": {
+          "0q": 0,
+          "+1q": 0,
+          "0y": 15,
+          "+1y": 17
+        },
+        "yearAgoRevenue": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 7472000000.0,
+          "+1y": 7772506820.0
+        },
+        "growth": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 0.0402,
+          "+1y": 0.0679
+        },
+        "currency": {
+          "0q": "CHF",
+          "+1q": "CHF",
+          "0y": "CHF",
+          "+1y": "CHF"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 125.60905,
+          "+1y": 135.58977
+        },
+        "low": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 113.23,
+          "+1y": 113.33
+        },
+        "high": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 137.1906,
+          "+1y": 148.2821
+        },
+        "yearAgoEps": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 115.5465,
+          "+1y": 125.60905
+        },
+        "numberOfAnalysts": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 15.0,
+          "+1y": 17.0
+        },
+        "growth": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 0.0871,
+          "+1y": 0.0795
+        },
+        "currency": {
+          "0q": "CHF",
+          "+1q": "CHF",
+          "0y": "CHF",
+          "+1y": "CHF"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "SY1.DE": {
+      "symbol": "SY1.DE",
+      "shortName": "Symrise AG                    I",
+      "longName": "Symrise AG",
+      "currency": "EUR",
+      "financialCurrency": "EUR",
+      "lastClose": 97.4800033569336,
+      "lastDate": "2026-11-30",
+      "currentPrice": 97.48,
+      "previousClose": 97.5,
+      "fiftyTwoWeekLow": 63.6344453220138,
+      "fiftyTwoWeekHigh": 102.8499984741211,
+      "marketCap": 13372323840,
+      "enterpriseValue": 15223102464,
+      "sharesOutstanding": 137180179,
+      "impliedSharesOutstanding": 137180179,
+      "totalRevenue": 4914876928,
+      "revenueGrowth": -0.006,
+      "grossMargins": 0.3757,
+      "ebitda": 735681024,
+      "ebitdaMargins": 0.14968,
+      "operatingMargins": 0.12606,
+      "profitMargins": 0.05007,
+      "totalCash": 451076992,
+      "totalDebt": 2276738048,
+      "freeCashflow": 227486128,
+      "operatingCashflow": 887958976,
+      "trailingEps": 1.77,
+      "forwardEps": 4.44984,
+      "trailingPE": 55.07345,
+      "forwardPE": 21.906406,
+      "enterpriseToRevenue": 3.097,
+      "enterpriseToEbitda": 20.693,
+      "dividendRate": 1.25,
+      "dividendYield": 1.28,
+      "beta": 0.592,
+      "targetMeanPrice": 104.83333,
+      "recommendationKey": "buy",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 1211000000,
+          "+1q": 0,
+          "0y": 5047838310,
+          "+1y": 5288867770
+        },
+        "low": {
+          "0q": 1211000000,
+          "+1q": 0,
+          "0y": 4974000000,
+          "+1y": 5140000000
+        },
+        "high": {
+          "0q": 1211000000,
+          "+1q": 0,
+          "0y": 5079200000,
+          "+1y": 5420700000
+        },
+        "numberOfAnalysts": {
+          "0q": 1,
+          "+1q": 0,
+          "0y": 12,
+          "+1y": 15
+        },
+        "yearAgoRevenue": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 4929283000.0,
+          "+1y": 5047838310.0
+        },
+        "growth": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 0.0241,
+          "+1y": 0.0477
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 4.12148,
+          "+1y": 4.45438
+        },
+        "low": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 3.87,
+          "+1y": 4.15
+        },
+        "high": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 4.34,
+          "+1y": 4.7836
+        },
+        "yearAgoEps": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 3.67,
+          "+1y": 4.12148
+        },
+        "numberOfAnalysts": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 9.0,
+          "+1y": 11.0
+        },
+        "growth": {
+          "0q": NaN,
+          "+1q": NaN,
+          "0y": 0.123,
+          "+1y": 0.0808
+        },
+        "currency": {
+          "0q": "EUR",
+          "+1q": "EUR",
+          "0y": "EUR",
+          "+1y": "EUR"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "MDLZ": {
+      "symbol": "MDLZ",
+      "shortName": "Mondelez International, Inc.",
+      "longName": "Mondelez International, Inc.",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 66.9749984741211,
+      "lastDate": "2026-11-30",
+      "currentPrice": 66.975,
+      "previousClose": 67.77,
+      "fiftyTwoWeekLow": 49.89730005240971,
+      "fiftyTwoWeekHigh": 68.91999816894531,
+      "marketCap": 84779524096,
+      "enterpriseValue": 106542866432,
+      "sharesOutstanding": 1265838379,
+      "impliedSharesOutstanding": 1265838379,
+      "totalRevenue": 39898001408,
+      "revenueGrowth": 0.023,
+      "grossMargins": 0.3426,
+      "ebitda": 7203999744,
+      "ebitdaMargins": 0.18056,
+      "operatingMargins": 0.14567,
+      "profitMargins": 0.10221,
+      "totalCash": 1628000000,
+      "totalDebt": 22333999104,
+      "freeCashflow": 2783624960,
+      "operatingCashflow": 5002999808,
+      "trailingEps": 3.17,
+      "forwardEps": 3.36316,
+      "trailingPE": 21.12776,
+      "forwardPE": 19.914307,
+      "enterpriseToRevenue": 2.67,
+      "enterpriseToEbitda": 14.789,
+      "dividendRate": 2.08,
+      "dividendYield": 3.07,
+      "beta": 0.356,
+      "targetMeanPrice": 70.63636,
+      "recommendationKey": "buy",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 10566368890,
+          "+1q": 10246254000,
+          "0y": 39948229800,
+          "+1y": 40952984750
+        },
+        "low": {
+          "0q": 10394100000,
+          "+1q": 10047090000,
+          "0y": 38987660000,
+          "+1y": 40252310000
+        },
+        "high": {
+          "0q": 10792000000,
+          "+1q": 10517900000,
+          "0y": 40194000000,
+          "+1y": 41712000000
+        },
+        "numberOfAnalysts": {
+          "0q": 14,
+          "+1q": 9,
+          "0y": 20,
+          "+1y": 21
+        },
+        "yearAgoRevenue": {
+          "0q": 10496000000,
+          "+1q": 10080000000,
+          "0y": 38537000000,
+          "+1y": 39948229800
+        },
+        "growth": {
+          "0q": 0.0067000003,
+          "+1q": 0.0165,
+          "0y": 0.0366,
+          "+1y": 0.0252
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.94442,
+          "+1q": 0.80448,
+          "0y": 3.05415,
+          "+1y": 3.36316
+        },
+        "low": {
+          "0q": 0.88,
+          "+1q": 0.77,
+          "0y": 3.01,
+          "+1y": 3.31
+        },
+        "high": {
+          "0q": 0.99896,
+          "+1q": 0.87,
+          "0y": 3.11,
+          "+1y": 3.49
+        },
+        "yearAgoEps": {
+          "0q": 0.72,
+          "+1q": 0.67,
+          "0y": 2.92,
+          "+1y": 3.05415
+        },
+        "numberOfAnalysts": {
+          "0q": 17,
+          "+1q": 12,
+          "0y": 23,
+          "+1y": 23
+        },
+        "growth": {
+          "0q": 0.3117,
+          "+1q": 0.2007,
+          "0y": 0.045900002,
+          "+1y": 0.1012
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "HSY": {
+      "symbol": "HSY",
+      "shortName": "The Hershey Company",
+      "longName": "The Hershey Company",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 178.51499938964844,
+      "lastDate": "2026-11-30",
+      "currentPrice": 178.515,
+      "previousClose": 182.77,
+      "fiftyTwoWeekLow": 154.85889529180213,
+      "fiftyTwoWeekHigh": 233.83426558039503,
+      "marketCap": 35878014976,
+      "enterpriseValue": 41486598144,
+      "sharesOutstanding": 146366875,
+      "impliedSharesOutstanding": 200980389,
+      "totalRevenue": 12258003968,
+      "revenueGrowth": 0.03,
+      "grossMargins": 0.41949,
+      "ebitda": 3136112896,
+      "ebitdaMargins": 0.25584,
+      "operatingMargins": 0.21195999,
+      "profitMargins": 0.14632,
+      "totalCash": 676688000,
+      "totalDebt": 5430100992,
+      "freeCashflow": 1671246720,
+      "operatingCashflow": 2565356032,
+      "trailingEps": 8.85,
+      "forwardEps": 9.44918,
+      "trailingPE": 20.171186,
+      "forwardPE": 18.892117,
+      "enterpriseToRevenue": 3.384,
+      "enterpriseToEbitda": 13.229,
+      "dividendRate": 5.81,
+      "dividendYield": 3.18,
+      "beta": 0.068,
+      "targetMeanPrice": 180.90475,
+      "recommendationKey": "hold",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 3122390910,
+          "+1q": 3226057670,
+          "0y": 12287131620,
+          "+1y": 12553515720
+        },
+        "low": {
+          "0q": 3099000000,
+          "+1q": 3147000000,
+          "0y": 12230000000,
+          "+1y": 12481554190
+        },
+        "high": {
+          "0q": 3140023000,
+          "+1q": 3343386860,
+          "0y": 12318500000,
+          "+1y": 12650000000
+        },
+        "numberOfAnalysts": {
+          "0q": 15,
+          "+1q": 10,
+          "0y": 21,
+          "+1y": 21
+        },
+        "yearAgoRevenue": {
+          "0q": 3091021000,
+          "+1q": 3104167000,
+          "0y": 11692576000,
+          "+1y": 12287131620
+        },
+        "growth": {
+          "0q": 0.0101,
+          "+1q": 0.039300002,
+          "0y": 0.0508,
+          "+1y": 0.0217
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 1.79363,
+          "+1q": 2.73772,
+          "0y": 8.66458,
+          "+1y": 9.46918
+        },
+        "low": {
+          "0q": 1.73,
+          "+1q": 2.3,
+          "0y": 8.38,
+          "+1y": 9.09255
+        },
+        "high": {
+          "0q": 1.86,
+          "+1q": 2.94,
+          "0y": 8.75,
+          "+1y": 9.92
+        },
+        "yearAgoEps": {
+          "0q": 1.71,
+          "+1q": 2.35,
+          "0y": 6.31,
+          "+1y": 8.66458
+        },
+        "numberOfAnalysts": {
+          "0q": 18,
+          "+1q": 13,
+          "0y": 22,
+          "+1y": 22
+        },
+        "growth": {
+          "0q": 0.048899997,
+          "+1q": 0.165,
+          "0y": 0.3732,
+          "+1y": 0.0929
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "GIS": {
+      "symbol": "GIS",
+      "shortName": "General Mills, Inc.",
+      "longName": "General Mills, Inc.",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 34.45000076293945,
+      "lastDate": "2026-11-30",
+      "currentPrice": 34.45,
+      "previousClose": 35.85,
+      "fiftyTwoWeekLow": 30.59835499417733,
+      "fiftyTwoWeekHigh": 47.04285268699705,
+      "marketCap": 18419972096,
+      "enterpriseValue": 32364433408,
+      "sharesOutstanding": 534687144,
+      "impliedSharesOutstanding": 534687144,
+      "totalRevenue": 18296600576,
+      "revenueGrowth": -0.028,
+      "grossMargins": 0.33728,
+      "ebitda": 3415000064,
+      "ebitdaMargins": 0.18665001,
+      "operatingMargins": 0.15624,
+      "profitMargins": -0.04891,
+      "totalCash": 433100000,
+      "totalDebt": 13615599616,
+      "freeCashflow": 1302612480,
+      "operatingCashflow": 2067000064,
+      "trailingEps": -1.62,
+      "forwardEps": 3.14026,
+      "trailingPE": null,
+      "forwardPE": 10.970429,
+      "enterpriseToRevenue": 1.769,
+      "enterpriseToEbitda": 9.477,
+      "dividendRate": 2.44,
+      "dividendYield": 6.81,
+      "beta": -0.012,
+      "targetMeanPrice": 36.52941,
+      "recommendationKey": "hold",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 4710225010,
+          "+1q": 4377082760,
+          "0y": 17677894250,
+          "+1y": 17719275870
+        },
+        "low": {
+          "0q": 4623000000,
+          "+1q": 4332900000,
+          "0y": 17465000000,
+          "+1y": 17340000000
+        },
+        "high": {
+          "0q": 4820000000,
+          "+1q": 4444178000,
+          "0y": 17962000000,
+          "+1y": 18169000000
+        },
+        "numberOfAnalysts": {
+          "0q": 14,
+          "+1q": 14,
+          "0y": 17,
+          "+1y": 17
+        },
+        "yearAgoRevenue": {
+          "0q": 4860800000,
+          "+1q": 4436700000,
+          "0y": 18424600000,
+          "+1y": 17677894250
+        },
+        "growth": {
+          "0q": -0.031,
+          "+1q": -0.0134000005,
+          "0y": -0.0405,
+          "+1y": 0.0023
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.94157,
+          "+1q": 0.69457,
+          "0y": 3.07408,
+          "+1y": 3.14332
+        },
+        "low": {
+          "0q": 0.82,
+          "+1q": 0.62,
+          "0y": 3.0023,
+          "+1y": 2.87
+        },
+        "high": {
+          "0q": 0.98,
+          "+1q": 0.78,
+          "0y": 3.11205,
+          "+1y": 3.27
+        },
+        "yearAgoEps": {
+          "0q": 1.1,
+          "+1q": 0.64,
+          "0y": 3.55,
+          "+1y": 3.07408
+        },
+        "numberOfAnalysts": {
+          "0q": 17,
+          "+1q": 16,
+          "0y": 19,
+          "+1y": 19
+        },
+        "growth": {
+          "0q": -0.144,
+          "+1q": 0.0853,
+          "0y": -0.1341,
+          "+1y": 0.0225
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "CPB": {
+      "symbol": "CPB",
+      "shortName": "The Campbell's Company",
+      "longName": "The Campbell's Company",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 23.860000610351562,
+      "lastDate": "2026-11-30",
+      "currentPrice": 23.86,
+      "previousClose": 24.17,
+      "fiftyTwoWeekLow": 18.600000381469727,
+      "fiftyTwoWeekHigh": 28.89238585992066,
+      "marketCap": 7133101056,
+      "enterpriseValue": 14570332160,
+      "sharesOutstanding": 298956460,
+      "impliedSharesOutstanding": 298956460,
+      "totalRevenue": 9744000000,
+      "revenueGrowth": -0.079,
+      "grossMargins": 0.28541002,
+      "ebitda": 1620000000,
+      "ebitdaMargins": 0.16625999,
+      "operatingMargins": 0.12387,
+      "profitMargins": 0.041360002,
+      "totalCash": 394000000,
+      "totalDebt": 7449999872,
+      "freeCashflow": 634499968,
+      "operatingCashflow": 1039000000,
+      "trailingEps": 1.31,
+      "forwardEps": 1.82407,
+      "trailingPE": 18.213741,
+      "forwardPE": 13.080639,
+      "enterpriseToRevenue": 1.495,
+      "enterpriseToEbitda": 8.994,
+      "dividendRate": 1.0,
+      "dividendYield": 4.14,
+      "beta": 0.051,
+      "targetMeanPrice": 20.85294,
+      "recommendationKey": "hold",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 2560925500,
+          "+1q": 2500147330,
+          "0y": 9502793410,
+          "+1y": 9470802770
+        },
+        "low": {
+          "0q": 2497600000,
+          "+1q": 2477000000,
+          "0y": 9376514460,
+          "+1y": 9286992930
+        },
+        "high": {
+          "0q": 2606997500,
+          "+1q": 2534800000,
+          "0y": 10202000000,
+          "+1y": 10361000000
+        },
+        "numberOfAnalysts": {
+          "0q": 15,
+          "+1q": 15,
+          "0y": 17,
+          "+1y": 17
+        },
+        "yearAgoRevenue": {
+          "0q": 2677000000,
+          "+1q": 2564000000,
+          "0y": 9744000000,
+          "+1y": 9502793410
+        },
+        "growth": {
+          "0q": -0.0434,
+          "+1q": -0.0249,
+          "0y": -0.0248,
+          "+1y": -0.0034
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.41353,
+          "+1q": 0.4144,
+          "0y": 1.68419,
+          "+1y": 1.82407
+        },
+        "low": {
+          "0q": 0.35,
+          "+1q": 0.37623,
+          "0y": 1.5,
+          "+1y": 1.55
+        },
+        "high": {
+          "0q": 0.45,
+          "+1q": 0.44,
+          "0y": 1.73648,
+          "+1y": 2.17
+        },
+        "yearAgoEps": {
+          "0q": 0.77,
+          "+1q": 0.51,
+          "0y": 2.17,
+          "+1y": 1.68419
+        },
+        "numberOfAnalysts": {
+          "0q": 17,
+          "+1q": 16,
+          "0y": 20,
+          "+1y": 19
+        },
+        "growth": {
+          "0q": -0.4629,
+          "+1q": -0.1875,
+          "0y": -0.22389999,
+          "+1y": 0.083100006
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "SJM": {
+      "symbol": "SJM",
+      "shortName": "The J.M. Smucker Company",
+      "longName": "The J. M. Smucker Company",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 128.875,
+      "lastDate": "2026-11-30",
+      "currentPrice": 128.875,
+      "previousClose": 126.86,
+      "fiftyTwoWeekLow": 85.7355139713449,
+      "fiftyTwoWeekHigh": 136.3000030517578,
+      "marketCap": 13783355392,
+      "enterpriseValue": 20443949056,
+      "sharesOutstanding": 106951351,
+      "impliedSharesOutstanding": 106951351,
+      "totalRevenue": 9109999616,
+      "revenueGrowth": -0.02,
+      "grossMargins": 0.37605,
+      "ebitda": 2175200000,
+      "ebitdaMargins": 0.23877001,
+      "operatingMargins": 0.17984,
+      "profitMargins": 0.025999999,
+      "totalCash": 44100000,
+      "totalDebt": 6920200192,
+      "freeCashflow": 1250162560,
+      "operatingCashflow": 1857200000,
+      "trailingEps": 2.14,
+      "forwardEps": 10.99838,
+      "trailingPE": 60.22196,
+      "forwardPE": 11.717635,
+      "enterpriseToRevenue": 2.244,
+      "enterpriseToEbitda": 9.399,
+      "dividendRate": 4.48,
+      "dividendYield": 3.53,
+      "beta": 0.252,
+      "targetMeanPrice": 143.8125,
+      "recommendationKey": "buy",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 2233909920,
+          "+1q": 2213602080,
+          "0y": 8928900840,
+          "+1y": 9038369150
+        },
+        "low": {
+          "0q": 2223000000,
+          "+1q": 2193600000,
+          "0y": 8893000000,
+          "+1y": 8949000000
+        },
+        "high": {
+          "0q": 2250000000,
+          "+1q": 2261806000,
+          "0y": 8962000000,
+          "+1y": 9125000000
+        },
+        "numberOfAnalysts": {
+          "0q": 12,
+          "+1q": 12,
+          "0y": 16,
+          "+1y": 15
+        },
+        "yearAgoRevenue": {
+          "0q": 2339400000,
+          "+1q": 2268100000,
+          "0y": 9050900000,
+          "+1y": 8928900840
+        },
+        "growth": {
+          "0q": -0.045100003,
+          "+1q": -0.024,
+          "0y": -0.0135,
+          "+1y": 0.0123000005
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 2.28865,
+          "+1q": 2.36114,
+          "0y": 11.05799,
+          "+1y": 9.19286
+        },
+        "low": {
+          "0q": 2.27,
+          "+1q": 2.26,
+          "0y": 10.85,
+          "+1y": 8.95
+        },
+        "high": {
+          "0q": 2.37177,
+          "+1q": 2.49,
+          "0y": 11.2,
+          "+1y": 9.45
+        },
+        "yearAgoEps": {
+          "0q": 2.38,
+          "+1q": 2.77,
+          "0y": 9.15,
+          "+1y": 9.02429
+        },
+        "numberOfAnalysts": {
+          "0q": 15,
+          "+1q": 14,
+          "0y": 17,
+          "+1y": 7
+        },
+        "growth": {
+          "0q": -0.038399998,
+          "+1q": -0.1476,
+          "0y": 0.2085,
+          "+1y": 0.0187
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "KHC": {
+      "symbol": "KHC",
+      "shortName": "The Kraft Heinz Company",
+      "longName": "The Kraft Heinz Company",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 25.594999313354492,
+      "lastDate": "2026-11-30",
+      "currentPrice": 25.6,
+      "previousClose": 26.49,
+      "fiftyTwoWeekLow": 20.33543840535303,
+      "fiftyTwoWeekHigh": 27.647986423077857,
+      "marketCap": 30300102656,
+      "enterpriseValue": 47573626880,
+      "sharesOutstanding": 1183828946,
+      "impliedSharesOutstanding": 1183828946,
+      "totalRevenue": 24778000384,
+      "revenueGrowth": -0.02,
+      "grossMargins": 0.33651,
+      "ebitda": 5400000000,
+      "ebitdaMargins": 0.21794,
+      "operatingMargins": 0.17681,
+      "profitMargins": -0.13992,
+      "totalCash": 1904000000,
+      "totalDebt": 18002999296,
+      "freeCashflow": 3191375104,
+      "operatingCashflow": 4336000000,
+      "trailingEps": -2.93,
+      "forwardEps": 2.04628,
+      "trailingPE": null,
+      "forwardPE": 12.508063,
+      "enterpriseToRevenue": 1.92,
+      "enterpriseToEbitda": 8.81,
+      "dividendRate": 1.6,
+      "dividendYield": 6.04,
+      "beta": 0.103,
+      "targetMeanPrice": 25.17647,
+      "recommendationKey": "hold",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 6260920850,
+          "+1q": 5960242120,
+          "0y": 24673830020,
+          "+1y": 24432627390
+        },
+        "low": {
+          "0q": 6166000000,
+          "+1q": 5872000000,
+          "0y": 24469000000,
+          "+1y": 23978000000
+        },
+        "high": {
+          "0q": 6358980000,
+          "+1q": 6018000000,
+          "0y": 24782980000,
+          "+1y": 24750100000
+        },
+        "numberOfAnalysts": {
+          "0q": 13,
+          "+1q": 8,
+          "0y": 17,
+          "+1y": 17
+        },
+        "yearAgoRevenue": {
+          "0q": 6354000000,
+          "+1q": 6047000000,
+          "0y": 24942000000,
+          "+1y": 24673830020
+        },
+        "growth": {
+          "0q": -0.0146,
+          "+1q": -0.0143,
+          "0y": -0.0108,
+          "+1y": -0.0098
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.43543,
+          "+1q": 0.50166,
+          "0y": 2.09574,
+          "+1y": 2.0426
+        },
+        "low": {
+          "0q": 0.4,
+          "+1q": 0.47,
+          "0y": 2.05,
+          "+1y": 1.95
+        },
+        "high": {
+          "0q": 0.47,
+          "+1q": 0.54,
+          "0y": 2.13,
+          "+1y": 2.43
+        },
+        "yearAgoEps": {
+          "0q": 0.67,
+          "+1q": 0.58,
+          "0y": 2.6,
+          "+1y": 2.09574
+        },
+        "numberOfAnalysts": {
+          "0q": 16,
+          "+1q": 11,
+          "0y": 19,
+          "+1y": 19
+        },
+        "growth": {
+          "0q": -0.35009998,
+          "+1q": -0.1351,
+          "0y": -0.19389999,
+          "+1y": -0.0254
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    },
+    "CAG": {
+      "symbol": "CAG",
+      "shortName": "ConAgra Brands, Inc.",
+      "longName": "Conagra Brands, Inc.",
+      "currency": "USD",
+      "financialCurrency": "USD",
+      "lastClose": 14.970000267028809,
+      "lastDate": "2026-11-30",
+      "currentPrice": 14.97,
+      "previousClose": 15.52,
+      "fiftyTwoWeekLow": 12.246555357025754,
+      "fiftyTwoWeekHigh": 19.37185252794629,
+      "marketCap": 7146850816,
+      "enterpriseValue": 14797926400,
+      "sharesOutstanding": 477411517,
+      "impliedSharesOutstanding": 477411517,
+      "totalRevenue": 11244900352,
+      "revenueGrowth": -0.014,
+      "grossMargins": 0.23836,
+      "ebitda": 1657900032,
+      "ebitdaMargins": 0.14744,
+      "operatingMargins": 0.11203,
+      "profitMargins": -0.16952999,
+      "totalCash": 371600000,
+      "totalDebt": 7760099840,
+      "freeCashflow": 419624992,
+      "operatingCashflow": 1277299968,
+      "trailingEps": -3.98,
+      "forwardEps": 1.48727,
+      "trailingPE": null,
+      "forwardPE": 10.065422,
+      "enterpriseToRevenue": 1.316,
+      "enterpriseToEbitda": 8.926,
+      "dividendRate": 0.7,
+      "dividendYield": 4.51,
+      "beta": -0.003,
+      "targetMeanPrice": 13.74,
+      "recommendationKey": "hold",
+      "revenueEstimate": {
+        "avg": {
+          "0q": 2922450290,
+          "+1q": 2709708460,
+          "0y": 10826863750,
+          "+1y": 10786140930
+        },
+        "low": {
+          "0q": 2916000000,
+          "+1q": 2676691500,
+          "0y": 10790515210,
+          "+1y": 10686605000
+        },
+        "high": {
+          "0q": 2932600000,
+          "+1q": 2733000000,
+          "0y": 10856027560,
+          "+1y": 10880700000
+        },
+        "numberOfAnalysts": {
+          "0q": 12,
+          "+1q": 12,
+          "0y": 15,
+          "+1y": 15
+        },
+        "yearAgoRevenue": {
+          "0q": 2979100000,
+          "+1q": 2787800000,
+          "0y": 11281600000,
+          "+1y": 10826863750
+        },
+        "growth": {
+          "0q": -0.019,
+          "+1q": -0.027999999,
+          "0y": -0.0403,
+          "+1y": -0.0038
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        }
+      },
+      "earningsEstimate": {
+        "avg": {
+          "0q": 0.34382,
+          "+1q": 0.34058,
+          "0y": 1.45499,
+          "+1y": 1.48727
+        },
+        "low": {
+          "0q": 0.305,
+          "+1q": 0.3042,
+          "0y": 1.42,
+          "+1y": 1.39
+        },
+        "high": {
+          "0q": 0.39,
+          "+1q": 0.361,
+          "0y": 1.5,
+          "+1y": 1.58
+        },
+        "yearAgoEps": {
+          "0q": 0.45,
+          "+1q": 0.39,
+          "0y": 1.72,
+          "+1y": 1.45499
+        },
+        "numberOfAnalysts": {
+          "0q": 14,
+          "+1q": 14,
+          "0y": 16,
+          "+1y": 16
+        },
+        "growth": {
+          "0q": -0.236,
+          "+1q": -0.1267,
+          "0y": -0.1541,
+          "+1y": 0.0222
+        },
+        "currency": {
+          "0q": "USD",
+          "+1q": "USD",
+          "0y": "USD",
+          "+1y": "USD"
+        },
+        "methodology": {
+          "0q": "normalized",
+          "+1q": "normalized",
+          "0y": "normalized",
+          "+1y": "normalized"
+        }
+      }
+    }
+  }
+}

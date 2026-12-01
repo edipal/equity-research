@@ -1,0 +1,32 @@
+CENTERPOINT ENERGY, INC. (NYSE: CNP) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Total Generated Charts: 22
+========================================================================================
+
+chart_01_stock_price_performance.png             | Page 1 / Executive Summary       | 2755x1686px (442.4 KB) | Yahoo Finance 2Y history (as of 2026-11-27)
+chart_02_revenue_and_growth.png                  | Financial Analysis               | 2668x1508px (277.6 KB) | Income Statement tab
+chart_03_revenue_by_product_stacked_area.png     | Financial Analysis (Core Chart)  | 2733x1567px (256.4 KB) | Revenue Model tab
+chart_04_revenue_by_geography_stacked_bar.png    | Financial Analysis (Core Chart)  | 2691x1567px (229.9 KB) | Revenue Model tab
+chart_05_rate_base_growth_trajectory.png         | Growth Drivers / Rate Base       | 2857x1508px (268.4 KB) | Revenue Model tab
+chart_06_ten_year_capital_plan_breakdown.png     | Growth Drivers / CapEx Plan      | 2669x1508px (246.0 KB) | Revenue Model tab & Q3 2026 Pres.
+chart_07_ercot_batch_zero_load_growth.png        | Company 101 / Market Opportunity | 2827x1507px (227.2 KB) | Q3 2026 Presentation Slide 12
+chart_08_regulatory_roe_and_rate_base_map.png    | Company 101 / Regulatory Architecture | 2708x1507px (272.6 KB) | Q3 2026 Presentation Slide 15
+chart_09_customer_footprint_by_state.png         | Company 101 / Customers          | 2778x1447px (193.2 KB) | FY2025 Form 10-K Item 1
+chart_10_ebit_and_ebitda_margins.png             | Financial Analysis               | 2669x1507px (260.9 KB) | Income Statement tab
+chart_11_eps_and_dps_trajectory.png              | Financial Analysis               | 2742x1508px (354.6 KB) | Income Statement tab
+chart_12_cfo_capex_and_fcf_bridge.png            | Financial Analysis / Cash Flow   | 2842x1508px (228.9 KB) | Cash Flow Statement tab
+chart_13_debt_structure_recourse_vs_vie.png      | Balance Sheet & Credit           | 2761x1508px (224.3 KB) | Balance Sheet tab
+chart_14_ffo_to_debt_credit_cushion.png          | Balance Sheet & Credit           | 2729x1448px (283.2 KB) | Cash Flow Statement tab
+chart_15_debt_maturity_schedule.png              | Balance Sheet & Credit           | 2622x1448px (171.5 KB) | FY2025 Form 10-K Note 12
+chart_16_funding_plan_capital_recycling.png      | Financial Analysis / Capital Allocation | 2609x1447px (183.9 KB) | Cash Flow Statement tab
+chart_17_scenario_comparison_eps_and_rb.png      | Scenario Analysis                | 2790x1448px (348.7 KB) | Scenarios & Valuation Summary tabs
+chart_28_dcf_sensitivity_heatmap.png             | Valuation Analysis (Core Chart)  | 2341x1566px (234.9 KB) | DCF tab 5x5 Sensitivity
+chart_29_ddm_sensitivity_heatmap.png             | Valuation Analysis               | 2512x1566px (245.2 KB) | DCF tab 5x5 DDM Sensitivity
+chart_30_dcf_valuation_bridge_waterfall.png      | Valuation Analysis               | 2780x1507px (173.9 KB) | DCF tab Equity Bridge
+chart_31_peer_valuation_multiples.png            | Valuation Analysis / Comps       | 2844x1508px (232.9 KB) | Comparable Companies tab
+chart_32_valuation_football_field.png            | Valuation Analysis (Core Chart)  | 2755x1567px (297.9 KB) | Valuation Summary tab
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Cohorts / LTV / CAC / Churn / SaaS NDR (not applicable to certificated monopoly regulated utilities).
+- Private Funding Rounds / Venture History (publicly listed utility since 2002; predecessor founded 1866).
+- Precedent M&A Football Bar (assigned 0% weight; regulated utility M&A is not an active thesis catalyst).
+- International Revenue Breakdown (CenterPoint Energy operates 100% within the United States across TX, IN, MN).

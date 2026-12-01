@@ -1,0 +1,138 @@
+{
+  "sec_peers": {
+    "MRK": {
+      "taxonomy": "us-gaap",
+      "revenue": [
+        "Revenues",
+        "USD",
+        "2025-12-31",
+        65011000000
+      ],
+      "gross_profit": null,
+      "ebit": null,
+      "net_income": [
+        "NetIncomeLoss",
+        "USD",
+        "2025-12-31",
+        18254000000
+      ],
+      "da": null,
+      "cash": [
+        "CashAndCashEquivalentsAtCarryingValue",
+        "USD",
+        "2025-12-31",
+        14565000000
+      ],
+      "lt_debt": [
+        "LongTermDebtNoncurrent",
+        "USD",
+        "2025-12-31",
+        46750000000
+      ],
+      "st_debt": [
+        "LongTermDebtCurrent",
+        "USD",
+        "2025-12-31",
+        2300000000
+      ],
+      "shares": [
+        "WeightedAverageNumberOfDilutedSharesOutstanding",
+        "shares",
+        "2025-12-31",
+        2507000000
+      ],
+      "div_paid": [
+        "PaymentsOfDividendsCommonStock",
+        "USD",
+        "2025-12-31",
+        8176000000
+      ]
+    },
+    "SNY": {
+      "taxonomy": "ifrs-full",
+      "revenue": null,
+      "gross_profit": [
+        "GrossProfit",
+        "EUR",
+        "2025-12-31",
+        33667000000
+      ],
+      "ebit": [
+        "ProfitLossFromOperatingActivities",
+        "EUR",
+        "2025-12-31",
+        6344000000
+      ],
+      "net_income": [
+        "ProfitLossAttributableToOwnersOfParent",
+        "EUR",
+        "2025-12-31",
+        7813000000
+      ],
+      "da": null,
+      "cash": [
+        "CashAndCashEquivalents",
+        "EUR",
+        "2025-12-31",
+        7657000000
+      ],
+      "lt_debt": [
+        "LongtermBorrowings",
+        "EUR",
+        "2025-12-31",
+        14248000000
+      ],
+      "st_debt": null,
+      "shares": null,
+      "div_paid": null
+    },
+    "GSK": {
+      "taxonomy": "ifrs-full",
+      "revenue": [
+        "Revenue",
+        "GBP",
+        "2025-12-31",
+        32667000000
+      ],
+      "gross_profit": [
+        "GrossProfit",
+        "GBP",
+        "2025-12-31",
+        23650000000
+      ],
+      "ebit": [
+        "ProfitLossFromOperatingActivities",
+        "GBP",
+        "2025-12-31",
+        7932000000
+      ],
+      "net_income": [
+        "ProfitLossAttributableToOwnersOfParent",
+        "GBP",
+        "2025-12-31",
+        5716000000
+      ],
+      "da": null,
+      "cash": [
+        "CashAndCashEquivalents",
+        "GBP",
+        "2025-12-31",
+        3397000000
+      ],
+      "lt_debt": [
+        "LongtermBorrowings",
+        "GBP",
+        "2025-12-31",
+        14708000000
+      ],
+      "st_debt": [
+        "ShorttermBorrowings",
+        "GBP",
+        "2025-12-31",
+        3012000000
+      ],
+      "shares": null,
+      "div_paid": null
+    }
+  }
+}

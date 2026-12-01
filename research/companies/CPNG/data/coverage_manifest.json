@@ -1,0 +1,23 @@
+{
+  "ticker": "CPNG",
+  "company_name": "Coupang, Inc.",
+  "primary_listing": "CPNG",
+  "trading_currency": "USD",
+  "reporting_currency": "USD",
+  "rf_benchmark": "US 10Y (^TNX)",
+  "fiscal_year_end": "1231",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "rating": "BUY",
+  "current_price": 16.33,
+  "target_price_raw": 20.45,
+  "target_price_rounded": 20.5,
+  "implied_return_pct": 0.2554,
+  "diluted_shares_m": 1857.06,
+  "market_cap_m": 30325.79,
+  "enterprise_value_m": 26642.79,
+  "wacc": 0.10302,
+  "terminal_growth": 0.025,
+  "exit_multiple": 10.5,
+  "notes": "NYSE: CPNG primary US-listed equity ($16.33 close on 2026-11-27; 52W range $13.35-$28.44; USD/KRW 1,343.53). US GAAP reporting in USD per FY2025 Form 10-K (filed 2026-02-26) and Q3 2026 Form 10-Q (filed 2026-11-03). EV bridge strictly excludes $96M Restricted Cash and $3,296M ASC 842 operating lease obligations (rent expensed in GAAP EBIT/UFCF). SBC strictly expensed in GAAP EBIT and DCF UFCF. NCI = $0M following April 2025 buyout of Greenoaks 19.9% interest in Farfetch LP."
+}

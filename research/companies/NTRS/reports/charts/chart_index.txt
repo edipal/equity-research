@@ -1,0 +1,36 @@
+NORTHERN TRUST CORPORATION (NASDAQ: NTRS) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+===============================================================================================
+Total Generated Charts: 22
+
+#    Filename                                       Section                           Size (KB)     Resolution
+--------------------------------------------------------------------------------------------------------------
+1    chart_01_stock_price_performance.png           Page 1 / Executive Summary           461.7      2728x1418  | Source: Yahoo Finance OHLCV (2026-11-27)
+2    chart_02_revenue_core_vs_gaap.png              Financial Analysis                   243.6      2728x1477  | Source: Income Statement Tab
+3    chart_03_revenue_by_product_stacked_area.png   Core Priority — Financial Analysis     202.1      2729x1506  | Source: Revenue Model Tab
+4    chart_04_revenue_by_geography_stacked_bar.png  Core Priority — Financial Analysis     207.0      2729x1477  | Source: Revenue Model Tab / 10-K Note 31
+5    chart_05_client_assets_auca_aum.png            Company 101 / Scale                  221.4      2765x1447  | Source: Revenue Model Tab
+6    chart_06_wealth_gfo_crown_jewel.png            Company 101 / Products               223.7      2728x1447  | Source: Revenue Model Tab
+7    chart_07_segment_profitability_margins.png     Company 101 / Segment Economics      194.7      2793x1389  | Source: 10-K Note 31 & 10-Q Note 9
+8    chart_08_asset_servicing_fee_breakdown.png     Financial Analysis / Products        161.5      2729x1418  | Source: Revenue Model Tab
+9    chart_09_auc_asset_class_mix.png               Company 101 / Market Beta            229.6      2666x1388  | Source: Q3 2026 10-Q Table 7
+10   chart_10_efficiency_ratio_operating_leverage.png Financial Analysis / Margins         280.1      2728x1447  | Source: Income Statement Tab
+11   chart_11_nii_nim_trajectory.png                Financial Analysis / NII             243.6      2729x1447  | Source: Revenue Model Tab
+12   chart_12_deposit_mix_rate_sensitivity.png      Financial Analysis / Balance Sheet     252.3      3032x1448  | Source: 10-Q Table 28 & Revenue Model
+13   chart_13_eps_rotce_compounding.png             Financial Analysis / Earnings        234.4      2728x1477  | Source: Income Statement Tab
+14   chart_14_scenario_eps_comparison.png           Scenario Analysis                    218.5      2669x1418  | Source: Scenarios Tab
+15   chart_15_regulatory_capital_binding_floor.png  Regulatory Capital                   226.4      2881x1418  | Source: RegCapital Tab
+16   chart_16_capital_return_share_reduction.png    Capital Allocation                   238.5      2728x1447  | Source: RegCapital Tab
+17   chart_17_tbvps_bvps_compounding.png            Balance Sheet & Capital              282.7      2745x1447  | Source: Balance Sheet Tab
+18   chart_28_dcf_sensitivity_heatmap.png           Core Priority — Valuation            249.2      2270x1593  | Source: DCF Tab (Live Sensitivity)
+19   chart_29_ddm_ri_value_bridge.png               Valuation / Intrinsic Bridges        243.2      2849x1478  | Source: DCF Tab
+20   chart_30_ptbv_vs_rotce_regression.png          Valuation / Comps Regression         278.7      2674x1535  | Source: Comparable Companies Tab
+21   chart_31_peer_fwd_pe_efficiency.png            Valuation / Peer Comps               264.7      2848x1478  | Source: Comparable Companies Tab
+22   chart_32_valuation_football_field.png          Core Priority — Valuation Summary     272.2      2932x1535  | Source: Valuation Summary Tab
+
+===============================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Unit Economics / SaaS Cohort Retention (chart_19, chart_20): Not applicable to a regulated trust bank.
+- Industrial Working Capital DSO/DIO/DPO (chart_25): Not applicable to bank balance sheets; replaced by Deposit Mix & Rate Sensitivity (chart_12) and Basel III Regulatory Capital (chart_15).
+- Sub-Country Geographic Splits beyond U.S. vs. Non-U.S.: NTRS FY2025 10-K Note 31 Table 120 discloses U.S. vs. Non-U.S. consolidated revenue only; chart_04 mirrors primary filing granularity exactly.

@@ -1,0 +1,33 @@
+TOTALENERGIES SE (NYSE: TTE) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+Total Generated Charts: 22
+
+ 1. chart_01_stock_price_performance.png | 2779x1629px (455 KB) | Section: Page 1 / Market Overview | Source: Yahoo Finance daily closes through 2026-11-27
+ 2. chart_02_revenue_and_ebitda_trajectory.png | 2688x1510px (269 KB) | Section: Financial Performance | Source: Income Statement tab (FY23A–FY30E)
+ 3. chart_03_revenue_by_product_stacked_area.png | 2747x1570px (225 KB) | Section: Core Priority — Segment Revenue | Source: Revenue Model tab (5 actual IFRS segments)
+ 4. chart_04_revenue_by_geography_stacked_bar.png | 2747x1570px (169 KB) | Section: Core Priority — Geographic Revenue | Source: Revenue Model tab (5 geographic regions)
+ 5. chart_05_segment_adjusted_noi_mix.png | 2747x1569px (248 KB) | Section: Multi-Energy Segment Economics | Source: Revenue Model tab (Segment Adjusted NOI)
+ 6. chart_06_segment_roace_comparison.png | 2690x1450px (239 KB) | Section: Capital Efficiency | Source: FY2025 20-F Item 5 ROACE & Q3 2026 6-K
+ 7. chart_07_commodity_macro_cycle.png | 2814x1390px (351 KB) | Section: Industry & Macro Deck | Source: Scenarios & Revenue Model tabs
+ 8. chart_08_european_refining_margin_surge.png | 2663x1390px (241 KB) | Section: Downstream Cyclicality | Source: Revenue Model tab & Q3 2026 6-K
+ 9. chart_09_upstream_production_and_lng_ramp.png | 2718x1450px (251 KB) | Section: Upstream & LNG Growth | Source: Revenue Model tab & Q3 2026 6-K
+10. chart_10_integrated_power_twh_and_capacity.png | 2806x1420px (319 KB) | Section: Integrated Power Pillar | Source: Q3 2026 6-K Table 35 & Revenue Model tab
+11. chart_11_profitability_margins_evolution.png | 2688x1450px (279 KB) | Section: Profitability Analysis | Source: Income Statement tab (FY23A–FY30E)
+12. chart_12_cfo_capex_and_fcf_generation.png | 2755x1510px (177 KB) | Section: Cash Flow & FCF | Source: Cash Flow Statement tab (FY23A–FY30E)
+13. chart_13_shareholder_returns_payout_policy.png | 2769x1481px (278 KB) | Section: Capital Allocation | Source: Cash Flow Statement tab (>40% CFFO policy)
+14. chart_14_scenario_ebitda_and_fcf_comparison.png | 2851x1450px (312 KB) | Section: Scenario Analysis | Source: Scenarios & Valuation Summary tabs (Case 1/2/3)
+15. chart_15_balance_sheet_net_debt_and_gearing.png | 2747x1480px (258 KB) | Section: Balance Sheet & Credit | Source: Balance Sheet tab (Net Debt & Gearing)
+16. chart_16_perpetual_hybrid_notes_profile.png | 2748x1451px (305 KB) | Section: Capital Structure Rigor | Source: FY2025 20-F Note 9 & Q3 2026 6-K Note 9
+17. chart_17_3tranche_wacc_breakdown.png | 2747x1390px (256 KB) | Section: Cost of Capital (WACC) | Source: WACC tab (3-tranche gross-cap build)
+18. chart_28_dcf_sensitivity_heatmap.png | 2514x1570px (237 KB) | Section: Core Priority — DCF Sensitivity | Source: DCF tab 5x5 SUMPRODUCT grid
+19. chart_29_dcf_ev_to_equity_waterfall.png | 2881x1511px (188 KB) | Section: Valuation Bridge Waterfall | Source: DCF tab (Perpetuity Bridge incl. Hybrids & NCI)
+20. chart_30_comps_ev_ebitda_vs_fcf_yield.png | 2643x1511px (189 KB) | Section: Peer Relative Value | Source: Comparable Companies tab
+21. chart_31_peer_multiples_benchmark.png | 2780x1570px (199 KB) | Section: Peer Multiples Benchmark | Source: Comparable Companies tab (10 peers + TTE)
+22. chart_32_valuation_football_field.png | 2813x1570px (289 KB) | Section: Core Priority — Valuation Football Field | Source: Valuation Summary tab
+
+========================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION COMPLIANCE):
+- SaaS / Subscription cohort charts (chart_19 Customer Acquisition, chart_20 Unit Economics / LTV-CAC, chart_23 R&D/S&M SaaS intensity) omitted as non-applicable to an integrated multi-energy oil, LNG, and power supermajor.
+- Precedent M&A multiples chart omitted because M&A is assigned 0% weight (TotalEnergies is a $190B French strategic major with near-zero takeover probability).

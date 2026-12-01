@@ -1,0 +1,99 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+ERIE INDEMNITY COMPANY (NASDAQ: ERIE) — CHART INDEX (TASK 4)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 22
+==========================================================================================
+
+Figure 01 | chart_01_stock_performance_24m.png
+  Title:  Erie Indemnity 24-Month Stock Price Performance vs. S&P 500 & KIE
+  Source: Yahoo Finance daily closing prices through 2026-11-27.
+
+Figure 02 | chart_02_exchange_dpw_trajectory.png
+  Title:  Erie Insurance Exchange Direct & Assumed Written Premiums (Personal vs. Commercial, FY22A–FY30E)
+  Source: ERIE FY2023/FY2025 10-K, Q3 2026 10-Q, internal Base Case model [ASSUMPTION].
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+  Title:  Revenue by Product/Stream (Stacked Area: Core Management Fees vs. Zero-Margin Admin Reimbursements)
+  Source: ERIE FY2023/FY2025 10-K, Q3 2026 10-Q, internal Base Case model [ASSUMPTION].
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+  Title:  Revenue by Geography (Stacked Bar: 100% United States — 12 States + D.C.)
+  Source: ERIE FY2025 10-K Item 1 & Revenue Model tab (no state-level GAAP revenue breakdown disclosed).
+
+Figure 05 | chart_05_net_fee_vs_gaap_margins.png
+  Title:  Net-Fee vs. GAAP Operating & EBITDA Margins (Eliminating Zero-Margin ASC 606 Gross-Up)
+  Source: ERIE SEC filings and internal Base Case model [ASSUMPTION].
+
+Figure 06 | chart_06_exchange_surplus_and_retention.png
+  Title:  Erie Insurance Exchange Statutory Surplus ($B) vs. Policy Retention Ratio (%)
+  Source: ERIE FY2025 10-K p.29, Q3 2026 10-Q p.36, internal Base Case estimates [ASSUMPTION].
+
+Figure 07 | chart_07_exchange_dpw_to_surplus_ratio.png
+  Title:  Exchange DPW-to-Surplus Leverage Ratio (Key Indirect Health Constraint on 25.0% Fee Rate)
+  Source: ERIE 10-K/10-Q filings and internal Base Case model [ASSUMPTION].
+
+Figure 08 | chart_08_policy_issuance_cost_structure.png
+  Title:  Policy Issuance Cost Structure: Agent Commissions vs. Non-Commission OpEx ($M & % of DPW)
+  Source: ERIE FY2025 10-K p.25, Q3 2026 10-Q p.33, internal Base Case model [ASSUMPTION].
+
+Figure 09 | chart_09_ebit_ebitda_growth.png
+  Title:  GAAP Operating Income (EBIT) and Operating EBITDA Trajectory (FY22A–FY30E)
+  Source: ERIE SEC filings and internal Base Case model [ASSUMPTION]. SBC remains strictly expensed.
+
+Figure 10 | chart_10_net_income_and_diluted_eps.png
+  Title:  GAAP Net Income ($M) and Class A Diluted EPS ($/sh, FY22A–FY30E)
+  Source: ERIE SEC filings and internal Base Case model [ASSUMPTION].
+
+Figure 11 | chart_11_dividend_aristocrat_payout.png
+  Title:  Dividend Aristocrat Trajectory: Annual Class A DPS ($) and Cash Payout Ratio (%)
+  Source: ERIE 10-K/8-K dividend declarations and internal Base Case estimates [ASSUMPTION].
+
+Figure 12 | chart_12_fcf_and_capex_intensity.png
+  Title:  Operating Cash Flow, CapEx, Levered FCF ($M) & CapEx Intensity (% of Revenue)
+  Source: ERIE SEC filings and internal Base Case model [ASSUMPTION].
+
+Figure 13 | chart_13_fortress_balance_sheet.png
+  Title:  Fortress Debt-Free Balance Sheet: Cash, Net Marketable Investments & Shareholders' Equity
+  Source: ERIE SEC filings and internal Base Case Balance Sheet ($0.0M financial debt FY22A–FY30E).
+
+Figure 14 | chart_14_investment_portfolio_and_income.png
+  Title:  Q3 2026 Investment Portfolio Breakdown & Non-Operating Investment Income Trajectory
+  Source: ERIE Q3 2026 Form 10-Q p.36 and internal Base Case Income Statement [ASSUMPTION].
+
+Figure 15 | chart_15_dual_class_ownership_control.png
+  Title:  Dual-Class Capital Structure: Economic Equity Ownership vs. Exclusive Class B Voting Control
+  Source: ERIE 2026 Schedule 14C Information Statement (filed 2026-03-20), p.1–2. *Includes 16.76M Class A + 189 Class B x 2,400.
+
+Figure 16 | chart_16_scenario_dpw_ebitda_comparison.png
+  Title:  Bear / Base / Bull Scenario Comparison: FY2030E Operating EBITDA & Blended Implied Target Price
+  Source: Internal ERIE integrated model (`Scenarios` & `Valuation Summary` tabs, Cases 1/2/3).
+
+Figure 17 | chart_17_peer_comps_ev_ebitda.png
+  Title:  Comparable Companies: EV / LTM EBITDA (ERIE Operating EV vs. 8 Broker & Specialty Peers)
+  Source: Yahoo Finance live market snapshot (2026-11-30) and internal ERIE Comps tab.
+
+Figure 18 | chart_18_peer_comps_fwd_pe_vs_growth.png
+  Title:  Peer Valuation Scatter: Forward P/E vs. Operating EBITDA Margin
+  Source: Yahoo Finance live market snapshot (2026-11-30) and internal ERIE model.
+
+Figure 19 | chart_19_ufcf_and_pv_bridge.png
+  Title:  DCF 5-Year Explicit Operating UFCF & Present Value Composition (WACC 7.34%, g 2.50%)
+  Source: Internal ERIE DCF tab (`ERIE_Financial_Model_2026-11-30.xlsx`). SBC expensed; inv. income excluded.
+
+Figure 20 | chart_20_ev_to_equity_bridge.png
+  Title:  DCF Enterprise-to-Equity Valuation Bridge ($M and $/share, highlighting $36.07/sh Non-Op Portfolio)
+  Source: Internal ERIE DCF & Balance Sheet tabs (`ERIE_Financial_Model_2026-11-30.xlsx`).
+
+Figure 21 | chart_28_dcf_sensitivity_heatmap.png
+  Title:  DCF Sensitivity 2-Way Heatmap (WACC vs. Terminal Growth g, 5x5 Live SUMPRODUCT Grid)
+  Source: Internal ERIE DCF tab (DCF!B57:G62). Centered on Base WACC 7.34% & g 2.50%.
+
+Figure 22 | chart_32_valuation_football_field.png
+  Title:  Valuation Football Field Summary (DCF Perpetuity, DCF Exit Multiple, Trading Comps, 52W Range & $313 Target)
+  Source: Internal ERIE Valuation Summary tab (ERIE_Financial_Model_2026-11-30.xlsx).
+
+==========================================================================================
+DISCLOSURE-DRIVEN OMISSIONS (NO-FABRICATION POLICY):
+- State-by-state GAAP revenue breakdown: Not disclosed in ERIE FY2025 10-K (100% domestic U.S. across 12 states + D.C.; documented in chart_04).
+- Precedent M&A transactions chart: Omitted (0% valuation weight; 99.5% Class B family/trust voting control precludes hostile/change-of-control M&A).
+- Policyholder cohort/LTV-CAC charts: Not disclosed in primary SEC filings (annual aggregate policy retention ratio disclosed and charted in chart_06).

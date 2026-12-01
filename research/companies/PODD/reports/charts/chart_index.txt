@@ -1,0 +1,161 @@
+INSULET CORPORATION (NASDAQ: PODD) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 25
+==========================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1: 2-Year Stock Price Performance vs. S&P 500
+    Section: Page 1 / Executive Summary
+    Specs:   2729x1446 px | 333.8 KB
+    Source:  Yahoo Finance daily closing prices through 2026-11-27; Target Price per Valuation Summary.
+
+02. chart_02_revenue_growth_trajectory.png
+    Title:   Figure 2: Consolidated Revenue Trajectory & YoY Growth
+    Section: Financial Analysis
+    Specs:   2729x1475 px | 305.0 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and PODD Financial Model [ASSUMPTION] for FY2026E-FY2031E.
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3: Revenue by Product Line (Stacked Area)
+    Section: Financial Analysis
+    Specs:   2730x1505 px | 196.1 KB
+    Source:  FY2025 Form 10-K Note 4, Q3 2026 Form 10-Q Note 2, and Revenue Model tab [ASSUMPTION].
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4: Revenue by Geography (Stacked Bar)
+    Section: Financial Analysis
+    Specs:   2765x1505 px | 193.5 KB
+    Source:  FY2025 Form 10-K Note 3, Q3 2026 Form 10-Q Note 12, and Revenue Model tab [ASSUMPTION].
+
+05. chart_05_quarterly_revenue_progression.png
+    Title:   Figure 5: Quarterly Revenue Progression (Q1'25A-Q3'26A)
+    Section: Financial Analysis
+    Specs:   2646x1446 px | 169.1 KB
+    Source:  Insulet Q1, Q2, and Q3 2026 Form 10-Qs (Note 2) and FY2025 Form 10-K.
+
+06. chart_06_company_milestones_timeline.png
+    Title:   Figure 6: Company Milestones Timeline (2000-2026)
+    Section: Company 101 / History
+    Specs:   2986x1268 px | 202.7 KB
+    Source:  Insulet FY2025 Form 10-K, Q3 2026 Earnings Release, and SEC Form 8-K filings.
+
+07. chart_07_gross_margin_expansion.png
+    Title:   Figure 7: GAAP Gross Profit & Gross Margin Expansion
+    Section: Financial Analysis
+    Specs:   2820x1445 px | 251.6 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and Income Statement tab [ASSUMPTION].
+
+08. chart_08_operating_leverage_opex.png
+    Title:   Figure 8: Operating Expense Leverage & EBIT Margin
+    Section: Financial Analysis
+    Specs:   2730x1446 px | 271.8 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and Income Statement tab [ASSUMPTION].
+
+09. chart_09_ebitda_margin_reconciliation.png
+    Title:   Figure 9: GAAP EBITDA vs. Adjusted EBITDA Reconciliation
+    Section: Financial Analysis
+    Specs:   2730x1445 px | 252.9 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and Income Statement tab [ASSUMPTION].
+
+10. chart_10_eps_trajectory.png
+    Title:   Figure 10: GAAP Diluted EPS & Share Count Trajectory
+    Section: Financial Analysis
+    Specs:   2728x1444 px | 248.7 KB
+    Source:  FY2025 Form 10-K (FY24 incl. $179M DTA release; FY25 incl. $124M debt exting. loss) & Model [ASSUMPTION].
+
+11. chart_11_free_cash_flow_conversion.png
+    Title:   Figure 11: Operating Cash Flow, CapEx & Free Cash Flow
+    Section: Financial Analysis
+    Specs:   2777x1444 px | 277.7 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and Cash Flow Statement tab [ASSUMPTION].
+
+12. chart_12_scenario_comparison_rev_ebit.png
+    Title:   Figure 12: Bear / Base / Bull Revenue Scenarios
+    Section: Scenario Analysis
+    Specs:   2670x1445 px | 280.5 KB
+    Source:  PODD Financial Model Scenarios tab (verified live Case=1, Case=2, Case=3 toggles) [ASSUMPTION].
+
+13. chart_13_working_capital_cycle.png
+    Title:   Figure 13: Working Capital Cycle (DSO/DIO/DPO)
+    Section: Financial Analysis
+    Specs:   2670x1386 px | 224.6 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and Balance Sheet tab [ASSUMPTION].
+
+14. chart_14_balance_sheet_net_debt.png
+    Title:   Figure 14: Cash, Gross Debt & Net Debt Trajectory
+    Section: Balance Sheet & Liquidity
+    Specs:   2729x1445 px | 202.7 KB
+    Source:  FY2025 Form 10-K, Q3 2026 Form 10-Q, and Balance Sheet tab [ASSUMPTION].
+
+15. chart_15_debt_maturity_profile.png
+    Title:   Figure 15: Debt Maturity Profile & Liquidity Cushion
+    Section: Balance Sheet & Liquidity
+    Specs:   2669x1386 px | 200.1 KB
+    Source:  Q3 2026 Form 10-Q Note 8, FY2025 Form 10-K Note 13, and Form 8-K (September 21, 2026).
+
+16. chart_16_diabetes_tam_penetration.png
+    Title:   Figure 16: Global Diabetes TAM & Pump Penetration Runway
+    Section: Industry & Market Opportunity
+    Specs:   2900x1385 px | 226.9 KB
+    Source:  Insulet FY2025 Form 10-K Item 1 (disclosed ~6M T1D, ~6M MDI T2D, ~3M US Basal T2D; ~40% US / ~25% Int'l T1D; T2D [ASSUMPTION]).
+
+17. chart_17_competitive_positioning_matrix.png
+    Title:   Figure 17: Competitive Positioning Matrix (Growth vs. Gross Margin)
+    Section: Competitive Landscape
+    Specs:   2735x1563 px | 213.5 KB
+    Source:  Yahoo Finance (peers_yf.json, 2026-11-30); PODD per Q3 2026 10-Q & FY2026E guidance.
+
+18. chart_18_distributor_concentration_ppe.png
+    Title:   Figure 18: Channel Concentration & Manufacturing PP&E Footprint
+    Section: Customers & Operations
+    Specs:   2897x1385 px | 238.1 KB
+    Source:  Insulet Q3 2026 Form 10-Q (Notes 2 and 12) and FY2025 Form 10-K (Note 3).
+
+19. chart_19_peer_relative_stock_performance.png
+    Title:   Figure 19: 2-Year Relative Peer Stock Performance
+    Section: Competitive & Market Analysis
+    Specs:   2728x1444 px | 480.7 KB
+    Source:  Yahoo Finance historical daily close prices (peer_prices_2y.json) through 2026-11-27.
+
+20. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 20: DCF 5x5 Sensitivity Heatmap (WACC x Terminal g)
+    Section: Valuation Analysis
+    Specs:   2344x1621 px | 265.2 KB
+    Source:  PODD Financial Model DCF tab (live SUMPRODUCT sensitivity grid; spot = $138.90).
+
+21. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 21: DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Specs:   2730x1474 px | 201.7 KB
+    Source:  PODD Financial Model DCF tab (WACC = 9.70%, g = 3.00%; Q3 2026A BS Debt/Cash).
+
+22. chart_30_comps_growth_vs_multiple.png
+    Title:   Figure 22: Comps Regression — Growth vs. EV/EBITDA
+    Section: Valuation Analysis
+    Specs:   2669x1504 px | 240.1 KB
+    Source:  Comparable Companies tab (Yahoo Finance 2026-11-30; TNDM & BBNX excluded as NM negative EBITDA).
+
+23. chart_31_peer_multiples_comparison.png
+    Title:   Figure 23: Peer Valuation Multiples Bar Comparison
+    Section: Valuation Analysis
+    Specs:   2974x1505 px | 245.0 KB
+    Source:  Comparable Companies tab (Yahoo Finance 2026-11-30; PODD at $138.90 close on 2026-11-27).
+
+24. chart_32_valuation_football_field.png
+    Title:   Figure 24: Valuation Football Field
+    Section: Valuation Summary
+    Specs:   2953x1592 px | 283.6 KB
+    Source:  PODD Financial Model Valuation Summary tab; Market close as of 2026-11-27.
+
+25. chart_33_scenario_implied_prices.png
+    Title:   Figure 25: Bear / Base / Bull Implied Share Prices
+    Section: Valuation Summary
+    Specs:   2674x1444 px | 221.9 KB
+    Source:  PODD Financial Model Valuation Summary tab (verified live Case=1/2/3 toggles).
+
+==========================================================================================
+OMITTED CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- Customer Cohort / NDR Waterfall: Omitted — Insulet does not disclose patient retention cohorts or exact net revenue retention in SEC filings.
+- Historical Forward Multiple Time Series: Omitted — Multi-year consensus NTM EBITDA history not available via local primary feeds.
+- Street Analyst Price Target Distribution: Omitted — External sell-side consensus distribution feed not connected.
+- Unit Economics / Pod ASP Waterfall: Omitted — Net realized per-Pod ASPs and exact active patient counts are not formally disclosed in 10-K/10-Q filings.

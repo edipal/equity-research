@@ -1,0 +1,35 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+ZOETIS INC. (NYSE: ZTS) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 ($82.45) | 12M Target: $120.00 (Buy)
+================================================================================================
+Total Generated Charts: 23 (all verified 300 DPI RGB/RGBA PNGs via Pillow)
+
+GENERATED CHARTS:
+  Figure 01 | chart_01_stock_price_performance.png           | 2628x1630px (464.1 KB) | Section: Page 1 Summary | Title: Zoetis 24-Month Stock Price & Relative Performance | Source: yfinance (as of 2026-11-27)
+  Figure 02 | chart_02_revenue_and_growth.png                | 2687x1450px (252.7 KB) | Section: Financial Analysis | Title: Consolidated Revenue & YoY Growth (FY22A-FY30E) | Source: FY24/FY25 10-K & Model
+  Figure 03 | chart_03_revenue_by_product_stacked_area.png   | 2747x1569px (218.7 KB) | Section: Financial Analysis | Title: Revenue by Major Product Category (Stacked Area) | Source: 10-K/10-Q Note 4 & Revenue Model
+  Figure 04 | chart_04_revenue_by_geography_stacked_bar.png  | 2885x1511px (211.1 KB) | Section: Financial Analysis | Title: Revenue by GAAP Segment (U.S. vs. International) | Source: 10-K Note 19 & Revenue Model
+  Figure 05 | chart_05_species_mix_evolution.png             | 2913x1451px (218.1 KB) | Section: Company 101 | Title: Companion Animal vs. Livestock Revenue Mix | Source: 10-K/10-Q & Revenue Model
+  Figure 06 | chart_06_9m26_franchise_inflection.png         | 2895x1510px (210.2 KB) | Section: Investment Thesis | Title: 9M 2026 YoY Growth Divergence Across Franchises | Source: Q3 2026 10-Q / 8-K
+  Figure 07 | chart_07_international_markets_breakdown.png   | 2861x1451px (284.5 KB) | Section: Company 101 | Title: Top 12 International Markets Revenue & Organic Growth | Source: FY25 10-K & Q3 26 Ex 99.1
+  Figure 08 | chart_08_segment_margin_comparison.png         | 2792x1421px (257.7 KB) | Section: Financial Analysis | Title: U.S. vs. International Segment Margins | Source: FY25 10-K Note 19 & Q3 26 10-Q
+  Figure 09 | chart_10_gross_and_ebit_margin_bridge.png      | 2723x1450px (251.1 KB) | Section: Financial Analysis | Title: GAAP Gross & EBIT Margin Trajectory | Source: Income Statement Tab
+  Figure 10 | chart_11_ebitda_and_margin.png                 | 2688x1450px (243.6 KB) | Section: Financial Analysis | Title: GAAP EBITDA & Margin Trajectory | Source: Income Statement Tab
+  Figure 11 | chart_12_fcf_and_conversion.png                | 2687x1450px (254.4 KB) | Section: Financial Analysis | Title: Levered FCF, CapEx & FCF Margin | Source: Cash Flow Statement Tab
+  Figure 12 | chart_13_eps_gaap_vs_nongaap.png               | 2687x1451px (276.4 KB) | Section: Financial Analysis | Title: GAAP vs. Non-GAAP EPS & Diluted Share Count | Source: Income Statement Tab
+  Figure 13 | chart_14_scenario_comparison_rev_ebitda.png    | 3024x1420px (328.4 KB) | Section: Scenario Analysis | Title: Bear/Base/Bull Revenue & EBITDA Trajectories | Source: Scenarios Tab (Cases 1/2/3)
+  Figure 14 | chart_15_tam_sam_som_evolution.png             | 2881x1391px (204.1 KB) | Section: Industry & Market Opportunity | Title: Global Animal Health TAM, SAM & Zoetis SOM | Source: Industry Research & Model [ASSUMPTION]
+  Figure 15 | chart_16_competitive_margin_vs_growth.png      | 2688x1511px (174.7 KB) | Section: Competitive Landscape | Title: Peer Profitability: Gross vs. EBITDA Margin | Source: Comparable Companies Tab
+  Figure 16 | chart_18_capital_allocation_waterfall.png      | 2755x1451px (202.0 KB) | Section: Financial Analysis | Title: Capital Allocation: Buybacks, Dividends & CapEx vs. CFO | Source: Cash Flow Statement Tab
+  Figure 17 | chart_23_rd_and_pipeline_timeline.png          | 2712x1391px (219.8 KB) | Section: Company 101 / Pipeline | Title: R&D Investment & Intensity (FY22A-FY30E) | Source: Income Statement Tab
+  Figure 18 | chart_25_working_capital_days.png              | 2768x1391px (279.9 KB) | Section: Financial Analysis | Title: Working Capital Cycle (DSO, DIO, DPO) | Source: Balance Sheet Tab
+  Figure 19 | chart_26_debt_maturity_and_leverage.png        | 3044x1420px (306.6 KB) | Section: Financial / Credit Analysis | Title: Debt Maturity Schedule & Net Leverage Path | Source: Q3 26 10-Q Note 9 & BS Tab
+  Figure 20 | chart_28_dcf_sensitivity_heatmap.png           | 2362x1571px (238.8 KB) | Section: Valuation Analysis | Title: 5x5 DCF Sensitivity Heatmap (WACC vs. Terminal g) | Source: DCF Tab (Live SUMPRODUCT)
+  Figure 21 | chart_29_dcf_value_bridge_waterfall.png        | 2867x1451px (180.2 KB) | Section: Valuation Analysis | Title: DCF Enterprise-to-Equity Value Bridge Waterfall | Source: DCF Tab
+  Figure 22 | chart_30_comps_ev_ebitda_vs_margin.png         | 2725x1511px (198.8 KB) | Section: Valuation Analysis | Title: Comps Scatter: EV/EBITDA vs. EBITDA Margin | Source: Comparable Companies Tab
+  Figure 23 | chart_32_valuation_football_field.png          | 3025x1480px (233.7 KB) | Section: Valuation Analysis | Title: Valuation Football Field Summary | Source: Valuation Summary Tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+  - Customer Cohort Retention / ARPU / LTV-CAC charts (chart_19, chart_20): Omitted — Zoetis sells pharmaceuticals/vaccines/diagnostics through veterinary distributors and clinics; SaaS-style customer cohorts are not disclosed in SEC filings.
+  - Precedent M&A Transaction Chart: Omitted — Zoetis ($41.1B EV) is an unlikely near-term takeover target; precedent M&A is assigned 0% valuation weight.
+  - Street Analyst Target Distribution (chart_35): Omitted — institutional sell-side target distribution requires paid consensus feed.

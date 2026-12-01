@@ -1,0 +1,17 @@
+{
+  "ticker": "STZ",
+  "company_name": "Constellation Brands, Inc.",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "rating": "BUY",
+  "current_price": 140.98,
+  "target_price_raw": 188.47,
+  "target_price_rounded": 188.0,
+  "implied_return_pct": 0.3335,
+  "diluted_shares_m": 169.816,
+  "market_cap_m": 23940.66,
+  "enterprise_value_m": 34321.56,
+  "wacc": 0.0673,
+  "terminal_growth": 0.015,
+  "exit_multiple": 11.0
+}
