@@ -1,0 +1,36 @@
+SUNCOR ENERGY INC. (NYSE: SU / TSX: SU.TO) — CHART INDEX
+Generated: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+============================================================================================
+Total Charts Generated: 24
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Page 1 Summary | 2-Year Share Price & Relative Performance vs. TSX / XEG / WTI | 2794x1737px (417 KB) | Source: Yahoo Finance (2026-11-27)
+02. chart_02_revenue_growth.png | Financial Analysis | Consolidated IFRS Gross & Net Revenue Trajectory | 2735x1497px (281 KB) | Source: Form 40-F & SU Financial Model
+03. chart_03_revenue_by_product_stacked_area.png | Financial Analysis (Core) | Gross Revenue by Operating Segment & Product (Stacked Area) | 2795x1557px (237 KB) | Source: Form 40-F Note 5/6 & Revenue Model
+04. chart_04_revenue_by_geography_stacked_bar.png | Financial Analysis (Core) | Net Operating Revenues by Geography (Stacked Bar) | 2795x1557px (229 KB) | Source: Form 40-F Note 6 & Revenue Model
+05. chart_05_upstream_production_mix.png | Company 101 / Operations | Upstream Production Growth & Mix Shift (mbbls/d) | 2795x1497px (188 KB) | Source: Form 40-F & Revenue Model
+06. chart_06_oilsands_unit_cash_costs.png | Company 101 / Turnaround | Oil Sands Unit Cash Operating Costs by Asset (C$/bbl) | 2736x1468px (270 KB) | Source: FY2025 MD&A p.24 & Guidance
+07. chart_07_refining_throughput_utilization.png | Company 101 / Refining | Refining Throughput, Capacity Expansion & Utilization | 2736x1468px (236 KB) | Source: FY2025 AIF & Q3 2026 ER
+08. chart_08_refinery_footprint_yields.png | Company 101 / Refining | Refinery-by-Refinery FY2025 Throughput & Yield Mix | 2775x1468px (221 KB) | Source: FY2025 AIF p. 10
+09. chart_09_reserves_2p_breakdown.png | Company 101 / Reserves | NI 51-101 2P Oil Sands & E&P Reserves (7.44B bbls) | 2637x1440px (170 KB) | Source: FY2025 AIF p. 16
+10. chart_10_commodity_crack_deck.png | Industry / Drivers | WTI, 5-2-2-1 Crack & Post-TMX WCS-WTI Differential | 2914x1498px (295 KB) | Source: Form 40-F & Scenarios Tab
+11. chart_11_ebitda_and_margins.png | Financial Analysis | IFRS EBITDA & EBIT Margin Evolution (FY2022A–FY2031E) | 2736x1497px (253 KB) | Source: Income Statement Tab
+12. chart_12_free_cash_flow.png | Financial Analysis | AFFO, CapEx & Free Funds Flow Trajectory | 2795x1497px (164 KB) | Source: Cash Flow Statement Tab
+13. chart_13_capital_returns_share_count.png | Financial Analysis | Shareholder Returns (Dividends + Buybacks) & Share Count Reduction | 2794x1497px (244 KB) | Source: CF & BS Tabs
+14. chart_14_scenarios_comparison.png | Scenario Analysis | Bear / Base / Bull FY2027E EBITDA & Free Funds Flow | 2676x1438px (172 KB) | Source: Scenarios Tab
+15. chart_15_segment_affo_mix.png | Financial Analysis | Segment Pre-Tax AFFO Contribution (FY2022A–9M 2026A) | 2736x1468px (174 KB) | Source: Form 40-F & Q3 2026 MD&A
+16. chart_16_net_debt_deleveraging.png | Balance Sheet / Credit | Net Debt (Ex-Leases & Incl. IFRS 16) & Leverage Trajectory | 2795x1468px (249 KB) | Source: Balance Sheet Tab
+17. chart_17_debt_maturity_ladder.png | Balance Sheet / Credit | Senior Unsecured Debt Maturity Schedule (FY2025 Note 20) | 2736x1409px (156 KB) | Source: FY2025 Form 40-F Note 20
+18. chart_18_wacc_breakdown.png | Valuation / WACC | Gross-Capitalization WACC Build & Component Breakdown | 2789x1408px (212 KB) | Source: WACC Tab
+19. chart_28_dcf_sensitivity_heatmap.png | Valuation (Core) | DCF Sensitivity 5x5 Heatmap (WACC vs. Terminal Growth g) | 2587x1618px (230 KB) | Source: DCF Tab
+20. chart_29_dcf_value_bridge_waterfall.png | Valuation / DCF | DCF Enterprise-to-Equity Value Bridge Waterfall | 2914x1496px (181 KB) | Source: DCF Tab
+21. chart_30_comps_margin_vs_multiple.png | Valuation / Comps | Peer Positioning Scatter: EBITDA Margin vs. EV/EBITDA | 2676x1497px (211 KB) | Source: Comparable Companies Tab
+22. chart_31_peer_multiples_bar.png | Valuation / Comps | Peer Trading Multiples Bar Chart (EV/EBITDA & Fwd P/E) | 2914x1528px (228 KB) | Source: Comparable Companies Tab
+23. chart_32_valuation_football_field.png | Valuation (Core) | Valuation Football Field (Multi-Methodology CAD Range) | 2854x1617px (300 KB) | Source: Valuation Summary Tab
+24. chart_33_scenario_implied_prices.png | Valuation / Scenarios | Bear / Base / Bull & Probability-Weighted Target Prices | 2736x1468px (215 KB) | Source: Valuation Summary Tab
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- SaaS / Consumer Cohort Retention, ARR/NDR, CAC Payback, and Store-Count Economics: Not applicable to an integrated oil sands & refining energy major.
+- Customer Concentration Breakdown: Not applicable (no external customer >= 10% of consolidated revenue per FY2025 Form 40-F).
+- Precedent M&A Football Field Bar: Omitted (0% weight; no foreseeable control-premium takeover catalyst for C$108B Canadian flagship).

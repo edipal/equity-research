@@ -1,0 +1,38 @@
+INTERNATIONAL FLAVORS & FRAGRANCES INC. (NYSE: IFF) — CHART INDEX
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY | Anchor Date: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 24
+===============================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png | Figure 1 — IFF 24-Month Share Price & Relative Performance vs. S&P 500 | Section: Page 1 Summary | Source: Yahoo Finance (2026-11-27) | 2747x1622px (432.5 KB)
+02. chart_02_revenue_and_growth.png | Figure 2 — Consolidated Historical vs. Continuing Operations Revenue Trajectory | Section: Financial Analysis | Source: SEC 10-K/8-K & Model | 2835x1502px (297.1 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 — 'New IFF' Core Continuing Operations Revenue by Segment | Section: Financial Analysis (Core ⭐) | Source: 10-K Note 7 & Model | 2806x1561px (232.0 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 — Revenue by Geographic Region (FY2023A–FY2030E) | Section: Financial Analysis (Core ⭐) | Source: 10-K Note 7 & Model | 2747x1562px (194.3 KB)
+05. chart_05_global_footprint_by_region.png | Figure 5 — IFF Global Manufacturing & R&D Footprint | Section: Company 101 | Source: FY2025 10-K Item 2 | 2739x1382px (230.2 KB)
+06. chart_06_portfolio_transformation_timeline.png | Figure 6 — IFF Portfolio Simplification Timeline (2018–2027E) | Section: Company 101 | Source: SEC 10-K & 8-K Filings | 2925x1265px (193.3 KB)
+07. chart_08_segment_ebitda_margins.png | Figure 7 — Core Continuing Segment Profitability & Margin Expansion | Section: Company 101 / Products | Source: 10-K Note 7 & Model | 2859x1442px (315.0 KB)
+08. chart_10_gross_margin_trajectory.png | Figure 8 — GAAP Gross Profit & Structural Gross Margin Step-Up | Section: Financial Analysis | Source: 10-Ks & Model | 2747x1442px (237.6 KB)
+09. chart_11_ebitda_and_ebit_margins.png | Figure 9 — GAAP vs. Non-GAAP Margin Convergence | Section: Financial Analysis | Source: 10-Ks & Model | 2805x1442px (296.3 KB)
+10. chart_12_free_cash_flow_bridge.png | Figure 10 — Operating Cash Flow, CapEx & Levered FCF Inflection | Section: Financial Analysis | Source: 10-Ks & Model | 2761x1473px (254.7 KB)
+11. chart_13_eps_trajectory.png | Figure 11 — Earnings Inflection & Share Count Contraction | Section: Financial Analysis | Source: 10-Ks & Model | 2871x1442px (291.1 KB)
+12. chart_14_scenario_comparison.png | Figure 12 — Bear / Base / Bull Scenario Comparison | Section: Scenario Analysis | Source: Model Scenarios Tab | 2876x1442px (278.9 KB)
+13. chart_15_tam_sam_som_breakdown.png | Figure 13 — 'New IFF' Addressable Market Funnel (TAM / SAM / SOM) | Section: Market Opportunity | Source: Research Doc Sec. 8 | 2826x1442px (206.7 KB)
+14. chart_16_competitive_positioning_matrix.png | Figure 14 — Competitive Profitability Matrix (GM vs. EBITDA Margin) | Section: Competitive Landscape | Source: Yahoo Finance & Model | 2747x1561px (253.2 KB)
+15. chart_18_peer_relative_stock_performance.png | Figure 15 — 2-Year Relative Share Price Performance vs. Peers | Section: Competitive Landscape | Source: Yahoo Finance (2026-11-27) | 2759x1472px (613.3 KB)
+16. chart_23_rd_and_sga_intensity.png | Figure 16 — R&D Intensity vs. SG&A Operating Leverage | Section: Financial Analysis | Source: 10-Ks & Model | 2820x1383px (251.1 KB)
+17. chart_25_deleveraging_and_net_debt.png | Figure 17 — Balance Sheet Deleveraging & Net Leverage Trajectory | Section: Financial Analysis / Credit | Source: 10-K/10-Q & Model | 2755x1472px (251.9 KB)
+18. chart_26_debt_maturity_schedule.png | Figure 18 — Debt Maturity Ladder & Effective Coupons (Sept 30, 2026) | Section: Financial Analysis / Credit | Source: Q3 2026 10-Q Note 14 | 2810x1412px (296.0 KB)
+19. chart_27_ownership_structure.png | Figure 19 — Beneficial Ownership Structure (>5% Holders & Insiders) | Section: Company 101 / Governance | Source: 2026 DEF 14A | 2817x1323px (176.8 KB)
+20. chart_28_dcf_sensitivity_heatmap.png | Figure 20 — DCF 5×5 Sensitivity Heatmap (WACC vs. Terminal g) | Section: Valuation Analysis (Core ⭐) | Source: Model DCF Tab | 2401x1621px (249.6 KB)
+21. chart_29_dcf_ev_to_equity_waterfall.png | Figure 21 — DCF Enterprise-to-Equity Valuation Bridge Waterfall | Section: Valuation Analysis | Source: Model DCF Tab | 2953x1472px (182.9 KB)
+22. chart_30_comps_margin_vs_multiple.png | Figure 22 — Peer Valuation Regression (EBITDA Margin vs. EV/EBITDA) | Section: Valuation Analysis | Source: Model Comps Tab | 2688x1502px (244.0 KB)
+23. chart_31_peer_multiples_comparison.png | Figure 23 — Global Peer Trading Multiples Comparison | Section: Valuation Analysis | Source: Model Comps Tab | 2927x1502px (266.3 KB)
+24. chart_32_valuation_football_field.png | Figure 24 — Valuation Football Field & 12-Month Target Summary | Section: Valuation Analysis (Core ⭐) | Source: Model Valuation Summary | 3167x1621px (321.6 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION GUARDRAIL — NOT DISCLOSED IN PRIMARY FILINGS):
+- chart_07 (Leadership Org Chart): Executive bios documented in prose/table per 2026 DEF 14A; full reporting tree not disclosed.
+- chart_09 (Customer Segmentation): No single customer >10% of revenue (FY2025 10-K); customer-tier revenue mix not quantitatively disclosed.
+- chart_17 (Granular Historical Market Share Series): Multi-year historical competitor share series not disclosed in SEC filings.
+- chart_19 / chart_20 (SaaS Customer Acquisition / Unit Economics Cohorts): Not applicable to B2B specialty formulation business model.
+- chart_21 (Product Roadmap Gantt): Proprietary customer brief pipelines are confidential and not quantitatively disclosed in filings.
+- chart_34 / chart_35 (Historical Multiples Series / Street Consensus Distribution): Requires paid FactSet/Bloomberg consensus feed (excluded to avoid unsourced estimates).

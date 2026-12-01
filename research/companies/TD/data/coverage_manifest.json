@@ -1,0 +1,16 @@
+{
+  "ticker": "TD",
+  "company_name": "The Toronto-Dominion Bank",
+  "primary_listing": "TD.TO",
+  "trading_currency": "CAD",
+  "reporting_currency": "CAD",
+  "adr_ticker": "TD",
+  "secondary_currency": "USD",
+  "adr_ratio": 1.0,
+  "fx_pair": "CAD=X",
+  "fx_quote_mode": "CCY_PER_USD",
+  "rf_benchmark": "Canada 10Y GoC",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30",
+  "fiscal_year_end": "1031"
+}

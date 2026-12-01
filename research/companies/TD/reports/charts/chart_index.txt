@@ -1,0 +1,149 @@
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+THE TORONTO-DOMINION BANK (NYSE: TD / TSX: TD.TO) — CHART INDEX
+Generated: 2026-11-30 | Total Charts: 23 | Resolution: 300 DPI PNG
+==========================================================================================
+
+GENERATED CHARTS:
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 — TD.TO 24-Month Share Price & Relative Performance
+    Section: Page 1 / Executive Summary
+    Specs:   2764x1783 px, 401.6 KB, DPI=(299.9994, 299.9994)
+    Source:  Yahoo Finance daily closes through Nov 27, 2026 (TD.TO, ZEB.TO, ^GSPTSE); TD Financial Model.
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 — Consolidated Revenue Trajectory (NII vs Non-II)
+    Section: Financial Performance
+    Specs:   2778x1546 px, 232.6 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, and Audited TD Financial Model (Income Statement tab).
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 — Revenue by Operating Segment (Stacked Area)
+    Section: Core Priority / Revenue Model
+    Specs:   2764x1605 px, 232.1 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, and Audited TD Financial Model (Revenue Model tab).
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 — Revenue by Geography (Stacked Bar)
+    Section: Core Priority / Revenue Model
+    Specs:   2791x1605 px, 221.1 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F Note 29, Q3 FY2026 Form 6-K, and Audited TD Financial Model (Revenue Model tab).
+
+05. chart_05_segment_mix_comparison.png
+    Title:   Figure 5 — Operating Segment Mix Shift (FY23A vs 9M FY26A vs FY31E)
+    Section: Company Overview / Segments
+    Specs:   2647x1487 px, 206.8 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, and Audited TD Financial Model.
+
+06. chart_06_strategic_timeline.png
+    Title:   Figure 6 — Strategic Transformation & AML Remediation Timeline
+    Section: Company History / Catalysts
+    Specs:   3058x1428 px, 252.3 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K (p. 6), 2026 Proxy Circular; FY27E–FY29E milestones [ASSUMPTION].
+
+07. chart_07_nii_and_nim_evolution.png
+    Title:   Figure 7 — Net Interest Income & Consolidated NIM Evolution
+    Section: Financial Performance
+    Specs:   2706x1516 px, 293.2 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, and Audited TD Financial Model.
+
+08. chart_08_efficiency_ratio_and_aml_spend.png
+    Title:   Figure 8 — Efficiency Ratio Improvement & AML Spend Taper
+    Section: Operating Leverage & Costs
+    Specs:   2706x1516 px, 349.1 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 MD&A, Q3 FY2026 Form 6-K (FY26 AML guidance US$550M / ~C$783M), Audited Financial Model [ASSUMPTION].
+
+09. chart_09_pcl_credit_quality.png
+    Title:   Figure 9 — Provision for Credit Losses & Credit Ratio (bps)
+    Section: Credit Quality & Risk
+    Specs:   2754x1516 px, 311.8 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K (9M26 PCL 40.2 bps), Audited TD Financial Model.
+
+10. chart_10_eps_and_dps_trajectory.png
+    Title:   Figure 10 — IFRS Diluted EPS, Adjusted EPS & DPS Growth
+    Section: Earnings & Dividends
+    Specs:   2781x1546 px, 220.8 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, Audited TD Financial Model. GAAP & Non-GAAP separated explicitly.
+
+11. chart_11_roe_and_rotce_expansion.png
+    Title:   Figure 11 — ROE & ROTCE vs Cost of Equity (Ke)
+    Section: Profitability & Returns
+    Specs:   2706x1516 px, 324.9 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F (FY25 boosted by Schwab gain), Q3 FY2026 Form 6-K, Audited Financial Model.
+
+12. chart_12_loans_and_deposits_scale.png
+    Title:   Figure 12 — Gross Loans, Deposits & Loan-to-Deposit Ratio
+    Section: Balance Sheet & Funding
+    Specs:   2706x1516 px, 266.5 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, Audited TD Financial Model (Balance Sheet tab).
+
+13. chart_13_wealth_aua_aum_growth.png
+    Title:   Figure 13 — Wealth Management AUA & AUM Expansion
+    Section: Segment Growth Drivers
+    Specs:   2843x1487 px, 214.9 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K (C$831B AUA, C$644B AUM), Audited TD Financial Model.
+
+14. chart_14_cet1_capital_and_excess.png
+    Title:   Figure 14 — OSFI CET1 Ratio & Excess Capital Glidepath
+    Section: Regulatory Capital
+    Specs:   2706x1516 px, 333.4 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K (14.26% CET1), OSFI CAR Guidelines, Audited Model.
+
+15. chart_15_capital_return_and_share_count.png
+    Title:   Figure 15 — Capital Return (Dividends + NCIB) & Share Shrinkage
+    Section: Capital Allocation
+    Specs:   2764x1546 px, 299.9 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, Audited TD Financial Model (Cash Flow Statement tab).
+
+16. chart_16_bvps_tbvps_compounding.png
+    Title:   Figure 16 — BVPS & TBVPS Compounding Trajectory
+    Section: Balance Sheet & Equity Value
+    Specs:   2706x1487 px, 307.4 KB, DPI=(299.9994, 299.9994)
+    Source:  TD FY2025 Form 40-F, Q3 FY2026 Form 6-K, Audited TD Financial Model (Balance Sheet tab).
+
+17. chart_17_usdcad_and_dual_listing.png
+    Title:   Figure 17 — Dual-Listing Parity & USD/CAD FX Rate
+    Section: Market Data & FX
+    Specs:   2706x1487 px, 216.7 KB, DPI=(299.9994, 299.9994)
+    Source:  Yahoo Finance daily closes through Nov 27, 2026 (TD.TO, TD, CAD=X; 1:1 dual-listing ratio).
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 28 — Excess-Capital DDM 5×5 Sensitivity Heatmap
+    Section: Core Priority / Valuation
+    Specs:   2595x1664 px, 260.7 KB, DPI=(299.9994, 299.9994)
+    Source:  Audited TD Financial Model (DCF tab, rows 68–73, live formulas). Center box = Base Case (Ke 8.72%, g 3.25%).
+
+19. chart_29_ddm_value_bridge.png
+    Title:   Figure 29 — Excess-Capital DDM Value Bridge Waterfall
+    Section: Intrinsic Valuation
+    Specs:   2706x1546 px, 233.0 KB, DPI=(299.9994, 299.9994)
+    Source:  Audited TD Financial Model (DCF tab; Ke=8.72%, g=3.25%, 1,644.6M diluted shares; TV=76.1% of Equity Value).
+
+20. chart_30_ptbv_vs_rotce_regression.png
+    Title:   Figure 30 — P/TBV vs ROTCE Regression Scatter (11 Peers)
+    Section: Relative Valuation / Comps
+    Specs:   2706x1605 px, 286.0 KB, DPI=(299.9994, 299.9994)
+    Source:  Yahoo Finance (Nov 27, 2026) & Audited TD Financial Model (Comparable Companies tab; live OLS SLOPE/INTERCEPT).
+
+21. chart_31_peer_multiples_comparison.png
+    Title:   Figure 31 — Peer Trading Multiples Comparison (P/TBV & Fwd P/E)
+    Section: Relative Valuation / Comps
+    Specs:   3058x1513 px, 317.6 KB, DPI=(299.9994, 299.9994)
+    Source:  Yahoo Finance (Nov 27, 2026) & Audited TD Financial Model (*TD Forward P/E = 15.0x on FY27E IFRS Diluted EPS C$11.08).
+
+22. chart_32_valuation_football_field.png
+    Title:   Figure 32 — Valuation Football Field (Multi-Methodology Reconciliation)
+    Section: Core Priority / Valuation Summary
+    Specs:   3043x1783 px, 359.6 KB, DPI=(299.9994, 299.9994)
+    Source:  Audited TD Financial Model (Valuation Summary tab) & Yahoo Finance (Nov 27, 2026). White dots = Base/Midpoint.
+
+23. chart_33_scenario_comparison.png
+    Title:   Figure 33 — Bear / Base / Bull Scenario Implied Target Prices
+    Section: Scenario Analysis
+    Specs:   2706x1546 px, 233.0 KB, DPI=(299.9994, 299.9994)
+    Source:  Audited TD Financial Model (Scenarios & Valuation Summary tabs; Spot FX 1.4245 CAD/USD as of Nov 27, 2026).
+
+==========================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION COMPLIANCE):
+- chart_19/20 (SaaS Customer Acquisition / Unit Economics): Not applicable to regulated universal banks.
+- chart_23/24/25 (R&D Intensity, S&M Efficiency, DSO/DIO/DPO Working Capital): Industrial/tech metrics not applicable to bank balance sheets.
+- chart_35 (Street Consensus Target Distribution): Omitted because verified institutional sell-side target distribution feed is not connected in workspace.

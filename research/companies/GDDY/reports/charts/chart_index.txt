@@ -1,0 +1,42 @@
+GODADDY INC. (NYSE: GDDY) — INSTITUTIONAL CHART INDEX (TASK 4)
+Date: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+
+GENERATED CHARTS (24 Verified 300 DPI PNGs):
+----------------------------------------------------------------------------------------
+Figure 1   | chart_01_stock_price_performance.png           | 2607x1389 (294.2 KB) | Page 1 Summary | yfinance daily prices (2024-11-27 to 2026-11-27)
+Figure 2   | chart_02_revenue_and_growth.png                | 2669x1447 (279.6 KB) | Financial Performance | Income Statement tab (FY21A–FY30E)
+Figure 3   | chart_03_revenue_by_product_stacked_area.png   | 2670x1507 (224.4 KB) | Core Priority / Revenue Model | Revenue Model tab (A&C, Core Domains, Core Other)
+Figure 4   | chart_04_revenue_by_geography_stacked_bar.png  | 2694x1507 (203.3 KB) | Core Priority / Revenue Model | Revenue Model tab (U.S. vs. International)
+Figure 5   | chart_05_segment_ebitda_margins.png            | 2670x1447 (274.5 KB) | Financial Performance | Revenue Model & Income Statement tabs
+Figure 6   | chart_06_company_milestones_timeline.png       | 2769x1150 (157.2 KB) | Company 101 / History | SEC filings & company press releases
+Figure 7   | chart_07_bookings_arr_deferred_rev.png         | 2670x1447 (189.5 KB) | SaaS Unit Economics | Revenue Model & Balance Sheet tabs
+Figure 8   | chart_08_arpu_and_customers.png                | 2668x1417 (272.8 KB) | SaaS Unit Economics | Revenue Model tab (Customers & ARPU)
+Figure 9   | chart_09_2017_cohort_economics.png             | 2874x1358 (256.0 KB) | Customers & Unit Economics | FY2025 10-K p. 62 Cohort Disclosure
+Figure 10  | chart_10_gross_and_operating_margins.png       | 2670x1417 (246.9 KB) | Financial Performance | Income Statement tab (Margins)
+Figure 11  | chart_11_opex_leverage_breakdown.png           | 2670x1447 (296.4 KB) | Financial Performance | Income Statement tab (OpEx % Rev)
+Figure 12  | chart_12_fcf_reconciliation_postsbc.png        | 2731x1447 (273.3 KB) | Cash Flow & SBC Discipline | Cash Flow Statement tab (Mgmt vs Post-SBC FCF)
+Figure 13  | chart_13_buybacks_and_share_count.png          | 2669x1417 (281.1 KB) | Capital Allocation | Cash Flow & Income Statement tabs
+Figure 14  | chart_14_scenario_revenue_and_ebit.png         | 2775x1418 (331.2 KB) | Scenario Analysis | Scenarios & Valuation Summary tabs
+Figure 15  | chart_15_tam_sam_som_opportunity.png           | 2908x1389 (215.2 KB) | Market Opportunity | Task 1 Section 8 TAM/SAM estimates [ASSUMPTION]
+Figure 16  | chart_16_competitive_positioning_matrix.png    | 2646x1804 (240.4 KB) | Competitive Landscape | Task 1 Section 7 qualitative positioning [ASSUMPTION]
+Figure 17  | chart_17_global_domain_share.png               | 2763x1389 (175.2 KB) | Competitive Landscape | FY2025 10-K p. 9 (81M of 387M global domains)
+Figure 18  | chart_18_debt_maturity_and_leverage.png        | 2790x1388 (274.6 KB) | Balance Sheet & Credit | FY25 10-K Note 9 & Balance Sheet tab
+Figure 19  | chart_19_dta_and_cash_tax_normalization.png    | 2609x1358 (244.2 KB) | Tax & Cash Flow Quality | Balance Sheet & DCF tabs
+Figure 20  | chart_20_diluted_eps_compounding.png           | 2719x1389 (202.1 KB) | Earnings Power | Income Statement tab (Diluted EPS)
+Figure 21  | chart_28_dcf_sensitivity_heatmap.png           | 2420x1566 (253.8 KB) | Core Priority / Valuation DCF | DCF tab 5x5 Sensitivity Grid
+Figure 22  | chart_29_dcf_value_bridge_waterfall.png        | 2670x1447 (162.7 KB) | Valuation DCF | DCF tab Equity Bridge
+Figure 23  | chart_30_comps_growth_vs_multiple.png          | 2849x1478 (236.4 KB) | Comparable Companies | Comparable Companies tab
+Figure 24  | chart_32_valuation_football_field.png          | 2843x1625 (321.0 KB) | Core Priority / Valuation Summary | Valuation Summary tab
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+----------------------------------------------------------------------------------------
+- Annual Multi-Cohort Churn Curves (FY2018–FY2025 cohorts): Omitted because GoDaddy discloses
+  detailed multi-year cohort bookings only for the representative 2017 cohort (covered in Figure 9).
+- Sub-Regional Country Revenue Splits (e.g., Germany/UK/India): Omitted because GoDaddy reports
+  only United States vs. International in Note 2 (no single foreign country >10% of revenue).
+- Historical 5-Year Forward NTM P/E Band Series: Omitted because point-in-time historical consensus
+  estimates require a paid FactSet/Bloomberg feed not configured in this workspace.
+- Individual Institutional Holder Pie Chart Beyond >5% Filers: DEF 14A discloses Vanguard (14.3%),
+  BlackRock (10.7%), and insider ownership (~0.93%); documented in prose rather than extrapolated.

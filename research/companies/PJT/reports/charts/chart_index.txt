@@ -1,0 +1,36 @@
+PJT PARTNERS INC. (NYSE: PJT) — INSTITUTIONAL CHART INDEX
+Date: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 22 (Includes all 4 Core Priority Charts)
+DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+
+chart_01_stock_price_vs_benchmarks.png           | Figure 1: PJT 5-Year Stock Price vs. 12M Target & Indexed Benchmarks (S&P 500, XLF)
+chart_02_revenue_and_growth_trajectory.png       | Figure 2: Total Revenue ($M) & YoY Growth % (FY2021A–FY2030E Base Case)
+chart_03_revenue_by_product_stacked_area.png     | Figure 3 [CORE]: Revenue by Fee Stream Stacked Area (FY2021A–FY2030E)
+chart_04_revenue_by_geography_stacked_bar.png    | Figure 4 [CORE]: Revenue by Geography Stacked Bar (U.S., U.K., Other Int'l, FY2022A–FY2030E)
+chart_05_quarterly_revenue_and_pretax.png        | Figure 5: Quarterly Revenue & GAAP Pre-Tax Margin (Q1 2025A – Q3 2026A)
+chart_06_partner_scale_and_productivity.png      | Figure 6: Partner Count & Revenue per Partner ($M) Scaling (FY2021A–FY2030E)
+chart_07_compensation_ratio_and_sbc.png          | Figure 7: GAAP Compensation Ratio Breakdown — Cash vs. SBC % of Revenue (FY2021A–FY2030E)
+chart_08_non_compensation_expense_mix.png        | Figure 8: Non-Compensation Expenses ($M) & % of Revenue Leverage (FY2021A–FY2030E)
+chart_09_ebit_and_margin_expansion.png           | Figure 9: GAAP Operating / Pre-Tax Income ($M) & Margin % (FY2021A–FY2030E)
+chart_10_adjusted_eps_and_gaap_bridge.png        | Figure 10: Adjusted Diluted EPS, If-Converted Trajectory (FY2021A–FY2030E)
+chart_11_gaap_vs_economic_fcf.png                | Figure 11: GAAP FCF vs. Economic FCF Ex-SBC — Strict SBC Discipline (FY2021A–FY2030E)
+chart_12_cash_and_treasuries_fortress.png        | Figure 12: Balance Sheet Cash & Short-Term U.S. Treasuries ($0 Funded Debt, FY21A–FY30E)
+chart_13_capital_return_and_share_count.png      | Figure 13: Capital Return ($M) & Total Economic Share Count Shrinkage (FY2021A–FY2030E)
+chart_14_upc_ownership_and_share_bridge.png      | Figure 14: Up-C Economic Ownership Split & Diluted Share Count Bridge (Q3 2026)
+chart_15_global_ma_and_secondaries_tam.png       | Figure 15: Global PE Secondaries Boom & PJT Addressable Advisory Fee TAM
+chart_16_peer_ntm_pe_comparison.png              | Figure 16: Boutique Advisory Peers — NTM P/E Multiple Comparison
+chart_17_peer_ev_ebit_and_margin.png             | Figure 17: Operating Margin vs. EV / NTM Revenue Valuation Scatter (Boutique Peers)
+chart_18_peer_beta_countercyclical.png           | Figure 18: 5-Year Equity Beta Comparison — Counter-Cyclical Restructuring Advantage
+chart_19_dcf_ufcf_and_pv_waterfall.png           | Figure 19: DCF Explicit UFCF Projection & Enterprise-to-Equity Value Bridge ($M)
+chart_28_dcf_sensitivity_heatmap.png             | Figure 20 [CORE]: DCF 5x5 Sensitivity Heatmap — WACC vs. Terminal Growth Rate (g)
+chart_29_dcf_exit_multiple_heatmap.png           | Figure 21: DCF 5x5 Cross-Check Heatmap — WACC vs. Terminal Exit EBITDA Multiple
+chart_32_valuation_football_field.png            | Figure 22 [CORE]: Valuation Football Field Across DCF, Boutique Comps & Scenarios
+
+========================================================================================
+OMITTED CHARTS (NO-FABRICATION DISCLOSURE):
+- SaaS/Subscription Cohort, ARR/NDR, Store-Level Unit Economics, and Precedent M&A Transaction
+  charts are intentionally omitted because PJT Partners is a single-segment boutique investment
+  bank (ASC 280) with no subscription cohorts, physical retail stores, or active M&A takeout catalyst.
+- Post-Q1 2026 Advisory vs. Placement revenue split is tagged [ASSUMPTION] because PJT consolidated
+  Advisory & Placement into single-line Revenues on the face of its 10-Q starting Q1 2026.

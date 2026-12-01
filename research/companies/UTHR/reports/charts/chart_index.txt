@@ -1,0 +1,154 @@
+UNITED THERAPEUTICS CORPORATION (NASDAQ: UTHR) — CHART INDEX
+Date Stamp: 2026-11-30 | Market Anchor: 2026-11-27 | Resolution: 300 DPI PNG
+Total Generated Charts: 24
+==========================================================================================
+
+01. chart_01_stock_price_performance.png
+    Title:   Figure 1 - UTHR 24-Month Stock Price Performance vs. Benchmarks
+    Section: Page 1 Summary
+    Size:    2614x1415 px (460.2 KB)
+    Source:  Yahoo Finance (market_data.json), daily closing prices 2024-11-27 to 2026-11-27; UTHR SEC filings.
+
+02. chart_02_revenue_and_growth.png
+    Title:   Figure 2 - Consolidated Revenue & YoY Growth
+    Section: Financial Analysis
+    Size:    2613x1415 px (317.8 KB)
+    Source:  UTHR FY2023 & FY2025 10-K, Q3 2026 10-Q; internal Base Case model [ASSUMPTION].
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Title:   Figure 3 - Revenue by Product Franchise (Stacked Area)
+    Section: Financial Analysis
+    Size:    2674x1532 px (295.4 KB)
+    Source:  UTHR FY2023 & FY2025 10-K (Note 13), Q3 2026 10-Q (Note 11); Base Case Revenue Model [ASSUMPTION].
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title:   Figure 4 - Revenue by Geography (Stacked Bar)
+    Section: Financial Analysis
+    Size:    2671x1444 px (230.9 KB)
+    Source:  UTHR FY2023 & FY2025 10-K (Note 13), Q3 2026 10-Q (Note 11); Base Case Revenue Model [ASSUMPTION].
+
+05. chart_05_tyvaso_franchise_evolution.png
+    Title:   Figure 5 - Tyvaso Franchise Trajectory (DPI vs. Nebulized)
+    Section: Products & Commercial
+    Size:    2616x1415 px (230.6 KB)
+    Source:  UTHR FY2023 & FY2025 10-K, Q3 2026 10-Q; Base Case projections [ASSUMPTION].
+
+06. chart_06_product_gross_margins.png
+    Title:   Figure 6 - Disclosed FY2025A Product-Level Gross Margins
+    Section: Products & Commercial
+    Size:    2556x1358 px (165.0 KB)
+    Source:  UTHR FY2025 Form 10-K (Note 13, filed 2026-02-25). Adcirca license expires Dec 31, 2026.
+
+07. chart_07_company_milestones_timeline.png
+    Title:   Figure 7 - Corporate & Regulatory Milestones Timeline
+    Section: Company 101
+    Size:    2785x1300 px (197.2 KB)
+    Source:  UTHR FY2025 Form 10-K (Item 1) & Q3 2026 Form 10-Q (filed 2026-11-04).
+
+08. chart_08_gross_and_ebit_margin_trajectory.png
+    Title:   Figure 8 - Gross, EBITDA & GAAP EBIT Margin Trajectory
+    Section: Financial Analysis
+    Size:    2615x1416 px (267.0 KB)
+    Source:  UTHR SEC Filings (FY2023-FY2025 10-K, Q3 2026 10-Q); Base Case Income Statement [ASSUMPTION].
+
+09. chart_09_ebitda_and_net_income.png
+    Title:   Figure 9 - GAAP EBITDA vs. GAAP Net Income
+    Section: Financial Analysis
+    Size:    2616x1415 px (262.1 KB)
+    Source:  UTHR SEC Filings; Base Case Income Statement [ASSUMPTION]. FY26E NI includes +$330.4M Liquidia gain & -$658.6M IPR&D/Arena.
+
+10. chart_10_fcf_and_capex_intensity.png
+    Title:   Figure 10 - Cash Flow Generation (CFO, CapEx & FCF)
+    Section: Financial Analysis
+    Size:    2615x1415 px (256.3 KB)
+    Source:  UTHR SEC Filings; Base Case Cash Flow Statement [ASSUMPTION].
+
+11. chart_11_rd_and_sga_intensity.png
+    Title:   Figure 11 - R&D and SG&A Operating Expense Intensity
+    Section: Financial Analysis
+    Size:    2615x1387 px (189.6 KB)
+    Source:  UTHR SEC Filings; Base Case Income Statement [ASSUMPTION]. SBC strictly expensed in OpEx.
+
+12. chart_12_cash_fortress_and_liquidity.png
+    Title:   Figure 12 - Balance Sheet Liquidity Fortress vs. Gross Debt
+    Section: Financial Analysis
+    Size:    2629x1387 px (242.0 KB)
+    Source:  UTHR FY2023 & FY2025 10-K, Q3 2026 10-Q; Base Case Balance Sheet [ASSUMPTION].
+
+13. chart_13_buybacks_and_diluted_shares.png
+    Title:   Figure 13 - Share Repurchases & Diluted Share Count
+    Section: Financial Analysis
+    Size:    2616x1387 px (299.1 KB)
+    Source:  UTHR FY2025 10-K, Q3 2026 10-Q (Note 9), Oct 22, 2026 Form 8-K ($2B Auth); Base Case [ASSUMPTION].
+
+14. chart_14_bear_base_bull_revenue.png
+    Title:   Figure 14 - Bear / Base / Bull Revenue Trajectories
+    Section: Scenarios
+    Size:    2643x1387 px (273.3 KB)
+    Source:  UTHR_Financial_Model_2026-11-30.xlsx (Revenue Model & Scenarios tabs) [ASSUMPTION].
+
+15. chart_15_tam_patient_expansion.png
+    Title:   Figure 15 - U.S. Addressable Patient Population Expansion
+    Section: Industry & Market
+    Size:    2615x1358 px (189.9 KB)
+    Source:  UTHR FY2025 Form 10-K (Item 1) & Q3 2026 Form 10-Q (pp. 28-30); PAH midpoint estimate [ASSUMPTION].
+
+16. chart_16_competitive_positioning_matrix.png
+    Title:   Figure 16 - Cardiopulmonary & IPF Competitive Positioning Matrix
+    Section: Competitive Landscape
+    Size:    2557x1730 px (258.0 KB)
+    Source:  Internal qualitative competitive assessment based on UTHR FY2025 10-K, Q3 2026 10-Q, and competitor disclosures [ASSUMPTION].
+
+17. chart_17_clinical_pipeline_catalysts.png
+    Title:   Figure 17 - Cardiopulmonary & Organ Manufacturing Pipeline Status
+    Section: Products & Pipeline
+    Size:    3047x1445 px (277.4 KB)
+    Source:  UTHR Q3 2026 Form 10-Q (pp. 28-32, filed 2026-11-04). *Ralinepag subject to ScinoPharm cGMP OAI review.
+
+18. chart_18_distributor_and_ownership.png
+    Title:   Figure 18 - Distributor Concentration & Beneficial Ownership
+    Section: Company 101 & Governance
+    Size:    2670x1345 px (230.9 KB)
+    Source:  UTHR FY2025 Form 10-K (Note 13) & 2026 DEF 14A Proxy Statement (as of April 10, 2026).
+
+19. chart_19_diluted_eps_trajectory.png
+    Title:   Figure 19 - GAAP Diluted EPS Trajectory (FY2022A-FY2031E)
+    Section: Financial Analysis
+    Size:    2615x1387 px (221.1 KB)
+    Source:  UTHR SEC Filings; Base Case Income Statement [ASSUMPTION]. SBC strictly expensed.
+
+20. chart_28_dcf_sensitivity_heatmap.png
+    Title:   Figure 20 - DCF 5x5 Sensitivity Heatmap (WACC vs. Terminal Growth)
+    Section: Valuation Analysis
+    Size:    2290x1531 px (275.4 KB)
+    Source:  UTHR_Financial_Model_2026-11-30.xlsx (DCF tab, live SUMPRODUCT 5x5 grid); color pivot at spot $597.72 [ASSUMPTION].
+
+21. chart_29_dcf_value_bridge_waterfall.png
+    Title:   Figure 21 - DCF Enterprise-to-Equity Value Bridge Waterfall
+    Section: Valuation Analysis
+    Size:    2713x1445 px (214.1 KB)
+    Source:  UTHR_Financial_Model_2026-11-30.xlsx (DCF tab); Q3 2026 10-Q cash & shares [ASSUMPTION].
+
+22. chart_30_comps_margin_vs_multiple_scatter.png
+    Title:   Figure 22 - Comps Scatter: EBITDA Margin vs. EV/EBITDA
+    Section: Valuation Analysis
+    Size:    2557x1445 px (217.9 KB)
+    Source:  UTHR_Financial_Model_2026-11-30.xlsx (Comparable Companies tab); Yahoo Finance 2026-11-27 close.
+
+23. chart_31_peer_multiples_comparison.png
+    Title:   Figure 23 - Peer Valuation Multiples Comparison
+    Section: Valuation Analysis
+    Size:    2673x1416 px (195.5 KB)
+    Source:  UTHR_Financial_Model_2026-11-30.xlsx (Comparable Companies tab); Yahoo Finance 2026-11-27 close.
+
+24. chart_32_valuation_football_field.png
+    Title:   Figure 24 - Valuation Football Field Summary
+    Section: Valuation Analysis
+    Size:    2797x1532 px (300.4 KB)
+    Source:  UTHR_Financial_Model_2026-11-30.xlsx (Valuation Summary, DCF, Comps, Scenarios); Yahoo Finance 2026-11-27.
+
+==========================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Acquisition / SaaS Cohort Retention (chart_19/20): Not applicable; UTHR is a specialty rare-disease biopharma selling via two specialty pharmacy distributors (Accredo 51%, CVS Specialty 36%) and does not disclose patient-cohort LTV/CAC.
+- Debt Maturity Schedule (chart_26): Not applicable; UTHR carries $0.0M total gross debt as of Q3 2026 (its $2.5B 2025 Credit Agreement extended to April 2031 is completely undrawn).
+- Precedent M&A Transactions Chart: Omitted as standalone chart; M&A is not an active thesis catalyst under UTHR's Delaware PBC structure.

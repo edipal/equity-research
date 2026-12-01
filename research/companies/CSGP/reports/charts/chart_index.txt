@@ -1,0 +1,124 @@
+COSTAR GROUP, INC. (NASDAQ: CSGP) — INSTITUTIONAL CHART INDEX
+Report Date: 2026-11-30 | Market Close Valuation Date: 2026-11-27 | Resolution: 300 DPI PNG
+Total Charts Generated: 22 (Includes ALL 4 Core Priority Charts: chart_03, chart_04, chart_28, chart_32)
+==============================================================================================================
+
+Figure  1 | chart_01_stock_price_performance.png
+          Title:   CSGP 24-Month Stock Price vs. S&P 500
+          Section: Page 1 Summary | Size: 2606x1360 (342KB)
+          Source:  yfinance market data through Market Close Nov 27, 2026 ($34.92); SEC Form 8-K catalyst dates.
+
+Figure  2 | chart_02_revenue_and_growth.png
+          Title:   Consolidated Revenue & YoY Growth
+          Section: Financial Performance | Size: 2669x1418 (271KB)
+          Source:  CSGP FY2023 & FY2025 10-K, Q3 2026 10-Q, internal Base Case draft model [ASSUMPTION].
+
+Figure  3 | chart_03_revenue_by_product_stacked_area.png
+          Title:   Revenue by Product / Segment (Stacked Area)
+          Section: Financial Performance | Size: 2669x1477 (234KB)
+          Source:  CSGP FY2025 10-K Note 3, Q3 2026 10-Q Note 3 (recast segments), internal draft model [ASSUMPTION].
+
+Figure  4 | chart_04_revenue_by_geography_stacked_bar.png
+          Title:   Revenue by Geography (Stacked Bar)
+          Section: Financial Performance | Size: 2691x1477 (202KB)
+          Source:  CSGP FY2025 10-K Note 3, Q3 2026 10-Q Note 3 (Domain & OTM expansion), internal draft model [ASSUMPTION].
+
+Figure  5 | chart_05_segment_adj_ebitda_inflection.png
+          Title:   CRE vs. Residential Adjusted EBITDA Inflection
+          Section: Investment Thesis | Size: 2739x1478 (215KB)
+          Source:  CSGP FY2025 10-K Note 13, Q3 2026 10-Q Segment Note, internal Base Case draft model [ASSUMPTION].
+
+Figure  6 | chart_06_quarterly_inflection_2025_2026.png
+          Title:   Quarterly Revenue & EBITDA Inflection
+          Section: Financial Performance | Size: 2668x1418 (206KB)
+          Source:  CSGP Q3 2026 Earnings Release (Form 8-K, Oct 27, 2026); *Q4 26E reflects management guidance midpoint.
+
+Figure  7 | chart_07_strategic_ma_capital_deployment.png
+          Title:   2025-2026 Strategic Capital Deployment
+          Section: Company 101 / M&A | Size: 2669x1360 (198KB)
+          Source:  CSGP FY2025 10-K Note 4, Q3 2026 10-Q Notes 4, 13 & 15, Oct 27, 2026 Form 8-K.
+
+Figure  8 | chart_08_gross_margin_trajectory.png
+          Title:   Gross Profit & Gross Margin Trajectory
+          Section: Financial Performance | Size: 2669x1360 (253KB)
+          Source:  CSGP SEC 10-K/10-Q filings (incl. acquired intangible amortization in COGS); Base Case [ASSUMPTION].
+
+Figure  9 | chart_09_opex_intensity_homes_taper.png
+          Title:   OpEx Intensity & Homes.com S&M Taper
+          Section: Financial Performance | Size: 2683x1418 (311KB)
+          Source:  CSGP FY2023 & FY2025 10-K, Q3 2026 10-Q, internal Base Case draft model [ASSUMPTION].
+
+Figure 10 | chart_10_ebit_and_ebitda_margins.png
+          Title:   GAAP vs. Non-GAAP Margin Expansion
+          Section: Financial Performance | Size: 2791x1419 (334KB)
+          Source:  CSGP SEC filings & Base Case draft model (GAAP and Non-GAAP explicitly separated) [ASSUMPTION].
+
+Figure 11 | chart_11_eps_gaap_vs_adjusted.png
+          Title:   GAAP vs. Non-GAAP Diluted EPS
+          Section: Financial Performance | Size: 2762x1361 (203KB)
+          Source:  CSGP SEC filings & Base Case draft model (26% Non-GAAP statutory tax rate per Q3 2026 guidance) [ASSUMPTION].
+
+Figure 12 | chart_12_fcf_and_capex_stepdown.png
+          Title:   CFO, CapEx Step-Down & Economic FCF
+          Section: Financial Performance | Size: 2821x1448 (273KB)
+          Source:  CSGP FY2023 & FY2025 10-K, Q3 2026 10-Q (Richmond opened Jul 6, 2026), Base Case model [ASSUMPTION].
+
+Figure 13 | chart_13_balance_sheet_cash_vs_debt.png
+          Title:   Cash vs. Gross Debt Trajectory
+          Section: Balance Sheet & Credit | Size: 2685x1390 (204KB)
+          Source:  CSGP FY2023 & FY2025 10-K, Q3 2026 10-Q, Base Case closed-asset forecast [ASSUMPTION].
+
+Figure 14 | chart_14_scenario_revenue_ebitda.png
+          Title:   Bear / Base / Bull Scenario Comparison
+          Section: Scenario Analysis | Size: 3030x1448 (358KB)
+          Source:  CSGP_Financial_Model_2026-11-30.xlsx (Scenarios tab; Case 1/2/3 live toggle) [ASSUMPTION].
+
+Figure 15 | chart_15_tam_addressable_market.png
+          Title:   Addressable Market (SAM) & Penetration
+          Section: Market Opportunity | Size: 2881x1390 (273KB)
+          Source:  U.S. Census Bureau, CSGP Form 8-K (May/Oct 2026), internal SAM estimates [ASSUMPTION].
+
+Figure 16 | chart_16_competitive_positioning_matrix.png
+          Title:   Competitive Profitability Positioning Map
+          Section: Competitive Landscape | Size: 2669x1478 (198KB)
+          Source:  yfinance live peer financials (Nov 2026) & CSGP Base Case draft model [ASSUMPTION].
+
+Figure 17 | chart_27_ownership_governance_mix.png
+          Title:   Ownership Structure & Board Independence
+          Section: Management & Governance | Size: 2765x1358 (246KB)
+          Source:  CSGP 2026 DEF 14A (Apr 30, 2026), Forms 8-K (Apr 7, 2025 & Mar 16, 2026).
+
+Figure 18 | chart_28_dcf_sensitivity_heatmap.png
+          Title:   DCF Sensitivity 2-Way Heatmap (WACC x g)
+          Section: Valuation Analysis | Size: 2334x1536 (263KB)
+          Source:  CSGP_Financial_Model_2026-11-30.xlsx (DCF tab live SUMPRODUCT grid; center cell $40.38 vs. $34.92 close).
+
+Figure 19 | chart_29_dcf_value_bridge_waterfall.png
+          Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+          Section: Valuation Analysis | Size: 2729x1417 (185KB)
+          Source:  CSGP_Financial_Model_2026-11-30.xlsx (DCF tab; WACC 8.73%, g 2.75%, EOY discounting, 403.49M TSM shares).
+
+Figure 20 | chart_30_comps_margin_vs_multiple.png
+          Title:   Peer Multiples Comparison (EV/EBITDA & EV/Rev)
+          Section: Valuation Analysis | Size: 3090x1538 (253KB)
+          Source:  yfinance live peer multiples (USD-normalized, Nov 2026) & CSGP Base Case FY27E model.
+
+Figure 21 | chart_31_sotp_value_breakdown.png
+          Title:   Sum-of-the-Parts Valuation & Stub Mispricing
+          Section: Valuation Analysis | Size: 2692x1419 (267KB)
+          Source:  CSGP_Financial_Model_2026-11-30.xlsx (SOTP Valuation tab); FY25 10-K & Q3 26 10-Q Note 4.
+
+Figure 22 | chart_32_valuation_football_field.png
+          Title:   Valuation Football Field
+          Section: Valuation Analysis | Size: 2848x1535 (336KB)
+          Source:  CSGP_Financial_Model_2026-11-30.xlsx (Valuation Summary tab); yfinance 52W range ($25.89–$70.57).
+
+==============================================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_09 (Customer Concentration / Cohort Retention): CSGP discloses no single customer >10% and ceased
+  reporting granular quarterly renewal rates after Q4 2025 segment reorganization (Zonda 104% NDR cited in prose).
+- chart_17 (Granular Market Share Pie): Exact third-party market shares across fragmented CRE/residential
+  sub-markets are not disclosed in primary SEC filings; omitted rather than fabricated.
+- chart_19 / chart_20 (SaaS Customer Acquisition Cost / LTV:CAC Cohorts): Not disclosed in CSGP 10-K/10-Q filings.
+- chart_26 (Multi-Tranche Debt Maturity Ladder): CSGP has a single $1.0B Senior Note maturing July 15, 2030
+  and an undrawn $1.1B revolver maturing May 24, 2029 (covered in text & chart_13 liquidity chart).

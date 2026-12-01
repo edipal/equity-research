@@ -1,0 +1,35 @@
+PROSUS N.V. (PRX.AS / PROSY) — CHART INDEX (300 DPI PNGs)
+Generated from: PROSY_Financial_Model_2026-11-30.xlsx & verified market CSVs (Anchor: 2026-11-27)
+Total Charts Generated: 25
+==========================================================================================
+
+01. chart_01_stock_performance_benchmark.png | Figure 1 — 2-Year Stock Performance vs. Tencent & Benchmarks | Section: Page 1 Summary | Source: yfinance (Nov 27, 2026) | 2882x1451px (431 KB)
+02. chart_02_revenue_and_growth.png | Figure 2 — Consolidated Revenue & YoY Growth | Section: Financial Analysis | Source: PROSY Model / Filings | 2750x1451px (282 KB)
+03. chart_03_revenue_by_product_stacked_area.png | Figure 3 — Revenue by Subsidiary (Stacked Area) | Section: Financial Analysis | Source: Revenue Model Tab | 2839x1511px (275 KB)
+04. chart_04_revenue_by_geography_stacked_bar.png | Figure 4 — Revenue by Geography (Stacked Bar) | Section: Financial Analysis | Source: Revenue Model Tab | 2747x1511px (194 KB)
+05. chart_05_sotp_gav_composition.png | Figure 5 — GAV Composition & Structural Discount | Section: Company 101 / Thesis | Source: SOTP NAV Tab | 2801x1423px (266 KB)
+06. chart_06_historical_milestones_timeline.png | Figure 6 — Corporate & Strategic Milestones Timeline | Section: Company History | Source: Prosus IR Filings | 2774x1213px (193 KB)
+07. chart_07_regional_ecosystem_scale.png | Figure 7 — Subsidiary Revenue Scale & FY28E Margins | Section: Products & Ecosystems | Source: Revenue Model Tab | 2746x1451px (248 KB)
+08. chart_08_segment_aebitda_evolution.png | Figure 8 — Segment & Group aEBITDA Contribution | Section: Financial Analysis | Source: Revenue Model Tab | 2747x1511px (234 KB)
+09. chart_09_listed_portfolio_mtm.png | Figure 9 — Non-Tencent Listed & Unlisted Portfolio | Section: Company 101 / SOTP | Source: SOTP NAV Tab | 2846x1450px (252 KB)
+10. chart_10_gross_margin_progression.png | Figure 10 — Gross Profit & Gross Margin Progression | Section: Financial Analysis | Source: Income Statement Tab | 2688x1392px (237 KB)
+11. chart_11_ebit_ebitda_margins.png | Figure 11 — IFRS EBIT, IFRS EBITDA & Non-IFRS aEBITDA Margins | Section: Financial Analysis | Source: Income Statement Tab | 2845x1390px (290 KB)
+12. chart_12_free_cash_flow_bridge.png | Figure 12 — Total IFRS FCF vs. Ex-Tencent Operating FCF | Section: Financial Analysis | Source: Cash Flow Statement Tab | 2755x1451px (225 KB)
+13. chart_13_sbc_and_opex_leverage.png | Figure 13 — Cost Structure, Operating Leverage & SBC % | Section: Projection Assumptions | Source: Income Statement Tab | 2688x1421px (189 KB)
+14. chart_14_scenario_revenue_ebit.png | Figure 14 — Bear / Base / Bull Outcomes | Section: Scenario Analysis | Source: Scenarios & Valuation Tabs | 2806x1423px (269 KB)
+15. chart_15_ecosystem_tam_opportunity.png | Figure 15 — Regional Ecosystem TAM (2026E–2030E) | Section: Market Opportunity | Source: Task 1 Research Doc | 2898x1391px (233 KB)
+16. chart_16_competitive_positioning_matrix.png | Figure 16 — Competitive Growth vs. Margin Positioning | Section: Competitive Landscape | Source: Comparable Companies Tab | 2736x1510px (251 KB)
+17. chart_17_ifood_jet_olx_inflection.png | Figure 17 — Ecosystem Execution KPIs (OLX, Despegar, iFood) | Section: Customers & GTM | Source: HY27 Presentation | 3004x1270px (220 KB)
+18. chart_18_buyback_nav_accretion.png | Figure 18 — Open-Ended Buyback & Share Count Shrinkage | Section: Capital Allocation | Source: IS & CF Tabs | 2921x1420px (282 KB)
+19. chart_19_debt_maturity_ladder.png | Figure 19 — Debt Maturity Ladder (FY26 AR Note 30) | Section: Balance Sheet & Credit | Source: FY26 AR Note 30 | 2954x1362px (200 KB)
+20. chart_20_cash_and_net_debt_trajectory.png | Figure 20 — Cash, Gross Debt & Net Debt Trajectory | Section: Balance Sheet & Credit | Source: Balance Sheet Tab | 2773x1421px (214 KB)
+21. chart_28_dcf_sensitivity_heatmap.png | Figure 21 — DCF 5×5 Sensitivity Heatmap (WACC × g) | Section: Valuation Analysis | Source: DCF Tab | 2469x1570px (253 KB)
+22. chart_29_sotp_nav_waterfall.png | Figure 22 — SOTP NAV Bridge Waterfall ($/ADR) | Section: Valuation Analysis | Source: SOTP NAV & DCF Tabs | 2866x1510px (215 KB)
+23. chart_30_tencent_vs_discount_heatmap.png | Figure 23 — SOTP Sensitivity (Tencent × HoldCo Discount) | Section: Valuation Analysis | Source: SOTP NAV Tab | 2367x1570px (248 KB)
+24. chart_31_peer_multiples_comparison.png | Figure 24 — Global Peer Valuation Multiples | Section: Comparable Companies | Source: Comparable Companies Tab | 2866x1482px (325 KB)
+25. chart_32_valuation_football_field.png | Figure 25 — Valuation Football Field | Section: Valuation Summary | Source: Valuation Summary Tab | 3059x1569px (314 KB)
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention & LTV/CAC Time-Series: Omitted because Prosus IFRS filings do not disclose multi-year customer cohort tables across consolidated subsidiaries.
+- Historical Multi-Year Street Consensus Target Distribution: Omitted because Bloomberg/FactSet historical consensus feeds are not connected; Prosus IR 18-analyst unlisted NAV consensus is integrated directly in SOTP NAV.
+- Precedent M&A Transaction Scatter: Omitted as primary valuation visual because Naspers ~72% voting control precludes unsolicited takeover (0% M&A weight).

@@ -1,0 +1,34 @@
+FACTSET RESEARCH SYSTEMS INC. (NYSE: FDS) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+========================================================================================
+Total Generated Charts: 22
+
+GENERATED CHARTS:
+  01. chart_01_stock_price_vs_sp500.png              | Page 1 Summary             | 2430x1477 (313 KB) | Yahoo Finance daily closing prices through 2026-11-27
+  02. chart_02_revenue_and_growth.png                | Financial Analysis         | 2609x1419 (275 KB) | Income Statement tab (FY22A-FY31E)
+  03. chart_03_revenue_by_product_stacked_area.png   | Financial Analysis (CORE)  | 2609x1448 (217 KB) | Revenue Model tab (Workflow Solution Mix)
+  04. chart_04_revenue_by_geography_stacked_bar.png  | Financial Analysis (CORE)  | 2609x1448 (192 KB) | Revenue Model tab (Note 16 GAAP Segments)
+  05. chart_05_organic_asv_and_growth.png            | Company & KPIs             | 2609x1390 (230 KB) | Revenue Model tab (ASV & Organic ASV Growth)
+  06. chart_06_clients_and_users_growth.png          | Company & KPIs             | 2608x1390 (218 KB) | Revenue Model tab (Clients & Users)
+  07. chart_07_asv_per_client_and_retention.png      | Company & KPIs             | 2609x1361 (215 KB) | Revenue Model tab (ASV/Client & Retention)
+  08. chart_08_segment_operating_margins.png         | Company 101                | 2575x1361 (180 KB) | FY2026 10-K Note 16 Segment Operating Income
+  09. chart_09_geographic_country_mix.png            | Financial Analysis         | 2609x1361 (148 KB) | Revenue Model tab (Country Geographic Disaggregation)
+  10. chart_10_gross_and_operating_margins.png       | Financial Analysis         | 2574x1419 (288 KB) | Income Statement tab (Gross, GAAP EBIT, Adj EBIT Margins)
+  11. chart_11_ebitda_and_margin.png                 | Financial Analysis         | 2609x1390 (279 KB) | Income Statement tab (GAAP Operating EBITDA)
+  12. chart_12_fcf_and_conversion.png                | Financial Analysis         | 2609x1419 (234 KB) | Cash Flow Statement tab (CFO & Levered FCF)
+  13. chart_13_gaap_vs_adj_eps_bridge.png            | Financial Analysis         | 2609x1390 (242 KB) | Income Statement tab (GAAP & Adjusted EPS)
+  14. chart_14_bear_base_bull_revenue.png            | Scenario Analysis          | 2549x1390 (273 KB) | Scenarios tab (Bear/Base/Bull Revenue)
+  15. chart_15_capital_allocation_and_buybacks.png   | Financial Analysis         | 2608x1390 (237 KB) | Cash Flow & Income Statement tabs (Capital Returns & Share Count)
+  16. chart_16_leverage_and_debt_maturity.png        | Financial Analysis         | 2713x1390 (308 KB) | Balance Sheet tab & Note 10 Debt Schedule
+  17. chart_17_sbc_and_capex_intensity.png           | Financial Analysis         | 2653x1361 (265 KB) | Income Statement & Cash Flow tabs (D&A, CapEx, SBC)
+  18. chart_28_dcf_sensitivity_heatmap.png           | Valuation Analysis (CORE)  | 2223x1536 (260 KB) | DCF tab (Live 5x5 Perpetuity Sensitivity)
+  19. chart_29_dcf_value_bridge_waterfall.png        | Valuation Analysis         | 2669x1419 (198 KB) | DCF tab (Enterprise-to-Equity Value Bridge)
+  20. chart_30_comps_margin_vs_multiple.png          | Valuation Analysis         | 2550x1448 (233 KB) | Comparable Companies tab (Margin vs Multiple Scatter)
+  21. chart_31_peer_multiples_comparison.png         | Valuation Analysis         | 2786x1537 (228 KB) | Comparable Companies tab (Peer Multiples Bar)
+  22. chart_32_valuation_football_field.png          | Valuation Analysis (CORE)  | 2763x1506 (277 KB) | Valuation Summary tab (Football Field)
+
+OMITTED OPTIONAL CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+  - Customer Cohort Retention Curves / CAC Payback: Not disclosed in FactSet SEC Form 10-K filings.
+  - Precedent M&A Transactions Multiple Bar: Omitted as standalone valuation assigns 0% weight to M&A takeout.
+  - Historical 10-Year Forward P/E Band / Street Consensus Target Distribution: Paid institutional feed (Bloomberg/FactSet Consensus) unavailable without external subscription.

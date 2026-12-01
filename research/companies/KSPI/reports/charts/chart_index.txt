@@ -1,0 +1,54 @@
+KSPI INITIATING COVERAGE — INSTITUTIONAL CHART INDEX (300 DPI PNGs)
+Generated: 2026-11-30 | Market Anchor: 2026-11-27 | Total Charts: 22
+==========================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png | [Page 1 Summary] | 2822x1448px (507.6 KB)
+          Stock Price Performance vs. Benchmarks | Source: yfinance daily closing prices (2024-01-19 to 2026-11-27).
+Figure 02 | chart_02_revenue_growth.png | [Financial Analysis] | 2668x1448px (260.3 KB)
+          Consolidated Revenue & YoY Growth | Source: KSPI FY2025 Form 20-F (filed 2026-03-16), 9M 2026 Form 6-K, internal draft model [ASSUMPTION].
+Figure 03 | chart_03_revenue_by_product_stacked_area.png | [Financial Analysis] | 2669x1508px (230.0 KB)
+          Segment Revenue Stacked Area [PRIORITY] | Source: KSPI FY2025 Form 20-F Note 5, 9M 2026 Form 6-K Note 5, internal draft model [ASSUMPTION].
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png | [Financial Analysis] | 2711x1508px (201.7 KB)
+          Geographic Revenue Stacked Bar [PRIORITY] | Source: KSPI FY2025 Form 20-F Note 5, 9M 2026 Form 6-K Note 5, internal draft model [ASSUMPTION].
+Figure 05 | chart_05_superapp_penetration_funnel.png | [Company 101] | 2785x1388px (255.5 KB)
+          Consumer & Merchant Penetration Funnel | Source: KSPI FY2025 Form 20-F Item 4.B (as of December 31, 2025).
+Figure 06 | chart_06_fx_macro_kzt_try.png | [Industry & Macro] | 2757x1389px (324.1 KB)
+          USD/KZT & USD/TRY Exchange Rate Dynamics | Source: yfinance daily FX series KZT=X and TRY=X through 2026-11-27.
+Figure 07 | chart_07_payments_tpv_takerate.png | [Financial Analysis] | 2669x1389px (226.3 KB)
+          Payments TPV & Take Rate Evolution | Source: KSPI FY2025 Form 20-F Item 5.A, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+Figure 08 | chart_08_marketplace_gmv_takerate.png | [Financial Analysis] | 2669x1419px (239.5 KB)
+          Marketplace GMV & Take Rate | Source: KSPI FY2025 Form 20-F Item 5.A, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+Figure 09 | chart_09_fintech_loans_deposits_cof.png | [Financial Analysis] | 2668x1419px (238.2 KB)
+          Fintech Loans, Deposits & Funding Cost | Source: KSPI FY2025 Form 20-F, Q1-Q3 2026 Form 6-Ks (CoF peaked 14.9% in Q3 2026), internal draft model [ASSUMPTION].
+Figure 10 | chart_10_profitability_margins.png | [Financial Analysis] | 2784x1389px (306.0 KB)
+          Adjusted EBITDA & IFRS Net Margin Trajectory | Source: KSPI FY2025 Form 20-F, 9M 2026 Form 6-K, internal draft model [ASSUMPTION].
+Figure 11 | chart_11_ebitda_net_income_usd_eps.png | [Financial Analysis] | 2684x1418px (241.3 KB)
+          Attributable Net Income & USD Diluted EPS | Source: KSPI FY2025 Form 20-F, 9M 2026 Form 6-K, internal draft model (FX base -4.5%/yr) [ASSUMPTION].
+Figure 12 | chart_12_distributable_fcf_dividends.png | [Financial Analysis] | 2669x1419px (206.5 KB)
+          Distributable Equity CF & Shareholder Returns | Source: KSPI FY2025 Form 20-F, Q3 2026 Form 6-K, internal draft model [ASSUMPTION].
+Figure 13 | chart_13_credit_quality_npl_cor.png | [Financial Analysis] | 2669x1329px (208.1 KB)
+          Credit Quality: NPL Ratio & Cost of Risk | Source: KSPI FY2025 Form 20-F Note 12, 9M 2026 Form 6-K Note 11 (NPL 6.9%, coverage 74%), internal draft model [ASSUMPTION].
+Figure 14 | chart_14_scenario_revenue_eps_comparison.png | [Scenarios] | 2790x1418px (282.6 KB)
+          Bear/Base/Bull Revenue, EPS & Implied Prices | Source: KSPI_Financial_Model_2026-11-30.xlsx (Scenarios & Valuation Summary tabs) [ASSUMPTION].
+Figure 15 | chart_15_capital_adequacy_roe.png | [Financial Analysis] | 2668x1389px (249.4 KB)
+          Capital Adequacy & ROE Trajectory | Source: KSPI FY2025 Form 20-F, 9M 2026 Form 6-K Note 18 (Basel III 21.1%, NBRK 14.3%), internal draft model [ASSUMPTION].
+Figure 16 | chart_16_turkiye_engagement_gap.png | [Company 101 / TAM] | 2801x1310px (176.8 KB)
+          Türkiye Hepsiburada vs. Kazakhstan Engagement Gap | Source: KSPI Q4 & FY2025 Financial Results Form 6-K (filed 2026-03-02).
+Figure 17 | chart_17_ownership_structure.png | [Governance] | 2808x1329px (219.7 KB)
+          Shareholder Ownership Structure Evolution | Source: KSPI 9M 2026 Unaudited Interim Financial Information Form 6-K Note 1 (filed 2026-11-12).
+Figure 18 | chart_28_dcf_sensitivity_heatmap.png | [Valuation Analysis] | 2272x1567px (245.9 KB)
+          DCF Sensitivity 5x5 Heatmap (Ke x g) [PRIORITY] | Source: KSPI_Financial_Model_2026-11-30.xlsx (DCF tab live SUMPRODUCT grid; Base center = $154.77) [ASSUMPTION].
+Figure 19 | chart_29_fx_stress_sensitivity_heatmap.png | [Valuation Analysis] | 2577x1567px (257.4 KB)
+          FX Stress Sensitivity 5x5 Heatmap (Ke x KZT Depr.) | Source: KSPI_Financial_Model_2026-11-30.xlsx (DCF tab live FX stress grid; Base 4.5%/yr = $154.77) [ASSUMPTION].
+Figure 20 | chart_30_sotp_value_bridge.png | [Valuation Analysis] | 2729x1418px (195.4 KB)
+          Sum-of-the-Parts Valuation Bridge Waterfall | Source: KSPI_Financial_Model_2026-11-30.xlsx (SOTP tab) [ASSUMPTION].
+Figure 21 | chart_31_comps_roe_vs_pe_scatter.png | [Valuation Analysis] | 2669x1478px (250.2 KB)
+          Peer Comps ROE vs. LTM P/E Scatter | Source: yfinance peer quotes & LTM statements (USD-normalized, 2026-11-27); KSPI_Financial_Model_2026-11-30.xlsx.
+Figure 22 | chart_32_valuation_football_field.png | [Valuation Analysis] | 2825x1567px (293.9 KB)
+          Valuation Football Field Summary [PRIORITY] | Source: KSPI_Financial_Model_2026-11-30.xlsx (Valuation Summary tab), yfinance 52W range (2026-11-27) [ASSUMPTION].
+
+OMITTED CATALOG CHARTS (NO-FABRICATION DISCLOSURE):
+- Customer Cohort Retention / LTV-CAC Curves: Not disclosed in audited Form 20-F or Form 6-K filings.
+- Private Funding History / Pre-IPO Valuation Rounds: Not applicable (publicly listed since LSE 2020 / NASDAQ 2024).
+- Street Consensus Target Distribution: Omitted due to absence of licensed sell-side consensus feed (no fabrication).
+- Industrial Working Capital Cycle (DSO/DIO/DPO): Not meaningful for a Bank+Tech hybrid (replaced with Loan-to-Deposit, Cost of Funding & Capital Adequacy charts).

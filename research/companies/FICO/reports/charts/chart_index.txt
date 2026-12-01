@@ -1,0 +1,76 @@
+FAIR ISAAC CORPORATION (NYSE: FICO) — CHART INDEX (300 DPI PNGs)
+Report Date: 2026-11-30 (Market Close: 2026-11-27) | DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+================================================================================================
+Total Charts Generated: 22
+
+01. chart_01_stock_price_annotated.png
+    Title : 3-Year Share Price & 2025-2026 Regulatory Catalyst Timeline (Figure 1)
+    Source: yfinance (close 2026-11-27), FHFA, FICO SEC Filings
+02. chart_02_relative_performance_sp500.png
+    Title : 5-Year Indexed Price Performance: FICO vs. S&P 500
+    Source: yfinance (^GSPC & FICO, 5Y through 2026-11-27)
+03. chart_03_revenue_by_product_stacked_area.png
+    Title : CORE: Revenue by Product/Segment (Stacked Area, FY22A-FY31E)
+    Source: FICO FY2024/FY2026 10-K Note 9 & Analyst Model [ASSUMPTION]
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Title : CORE: Revenue by Geography (Stacked Bar, FY22A-FY31E)
+    Source: FICO FY2024/FY2026 10-K Note 9 & Analyst Model [ASSUMPTION]
+05. chart_05_scores_b2b_vs_b2c.png
+    Title : Scores Segment Breakdown: B2B vs. B2C Revenue & Growth
+    Source: FICO FY2024/FY2026 10-K & Analyst Model [ASSUMPTION]
+06. chart_06_software_platform_transition.png
+    Title : Software Segment Mix: FICO Platform vs. Non-Platform & Prof. Services
+    Source: FICO FY2026 10-K Note 9 & Analyst Model [ASSUMPTION]
+07. chart_07_platform_arr_and_dbnrr.png
+    Title : Quarterly FICO Platform ARR & DBNRR Inflection (Q1 FY25–Q4 FY26 Actuals)
+    Source: FICO FY2026 Form 10-K Item 7 (filed 2026-11-06)
+08. chart_08_segment_margin_comparison.png
+    Title : Segment Operating Income & Margins: Scores (90.2%) vs. Software (28.3%)
+    Source: FICO FY2026 Form 10-K Note 15 (filed 2026-11-06)
+09. chart_09_mortgage_score_pricing_ladder.png
+    Title : U.S. Mortgage Credit Score Pricing Dislocation: FICO vs. $1.00 VantageScore 4.0
+    Source: FICO Direct License & Preferred Releases (2025-2026), Equifax/TransUnion Statements
+10. chart_10_revenue_and_growth.png
+    Title : Consolidated Revenue ($M) & YoY Growth % (FY22A–FY31E)
+    Source: FICO SEC Filings & Analyst Model [ASSUMPTION]
+11. chart_11_profitability_margins.png
+    Title : GAAP Gross, EBITDA & EBIT Margins (SBC Expensed, FY22A–FY31E)
+    Source: FICO SEC Filings & Analyst Model [ASSUMPTION]
+12. chart_12_opex_structure.png
+    Title : Operating Cost Ratio Breakdown & Embedded SBC % (FY22A–FY31E)
+    Source: FICO SEC Filings & Analyst Model [ASSUMPTION]
+13. chart_13_eps_trajectory.png
+    Title : GAAP Diluted EPS ($/sh) & Share Count Contraction (FY22A–FY31E)
+    Source: FICO SEC Filings & Analyst Model [ASSUMPTION]
+14. chart_14_fcf_and_conversion.png
+    Title : Free Cash Flow ($M) & FCF Margin % (FY22A–FY31E)
+    Source: FICO SEC Filings & Analyst Model [ASSUMPTION]
+15. chart_15_capital_allocation_buybacks.png
+    Title : Capital Allocation: Share Repurchases vs. Net Debt Paydown/Issuance
+    Source: FICO SEC Filings & Analyst Model [ASSUMPTION]
+16. chart_16_debt_maturity_and_covenant.png
+    Title : Debt Maturity Wall ($5,285M) & Leverage Trajectory vs. Covenant Step-Down
+    Source: FICO FY2026 10-K Note 7 & Analyst Model [ASSUMPTION]
+17. chart_17_negative_equity_bridge.png
+    Title : Anatomy of Negative Stockholders' Equity (-$3,873M FY2026A)
+    Source: FICO FY2026 Form 10-K Consolidated Balance Sheet
+18. chart_18_scenario_revenue_ebitda.png
+    Title : Bear / Base / Bull Scenario Comparison: Revenue & GAAP EBITDA (FY26A–FY31E)
+    Source: Analyst Integrated 3-Statement Model (Cases 1, 2, 3) [ASSUMPTION]
+19. chart_19_peer_ev_ebitda_vs_margin.png
+    Title : Peer Benchmarking Scatter: EV/EBITDA vs. EBITDA Margin %
+    Source: yfinance (2026-11-30) & FICO FY2026 Form 10-K
+20. chart_20_peer_multiples_bar.png
+    Title : Peer Valuation Multiples: EV/LTM EBITDA & NTM P/E
+    Source: yfinance (2026-11-30) & Analyst Model
+21. chart_28_dcf_sensitivity_heatmap.png
+    Title : CORE: Dual 5×5 DCF Sensitivity Heatmaps (WACC × g & WACC × Exit Multiple)
+    Source: FICO_Financial_Model_2026-11-30.xlsx (DCF Tab, Live SUMPRODUCT Grids)
+22. chart_32_valuation_football_field.png
+    Title : CORE: Valuation Football Field ($805.00 12M Target vs. $708.57 Current)
+    Source: FICO_Financial_Model_2026-11-30.xlsx (Valuation Summary) & yfinance
+
+Omitted Optional Charts (No-Fabrication Compliance):
+- Private funding / venture round charts: Omitted (FICO has been publicly traded since 1987).
+- Customer cohort LTV/CAC & B2B vertical sub-splits (Auto vs. Card vs. Mortgage exact $): Omitted because FICO 10-K Note 9 disaggregates Scores solely into B2B vs. B2C.
+- Precedent M&A transactions chart: Omitted (0% weight; M&A is not an active catalyst).

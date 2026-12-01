@@ -1,0 +1,35 @@
+GARTNER, INC. (NYSE: IT) — CHART INDEX (TASK 4)
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY (NOT INVESTMENT ADVICE)
+Total Generated Charts: 23
+================================================================================
+
+01. chart_01_stock_price_performance.png (291.1 KB) | Section: Page 1 Summary | Source: Yahoo Finance daily closes (2024-11-27 to 2026-11-27)
+02. chart_02_revenue_and_growth.png (255.5 KB) | Section: Financial Analysis | Source: Income Statement tab (FY2022A-FY2030E)
+03. chart_03_revenue_by_product_stacked_area.png (205.5 KB) | Section: Financial Analysis (Core) | Source: Revenue Model tab (Segments FY2022A-FY2030E)
+04. chart_04_revenue_by_geography_stacked_bar.png (215.6 KB) | Section: Financial Analysis (Core) | Source: Revenue Model tab (Geography FY2022A-FY2030E)
+05. chart_05_contract_value_gts_gbs.png (207.9 KB) | Section: Company 101 / KPIs | Source: Revenue Model tab CV schedule (FY2022A-FY2030E)
+06. chart_06_retention_wallet_client.png (238.8 KB) | Section: Company 101 / KPIs | Source: FY23-FY25 10-K & Q3 2026 10-Q MD&A
+07. chart_07_segment_contribution_margins.png (192.4 KB) | Section: Company 101 / Segments | Source: FY2025 10-K Note 16 & Q3 2026 10-Q
+08. chart_08_deferred_revenue_float.png (203.5 KB) | Section: Financial Analysis | Source: Balance Sheet tab (Deferred Rev & NWC Float)
+09. chart_10_gross_margin_trajectory.png (215.9 KB) | Section: Financial Analysis | Source: Income Statement tab (Gross Profit & Margin)
+10. chart_11_ebitda_gaap_vs_nongaap.png (258.9 KB) | Section: Financial Analysis | Source: Income Statement tab (GAAP vs Non-GAAP EBITDA)
+11. chart_12_free_cash_flow_and_conversion.png (253.6 KB) | Section: Financial Analysis | Source: Cash Flow Statement tab (FCF & Margin)
+12. chart_13_share_buybacks_and_count.png (248.2 KB) | Section: Financial Analysis | Source: Cash Flow & Income Statement tabs (Buybacks & Shares)
+13. chart_14_scenario_revenue_ebitda.png (359.7 KB) | Section: Scenario Analysis | Source: Scenarios tab (Bear/Base/Bull FY2025A-FY2030E)
+14. chart_15_tam_sam_penetration.png (180.2 KB) | Section: Market Opportunity | Source: FY2025 10-K TAM & Analyst SAM estimates
+15. chart_16_competitive_positioning_matrix.png (216.0 KB) | Section: Competitive Landscape | Source: Comparable Companies tab (IT + 10 Peers)
+16. chart_25_net_debt_and_leverage.png (247.4 KB) | Section: Financial Analysis | Source: Balance Sheet tab (Cash, Debt, Net Leverage)
+17. chart_26_debt_maturity_schedule.png (203.9 KB) | Section: Financial Analysis | Source: Q3 2026 Form 10-Q Note 8 Debt Schedule
+18. chart_27_ownership_structure.png (171.8 KB) | Section: Company 101 / Governance | Source: 2026 DEF 14A Beneficial Ownership Table
+19. chart_28_dcf_sensitivity_heatmap.png (263.7 KB) | Section: Valuation (Core) | Source: DCF tab live 5x5 SUMPRODUCT sensitivity grid
+20. chart_29_dcf_value_bridge.png (177.4 KB) | Section: Valuation | Source: DCF tab Enterprise-to-Equity Value Bridge
+21. chart_30_comps_growth_vs_multiple.png (198.6 KB) | Section: Valuation | Source: Comparable Companies tab (Growth vs EV/EBITDA)
+22. chart_31_peer_multiples_comparison.png (215.9 KB) | Section: Valuation | Source: Comparable Companies tab (EV/EBITDA & Fwd P/E)
+23. chart_32_valuation_football_field.png (251.9 KB) | Section: Valuation (Core) | Source: Valuation Summary tab (Football Field)
+
+================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- chart_19 / chart_20 (Customer Cohort Curves / Granular CAC Payback): Omitted because Gartner does not disclose vintage cohort dollar-retention curves or standalone new-logo CAC in SEC Form 10-K/10-Q filings (aggregate GTS/GBS Client & Wallet Retention are charted in chart_06).
+- chart_23 (R&D Intensity): Omitted because Gartner reports product/research content development inside consolidated Cost of Services & Product Development rather than a separate GAAP R&D line.
+- chart_34 (10-Year Historical Multiple Band): Omitted because multi-year historical consensus NTM forward EBITDA estimates are not available via free public SEC/yfinance feeds without institutional MCP connectors.

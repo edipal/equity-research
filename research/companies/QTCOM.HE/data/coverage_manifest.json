@@ -1,0 +1,13 @@
+{
+  "ticker": "QTCOM.HE",
+  "company_name": "Qt Group Oyj",
+  "primary_listing": "QTCOM.HE",
+  "trading_currency": "EUR",
+  "reporting_currency": "EUR",
+  "fx_pair": "EURUSD=X",
+  "fx_quote_mode": "USD_PER_CCY",
+  "rf_benchmark": "Finnish 10Y Gov / German 10Y Bund",
+  "fiscal_year_end": "1231",
+  "valuation_date": "2026-11-27",
+  "report_date": "2026-11-30"
+}

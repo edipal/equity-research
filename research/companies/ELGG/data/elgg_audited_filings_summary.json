@@ -1,0 +1,105 @@
+{
+  "issuer": {
+    "name": "Elmos Semiconductor SE",
+    "watchlist_ticker": "ELGG",
+    "primary_ticker": "ELG.DE",
+    "exchange": "Frankfurt Stock Exchange (XETRA), Prime Standard",
+    "isin": "DE0005677108",
+    "wkn": "567710",
+    "indices": ["MDAX", "TecDAX", "DAXsubsector Semiconductors"],
+    "headquarters": "Werkstaettenstrasse 18, 51379 Leverkusen, Germany (Main operational site: Dortmund, Germany)",
+    "founded": 1984,
+    "ipo_date": "1999-10-11",
+    "accounting_standard": "IFRS (EU-endorsed)",
+    "currency": "EUR",
+    "units": "EUR millions (converted from audited EUR thousands)",
+    "fiscal_year_end": "December 31",
+    "latest_reported_period": "Q3 / 9M 2026 (ended 2026-09-30, published 2026-11-10)"
+  },
+  "market_anchor": {
+    "as_of_date": "2026-11-27",
+    "report_date": "2026-11-30",
+    "spot_price_eur": 108.20,
+    "week_52_low_eur": 88.20,
+    "week_52_high_eur": 206.00,
+    "share_capital_shares": 17160000,
+    "treasury_shares": 3747,
+    "diluted_shares_m": 17.156253,
+    "market_cap_eur_m": 1856.306575,
+    "gross_debt_eur_m": 98.758,
+    "cash_and_st_inv_eur_m": 126.460,
+    "lt_marketable_securities_eur_m": 15.172,
+    "total_liquid_assets_eur_m": 141.632,
+    "net_cash_eur_m": 42.874,
+    "enterprise_value_eur_m": 1813.432575,
+    "eur_usd_spot": 1.0972,
+    "german_10y_bund_yield": 0.0326,
+    "raw_beta_5y_dax": 1.7398,
+    "blume_beta_dax": 1.4932,
+    "yfinance_beta": 1.829
+  },
+  "annual_income_statement_eur_k": {
+    "FY2021": {"sales": 322091, "cogs": -177424, "gross_profit": 144667, "rd": -48661, "distribution": -16146, "admin": -19959, "operating_income_pre_other": 59900, "fx_net": 635, "other_op_inc": 4227, "other_op_exp": -4783, "ebit": 59980, "operating_ebit": 59980, "fin_inc": 451, "fin_exp": -1080, "ebt": 59351, "income_tax": -19463, "net_income_total": 39888, "net_income_parent": 39807, "nci_ni": 81, "eps_basic": 2.24, "eps_diluted": 2.24, "da": 31363, "sbc": 343, "dps": 0.65, "employees_avg": 1151},
+    "FY2022": {"sales": 447247, "cogs": -239710, "gross_profit": 207537, "rd": -55498, "distribution": -17857, "admin": -24152, "operating_income_pre_other": 110029, "fx_net": 3047, "other_op_inc": 3326, "other_op_exp": -6271, "ebit": 110131, "operating_ebit": 110131, "fin_inc": 804, "fin_exp": -2388, "ebt": 108547, "income_tax": -37251, "net_income_total": 71297, "net_income_parent": 71382, "nci_ni": -86, "eps_basic": 4.17, "eps_diluted": 4.17, "da": 43454, "sbc": 606, "dps": 0.75, "employees_avg": 1176},
+    "FY2023": {"sales": 575013, "cogs": -303698, "gross_profit": 271316, "rd": -68774, "distribution": -23000, "admin": -31480, "operating_income_pre_other": 148061, "fx_net": 1459, "other_op_inc": 4905, "other_op_exp": -3743, "ebit": 150682, "operating_ebit": 150682, "fin_inc": 1226, "fin_exp": -2890, "ebt": 149019, "income_tax": -49996, "net_income_total": 99023, "net_income_parent": 99148, "nci_ni": -125, "eps_basic": 5.79, "eps_diluted": 5.79, "da": 42270, "sbc": 908, "dps": 0.85, "employees_avg": 1282},
+    "FY2024": {"sales": 581105, "cogs": -326564, "gross_profit": 254541, "rd": -59059, "distribution": -24754, "admin": -32173, "operating_income_pre_other": 138555, "fx_net": 2418, "other_op_inc": 48766, "other_op_exp": -17105, "ebit": 172634, "operating_ebit": 145800, "fin_inc": 1102, "fin_exp": -3399, "ebt": 170337, "income_tax": -41677, "net_income_total": 128660, "net_income_parent": 128697, "nci_ni": -37, "eps_basic": 7.51, "eps_diluted": 7.51, "da": 37464, "sbc": 656, "dps": 1.00, "employees_avg": 1372, "notes": "Includes EUR 43,453k gain on sale of Dortmund wafer fab (Dortmund Semiconductor GmbH) to Littelfuse and EUR -14,400k restructuring program expenses; net special effects = +EUR 26.8M."},
+    "FY2025": {"sales": 582632, "cogs": -336207, "gross_profit": 246426, "rd": -62337, "distribution": -24612, "admin": -34173, "operating_income_pre_other": 125303, "fx_net": -8159, "other_op_inc": 15093, "other_op_exp": -5139, "ebit": 127099, "operating_ebit": 127099, "fin_inc": 2037, "fin_exp": -3416, "ebt": 125720, "income_tax": -24561, "net_income_total": 101158, "net_income_parent": 101116, "nci_ni": 42, "eps_basic": 5.88, "eps_diluted": 5.88, "da": 38715, "sbc": 1091, "dps": 1.50, "employees_avg": 1150, "wtd_avg_shares": 17185582}
+  },
+  "interim_2026_eur_k": {
+    "9M2025": {"sales": 413347, "cogs": -236959, "gross_profit": 176388, "rd": -48965, "distribution": -17866, "admin": -23858, "operating_income_pre_other": 85699, "fx_net": -8311, "other_op_inc": 11261, "other_op_exp": -1242, "ebit": 87408, "operating_ebit": 87408, "fin_inc": 1478, "fin_exp": -2663, "ebt": 86222, "income_tax": -16384, "net_income_total": 69838, "net_income_parent": 69747, "eps_diluted": 4.06, "da": 28108, "sbc": 748, "cfo": 94233, "capex_intangibles": -24652, "capex_ppe": -15132, "capex_ex_dev": 24000, "adj_fcf_reported": 54600, "adj_fcf_operating": 54600},
+    "9M2026": {"sales": 481152, "cogs": -261385, "gross_profit": 219766, "rd": -59336, "distribution": -18530, "admin": -36714, "operating_income_pre_other": 105186, "fx_net": 2318, "other_op_inc": 9993, "other_op_exp": -4273, "ebit": 113223, "operating_ebit": 116800, "fin_inc": 1805, "fin_exp": -2101, "ebt": 112928, "income_tax": -28865, "net_income_total": 84063, "net_income_parent": 84063, "eps_diluted": 4.90, "da": 32472, "sbc": 2147, "cfo": 87796, "capex_intangibles": -14795, "capex_ppe": -13280, "capex_ex_dev": 14100, "adj_fcf_reported": 60100, "adj_fcf_operating": 87800},
+    "Q3_2026": {"sales": 166668, "gross_profit": 77765, "rd": -19380, "ebit": 49497, "operating_ebit": 41000, "net_income_parent": 36771, "eps_diluted": 2.14, "da": 11038, "cfo": 34812, "capex_ex_dev": 5200, "adj_fcf_operating": 32300},
+    "LTM_9M2026": {"sales": 650437, "cogs": -360633, "gross_profit": 289804, "rd": -72708, "distribution": -25276, "admin": -47029, "operating_income_pre_other": 144790, "fx_net": 2470, "other_op_inc": 13825, "other_op_exp": -8170, "ebit": 152914, "operating_ebit": 156491, "ebt": 152426, "income_tax": -37042, "net_income_parent": 115432, "da": 43079, "ebitda": 195993, "cfo": 113516, "capex_total": 42012}
+  },
+  "regional_sales_eur_k": {
+    "FY2021": {"germany": 58235, "other_eu": 73952, "eu_total": 132187, "asia_pacific": 155834, "americas": 24081, "other": 9989, "total": 322091},
+    "FY2022": {"germany": 59267, "other_eu": 83962, "eu_total": 143229, "asia_pacific": 255484, "americas": 31739, "other": 16795, "total": 447247},
+    "FY2023": {"germany": 93178, "other_eu": 103978, "eu_total": 197156, "asia_pacific": 308886, "americas": 39555, "other": 29417, "total": 575013},
+    "FY2024": {"germany": 111470, "other_eu": 99210, "eu_total": 210680, "asia_pacific": 308252, "americas": 39090, "other": 23082, "total": 581105},
+    "FY2025": {"germany": 88223, "other_eu": 82953, "eu_total": 171176, "asia_pacific": 353737, "americas": 29163, "other": 28557, "total": 582632},
+    "9M2026_pct": {"eu_total": 0.291, "asia_pacific": 0.597, "americas": 0.048, "other": 0.064}
+  },
+  "product_segments_fy2025_and_2030e_cmd": {
+    "source": "Elmos Capital Markets Day 2026 & Q3 2026 Investor Presentation (Slide 2 & Slide 8)",
+    "FY2025_shares": {"ranging": 0.34, "motor_control": 0.22, "lighting": 0.20, "sensing": 0.14, "sdv_safety": 0.10},
+    "FY2030e_target_shares": {"ranging": 0.25, "motor_control": 0.22, "lighting": 0.20, "sensing": 0.18, "sdv_safety": 0.15},
+    "assp_vs_asic_fy2025": {"assp": 0.76, "asic": 0.24},
+    "industry_mix_fy2025": {"automotive": 0.94, "non_automotive": 0.06}
+  },
+  "cash_flow_annual_eur_k": {
+    "FY2021": {"cfo": 79601, "capex_intangibles": -9649, "capex_ppe": -59052, "capex_ex_dev": 60000, "cfi": -73604, "cff": -28717, "dividends": -9425, "buybacks": -40898, "adj_fcf": 11100, "op_adj_fcf": 11100},
+    "FY2022": {"cfo": 98641, "capex_intangibles": -11760, "capex_ppe": -72105, "capex_ex_dev": 73000, "cfi": -72614, "cff": -7451, "dividends": -11121, "buybacks": 0, "adj_fcf": 14900, "op_adj_fcf": 14900},
+    "FY2023": {"cfo": 102643, "capex_intangibles": -18179, "capex_ppe": -109014, "capex_ex_dev": 115100, "fab_sale_proceeds": 37200, "cfi": -73750, "cff": 22936, "dividends": -12839, "buybacks": 0, "adj_fcf": 12900, "op_adj_fcf": -24300},
+    "FY2024": {"cfo": 16268, "capex_intangibles": -33875, "capex_ppe": -33168, "capex_ex_dev": 44300, "fab_sale_proceeds": 55444, "cfi": -1108, "cff": -22562, "dividends": -14567, "buybacks": 0, "adj_fcf": 5100, "op_adj_fcf": -50300, "notes": "CFO depressed by EUR 123.0M income tax catch-up payments for FY21-FY23 profit surge."},
+    "FY2025": {"cfo": 119953, "capex_intangibles": -32951, "capex_ppe": -20730, "capex_ex_dev": 33600, "cap_dev_rd": 20200, "cfi": -51270, "cff": -37860, "dividends": -17168, "buybacks": 0, "nci_buyout": -6400, "adj_fcf": 66300, "op_adj_fcf": 66300}
+  },
+  "guidance_fy2026_and_2030_targets": {
+    "FY2026_guidance_confirmed_2026_11_10": {
+      "sales_growth": "12% +/- 2pp (EUR 640.9M - 664.2M; midpoint EUR 652.5M)",
+      "operating_ebit_margin": "23% - 26% of sales (midpoint 24.5%)",
+      "capex_ex_dev_pct_sales": "around 5% of sales",
+      "operating_adj_fcf_pct_sales": "19% +/- 2pp of sales",
+      "fx_assumption_eur_usd": 1.15
+    },
+    "FY2030_targets_cmd_2026": {
+      "sales_eur_m": 1000,
+      "gross_margin": 0.45,
+      "ebit_margin": 0.25,
+      "capex_ex_dev_pct_sales": 0.06,
+      "adj_fcf_margin": 0.17,
+      "effective_tax_rate": 0.21,
+      "working_capital_pct_sales": "<25%"
+    }
+  },
+  "primary_sources": [
+    {"title": "Elmos Semiconductor SE Annual Report 2025 (IFRS)", "date": "2026-03-19", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2026/elmos-gb-2025-e.pdf"},
+    {"title": "Elmos Semiconductor SE Annual Report 2024 (IFRS)", "date": "2025-03-20", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2025/elmos-gb-2024-e.pdf"},
+    {"title": "Elmos Semiconductor SE Annual Report 2023 (IFRS)", "date": "2024-03-14", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2024/elmos-gb-2023-e.pdf"},
+    {"title": "Elmos Semiconductor SE Annual Report 2022 (IFRS)", "date": "2023-03-16", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2023/elmos-gb-2022-e.pdf"},
+    {"title": "Elmos Semiconductor SE Quarterly Statement Q3 2026 (IFRS)", "date": "2026-11-10", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2026/20261110_q3_2026_e.pdf"},
+    {"title": "Elmos Semiconductor SE Half-Year Financial Report H1 2026", "date": "2026-08-04", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2026/20260804_q2_2026_e.pdf"},
+    {"title": "Elmos Semiconductor SE Investor Presentation Q3 2026", "date": "2026-11-10", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/finanzberichte/2026/20261110_investor_presentation.pdf"},
+    {"title": "Elmos Semiconductor SE Capital Markets Day 2026 Full Presentation", "date": "2026-02-24", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/capital_markets_day/2026/elmos_cmd_2026_full_presentation.pdf"},
+    {"title": "Elmos Semiconductor SE Remuneration Report 2025", "date": "2026-03-19", "url": "https://www.elmos.com/fileadmin/elmos-website/about-us/investor_relations/corporate_governance/verguetung/elmos_remuneration_report_2025.pdf"}
+  ]
+}

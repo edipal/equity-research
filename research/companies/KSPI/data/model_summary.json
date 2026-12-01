@@ -1,0 +1,195 @@
+{
+  "spot_price": 90.53,
+  "target_raw": 149.06,
+  "target_rounded": 149,
+  "implied_return_pct": 64.6,
+  "rating": "Buy",
+  "div_yield_pct": 10.0,
+  "total_return_pct": 74.6,
+  "diluted_shares_m": 190.76,
+  "market_cap_usd_m": 17269.8,
+  "fx_spot": 442.14,
+  "rf_pct": 4.94,
+  "beta": 1.05,
+  "erp_pct": 5.0,
+  "crp_pct": 3.1,
+  "ke_usd_pct": 13.29,
+  "ke_kzt_pct": 18.39,
+  "term_g_pct": 3.0,
+  "exit_pe": 8.5,
+  "dcf_pv_exp_m": 9947.8,
+  "dcf_tv_undisc_m": 34325.4,
+  "dcf_pv_tv_m": 19577.3,
+  "dcf_eq_val_m": 29525.1,
+  "dcf_tv_pct": 66.3,
+  "dcf_per_ads": 154.77,
+  "dcf_exit_per_ads": 146.53,
+  "dcf_implied_exit_pe": 8.7,
+  "dcf_low": 142.83,
+  "dcf_high": 169.25,
+  "sotp_low": 113.49,
+  "sotp_base": 146.2,
+  "sotp_high": 180.7,
+  "sotp_parts": [
+    {
+      "name": "Kazakhstan Payments Platform (Closed-Loop QR/B2B)",
+      "ni_kzt_m": 470628.5,
+      "ni_usd_m": 1018.6,
+      "val_usd_m": 9676.7,
+      "per_ads": 50.73
+    },
+    {
+      "name": "Kazakhstan Marketplace (e-Com, e-Grocery, Magnum Daily, Travel)",
+      "ni_kzt_m": 495455.0,
+      "ni_usd_m": 1072.3,
+      "val_usd_m": 12331.8,
+      "per_ads": 64.64
+    },
+    {
+      "name": "Kazakhstan Fintech (Kaspi Bank Consumer & SME Lending)",
+      "ni_kzt_m": 424949.9,
+      "ni_usd_m": 919.7,
+      "val_usd_m": 5978.3,
+      "per_ads": 31.34
+    },
+    {
+      "name": "Turkiye: 93.51% Hepsiburada (Live MCap) + 100% Hepsi Bank",
+      "ni_kzt_m": -18080.3,
+      "ni_usd_m": -39.1,
+      "val_usd_m": 1370,
+      "per_ads": 7.18
+    },
+    {
+      "name": "Less: Minorities & Holding-Company / FPI Discount (-5.0%)",
+      "ni_kzt_m": 0,
+      "ni_usd_m": 0,
+      "val_usd_m": -1467.8,
+      "per_ads": -7.69
+    },
+    {
+      "name": "Total SOTP Implied Equity Value (USD Millions)",
+      "ni_kzt_m": 1372953.1,
+      "ni_usd_m": 2971.5,
+      "val_usd_m": 27888.9,
+      "per_ads": 146.2
+    }
+  ],
+  "comps_low": 115.9,
+  "comps_base": 139.08,
+  "comps_high": 162.26,
+  "comps_med_ltm_pe": 16.03,
+  "comps_med_fwd_pe": 11.79,
+  "comps_med_pb": 1.88,
+  "comps_med_roe": 23.0,
+  "kspi_ltm_pe": 7.14,
+  "kspi_fwd_pe": 5.86,
+  "kspi_pb": 2.86,
+  "kspi_roe": 41.4,
+  "prob_wtd_ev": 148.09,
+  "sens_ke_g": {
+    "g_headers": [
+      2.0,
+      2.5,
+      3.0,
+      3.5,
+      4.0
+    ],
+    "ke_rows": [
+      12.29,
+      12.79,
+      13.29,
+      13.79,
+      14.29
+    ],
+    "matrix": [
+      [
+        159.09,
+        165.04,
+        171.63,
+        178.96,
+        187.19
+      ],
+      [
+        151.6,
+        156.91,
+        162.77,
+        169.25,
+        176.48
+      ],
+      [
+        144.78,
+        149.54,
+        154.77,
+        160.54,
+        166.92
+      ],
+      [
+        138.53,
+        142.83,
+        147.52,
+        152.68,
+        158.35
+      ],
+      [
+        132.8,
+        136.69,
+        140.92,
+        145.54,
+        150.62
+      ]
+    ]
+  },
+  "sens_ke_fx": {
+    "fx_headers": [
+      0,
+      2.5,
+      4.5,
+      6.5,
+      9.0
+    ],
+    "ke_rows": [
+      12.29,
+      12.79,
+      13.29,
+      13.79,
+      14.29
+    ],
+    "matrix": [
+      [
+        199.5,
+        183.29,
+        171.63,
+        160.99,
+        148.98
+      ],
+      [
+        188.97,
+        173.73,
+        162.77,
+        152.77,
+        141.46
+      ],
+      [
+        179.48,
+        165.11,
+        154.77,
+        145.34,
+        134.68
+      ],
+      [
+        170.87,
+        157.29,
+        147.52,
+        138.61,
+        128.53
+      ],
+      [
+        163.02,
+        150.17,
+        140.92,
+        132.48,
+        122.93
+      ]
+    ]
+  }
+}

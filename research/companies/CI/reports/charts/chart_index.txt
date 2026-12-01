@@ -1,0 +1,120 @@
+THE CIGNA GROUP (NYSE: CI) — INSTITUTIONAL CHART INDEX
+Date Stamp: 2026-11-30 | Market Data Anchor: 2026-11-27 ($272.12 Close)
+Total Charts Generated: 22 (All 300 DPI PNGs verified via Pillow)
+================================================================================================
+
+01. chart_01_stock_price_performance.png
+    Section: Page 1 / Executive Summary | Dimensions: 2724x1627 px (470.2 KB)
+    Title:   24M Relative Stock Price Performance (CI vs. XLV & S&P 500)
+    Source:  Yahoo Finance (2026-11-27)
+
+02. chart_02_revenue_growth_trajectory.png
+    Section: Financial Performance | Dimensions: 2729x1508 px (304.9 KB)
+    Title:   Consolidated GAAP Revenue & YoY Growth (FY2021A–FY2030E)
+    Source:  Income Statement tab
+
+03. chart_03_revenue_by_product_stacked_area.png
+    Section: Financial Performance (Core ⭐) | Dimensions: 2728x1567 px (258.5 KB)
+    Title:   Segment Revenue Mix Stacked Area (FY2023A–FY2030E)
+    Source:  Revenue Model tab
+
+04. chart_04_revenue_by_geography_stacked_bar.png
+    Section: Financial Performance (Core ⭐) | Dimensions: 2728x1508 px (231.8 KB)
+    Title:   Consolidated Revenue by Geography Stacked Bar (FY2021A–FY2030E)
+    Source:  Revenue Model tab
+
+05. chart_05_evernorth_profit_mix_shift.png
+    Section: Company 101 / Segment Deep Dive | Dimensions: 2729x1507 px (315.4 KB)
+    Title:   Evernorth Profit Mix Shift (PBS vs. Specialty & Care)
+    Source:  Income Statement tab
+
+06. chart_06_corporate_milestones_timeline.png
+    Section: Company 101 / History | Dimensions: 2970x1330 px (212.4 KB)
+    Title:   Corporate Transformation Milestones Timeline (2018–2026)
+    Source:  SEC 10-K / 8-K filings
+
+07. chart_07_cigna_healthcare_premium_mix.png
+    Section: Company 101 / Products | Dimensions: 2851x1537 px (214.2 KB)
+    Title:   Cigna Healthcare Revenue Mix Transformation (Post-HCSC & IFP Exit)
+    Source:  Revenue Model tab
+
+08. chart_08_medical_customer_aso_mix.png
+    Section: Customers & GTM | Dimensions: 2731x1477 px (254.6 KB)
+    Title:   Cigna Healthcare Medical Lives & ASO Self-Funded Mix
+    Source:  Revenue Model tab
+
+09. chart_09_cigna_healthcare_mcr_trend.png
+    Section: Financial Performance | Dimensions: 2672x1388 px (291.3 KB)
+    Title:   Cigna Healthcare MCR Trajectory (FY2021A–FY2030E)
+    Source:  Revenue Model tab
+
+10. chart_10_ebit_ebitda_margin_profile.png
+    Section: Financial Performance | Dimensions: 2672x1417 px (301.3 KB)
+    Title:   Consolidated GAAP EBIT & EBITDA Margin Trajectory
+    Source:  Income Statement tab
+
+11. chart_11_gaap_vs_adjusted_eps_bridge.png
+    Section: Financial Performance | Dimensions: 2788x1507 px (233.6 KB)
+    Title:   GAAP vs. Non-GAAP Adjusted Diluted EPS Bridge
+    Source:  Income Statement tab
+
+12. chart_12_fcf_and_cash_conversion.png
+    Section: Financial Performance | Dimensions: 2745x1507 px (227.1 KB)
+    Title:   Operating Cash Flow, CapEx & Levered Free Cash Flow
+    Source:  Cash Flow Statement tab
+
+13. chart_13_capital_return_and_share_shrink.png
+    Section: Financial Performance | Dimensions: 2743x1508 px (281.3 KB)
+    Title:   Capital Return & Diluted Share Count Contraction
+    Source:  CF & IS tabs
+
+14. chart_14_scenario_revenue_and_eps.png
+    Section: Scenario Analysis | Dimensions: 2668x1447 px (270.2 KB)
+    Title:   Bear / Base / Bull Adjusted Diluted EPS Trajectories
+    Source:  Scenarios tab
+
+15. chart_15_tam_addressable_market.png
+    Section: Market Opportunity (TAM) | Dimensions: 2628x1447 px (211.5 KB)
+    Title:   TAM / SAM vs. Cigna FY2025 Segment Scale
+    Source:  Task 1 & 10-K
+
+16. chart_16_statutory_vs_parent_cash.png
+    Section: Balance Sheet & EV Bridge | Dimensions: 2822x1447 px (190.8 KB)
+    Title:   Unrestricted Parent Cash vs. Regulated Statutory Float
+    Source:  Q3 2026 10-Q & 10-K Note 20
+
+17. chart_17_debt_maturity_and_leverage.png
+    Section: Financial Risk / Balance Sheet | Dimensions: 3017x1461 px (331.1 KB)
+    Title:   Senior Debt Maturity Ladder & Debt-to-Cap Ratio
+    Source:  Balance Sheet tab & 10-K Note 7
+
+18. chart_28_dcf_sensitivity_heatmap.png
+    Section: Valuation Analysis (Core ⭐) | Dimensions: 2327x1627 px (269.6 KB)
+    Title:   DCF 5×5 Sensitivity Heatmap (WACC × Terminal g)
+    Source:  DCF tab
+
+19. chart_29_dcf_value_bridge_waterfall.png
+    Section: Valuation Analysis | Dimensions: 2850x1507 px (190.3 KB)
+    Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+    Source:  DCF tab
+
+20. chart_30_comps_ebitda_margin_vs_multiple.png
+    Section: Comparable Companies | Dimensions: 2744x1567 px (218.9 KB)
+    Title:   Peer Scatter: EBITDA Margin vs. EV/EBITDA
+    Source:  Comparable Companies tab
+
+21. chart_31_peer_forward_pe_comparison.png
+    Section: Comparable Companies | Dimensions: 2755x1477 px (171.5 KB)
+    Title:   Forward P/E Peer Comparison Bar Chart
+    Source:  Comparable Companies tab
+
+22. chart_32_valuation_football_field.png
+    Section: Valuation Summary (Core ⭐) | Dimensions: 3131x1567 px (254.9 KB)
+    Title:   Valuation Football Field (6 Benchmarks + Spot & Target)
+    Source:  Valuation Summary tab
+
+================================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION):
+- Customer Acquisition / SaaS Cohort Retention / Unit Economics (chart_19, chart_20): Not disclosed by Cigna in 10-K/10-Q filings (enterprise B2B PBM & commercial health benefits model).
+- Precedent M&A Multiples Bar Chart: Omitted because M&A is assigned 0% weight given federal antitrust scrutiny in managed care/PBMs.
+- Historical Multiples Time Series (chart_34): Omitted to avoid unverified historical consensus EPS series outside live yfinance/SEC primary feeds.

@@ -1,0 +1,36 @@
+CROWN HOLDINGS, INC. (NYSE: CCK) — INSTITUTIONAL CHART INDEX (TASK 4)
+Generated: 2026-11-30 | Resolution: 300 DPI | Total Generated Charts: 25
+Primary Data Sources: CCK_Financial_Model_2026-11-30.xlsx (recalculated), SEC EDGAR 10-K/10-Q, Yahoo Finance (2026-11-30)
+==============================================================================================================
+
+chart_01_stock_price_performance.png | Section: Page 1 Summary | Title: CCK 24M Stock Price vs S&P 500 & Target | Source: Yahoo Finance (2026-11-30)
+chart_02_revenue_and_growth.png | Section: Financial Analysis | Title: Consolidated Net Sales & YoY Growth | Source: 10-Ks & Financial Model
+chart_03_revenue_by_product_stacked_area.png | Section: Financial Analysis (Core) | Title: Revenue by Operating Segment (Stacked Area) | Source: 10-K Note Z & Revenue Model
+chart_04_revenue_by_geography_stacked_bar.png | Section: Financial Analysis (Core) | Title: Revenue by Geography (Stacked Bar) | Source: 10-K Note Z & Revenue Model
+chart_05_product_mix_fy2025.png | Section: Company 101 | Title: FY2025 Net Sales by Major Product Line | Source: FY2025 10-K Note Z
+chart_06_segment_income_and_margins.png | Section: Financial Analysis | Title: Segment Income & Operating Margins | Source: 10-K Note Z & Financial Model
+chart_07_ebit_and_ebitda_margins.png | Section: Financial Analysis | Title: EBIT, GAAP EBITDA & Adjusted EBITDA Margins | Source: 10-Ks & Income Statement
+chart_08_capex_inflection_and_fcf.png | Section: Financial Analysis | Title: CapEx Inflection, CFO & Levered FCF | Source: 10-Ks & Cash Flow Statement
+chart_09_capital_allocation_buybacks.png | Section: Financial Analysis | Title: Capital Return & Share Repurchase Pivot | Source: 10-Ks & Cash Flow Statement
+chart_10_diluted_share_count_eps.png | Section: Financial Analysis | Title: Diluted Share Reduction & EPS Compounding | Source: 10-Ks & Income Statement
+chart_11_net_leverage_and_debt.png | Section: Financial Analysis | Title: Gross Debt, Net Debt & Net Leverage | Source: 10-Ks & Balance Sheet
+chart_12_debt_maturity_profile.png | Section: Financial Analysis | Title: Debt Maturity Profile (Q3 2026) | Source: Q3 2026 10-Q Note L
+chart_13_working_capital_cycle.png | Section: Financial Analysis | Title: Working Capital Cycle (DSO/DIO/DPO/CCC) | Source: 10-Ks & Balance Sheet
+chart_14_scenarios_revenue_ebitda.png | Section: Scenario Analysis | Title: Bear/Base/Bull EBITDA & FCF Trajectories | Source: Scenarios Tab
+chart_15_tam_sam_som_opportunity.png | Section: Industry & TAM | Title: Global Packaging TAM / SAM / SOM Funnel | Source: Industry Synthesis & Model
+chart_16_competitive_margin_vs_multiple.png | Section: Competitive & Valuation | Title: EBITDA Margin vs EV/EBITDA Scatter | Source: Comparable Companies Tab
+chart_17_peer_ev_ebitda_comparison.png | Section: Valuation | Title: Peer LTM EV/EBITDA Bar Chart | Source: Comparable Companies Tab
+chart_18_peer_forward_pe_comparison.png | Section: Valuation | Title: Peer Forward P/E Bar Chart | Source: Comparable Companies Tab
+chart_19_pension_asbestos_derisking.png | Section: Balance Sheet & Risks | Title: Pension PBO De-Risking & Asbestos Cash Outflows | Source: 10-K Note S & Q3 10-Q Note I
+chart_20_nci_and_ev_bridge.png | Section: Valuation | Title: EV Bridge & Economic NCI Sensitivity | Source: Q3 2026 10-Q & DCF Tab
+chart_28_dcf_sensitivity_heatmap.png | Section: Valuation (Core) | Title: DCF Sensitivity Heatmap (WACC x Terminal g) | Source: DCF Tab
+chart_29_dcf_exit_sensitivity_heatmap.png | Section: Valuation | Title: DCF Sensitivity Heatmap (WACC x Exit Multiple) | Source: DCF Tab
+chart_30_dcf_value_bridge_waterfall.png | Section: Valuation | Title: DCF Enterprise-to-Equity Value Waterfall | Source: DCF Tab
+chart_32_valuation_football_field.png | Section: Valuation (Core) | Title: Valuation Football Field | Source: Valuation Summary Tab
+chart_33_scenario_implied_prices.png | Section: Valuation | Title: Bear/Base/Bull Implied Share Prices | Source: Valuation Summary Tab
+
+==============================================================================================================
+OMITTED OPTIONAL CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION POLICY):
+- Customer Cohort Retention / ARR / LTV-CAC / Rule of 40 charts: Not applicable to physical metal/transit packaging manufacturing.
+- Detailed Customer-by-Customer Revenue Split: FY2025 10-K Note Z discloses only top-two customer shares (12% and 11%) without customer names.
+- Private Funding Rounds / Pre-IPO Valuation: Not applicable (CCK is a 134-year-old NYSE-listed public company).

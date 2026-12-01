@@ -1,0 +1,334 @@
+[
+  {
+    "tag": "10q_2026-09-30",
+    "form": "10-Q",
+    "filingDate": "2026-10-27",
+    "reportDate": "2026-09-30",
+    "accession": "0000884887-26-000044",
+    "primaryDoc": "rcl-20260930.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000044/rcl-20260930.htm"
+  },
+  {
+    "tag": "8k_2026-10-27_1",
+    "form": "8-K",
+    "filingDate": "2026-10-27",
+    "reportDate": "2026-10-27",
+    "accession": "0000884887-26-000042",
+    "primaryDoc": "rcl-20261027.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000042/rcl-20261027.htm",
+    "exhibits": [
+      "0000884887-26-000042-index-headers.html",
+      "0000884887-26-000042-index.html",
+      "a2026q3earningsrelease.htm",
+      "rcl-20261027.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-09-23_2",
+    "form": "8-K",
+    "filingDate": "2026-09-23",
+    "reportDate": "2026-09-23",
+    "accession": "0001104659-26-109755",
+    "primaryDoc": "tm2625963d1_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926109755/tm2625963d1_8k.htm",
+    "exhibits": [
+      "0001104659-26-109755-index-headers.html",
+      "0001104659-26-109755-index.html",
+      "tm2625963d1_8k.htm",
+      "tm2625963d1_ex99-1.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-08-20_3",
+    "form": "8-K",
+    "filingDate": "2026-08-20",
+    "reportDate": "2026-08-20",
+    "accession": "0001104659-26-099245",
+    "primaryDoc": "tm2623517d1_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926099245/tm2623517d1_8k.htm",
+    "exhibits": [
+      "0001104659-26-099245-index-headers.html",
+      "0001104659-26-099245-index.html",
+      "tm2623517d1_8k.htm",
+      "tm2623517d1_ex4-2.htm",
+      "tm2623517d1_ex5-1.htm",
+      "tm2623517d1_ex5-2.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-08-07_4",
+    "form": "8-K",
+    "filingDate": "2026-08-07",
+    "reportDate": "2026-08-06",
+    "accession": "0001104659-26-092371",
+    "primaryDoc": "tm2622454d1_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926092371/tm2622454d1_8k.htm",
+    "exhibits": [
+      "0001104659-26-092371-index-headers.html",
+      "0001104659-26-092371-index.html",
+      "tm2622454d1_8k.htm",
+      "tm2622454d1_ex1-1.htm"
+    ]
+  },
+  {
+    "tag": "10q_2026-06-30",
+    "form": "10-Q",
+    "filingDate": "2026-07-28",
+    "reportDate": "2026-06-30",
+    "accession": "0000884887-26-000038",
+    "primaryDoc": "rcl-20260630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000038/rcl-20260630.htm"
+  },
+  {
+    "tag": "8k_2026-07-28_5",
+    "form": "8-K",
+    "filingDate": "2026-07-28",
+    "reportDate": "2026-07-28",
+    "accession": "0000884887-26-000036",
+    "primaryDoc": "rcl-20260728.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000036/rcl-20260728.htm",
+    "exhibits": [
+      "0000884887-26-000036-index-headers.html",
+      "0000884887-26-000036-index.html",
+      "a2026q2earningsrelease.htm",
+      "rcl-20260728.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-07-20_6",
+    "form": "8-K",
+    "filingDate": "2026-07-20",
+    "reportDate": "2026-07-16",
+    "accession": "0001104659-26-085080",
+    "primaryDoc": "tm2620798d1_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926085080/tm2620798d1_8k.htm",
+    "exhibits": [
+      "0001104659-26-085080-index-headers.html",
+      "0001104659-26-085080-index.html",
+      "tm2620798d1_8k.htm",
+      "tm2620798d1_ex99-1.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-05-28_7",
+    "form": "8-K",
+    "filingDate": "2026-05-28",
+    "reportDate": "2026-05-28",
+    "accession": "0000884887-26-000030",
+    "primaryDoc": "rcl-20260528.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000030/rcl-20260528.htm",
+    "exhibits": [
+      "0000884887-26-000030-index-headers.html",
+      "0000884887-26-000030-index.html",
+      "rcl-20260528.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-05-20_8",
+    "form": "8-K",
+    "filingDate": "2026-05-20",
+    "reportDate": "2026-05-20",
+    "accession": "0001104659-26-064412",
+    "primaryDoc": "tm2615230d1_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926064412/tm2615230d1_8k.htm",
+    "exhibits": [
+      "0001104659-26-064412-index-headers.html",
+      "0001104659-26-064412-index.html",
+      "tm2615230d1_8k.htm"
+    ]
+  },
+  {
+    "tag": "10q_2026-03-31",
+    "form": "10-Q",
+    "filingDate": "2026-04-30",
+    "reportDate": "2026-03-31",
+    "accession": "0000884887-26-000026",
+    "primaryDoc": "rcl-20260331.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000026/rcl-20260331.htm"
+  },
+  {
+    "tag": "8k_2026-04-30_9",
+    "form": "8-K",
+    "filingDate": "2026-04-30",
+    "reportDate": "2026-04-30",
+    "accession": "0000884887-26-000024",
+    "primaryDoc": "rcl-20260430.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000024/rcl-20260430.htm",
+    "exhibits": [
+      "0000884887-26-000024-index-headers.html",
+      "0000884887-26-000024-index.html",
+      "a2026q1earningsrelease.htm",
+      "rcl-20260430.htm"
+    ]
+  },
+  {
+    "tag": "def14a_2026",
+    "form": "DEF 14A",
+    "filingDate": "2026-04-17",
+    "reportDate": "2026-05-28",
+    "accession": "0000884887-26-000017",
+    "primaryDoc": "rcl-20260417.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000017/rcl-20260417.htm"
+  },
+  {
+    "tag": "8k_2026-02-27_10",
+    "form": "8-K",
+    "filingDate": "2026-02-27",
+    "reportDate": "2026-02-27",
+    "accession": "0001104659-26-021624",
+    "primaryDoc": "tm267192d1_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926021624/tm267192d1_8k.htm",
+    "exhibits": [
+      "0001104659-26-021624-index-headers.html",
+      "0001104659-26-021624-index.html",
+      "tm267192d1_8k.htm",
+      "tm267192d1_ex4-2.htm",
+      "tm267192d1_ex5-1.htm",
+      "tm267192d1_ex5-2.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-02-17_11",
+    "form": "8-K",
+    "filingDate": "2026-02-17",
+    "reportDate": "2026-02-10",
+    "accession": "0001104659-26-015899",
+    "primaryDoc": "tm265975d5_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926015899/tm265975d5_8k.htm",
+    "exhibits": [
+      "0001104659-26-015899-index-headers.html",
+      "0001104659-26-015899-index.html",
+      "tm265975d5_8k.htm",
+      "tm265975d5_ex99-1.htm"
+    ]
+  },
+  {
+    "tag": "8k_2026-02-13_12",
+    "form": "8-K",
+    "filingDate": "2026-02-13",
+    "reportDate": "2026-02-12",
+    "accession": "0001104659-26-014730",
+    "primaryDoc": "tm265975d3_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465926014730/tm265975d3_8k.htm",
+    "exhibits": [
+      "0001104659-26-014730-index-headers.html",
+      "0001104659-26-014730-index.html",
+      "tm265975d3_8k.htm",
+      "tm265975d3_ex1-1.htm"
+    ]
+  },
+  {
+    "tag": "10k_2025",
+    "form": "10-K",
+    "filingDate": "2026-02-11",
+    "reportDate": "2025-12-31",
+    "accession": "0000884887-26-000007",
+    "primaryDoc": "rcl-20251231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000007/rcl-20251231.htm"
+  },
+  {
+    "tag": "8k_2026-01-29_13",
+    "form": "8-K",
+    "filingDate": "2026-01-29",
+    "reportDate": "2026-01-29",
+    "accession": "0000884887-26-000003",
+    "primaryDoc": "rcl-20260129.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488726000003/rcl-20260129.htm",
+    "exhibits": [
+      "0000884887-26-000003-index-headers.html",
+      "0000884887-26-000003-index.html",
+      "a10k2025earningsrelease8-k.htm",
+      "rcl-20260129.htm"
+    ]
+  },
+  {
+    "tag": "10q_2025-09-30",
+    "form": "10-Q",
+    "filingDate": "2025-10-28",
+    "reportDate": "2025-09-30",
+    "accession": "0000884887-25-000148",
+    "primaryDoc": "rcl-20250930.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000148/rcl-20250930.htm"
+  },
+  {
+    "tag": "8k_2025-10-28_14",
+    "form": "8-K",
+    "filingDate": "2025-10-28",
+    "reportDate": "2025-10-28",
+    "accession": "0000884887-25-000146",
+    "primaryDoc": "rcl-20251028.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000146/rcl-20251028.htm"
+  },
+  {
+    "tag": "8k_2025-10-01_15",
+    "form": "8-K",
+    "filingDate": "2025-10-01",
+    "reportDate": "2025-10-01",
+    "accession": "0001104659-25-095642",
+    "primaryDoc": "tm2526557d5_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465925095642/tm2526557d5_8k.htm"
+  },
+  {
+    "tag": "8k_2025-09-23_16",
+    "form": "8-K",
+    "filingDate": "2025-09-23",
+    "reportDate": "2025-09-22",
+    "accession": "0001104659-25-092590",
+    "primaryDoc": "tm2526557d2_8k.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000110465925092590/tm2526557d2_8k.htm"
+  },
+  {
+    "tag": "10q_2025-06-30",
+    "form": "10-Q",
+    "filingDate": "2025-07-29",
+    "reportDate": "2025-06-30",
+    "accession": "0000884887-25-000142",
+    "primaryDoc": "rcl-20250630.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000142/rcl-20250630.htm"
+  },
+  {
+    "tag": "8k_2025-07-29_17",
+    "form": "8-K",
+    "filingDate": "2025-07-29",
+    "reportDate": "2025-07-29",
+    "accession": "0000884887-25-000140",
+    "primaryDoc": "rcl-20250729.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000140/rcl-20250729.htm"
+  },
+  {
+    "tag": "10q_2025-03-31",
+    "form": "10-Q",
+    "filingDate": "2025-04-29",
+    "reportDate": "2025-03-31",
+    "accession": "0000884887-25-000095",
+    "primaryDoc": "rcl-20250331.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000095/rcl-20250331.htm"
+  },
+  {
+    "tag": "def14a_2025",
+    "form": "DEF 14A",
+    "filingDate": "2025-04-18",
+    "reportDate": "2025-05-28",
+    "accession": "0000884887-25-000087",
+    "primaryDoc": "rcl-20250418.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000087/rcl-20250418.htm"
+  },
+  {
+    "tag": "10k_2024",
+    "form": "10-K",
+    "filingDate": "2025-02-14",
+    "reportDate": "2024-12-31",
+    "accession": "0000884887-25-000050",
+    "primaryDoc": "rcl-20241231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488725000050/rcl-20241231.htm"
+  },
+  {
+    "tag": "10k_2023",
+    "form": "10-K",
+    "filingDate": "2024-02-21",
+    "reportDate": "2023-12-31",
+    "accession": "0000884887-24-000075",
+    "primaryDoc": "rcl-20231231.htm",
+    "url": "https://www.sec.gov/Archives/edgar/data/884887/000088488724000075/rcl-20231231.htm"
+  }
+]

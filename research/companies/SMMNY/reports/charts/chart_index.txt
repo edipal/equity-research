@@ -1,0 +1,124 @@
+SIEMENS HEALTHINEERS AG (XETRA: SHL.DE / OTCMKTS: SMMNY) — CHART INDEX
+Report Date: 2026-11-30 | Market Close: 2026-11-27 | Resolution: 300 DPI PNG
+==========================================================================================
+
+Figure 01 | chart_01_stock_price_performance.png
+  Section: Page 1 Summary
+  Title:   SHL.DE 24M Stock Price Performance vs. DAX
+  Source:  yfinance through 2026-11-27
+
+Figure 02 | chart_02_revenue_growth.png
+  Section: Financial Analysis
+  Title:   Consolidated Revenue & YoY Growth
+  Source:  AR 2024/2026 & Model
+
+Figure 03 | chart_03_revenue_by_product_stacked_area.png
+  Section: Financial Analysis (Core ⭐)
+  Title:   Revenue by Operating Segment (Stacked Area)
+  Source:  AR 2026 & Revenue Model
+
+Figure 04 | chart_04_revenue_by_geography_stacked_bar.png
+  Section: Financial Analysis (Core ⭐)
+  Title:   Revenue by Geography (Stacked Bar)
+  Source:  AR 2026 & Revenue Model
+
+Figure 05 | chart_05_segment_ebit_margin_comparison.png
+  Section: Company Overview
+  Title:   Segment Adjusted EBIT Margin Divergence
+  Source:  Q4 FY2026 Release
+
+Figure 06 | chart_06_milestones_timeline.png
+  Section: Company History
+  Title:   Strategic Milestones & 2026-2028 Transformation Timeline
+  Source:  Company Filings & Press Releases
+
+Figure 07 | chart_08_recurring_revenue_value_partnerships.png
+  Section: Customers & GTM
+  Title:   Recurring Revenue Mix & Book-to-Bill
+  Source:  CMD 2025 & AR 2026
+
+Figure 08 | chart_10_gross_margin_trajectory.png
+  Section: Financial Analysis
+  Title:   IFRS Gross Profit & Gross Margin
+  Source:  AR 2026 & Income Statement
+
+Figure 09 | chart_11_ebit_ebitda_margins.png
+  Section: Financial Analysis
+  Title:   IFRS EBIT, Adjusted EBIT & EBITDA Margin Bridge
+  Source:  Income Statement Tab
+
+Figure 10 | chart_12_free_cash_flow_conversion.png
+  Section: Financial Analysis
+  Title:   CFO & Free Cash Flow Trajectory
+  Source:  Cash Flow Statement Tab
+
+Figure 11 | chart_13_operating_metrics_dashboard.png
+  Section: Financial Analysis
+  Title:   Operating Efficiency & Deleveraging Dashboard
+  Source:  IS & BS Tabs
+
+Figure 12 | chart_14_scenario_revenue_ebit.png
+  Section: Scenario Analysis
+  Title:   Bear / Base / Bull Revenue, Margin & Target Skew
+  Source:  Scenarios & Valuation Summary
+
+Figure 13 | chart_15_tam_evolution.png
+  Section: Market Opportunity
+  Title:   Global TAM (~€83B) & Segment Penetration
+  Source:  CMD 2025 & AR 2026
+
+Figure 14 | chart_16_competitive_positioning_matrix.png
+  Section: Competitive Landscape
+  Title:   Portfolio Positioning Matrix (Share vs. Margin)
+  Source:  CMD 2025 & Q4 FY2026 Release
+
+Figure 15 | chart_17_market_share_gains.png
+  Section: Competitive Landscape
+  Title:   Market Share Expansion Since IPO & Varian
+  Source:  CMD 2025 Slides 6-7
+
+Figure 16 | chart_25_working_capital_cycle.png
+  Section: Financial Analysis
+  Title:   Working Capital Efficiency (DSO / DIO / DPO)
+  Source:  Balance Sheet & IS Tabs
+
+Figure 17 | chart_26_debt_maturity_profile.png
+  Section: Balance Sheet & Debt
+  Title:   Siemens Group Intercompany Loan Maturity Profile
+  Source:  AR 2026 Note 14 & Slide 36
+
+Figure 18 | chart_27_ownership_free_float_transformation.png
+  Section: Governance & Catalysts
+  Title:   Ownership & Free-Float Transformation
+  Source:  Siemens AG Nov 12, 2026 Release
+
+Figure 19 | chart_28_dcf_sensitivity_heatmap.png
+  Section: Valuation Analysis (Core ⭐)
+  Title:   5×5 DCF Sensitivity Heatmap (WACC × g)
+  Source:  DCF Tab (Live SUMPRODUCT)
+
+Figure 20 | chart_29_dcf_value_bridge_waterfall.png
+  Section: Valuation Analysis
+  Title:   DCF Enterprise-to-Equity Value Bridge Waterfall
+  Source:  DCF Tab
+
+Figure 21 | chart_30_comps_margin_vs_multiple_scatter.png
+  Section: Valuation Analysis
+  Title:   Peer EBITDA Margin vs. EV/EBITDA Scatter
+  Source:  Comparable Companies Tab
+
+Figure 22 | chart_31_peer_multiples_comparison.png
+  Section: Valuation Analysis
+  Title:   Peer LTM EV/EBITDA Comparison
+  Source:  Comparable Companies Tab
+
+Figure 23 | chart_32_valuation_football_field.png
+  Section: Valuation Analysis (Core ⭐)
+  Title:   Valuation Football Field (Dual EUR/USD ADR)
+  Source:  Valuation Summary Tab
+
+==========================================================================================
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — ZERO FABRICATION POLICY)
+- chart_09 (Customer Cohort Retention / Net Dollar Retention): Not applicable/disclosed; Siemens Healthineers is a MedTech capital equipment & diagnostics enterprise, not a SaaS cohort issuer.
+- chart_19 / chart_20 (SaaS CAC / LTV / Unit Economics): Not disclosed in IFRS Annual Reports; replaced with disclosed Recurring Revenue Mix & Book-to-Bill (chart_08).
+- chart_34 / chart_35 (Historical Multiples / Street Target Distribution): Third-party consensus target feeds (Bloomberg/FactSet) unavailable without subscription; omitted rather than estimated.

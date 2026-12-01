@@ -1,0 +1,192 @@
+{
+  "spot": 272.12,
+  "as_of": "2026-11-27",
+  "wk52_low": 257.85,
+  "wk52_high": 318.05,
+  "diluted_shs": 264.66,
+  "mkt_cap": 72018.8,
+  "gross_debt": 31142,
+  "preferred": 0,
+  "nci": 339,
+  "parent_cash": 1200,
+  "current_ev": 102299.8,
+  "wacc": 0.0847,
+  "rf": 0.0494,
+  "erp": 0.055,
+  "beta": 0.95,
+  "ke": 0.1017,
+  "kd_pre": 0.059,
+  "tax_marginal": 0.23,
+  "kd_after": 0.0454,
+  "we": 0.6981,
+  "wd": 0.3019,
+  "g_base": 0.0225,
+  "exit_mult_base": 8.5,
+  "pv_ufcf": 35604.8,
+  "undisc_tv_perp": 162156.8,
+  "pv_tv_perp": 112481.4,
+  "ev_perp": 148086.2,
+  "tv_pct_ev": 0.7596,
+  "implied_exit_mult": 10.75,
+  "eq_val_perp": 117805.2,
+  "dcf_perp_price": 445.12,
+  "dcf_perp_low": 375.48,
+  "dcf_perp_high": 541.28,
+  "dcf_exit_price": 342.85,
+  "dcf_exit_low": 315.45,
+  "dcf_exit_high": 371.35,
+  "comps_pe_low": 270.06,
+  "comps_pe_base": 315.08,
+  "comps_pe_high": 360.09,
+  "comps_ev_low": 270.3,
+  "comps_ev_base": 330.41,
+  "comps_ev_high": 390.52,
+  "blended_low": 322.83,
+  "blended_raw": 383.93,
+  "blended_high": 458.29,
+  "target_rounded": 384,
+  "implied_return": 0.4111,
+  "div_yield": 0.0229,
+  "total_return": 0.4341,
+  "rating": "Buy",
+  "prob_weighted": 373.63,
+  "sens_g_axes": [
+    0.0125,
+    0.0175,
+    0.0225,
+    0.0275,
+    0.0325
+  ],
+  "sens_w_axes": [
+    0.0747,
+    0.0797,
+    0.0847,
+    0.0897,
+    0.0947
+  ],
+  "sens_perp_grid": [
+    [
+      461.99,
+      502.71,
+      551.24,
+      610.05,
+      682.81
+    ],
+    [
+      419.36,
+      453.47,
+      493.54,
+      541.28,
+      599.15
+    ],
+    [
+      382.66,
+      411.57,
+      445.12,
+      484.55,
+      531.53
+    ],
+    [
+      350.72,
+      375.48,
+      403.92,
+      436.94,
+      475.74
+    ],
+    [
+      322.67,
+      344.07,
+      368.44,
+      396.43,
+      428.93
+    ]
+  ],
+  "sens_m_axes": [
+    7.5,
+    8,
+    8.5,
+    9,
+    9.5
+  ],
+  "sens_mult_grid": [
+    [
+      321.48,
+      341.37,
+      361.25,
+      381.14,
+      401.02
+    ],
+    [
+      313.07,
+      332.5,
+      351.93,
+      371.35,
+      390.78
+    ],
+    [
+      304.88,
+      323.86,
+      342.85,
+      361.83,
+      380.81
+    ],
+    [
+      296.89,
+      315.45,
+      334.0,
+      352.55,
+      371.1
+    ],
+    [
+      289.12,
+      307.25,
+      325.38,
+      343.51,
+      361.65
+    ]
+  ],
+  "comps_stats": {
+    "The Cigna Group (Subject)": {
+      "ebitda_m": 0.0442,
+      "ev_rev": 0.36,
+      "ev_ebitda": 8.07,
+      "fwd_pe": 9.07
+    },
+    "Maximum (All 9 Peers)": {
+      "ebitda_m": 0.0642,
+      "ev_rev": 0.8,
+      "ev_ebitda": 17.65,
+      "fwd_pe": 21.78
+    },
+    "75th Percentile (All 9 Peers)": {
+      "ebitda_m": 0.0414,
+      "ev_rev": 0.39,
+      "ev_ebitda": 15.71,
+      "fwd_pe": 20.5
+    },
+    "Median (All 9 Peers)": {
+      "ebitda_m": 0.0197,
+      "ev_rev": 0.27,
+      "ev_ebitda": 12.48,
+      "fwd_pe": 16.3
+    },
+    "25th Percentile (All 9 Peers)": {
+      "ebitda_m": 0.017,
+      "ev_rev": 0.23,
+      "ev_ebitda": 9.6,
+      "fwd_pe": 12.98
+    },
+    "Minimum (All 9 Peers)": {
+      "ebitda_m": 0.0084,
+      "ev_rev": 0.14,
+      "ev_ebitda": 5.23,
+      "fwd_pe": 9.5
+    },
+    "Median \u2014 Core 6 MCO/PBM Peers (UNH, ELV, CVS, HUM, CNC, MOH)": {
+      "ebitda_m": 0.0337,
+      "ev_rev": 0.31,
+      "ev_ebitda": 10.89,
+      "fwd_pe": 13.98
+    }
+  }
+}

@@ -1,0 +1,36 @@
+GRAB HOLDINGS LIMITED (NASDAQ: GRAB) — INITIATING COVERAGE CHART INDEX
+Generated: 2026-11-30 | Resolution: 300 DPI | Status: DRAFT — FOR INTERNAL ANALYST REVIEW ONLY
+================================================================================================
+Total Charts Generated: 25
+
+Figure 1  | chart_01_stock_price_performance.png          | 2727x1536 (365.6 KB) | GRAB 24M Stock Price vs. S&P 500 [Page 1 Summary] | Source: Yahoo Finance through Nov 27, 2026
+Figure 2  | chart_02_revenue_growth.png                   | 2668x1478 (302.0 KB) | Consolidated Revenue & YoY Growth [Financial Analysis] | Source: Form 20-F & Draft Model
+Figure 3  | chart_03_revenue_by_product_stacked_area.png  | 2669x1536 (215.6 KB) | Revenue by Reportable Segment (Stacked Area) [Financial Analysis] | Source: Form 20-F Note 26 & Model
+Figure 4  | chart_04_revenue_by_geography_stacked_bar.png | 2763x1535 (186.9 KB) | Revenue by Geography (Stacked Bar) [Financial Analysis] | Source: Form 20-F Note 19 & Model
+Figure 5  | chart_05_quarterly_momentum.png               | 2667x1419 (237.7 KB) | Quarterly Revenue, Adj. EBITDA & IFRS EBIT [Company Overview] | Source: Q1'25–Q3'26 Form 6-Ks
+Figure 6  | chart_06_ecosystem_gmv_mtus.png               | 2668x1448 (245.3 KB) | On-Demand GMV & Group MTUs [Company Overview] | Source: Form 20-F, Q3'26 6-K & Model
+Figure 7  | chart_07_segment_ebitda_bridge.png            | 2728x1477 (217.9 KB) | Segment Adjusted EBITDA & Corporate Costs [Products & Segments] | Source: Form 20-F Note 26 & Model
+Figure 8  | chart_08_digibank_loans_vs_deposits.png       | 2749x1448 (234.5 KB) | Digibank Loan Receivables vs. Customer Deposits [Products & Segments] | Source: Form 20-F, Q3'26 6-K & Model
+Figure 9  | chart_09_corporate_liquidity_ringfencing.png  | 2793x1448 (181.7 KB) | Corporate Liquidity vs. Regulated Bank Deposits [Balance Sheet & EV Bridge] | Source: Q3 2026 Form 6-K
+Figure 10 | chart_10_gross_and_ebit_margins.png           | 2739x1448 (281.1 KB) | Gross Margin & IFRS EBIT Margin Inflection [Financial Analysis] | Source: Form 20-F & Draft Model
+Figure 11 | chart_11_ifrs_vs_adj_ebitda_sbc.png           | 2668x1477 (231.4 KB) | IFRS EBITDA (SBC Expensed) vs. Adjusted EBITDA [Financial Analysis] | Source: Form 20-F & Draft Model
+Figure 12 | chart_12_free_cash_flow.png                   | 2668x1448 (195.1 KB) | Adjusted FCF & DCF Unlevered FCF [Financial Analysis] | Source: Form 20-F & Draft Model
+Figure 13 | chart_13_opex_leverage.png                    | 2669x1448 (300.7 KB) | Operating Expense & SBC Leverage [Financial Analysis] | Source: Form 20-F & Draft Model
+Figure 14 | chart_14_scenario_revenue_fan.png             | 2669x1448 (294.2 KB) | Bear / Base / Bull Revenue Trajectory [Scenario Analysis] | Source: Draft Model Scenarios
+Figure 15 | chart_15_tam_penetration.png                  | 2855x1420 (278.8 KB) | ASEAN-6 TAM & Grab Penetration Runway [Market Opportunity (TAM)] | Source: Task 1 Research & Q3'26 6-K
+Figure 16 | chart_16_competitive_positioning.png          | 2669x1615 (215.8 KB) | Competitive Positioning Map [Competitive Landscape] | Source: Company Filings & Assessment
+Figure 17 | chart_17_relative_stock_performance.png       | 2729x1477 (570.9 KB) | 12M Relative Performance vs. Peers [Competitive Landscape] | Source: Yahoo Finance through Nov 27, 2026
+Figure 18 | chart_18_capital_allocation_stress_test.png   | 2870x1449 (190.4 KB) | Capital Allocation Stress Test [Risks & Balance Sheet] | Source: 2025–2026 Form 6-K Filings
+Figure 19 | chart_19_governance_voting_control.png        | 2773x1419 (197.4 KB) | Economic Ownership vs. 90x Voting Control [Management & Governance] | Source: FY25 20-F Item 7A & Mar'26 6-K
+Figure 20 | chart_28_dcf_sensitivity_heatmap.png          | 2392x1593 (247.1 KB) | DCF 5x5 Sensitivity Heatmap (WACC x g) [Valuation Analysis] | Source: Draft DCF Model (Live SUMPRODUCT)
+Figure 21 | chart_29_dcf_value_bridge.png                 | 2849x1477 (183.5 KB) | DCF Value Bridge Waterfall [Valuation Analysis] | Source: Draft DCF Model
+Figure 22 | chart_30_comps_growth_vs_multiple.png         | 2670x1448 (181.6 KB) | Comps Growth vs. EV/Revenue Scatter [Valuation Analysis] | Source: SEC Filings & Nov 27, 2026 Market Data
+Figure 23 | chart_31_peer_ev_ebitda_bar.png               | 2690x1448 (154.1 KB) | Peer EV/EBITDA Multiples Bar Chart [Valuation Analysis] | Source: Comparable Companies Tab
+Figure 24 | chart_32_valuation_football_field.png         | 2964x1478 (263.5 KB) | Valuation Football Field (Multi-Methodology) [Valuation Summary] | Source: Valuation Summary Tab
+Figure 25 | chart_33_scenario_target_prices.png           | 2669x1389 (184.7 KB) | Bear / Base / Bull Implied Target Prices [Valuation Summary] | Source: Valuation Summary Tab
+
+OMITTED CATALOG CHARTS (DISCLOSURE-DRIVEN — NO-FABRICATION GUARDRAIL):
+- Customer Cohort Retention Curves: Omitted — Grab Form 20-F and Form 6-K filings do not disclose multi-year consumer cohort retention tables.
+- Private Pre-IPO Funding Rounds: Omitted — Grab has been a public NASDAQ company since Dec 2021; focus is public-market balance sheet & buybacks.
+- Precedent M&A Multiples Chart: Omitted — Precedent transactions carry 0% standalone target weight due to 90:1 Class B voting control and TFTC antitrust precedent.
+- Street Analyst Target Distribution Histogram: Omitted — Detailed broker-by-broker distribution is proprietary/subscription-only (mean consensus $5.35 cited in text).
