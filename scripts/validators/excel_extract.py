@@ -789,8 +789,16 @@ def _parse_statement_tab(
             elif (
                 metric == "net_income"
                 and not candidate.is_adjusted
-                and re.search(r"group\s+share|attributable\s+to\s+(?!non[\s-]?controlling|minority)", candidate.label, re.IGNORECASE)
-                and not re.search(r"group\s+share|attributable\s+to\s+(?!non[\s-]?controlling|minority)", existing.label, re.IGNORECASE)
+                and (
+                    (
+                        re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", candidate.label, re.IGNORECASE)
+                        and not re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", existing.label, re.IGNORECASE)
+                    )
+                    or (
+                        re.search(r"from\s+consolidated\s+operations", existing.label, re.IGNORECASE)
+                        and re.search(r"attributable\s+to\s+(?!non[\s-]?controlling|minority)", candidate.label, re.IGNORECASE)
+                    )
+                )
             ):
                 table.rows[metric] = candidate
 

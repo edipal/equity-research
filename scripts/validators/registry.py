@@ -347,8 +347,7 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     ),
     "RO.S": IssuerInfo(
         ticker="RO.S", yf_primary="RO.SW", trading_currency="CHF", reporting_currency="CHF",
-        sec_filer=False, yf_secondary="RHHBY", secondary_currency="USD", adr_ratio=0.125,
-        fx_pair="CHF=X", fx_quote_mode="CCY_PER_USD",
+        sec_filer=False, fx_pair="CHF=X", fx_quote_mode="CCY_PER_USD",
         rf_benchmark="Swiss 10Y Gov", rf_bounds=(0.002, 0.03), default_fye_mmdd="1231",
     ),
     "AM.PA": IssuerInfo(
