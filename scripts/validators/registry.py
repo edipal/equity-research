@@ -341,13 +341,14 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
     "SATG.DE": IssuerInfo(
-        ticker="SATG.DE", yf_primary="SRT3.DE", trading_currency="EUR", reporting_currency="EUR",
+        ticker="SATG.DE", yf_primary="SRT.DE", trading_currency="EUR", reporting_currency="EUR",
         sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
     "RO.S": IssuerInfo(
-        ticker="RO.S", yf_primary="ROG.SW", trading_currency="CHF", reporting_currency="CHF",
-        sec_filer=False, fx_pair="CHF=X", fx_quote_mode="CCY_PER_USD",
+        ticker="RO.S", yf_primary="RO.SW", trading_currency="CHF", reporting_currency="CHF",
+        sec_filer=False, yf_secondary="RHHBY", secondary_currency="USD", adr_ratio=0.125,
+        fx_pair="CHF=X", fx_quote_mode="CCY_PER_USD",
         rf_benchmark="Swiss 10Y Gov", rf_bounds=(0.002, 0.03), default_fye_mmdd="1231",
     ),
     "AM.PA": IssuerInfo(
@@ -439,9 +440,10 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     ),
     "GSK.L": IssuerInfo(
         ticker="GSK.L", yf_primary="GSK.L", trading_currency="GBP", reporting_currency="GBP",
-        sec_filer=False, yf_secondary="GSK", secondary_currency="USD", adr_ratio=2.0,
+        sec_filer=True, yf_secondary="GSK", secondary_currency="USD", adr_ratio=2.0,
         fx_pair="GBPUSD=X", fx_quote_mode="USD_PER_CCY", rf_benchmark="UK 10Y Gilt",
         rf_bounds=(0.025, 0.06), yf_primary_pence=True, default_fye_mmdd="1231",
+        cik="0001131399",
     ),
     "BAWG.VI": IssuerInfo(
         ticker="BAWG.VI", yf_primary="BG.VI", trading_currency="EUR", reporting_currency="EUR",

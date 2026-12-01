@@ -789,8 +789,8 @@ def _parse_statement_tab(
             elif (
                 metric == "net_income"
                 and not candidate.is_adjusted
-                and re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", candidate.label, re.IGNORECASE)
-                and not re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", existing.label, re.IGNORECASE)
+                and re.search(r"group\s+share|attributable\s+to\s+(?!non[\s-]?controlling|minority)", candidate.label, re.IGNORECASE)
+                and not re.search(r"group\s+share|attributable\s+to\s+(?!non[\s-]?controlling|minority)", existing.label, re.IGNORECASE)
             ):
                 table.rows[metric] = candidate
 
@@ -1576,6 +1576,18 @@ def extract_model(
 
     if is_sheet and is_sheet in sheet_grids:
         model.currency = _detect_currency_from_grid(sheet_grids[is_sheet], default_currency)
+        # Detect statement-level Billions scale (e.g., "Units: JPY Billions", "Line Item (JPY Billions)")
+        is_banner_parts: list[str] = []
+        for r_idx in sorted(sheet_grids[is_sheet])[:6]:
+            for _c_idx, (c_val, _coord) in sheet_grids[is_sheet][r_idx].items():
+                if isinstance(c_val, str) and c_val.strip():
+                    is_banner_parts.append(c_val.strip())
+        is_banner_txt = " | ".join(is_banner_parts)
+        if (
+            re.search(r"\b(?:units?:\s*(?:[\$€£¥]|USD|EUR|GBP|JPY|CHF|CAD|TWD|NOK|SEK)?\s*billions?|\(\s*(?:[\$€£¥]|USD|EUR|GBP|JPY|CHF|CAD|TWD|NOK|SEK)\s*billions?\s*\)|in\s+billions?)\b", is_banner_txt, re.IGNORECASE)
+            and not re.search(r"\bmillions?\b", is_banner_txt, re.IGNORECASE)
+        ):
+            model.unit_scale = 1_000_000_000.0
         st_is = _parse_statement_tab(
             is_sheet, sheet_grids[is_sheet], IS_METRIC_RULES, stmt_key="is", cutoff_year=val_cutoff_year
         )
