@@ -52,4 +52,4 @@ source .venv/bin/activate
 pip install -r requirements.txt
 ```
 
-For full Excel formula recalculation (`scripts/recalc_xlsx.py`) and `.pptx` / `.docx` PDF rendering, install LibreOffice (`sudo apt-get install libreoffice` on Ubuntu/Debian or `brew install --cask libreoffice` on macOS).
+For full Excel formula recalculation (`scripts/recalc_xlsx.py`) and `.pptx` / `.docx` PDF rendering, install LibreOffice (`sudo apt-get install libreoffice` on Ubuntu/Debian or `brew install --cask libreoffice` on macOS). For optional visual PNG slide/page checks (`pdftoppm`), also install Poppler (`sudo apt-get install poppler-utils` on Ubuntu/Debian or `brew install poppler` on macOS).
