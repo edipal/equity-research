@@ -11,7 +11,7 @@ This repository is a Google Antigravity workspace harness for institutional-grad
 | **Skills & Slash Commands** | `.agents/skills/<name>/SKILL.md` | Auto-discovered semantically by the agent AND directly invocable via `/<name>` |
 | **Custom Agents** | `.agents/agents/<name>.md` | Selectable as primary agent (`/agents` or `agy --agent <name>`) or delegated via `invoke_subagent` |
 | **Deliverables** | `research/` | Structured company coverage, sector primers, screens, catalyst calendar, and morning notes |
-| **Utilities** | `scripts/` | Excel formula recalculation & error audit (`recalc_xlsx.py`), harness validation (`validate_harness.py`) |
+| **Utilities** | `scripts/` | Excel formula recalculation & error audit (`recalc_xlsx.py`), deterministic coverage validation (`verify_coverage.py`), harness validation (`validate_harness.py`) |
 
 ## Task Routing — Skills & Slash Commands
 
