@@ -422,6 +422,8 @@ class ModelExtraction:
     current_price: float | None = None
     current_price_coord: str | None = None
     secondary_price: float | None = None
+    secondary_price_coord: str | None = None
+    secondary_price_label: str = ""
     target_price_rounded: float | None = None
     target_price_raw: float | None = None
     target_price_coord: str | None = None
@@ -999,6 +1001,8 @@ def _extract_valuation_and_wacc(
                     and 0 < fval < 100_000
                 ):
                     model.secondary_price = fval
+                    model.secondary_price_coord = coord
+                    model.secondary_price_label = lbl
 
                 # Rounded 12M Target Price (only on non-football-field KPI summary rows, i.e. <= 3 numeric cells!)
                 if is_val_sheet and fval > 0 and num_count <= 3:

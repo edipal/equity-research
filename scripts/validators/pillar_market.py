@@ -67,11 +67,27 @@ def _resolve_reported_price(
         if model.secondary_price is not None:
             # Guard against US-ADS-primary models (e.g., BIDU/BABA) where an "ADS Price" label repeats
             # the primary USD price rather than quoting the foreign ordinary secondary (e.g., 9888.HK in HKD).
+            # Require explicit cell/label provenance so a legitimate 1:1 parity secondary quote is never hidden.
+            same_cell = (
+                bool(model.secondary_price_coord)
+                and bool(model.current_price_coord)
+                and model.secondary_price_coord == model.current_price_coord
+            )
+            lbl_up = (model.secondary_price_label or "").upper()
+            sec_sym_up = (issuer.yf_secondary or "").upper()
+            prim_sym_up = issuer.yf_primary.upper()
+            mentions_secondary = (
+                (sec_ccy and re.search(rf"\b{re.escape(sec_ccy)}\b", lbl_up) is not None)
+                or (bool(sec_sym_up) and sec_sym_up in lbl_up)
+            )
+            mentions_primary_usd = (
+                re.search(r"\bUSD\b", lbl_up) is not None
+                or (bool(prim_sym_up) and re.search(rf"\b{re.escape(prim_sym_up)}\b", lbl_up) is not None)
+            )
             is_duplicate_primary_ads = (
                 issuer.trading_currency.upper() == "USD"
                 and sec_ccy != "USD"
-                and model.current_price is not None
-                and abs(model.secondary_price - model.current_price) <= 1e-6
+                and (same_cell or (bool(lbl_up) and mentions_primary_usd and not mentions_secondary))
             )
             if not is_duplicate_primary_ads:
                 return model.secondary_price, "model (secondary)"

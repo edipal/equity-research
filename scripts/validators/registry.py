@@ -607,7 +607,8 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
-    # Watchlist symbol maps to DAX-indexed liquid preference share VOW3.DE (voting VOW.DE trades at a class spread)
+    # Watchlist alias maps to Volkswagen's DAX-indexed liquid preference share VOW3.DE
+    # (voting ordinary VOW.DE / Refinitiv VOWG.DE trades at a separate class spread)
     "VOWG": IssuerInfo(
         ticker="VOWG", yf_primary="VOW3.DE", trading_currency="EUR", reporting_currency="EUR",
         sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
@@ -658,7 +659,9 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         ticker="BP", yf_primary="BP", trading_currency="USD", reporting_currency="USD",
         sec_filer=True, adr_ratio=6.0, cik="0000313807",
     ),
-    # Watchlist OTC alias for Equinor ASA; coverage uses liquid 1:1 NYSE ADR EQNR (USD/USD) as primary proxy
+    # Watchlist OTC alias for Equinor ASA; defaults to liquid 1:1 NYSE ADR EQNR (USD/USD) as primary proxy.
+    # Pink-sheet OTC STOHF prints can diverge >1.5% from EQNR; models quoting OTC STOHF directly should set
+    # primary_listing="STOHF" in coverage_manifest.json.
     "STOHF": IssuerInfo(
         ticker="STOHF", yf_primary="EQNR", trading_currency="USD", reporting_currency="USD",
         sec_filer=True, cik="0001140625",

@@ -378,11 +378,84 @@ def _check_wacc_and_tg_consistency(
         )
 
 
+def _pair_currencies(fx_pair: str | None, fx_quote_mode: str | None) -> tuple[str, str] | None:
+    """Return canonical (base_ccy, quote_ccy) where 1 base_ccy = rate * quote_ccy."""
+    if not fx_pair or not fx_quote_mode:
+        return None
+    code = fx_pair.upper().removesuffix("=X")
+    if fx_quote_mode == "USD_PER_CCY":
+        if len(code) == 6 and code.endswith("USD") and code[:3] != "USD":
+            return code[:3], "USD"
+        return None
+    if fx_quote_mode == "CCY_PER_USD":
+        if len(code) == 3 and code != "USD":
+            return "USD", code
+        if len(code) == 6 and code.startswith("USD") and code[3:] != "USD":
+            return "USD", code[3:]
+        return None
+    if fx_quote_mode == "CROSS_RATE":
+        if len(code) == 6 and code[:3] != "USD" and code[3:] != "USD":
+            return code[:3], code[3:]
+        return None
+    return None
+
+
+def _convert_with_pair(
+    val_m: float,
+    src_ccy: str,
+    tgt_ccy: str,
+    fx_pair: str | None,
+    fx_quote_mode: str | None,
+    fx_rate: float | None,
+    *,
+    expected_fx_rate: float | None = None,
+) -> float | None:
+    """Convert val_m between src_ccy and tgt_ccy only when (fx_pair, fx_quote_mode) covers {src_ccy, tgt_ccy}.
+
+    Canonical orientation is quote_ccy per 1 base_ccy:
+    - USD_PER_CCY (e.g., EURUSD=X): auto-inverts if fx_rate >= 3.0.
+    - CCY_PER_USD (e.g., CNY=X, HKD=X): auto-inverts if fx_rate <= 1.0 (unless expected_fx_rate is supplied).
+    - CROSS_RATE (e.g., EURSEK=X, EURPLN=X): expects quote-per-base and auto-inverts sub-0.5 reciprocals
+      (e.g., 0.0890 EUR/SEK -> 11.236 SEK/EUR), or aligns to expected_fx_rate when supplied.
+    """
+    if fx_rate is None or fx_rate <= 0:
+        return None
+    pair = _pair_currencies(fx_pair, fx_quote_mode)
+    if pair is None:
+        return None
+    base_ccy, quote_ccy = pair
+    if {src_ccy, tgt_ccy} != {base_ccy, quote_ccy}:
+        return None
+
+    if expected_fx_rate is not None and expected_fx_rate > 0:
+        eff_rate = (
+            fx_rate
+            if abs(fx_rate - expected_fx_rate) <= abs((1.0 / fx_rate) - expected_fx_rate)
+            else (1.0 / fx_rate)
+        )
+    elif fx_quote_mode == "USD_PER_CCY":
+        eff_rate = fx_rate if fx_rate < 3.0 else (1.0 / fx_rate)
+    elif fx_quote_mode == "CCY_PER_USD":
+        eff_rate = fx_rate if fx_rate > 1.0 else (1.0 / fx_rate)
+    else:  # CROSS_RATE
+        eff_rate = (1.0 / fx_rate) if fx_rate < 0.5 else fx_rate
+
+    if src_ccy == base_ccy and tgt_ccy == quote_ccy:
+        return val_m * eff_rate
+    if src_ccy == quote_ccy and tgt_ccy == base_ccy:
+        return val_m / eff_rate
+    return None
+
+
 def _convert_amount_to_ccy(
     amt: CurrencyAmount,
     target_ccy: str,
     issuer: IssuerInfo,
     fx_rate: float | None,
+    *,
+    adr_fx_rate: float | None = None,
+    expected_fx_rate: float | None = None,
+    expected_adr_fx_rate: float | None = None,
 ) -> float | None:
     """Convert a CurrencyAmount (in millions) into target_ccy cleanly; return None if currency is incompatible."""
     val_m = amt.in_millions()
@@ -390,29 +463,27 @@ def _convert_amount_to_ccy(
     tgt_ccy = target_ccy.upper()
     if src_ccy == tgt_ccy:
         return val_m
-    if fx_rate is None or fx_rate <= 0:
-        return None
-    # Explicit FX conversion between USD and foreign reporting currency using issuer.fx_quote_mode
-    if issuer.fx_quote_mode == "USD_PER_CCY":
-        usd_per_ccy = fx_rate if fx_rate < 3.0 else (1.0 / fx_rate)
-        if src_ccy == "USD" and tgt_ccy != "USD":
-            return val_m / usd_per_ccy
-        if tgt_ccy == "USD" and src_ccy != "USD":
-            return val_m * usd_per_ccy
-    elif issuer.fx_quote_mode == "CCY_PER_USD":
-        ccy_per_usd = fx_rate if fx_rate > 1.0 else (1.0 / fx_rate)
-        if src_ccy == "USD" and tgt_ccy != "USD":
-            return val_m * ccy_per_usd
-        if tgt_ccy == "USD" and src_ccy != "USD":
-            return val_m / ccy_per_usd
-    elif issuer.fx_quote_mode == "CROSS_RATE" and issuer.fx_pair:
-        pair_code = issuer.fx_pair.upper().removesuffix("=X")
-        if len(pair_code) == 6:
-            base_ccy, quote_ccy = pair_code[:3], pair_code[3:]
-            if src_ccy == base_ccy and tgt_ccy == quote_ccy:
-                return val_m * fx_rate
-            if src_ccy == quote_ccy and tgt_ccy == base_ccy:
-                return val_m / fx_rate
+    conv = _convert_with_pair(
+        val_m,
+        src_ccy,
+        tgt_ccy,
+        issuer.fx_pair,
+        issuer.fx_quote_mode,
+        fx_rate,
+        expected_fx_rate=expected_fx_rate,
+    )
+    if conv is not None:
+        return conv
+    if issuer.adr_fx_pair and adr_fx_rate is not None and adr_fx_rate > 0:
+        return _convert_with_pair(
+            val_m,
+            src_ccy,
+            tgt_ccy,
+            issuer.adr_fx_pair,
+            issuer.adr_fx_quote_mode,
+            adr_fx_rate,
+            expected_fx_rate=expected_adr_fx_rate,
+        )
     return None
 
 
@@ -421,6 +492,7 @@ def _check_mktcap_ev_consistency(
     model: ModelExtraction,
     artifacts_map: dict[str, ArtifactMetrics],
     checks: list[CheckResult],
+    manifest: dict[str, Any] | None = None,
 ) -> None:
     ccy = (model.currency or issuer.reporting_currency).upper()
     fx_rate = model.fx_rate
@@ -430,6 +502,23 @@ def _check_mktcap_ev_consistency(
             if am and am.fx_rates:
                 fx_rate = am.fx_rates[0]
                 break
+
+    adr_fx_rate: float | None = None
+    if manifest and issuer.adr_fx_pair:
+        raw_adr_fx = manifest.get("adr_fx_rate")
+        if (
+            raw_adr_fx is None
+            and issuer.adr_fx_pair.upper() == "HKD=X"
+            and str(manifest.get("hkd_fx_pair") or "").upper() in ("", "HKD=X")
+        ):
+            raw_adr_fx = manifest.get("hkd_fx_rate")
+        if raw_adr_fx is not None:
+            try:
+                v = float(raw_adr_fx)
+                if v > 0:
+                    adr_fx_rate = v
+            except (TypeError, ValueError):
+                pass
 
     for field_name, chk_id, model_val, attr in (
         ("Market Cap", "CONS.MKTCAP", model.market_cap, "market_caps"),
@@ -446,7 +535,7 @@ def _check_mktcap_ev_consistency(
             amts = getattr(am, attr)
             if not amts:
                 continue
-            # Prefer explicit same-currency quotes; otherwise FX-convert explicitly using reported FX
+            # Prefer explicit same-currency quotes; otherwise FX-convert explicitly using validated FX pair
             same_ccy = [a for a in amts if a.currency and a.currency.upper() == ccy]
             if same_ccy:
                 vals = [a.in_millions() for a in same_ccy if a.value > 0]
@@ -455,7 +544,7 @@ def _check_mktcap_ev_consistency(
                 for a in amts:
                     if a.value <= 0:
                         continue
-                    conv = _convert_amount_to_ccy(a, ccy, issuer, fx_rate)
+                    conv = _convert_amount_to_ccy(a, ccy, issuer, fx_rate, adr_fx_rate=adr_fx_rate)
                     if conv is not None and conv > 0:
                         vals.append(conv)
             if not vals:
@@ -1220,7 +1309,7 @@ def run_consistency_pillar(
     price = _check_price_consistency(issuer, model, artifacts_map, checks)
     target, _ = _check_target_price_consistency(issuer, model, artifacts_map, checks)
     _check_wacc_and_tg_consistency(model, artifacts_map, checks)
-    _check_mktcap_ev_consistency(issuer, model, artifacts_map, checks)
+    _check_mktcap_ev_consistency(issuer, model, artifacts_map, checks, manifest=manifest)
     _check_financial_tables_consistency(model, artifacts_map, checks)
 
     # 2. Deterministic Accounting & Valuation Invariants
