@@ -21,8 +21,13 @@ class IssuerInfo:
     # Yahoo Finance FX ticker (e.g., "EURUSD=X", "TWD=X", "CAD=X", "JPY=X", "NOK=X", "GBPUSD=X")
     fx_pair: str | None = None
     # "USD_PER_CCY" if fx_pair quotes USD per 1 unit of foreign ccy (EURUSD=X, GBPUSD=X),
-    # "CCY_PER_USD" if fx_pair quotes foreign ccy per 1 USD (TWD=X, CAD=X, JPY=X, NOK=X)
+    # "CCY_PER_USD" if fx_pair quotes foreign ccy per 1 USD (TWD=X, CAD=X, JPY=X, NOK=X),
+    # "CROSS_RATE" if fx_pair is a non-USD 6-char cross quoting QUOTE per 1 BASE (EURSEK=X, EURPLN=X)
     fx_quote_mode: str | None = None
+    # Optional dedicated ADR/secondary parity FX pair when reporting_currency != secondary_currency
+    # (e.g., BABA/BIDU/TCEHY/BYDDF report in CNY via fx_pair="CNY=X" while HKEX secondaries trade in HKD)
+    adr_fx_pair: str | None = None
+    adr_fx_quote_mode: str | None = None
     rf_benchmark: str = "US 10Y (^TNX)"
     rf_bounds: tuple[float, float] = (0.02, 0.065)
     is_otc_only: bool = False
@@ -290,7 +295,9 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     "TCEHY": IssuerInfo(
         ticker="TCEHY", yf_primary="TCEHY", trading_currency="USD", reporting_currency="CNY",
         sec_filer=False, yf_secondary="0700.HK", secondary_currency="HKD", adr_ratio=1.0,
-        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD", rf_benchmark="China/HK 10Y",
+        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD",
+        adr_fx_pair="HKD=X", adr_fx_quote_mode="CCY_PER_USD",
+        rf_benchmark="China/HK 10Y",
         rf_bounds=(0.015, 0.055), default_fye_mmdd="1231",
     ),
     "UMG.AS": IssuerInfo(
@@ -332,7 +339,7 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     ),
     "DNP.WA": IssuerInfo(
         ticker="DNP.WA", yf_primary="DNP.WA", trading_currency="PLN", reporting_currency="PLN",
-        sec_filer=False, fx_pair="EURPLN=X", fx_quote_mode="CCY_PER_USD",
+        sec_filer=False, fx_pair="EURPLN=X", fx_quote_mode="CROSS_RATE",
         rf_benchmark="Poland 10Y Gov", rf_bounds=(0.035, 0.075), default_fye_mmdd="1231",
     ),
     "NEKG.DE": IssuerInfo(
@@ -397,7 +404,9 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     "BYDDF": IssuerInfo(
         ticker="BYDDF", yf_primary="BYDDF", trading_currency="USD", reporting_currency="CNY",
         sec_filer=False, yf_secondary="1211.HK", secondary_currency="HKD", adr_ratio=1.0,
-        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD", rf_benchmark="China/US 10Y",
+        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD",
+        adr_fx_pair="HKD=X", adr_fx_quote_mode="CCY_PER_USD",
+        rf_benchmark="China/US 10Y",
         rf_bounds=(0.015, 0.055), default_fye_mmdd="1231",
     ),
     "ADDDF": IssuerInfo(
@@ -532,8 +541,7 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     ),
     "BDRBF": IssuerInfo(
         ticker="BDRBF", yf_primary="BDRBF", trading_currency="USD", reporting_currency="USD",
-        sec_filer=False, is_otc_only=True, fx_pair="CAD=X", fx_quote_mode="CCY_PER_USD",
-        default_fye_mmdd="1231",
+        sec_filer=False, is_otc_only=True, default_fye_mmdd="1231",
     ),
     "QQ.L": IssuerInfo(
         ticker="QQ.L", yf_primary="QQ.L", trading_currency="GBP", reporting_currency="GBP",
@@ -551,9 +559,10 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
+    # Watchlist OTC ordinary alias (1:1) mapped to XETRA primary BAS.DE (matches ADDDF/NSRGF/KYCCF convention)
     "BFFAF": IssuerInfo(
         ticker="BFFAF", yf_primary="BAS.DE", trading_currency="EUR", reporting_currency="EUR",
-        sec_filer=False, yf_secondary="BASFY", secondary_currency="USD", adr_ratio=0.25,
+        sec_filer=False, yf_secondary="BFFAF", secondary_currency="USD", adr_ratio=1.0,
         fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
@@ -569,18 +578,17 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     ),
     "BETSb.ST": IssuerInfo(
         ticker="BETSb.ST", yf_primary="BETS-B.ST", trading_currency="SEK", reporting_currency="EUR",
-        sec_filer=False, fx_pair="EURSEK=X", fx_quote_mode="CCY_PER_USD",
+        sec_filer=False, fx_pair="EURSEK=X", fx_quote_mode="CROSS_RATE",
         rf_benchmark="Sweden/EUR 10Y", rf_bounds=(0.015, 0.05), default_fye_mmdd="1231",
     ),
     "KAMBI.ST": IssuerInfo(
         ticker="KAMBI.ST", yf_primary="KAMBI.ST", trading_currency="SEK", reporting_currency="EUR",
-        sec_filer=False, fx_pair="EURSEK=X", fx_quote_mode="CCY_PER_USD",
+        sec_filer=False, fx_pair="EURSEK=X", fx_quote_mode="CROSS_RATE",
         rf_benchmark="Sweden/EUR 10Y", rf_bounds=(0.015, 0.05), default_fye_mmdd="1231",
     ),
     "MAERSKa.CO": IssuerInfo(
         ticker="MAERSKa.CO", yf_primary="MAERSK-A.CO", trading_currency="DKK", reporting_currency="USD",
-        sec_filer=False, yf_secondary="MAERSK-B.CO", secondary_currency="DKK",
-        fx_pair="DKK=X", fx_quote_mode="CCY_PER_USD",
+        sec_filer=False, fx_pair="DKK=X", fx_quote_mode="CCY_PER_USD",
         rf_benchmark="Denmark/US 10Y", rf_bounds=(0.015, 0.055), default_fye_mmdd="1231",
     ),
     "MBGn": IssuerInfo(
@@ -599,10 +607,10 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
+    # Watchlist symbol maps to DAX-indexed liquid preference share VOW3.DE (voting VOW.DE trades at a class spread)
     "VOWG": IssuerInfo(
         ticker="VOWG", yf_primary="VOW3.DE", trading_currency="EUR", reporting_currency="EUR",
-        sec_filer=False, yf_secondary="VOW.DE", secondary_currency="EUR",
-        fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
+        sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
     "LXSG": IssuerInfo(
@@ -610,7 +618,7 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         sec_filer=False, fx_pair="EURUSD=X", fx_quote_mode="USD_PER_CCY",
         rf_benchmark="German 10Y Bund", rf_bounds=(0.015, 0.045), default_fye_mmdd="1231",
     ),
-    # C-Tier SEC foreign private issuers, dual-listed Canadian/European ADRs & financial/REIT issuers
+    # C-Tier SEC foreign private issuers, dual-listed ADRs, share-class aliases & financial/REIT issuers
     "ENB": IssuerInfo(
         ticker="ENB", yf_primary="ENB.TO", trading_currency="CAD", reporting_currency="CAD",
         sec_filer=True, yf_secondary="ENB", secondary_currency="USD", adr_ratio=1.0,
@@ -621,7 +629,9 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     "BABA": IssuerInfo(
         ticker="BABA", yf_primary="BABA", trading_currency="USD", reporting_currency="CNY",
         sec_filer=True, yf_secondary="9988.HK", secondary_currency="HKD", adr_ratio=8.0,
-        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD", cik="0001577552",
+        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD",
+        adr_fx_pair="HKD=X", adr_fx_quote_mode="CCY_PER_USD",
+        cik="0001577552",
     ),
     "PDD": IssuerInfo(
         ticker="PDD", yf_primary="PDD", trading_currency="USD", reporting_currency="CNY",
@@ -648,10 +658,10 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
         ticker="BP", yf_primary="BP", trading_currency="USD", reporting_currency="USD",
         sec_filer=True, adr_ratio=6.0, cik="0000313807",
     ),
+    # Watchlist OTC alias for Equinor ASA; coverage uses liquid 1:1 NYSE ADR EQNR (USD/USD) as primary proxy
     "STOHF": IssuerInfo(
         ticker="STOHF", yf_primary="EQNR", trading_currency="USD", reporting_currency="USD",
-        sec_filer=True, yf_secondary="EQNR", secondary_currency="USD", adr_ratio=1.0,
-        fx_pair="NOK=X", fx_quote_mode="CCY_PER_USD", cik="0001140625",
+        sec_filer=True, cik="0001140625",
     ),
     "DOO.TO": IssuerInfo(
         ticker="DOO.TO", yf_primary="DOO.TO", trading_currency="CAD", reporting_currency="CAD",
@@ -710,7 +720,9 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     "BIDU": IssuerInfo(
         ticker="BIDU", yf_primary="BIDU", trading_currency="USD", reporting_currency="CNY",
         sec_filer=True, yf_secondary="9888.HK", secondary_currency="HKD", adr_ratio=8.0,
-        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD", cik="0001329099",
+        fx_pair="CNY=X", fx_quote_mode="CCY_PER_USD",
+        adr_fx_pair="HKD=X", adr_fx_quote_mode="CCY_PER_USD",
+        cik="0001329099",
     ),
     "GOOS": IssuerInfo(
         ticker="GOOS", yf_primary="GOOS.TO", trading_currency="CAD", reporting_currency="CAD",
@@ -725,6 +737,9 @@ ISSUER_REGISTRY: dict[str, IssuerInfo] = {
     "CNC": IssuerInfo(ticker="CNC", yf_primary="CNC", is_financial_or_reit=True, cik="0001071739"),
 }
 
+# Case-insensitive lookup index so mixed-case canonical keys (e.g., BNRGn, BETSb.ST, MAERSKa.CO, MBGn) resolve reliably.
+_REGISTRY_BY_UPPER: dict[str, IssuerInfo] = {k.upper(): v for k, v in ISSUER_REGISTRY.items()}
+
 
 def get_issuer_info(
     ticker: str,
@@ -738,7 +753,7 @@ def get_issuer_info(
     can NEVER override trusted `sec_filer` or `is_financial_or_reit` flags.
     """
     key = ticker.upper()
-    base = ISSUER_REGISTRY.get(key)
+    base = _REGISTRY_BY_UPPER.get(key)
     if base is None:
         # Infer basic defaults for unseen international tickers via exchange suffix
         if key.endswith((".PA", ".AS", ".DE", ".MI", ".MC")):
@@ -810,6 +825,8 @@ def get_issuer_info(
             adr_ratio=base.adr_ratio,
             fx_pair=base.fx_pair,
             fx_quote_mode=base.fx_quote_mode,
+            adr_fx_pair=base.adr_fx_pair,
+            adr_fx_quote_mode=base.adr_fx_quote_mode,
             rf_benchmark=base.rf_benchmark,
             rf_bounds=base.rf_bounds,
             is_otc_only=base.is_otc_only,
@@ -833,6 +850,8 @@ def get_issuer_info(
         adr_ratio=float(manifest["adr_ratio"]) if manifest.get("adr_ratio") is not None else base.adr_ratio,
         fx_pair=manifest.get("fx_pair", base.fx_pair),
         fx_quote_mode=manifest.get("fx_quote_mode", base.fx_quote_mode),
+        adr_fx_pair=manifest.get("adr_fx_pair", base.adr_fx_pair),
+        adr_fx_quote_mode=manifest.get("adr_fx_quote_mode", base.adr_fx_quote_mode),
         rf_benchmark=manifest.get("rf_benchmark", base.rf_benchmark),
         rf_bounds=base.rf_bounds,
         is_otc_only=base.is_otc_only,

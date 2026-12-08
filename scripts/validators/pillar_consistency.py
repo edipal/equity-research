@@ -405,6 +405,14 @@ def _convert_amount_to_ccy(
             return val_m * ccy_per_usd
         if tgt_ccy == "USD" and src_ccy != "USD":
             return val_m / ccy_per_usd
+    elif issuer.fx_quote_mode == "CROSS_RATE" and issuer.fx_pair:
+        pair_code = issuer.fx_pair.upper().removesuffix("=X")
+        if len(pair_code) == 6:
+            base_ccy, quote_ccy = pair_code[:3], pair_code[3:]
+            if src_ccy == base_ccy and tgt_ccy == quote_ccy:
+                return val_m * fx_rate
+            if src_ccy == quote_ccy and tgt_ccy == base_ccy:
+                return val_m / fx_rate
     return None
 
 
