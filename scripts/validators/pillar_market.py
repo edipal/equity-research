@@ -63,9 +63,42 @@ def _resolve_reported_price(
                 return am.current_prices[0].value, am.raw_sources.get("current_price", key)
         return None, ""
     else:
+        sec_ccy = (issuer.secondary_currency or "USD").upper()
         if model.secondary_price is not None:
-            return model.secondary_price, "model (secondary)"
-        sec_ccy = issuer.secondary_currency or "USD"
+            # Guard against US-ADS-primary models (e.g., BIDU/BABA) where an "ADS Price" label repeats
+            # the primary USD price rather than quoting the foreign ordinary secondary (e.g., 9888.HK in HKD).
+            # Require explicit cell/label provenance so a legitimate 1:1 parity secondary quote is never hidden.
+            same_cell = (
+                bool(model.secondary_price_coord)
+                and bool(model.current_price_coord)
+                and model.secondary_price_coord == model.current_price_coord
+            )
+            lbl_up = (model.secondary_price_label or "").upper()
+            sec_sym_up = (issuer.yf_secondary or "").upper()
+            prim_sym_up = issuer.yf_primary.upper()
+            mentions_secondary = (
+                (sec_ccy and re.search(rf"\b{re.escape(sec_ccy)}\b", lbl_up) is not None)
+                or (bool(sec_sym_up) and sec_sym_up in lbl_up)
+            )
+            mentions_primary = (
+                re.search(r"\b(?:USD|ADS|ADR|OTC)\b", lbl_up) is not None
+                or (bool(prim_sym_up) and re.search(rf"\b{re.escape(prim_sym_up)}\b", lbl_up) is not None)
+            )
+            is_duplicate_primary_ads = (
+                issuer.trading_currency.upper() == "USD"
+                and sec_ccy != "USD"
+                and not mentions_secondary
+                and (
+                    same_cell
+                    or (bool(lbl_up) and mentions_primary)
+                    or (
+                        model.current_price is not None
+                        and abs(model.secondary_price - model.current_price) <= 1e-6
+                    )
+                )
+            )
+            if not is_duplicate_primary_ads:
+                return model.secondary_price, "model (secondary)"
         for key in ("valuation_md", "thesis_md", "docx"):
             am = artifacts_map.get(key)
             if am and am.current_prices:
@@ -359,12 +392,16 @@ def run_market_pillar(
             )
 
     # 3. Spot FX Rate (MKT.FX)
+    fx_gt_rates: dict[str, float] = {}
+    meta["fx_gt_rates"] = fx_gt_rates
     fx_gt_rate: float | None = None
     if issuer.fx_pair:
         fx_data = market_client.get_fx_rate(issuer.fx_pair, val_date)
         rep_fx, fx_src = _resolve_reported_fx(model, artifacts_map)
         if fx_data is not None:
             fx_gt_rate = fx_data["rate"]
+            if fx_gt_rate and fx_gt_rate > 0:
+                fx_gt_rates[issuer.fx_pair] = float(fx_gt_rate)
         if rep_fx is not None and fx_gt_rate is not None:
             # Handle quote inversion automatically (e.g. USD/EUR vs EUR/USD)
             inv_gt = 1.0 / fx_gt_rate if fx_gt_rate > 0 else fx_gt_rate
@@ -406,56 +443,102 @@ def run_market_pillar(
             )
 
     # 4a. ADR Target Parity (MKT.ADR_PARITY)
-    if issuer.yf_secondary and issuer.adr_ratio and issuer.fx_pair and issuer.trading_currency != (issuer.secondary_currency or "USD"):
+    parity_fx_pair = issuer.adr_fx_pair or issuer.fx_pair
+    parity_fx_mode = issuer.adr_fx_quote_mode or issuer.fx_quote_mode
+    trd_ccy = issuer.trading_currency.upper()
+    sec_ccy = (issuer.secondary_currency or "USD").upper()
+    if issuer.yf_secondary and issuer.adr_ratio and parity_fx_pair and trd_ccy != sec_ccy:
         val_am = artifacts_map.get("valuation_md") or artifacts_map.get("thesis_md")
         if val_am and len(val_am.target_prices) >= 2:
-            home_tgt = _pick_amount_for_currency(val_am.target_prices, issuer.trading_currency)
-            sec_tgt = _pick_amount_for_currency(val_am.target_prices, issuer.secondary_currency or "USD")
-            rep_fx, _ = _resolve_reported_fx(model, artifacts_map)
-            use_fx = rep_fx or fx_gt_rate
+            home_tgt = _pick_amount_for_currency(val_am.target_prices, trd_ccy)
+            sec_tgt = _pick_amount_for_currency(val_am.target_prices, sec_ccy)
+            if issuer.adr_fx_pair and issuer.adr_fx_pair != issuer.fx_pair:
+                p_fx_data = market_client.get_fx_rate(parity_fx_pair, val_date)
+                parity_gt_rate = p_fx_data["rate"] if p_fx_data is not None else None
+                if parity_gt_rate and parity_gt_rate > 0:
+                    fx_gt_rates[issuer.adr_fx_pair] = float(parity_gt_rate)
+                use_fx = parity_gt_rate
+            else:
+                parity_gt_rate = fx_gt_rate
+                rep_fx, _ = _resolve_reported_fx(model, artifacts_map)
+                use_fx = rep_fx or parity_gt_rate
             if home_tgt is not None and sec_tgt is not None and use_fx is not None and use_fx > 0:
-                # Compute expected ADR target from home target & FX orientation
-                if issuer.fx_quote_mode == "USD_PER_CCY":
-                    # If use_fx is inverted (< 0.5 for EURUSD shouldn't happen, but normalize via fx_gt_rate)
-                    usd_per_ccy = use_fx if (fx_gt_rate is None or abs(use_fx - fx_gt_rate) <= abs(1.0 / use_fx - fx_gt_rate)) else 1.0 / use_fx
-                    expected_adr = home_tgt * issuer.adr_ratio * usd_per_ccy
-                else:
-                    ccy_per_usd = use_fx if use_fx > 1.0 else (1.0 / use_fx)
-                    expected_adr = (home_tgt * issuer.adr_ratio) / ccy_per_usd
+                expected_adr: float | None = None
+                if trd_ccy != "USD" and sec_ccy == "USD":
+                    # Foreign ordinary primary -> USD ADR/OTC secondary (e.g., 2330.TW -> TSM 5:1, ASML.AS -> ASML 1:1)
+                    if parity_fx_mode == "USD_PER_CCY":
+                        usd_per_ccy = (
+                            use_fx
+                            if (parity_gt_rate is None or abs(use_fx - parity_gt_rate) <= abs(1.0 / use_fx - parity_gt_rate))
+                            else 1.0 / use_fx
+                        )
+                        expected_adr = home_tgt * issuer.adr_ratio * usd_per_ccy
+                    elif parity_fx_mode == "CCY_PER_USD":
+                        ccy_per_usd = (
+                            use_fx
+                            if (parity_gt_rate is not None and abs(use_fx - parity_gt_rate) <= abs(1.0 / use_fx - parity_gt_rate))
+                            else (use_fx if use_fx > 1.0 else (1.0 / use_fx))
+                        )
+                        expected_adr = (home_tgt * issuer.adr_ratio) / ccy_per_usd
+                elif trd_ccy == "USD" and sec_ccy != "USD":
+                    # USD ADS/OTC primary -> foreign ordinary secondary (e.g., BABA -> 9988.HK 8:1, RCI -> RCI-B.TO 1:1)
+                    if parity_fx_mode == "USD_PER_CCY":
+                        usd_per_ccy = (
+                            use_fx
+                            if (parity_gt_rate is None or abs(use_fx - parity_gt_rate) <= abs(1.0 / use_fx - parity_gt_rate))
+                            else 1.0 / use_fx
+                        )
+                        expected_adr = (home_tgt / issuer.adr_ratio) / usd_per_ccy
+                    elif parity_fx_mode == "CCY_PER_USD":
+                        ccy_per_usd = (
+                            use_fx
+                            if (parity_gt_rate is not None and abs(use_fx - parity_gt_rate) <= abs(1.0 / use_fx - parity_gt_rate))
+                            else (use_fx if use_fx > 1.0 else (1.0 / use_fx))
+                        )
+                        expected_adr = (home_tgt * ccy_per_usd) / issuer.adr_ratio
+                elif parity_fx_mode == "CROSS_RATE":
+                    pair_code = parity_fx_pair.upper().removesuffix("=X")
+                    if len(pair_code) == 6:
+                        base_ccy, quote_ccy = pair_code[:3], pair_code[3:]
+                        if trd_ccy == base_ccy and sec_ccy == quote_ccy:
+                            expected_adr = home_tgt * issuer.adr_ratio * use_fx
+                        elif trd_ccy == quote_ccy and sec_ccy == base_ccy:
+                            expected_adr = (home_tgt * issuer.adr_ratio) / use_fx
 
-                d_abs = sec_tgt - expected_adr
-                d_pct = abs(d_abs) / max(expected_adr, 1e-9)
-                # Check if an ADR premium is explicitly discussed in Valuation_Analysis.md (e.g., TSM)
-                adr_prem_noted = False
-                if val_am.path.is_file():
-                    txt = val_am.path.read_text(encoding="utf-8", errors="ignore")
-                    if re.search(r"\badr\s+premium\b", txt, re.IGNORECASE):
-                        adr_prem_noted = True
-                if d_pct <= 0.01:
-                    sev = Severity.PASS
-                elif adr_prem_noted:
-                    sev = Severity.WARN
-                else:
-                    sev = Severity.FAIL
-                checks.append(
-                    CheckResult(
-                        id="MKT.ADR_PARITY",
-                        pillar="market",
-                        severity=sev,
-                        metric=f"ADR Target FX Conversion ({issuer.ticker})",
-                        expected=round(expected_adr, 2),
-                        actual=round(sec_tgt, 2),
-                        delta_abs=d_abs,
-                        delta_pct=d_pct,
-                        tolerance="<=1.0% (unless ADR premium modeled)",
-                        sources={"artifact": val_am.raw_sources.get("target_price", val_am.path.name)},
-                        message=(
-                            f"ADR target ({sec_tgt:.2f}) vs FX-converted home target ({expected_adr:.2f}, "
-                            f"ratio {issuer.adr_ratio:g}:1): delta {d_pct * 100:.2f}%"
-                            + (" [ADR premium explicitly modeled]." if adr_prem_noted else ".")
-                        ),
+                if expected_adr is not None:
+                    d_abs = sec_tgt - expected_adr
+                    d_pct = abs(d_abs) / max(expected_adr, 1e-9)
+                    # Check if an ADR premium is explicitly discussed in Valuation_Analysis.md (e.g., TSM)
+                    adr_prem_noted = False
+                    if val_am.path.is_file():
+                        txt = val_am.path.read_text(encoding="utf-8", errors="ignore")
+                        if re.search(r"\badr\s+premium\b", txt, re.IGNORECASE):
+                            adr_prem_noted = True
+                    if d_pct <= 0.01:
+                        sev = Severity.PASS
+                    elif adr_prem_noted:
+                        sev = Severity.WARN
+                    else:
+                        sev = Severity.FAIL
+                    checks.append(
+                        CheckResult(
+                            id="MKT.ADR_PARITY",
+                            pillar="market",
+                            severity=sev,
+                            metric=f"ADR Target FX Conversion ({issuer.ticker})",
+                            expected=round(expected_adr, 2),
+                            actual=round(sec_tgt, 2),
+                            delta_abs=d_abs,
+                            delta_pct=d_pct,
+                            tolerance="<=1.0% (unless ADR premium modeled)",
+                            sources={"artifact": val_am.raw_sources.get("target_price", val_am.path.name)},
+                            message=(
+                                f"ADR target ({sec_tgt:.2f}) vs FX-converted home target ({expected_adr:.2f}, "
+                                f"ratio {issuer.adr_ratio:g}:1 via {parity_fx_pair}): delta {d_pct * 100:.2f}%"
+                                + (" [ADR premium explicitly modeled]." if adr_prem_noted else ".")
+                            ),
+                        )
                     )
-                )
 
     # 5. Risk-Free Rate Check (MKT.RF)
     rf = model.risk_free_rate

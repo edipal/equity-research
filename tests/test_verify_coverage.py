@@ -29,13 +29,14 @@ if str(SCRIPTS_DIR) not in sys.path:
     sys.path.insert(0, str(SCRIPTS_DIR))
 
 import verify_coverage  # noqa: E402
-from validators.artifact_extract import extract_docx_artifact, extract_markdown_artifact  # noqa: E402
+from validators.artifact_extract import CurrencyAmount, extract_docx_artifact, extract_markdown_artifact  # noqa: E402
 from validators.excel_extract import _detect_currency_from_grid, extract_model  # noqa: E402
 from validators.market_client import MarketClient  # noqa: E402
 from validators.models import Severity  # noqa: E402
+from validators.pillar_consistency import _check_mktcap_ev_consistency, _convert_amount_to_ccy  # noqa: E402
 from validators.pillar_historical import _detect_issuer_fy_offset, run_historical_pillar  # noqa: E402
 from validators.pillar_market import run_market_pillar  # noqa: E402
-from validators.registry import IssuerInfo, get_issuer_info  # noqa: E402
+from validators.registry import ISSUER_REGISTRY, _REGISTRY_BY_UPPER, IssuerInfo, get_issuer_info  # noqa: E402
 from validators.sec_client import SecClient  # noqa: E402
 
 
@@ -3837,6 +3838,447 @@ class TestVerifyCoverageOffline(unittest.TestCase):
             self.assertEqual(m_fetch_no_cik.call_count, 1)
             self.assertNotIn("cached:", src2)
             self.assertFalse(sec_no_cik.cache_used)
+
+
+class TestIssuerRegistryInvariants(unittest.TestCase):
+    """Table-driven invariants across all ISSUER_REGISTRY entries and FX/ADR parity edge cases."""
+
+    VALID_FX_MODES = {"USD_PER_CCY", "CCY_PER_USD", "CROSS_RATE"}
+
+    def test_every_registry_key_resolves_case_insensitively(self) -> None:
+        """Every ISSUER_REGISTRY key (including mixed-case keys like BNRGn, BETSb.ST, MAERSKa.CO, MBGn) must resolve."""
+        self.assertEqual(
+            len(_REGISTRY_BY_UPPER),
+            len(ISSUER_REGISTRY),
+            msg="Case-insensitive duplicate ticker keys detected in ISSUER_REGISTRY",
+        )
+        for key, expected in ISSUER_REGISTRY.items():
+            for variant in (key, key.upper(), key.lower()):
+                resolved = get_issuer_info(variant)
+                self.assertEqual(
+                    resolved,
+                    expected,
+                    msg=f"get_issuer_info({variant!r}) did not resolve to ISSUER_REGISTRY[{key!r}]",
+                )
+        # Explicitly verify the four mixed-case C-Tier entries never fall back to US SEC defaults
+        for key, yf_prim in (
+            ("BNRGn", "BNR.DE"),
+            ("BETSb.ST", "BETS-B.ST"),
+            ("MAERSKa.CO", "MAERSK-A.CO"),
+            ("MBGn", "MBG.DE"),
+        ):
+            info = get_issuer_info(key)
+            self.assertEqual(info.yf_primary, yf_prim)
+            self.assertFalse(info.sec_filer)
+
+    def test_registry_structural_and_fx_invariants(self) -> None:
+        """Validate structural, FX quote mode, ADR parity FX, CIK, and pence metadata across all registry entries."""
+        def _assert_fx_spec(ticker: str, field: str, pair: str | None, mode: str | None) -> None:
+            self.assertEqual(
+                pair is None,
+                mode is None,
+                msg=f"{ticker}: {field}_pair={pair!r} and {field}_quote_mode={mode!r} must both be set or both None",
+            )
+            if pair is None or mode is None:
+                return
+            self.assertIn(mode, self.VALID_FX_MODES, msg=f"{ticker}: invalid {field}_quote_mode={mode!r}")
+            self.assertTrue(pair.endswith("=X"), msg=f"{ticker}: {field}_pair={pair!r} must end with '=X'")
+            code = pair[:-2].upper()
+            if mode == "USD_PER_CCY":
+                self.assertTrue(
+                    len(code) == 6 and code.endswith("USD") and code[:3] != "USD",
+                    msg=f"{ticker}: USD_PER_CCY pair {pair!r} must have format <CCY>USD=X",
+                )
+            elif mode == "CCY_PER_USD":
+                valid_3 = len(code) == 3 and code != "USD"
+                valid_6 = len(code) == 6 and code.startswith("USD") and code[3:] != "USD"
+                self.assertTrue(
+                    valid_3 or valid_6,
+                    msg=f"{ticker}: CCY_PER_USD pair {pair!r} cannot be a non-USD cross (use CROSS_RATE)",
+                )
+            elif mode == "CROSS_RATE":
+                self.assertTrue(
+                    len(code) == 6 and code[:3] != "USD" and code[3:] != "USD",
+                    msg=f"{ticker}: CROSS_RATE pair {pair!r} must be a 6-letter non-USD cross <BASE><QUOTE>=X",
+                )
+
+        for key, info in ISSUER_REGISTRY.items():
+            self.assertEqual(info.ticker, key, msg=f"Key {key!r} != info.ticker {info.ticker!r}")
+            self.assertTrue(bool(info.yf_primary), msg=f"{key}: missing yf_primary")
+
+            if info.yf_secondary is not None:
+                self.assertNotEqual(
+                    info.yf_secondary.upper(),
+                    info.yf_primary.upper(),
+                    msg=f"{key}: self-referential yf_primary == yf_secondary == {info.yf_primary!r}",
+                )
+                self.assertIsNotNone(info.secondary_currency, msg=f"{key}: yf_secondary requires secondary_currency")
+                self.assertIsNotNone(info.adr_ratio, msg=f"{key}: yf_secondary requires explicit adr_ratio")
+                self.assertGreater(info.adr_ratio or 0.0, 0.0, msg=f"{key}: adr_ratio must be positive")
+
+            _assert_fx_spec(key, "fx", info.fx_pair, info.fx_quote_mode)
+            _assert_fx_spec(key, "adr_fx", info.adr_fx_pair, info.adr_fx_quote_mode)
+
+            # ADR parity FX pair must match the secondary/trading currency pair (not reporting currency!)
+            if (
+                info.yf_secondary
+                and info.adr_ratio
+                and info.secondary_currency
+                and info.trading_currency.upper() != info.secondary_currency.upper()
+            ):
+                parity_pair = info.adr_fx_pair or info.fx_pair
+                self.assertIsNotNone(parity_pair, msg=f"{key}: dual-currency ADR requires fx_pair or adr_fx_pair")
+                ccys = {info.trading_currency.upper(), info.secondary_currency.upper()}
+                non_usd = ccys - {"USD"}
+                if len(non_usd) == 1:
+                    req_ccy = next(iter(non_usd))
+                    self.assertIn(
+                        req_ccy,
+                        (parity_pair or "").upper(),
+                        msg=f"{key}: parity FX pair {parity_pair!r} does not cover currency {req_ccy!r}",
+                    )
+
+            if info.cik is not None:
+                self.assertTrue(
+                    len(info.cik) == 10 and info.cik.isdigit(),
+                    msg=f"{key}: cik {info.cik!r} must be a 10-digit numeric string",
+                )
+            for pcik in info.predecessor_ciks:
+                self.assertTrue(
+                    len(pcik) == 10 and pcik.isdigit(),
+                    msg=f"{key}: predecessor_cik {pcik!r} must be a 10-digit numeric string",
+                )
+
+            if info.yf_primary_pence:
+                self.assertTrue(
+                    info.yf_primary.upper().endswith(".L") and info.trading_currency.upper() == "GBP",
+                    msg=f"{key}: yf_primary_pence=True requires .L listing and GBP trading_currency",
+                )
+
+    def test_baba_hkd_adr_parity_uses_adr_fx_pair_and_usd_primary_orientation(self) -> None:
+        """BABA/BIDU report in CNY (fx_pair=CNY=X) but HKEX parity must use adr_fx_pair=HKD=X with USD->HKD orientation."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "BABA", current_price=86.44, target_price=118.0)
+            model = extract_model(cdir / "models" / "BABA_Financial_Model_2026-11-28.xlsx")
+            model.currency = "USD"
+            model.current_price = 86.44
+            # Repeated primary USD ADS row (provenance explicitly says BABA / USD) must not be compared against HKD 9988.HK
+            model.secondary_price = 86.44
+            model.secondary_price_label = "Current ADS Share Price (NYSE: BABA, USD)"
+            model.fx_rate = 6.6742  # USD/CNY reporting FX
+            model.risk_free_rate = 0.05
+
+            val_md = extract_markdown_artifact(cdir / "reports" / "BABA_Valuation_Analysis_2026-11-28.md", "valuation_md")
+            val_md.valuation_date = "2026-12-07"
+            # $118.00 USD ADS * 7.832 HKD/USD / 8 ord-per-ADS = HK$115.522
+            val_md.target_prices = [CurrencyAmount(118.0, "USD"), CurrencyAmount(115.52, "HKD")]
+
+            mkt_client = MarketClient(base / "cache", offline=True)
+
+            def _mock_fx(pair: str, dt: str) -> dict[str, Any]:
+                rates = {"CNY=X": 6.6742, "HKD=X": 7.832}
+                return {"pair": pair, "actual_date": dt, "rate": rates[pair]}
+
+            with mock.patch.object(
+                mkt_client,
+                "get_close_on_date",
+                side_effect=lambda sym, dt, **kw: {
+                    "symbol": sym,
+                    "actual_date": dt,
+                    "close": 86.44 if sym == "BABA" else 84.00,
+                    "high_52w": 120.0,
+                    "low_52w": 65.0,
+                    "splits_after_val": [],
+                },
+            ), mock.patch.object(
+                mkt_client, "get_fx_rate", side_effect=_mock_fx
+            ), mock.patch.object(
+                mkt_client, "get_us_10y_yield", return_value={"actual_date": "2026-12-07", "yield_decimal": 0.05}
+            ):
+                checks, _ = run_market_pillar(get_issuer_info("BABA"), model, {"valuation_md": val_md}, mkt_client)
+                by_id = {c.id: c for c in checks}
+                self.assertNotIn("MKT.PRICE.SECONDARY", by_id)
+                self.assertEqual(by_id["MKT.FX"].severity, Severity.PASS)
+                self.assertEqual(by_id["MKT.ADR_PARITY"].severity, Severity.PASS, msg=by_id["MKT.ADR_PARITY"].message)
+                self.assertIn("HKD=X", by_id["MKT.ADR_PARITY"].message)
+
+                # Generic "Current ADS Share Price" label (no USD or BABA) must ALSO be suppressed as primary ADS repeat
+                model.secondary_price = 86.44
+                model.secondary_price_label = "Current ADS Share Price"
+                checks_gen, _ = run_market_pillar(get_issuer_info("BABA"), model, {"valuation_md": val_md}, mkt_client)
+                self.assertNotIn("MKT.PRICE.SECONDARY", {c.id for c in checks_gen})
+
+                # A legitimate 1:1 numeric secondary quote explicitly labeled for 9988.HK / HKD MUST still be checked!
+                model.secondary_price = 86.44
+                model.secondary_price_label = "HKEX Ordinary Price (9988.HK, HKD)"
+                checks_sec, _ = run_market_pillar(get_issuer_info("BABA"), model, {"valuation_md": val_md}, mkt_client)
+                by_sec = {c.id: c for c in checks_sec}
+                self.assertIn("MKT.PRICE.SECONDARY", by_sec)
+                self.assertEqual(by_sec["MKT.PRICE.SECONDARY"].severity, Severity.FAIL)
+
+                # If HKD target is wrong by ~15% (e.g. mistakenly using CNY=X -> ~HK$98.45), parity MUST FAIL
+                model.secondary_price = None
+                model.secondary_price_label = ""
+                val_md.target_prices = [CurrencyAmount(118.0, "USD"), CurrencyAmount(98.45, "HKD")]
+                checks_bad, _ = run_market_pillar(get_issuer_info("BABA"), model, {"valuation_md": val_md}, mkt_client)
+                by_bad = {c.id: c for c in checks_bad}
+                self.assertEqual(by_bad["MKT.ADR_PARITY"].severity, Severity.FAIL)
+
+    def test_baba_consistency_hkd_mktcap_rejects_cny_and_uses_adr_fx_pair(self) -> None:
+        """Consistency FX conversion must reject CNY=X for HKD amounts and use adr_fx_pair (HKD=X) when supplied."""
+        baba = get_issuer_info("BABA")
+        # Without adr_fx_rate, HKD -> USD must return None (NEVER silently divide HKD by CNY=X 6.6742 -> $149.83!)
+        self.assertIsNone(_convert_amount_to_ccy(CurrencyAmount(1000.0, "HKD", "M"), "USD", baba, 6.6742))
+        # CNY -> USD still converts via fx_pair="CNY=X"
+        cny_usd = _convert_amount_to_ccy(CurrencyAmount(6674.2, "CNY", "M"), "USD", baba, 6.6742)
+        self.assertAlmostEqual(cny_usd or 0.0, 1000.0, places=2)
+        # With adr_fx_rate=7.832, HKD -> USD converts via adr_fx_pair="HKD=X" -> $127.68M
+        hkd_usd = _convert_amount_to_ccy(CurrencyAmount(1000.0, "HKD", "M"), "USD", baba, 6.6742, adr_fx_rate=7.832)
+        self.assertAlmostEqual(hkd_usd or 0.0, 1000.0 / 7.832, places=2)
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "BABA", current_price=86.44, target_price=118.0)
+            model = extract_model(cdir / "models" / "BABA_Financial_Model_2026-11-28.xlsx")
+            model.currency = "USD"
+            model.market_cap = 217286.0
+            model.fx_rate = 6.6742
+
+            val_md = extract_markdown_artifact(cdir / "reports" / "BABA_Valuation_Analysis_2026-11-28.md", "valuation_md")
+            val_md.market_caps = [CurrencyAmount(217286.0 * 7.832, "HKD", "M")]
+
+            # 1. Without manifest HKD rate: HKD market cap is skipped rather than falsely FAILing via CNY=X (+17.3%)
+            checks_no_hkd: list[Any] = []
+            _check_mktcap_ev_consistency(baba, model, {"valuation_md": val_md}, checks_no_hkd)
+            self.assertNotIn("CONS.MKTCAP", {c.id for c in checks_no_hkd})
+
+            # 2. With manifest HKD=X rate: HKD market cap converts via HKD=X and PASSes
+            checks_hkd: list[Any] = []
+            _check_mktcap_ev_consistency(
+                baba,
+                model,
+                {"valuation_md": val_md},
+                checks_hkd,
+                manifest={"hkd_fx_pair": "HKD=X", "hkd_fx_rate": 7.832},
+            )
+            by_hkd = {c.id: c for c in checks_hkd}
+            self.assertEqual(by_hkd["CONS.MKTCAP"].severity, Severity.PASS)
+
+            # 3. Manifest carrying HKDCNY=X (cross-pair) must NOT be misapplied as HKD=X
+            checks_cross: list[Any] = []
+            _check_mktcap_ev_consistency(
+                baba,
+                model,
+                {"valuation_md": val_md},
+                checks_cross,
+                manifest={"hkd_fx_pair": "HKDCNY=X", "hkd_fx_rate": 0.850363},
+            )
+            self.assertNotIn("CONS.MKTCAP", {c.id for c in checks_cross})
+
+    def test_usd_per_ccy_inverse_fx_conversion_and_expected_rate_alignment(self) -> None:
+        """USD_PER_CCY (EURUSD=X / GBPUSD=X) handles inverse EUR/USD quotes (0.9204) and expected_fx_rate alignment."""
+        asml = get_issuer_info("ASML")
+        # Canonical 1.0865 USD/EUR -> 1,000 EUR = $1,086.50
+        usd_dir = _convert_amount_to_ccy(CurrencyAmount(1000.0, "EUR", "M"), "USD", asml, 1.0865)
+        self.assertAlmostEqual(usd_dir or 0.0, 1086.50, places=2)
+        # Inverse 0.9204 EUR/USD (1 / 1.0865) -> 1,000 EUR = $1,086.48 (not $920.40!)
+        usd_inv = _convert_amount_to_ccy(CurrencyAmount(1000.0, "EUR", "M"), "USD", asml, 1.0 / 1.0865)
+        self.assertAlmostEqual(usd_inv or 0.0, 1086.50, places=2)
+        # With explicit expected_fx_rate (e.g., 2022 sub-parity 0.98 USD/EUR), aligns to exact expected rate
+        usd_sub = _convert_amount_to_ccy(
+            CurrencyAmount(1000.0, "EUR", "M"), "USD", asml, 0.98, expected_fx_rate=0.98
+        )
+        self.assertAlmostEqual(usd_sub or 0.0, 980.0, places=2)
+
+        # Also verify _check_mktcap_ev_consistency with inverse EUR/USD model FX rate + plumbed expected_fx_rates
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "ASML", current_price=700.0, target_price=800.0)
+            model = extract_model(cdir / "models" / "ASML_Financial_Model_2026-11-28.xlsx")
+            model.currency = "USD"
+            model.market_cap = 1086.5
+            model.fx_rate = 1.0 / 1.0865  # Inverse 0.9204 EUR/USD
+            val_md = extract_markdown_artifact(cdir / "reports" / "ASML_Valuation_Analysis_2026-11-28.md", "valuation_md")
+            val_md.market_caps = [CurrencyAmount(1000.0, "EUR", "M")]
+            checks: list[Any] = []
+            _check_mktcap_ev_consistency(
+                asml, model, {"valuation_md": val_md}, checks, expected_fx_rates={"EURUSD=X": 1.0865}
+            )
+            by_id = {c.id: c for c in checks}
+            self.assertEqual(by_id["CONS.MKTCAP"].severity, Severity.PASS)
+
+    def test_cross_rate_currency_conversion_eursek(self) -> None:
+        """CROSS_RATE converts non-USD cross pairs (EURSEK=X) in both canonical and inverse orientations."""
+        kambi = get_issuer_info("KAMBI.ST")
+        self.assertEqual(kambi.fx_pair, "EURSEK=X")
+        self.assertEqual(kambi.fx_quote_mode, "CROSS_RATE")
+        # Canonical quote-per-base orientation (11.2339 SEK/EUR)
+        sek_val = _convert_amount_to_ccy(CurrencyAmount(395.05, "EUR", "M"), "SEK", kambi, 11.2339)
+        self.assertIsNotNone(sek_val)
+        self.assertAlmostEqual(sek_val or 0.0, 395.05 * 11.2339, places=2)
+        eur_val = _convert_amount_to_ccy(CurrencyAmount(4437.94, "SEK", "M"), "EUR", kambi, 11.2339)
+        self.assertIsNotNone(eur_val)
+        self.assertAlmostEqual(eur_val or 0.0, 4437.94 / 11.2339, places=2)
+        # Inverse base-per-quote orientation (0.089016 EUR/SEK = 1 / 11.2339)
+        inv_rate = 1.0 / 11.2339
+        sek_inv = _convert_amount_to_ccy(CurrencyAmount(1000.0, "EUR", "M"), "SEK", kambi, inv_rate)
+        self.assertIsNotNone(sek_inv)
+        self.assertAlmostEqual(sek_inv or 0.0, 11233.9, places=1)
+        eur_inv = _convert_amount_to_ccy(CurrencyAmount(11233.9, "SEK", "M"), "EUR", kambi, inv_rate)
+        self.assertIsNotNone(eur_inv)
+        self.assertAlmostEqual(eur_inv or 0.0, 1000.0, places=1)
+        # Unrelated currency (USD) returns None for EURSEK=X
+        self.assertIsNone(_convert_amount_to_ccy(CurrencyAmount(1000.0, "USD", "M"), "EUR", kambi, 11.2339))
+
+    def test_stohf_proxy_and_manifest_override(self) -> None:
+        """STOHF defaults to liquid NYSE ADR EQNR proxy and allows explicit primary_listing='STOHF' override."""
+        stohf = get_issuer_info("STOHF")
+        self.assertEqual(stohf.yf_primary, "EQNR")
+        self.assertIsNone(stohf.yf_secondary)
+        self.assertIsNone(stohf.fx_pair)
+        self.assertTrue(stohf.sec_filer)
+        self.assertEqual(stohf.cik, "0001140625")
+
+        otc_override = get_issuer_info("STOHF", manifest={"primary_listing": "STOHF"})
+        self.assertEqual(otc_override.yf_primary, "STOHF")
+        self.assertTrue(otc_override.sec_filer)
+        self.assertEqual(otc_override.cik, "0001140625")
+
+    def test_direction_aware_secondary_price_extraction_baba_and_adddf(self) -> None:
+        """Secondary-price extraction must prefer HKEX/HKD for US-primary BABA while keeping USD ADR for foreign-primary ADDDF."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+
+            # 1. US-primary / HKD-secondary (BABA): workbook has both generic ADS row AND HKEX ordinary row -> HKEX wins!
+            baba_dir = _create_synthetic_company(base, "BABA", current_price=86.44, target_price=118.0)
+            baba_xlsx = baba_dir / "models" / "BABA_Financial_Model_2026-11-28.xlsx"
+            wb_b = openpyxl.load_workbook(baba_xlsx)
+            ws_b = wb_b["Valuation Summary"]
+            ws_b["A20"] = "Current ADS Share Price"
+            ws_b["B20"] = 86.44
+            ws_b["A21"] = "HKEX Ordinary Price (9988.HK, HKD)"
+            ws_b["B21"] = 85.80
+            wb_b.save(baba_xlsx)
+            baba_info = get_issuer_info("BABA")
+            m_baba = extract_model(
+                baba_xlsx,
+                default_currency=baba_info.reporting_currency,
+                ticker="BABA",
+                trading_currency=baba_info.trading_currency,
+                secondary_currency=baba_info.secondary_currency,
+            )
+            self.assertEqual(m_baba.secondary_price, 85.80)
+            self.assertIn("9988.HK", m_baba.secondary_price_label)
+
+            # 2. Foreign-primary / USD-secondary (ADDDF): workbook has USD ADR row AND EUR ordinary row -> USD ADR stays!
+            adddf_dir = _create_synthetic_company(base, "ADDDF", current_price=200.0, target_price=240.0)
+            adddf_xlsx = adddf_dir / "models" / "ADDDF_Financial_Model_2026-11-28.xlsx"
+            wb_a = openpyxl.load_workbook(adddf_xlsx)
+            ws_a = wb_a["Valuation Summary"]
+            ws_a["A20"] = "Current ADR Price (USD)"
+            ws_a["B20"] = 55.0
+            ws_a["A21"] = "Current Share Price (Ordinary, EUR)"
+            ws_a["B21"] = 200.0
+            wb_a.save(adddf_xlsx)
+            adddf_info = get_issuer_info("ADDDF")
+            m_adddf = extract_model(
+                adddf_xlsx,
+                default_currency=adddf_info.reporting_currency,
+                ticker="ADDDF",
+                trading_currency=adddf_info.trading_currency,
+                secondary_currency=adddf_info.secondary_currency,
+            )
+            self.assertEqual(m_adddf.secondary_price, 55.0)
+            self.assertIn("ADR", m_adddf.secondary_price_label)
+
+            # 3. Foreign-primary even if EUR ordinary or 52-Week/52W ADR rows (without High/Low) appear BEFORE USD ADR -> USD ADR still captured!
+            ws_a["A17"] = "52-Week ADR Price (USD)"
+            ws_a["B17"] = 72.0
+            ws_a["A18"] = "52 Week ADR Price (USD)"
+            ws_a["B18"] = 73.0
+            ws_a["A19"] = "52W ADR Price (USD)"
+            ws_a["B19"] = 74.0
+            ws_a["A20"] = "Current Share Price (Ordinary, EUR)"
+            ws_a["B20"] = 200.0
+            ws_a["A21"] = "Current ADR Price (USD)"
+            ws_a["B21"] = 55.0
+            wb_a.save(adddf_xlsx)
+            m_adddf_rev = extract_model(
+                adddf_xlsx,
+                default_currency=adddf_info.reporting_currency,
+                ticker="ADDDF",
+                trading_currency=adddf_info.trading_currency,
+                secondary_currency=adddf_info.secondary_currency,
+            )
+            self.assertEqual(m_adddf_rev.secondary_price, 55.0)
+            self.assertIn("ADR", m_adddf_rev.secondary_price_label)
+
+            # 4. Direct extract_model(..., ticker="BABA") auto-resolves registry direction and matches "Current Price (HKD)"
+            #    while ignoring "52-Week Price (HKD)" / "52W Price (HKD)" (without High/Low)
+            ws_b["A19"] = "52-Week Price (HKD)"
+            ws_b["B19"] = 120.0
+            ws_b["A20"] = "52W Price (HKD)"
+            ws_b["B20"] = 121.0
+            ws_b["A21"] = "Current Price (HKD)"
+            ws_b["B21"] = 85.80
+            wb_b.save(baba_xlsx)
+            m_baba_auto = extract_model(baba_xlsx, ticker="BABA")
+            self.assertEqual(m_baba_auto.secondary_price, 85.80)
+            self.assertEqual(m_baba_auto.secondary_price_label, "Current Price (HKD)")
+
+            # 5. Secondary symbol trigger without exchange keyword (e.g., "Current Price (CSU.TO)" on CNSWF)
+            cnswf_dir = _create_synthetic_company(base, "CNSWF", current_price=2400.0, target_price=2800.0)
+            cnswf_xlsx = cnswf_dir / "models" / "CNSWF_Financial_Model_2026-11-28.xlsx"
+            wb_c = openpyxl.load_workbook(cnswf_xlsx)
+            ws_c = wb_c["Valuation Summary"]
+            ws_c["A20"] = "Current Price (CSU.TO)"
+            ws_c["B20"] = 3420.0
+            wb_c.save(cnswf_xlsx)
+            m_cnswf = extract_model(cnswf_xlsx, ticker="CNSWF")
+            self.assertEqual(m_cnswf.secondary_price, 3420.0)
+            self.assertIn("CSU.TO", m_cnswf.secondary_price_label)
+
+    def test_bffaf_resolves_usd_otc_model_via_secondary(self) -> None:
+        """BFFAF maps XETRA primary BAS.DE (EUR) and 1:1 OTC secondary BFFAF (USD) without BASFY 0.25 ADR mismatch."""
+        bffaf = get_issuer_info("BFFAF")
+        self.assertEqual(bffaf.yf_primary, "BAS.DE")
+        self.assertEqual(bffaf.yf_secondary, "BFFAF")
+        self.assertEqual(bffaf.adr_ratio, 1.0)
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "BFFAF", current_price=55.75, target_price=64.0)
+            model = extract_model(cdir / "models" / "BFFAF_Financial_Model_2026-11-28.xlsx")
+            model.currency = "USD"
+            model.current_price = 55.75
+            model.fx_rate = 1.0865
+            model.risk_free_rate = 0.05
+
+            val_md = extract_markdown_artifact(cdir / "reports" / "BFFAF_Valuation_Analysis_2026-11-28.md", "valuation_md")
+            val_md.valuation_date = "2026-12-08"
+
+            mkt_client = MarketClient(base / "cache", offline=True)
+            with mock.patch.object(
+                mkt_client,
+                "get_close_on_date",
+                side_effect=lambda sym, dt, **kw: {
+                    "symbol": sym,
+                    "actual_date": dt,
+                    "close": 51.78 if sym == "BAS.DE" else 55.75,
+                    "high_52w": 60.0,
+                    "low_52w": 42.0,
+                    "splits_after_val": [],
+                },
+            ), mock.patch.object(
+                mkt_client, "get_fx_rate", return_value={"pair": "EURUSD=X", "actual_date": "2026-12-08", "rate": 1.0865}
+            ), mock.patch.object(
+                mkt_client, "get_us_10y_yield", return_value={"actual_date": "2026-12-08", "yield_decimal": 0.05}
+            ):
+                checks, _ = run_market_pillar(bffaf, model, {"valuation_md": val_md}, mkt_client)
+            by_id = {c.id: c for c in checks}
+            self.assertEqual(by_id["MKT.PRICE"].severity, Severity.PASS, msg=by_id["MKT.PRICE"].message)
+            self.assertIn("BFFAF", by_id["MKT.PRICE"].metric)
 
 
 if __name__ == "__main__":

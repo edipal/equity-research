@@ -422,6 +422,8 @@ class ModelExtraction:
     current_price: float | None = None
     current_price_coord: str | None = None
     secondary_price: float | None = None
+    secondary_price_coord: str | None = None
+    secondary_price_label: str = ""
     target_price_rounded: float | None = None
     target_price_raw: float | None = None
     target_price_coord: str | None = None
@@ -880,9 +882,21 @@ def _extract_valuation_and_wacc(
     model: ModelExtraction,
     sheet_grids: dict[str, dict[int, dict[int, tuple[Any, str]]]],
     sheetnames: list[str],
+    *,
+    trading_currency: str | None = None,
+    secondary_currency: str | None = None,
+    secondary_symbol: str | None = None,
 ) -> None:
     """Populate headline valuation, WACC, EV bridge, and weight fields from Defined Names + summary tabs."""
     dn = model.defined_names
+    sec_ccy_low = (secondary_currency or "").strip().lower()
+    sec_sym_low = (secondary_symbol or "").strip().lower()
+    prefer_foreign_secondary = bool(
+        trading_currency
+        and trading_currency.strip().upper() == "USD"
+        and sec_ccy_low
+        and sec_ccy_low != "usd"
+    )
 
     # 1. Defined Names first (schema-locked contract)
     def _dn_num(*keys: str) -> tuple[float | None, str | None]:
@@ -985,20 +999,55 @@ def _extract_valuation_and_wacc(
                 if (
                     model.current_price is None
                     and re.search(r"\bcurrent\s+(?:share\s+)?price\b|\bshare\s+price\b|\bspot\s+(?:share\s+)?price\b|\blast\s+close\b", low)
-                    and not re.search(r"\b(?:target|implied|dcf|blended|bear|bull|52[\s-]w|low|high|adr|ads|otc|brk-b|class\s+b)\b", low)
+                    and not re.search(r"\b(?:target|implied|dcf|blended|bear|bull|52[\s-]?(?:week|w)|low|high|adr|ads|otc|brk-b|class\s+b)\b", low)
                     and fval > 0
                 ):
                     model.current_price = fval
                     model.current_price_coord = coord
 
-                # Secondary / ADR / Class B current price
+                # Secondary / ADR / Class B current price (direction-aware for US-primary vs foreign-primary)
+                is_std_secondary = (
+                    re.search(
+                        r"\b(?:current|spot|market)\s+(?:share\s+)?price\b.*(?:adr|ads|otc|brk-b|class\s+b)\b"
+                        r"|\b(?:adr|ads|otc)\s+(?:current\s+|spot\s+)?(?:share\s+)?price\b",
+                        low,
+                    )
+                    is not None
+                )
+                has_sec_cue = (
+                    (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", low) is not None)
+                    or (bool(sec_sym_low) and sec_sym_low in low)
+                    or re.search(r"\b(?:hkex|tsx)\b", low) is not None
+                )
+                is_foreign_secondary = (
+                    prefer_foreign_secondary
+                    and has_sec_cue
+                    and re.search(r"\bprice\b", low) is not None
+                )
                 if (
-                    model.secondary_price is None
-                    and re.search(r"\b(?:current|spot|market)\s+(?:share\s+)?price\b.*(?:adr|ads|otc|brk-b|class\s+b)\b|\b(?:adr|ads|otc)\s+(?:current\s+|spot\s+)?(?:share\s+)?price\b", low)
-                    and not re.search(r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total)\b", low)
+                    coord != model.current_price_coord
+                    and (is_std_secondary or is_foreign_secondary)
+                    and not re.search(
+                        r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total|52[\s-]?(?:week|w)|low|high|bear|bull|dcf|blended)\b",
+                        low,
+                    )
                     and 0 < fval < 100_000
                 ):
-                    model.secondary_price = fval
+                    if model.secondary_price is None:
+                        model.secondary_price = fval
+                        model.secondary_price_coord = coord
+                        model.secondary_price_label = lbl
+                    elif prefer_foreign_secondary and is_foreign_secondary:
+                        prev_low = model.secondary_price_label.lower()
+                        prev_has_sec = (
+                            (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", prev_low) is not None)
+                            or (bool(sec_sym_low) and sec_sym_low in prev_low)
+                            or re.search(r"\b(?:hkex|tsx)\b", prev_low) is not None
+                        )
+                        if not prev_has_sec:
+                            model.secondary_price = fval
+                            model.secondary_price_coord = coord
+                            model.secondary_price_label = lbl
 
                 # Rounded 12M Target Price (only on non-football-field KPI summary rows, i.e. <= 3 numeric cells!)
                 if is_val_sheet and fval > 0 and num_count <= 3:
@@ -1533,8 +1582,27 @@ def extract_model(
     default_currency: str = "USD",
     *,
     ticker: str | None = None,
+    trading_currency: str | None = None,
+    secondary_currency: str | None = None,
+    secondary_symbol: str | None = None,
 ) -> ModelExtraction:
-    """Perform a single-pass read-only extraction of an Excel financial model via xlsx_scan.py."""
+    """Perform a single-pass read-only extraction of an Excel financial model via xlsx_scan.py.
+
+    Direction-aware secondary-price extraction uses `trading_currency`, `secondary_currency`, and
+    `secondary_symbol` (automatically resolved from `get_issuer_info(ticker)` when `ticker` is
+    provided and any of those arguments are omitted).
+    """
+    if ticker and (trading_currency is None or secondary_currency is None or secondary_symbol is None):
+        from .registry import get_issuer_info
+
+        reg_info = get_issuer_info(ticker)
+        if trading_currency is None:
+            trading_currency = reg_info.trading_currency
+        if secondary_currency is None:
+            secondary_currency = reg_info.secondary_currency
+        if secondary_symbol is None:
+            secondary_symbol = reg_info.yf_secondary
+
     # Pre-inspect OOXML XML (never mutates file)
     xml_info = inspect_workbook_xml(xlsx_path)
     scan = scan_workbook_formulas(
@@ -1568,7 +1636,14 @@ def extract_model(
             model.defined_names[dn_name.lower()] = (cell[0], f"{sn}!{cell[1]}")
 
     # Extract valuation & WACC first so valuation_date is available for unlabeled integer period cutoff
-    _extract_valuation_and_wacc(model, sheet_grids, model.sheetnames)
+    _extract_valuation_and_wacc(
+        model,
+        sheet_grids,
+        model.sheetnames,
+        trading_currency=trading_currency,
+        secondary_currency=secondary_currency,
+        secondary_symbol=secondary_symbol,
+    )
     val_cutoff_year: int | None = None
     if model.valuation_date and len(model.valuation_date) >= 4 and model.valuation_date[:4].isdigit():
         val_cutoff_year = int(model.valuation_date[:4]) - 1
