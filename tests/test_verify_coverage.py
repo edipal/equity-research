@@ -4003,6 +4003,12 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
                 self.assertEqual(by_id["MKT.ADR_PARITY"].severity, Severity.PASS, msg=by_id["MKT.ADR_PARITY"].message)
                 self.assertIn("HKD=X", by_id["MKT.ADR_PARITY"].message)
 
+                # Generic "Current ADS Share Price" label (no USD or BABA) must ALSO be suppressed as primary ADS repeat
+                model.secondary_price = 86.44
+                model.secondary_price_label = "Current ADS Share Price"
+                checks_gen, _ = run_market_pillar(get_issuer_info("BABA"), model, {"valuation_md": val_md}, mkt_client)
+                self.assertNotIn("MKT.PRICE.SECONDARY", {c.id for c in checks_gen})
+
                 # A legitimate 1:1 numeric secondary quote explicitly labeled for 9988.HK / HKD MUST still be checked!
                 model.secondary_price = 86.44
                 model.secondary_price_label = "HKEX Ordinary Price (9988.HK, HKD)"
@@ -4069,6 +4075,38 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
                 manifest={"hkd_fx_pair": "HKDCNY=X", "hkd_fx_rate": 0.850363},
             )
             self.assertNotIn("CONS.MKTCAP", {c.id for c in checks_cross})
+
+    def test_usd_per_ccy_inverse_fx_conversion_and_expected_rate_alignment(self) -> None:
+        """USD_PER_CCY (EURUSD=X / GBPUSD=X) handles inverse EUR/USD quotes (0.9204) and expected_fx_rate alignment."""
+        asml = get_issuer_info("ASML")
+        # Canonical 1.0865 USD/EUR -> 1,000 EUR = $1,086.50
+        usd_dir = _convert_amount_to_ccy(CurrencyAmount(1000.0, "EUR", "M"), "USD", asml, 1.0865)
+        self.assertAlmostEqual(usd_dir or 0.0, 1086.50, places=2)
+        # Inverse 0.9204 EUR/USD (1 / 1.0865) -> 1,000 EUR = $1,086.48 (not $920.40!)
+        usd_inv = _convert_amount_to_ccy(CurrencyAmount(1000.0, "EUR", "M"), "USD", asml, 1.0 / 1.0865)
+        self.assertAlmostEqual(usd_inv or 0.0, 1086.50, places=2)
+        # With explicit expected_fx_rate (e.g., 2022 sub-parity 0.98 USD/EUR), aligns to exact expected rate
+        usd_sub = _convert_amount_to_ccy(
+            CurrencyAmount(1000.0, "EUR", "M"), "USD", asml, 0.98, expected_fx_rate=0.98
+        )
+        self.assertAlmostEqual(usd_sub or 0.0, 980.0, places=2)
+
+        # Also verify _check_mktcap_ev_consistency with inverse EUR/USD model FX rate + plumbed expected_fx_rates
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "ASML", current_price=700.0, target_price=800.0)
+            model = extract_model(cdir / "models" / "ASML_Financial_Model_2026-11-28.xlsx")
+            model.currency = "USD"
+            model.market_cap = 1086.5
+            model.fx_rate = 1.0 / 1.0865  # Inverse 0.9204 EUR/USD
+            val_md = extract_markdown_artifact(cdir / "reports" / "ASML_Valuation_Analysis_2026-11-28.md", "valuation_md")
+            val_md.market_caps = [CurrencyAmount(1000.0, "EUR", "M")]
+            checks: list[Any] = []
+            _check_mktcap_ev_consistency(
+                asml, model, {"valuation_md": val_md}, checks, expected_fx_rates={"EURUSD=X": 1.0865}
+            )
+            by_id = {c.id: c for c in checks}
+            self.assertEqual(by_id["CONS.MKTCAP"].severity, Severity.PASS)
 
     def test_cross_rate_currency_conversion_eursek(self) -> None:
         """CROSS_RATE converts non-USD cross pairs (EURSEK=X) in both canonical and inverse orientations."""

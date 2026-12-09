@@ -995,14 +995,22 @@ def _extract_valuation_and_wacc(
 
                 # Secondary / ADR / Class B current price
                 if (
-                    model.secondary_price is None
-                    and re.search(r"\b(?:current|spot|market)\s+(?:share\s+)?price\b.*(?:adr|ads|otc|brk-b|class\s+b)\b|\b(?:adr|ads|otc)\s+(?:current\s+|spot\s+)?(?:share\s+)?price\b", low)
+                    coord != model.current_price_coord
+                    and re.search(r"\b(?:current|spot|market)\s+(?:share\s+)?price\b.*(?:adr|ads|otc|brk-b|class\s+b|hkex|tsx|ordinary)\b|\b(?:adr|ads|otc|hkex|secondary)\s+(?:current\s+|spot\s+)?(?:share\s+|ordinary\s+)?price\b", low)
                     and not re.search(r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total)\b", low)
                     and 0 < fval < 100_000
                 ):
-                    model.secondary_price = fval
-                    model.secondary_price_coord = coord
-                    model.secondary_price_label = lbl
+                    non_usd_ccy_pat = r"\b(?:hkd|cad|eur|gbp|jpy|twd|chf|nok|sek|dkk|hkex|tsx)\b"
+                    prev_is_generic_ads = (
+                        model.secondary_price is not None
+                        and re.search(r"\b(?:ads|adr|otc)\b", model.secondary_price_label.lower()) is not None
+                        and re.search(non_usd_ccy_pat, model.secondary_price_label.lower()) is None
+                    )
+                    cand_is_foreign_sec = re.search(non_usd_ccy_pat, low) is not None
+                    if model.secondary_price is None or (prev_is_generic_ads and cand_is_foreign_sec):
+                        model.secondary_price = fval
+                        model.secondary_price_coord = coord
+                        model.secondary_price_label = lbl
 
                 # Rounded 12M Target Price (only on non-football-field KPI summary rows, i.e. <= 3 numeric cells!)
                 if is_val_sheet and fval > 0 and num_count <= 3:

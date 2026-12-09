@@ -413,10 +413,12 @@ def _convert_with_pair(
     """Convert val_m between src_ccy and tgt_ccy only when (fx_pair, fx_quote_mode) covers {src_ccy, tgt_ccy}.
 
     Canonical orientation is quote_ccy per 1 base_ccy:
-    - USD_PER_CCY (e.g., EURUSD=X): auto-inverts if fx_rate >= 3.0.
-    - CCY_PER_USD (e.g., CNY=X, HKD=X): auto-inverts if fx_rate <= 1.0 (unless expected_fx_rate is supplied).
-    - CROSS_RATE (e.g., EURSEK=X, EURPLN=X): expects quote-per-base and auto-inverts sub-0.5 reciprocals
-      (e.g., 0.0890 EUR/SEK -> 11.236 SEK/EUR), or aligns to expected_fx_rate when supplied.
+    - USD_PER_CCY (e.g., EURUSD=X, GBPUSD=X): aligns to expected_fx_rate when supplied; otherwise auto-inverts
+      rates >= 3.0 or sub-1.0 EUR/GBP quotes (e.g., 0.9204 EUR/USD -> 1.0865 USD/EUR).
+    - CCY_PER_USD (e.g., CNY=X, HKD=X): aligns to expected_fx_rate when supplied; otherwise auto-inverts <= 1.0.
+    - CROSS_RATE (e.g., EURSEK=X, EURPLN=X): expects quote-per-base and aligns to expected_fx_rate when supplied;
+      without expected_fx_rate, auto-inverts sub-0.5 reciprocals (e.g., 0.0890 EUR/SEK -> 11.236 SEK/EUR).
+      Limitation: a future CROSS_RATE pair whose canonical rate is < 0.5 (e.g., EURKWD) requires expected_fx_rate.
     """
     if fx_rate is None or fx_rate <= 0:
         return None
@@ -434,7 +436,10 @@ def _convert_with_pair(
             else (1.0 / fx_rate)
         )
     elif fx_quote_mode == "USD_PER_CCY":
-        eff_rate = fx_rate if fx_rate < 3.0 else (1.0 / fx_rate)
+        if fx_rate >= 3.0 or (base_ccy in ("EUR", "GBP") and fx_rate < 1.0):
+            eff_rate = 1.0 / fx_rate
+        else:
+            eff_rate = fx_rate
     elif fx_quote_mode == "CCY_PER_USD":
         eff_rate = fx_rate if fx_rate > 1.0 else (1.0 / fx_rate)
     else:  # CROSS_RATE
@@ -493,7 +498,15 @@ def _check_mktcap_ev_consistency(
     artifacts_map: dict[str, ArtifactMetrics],
     checks: list[CheckResult],
     manifest: dict[str, Any] | None = None,
+    expected_fx_rates: dict[str, float] | None = None,
 ) -> None:
+    """Reconcile Market Cap and EV across deliverables using validated FX conversion.
+
+    Manifest FX schema: prefer the generic `adr_fx_rate` key matching `issuer.adr_fx_pair`
+    (with legacy fallback to `hkd_fx_rate` only when `adr_fx_pair == "HKD=X"` and `hkd_fx_pair`
+    is unset or `"HKD=X"`). When `expected_fx_rates` is plumbed from Pillar 2, inverse FX quotes
+    are normalized against live ground-truth rates.
+    """
     ccy = (model.currency or issuer.reporting_currency).upper()
     fx_rate = model.fx_rate
     if fx_rate is None:
@@ -502,6 +515,11 @@ def _check_mktcap_ev_consistency(
             if am and am.fx_rates:
                 fx_rate = am.fx_rates[0]
                 break
+
+    expected_fx = expected_fx_rates.get(issuer.fx_pair) if (expected_fx_rates and issuer.fx_pair) else None
+    expected_adr_fx = (
+        expected_fx_rates.get(issuer.adr_fx_pair) if (expected_fx_rates and issuer.adr_fx_pair) else None
+    )
 
     adr_fx_rate: float | None = None
     if manifest and issuer.adr_fx_pair:
@@ -519,6 +537,8 @@ def _check_mktcap_ev_consistency(
                     adr_fx_rate = v
             except (TypeError, ValueError):
                 pass
+    if adr_fx_rate is None and expected_adr_fx is not None and expected_adr_fx > 0:
+        adr_fx_rate = expected_adr_fx
 
     for field_name, chk_id, model_val, attr in (
         ("Market Cap", "CONS.MKTCAP", model.market_cap, "market_caps"),
@@ -544,7 +564,15 @@ def _check_mktcap_ev_consistency(
                 for a in amts:
                     if a.value <= 0:
                         continue
-                    conv = _convert_amount_to_ccy(a, ccy, issuer, fx_rate, adr_fx_rate=adr_fx_rate)
+                    conv = _convert_amount_to_ccy(
+                        a,
+                        ccy,
+                        issuer,
+                        fx_rate,
+                        adr_fx_rate=adr_fx_rate,
+                        expected_fx_rate=expected_fx,
+                        expected_adr_fx_rate=expected_adr_fx,
+                    )
                     if conv is not None and conv > 0:
                         vals.append(conv)
             if not vals:
@@ -1249,6 +1277,7 @@ def run_consistency_pillar(
     manifest: dict[str, Any] | None = None,
     has_local_companyfacts: bool = False,
     trusted_cik: str | None = None,
+    expected_fx_rates: dict[str, float] | None = None,
 ) -> tuple[list[CheckResult], bool]:
     """Execute Pillar 3 cross-artifact reconciliation & deterministic invariants.
 
@@ -1309,7 +1338,14 @@ def run_consistency_pillar(
     price = _check_price_consistency(issuer, model, artifacts_map, checks)
     target, _ = _check_target_price_consistency(issuer, model, artifacts_map, checks)
     _check_wacc_and_tg_consistency(model, artifacts_map, checks)
-    _check_mktcap_ev_consistency(issuer, model, artifacts_map, checks, manifest=manifest)
+    _check_mktcap_ev_consistency(
+        issuer,
+        model,
+        artifacts_map,
+        checks,
+        manifest=manifest,
+        expected_fx_rates=expected_fx_rates,
+    )
     _check_financial_tables_consistency(model, artifacts_map, checks)
 
     # 2. Deterministic Accounting & Valuation Invariants

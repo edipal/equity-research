@@ -80,14 +80,22 @@ def _resolve_reported_price(
                 (sec_ccy and re.search(rf"\b{re.escape(sec_ccy)}\b", lbl_up) is not None)
                 or (bool(sec_sym_up) and sec_sym_up in lbl_up)
             )
-            mentions_primary_usd = (
-                re.search(r"\bUSD\b", lbl_up) is not None
+            mentions_primary = (
+                re.search(r"\b(?:USD|ADS|ADR|OTC)\b", lbl_up) is not None
                 or (bool(prim_sym_up) and re.search(rf"\b{re.escape(prim_sym_up)}\b", lbl_up) is not None)
             )
             is_duplicate_primary_ads = (
                 issuer.trading_currency.upper() == "USD"
                 and sec_ccy != "USD"
-                and (same_cell or (bool(lbl_up) and mentions_primary_usd and not mentions_secondary))
+                and not mentions_secondary
+                and (
+                    same_cell
+                    or (bool(lbl_up) and mentions_primary)
+                    or (
+                        model.current_price is not None
+                        and abs(model.secondary_price - model.current_price) <= 1e-6
+                    )
+                )
             )
             if not is_duplicate_primary_ads:
                 return model.secondary_price, "model (secondary)"
@@ -384,12 +392,16 @@ def run_market_pillar(
             )
 
     # 3. Spot FX Rate (MKT.FX)
+    fx_gt_rates: dict[str, float] = {}
+    meta["fx_gt_rates"] = fx_gt_rates
     fx_gt_rate: float | None = None
     if issuer.fx_pair:
         fx_data = market_client.get_fx_rate(issuer.fx_pair, val_date)
         rep_fx, fx_src = _resolve_reported_fx(model, artifacts_map)
         if fx_data is not None:
             fx_gt_rate = fx_data["rate"]
+            if fx_gt_rate and fx_gt_rate > 0:
+                fx_gt_rates[issuer.fx_pair] = float(fx_gt_rate)
         if rep_fx is not None and fx_gt_rate is not None:
             # Handle quote inversion automatically (e.g. USD/EUR vs EUR/USD)
             inv_gt = 1.0 / fx_gt_rate if fx_gt_rate > 0 else fx_gt_rate
@@ -443,6 +455,8 @@ def run_market_pillar(
             if issuer.adr_fx_pair and issuer.adr_fx_pair != issuer.fx_pair:
                 p_fx_data = market_client.get_fx_rate(parity_fx_pair, val_date)
                 parity_gt_rate = p_fx_data["rate"] if p_fx_data is not None else None
+                if parity_gt_rate and parity_gt_rate > 0:
+                    fx_gt_rates[issuer.adr_fx_pair] = float(parity_gt_rate)
                 use_fx = parity_gt_rate
             else:
                 parity_gt_rate = fx_gt_rate

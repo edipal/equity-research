@@ -338,6 +338,7 @@ def verify_single_company(
             trusted_cik = hist_meta["cik"]
 
     # Pillar 2: Market Data Ground Truth
+    mkt_fx_rates: dict[str, float] = {}
     if "market" in pillars:
         mkt_checks, mkt_meta = run_market_pillar(
             issuer=issuer,
@@ -350,6 +351,8 @@ def verify_single_company(
             report.add_check(chk)
         if mkt_meta.get("valuation_date"):
             report.metadata["valuation_date"] = mkt_meta["valuation_date"]
+        if isinstance(mkt_meta.get("fx_gt_rates"), dict):
+            mkt_fx_rates = dict(mkt_meta["fx_gt_rates"])
 
     # Pillar 3: Cross-Artifact Consistency & Accounting/Valuation Invariants
     if "consistency" in pillars:
@@ -361,6 +364,7 @@ def verify_single_company(
             manifest=artifacts.manifest,
             has_local_companyfacts=has_local_cf,
             trusted_cik=trusted_cik,
+            expected_fx_rates=mkt_fx_rates or None,
         )
         for chk in cons_checks:
             report.add_check(chk)
