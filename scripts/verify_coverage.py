@@ -255,7 +255,13 @@ def verify_single_company(
         return report
 
     try:
-        model = extract_model(artifacts.model, default_currency=issuer.reporting_currency, ticker=ticker)
+        model = extract_model(
+            artifacts.model,
+            default_currency=issuer.reporting_currency,
+            ticker=ticker,
+            trading_currency=issuer.trading_currency,
+            secondary_currency=issuer.secondary_currency,
+        )
     except WorkbookLoadError as exc:
         report.error_message = f"Failed to load model '{artifacts.model.name}': {exc}"
         report.finalize()

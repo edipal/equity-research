@@ -882,9 +882,19 @@ def _extract_valuation_and_wacc(
     model: ModelExtraction,
     sheet_grids: dict[str, dict[int, dict[int, tuple[Any, str]]]],
     sheetnames: list[str],
+    *,
+    trading_currency: str | None = None,
+    secondary_currency: str | None = None,
 ) -> None:
     """Populate headline valuation, WACC, EV bridge, and weight fields from Defined Names + summary tabs."""
     dn = model.defined_names
+    sec_ccy_low = (secondary_currency or "").strip().lower()
+    prefer_foreign_secondary = bool(
+        trading_currency
+        and trading_currency.strip().upper() == "USD"
+        and sec_ccy_low
+        and sec_ccy_low != "usd"
+    )
 
     # 1. Defined Names first (schema-locked contract)
     def _dn_num(*keys: str) -> tuple[float | None, str | None]:
@@ -993,24 +1003,50 @@ def _extract_valuation_and_wacc(
                     model.current_price = fval
                     model.current_price_coord = coord
 
-                # Secondary / ADR / Class B current price
+                # Secondary / ADR / Class B current price (direction-aware for US-primary vs foreign-primary)
+                is_std_secondary = (
+                    re.search(
+                        r"\b(?:current|spot|market)\s+(?:share\s+)?price\b.*(?:adr|ads|otc|brk-b|class\s+b)\b"
+                        r"|\b(?:adr|ads|otc)\s+(?:current\s+|spot\s+)?(?:share\s+)?price\b",
+                        low,
+                    )
+                    is not None
+                )
+                is_foreign_secondary = (
+                    prefer_foreign_secondary
+                    and (
+                        re.search(
+                            r"\b(?:hkex|tsx|secondary|ordinary)\b.*\bprice\b"
+                            r"|\b(?:current|spot|market)\s+(?:share\s+)?price\b.*\b(?:hkex|tsx|ordinary)\b",
+                            low,
+                        )
+                        is not None
+                    )
+                    and (
+                        (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", low) is not None)
+                        or re.search(r"\b(?:hkex|tsx)\b", low) is not None
+                    )
+                )
                 if (
                     coord != model.current_price_coord
-                    and re.search(r"\b(?:current|spot|market)\s+(?:share\s+)?price\b.*(?:adr|ads|otc|brk-b|class\s+b|hkex|tsx|ordinary)\b|\b(?:adr|ads|otc|hkex|secondary)\s+(?:current\s+|spot\s+)?(?:share\s+|ordinary\s+)?price\b", low)
+                    and (is_std_secondary or is_foreign_secondary)
                     and not re.search(r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total)\b", low)
                     and 0 < fval < 100_000
                 ):
-                    non_usd_ccy_pat = r"\b(?:hkd|cad|eur|gbp|jpy|twd|chf|nok|sek|dkk|hkex|tsx)\b"
-                    prev_is_generic_ads = (
-                        model.secondary_price is not None
-                        and re.search(r"\b(?:ads|adr|otc)\b", model.secondary_price_label.lower()) is not None
-                        and re.search(non_usd_ccy_pat, model.secondary_price_label.lower()) is None
-                    )
-                    cand_is_foreign_sec = re.search(non_usd_ccy_pat, low) is not None
-                    if model.secondary_price is None or (prev_is_generic_ads and cand_is_foreign_sec):
+                    if model.secondary_price is None:
                         model.secondary_price = fval
                         model.secondary_price_coord = coord
                         model.secondary_price_label = lbl
+                    elif prefer_foreign_secondary and is_foreign_secondary:
+                        prev_low = model.secondary_price_label.lower()
+                        prev_has_sec = (
+                            (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", prev_low) is not None)
+                            or re.search(r"\b(?:hkex|tsx)\b", prev_low) is not None
+                        )
+                        if not prev_has_sec:
+                            model.secondary_price = fval
+                            model.secondary_price_coord = coord
+                            model.secondary_price_label = lbl
 
                 # Rounded 12M Target Price (only on non-football-field KPI summary rows, i.e. <= 3 numeric cells!)
                 if is_val_sheet and fval > 0 and num_count <= 3:
@@ -1545,6 +1581,8 @@ def extract_model(
     default_currency: str = "USD",
     *,
     ticker: str | None = None,
+    trading_currency: str | None = None,
+    secondary_currency: str | None = None,
 ) -> ModelExtraction:
     """Perform a single-pass read-only extraction of an Excel financial model via xlsx_scan.py."""
     # Pre-inspect OOXML XML (never mutates file)
@@ -1580,7 +1618,13 @@ def extract_model(
             model.defined_names[dn_name.lower()] = (cell[0], f"{sn}!{cell[1]}")
 
     # Extract valuation & WACC first so valuation_date is available for unlabeled integer period cutoff
-    _extract_valuation_and_wacc(model, sheet_grids, model.sheetnames)
+    _extract_valuation_and_wacc(
+        model,
+        sheet_grids,
+        model.sheetnames,
+        trading_currency=trading_currency,
+        secondary_currency=secondary_currency,
+    )
     val_cutoff_year: int | None = None
     if model.valuation_date and len(model.valuation_date) >= 4 and model.valuation_date[:4].isdigit():
         val_cutoff_year = int(model.valuation_date[:4]) - 1

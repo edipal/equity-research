@@ -4145,6 +4145,69 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
         self.assertTrue(otc_override.sec_filer)
         self.assertEqual(otc_override.cik, "0001140625")
 
+    def test_direction_aware_secondary_price_extraction_baba_and_adddf(self) -> None:
+        """Secondary-price extraction must prefer HKEX/HKD for US-primary BABA while keeping USD ADR for foreign-primary ADDDF."""
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+
+            # 1. US-primary / HKD-secondary (BABA): workbook has both generic ADS row AND HKEX ordinary row -> HKEX wins!
+            baba_dir = _create_synthetic_company(base, "BABA", current_price=86.44, target_price=118.0)
+            baba_xlsx = baba_dir / "models" / "BABA_Financial_Model_2026-11-28.xlsx"
+            wb_b = openpyxl.load_workbook(baba_xlsx)
+            ws_b = wb_b["Valuation Summary"]
+            ws_b["A20"] = "Current ADS Share Price"
+            ws_b["B20"] = 86.44
+            ws_b["A21"] = "HKEX Ordinary Price (9988.HK, HKD)"
+            ws_b["B21"] = 85.80
+            wb_b.save(baba_xlsx)
+            baba_info = get_issuer_info("BABA")
+            m_baba = extract_model(
+                baba_xlsx,
+                default_currency=baba_info.reporting_currency,
+                ticker="BABA",
+                trading_currency=baba_info.trading_currency,
+                secondary_currency=baba_info.secondary_currency,
+            )
+            self.assertEqual(m_baba.secondary_price, 85.80)
+            self.assertIn("9988.HK", m_baba.secondary_price_label)
+
+            # 2. Foreign-primary / USD-secondary (ADDDF): workbook has USD ADR row AND EUR ordinary row -> USD ADR stays!
+            adddf_dir = _create_synthetic_company(base, "ADDDF", current_price=200.0, target_price=240.0)
+            adddf_xlsx = adddf_dir / "models" / "ADDDF_Financial_Model_2026-11-28.xlsx"
+            wb_a = openpyxl.load_workbook(adddf_xlsx)
+            ws_a = wb_a["Valuation Summary"]
+            ws_a["A20"] = "Current ADR Price (USD)"
+            ws_a["B20"] = 55.0
+            ws_a["A21"] = "Current Share Price (Ordinary, EUR)"
+            ws_a["B21"] = 200.0
+            wb_a.save(adddf_xlsx)
+            adddf_info = get_issuer_info("ADDDF")
+            m_adddf = extract_model(
+                adddf_xlsx,
+                default_currency=adddf_info.reporting_currency,
+                ticker="ADDDF",
+                trading_currency=adddf_info.trading_currency,
+                secondary_currency=adddf_info.secondary_currency,
+            )
+            self.assertEqual(m_adddf.secondary_price, 55.0)
+            self.assertIn("ADR", m_adddf.secondary_price_label)
+
+            # 3. Foreign-primary even if EUR ordinary row appears BEFORE USD ADR row -> USD ADR still captured!
+            ws_a["A20"] = "Current Share Price (Ordinary, EUR)"
+            ws_a["B20"] = 200.0
+            ws_a["A21"] = "Current ADR Price (USD)"
+            ws_a["B21"] = 55.0
+            wb_a.save(adddf_xlsx)
+            m_adddf_rev = extract_model(
+                adddf_xlsx,
+                default_currency=adddf_info.reporting_currency,
+                ticker="ADDDF",
+                trading_currency=adddf_info.trading_currency,
+                secondary_currency=adddf_info.secondary_currency,
+            )
+            self.assertEqual(m_adddf_rev.secondary_price, 55.0)
+            self.assertIn("ADR", m_adddf_rev.secondary_price_label)
+
     def test_bffaf_resolves_usd_otc_model_via_secondary(self) -> None:
         """BFFAF maps XETRA primary BAS.DE (EUR) and 1:1 OTC secondary BFFAF (USD) without BASFY 0.25 ADR mismatch."""
         bffaf = get_issuer_info("BFFAF")

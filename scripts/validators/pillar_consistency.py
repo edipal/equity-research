@@ -415,6 +415,8 @@ def _convert_with_pair(
     Canonical orientation is quote_ccy per 1 base_ccy:
     - USD_PER_CCY (e.g., EURUSD=X, GBPUSD=X): aligns to expected_fx_rate when supplied; otherwise auto-inverts
       rates >= 3.0 or sub-1.0 EUR/GBP quotes (e.g., 0.9204 EUR/USD -> 1.0865 USD/EUR).
+      Limitation: in consistency-only runs without Pillar 2 expected_fx_rate, a canonical sub-parity
+      EURUSD/GBPUSD rate (e.g., 0.98 USD/EUR) is inverted; run with market+consistency to supply ground truth.
     - CCY_PER_USD (e.g., CNY=X, HKD=X): aligns to expected_fx_rate when supplied; otherwise auto-inverts <= 1.0.
     - CROSS_RATE (e.g., EURSEK=X, EURPLN=X): expects quote-per-base and aligns to expected_fx_rate when supplied;
       without expected_fx_rate, auto-inverts sub-0.5 reciprocals (e.g., 0.0890 EUR/SEK -> 11.236 SEK/EUR).
