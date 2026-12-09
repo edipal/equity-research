@@ -4192,9 +4192,13 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertEqual(m_adddf.secondary_price, 55.0)
             self.assertIn("ADR", m_adddf.secondary_price_label)
 
-            # 3. Foreign-primary even if EUR ordinary or 52-Week High ADR rows appear BEFORE USD ADR row -> USD ADR still captured!
-            ws_a["A19"] = "52-Week High ADR Price (USD)"
-            ws_a["B19"] = 72.0
+            # 3. Foreign-primary even if EUR ordinary or 52-Week/52W ADR rows (without High/Low) appear BEFORE USD ADR -> USD ADR still captured!
+            ws_a["A17"] = "52-Week ADR Price (USD)"
+            ws_a["B17"] = 72.0
+            ws_a["A18"] = "52 Week ADR Price (USD)"
+            ws_a["B18"] = 73.0
+            ws_a["A19"] = "52W ADR Price (USD)"
+            ws_a["B19"] = 74.0
             ws_a["A20"] = "Current Share Price (Ordinary, EUR)"
             ws_a["B20"] = 200.0
             ws_a["A21"] = "Current ADR Price (USD)"
@@ -4211,9 +4215,11 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertIn("ADR", m_adddf_rev.secondary_price_label)
 
             # 4. Direct extract_model(..., ticker="BABA") auto-resolves registry direction and matches "Current Price (HKD)"
-            #    while ignoring "52-Week High Price (HKD)"
-            ws_b["A20"] = "52-Week High Price (HKD)"
-            ws_b["B20"] = 120.0
+            #    while ignoring "52-Week Price (HKD)" / "52W Price (HKD)" (without High/Low)
+            ws_b["A19"] = "52-Week Price (HKD)"
+            ws_b["B19"] = 120.0
+            ws_b["A20"] = "52W Price (HKD)"
+            ws_b["B20"] = 121.0
             ws_b["A21"] = "Current Price (HKD)"
             ws_b["B21"] = 85.80
             wb_b.save(baba_xlsx)

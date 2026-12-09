@@ -999,7 +999,7 @@ def _extract_valuation_and_wacc(
                 if (
                     model.current_price is None
                     and re.search(r"\bcurrent\s+(?:share\s+)?price\b|\bshare\s+price\b|\bspot\s+(?:share\s+)?price\b|\blast\s+close\b", low)
-                    and not re.search(r"\b(?:target|implied|dcf|blended|bear|bull|52[\s-]w|low|high|adr|ads|otc|brk-b|class\s+b)\b", low)
+                    and not re.search(r"\b(?:target|implied|dcf|blended|bear|bull|52[\s-]?(?:week|w)|low|high|adr|ads|otc|brk-b|class\s+b)\b", low)
                     and fval > 0
                 ):
                     model.current_price = fval
@@ -1028,7 +1028,7 @@ def _extract_valuation_and_wacc(
                     coord != model.current_price_coord
                     and (is_std_secondary or is_foreign_secondary)
                     and not re.search(
-                        r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total|52[\s-]w|low|high|bear|bull|dcf|blended)\b",
+                        r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total|52[\s-]?(?:week|w)|low|high|bear|bull|dcf|blended)\b",
                         low,
                     )
                     and 0 < fval < 100_000
