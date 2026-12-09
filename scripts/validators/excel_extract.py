@@ -38,25 +38,25 @@ CF_ALIASES = ("Cash Flow Statement", "Cash Flows", "Statement of Cash Flows")
 # Strict period token detection (e.g., FY2024, FY24A, 2025A, FY2026E, LTM Q3 26A, 9M 2026)
 PERIOD_TOKEN_RE = re.compile(
     r"^(?:"
-    r"(?:FY\s*)?(?:20[12]\d|\d{2})\s*/\s*(?:20[12]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
-    r"|(?:FY\s*)?(?:20[12]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
-    r"|FY\s*20[12]\d\s*[AEFP]?"
+    r"(?:FY\s*)?(?:20[1-4]\d|\d{2})\s*/\s*(?:20[1-4]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
+    r"|(?:FY\s*)?(?:20[1-4]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
+    r"|FY\s*20[1-4]\d\s*[AEFP]?"
     r"|FY\s*\d{2}\s*[AEFP]"
     r"|LTM(?:\s+.*)?"
     r"|TTM(?:\s+.*)?"
-    r"|Q[1-4]\s*(?:FY)?\s*(?:20[12]\d|\d{2})\s*[AE]?"
-    r"|(?:9M|6M|H1|H2)\s*(?:FY)?\s*(?:20[12]\d|\d{2})\s*[AE]?"
+    r"|Q[1-4]\s*(?:FY)?\s*(?:20[1-4]\d|\d{2})\s*[AE]?"
+    r"|(?:9M|6M|H1|H2)\s*(?:FY)?\s*(?:20[1-4]\d|\d{2})\s*[AE]?"
     r")$",
     re.IGNORECASE,
 )
 
 FY_YEAR_RE = re.compile(
-    r"(?:^|\b)(?:FY\s*)?(20[12]\d|\d{2})(?:\s*([AEFP]))?(?:\b|$)",
+    r"(?:^|\b)(?:FY\s*)?(20[1-4]\d|\d{2})(?:\s*([AEFP]))?(?:\b|$)",
     re.IGNORECASE,
 )
 LTM_RE = re.compile(r"\b(?:LTM|TTM|NTM|9M|6M|H1|H2|Q[1-4])\b", re.IGNORECASE)
-PROJ_SUFFIX_RE = re.compile(r"(?:20[12]\d|\d{2})\s*[EFP]\b|\b(?:EST|PROJ|FORECAST)\b", re.IGNORECASE)
-ACTUAL_SUFFIX_RE = re.compile(r"(?:20[12]\d|\d{2})\s*A\b|\bACTUAL\b", re.IGNORECASE)
+PROJ_SUFFIX_RE = re.compile(r"(?:20[1-4]\d|\d{2})\s*[EFP]\b|\b(?:EST|PROJ|FORECAST)\b", re.IGNORECASE)
+ACTUAL_SUFFIX_RE = re.compile(r"(?:20[1-4]\d|\d{2})\s*A\b|\bACTUAL\b", re.IGNORECASE)
 
 # Word-boundary currency detection (avoids matching "CAD" inside "MERCADOLIBRE")
 CURRENCY_UNIT_PATTERNS: list[tuple[re.Pattern[str], str]] = [
@@ -525,7 +525,7 @@ def _classify_period_header(
     eff_cutoff = cutoff_year if cutoff_year is not None else (date.today().year - 1)
     if isinstance(raw_val, (int, float)) and not isinstance(raw_val, bool):
         iv = int(raw_val)
-        if 2015 <= iv <= 2035 and float(iv) == float(raw_val):
+        if 2015 <= iv <= 2040 and float(iv) == float(raw_val):
             kind = "historical_fy" if iv <= eff_cutoff else "projected"
             return kind, iv, f"FY{iv}"
         return None
@@ -537,7 +537,7 @@ def _classify_period_header(
     # Ignore CAGR / range headers like "FY25A-30E CAGR" or "FY23-FY25"
     if re.search(r"(?:cagr|growth|delta|change|diff|–|—|-20\d\d|-\d{2}[AE])", s, re.IGNORECASE):
         return None
-    if not PERIOD_TOKEN_RE.match(s) and not re.search(r"\b(?:FY\s*\d{2,4}[AE]?|LTM|TTM|20[12]\d[AE])\b", s, re.IGNORECASE):
+    if not PERIOD_TOKEN_RE.match(s) and not re.search(r"\b(?:FY\s*\d{2,4}[AE]?|LTM|TTM|20[1-4]\d[AE])\b", s, re.IGNORECASE):
         return None
 
     if LTM_RE.search(s):
@@ -545,16 +545,18 @@ def _classify_period_header(
     # Interim balance-sheet dates like "30 Sep 2026A" or "Sep 30, 2026A" (non-December month + day)
     if re.search(
         r"\b(?:\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*|"
-        r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*\s+\d{1,2})\s*,?\s*20[12]\d[AE]?\b",
+        r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*\s+\d{1,2})\s*,?\s*20[1-4]\d[AE]?\b",
         s,
         re.IGNORECASE,
     ):
         return "ltm_stub", None, s
 
+    # Strip trailing parenthetical notes (e.g. "FY2024A (31/12)") before checking slash-separated tokens
+    s_core = re.sub(r"\s*\([^)]*\)\s*$", "", s).strip()
     yr: int | None = None
     m_dual = re.search(
-        r"\b(?:FY\s*)?(?:(20[12]\d)|(\d{2}))\s*/\s*(?:(20[12]\d)|(\d{2}))(?:\s*([AEFP]))?\b",
-        s,
+        r"\b(?:FY\s*)?(?:(20[1-4]\d)|(\d{2}))\s*/\s*(?:(20[1-4]\d)|(\d{2}))(?:\s*([AEFP]))?\b",
+        s_core,
         re.IGNORECASE,
     )
     if m_dual:
@@ -562,8 +564,11 @@ def _classify_period_header(
         y2 = int(m_dual.group(3)) if m_dual.group(3) else 2000 + int(m_dual.group(4))
         if 2015 <= y1 <= 2039 and y2 == y1 + 1:
             yr = y2
+        else:
+            # Reject non-consecutive slash pairs (e.g. European dates "31/12", "30/06", "31/12A", "20/06", "12/31")
+            return None
     if yr is None:
-        m4 = re.search(r"\b(20[12]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
+        m4 = re.search(r"\b(20[1-4]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
         if m4:
             yr = int(m4.group(1))
         else:

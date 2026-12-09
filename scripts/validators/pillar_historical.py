@@ -634,7 +634,6 @@ def _taxonomy_latest_end_date(tax_facts: dict[str, Any]) -> tuple[str, str]:
     """Return (latest_annual_end_iso, latest_any_end_iso) across all facts in a taxonomy dict."""
     max_annual = ""
     max_any = ""
-    annual_forms = {"10-K", "20-F", "40-F", "10-K/A", "20-F/A", "40-F/A"}
     for body in tax_facts.values():
         if not isinstance(body, dict):
             continue
@@ -652,7 +651,7 @@ def _taxonomy_latest_end_date(tax_facts: dict[str, Any]) -> tuple[str, str]:
                     continue
                 if end > max_any:
                     max_any = end
-                if it.get("form") in annual_forms and end > max_annual:
+                if str(it.get("form", "")).upper() in ANNUAL_FORMS and end > max_annual:
                     max_annual = end
     return max_annual, max_any
 
@@ -1307,11 +1306,15 @@ def _compare_numeric(
 
 _ST_TIME_DEPOSIT_RE = re.compile(r"^(?:short[\s-]term\s+)?time\s+deposits?\b", re.IGNORECASE)
 _CAP_INTANG_CAPEX_RE = re.compile(
-    r"(?:additions?\s+to\s+capitalized\s+dev|capitalized\s+(?:development|r&d)\s+costs?|"
+    r"(?:additions?\s+to\s+capitali[sz]ed\s+dev|capitali[sz]ed\s+(?:development|r&d)\s+costs?|"
     r"(?:capital\s+expenditures?|capex)\s*[—–-]\s*intangible)",
     re.IGNORECASE,
 )
-_DISC_OPS_ROW_RE = re.compile(r"\bdiscontinued\s+operations?\b", re.IGNORECASE)
+_CAP_INTANG_EXCLUDE_RE = re.compile(
+    r"(?:%|\b(?:amorti[sz]ation|depreciation|impairment|write[\s-]?downs?|write[\s-]?offs?|d&a|ratio|intensity)\b)",
+    re.IGNORECASE,
+)
+_DISC_OPS_ROW_RE = re.compile(r"\b(?:discontinued\s+operations?|disc\.?\s+ops\b\.?)", re.IGNORECASE)
 _NONSEC_NET_REV_RE = re.compile(r"\bnet\s+revenue\b", re.IGNORECASE)
 
 
@@ -1599,13 +1602,16 @@ def _run_yfinance_annual_checks(
                     st_deposit_row_vals = vals
                     break
 
-        # Optional IFRS sibling Capitalized Development Costs / Intangible CapEx row (e.g. Volkswagen)
-        cap_intang_row_vals: dict[str, tuple[float, str]] | None = None
+        # Optional IFRS sibling Capitalized Development Costs / Intangible CapEx rows (e.g. Volkswagen)
+        cap_intang_rows: list[dict[str, tuple[float, str]]] = []
         if m_key == "capex":
             for r_idx, raw_lbl, vals in stmt.all_rows_by_label:
-                if r_idx != row.row_idx and _CAP_INTANG_CAPEX_RE.search(raw_lbl):
-                    cap_intang_row_vals = vals
-                    break
+                if (
+                    r_idx != row.row_idx
+                    and _CAP_INTANG_CAPEX_RE.search(raw_lbl)
+                    and not _CAP_INTANG_EXCLUDE_RE.search(raw_lbl)
+                ):
+                    cap_intang_rows.append(vals)
 
         for p in stmt.periods:
             if p.kind != "historical_fy" or p.fy_year is None or p.norm_label not in row.values_by_period:
@@ -1686,7 +1692,8 @@ def _run_yfinance_annual_checks(
                 continue
 
             m_val, coord = row.values_by_period[p.norm_label]
-            abs_floor = (0.5 if model.currency in ("JPY", "TWD") else 0.05) if is_eps else 2.5
+            floor_scale = 1.0 if is_eps else (1_000_000.0 / model.unit_scale)
+            abs_floor = (0.5 if model.currency in ("JPY", "TWD") else 0.05) if is_eps else (2.5 * floor_scale)
 
             # Evaluate primary candidate first, then alternate yfinance concepts (keeping best match if passing)
             matched_yf_lbl, gt_val = gt_cands[0]
@@ -1724,9 +1731,13 @@ def _run_yfinance_annual_checks(
                     cash_dep_note = " (Cash + Short-Term Time Deposits)"
 
             # IFRS CapEx (PP&E) + Capitalized Development/Intangible CapEx check against yfinance Capital Expenditure
-            if not ok and m_key == "capex" and cap_intang_row_vals and p.norm_label in cap_intang_row_vals:
-                intang_v = cap_intang_row_vals[p.norm_label][0]
-                if m_val * intang_v >= 0:
+            if not ok and m_key == "capex" and cap_intang_rows:
+                for intang_row_vals in cap_intang_rows:
+                    if p.norm_label not in intang_row_vals:
+                        continue
+                    intang_v = intang_row_vals[p.norm_label][0]
+                    if m_val * intang_v < 0:
+                        continue
                     for cand_lbl, cand_v in gt_cands:
                         c_ok, c_da, c_dp = _compare_numeric(
                             m_val + intang_v, cand_v, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=True
@@ -1736,6 +1747,8 @@ def _run_yfinance_annual_checks(
                             m_val = m_val + intang_v
                             cash_dep_note = " (PP&E + Capitalized Dev/Intangibles)"
                             break
+                    if ok:
+                        break
 
             compared += 1
             if checked_cells is not None:
@@ -1816,33 +1829,41 @@ def _run_yfinance_annual_checks(
             )
 
             # Item 3: Check maintainer-pinned VENDOR_ERRATA for verified third-party vendor data bugs.
-            # ONLY downgrade to WARN if an exact erratum exists in scripts/validators/registry.py,
-            # yfinance still serves the known buggy value (within 5%), AND the model matches the
-            # verified audited value (within 1.0%).
-            if sev == Severity.FAIL:
+            # ONLY downgrade FAIL to WARN (or attach erratum citation to an existing WARN — never upgrade to PASS)
+            # if an exact erratum exists in scripts/validators/registry.py, yfinance still serves the known buggy
+            # value (within 5%), AND the model matches the verified audited value (within 1.0%).
+            if sev in (Severity.FAIL, Severity.WARN):
                 erratum = get_vendor_erratum(issuer.ticker, stmt_key, m_key, p.fy_year)
                 if erratum is not None:
+                    err_scale = (
+                        (erratum.unit_scale / model.unit_scale)
+                        if (erratum.unit_scale is not None and not is_eps)
+                        else 1.0
+                    )
+                    scaled_buggy = erratum.known_buggy_vendor_value * err_scale
+                    scaled_audited = erratum.audited_value * err_scale
                     vendor_matches_bug = _compare_numeric(
                         gt_val,
-                        erratum.known_buggy_vendor_value,
+                        scaled_buggy,
                         tolerance_pct=0.05,
-                        abs_floor=0.05 if is_eps else 2.5,
+                        abs_floor=0.05 if is_eps else (2.5 * floor_scale),
                         abs_compare=abs_cmp,
                     )[0]
                     model_matches_audited = _compare_numeric(
                         m_val,
-                        erratum.audited_value,
+                        scaled_audited,
                         tolerance_pct=0.01,
-                        abs_floor=0.02 if is_eps else 2.0,
+                        abs_floor=0.02 if is_eps else (2.0 * floor_scale),
                         abs_compare=abs_cmp,
                     )[0]
                     if vendor_matches_bug and model_matches_audited:
                         sev = Severity.WARN
                         sources["vendor_erratum"] = erratum.citation
+                        val_fmt = ",.4f" if (not is_eps and model.unit_scale >= 1_000_000_000.0) else ",.2f"
                         msg = (
-                            f"Model ({m_val:,.2f}) matches maintainer-pinned audited value "
-                            f"({erratum.audited_value:,.2f}); known vendor bug in {erratum.vendor_source} "
-                            f"({gt_val:,.2f} vs buggy {erratum.known_buggy_vendor_value:,.2f}, "
+                            f"Model ({m_val:{val_fmt}}) matches maintainer-pinned audited value "
+                            f"({scaled_audited:{val_fmt}}); known vendor bug in {erratum.vendor_source} "
+                            f"({gt_val:{val_fmt}} vs buggy {scaled_buggy:{val_fmt}}, "
                             f"delta {(d_pct or 0.0) * 100:.2f}%): {erratum.citation}."
                         )
 
@@ -1851,7 +1872,7 @@ def _run_yfinance_annual_checks(
             if audited_metrics is not None:
                 aud_val = _lookup_audited_value(audited_metrics, audited_unit_scale, m_key, p.fy_year)
                 if aud_val is not None:
-                    aud_floor = 0.02 if is_eps else 2.0
+                    aud_floor = 0.02 if is_eps else (2.0 * floor_scale)
                     aud_ok, aud_da, aud_dp = _compare_numeric(
                         m_val, aud_val, tolerance_pct=tolerance_pct, abs_floor=aud_floor, abs_compare=abs_cmp
                     )

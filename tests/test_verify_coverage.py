@@ -4326,15 +4326,22 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
         self.assertIn("Derived(", src)
 
     def test_dual_year_fiscal_headers_and_equity_holders_ni_extraction(self) -> None:
-        """Dual-year FY headers (FY22/23A -> FY2023A) and parent equity-holders NI row extraction."""
+        """Dual-year FY headers (FY22/23A -> FY2023A, 2030/31E -> FY2031E), slash date rejection, and parent equity-holders NI row extraction."""
         from validators.excel_extract import _classify_period_header
 
         self.assertEqual(_classify_period_header("FY22/23A"), ("historical_fy", 2023, "FY2023A"))
         self.assertEqual(_classify_period_header("FY23/24A"), ("historical_fy", 2024, "FY2024A"))
         self.assertEqual(_classify_period_header("FY2024/25A"), ("historical_fy", 2025, "FY2025A"))
         self.assertEqual(_classify_period_header("2025/26E"), ("projected", 2026, "FY2026E"))
-        # Non-consecutive slash tokens must not misparse as dual fiscal years
-        self.assertIsNone(_classify_period_header("12/31"))
+        self.assertEqual(_classify_period_header("2030/31E"), ("projected", 2031, "FY2031E"))
+        self.assertEqual(_classify_period_header("FY30/31E"), ("projected", 2031, "FY2031E"))
+        # Legitimate non-slash date / LTM / parenthetical headers remain intact
+        self.assertEqual(_classify_period_header("30 Sep 2026A"), ("ltm_stub", None, "30 Sep 2026A"))
+        self.assertEqual(_classify_period_header("LTM 9M26A"), ("ltm_stub", None, "LTM 9M26A"))
+        self.assertEqual(_classify_period_header("FY2024A (31/12)"), ("historical_fy", 2024, "FY2024A"))
+        # Non-consecutive slash tokens (European/US day/month dates) must return None immediately
+        for bad_slash in ("12/31", "31/12", "30/06", "31/12A", "20/06"):
+            self.assertIsNone(_classify_period_header(bad_slash), msg=f"Expected None for {bad_slash!r}")
 
         with tempfile.TemporaryDirectory() as td:
             base = Path(td)
@@ -4342,36 +4349,55 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             xlsx = cdir / "models" / "BNS_Financial_Model_2026-11-28.xlsx"
             wb = openpyxl.load_workbook(xlsx)
             ws_is = wb["Income Statement"]
-            # Row 3 headers are B=FY2023A, C=FY2024A, D=FY2025A, E=FY2026E
-            for r in range(4, ws_is.max_row + 1):
+            # Grid-level check: a European date row ("31/12 | 31/12 | 31/12") sitting ABOVE
+            # "FY2022A | FY2023A | FY2024A" must be skipped so the year row wins with all 3 periods intact.
+            for r in range(3, ws_is.max_row + 1):
                 for c in range(1, 7):
                     ws_is.cell(r, c).value = None
-            ws_is["A4"], ws_is["B4"], ws_is["C4"], ws_is["D4"], ws_is["E4"] = "Total Revenue", 32000.0, 34000.0, 36000.0, 38000.0
-            ws_is["A5"], ws_is["B5"], ws_is["C5"], ws_is["D5"], ws_is["E5"] = "Consolidated Net Income (IFRS)", 7450.0, 7892.0, 7758.0, 10662.0
-            ws_is["A6"], ws_is["B6"], ws_is["C6"], ws_is["D6"], ws_is["E6"] = "Net Income Attributable to Equity Holders of the Bank", 7338.0, 7758.0, 7789.0, 10543.0
-            ws_is["A7"], ws_is["B7"], ws_is["C7"], ws_is["D7"], ws_is["E7"] = "Less: Preferred Shares & AT1 Distributions", 419.0, 472.0, 506.0, 525.0
-            ws_is["A8"], ws_is["B8"], ws_is["C8"], ws_is["D8"], ws_is["E8"] = "Net Income Attributable to Common Shareholders (IFRS)", 6919.0, 7286.0, 7283.0, 10018.0
+            ws_is["A3"], ws_is["B3"], ws_is["C3"], ws_is["D3"] = "Fiscal Year End", "31/12", "31/12", "31/12"
+            ws_is["A4"], ws_is["B4"], ws_is["C4"], ws_is["D4"] = "Line Item", "FY2022A", "FY2023A", "FY2024A"
+            ws_is["A5"], ws_is["B5"], ws_is["C5"], ws_is["D5"] = "Total Revenue", 30000.0, 32000.0, 34000.0
+            ws_is["A6"], ws_is["B6"], ws_is["C6"], ws_is["D6"] = "Consolidated Net Income (IFRS)", 7100.0, 7450.0, 7892.0
+            ws_is["A7"], ws_is["B7"], ws_is["C7"], ws_is["D7"] = "Net Income Attributable to Equity Holders of the Bank", 7000.0, 7338.0, 7758.0
+            ws_is["A8"], ws_is["B8"], ws_is["C8"], ws_is["D8"] = "Less: Preferred Shares & AT1 Distributions", 400.0, 419.0, 472.0
+            ws_is["A9"], ws_is["B9"], ws_is["C9"], ws_is["D9"] = "Net Income Attributable to Common Shareholders (IFRS)", 6600.0, 6919.0, 7286.0
             wb.save(xlsx)
 
             m = extract_model(xlsx, ticker="BNS")
-            ni_row = m.statements["is"].rows["net_income"]
+            st_is = m.statements["is"]
+            self.assertEqual(st_is.header_row, 4)
+            self.assertEqual([p.norm_label for p in st_is.periods], ["FY2022A", "FY2023A", "FY2024A"])
+            ni_row = st_is.rows["net_income"]
             self.assertIn("Equity Holders", ni_row.label)
-            self.assertAlmostEqual(ni_row.values_by_period["FY2025A"][0], 7789.0, places=2)
+            self.assertAlmostEqual(ni_row.values_by_period["FY2024A"][0], 7758.0, places=2)
 
     def test_nonsec_capex_sibling_sum_and_post_disc_ops_parent_ni_and_errata(self) -> None:
         """Non-SEC IFRS PP&E + Cap. R&D CapEx sibling sum (VOWG), post-disc-ops parent NI (OMVV.F), and BAYRY/MAERSKA.CO VENDOR_ERRATA."""
+        from validators.pillar_historical import _DISC_OPS_ROW_RE
         from validators.registry import get_vendor_erratum
+
+        # Verify _DISC_OPS_ROW_RE matches abbreviated "Disc. Ops." / "Disc Ops" forms
+        self.assertIsNotNone(_DISC_OPS_ROW_RE.search("Net Income from Disc. Ops."))
+        self.assertIsNotNone(_DISC_OPS_ROW_RE.search("Income from Disc Ops (Net of Tax)"))
+        self.assertIsNotNone(_DISC_OPS_ROW_RE.search("Discontinued Operations"))
+
+        # Verify VENDOR_ERRATA entries and explicit unit_scale metadata
+        saf_err = get_vendor_erratum("SAF.PA", "is", "diluted_eps", 2023)
+        self.assertIsNotNone(saf_err)
+        self.assertIsNone(saf_err.unit_scale)
 
         for t, yr, exp_aud in [
             ("BAYRY", 2023, 612.0),
             ("BAYRY", 2024, -71.0),
             ("BAYRY", 2025, -1077.0),
             ("MAERSKa.CO", 2023, 3934.0),
+            ("MAERSKa.CO", 2024, 6499.0),
             ("MAERSKa.CO", 2025, 3500.0),
         ]:
             err = get_vendor_erratum(t, "is", "operating_income", yr)
             self.assertIsNotNone(err, msg=f"Missing erratum for {t} FY{yr}")
             self.assertAlmostEqual(err.audited_value, exp_aud, places=2)
+            self.assertEqual(err.unit_scale, 1_000_000.0)
 
         with tempfile.TemporaryDirectory() as td:
             base = Path(td)
@@ -4380,7 +4406,7 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             xlsx = cdir / "models" / "OMVV.F_Financial_Model_2026-11-28.xlsx"
             wb = openpyxl.load_workbook(xlsx)
             # Row 3 headers are B=FY2023A, C=FY2024A, D=FY2025A, E=FY2026E
-            # Banner flags continuing operations, IS has Discontinued Operations above Parent NI, CF splits PP&E + Cap. R&D
+            # Banner flags continuing operations, IS has Disc. Ops. above Parent NI, CF splits PP&E + Cap. R&D
             ws_is = wb["Income Statement"]
             ws_is["A2"] = "EUR Millions | Continuing Operations Basis"
             for r in range(4, ws_is.max_row + 1):
@@ -4389,7 +4415,7 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             ws_is["A4"], ws_is["B4"], ws_is["C4"], ws_is["D4"], ws_is["E4"] = "Revenue", 31000.0, 32000.0, 33000.0, 34000.0
             ws_is["A5"], ws_is["B5"], ws_is["C5"], ws_is["D5"], ws_is["E5"] = "Operating Income (EBIT)", 3100.0, 3200.0, 3400.0, 3500.0
             ws_is["A6"], ws_is["B6"], ws_is["C6"], ws_is["D6"], ws_is["E6"] = "Net Income from Continuing Operations", 1917.0, 1935.0, 1212.0, 2531.0
-            ws_is["A7"], ws_is["B7"], ws_is["C7"], ws_is["D7"], ws_is["E7"] = "Net Income from Discontinued Operations", 0.0, 88.0, 307.0, 0.0
+            ws_is["A7"], ws_is["B7"], ws_is["C7"], ws_is["D7"], ws_is["E7"] = "Net Income from Disc. Ops.", 0.0, 88.0, 307.0, 0.0
             ws_is["A8"], ws_is["B8"], ws_is["C8"], ws_is["D8"], ws_is["E8"] = "Net Income Attributable to Stockholders of the Parent", 1479.0, 1388.0, 1016.0, 2100.0
 
             ws_cf = wb["Cash Flow Statement"]
@@ -4437,6 +4463,158 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertEqual(by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.PASS, msg=by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].message)
             self.assertEqual(by_id["HIST.NONSEC.CF.CAPEX.FY2025"].severity, Severity.PASS, msg=by_id["HIST.NONSEC.CF.CAPEX.FY2025"].message)
             self.assertIn("PP&E + Capitalized Dev/Intangibles", by_id["HIST.NONSEC.CF.CAPEX.FY2025"].message)
+
+    def test_nonsec_capex_sibling_excludes_amortization_and_supports_uk_spelling(self) -> None:
+        """Major #2: Operating Amortization of Capitalized Development Costs (+20) above Investing Additions (-20) & UK Capitalised spelling both PASS."""
+        for label_amort, label_add in [
+            ("Amortization of Capitalized Development Costs", "Additions to Capitalized Development Costs"),
+            ("Amortisation of Capitalised Development Costs", "Capitalised Development Costs"),
+        ]:
+            with tempfile.TemporaryDirectory() as td:
+                base = Path(td)
+                cdir = _create_synthetic_company(base, "OMVV.F")
+                (cdir / "data" / "companyfacts.json").unlink(missing_ok=True)
+                xlsx = cdir / "models" / "OMVV.F_Financial_Model_2026-11-28.xlsx"
+                wb = openpyxl.load_workbook(xlsx)
+                ws_cf = wb["Cash Flow Statement"]
+                for r in range(4, ws_cf.max_row + 1):
+                    for c in range(1, 7):
+                        ws_cf.cell(r, c).value = None
+                ws_cf["A4"], ws_cf["B4"], ws_cf["C4"], ws_cf["D4"], ws_cf["E4"] = "Operating Cash Flow", 400.0, 420.0, 450.0, 480.0
+                # Operating add-back sits ABOVE investing additions and has positive sign
+                ws_cf["A5"], ws_cf["B5"], ws_cf["C5"], ws_cf["D5"], ws_cf["E5"] = label_amort, 18.0, 19.0, 20.0, 21.0
+                ws_cf["A6"], ws_cf["B6"], ws_cf["C6"], ws_cf["D6"], ws_cf["E6"] = "CapEx (PP&E)", -90.0, -95.0, -100.0, -105.0
+                ws_cf["A7"], ws_cf["B7"], ws_cf["C7"], ws_cf["D7"], ws_cf["E7"] = label_add, -18.0, -19.0, -20.0, -21.0
+                wb.save(xlsx)
+
+                yf_payload = {
+                    "income_stmt": {
+                        "2024-12-31": {"Total Revenue": 900e6, "Operating Income": 225e6, "Net Income": 170e6},
+                        "2025-12-31": {"Total Revenue": 1000e6, "Operating Income": 250e6, "Net Income": 200e6},
+                    },
+                    "balance_sheet": {},
+                    "cashflow": {
+                        "2024-12-31": {"Operating Cash Flow": 420e6, "Capital Expenditure": -114e6},
+                        "2025-12-31": {"Operating Cash Flow": 450e6, "Capital Expenditure": -120e6},
+                    },
+                }
+                mkt = MarketClient(base / "cache", offline=True)
+                with mock.patch.object(mkt, "get_annual_financials", return_value=yf_payload):
+                    rep = verify_coverage.verify_single_company(
+                        "OMVV.F",
+                        cdir,
+                        pillars=["historical"],
+                        sec_client=SecClient(base / "cache", offline=True),
+                        market_client=mkt,
+                    )
+                by_id = {c.id: c for c in rep.checks}
+                capex25 = by_id["HIST.NONSEC.CF.CAPEX.FY2025"]
+                self.assertEqual(capex25.severity, Severity.PASS, msg=f"{label_add}: {capex25.message}")
+                self.assertIn("PP&E + Capitalized Dev/Intangibles", capex25.message)
+
+    def test_vendor_erratum_unit_scale_millions_billions_bayry_and_maersk_warn(self) -> None:
+        """Medium #3 & Minor #3: VendorErratum scales across millions (1e6) & billions (1e9), BAYRY FY24 PASS-to-WARN + tamper FAIL, MAERSKA.CO FY24 WARN citation."""
+        # 1. End-to-end BAYRY FY2024 in BOTH millions (1e6) and billions (1e9) scale
+        for scale_label, banner, scale_div in [
+            ("millions", "BAYRY — INCOME STATEMENT (EUR Millions)", 1.0),
+            ("billions", "BAYRY — INCOME STATEMENT (EUR Billions)", 1000.0),
+        ]:
+            with tempfile.TemporaryDirectory() as td:
+                base = Path(td)
+                cdir = _create_synthetic_company(base, "BAYRY")
+                (cdir / "data" / "companyfacts.json").unlink(missing_ok=True)
+                xlsx = cdir / "models" / "BAYRY_Financial_Model_2026-11-28.xlsx"
+                wb = openpyxl.load_workbook(xlsx)
+                ws_is = wb["Income Statement"]
+                ws_is["A1"] = banner
+                ws_is["A2"] = f"Units: EUR {'Billions' if scale_div == 1000.0 else 'Millions'}"
+                # Row 3 headers: B=FY2023A, C=FY2024A, D=FY2025A, E=FY2026E
+                ws_is["B4"], ws_is["C4"], ws_is["D4"], ws_is["E4"] = 47637.0 / scale_div, 46606.0 / scale_div, 45575.0 / scale_div, 46000.0 / scale_div
+                ws_is["B7"], ws_is["C7"], ws_is["D7"], ws_is["E7"] = 612.0 / scale_div, -71.0 / scale_div, -1077.0 / scale_div, 1500.0 / scale_div
+                ws_is["B8"], ws_is["C8"], ws_is["D8"], ws_is["E8"] = -2941.0 / scale_div, -2552.0 / scale_div, -3620.0 / scale_div, 500.0 / scale_div
+                wb.save(xlsx)
+
+                yf_bayry = {
+                    "symbol": "BAYN.DE",
+                    "currency": "EUR",
+                    "income_stmt": {
+                        "2023-12-31": {"Total Revenue": 47637e6, "Operating Income": 8036e6, "EBIT": 426e6, "Net Income": -2941e6},
+                        "2024-12-31": {"Total Revenue": 46606e6, "Operating Income": 3327e6, "EBIT": 24e6, "Net Income": -2552e6},
+                        "2025-12-31": {"Total Revenue": 45575e6, "Operating Income": 6139e6, "EBIT": -864e6, "Net Income": -3620e6},
+                    },
+                    "balance_sheet": {},
+                    "cashflow": {},
+                }
+                mkt = MarketClient(base / "cache", offline=True)
+                with mock.patch.object(mkt, "get_annual_financials", return_value=yf_bayry):
+                    rep = verify_coverage.verify_single_company(
+                        "BAYRY",
+                        cdir,
+                        pillars=["historical"],
+                        sec_client=SecClient(base / "cache", offline=True),
+                        market_client=mkt,
+                    )
+                by_id = {c.id: c for c in rep.checks}
+                for fy in ("FY2023", "FY2024", "FY2025"):
+                    chk = by_id[f"HIST.NONSEC.IS.OPERATING_INCOME.{fy}"]
+                    self.assertEqual(chk.severity, Severity.WARN, msg=f"{scale_label} {fy}: {chk.message}")
+                    self.assertIn("vendor_erratum", chk.sources, msg=f"{scale_label} {fy}: missing vendor_erratum")
+
+                # Tampering FY2024 Operating Income away from audited -71M (-0.071B) MUST emit FAIL!
+                wb = openpyxl.load_workbook(xlsx)
+                wb["Income Statement"]["C7"] = 500.0 / scale_div
+                wb.save(xlsx)
+                with mock.patch.object(mkt, "get_annual_financials", return_value=yf_bayry):
+                    rep_bad = verify_coverage.verify_single_company(
+                        "BAYRY",
+                        cdir,
+                        pillars=["historical"],
+                        sec_client=SecClient(base / "cache", offline=True),
+                        market_client=mkt,
+                    )
+                by_bad = {c.id: c for c in rep_bad.checks}
+                bad24 = by_bad["HIST.NONSEC.IS.OPERATING_INCOME.FY2024"]
+                self.assertEqual(bad24.severity, Severity.FAIL, msg=f"{scale_label} tampered FY2024: {bad24.message}")
+                self.assertNotIn("vendor_erratum", bad24.sources)
+
+        # 2. MAERSKA.CO FY2024 (6499 vs buggy yf 5963 = 8.99% WARN band) attaches vendor_erratum citation & stays WARN
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "MAERSKa.CO")
+            (cdir / "data" / "companyfacts.json").unlink(missing_ok=True)
+            xlsx = cdir / "models" / "MAERSKa.CO_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(xlsx)
+            ws_is = wb["Income Statement"]
+            ws_is["B4"], ws_is["C4"], ws_is["D4"] = 51065.0, 55482.0, 53988.0
+            ws_is["B7"], ws_is["C7"], ws_is["D7"] = 3934.0, 6499.0, 3500.0
+            ws_is["B8"], ws_is["C8"], ws_is["D8"] = 3822.0, 6109.0, 2742.0
+            wb.save(xlsx)
+
+            yf_maersk = {
+                "symbol": "MAERSK-A.CO",
+                "currency": "USD",
+                "income_stmt": {
+                    "2023-12-31": {"Total Revenue": 51065e6, "Operating Income": 3034e6, "EBIT": 5133e6, "Net Income": 3822e6},
+                    "2024-12-31": {"Total Revenue": 55482e6, "Operating Income": 5963e6, "Net Income": 6109e6},
+                    "2025-12-31": {"Total Revenue": 53988e6, "Operating Income": 2913e6, "Net Income": 2742e6},
+                },
+                "balance_sheet": {},
+                "cashflow": {},
+            }
+            mkt = MarketClient(base / "cache", offline=True)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_maersk):
+                rep_m = verify_coverage.verify_single_company(
+                    "MAERSKa.CO",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_m = {c.id: c for c in rep_m.checks}
+            m24 = by_m["HIST.NONSEC.IS.OPERATING_INCOME.FY2024"]
+            self.assertEqual(m24.severity, Severity.WARN, msg=m24.message)
+            self.assertIn("vendor_erratum", m24.sources, msg=m24.message)
+            self.assertIn("6,499.00", m24.message)
 
 
 if __name__ == "__main__":
