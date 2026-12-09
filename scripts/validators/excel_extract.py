@@ -38,7 +38,8 @@ CF_ALIASES = ("Cash Flow Statement", "Cash Flows", "Statement of Cash Flows")
 # Strict period token detection (e.g., FY2024, FY24A, 2025A, FY2026E, LTM Q3 26A, 9M 2026)
 PERIOD_TOKEN_RE = re.compile(
     r"^(?:"
-    r"(?:FY\s*)?(?:20[12]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
+    r"(?:FY\s*)?(?:20[12]\d|\d{2})\s*/\s*(?:20[12]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
+    r"|(?:FY\s*)?(?:20[12]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
     r"|FY\s*20[12]\d\s*[AEFP]?"
     r"|FY\s*\d{2}\s*[AEFP]"
     r"|LTM(?:\s+.*)?"
@@ -550,15 +551,27 @@ def _classify_period_header(
     ):
         return "ltm_stub", None, s
 
-    m4 = re.search(r"\b(20[12]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
-    if m4:
-        yr = int(m4.group(1))
-    else:
-        m = FY_YEAR_RE.search(s)
-        if not m:
-            return None
-        yr_raw = m.group(1)
-        yr = int(yr_raw) if len(yr_raw) == 4 else 2000 + int(yr_raw)
+    yr: int | None = None
+    m_dual = re.search(
+        r"\b(?:FY\s*)?(?:(20[12]\d)|(\d{2}))\s*/\s*(?:(20[12]\d)|(\d{2}))(?:\s*([AEFP]))?\b",
+        s,
+        re.IGNORECASE,
+    )
+    if m_dual:
+        y1 = int(m_dual.group(1)) if m_dual.group(1) else 2000 + int(m_dual.group(2))
+        y2 = int(m_dual.group(3)) if m_dual.group(3) else 2000 + int(m_dual.group(4))
+        if 2015 <= y1 <= 2039 and y2 == y1 + 1:
+            yr = y2
+    if yr is None:
+        m4 = re.search(r"\b(20[12]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
+        if m4:
+            yr = int(m4.group(1))
+        else:
+            m = FY_YEAR_RE.search(s)
+            if not m:
+                return None
+            yr_raw = m.group(1)
+            yr = int(yr_raw) if len(yr_raw) == 4 else 2000 + int(yr_raw)
     if not (2015 <= yr <= 2040):
         return None
 
@@ -793,8 +806,16 @@ def _parse_statement_tab(
                 and not candidate.is_adjusted
                 and (
                     (
-                        re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", candidate.label, re.IGNORECASE)
-                        and not re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", existing.label, re.IGNORECASE)
+                        re.search(
+                            r"group\s+share|attributable\s+to\s+(?:owners|parent|equity\s+holders|shareholders|stockholders|common)",
+                            candidate.label,
+                            re.IGNORECASE,
+                        )
+                        and not re.search(
+                            r"group\s+share|attributable\s+to\s+(?:owners|parent|equity\s+holders|shareholders|stockholders|common)",
+                            existing.label,
+                            re.IGNORECASE,
+                        )
                     )
                     or (
                         re.search(r"from\s+consolidated\s+operations", existing.label, re.IGNORECASE)

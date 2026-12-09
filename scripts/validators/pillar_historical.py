@@ -630,6 +630,33 @@ def _assess_post_filing_disc_ops(
     return True, is_material, cap, detail
 
 
+def _taxonomy_latest_end_date(tax_facts: dict[str, Any]) -> tuple[str, str]:
+    """Return (latest_annual_end_iso, latest_any_end_iso) across all facts in a taxonomy dict."""
+    max_annual = ""
+    max_any = ""
+    annual_forms = {"10-K", "20-F", "40-F", "10-K/A", "20-F/A", "40-F/A"}
+    for body in tax_facts.values():
+        if not isinstance(body, dict):
+            continue
+        units = body.get("units")
+        if not isinstance(units, dict):
+            continue
+        for items in units.values():
+            if not isinstance(items, list):
+                continue
+            for it in items:
+                if not isinstance(it, dict):
+                    continue
+                end = it.get("end")
+                if not isinstance(end, str):
+                    continue
+                if end > max_any:
+                    max_any = end
+                if it.get("form") in annual_forms and end > max_annual:
+                    max_annual = end
+    return max_annual, max_any
+
+
 def _detect_taxonomy(companyfacts: dict[str, Any]) -> str | None:
     facts = companyfacts.get("facts")
     if not isinstance(facts, dict):
@@ -637,6 +664,12 @@ def _detect_taxonomy(companyfacts: dict[str, Any]) -> str | None:
     has_gaap = isinstance(facts.get("us-gaap"), dict) and len(facts["us-gaap"]) > 0
     has_ifrs = isinstance(facts.get("ifrs-full"), dict) and len(facts["ifrs-full"]) > 0
     if has_gaap and has_ifrs:
+        gaap_ann, gaap_any = _taxonomy_latest_end_date(facts["us-gaap"])
+        ifrs_ann, ifrs_any = _taxonomy_latest_end_date(facts["ifrs-full"])
+        if gaap_ann != ifrs_ann:
+            return "us-gaap" if gaap_ann > ifrs_ann else "ifrs-full"
+        if gaap_any != ifrs_any:
+            return "us-gaap" if gaap_any > ifrs_any else "ifrs-full"
         return "us-gaap" if len(facts["us-gaap"]) >= len(facts["ifrs-full"]) else "ifrs-full"
     if has_gaap:
         return "us-gaap"
@@ -677,10 +710,33 @@ def _resolve_metric_gt_for_fy(
             latest = by_fy[fy_year][0]
             val = float(latest["val"]) / scale
             prior_vals = [float(r["val"]) / scale for r in by_fy[fy_year][1:]]
+            gp_filed = str(latest.get("filed") or "")
             src = (
-                f"{taxonomy}:{tag} ({latest.get('form', '10-K')} filed {latest.get('filed', '?')}, "
+                f"{taxonomy}:{tag} ({latest.get('form', '10-K')} filed {gp_filed or '?'}, "
                 f"end={latest.get('end', '?')})"
             )
+            if metric_key == "gross_profit" and allow_derived and gp_filed:
+                rev_tags = XBRL_METRIC_SPECS[0][3 if taxonomy == "us-gaap" else 4]
+                cogs_tags = XBRL_METRIC_SPECS[1][3 if taxonomy == "us-gaap" else 4]
+                rev_v, _, rev_s = _resolve_metric_gt_for_fy(
+                    taxonomy_facts, taxonomy, "revenue", "duration", rev_tags, currency, unit_scale, fy_year, fye_mmdd,
+                    issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+                )
+                cogs_v, _, cogs_s = _resolve_metric_gt_for_fy(
+                    taxonomy_facts, taxonomy, "cost_of_revenue", "duration", cogs_tags, currency, unit_scale, fy_year, fye_mmdd,
+                    issuer_fy_offset=issuer_fy_offset, allow_derived=False,
+                )
+                m_rev_f = re.search(r"filed\s+(\d{4}-\d{2}-\d{2})", rev_s)
+                m_cogs_f = re.search(r"filed\s+(\d{4}-\d{2}-\d{2})", cogs_s)
+                if (
+                    rev_v is not None
+                    and cogs_v is not None
+                    and m_rev_f
+                    and m_cogs_f
+                    and m_rev_f.group(1) > gp_filed
+                    and m_cogs_f.group(1) > gp_filed
+                ):
+                    return rev_v - abs(cogs_v), [val] + prior_vals, f"Derived({rev_s} - {cogs_s})"
             return val, prior_vals, src
 
     if not allow_derived:
@@ -1250,6 +1306,12 @@ def _compare_numeric(
 
 
 _ST_TIME_DEPOSIT_RE = re.compile(r"^(?:short[\s-]term\s+)?time\s+deposits?\b", re.IGNORECASE)
+_CAP_INTANG_CAPEX_RE = re.compile(
+    r"(?:additions?\s+to\s+capitalized\s+dev|capitalized\s+(?:development|r&d)\s+costs?|"
+    r"(?:capital\s+expenditures?|capex)\s*[—–-]\s*intangible)",
+    re.IGNORECASE,
+)
+_DISC_OPS_ROW_RE = re.compile(r"\bdiscontinued\s+operations?\b", re.IGNORECASE)
 _NONSEC_NET_REV_RE = re.compile(r"\bnet\s+revenue\b", re.IGNORECASE)
 
 
@@ -1506,6 +1568,18 @@ def _run_yfinance_annual_checks(
                 continue
             yf_by_fy[ed.year] = (end_str, row_map)
 
+        # Detect whether a Discontinued Operations row sits ABOVE this net_income row on the IS
+        # (meaning this non-continuing-ops subtotal already includes discontinued ops, e.g. OMV parent NI)
+        has_disc_ops_above_ni = (
+            m_key == "net_income"
+            and not row.is_continuing_ops
+            and any(
+                r_idx < row.row_idx and _DISC_OPS_ROW_RE.search(raw_lbl)
+                for r_idx, raw_lbl, _ in stmt.all_rows_by_label
+            )
+        )
+        effective_sheet_cont_ops = stmt.sheet_continuing_ops and not has_disc_ops_above_ni
+
         # Build dynamic candidate list for this row
         row_cands = list(yf_row_names)
         if m_key == "cash" and re.search(r"short[\s-]term|marketable", row.label, re.IGNORECASE):
@@ -1514,7 +1588,7 @@ def _run_yfinance_annual_checks(
             "Net Income From Continuing Operation Net Minority Interest",
             "Net Income Continuous Operations",
         )
-        if m_key == "net_income" and (row.is_continuing_ops or stmt.sheet_continuing_ops) and yf_has_disc_ops:
+        if m_key == "net_income" and (row.is_continuing_ops or effective_sheet_cont_ops) and yf_has_disc_ops:
             row_cands = list(_yf_cont_ni_fields) + row_cands
 
         # Optional J-GAAP / split-deposit row for Cash + Short-Term Time Deposits check (e.g. Keyence)
@@ -1523,6 +1597,14 @@ def _run_yfinance_annual_checks(
             for r_idx, raw_lbl, vals in stmt.all_rows_by_label:
                 if r_idx != row.row_idx and _ST_TIME_DEPOSIT_RE.search(raw_lbl):
                     st_deposit_row_vals = vals
+                    break
+
+        # Optional IFRS sibling Capitalized Development Costs / Intangible CapEx row (e.g. Volkswagen)
+        cap_intang_row_vals: dict[str, tuple[float, str]] | None = None
+        if m_key == "capex":
+            for r_idx, raw_lbl, vals in stmt.all_rows_by_label:
+                if r_idx != row.row_idx and _CAP_INTANG_CAPEX_RE.search(raw_lbl):
+                    cap_intang_row_vals = vals
                     break
 
         for p in stmt.periods:
@@ -1536,7 +1618,7 @@ def _run_yfinance_annual_checks(
             end_str, row_map = yf_entry
 
             is_eps = m_key == "diluted_eps"
-            is_cont_row_or_stmt = row.is_continuing_ops or stmt.sheet_continuing_ops
+            is_cont_row_or_stmt = row.is_continuing_ops or effective_sheet_cont_ops
             used_derived_cont_eps = False
             gt_cands: list[tuple[str, float]] = []
 
@@ -1640,6 +1722,20 @@ def _run_yfinance_annual_checks(
                     ok, d_abs, d_pct = c_ok, c_da, c_dp
                     m_val = m_val + dep_v
                     cash_dep_note = " (Cash + Short-Term Time Deposits)"
+
+            # IFRS CapEx (PP&E) + Capitalized Development/Intangible CapEx check against yfinance Capital Expenditure
+            if not ok and m_key == "capex" and cap_intang_row_vals and p.norm_label in cap_intang_row_vals:
+                intang_v = cap_intang_row_vals[p.norm_label][0]
+                if m_val * intang_v >= 0:
+                    for cand_lbl, cand_v in gt_cands:
+                        c_ok, c_da, c_dp = _compare_numeric(
+                            m_val + intang_v, cand_v, tolerance_pct=yf_tol, abs_floor=abs_floor, abs_compare=True
+                        )
+                        if c_ok:
+                            matched_yf_lbl, gt_val, ok, d_abs, d_pct = cand_lbl, cand_v, c_ok, c_da, c_dp
+                            m_val = m_val + intang_v
+                            cash_dep_note = " (PP&E + Capitalized Dev/Intangibles)"
+                            break
 
             compared += 1
             if checked_cells is not None:

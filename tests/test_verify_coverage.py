@@ -4280,6 +4280,164 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertEqual(by_id["MKT.PRICE"].severity, Severity.PASS, msg=by_id["MKT.PRICE"].message)
             self.assertIn("BFFAF", by_id["MKT.PRICE"].metric)
 
+    def test_detect_taxonomy_prefers_latest_active_annual_filing(self) -> None:
+        """Dual-taxonomy FPIs that transitioned from us-gaap to ifrs-full (e.g. FMS, GRVY) select ifrs-full."""
+        from validators.pillar_historical import _detect_taxonomy, _resolve_metric_gt_for_fy
+
+        # Legacy us-gaap has more concepts (3 vs 2) but ended in 2018; ifrs-full is active through 2025.
+        cf = {
+            "facts": {
+                "us-gaap": {
+                    "Revenues": {"units": {"EUR": [{"start": "2018-01-01", "end": "2018-12-31", "val": 100, "form": "20-F", "filed": "2019-02-20"}]}},
+                    "CostOfRevenue": {"units": {"EUR": [{"start": "2018-01-01", "end": "2018-12-31", "val": 60, "form": "20-F", "filed": "2019-02-20"}]}},
+                    "Assets": {"units": {"EUR": [{"end": "2018-12-31", "val": 500, "form": "20-F", "filed": "2019-02-20"}]}},
+                },
+                "ifrs-full": {
+                    "Revenue": {"units": {"EUR": [
+                        {"start": "2022-01-01", "end": "2022-12-31", "val": 19_398_017_000, "form": "20-F", "fy": 2024, "filed": "2025-02-25"},
+                        {"start": "2025-01-01", "end": "2025-12-31", "val": 19_627_602_000, "form": "20-F", "fy": 2025, "filed": "2026-02-24"},
+                    ]}},
+                    "CostOfSales": {"units": {"EUR": [
+                        {"start": "2022-01-01", "end": "2022-12-31", "val": 14_087_765_000, "form": "20-F", "fy": 2022, "filed": "2023-02-22"},
+                        {"start": "2022-01-01", "end": "2022-12-31", "val": 14_504_328_000, "form": "20-F", "fy": 2024, "filed": "2025-02-25"},
+                    ]}},
+                    "GrossProfit": {"units": {"EUR": [
+                        {"start": "2022-01-01", "end": "2022-12-31", "val": 5_310_252_000, "form": "20-F", "fy": 2022, "filed": "2023-02-22"},
+                    ]}},
+                },
+            }
+        }
+        self.assertEqual(_detect_taxonomy(cf), "ifrs-full")
+
+        # Stale 2023-02-22 GrossProfit tag must yield to derived 2025-02-25 (Revenue - CostOfSales)
+        val, prior_vals, src = _resolve_metric_gt_for_fy(
+            taxonomy_facts=cf["facts"]["ifrs-full"],
+            taxonomy="ifrs-full",
+            metric_key="gross_profit",
+            period_type="duration",
+            tags=("GrossProfit",),
+            currency="EUR",
+            unit_scale=1_000_000.0,
+            fy_year=2022,
+            fye_mmdd="1231",
+        )
+        self.assertAlmostEqual(val, 4893.689, places=2)
+        self.assertTrue(any(abs(p - 5310.252) < 0.01 for p in prior_vals))
+        self.assertIn("Derived(", src)
+
+    def test_dual_year_fiscal_headers_and_equity_holders_ni_extraction(self) -> None:
+        """Dual-year FY headers (FY22/23A -> FY2023A) and parent equity-holders NI row extraction."""
+        from validators.excel_extract import _classify_period_header
+
+        self.assertEqual(_classify_period_header("FY22/23A"), ("historical_fy", 2023, "FY2023A"))
+        self.assertEqual(_classify_period_header("FY23/24A"), ("historical_fy", 2024, "FY2024A"))
+        self.assertEqual(_classify_period_header("FY2024/25A"), ("historical_fy", 2025, "FY2025A"))
+        self.assertEqual(_classify_period_header("2025/26E"), ("projected", 2026, "FY2026E"))
+        # Non-consecutive slash tokens must not misparse as dual fiscal years
+        self.assertIsNone(_classify_period_header("12/31"))
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "BNS")
+            xlsx = cdir / "models" / "BNS_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(xlsx)
+            ws_is = wb["Income Statement"]
+            # Row 3 headers are B=FY2023A, C=FY2024A, D=FY2025A, E=FY2026E
+            for r in range(4, ws_is.max_row + 1):
+                for c in range(1, 7):
+                    ws_is.cell(r, c).value = None
+            ws_is["A4"], ws_is["B4"], ws_is["C4"], ws_is["D4"], ws_is["E4"] = "Total Revenue", 32000.0, 34000.0, 36000.0, 38000.0
+            ws_is["A5"], ws_is["B5"], ws_is["C5"], ws_is["D5"], ws_is["E5"] = "Consolidated Net Income (IFRS)", 7450.0, 7892.0, 7758.0, 10662.0
+            ws_is["A6"], ws_is["B6"], ws_is["C6"], ws_is["D6"], ws_is["E6"] = "Net Income Attributable to Equity Holders of the Bank", 7338.0, 7758.0, 7789.0, 10543.0
+            ws_is["A7"], ws_is["B7"], ws_is["C7"], ws_is["D7"], ws_is["E7"] = "Less: Preferred Shares & AT1 Distributions", 419.0, 472.0, 506.0, 525.0
+            ws_is["A8"], ws_is["B8"], ws_is["C8"], ws_is["D8"], ws_is["E8"] = "Net Income Attributable to Common Shareholders (IFRS)", 6919.0, 7286.0, 7283.0, 10018.0
+            wb.save(xlsx)
+
+            m = extract_model(xlsx, ticker="BNS")
+            ni_row = m.statements["is"].rows["net_income"]
+            self.assertIn("Equity Holders", ni_row.label)
+            self.assertAlmostEqual(ni_row.values_by_period["FY2025A"][0], 7789.0, places=2)
+
+    def test_nonsec_capex_sibling_sum_and_post_disc_ops_parent_ni_and_errata(self) -> None:
+        """Non-SEC IFRS PP&E + Cap. R&D CapEx sibling sum (VOWG), post-disc-ops parent NI (OMVV.F), and BAYRY/MAERSKA.CO VENDOR_ERRATA."""
+        from validators.registry import get_vendor_erratum
+
+        for t, yr, exp_aud in [
+            ("BAYRY", 2023, 612.0),
+            ("BAYRY", 2024, -71.0),
+            ("BAYRY", 2025, -1077.0),
+            ("MAERSKa.CO", 2023, 3934.0),
+            ("MAERSKa.CO", 2025, 3500.0),
+        ]:
+            err = get_vendor_erratum(t, "is", "operating_income", yr)
+            self.assertIsNotNone(err, msg=f"Missing erratum for {t} FY{yr}")
+            self.assertAlmostEqual(err.audited_value, exp_aud, places=2)
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "OMVV.F")
+            (cdir / "data" / "companyfacts.json").unlink(missing_ok=True)
+            xlsx = cdir / "models" / "OMVV.F_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(xlsx)
+            # Row 3 headers are B=FY2023A, C=FY2024A, D=FY2025A, E=FY2026E
+            # Banner flags continuing operations, IS has Discontinued Operations above Parent NI, CF splits PP&E + Cap. R&D
+            ws_is = wb["Income Statement"]
+            ws_is["A2"] = "EUR Millions | Continuing Operations Basis"
+            for r in range(4, ws_is.max_row + 1):
+                for c in range(1, 7):
+                    ws_is.cell(r, c).value = None
+            ws_is["A4"], ws_is["B4"], ws_is["C4"], ws_is["D4"], ws_is["E4"] = "Revenue", 31000.0, 32000.0, 33000.0, 34000.0
+            ws_is["A5"], ws_is["B5"], ws_is["C5"], ws_is["D5"], ws_is["E5"] = "Operating Income (EBIT)", 3100.0, 3200.0, 3400.0, 3500.0
+            ws_is["A6"], ws_is["B6"], ws_is["C6"], ws_is["D6"], ws_is["E6"] = "Net Income from Continuing Operations", 1917.0, 1935.0, 1212.0, 2531.0
+            ws_is["A7"], ws_is["B7"], ws_is["C7"], ws_is["D7"], ws_is["E7"] = "Net Income from Discontinued Operations", 0.0, 88.0, 307.0, 0.0
+            ws_is["A8"], ws_is["B8"], ws_is["C8"], ws_is["D8"], ws_is["E8"] = "Net Income Attributable to Stockholders of the Parent", 1479.0, 1388.0, 1016.0, 2100.0
+
+            ws_cf = wb["Cash Flow Statement"]
+            for r in range(4, ws_cf.max_row + 1):
+                for c in range(1, 7):
+                    ws_cf.cell(r, c).value = None
+            ws_cf["A4"], ws_cf["B4"], ws_cf["C4"], ws_cf["D4"], ws_cf["E4"] = "Cash Flow from Operating Activities", 5100.0, 5200.0, 5300.0, 5400.0
+            ws_cf["A5"], ws_cf["B5"], ws_cf["C5"], ws_cf["D5"], ws_cf["E5"] = "CapEx (PP&E & Intangibles, excl. Cap. R&D)", -14653.0, -17202.0, -15299.0, -16090.0
+            ws_cf["A6"], ws_cf["B6"], ws_cf["C6"], ws_cf["D6"], ws_cf["E6"] = "Additions to Capitalized Development Costs (Cap. R&D)", -11142.0, -10244.0, -9047.0, -4010.0
+            wb.save(xlsx)
+
+            yf_payload = {
+                "income_stmt": {
+                    "2024-12-31": {
+                        "Total Revenue": 32000e6,
+                        "Operating Income": 3200e6,
+                        "Net Income Continuous Operations": 1936e6,
+                        "Net Income Discontinuous Operations": 88e6,
+                        "Net Income Common Stockholders": 1389e6,
+                    },
+                    "2025-12-31": {
+                        "Total Revenue": 33000e6,
+                        "Operating Income": 3400e6,
+                        "Net Income Continuous Operations": 1213e6,
+                        "Net Income Discontinuous Operations": 307e6,
+                        "Net Income Common Stockholders": 1017e6,
+                    },
+                },
+                "balance_sheet": {},
+                "cashflow": {
+                    "2024-12-31": {"Operating Cash Flow": 5200e6, "Capital Expenditure": -27446e6},
+                    "2025-12-31": {"Operating Cash Flow": 5300e6, "Capital Expenditure": -24346e6},
+                },
+            }
+            mkt = MarketClient(base / "cache", offline=True)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_payload):
+                rep = verify_coverage.verify_single_company(
+                    "OMVV.F",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_id = {c.id: c for c in rep.checks}
+            self.assertEqual(by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.PASS, msg=by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].message)
+            self.assertEqual(by_id["HIST.NONSEC.CF.CAPEX.FY2025"].severity, Severity.PASS, msg=by_id["HIST.NONSEC.CF.CAPEX.FY2025"].message)
+            self.assertIn("PP&E + Capitalized Dev/Intangibles", by_id["HIST.NONSEC.CF.CAPEX.FY2025"].message)
+
 
 if __name__ == "__main__":
     unittest.main()
