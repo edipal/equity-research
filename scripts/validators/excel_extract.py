@@ -1023,12 +1023,14 @@ def _extract_valuation_and_wacc(
                     prefer_foreign_secondary
                     and has_sec_cue
                     and re.search(r"\bprice\b", low) is not None
-                    and not re.search(r"\b(?:52[\s-]w|low|high|bear|bull|dcf|blended)\b", low)
                 )
                 if (
                     coord != model.current_price_coord
                     and (is_std_secondary or is_foreign_secondary)
-                    and not re.search(r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total)\b", low)
+                    and not re.search(
+                        r"\b(?:target|implied|market\s+cap|shares|volume|ev|enterprise|value|total|52[\s-]w|low|high|bear|bull|dcf|blended)\b",
+                        low,
+                    )
                     and 0 < fval < 100_000
                 ):
                     if model.secondary_price is None:

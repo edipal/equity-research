@@ -4192,7 +4192,9 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertEqual(m_adddf.secondary_price, 55.0)
             self.assertIn("ADR", m_adddf.secondary_price_label)
 
-            # 3. Foreign-primary even if EUR ordinary row appears BEFORE USD ADR row -> USD ADR still captured!
+            # 3. Foreign-primary even if EUR ordinary or 52-Week High ADR rows appear BEFORE USD ADR row -> USD ADR still captured!
+            ws_a["A19"] = "52-Week High ADR Price (USD)"
+            ws_a["B19"] = 72.0
             ws_a["A20"] = "Current Share Price (Ordinary, EUR)"
             ws_a["B20"] = 200.0
             ws_a["A21"] = "Current ADR Price (USD)"
