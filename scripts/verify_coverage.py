@@ -261,6 +261,7 @@ def verify_single_company(
             ticker=ticker,
             trading_currency=issuer.trading_currency,
             secondary_currency=issuer.secondary_currency,
+            secondary_symbol=issuer.yf_secondary,
         )
     except WorkbookLoadError as exc:
         report.error_message = f"Failed to load model '{artifacts.model.name}': {exc}"

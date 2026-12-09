@@ -4208,6 +4208,29 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertEqual(m_adddf_rev.secondary_price, 55.0)
             self.assertIn("ADR", m_adddf_rev.secondary_price_label)
 
+            # 4. Direct extract_model(..., ticker="BABA") auto-resolves registry direction and matches "Current Price (HKD)"
+            #    while ignoring "52-Week High Price (HKD)"
+            ws_b["A20"] = "52-Week High Price (HKD)"
+            ws_b["B20"] = 120.0
+            ws_b["A21"] = "Current Price (HKD)"
+            ws_b["B21"] = 85.80
+            wb_b.save(baba_xlsx)
+            m_baba_auto = extract_model(baba_xlsx, ticker="BABA")
+            self.assertEqual(m_baba_auto.secondary_price, 85.80)
+            self.assertEqual(m_baba_auto.secondary_price_label, "Current Price (HKD)")
+
+            # 5. Secondary symbol trigger without exchange keyword (e.g., "Current Price (CSU.TO)" on CNSWF)
+            cnswf_dir = _create_synthetic_company(base, "CNSWF", current_price=2400.0, target_price=2800.0)
+            cnswf_xlsx = cnswf_dir / "models" / "CNSWF_Financial_Model_2026-11-28.xlsx"
+            wb_c = openpyxl.load_workbook(cnswf_xlsx)
+            ws_c = wb_c["Valuation Summary"]
+            ws_c["A20"] = "Current Price (CSU.TO)"
+            ws_c["B20"] = 3420.0
+            wb_c.save(cnswf_xlsx)
+            m_cnswf = extract_model(cnswf_xlsx, ticker="CNSWF")
+            self.assertEqual(m_cnswf.secondary_price, 3420.0)
+            self.assertIn("CSU.TO", m_cnswf.secondary_price_label)
+
     def test_bffaf_resolves_usd_otc_model_via_secondary(self) -> None:
         """BFFAF maps XETRA primary BAS.DE (EUR) and 1:1 OTC secondary BFFAF (USD) without BASFY 0.25 ADR mismatch."""
         bffaf = get_issuer_info("BFFAF")

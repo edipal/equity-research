@@ -885,10 +885,12 @@ def _extract_valuation_and_wacc(
     *,
     trading_currency: str | None = None,
     secondary_currency: str | None = None,
+    secondary_symbol: str | None = None,
 ) -> None:
     """Populate headline valuation, WACC, EV bridge, and weight fields from Defined Names + summary tabs."""
     dn = model.defined_names
     sec_ccy_low = (secondary_currency or "").strip().lower()
+    sec_sym_low = (secondary_symbol or "").strip().lower()
     prefer_foreign_secondary = bool(
         trading_currency
         and trading_currency.strip().upper() == "USD"
@@ -1012,20 +1014,16 @@ def _extract_valuation_and_wacc(
                     )
                     is not None
                 )
+                has_sec_cue = (
+                    (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", low) is not None)
+                    or (bool(sec_sym_low) and sec_sym_low in low)
+                    or re.search(r"\b(?:hkex|tsx)\b", low) is not None
+                )
                 is_foreign_secondary = (
                     prefer_foreign_secondary
-                    and (
-                        re.search(
-                            r"\b(?:hkex|tsx|secondary|ordinary)\b.*\bprice\b"
-                            r"|\b(?:current|spot|market)\s+(?:share\s+)?price\b.*\b(?:hkex|tsx|ordinary)\b",
-                            low,
-                        )
-                        is not None
-                    )
-                    and (
-                        (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", low) is not None)
-                        or re.search(r"\b(?:hkex|tsx)\b", low) is not None
-                    )
+                    and has_sec_cue
+                    and re.search(r"\bprice\b", low) is not None
+                    and not re.search(r"\b(?:52[\s-]w|low|high|bear|bull|dcf|blended)\b", low)
                 )
                 if (
                     coord != model.current_price_coord
@@ -1041,6 +1039,7 @@ def _extract_valuation_and_wacc(
                         prev_low = model.secondary_price_label.lower()
                         prev_has_sec = (
                             (bool(sec_ccy_low) and re.search(rf"\b{re.escape(sec_ccy_low)}\b", prev_low) is not None)
+                            or (bool(sec_sym_low) and sec_sym_low in prev_low)
                             or re.search(r"\b(?:hkex|tsx)\b", prev_low) is not None
                         )
                         if not prev_has_sec:
@@ -1583,8 +1582,25 @@ def extract_model(
     ticker: str | None = None,
     trading_currency: str | None = None,
     secondary_currency: str | None = None,
+    secondary_symbol: str | None = None,
 ) -> ModelExtraction:
-    """Perform a single-pass read-only extraction of an Excel financial model via xlsx_scan.py."""
+    """Perform a single-pass read-only extraction of an Excel financial model via xlsx_scan.py.
+
+    Direction-aware secondary-price extraction uses `trading_currency`, `secondary_currency`, and
+    `secondary_symbol` (automatically resolved from `get_issuer_info(ticker)` when `ticker` is
+    provided and any of those arguments are omitted).
+    """
+    if ticker and (trading_currency is None or secondary_currency is None or secondary_symbol is None):
+        from .registry import get_issuer_info
+
+        reg_info = get_issuer_info(ticker)
+        if trading_currency is None:
+            trading_currency = reg_info.trading_currency
+        if secondary_currency is None:
+            secondary_currency = reg_info.secondary_currency
+        if secondary_symbol is None:
+            secondary_symbol = reg_info.yf_secondary
+
     # Pre-inspect OOXML XML (never mutates file)
     xml_info = inspect_workbook_xml(xlsx_path)
     scan = scan_workbook_formulas(
@@ -1624,6 +1640,7 @@ def extract_model(
         model.sheetnames,
         trading_currency=trading_currency,
         secondary_currency=secondary_currency,
+        secondary_symbol=secondary_symbol,
     )
     val_cutoff_year: int | None = None
     if model.valuation_date and len(model.valuation_date) >= 4 and model.valuation_date[:4].isdigit():
