@@ -38,24 +38,25 @@ CF_ALIASES = ("Cash Flow Statement", "Cash Flows", "Statement of Cash Flows")
 # Strict period token detection (e.g., FY2024, FY24A, 2025A, FY2026E, LTM Q3 26A, 9M 2026)
 PERIOD_TOKEN_RE = re.compile(
     r"^(?:"
-    r"(?:FY\s*)?(?:20[12]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
-    r"|FY\s*20[12]\d\s*[AEFP]?"
+    r"(?:FY\s*)?(?:20[1-4]\d|\d{2})\s*/\s*(?:20[1-4]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
+    r"|(?:FY\s*)?(?:20[1-4]\d|\d{2})\s*[AEFP]?(?:\s*\([^)]*\))?"
+    r"|FY\s*20[1-4]\d\s*[AEFP]?"
     r"|FY\s*\d{2}\s*[AEFP]"
     r"|LTM(?:\s+.*)?"
     r"|TTM(?:\s+.*)?"
-    r"|Q[1-4]\s*(?:FY)?\s*(?:20[12]\d|\d{2})\s*[AE]?"
-    r"|(?:9M|6M|H1|H2)\s*(?:FY)?\s*(?:20[12]\d|\d{2})\s*[AE]?"
+    r"|Q[1-4]\s*(?:FY)?\s*(?:20[1-4]\d|\d{2})\s*[AE]?"
+    r"|(?:9M|6M|H1|H2)\s*(?:FY)?\s*(?:20[1-4]\d|\d{2})\s*[AE]?"
     r")$",
     re.IGNORECASE,
 )
 
 FY_YEAR_RE = re.compile(
-    r"(?:^|\b)(?:FY\s*)?(20[12]\d|\d{2})(?:\s*([AEFP]))?(?:\b|$)",
+    r"(?:^|\b)(?:FY\s*)?(20[1-4]\d|\d{2})(?:\s*([AEFP]))?(?:\b|$)",
     re.IGNORECASE,
 )
 LTM_RE = re.compile(r"\b(?:LTM|TTM|NTM|9M|6M|H1|H2|Q[1-4])\b", re.IGNORECASE)
-PROJ_SUFFIX_RE = re.compile(r"(?:20[12]\d|\d{2})\s*[EFP]\b|\b(?:EST|PROJ|FORECAST)\b", re.IGNORECASE)
-ACTUAL_SUFFIX_RE = re.compile(r"(?:20[12]\d|\d{2})\s*A\b|\bACTUAL\b", re.IGNORECASE)
+PROJ_SUFFIX_RE = re.compile(r"(?:20[1-4]\d|\d{2})\s*[EFP]\b|\b(?:EST|PROJ|FORECAST)\b", re.IGNORECASE)
+ACTUAL_SUFFIX_RE = re.compile(r"(?:20[1-4]\d|\d{2})\s*A\b|\bACTUAL\b", re.IGNORECASE)
 
 # Word-boundary currency detection (avoids matching "CAD" inside "MERCADOLIBRE")
 CURRENCY_UNIT_PATTERNS: list[tuple[re.Pattern[str], str]] = [
@@ -88,7 +89,11 @@ STATUTORY_WITH_MEMO_BANNER_RE = re.compile(
     r"\bexplicit(?:ly)?\s+(?:separated|reconciled)\b)",
     re.IGNORECASE,
 )
-CONTINUING_OPS_RE = re.compile(r"\bcontinuing\s+(?:operations?|ops\.?)\b|\bex[\s-]mobility\b|\bdiscontinued\b", re.IGNORECASE)
+CONTINUING_OPS_RE = re.compile(
+    r"\bcontinuing\s+(?:operations?|ops\.?)\b|\bex[\s-]mobility\b|"
+    r"(?<!including\s)(?<!incl\.\s)(?<!incl\s)\bdiscontinued\b",
+    re.IGNORECASE,
+)
 CONTINUING_OPS_BANNER_RE = re.compile(
     r"\bcontinuing\s+operations?\b|\bcontinuing\s+ops\b",
     re.IGNORECASE,
@@ -191,7 +196,11 @@ IS_METRIC_RULES: list[tuple[str, tuple[re.Pattern[str], ...], re.Pattern[str] | 
             re.compile(rf"^{_CONT_OPS_PREFIX}profit\s+attributable\s+to\b", re.IGNORECASE),
             re.compile(rf"^{_CONT_OPS_PREFIX}(?:adjusted\s+)?{_CONT_OPS_PREFIX}net\s+(?:income|profit)\b", re.IGNORECASE),
         ),
-        re.compile(r"\b(?:per\s+share|eps|non[\s-]?controlling|minority|discontinued|comprehensive|cash\s+flow|associates?|equity\s+method)\b", re.IGNORECASE),
+        re.compile(
+            r"\b(?:per\s+share|eps|non[\s-]?controlling|minority|comprehensive|cash\s+flow|associates?|equity\s+method)\b|"
+            r"(?<!including\s)(?<!incl\.\s)(?<!incl\s)\bdiscontinued\b",
+            re.IGNORECASE,
+        ),
     ),
     (
         "diluted_eps",
@@ -524,7 +533,7 @@ def _classify_period_header(
     eff_cutoff = cutoff_year if cutoff_year is not None else (date.today().year - 1)
     if isinstance(raw_val, (int, float)) and not isinstance(raw_val, bool):
         iv = int(raw_val)
-        if 2015 <= iv <= 2035 and float(iv) == float(raw_val):
+        if 2015 <= iv <= 2040 and float(iv) == float(raw_val):
             kind = "historical_fy" if iv <= eff_cutoff else "projected"
             return kind, iv, f"FY{iv}"
         return None
@@ -536,7 +545,7 @@ def _classify_period_header(
     # Ignore CAGR / range headers like "FY25A-30E CAGR" or "FY23-FY25"
     if re.search(r"(?:cagr|growth|delta|change|diff|–|—|-20\d\d|-\d{2}[AE])", s, re.IGNORECASE):
         return None
-    if not PERIOD_TOKEN_RE.match(s) and not re.search(r"\b(?:FY\s*\d{2,4}[AE]?|LTM|TTM|20[12]\d[AE])\b", s, re.IGNORECASE):
+    if not PERIOD_TOKEN_RE.match(s) and not re.search(r"\b(?:FY\s*\d{2,4}[AE]?|LTM|TTM|20[1-4]\d[AE])\b", s, re.IGNORECASE):
         return None
 
     if LTM_RE.search(s):
@@ -544,27 +553,68 @@ def _classify_period_header(
     # Interim balance-sheet dates like "30 Sep 2026A" or "Sep 30, 2026A" (non-December month + day)
     if re.search(
         r"\b(?:\d{1,2}\s+(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*|"
-        r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*\s+\d{1,2})\s*,?\s*20[12]\d[AE]?\b",
+        r"(?:Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Sept|Oct|Nov)[a-z]*\s+\d{1,2})\s*,?\s*20[1-4]\d[AE]?\b",
         s,
         re.IGNORECASE,
     ):
         return "ltm_stub", None, s
 
-    m4 = re.search(r"\b(20[12]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
-    if m4:
-        yr = int(m4.group(1))
-    else:
-        m = FY_YEAR_RE.search(s)
-        if not m:
-            return None
-        yr_raw = m.group(1)
-        yr = int(yr_raw) if len(yr_raw) == 4 else 2000 + int(yr_raw)
+    # Strip trailing parenthetical notes (e.g. "FY2024A (31/12)") before checking slash-separated tokens
+    m_paren = re.search(r"\(([^)]*)\)\s*$", s)
+    s_core = s[: m_paren.start()].strip() if m_paren else s
+    suffix_src = s
+    dual_re = re.compile(
+        r"\b(?:FY\s*)?(?:(20[1-4]\d)|(\d{2}))\s*/\s*(?:(20[1-4]\d)|(\d{2}))(?:\s*([AEFP]))?\b",
+        re.IGNORECASE,
+    )
+    yr: int | None = None
+    m_dual = dual_re.search(s_core)
+    if m_dual:
+        y1 = int(m_dual.group(1)) if m_dual.group(1) else 2000 + int(m_dual.group(2))
+        y2 = int(m_dual.group(3)) if m_dual.group(3) else 2000 + int(m_dual.group(4))
+        if 2015 <= y1 <= 2039 and y2 == y1 + 1:
+            yr = y2
+        else:
+            # Before rejecting non-consecutive slash pairs (e.g. "31/12", "30/06"), check if a trailing
+            # parenthetical explicitly carries a fiscal year or consecutive dual-year pair
+            # (e.g. "31/12 (2024A)", "31/12 (FY25E)", "30/06 (2025/26)").
+            paren_txt = m_paren.group(1).strip() if m_paren else ""
+            m_pdual = dual_re.search(paren_txt)
+            if m_pdual:
+                py1 = int(m_pdual.group(1)) if m_pdual.group(1) else 2000 + int(m_pdual.group(2))
+                py2 = int(m_pdual.group(3)) if m_pdual.group(3) else 2000 + int(m_pdual.group(4))
+                if 2015 <= py1 <= 2039 and py2 == py1 + 1:
+                    yr = py2
+                    suffix_src = paren_txt
+                else:
+                    return None
+            else:
+                m_py = re.search(
+                    r"\b(?:FY\s*)?(20[1-4]\d)(?:\s*([AEFP]))?\b|\bFY\s*(\d{2})(?:\s*([AEFP]))?\b",
+                    paren_txt,
+                    re.IGNORECASE,
+                )
+                if m_py:
+                    yr = int(m_py.group(1)) if m_py.group(1) else 2000 + int(m_py.group(3))
+                    suffix_src = paren_txt
+                else:
+                    return None
+    if yr is None:
+        m4 = re.search(r"\b(20[1-4]\d)(?:\s*([AEFP]))?\b", s_core, re.IGNORECASE)
+        if m4:
+            yr = int(m4.group(1))
+        else:
+            m = FY_YEAR_RE.search(s_core)
+            if not m:
+                return None
+            yr_raw = m.group(1)
+            yr = int(yr_raw) if len(yr_raw) == 4 else 2000 + int(yr_raw)
     if not (2015 <= yr <= 2040):
         return None
 
-    if PROJ_SUFFIX_RE.search(s):
+    if PROJ_SUFFIX_RE.search(suffix_src):
         return "projected", yr, f"FY{yr}E"
-    if ACTUAL_SUFFIX_RE.search(s):
+    if ACTUAL_SUFFIX_RE.search(suffix_src):
         return "historical_fy", yr, f"FY{yr}A"
     # Unlabeled integer/FY year: refined by adjacent A/E/LTM columns in _parse_statement_tab
     kind = "historical_fy" if yr <= eff_cutoff else "projected"
@@ -793,8 +843,16 @@ def _parse_statement_tab(
                 and not candidate.is_adjusted
                 and (
                     (
-                        re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", candidate.label, re.IGNORECASE)
-                        and not re.search(r"group\s+share|attributable\s+to\s+(?:owners|parent|shareholders|stockholders|common)", existing.label, re.IGNORECASE)
+                        re.search(
+                            r"group\s+share|attributable\s+to\s+(?:owners|parent|equity\s+holders|shareholders|stockholders|common)",
+                            candidate.label,
+                            re.IGNORECASE,
+                        )
+                        and not re.search(
+                            r"group\s+share|attributable\s+to\s+(?:owners|parent|equity\s+holders|shareholders|stockholders|common)",
+                            existing.label,
+                            re.IGNORECASE,
+                        )
                     )
                     or (
                         re.search(r"from\s+consolidated\s+operations", existing.label, re.IGNORECASE)

@@ -53,6 +53,9 @@ class VendorErratum:
     known_buggy_vendor_value: float
     vendor_source: str
     citation: str
+    # Scale denominator in which audited_value and known_buggy_vendor_value are expressed:
+    # None for per-share/unitless metrics (e.g., Diluted EPS); 1_000_000.0 for millions-denominated monetary figures.
+    unit_scale: float | None = None
 
 
 # Trusted, maintainer-pinned vendor-feed errata keyed by (ticker, stmt_key, metric, fy_year).
@@ -69,6 +72,81 @@ VENDOR_ERRATA: dict[tuple[str, str, str, int], VendorErratum] = {
             "audited FY2023 IFRS Diluted EPS = EUR 8.07; Yahoo Finance erroneously "
             "serves Adjusted Diluted EPS EUR 4.70"
         ),
+        unit_scale=None,
+    ),
+    ("BAYRY", "is", "operating_income", 2023): VendorErratum(
+        audited_value=612.0,
+        known_buggy_vendor_value=426.0,
+        vendor_source="yfinance:BAYN.DE:EBIT",
+        citation=(
+            "Bayer AG Annual Report 2025 (audited IFRS, published 2026-03-04): "
+            "statutory FY2023 IFRS EBIT = EUR 612M; Yahoo Finance EBIT (EUR 426M) "
+            "includes non-operating financial items and Operating Income (EUR 8,036M) "
+            "excludes litigation/impairment special items"
+        ),
+        unit_scale=1_000_000.0,
+    ),
+    ("BAYRY", "is", "operating_income", 2024): VendorErratum(
+        audited_value=-71.0,
+        known_buggy_vendor_value=3327.0,
+        vendor_source="yfinance:BAYN.DE:Operating Income",
+        citation=(
+            "Bayer AG Annual Report 2025 (audited IFRS, published 2026-03-04): "
+            "statutory FY2024 IFRS EBIT = EUR -71M; Yahoo Finance Operating Income "
+            "(EUR 3,327M) excludes special items and EBIT (EUR 24M) includes non-operating "
+            "financial items"
+        ),
+        unit_scale=1_000_000.0,
+    ),
+    ("BAYRY", "is", "operating_income", 2025): VendorErratum(
+        audited_value=-1077.0,
+        known_buggy_vendor_value=-864.0,
+        vendor_source="yfinance:BAYN.DE:EBIT",
+        citation=(
+            "Bayer AG Annual Report 2025 (audited IFRS, published 2026-03-04): "
+            "statutory FY2025 IFRS EBIT = EUR -1,077M; Yahoo Finance EBIT (EUR -864M) "
+            "includes non-operating financial items and Operating Income (EUR 6,139M) "
+            "excludes special items"
+        ),
+        unit_scale=1_000_000.0,
+    ),
+    ("MAERSKA.CO", "is", "operating_income", 2023): VendorErratum(
+        audited_value=3934.0,
+        known_buggy_vendor_value=5133.0,
+        vendor_source="yfinance:MAERSK-A.CO:EBIT",
+        citation=(
+            "A.P. Moller - Maersk Annual Report 2024 (audited IFRS, published 2025-02-06): "
+            "statutory FY2023 IFRS EBIT (Profit before financial items) = USD 3,934M "
+            "(also corroborated by yfinance Cash Flow starting line USD 3,934M); "
+            "Yahoo Finance IS EBIT (USD 5,133M) adds financial income while Operating Income "
+            "(USD 3,034M) omits JV/associate share and asset-sale gains"
+        ),
+        unit_scale=1_000_000.0,
+    ),
+    ("MAERSKA.CO", "is", "operating_income", 2024): VendorErratum(
+        audited_value=6499.0,
+        known_buggy_vendor_value=5963.0,
+        vendor_source="yfinance:MAERSK-A.CO:Operating Income",
+        citation=(
+            "A.P. Moller - Maersk Annual Report 2024 / 2025 (audited IFRS): "
+            "statutory FY2024 IFRS EBIT (Profit before financial items) = USD 6,499M; "
+            "Yahoo Finance Operating Income (USD 5,963M) omits JV/associate share and "
+            "asset-sale gains"
+        ),
+        unit_scale=1_000_000.0,
+    ),
+    ("MAERSKA.CO", "is", "operating_income", 2025): VendorErratum(
+        audited_value=3500.0,
+        known_buggy_vendor_value=2913.0,
+        vendor_source="yfinance:MAERSK-A.CO:Operating Income",
+        citation=(
+            "A.P. Moller - Maersk Annual Report 2025 (audited IFRS, published 2026-02-05) & "
+            "Q3 2026 Interim Report (published 2026-11-05): statutory FY2025 IFRS EBIT "
+            "(Profit before financial items) = USD 3,500M (corroborated by yfinance Cash Flow "
+            "starting line USD 3,500M); Yahoo Finance Operating Income (USD 2,913M) omits "
+            "JV/associate share and asset-sale gains"
+        ),
+        unit_scale=1_000_000.0,
     ),
 }
 
