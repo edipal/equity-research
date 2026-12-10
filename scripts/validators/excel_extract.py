@@ -563,12 +563,12 @@ def _classify_period_header(
     m_paren = re.search(r"\(([^)]*)\)\s*$", s)
     s_core = s[: m_paren.start()].strip() if m_paren else s
     suffix_src = s
-    yr: int | None = None
-    m_dual = re.search(
+    dual_re = re.compile(
         r"\b(?:FY\s*)?(?:(20[1-4]\d)|(\d{2}))\s*/\s*(?:(20[1-4]\d)|(\d{2}))(?:\s*([AEFP]))?\b",
-        s_core,
         re.IGNORECASE,
     )
+    yr: int | None = None
+    m_dual = dual_re.search(s_core)
     if m_dual:
         y1 = int(m_dual.group(1)) if m_dual.group(1) else 2000 + int(m_dual.group(2))
         y2 = int(m_dual.group(3)) if m_dual.group(3) else 2000 + int(m_dual.group(4))
@@ -576,18 +576,29 @@ def _classify_period_header(
             yr = y2
         else:
             # Before rejecting non-consecutive slash pairs (e.g. "31/12", "30/06"), check if a trailing
-            # parenthetical explicitly carries the fiscal year (e.g. "31/12 (2024A)", "31/12 (FY25E)").
+            # parenthetical explicitly carries a fiscal year or consecutive dual-year pair
+            # (e.g. "31/12 (2024A)", "31/12 (FY25E)", "30/06 (2025/26)").
             paren_txt = m_paren.group(1).strip() if m_paren else ""
-            m_py = re.search(
-                r"\b(?:FY\s*)?(20[1-4]\d)(?:\s*([AEFP]))?\b|\bFY\s*(\d{2})(?:\s*([AEFP]))?\b",
-                paren_txt,
-                re.IGNORECASE,
-            )
-            if m_py:
-                yr = int(m_py.group(1)) if m_py.group(1) else 2000 + int(m_py.group(3))
-                suffix_src = paren_txt
+            m_pdual = dual_re.search(paren_txt)
+            if m_pdual:
+                py1 = int(m_pdual.group(1)) if m_pdual.group(1) else 2000 + int(m_pdual.group(2))
+                py2 = int(m_pdual.group(3)) if m_pdual.group(3) else 2000 + int(m_pdual.group(4))
+                if 2015 <= py1 <= 2039 and py2 == py1 + 1:
+                    yr = py2
+                    suffix_src = paren_txt
+                else:
+                    return None
             else:
-                return None
+                m_py = re.search(
+                    r"\b(?:FY\s*)?(20[1-4]\d)(?:\s*([AEFP]))?\b|\bFY\s*(\d{2})(?:\s*([AEFP]))?\b",
+                    paren_txt,
+                    re.IGNORECASE,
+                )
+                if m_py:
+                    yr = int(m_py.group(1)) if m_py.group(1) else 2000 + int(m_py.group(3))
+                    suffix_src = paren_txt
+                else:
+                    return None
     if yr is None:
         m4 = re.search(r"\b(20[1-4]\d)(?:\s*([AEFP]))?\b", s_core, re.IGNORECASE)
         if m4:

@@ -4341,8 +4341,11 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
         self.assertEqual(_classify_period_header("FY2024A (31/12)"), ("historical_fy", 2024, "FY2024A"))
         self.assertEqual(_classify_period_header("31/12 (2024A)"), ("historical_fy", 2024, "FY2024A"))
         self.assertEqual(_classify_period_header("31/12 (FY25E)"), ("projected", 2025, "FY2025E"))
+        self.assertEqual(_classify_period_header("30/06 (2025/26A)"), ("historical_fy", 2026, "FY2026A"))
+        self.assertEqual(_classify_period_header("30/06 (2025/26)", cutoff_year=2025), ("projected", 2026, "FY2026"))
+        self.assertEqual(_classify_period_header("30/06 (FY22/23A)"), ("historical_fy", 2023, "FY2023A"))
         # Non-consecutive slash tokens (European/US day/month dates) must return None immediately
-        for bad_slash in ("12/31", "31/12", "30/06", "31/12A", "20/06", "31/12 (est)"):
+        for bad_slash in ("12/31", "31/12", "30/06", "31/12A", "20/06", "31/12 (est)", "30/06 (2024/26)"):
             self.assertIsNone(_classify_period_header(bad_slash), msg=f"Expected None for {bad_slash!r}")
 
         with tempfile.TemporaryDirectory() as td:
