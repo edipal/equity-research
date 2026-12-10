@@ -89,7 +89,11 @@ STATUTORY_WITH_MEMO_BANNER_RE = re.compile(
     r"\bexplicit(?:ly)?\s+(?:separated|reconciled)\b)",
     re.IGNORECASE,
 )
-CONTINUING_OPS_RE = re.compile(r"\bcontinuing\s+(?:operations?|ops\.?)\b|\bex[\s-]mobility\b|\bdiscontinued\b", re.IGNORECASE)
+CONTINUING_OPS_RE = re.compile(
+    r"\bcontinuing\s+(?:operations?|ops\.?)\b|\bex[\s-]mobility\b|"
+    r"(?<!including\s)(?<!incl\.\s)(?<!incl\s)\bdiscontinued\b",
+    re.IGNORECASE,
+)
 CONTINUING_OPS_BANNER_RE = re.compile(
     r"\bcontinuing\s+operations?\b|\bcontinuing\s+ops\b",
     re.IGNORECASE,
@@ -192,7 +196,11 @@ IS_METRIC_RULES: list[tuple[str, tuple[re.Pattern[str], ...], re.Pattern[str] | 
             re.compile(rf"^{_CONT_OPS_PREFIX}profit\s+attributable\s+to\b", re.IGNORECASE),
             re.compile(rf"^{_CONT_OPS_PREFIX}(?:adjusted\s+)?{_CONT_OPS_PREFIX}net\s+(?:income|profit)\b", re.IGNORECASE),
         ),
-        re.compile(r"\b(?:per\s+share|eps|non[\s-]?controlling|minority|discontinued|comprehensive|cash\s+flow|associates?|equity\s+method)\b", re.IGNORECASE),
+        re.compile(
+            r"\b(?:per\s+share|eps|non[\s-]?controlling|minority|comprehensive|cash\s+flow|associates?|equity\s+method)\b|"
+            r"(?<!including\s)(?<!incl\.\s)(?<!incl\s)\bdiscontinued\b",
+            re.IGNORECASE,
+        ),
     ),
     (
         "diluted_eps",
@@ -552,7 +560,9 @@ def _classify_period_header(
         return "ltm_stub", None, s
 
     # Strip trailing parenthetical notes (e.g. "FY2024A (31/12)") before checking slash-separated tokens
-    s_core = re.sub(r"\s*\([^)]*\)\s*$", "", s).strip()
+    m_paren = re.search(r"\(([^)]*)\)\s*$", s)
+    s_core = s[: m_paren.start()].strip() if m_paren else s
+    suffix_src = s
     yr: int | None = None
     m_dual = re.search(
         r"\b(?:FY\s*)?(?:(20[1-4]\d)|(\d{2}))\s*/\s*(?:(20[1-4]\d)|(\d{2}))(?:\s*([AEFP]))?\b",
@@ -565,14 +575,25 @@ def _classify_period_header(
         if 2015 <= y1 <= 2039 and y2 == y1 + 1:
             yr = y2
         else:
-            # Reject non-consecutive slash pairs (e.g. European dates "31/12", "30/06", "31/12A", "20/06", "12/31")
-            return None
+            # Before rejecting non-consecutive slash pairs (e.g. "31/12", "30/06"), check if a trailing
+            # parenthetical explicitly carries the fiscal year (e.g. "31/12 (2024A)", "31/12 (FY25E)").
+            paren_txt = m_paren.group(1).strip() if m_paren else ""
+            m_py = re.search(
+                r"\b(?:FY\s*)?(20[1-4]\d)(?:\s*([AEFP]))?\b|\bFY\s*(\d{2})(?:\s*([AEFP]))?\b",
+                paren_txt,
+                re.IGNORECASE,
+            )
+            if m_py:
+                yr = int(m_py.group(1)) if m_py.group(1) else 2000 + int(m_py.group(3))
+                suffix_src = paren_txt
+            else:
+                return None
     if yr is None:
-        m4 = re.search(r"\b(20[1-4]\d)(?:\s*([AEFP]))?\b", s, re.IGNORECASE)
+        m4 = re.search(r"\b(20[1-4]\d)(?:\s*([AEFP]))?\b", s_core, re.IGNORECASE)
         if m4:
             yr = int(m4.group(1))
         else:
-            m = FY_YEAR_RE.search(s)
+            m = FY_YEAR_RE.search(s_core)
             if not m:
                 return None
             yr_raw = m.group(1)
@@ -580,9 +601,9 @@ def _classify_period_header(
     if not (2015 <= yr <= 2040):
         return None
 
-    if PROJ_SUFFIX_RE.search(s):
+    if PROJ_SUFFIX_RE.search(suffix_src):
         return "projected", yr, f"FY{yr}E"
-    if ACTUAL_SUFFIX_RE.search(s):
+    if ACTUAL_SUFFIX_RE.search(suffix_src):
         return "historical_fy", yr, f"FY{yr}A"
     # Unlabeled integer/FY year: refined by adjacent A/E/LTM columns in _parse_statement_tab
     kind = "historical_fy" if yr <= eff_cutoff else "projected"

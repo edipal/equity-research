@@ -4339,8 +4339,10 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
         self.assertEqual(_classify_period_header("30 Sep 2026A"), ("ltm_stub", None, "30 Sep 2026A"))
         self.assertEqual(_classify_period_header("LTM 9M26A"), ("ltm_stub", None, "LTM 9M26A"))
         self.assertEqual(_classify_period_header("FY2024A (31/12)"), ("historical_fy", 2024, "FY2024A"))
+        self.assertEqual(_classify_period_header("31/12 (2024A)"), ("historical_fy", 2024, "FY2024A"))
+        self.assertEqual(_classify_period_header("31/12 (FY25E)"), ("projected", 2025, "FY2025E"))
         # Non-consecutive slash tokens (European/US day/month dates) must return None immediately
-        for bad_slash in ("12/31", "31/12", "30/06", "31/12A", "20/06"):
+        for bad_slash in ("12/31", "31/12", "30/06", "31/12A", "20/06", "31/12 (est)"):
             self.assertIsNone(_classify_period_header(bad_slash), msg=f"Expected None for {bad_slash!r}")
 
         with tempfile.TemporaryDirectory() as td:
@@ -4615,6 +4617,62 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             self.assertEqual(m24.severity, Severity.WARN, msg=m24.message)
             self.assertIn("vendor_erratum", m24.sources, msg=m24.message)
             self.assertIn("6,499.00", m24.message)
+
+    def test_net_income_including_discontinued_ops_matches_total_group_ni(self) -> None:
+        """A total NI row labeled 'Net Income (including discontinued operations)' is NOT continuing-ops-only."""
+        from validators.excel_extract import CONTINUING_OPS_RE
+
+        self.assertIsNone(CONTINUING_OPS_RE.search("Net Income (including discontinued operations)"))
+        self.assertIsNone(CONTINUING_OPS_RE.search("Net Income (incl. discontinued ops)"))
+        self.assertIsNotNone(CONTINUING_OPS_RE.search("Net Income (excl. discontinued operations)"))
+
+        with tempfile.TemporaryDirectory() as td:
+            base = Path(td)
+            cdir = _create_synthetic_company(base, "OMVV.F")
+            (cdir / "data" / "companyfacts.json").unlink(missing_ok=True)
+            xlsx = cdir / "models" / "OMVV.F_Financial_Model_2026-11-28.xlsx"
+            wb = openpyxl.load_workbook(xlsx)
+            ws_is = wb["Income Statement"]
+            ws_is["A2"] = "EUR Millions | Continuing Operations Basis"
+            for r in range(4, ws_is.max_row + 1):
+                for c in range(1, 7):
+                    ws_is.cell(r, c).value = None
+            ws_is["A4"], ws_is["B4"], ws_is["C4"], ws_is["D4"], ws_is["E4"] = "Revenue", 31000.0, 32000.0, 33000.0, 34000.0
+            ws_is["A5"], ws_is["B5"], ws_is["C5"], ws_is["D5"], ws_is["E5"] = "Operating Income (EBIT)", 3100.0, 3200.0, 3400.0, 3500.0
+            ws_is["A6"], ws_is["B6"], ws_is["C6"], ws_is["D6"], ws_is["E6"] = "Net Income (including discontinued operations)", 1479.0, 1388.0, 1016.0, 2100.0
+            wb.save(xlsx)
+
+            yf_payload = {
+                "income_stmt": {
+                    "2024-12-31": {
+                        "Total Revenue": 32000e6,
+                        "Operating Income": 3200e6,
+                        "Net Income Continuous Operations": 1936e6,
+                        "Net Income Discontinuous Operations": 88e6,
+                        "Net Income Common Stockholders": 1389e6,
+                    },
+                    "2025-12-31": {
+                        "Total Revenue": 33000e6,
+                        "Operating Income": 3400e6,
+                        "Net Income Continuous Operations": 1213e6,
+                        "Net Income Discontinuous Operations": 307e6,
+                        "Net Income Common Stockholders": 1017e6,
+                    },
+                },
+                "balance_sheet": {},
+                "cashflow": {},
+            }
+            mkt = MarketClient(base / "cache", offline=True)
+            with mock.patch.object(mkt, "get_annual_financials", return_value=yf_payload):
+                rep = verify_coverage.verify_single_company(
+                    "OMVV.F",
+                    cdir,
+                    pillars=["historical"],
+                    sec_client=SecClient(base / "cache", offline=True),
+                    market_client=mkt,
+                )
+            by_id = {c.id: c for c in rep.checks}
+            self.assertEqual(by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.PASS, msg=by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].message)
 
 
 if __name__ == "__main__":

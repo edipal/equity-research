@@ -1315,6 +1315,7 @@ _CAP_INTANG_EXCLUDE_RE = re.compile(
     re.IGNORECASE,
 )
 _DISC_OPS_ROW_RE = re.compile(r"\b(?:discontinued\s+operations?|disc\.?\s+ops\b\.?)", re.IGNORECASE)
+_INCL_DISC_OPS_ROW_RE = re.compile(r"\b(?:incl(?:uding|\.?)|with)\s+(?:discontinued|disc\.?\s+ops\b)", re.IGNORECASE)
 _NONSEC_NET_REV_RE = re.compile(r"\bnet\s+revenue\b", re.IGNORECASE)
 
 
@@ -1571,14 +1572,17 @@ def _run_yfinance_annual_checks(
                 continue
             yf_by_fy[ed.year] = (end_str, row_map)
 
-        # Detect whether a Discontinued Operations row sits ABOVE this net_income row on the IS
-        # (meaning this non-continuing-ops subtotal already includes discontinued ops, e.g. OMV parent NI)
+        # Detect whether this net_income row explicitly includes discontinued ops or sits BELOW a
+        # Discontinued Operations row on the IS (meaning this subtotal is total-group NI, e.g. OMV parent NI)
         has_disc_ops_above_ni = (
             m_key == "net_income"
             and not row.is_continuing_ops
-            and any(
-                r_idx < row.row_idx and _DISC_OPS_ROW_RE.search(raw_lbl)
-                for r_idx, raw_lbl, _ in stmt.all_rows_by_label
+            and (
+                bool(_INCL_DISC_OPS_ROW_RE.search(row.label))
+                or any(
+                    r_idx < row.row_idx and _DISC_OPS_ROW_RE.search(raw_lbl)
+                    for r_idx, raw_lbl, _ in stmt.all_rows_by_label
+                )
             )
         )
         effective_sheet_cont_ops = stmt.sheet_continuing_ops and not has_disc_ops_above_ni
