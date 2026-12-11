@@ -4677,6 +4677,69 @@ class TestIssuerRegistryInvariants(unittest.TestCase):
             by_id = {c.id: c for c in rep.checks}
             self.assertEqual(by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].severity, Severity.PASS, msg=by_id["HIST.NONSEC.IS.NET_INCOME.FY2025"].message)
 
+    def test_jan_feb_fye_mixed_document_fiscal_year_focus_disambiguated_by_10q(self) -> None:
+        """Mixed 10-K DocumentFiscalYearFocus (CRWD/CRM) uses recent 10-Q tags and avoids period collisions."""
+        from datetime import date as _date
+        from validators.pillar_historical import _detect_issuer_fy_offset, _extract_annual_facts_for_tag, _infer_canonical_fy
+
+        # CRWD-like: FY22 offset=0, FY23-FY25 offset=-1, FY26 offset=0; 10-Qs in 2026 all tagged fy=2027 -> offset=0
+        crwd_facts = {
+            "NetIncomeLoss": {
+                "units": {
+                    "USD": [
+                        {"form": "10-K", "start": "2021-02-01", "end": "2022-01-31", "filed": "2022-03-16", "fy": 2022, "fp": "FY", "val": -234800000},
+                        {"form": "10-K", "start": "2022-02-01", "end": "2023-01-31", "filed": "2023-03-09", "fy": 2022, "fp": "FY", "val": -183200000},
+                        {"form": "10-K", "start": "2023-02-01", "end": "2024-01-31", "filed": "2024-03-07", "fy": 2023, "fp": "FY", "val": 89300000},
+                        {"form": "10-K", "start": "2024-02-01", "end": "2025-01-31", "filed": "2025-03-10", "fy": 2024, "fp": "FY", "val": -19300000},
+                        {"form": "10-K", "start": "2025-02-01", "end": "2026-01-31", "filed": "2026-03-05", "fy": 2026, "fp": "FY", "val": -162500000},
+                        {"form": "10-Q", "start": "2026-02-01", "end": "2026-04-30", "filed": "2026-06-04", "fy": 2027, "fp": "Q1", "val": -10000000},
+                        {"form": "10-Q", "start": "2026-05-01", "end": "2026-07-31", "filed": "2026-08-27", "fy": 2027, "fp": "Q2", "val": -5000000},
+                        {"form": "10-Q", "start": "2026-08-01", "end": "2026-10-31", "filed": "2026-11-23", "fy": 2027, "fp": "Q3", "val": 12000000},
+                    ]
+                }
+            }
+        }
+        off_crwd = _detect_issuer_fy_offset(crwd_facts, "USD", "0131")
+        self.assertEqual(off_crwd, 0)
+        by_fy = _extract_annual_facts_for_tag(crwd_facts, "NetIncomeLoss", "USD", "duration", False, "0131", issuer_fy_offset=off_crwd)
+        self.assertEqual(sorted(by_fy.keys()), [2022, 2023, 2024, 2025, 2026])
+        self.assertEqual(by_fy[2023][0]["val"], -183200000)
+        self.assertEqual(by_fy[2024][0]["val"], 89300000)
+        self.assertEqual(by_fy[2025][0]["val"], -19300000)
+        self.assertEqual(by_fy[2026][0]["val"], -162500000)
+
+        # CRM-like: FY23-FY25 offset=0, single FY26 10-K typo fy=2025 (offset=-1); 10-Qs tagged fy=2027 -> offset=0
+        crm_facts = {
+            "Revenues": {
+                "units": {
+                    "USD": [
+                        {"form": "10-K", "start": "2022-02-01", "end": "2023-01-31", "filed": "2023-03-08", "fy": 2023, "fp": "FY", "val": 31352000000},
+                        {"form": "10-K", "start": "2023-02-01", "end": "2024-01-31", "filed": "2024-03-06", "fy": 2024, "fp": "FY", "val": 34857000000},
+                        {"form": "10-K", "start": "2024-02-01", "end": "2025-01-31", "filed": "2025-03-05", "fy": 2025, "fp": "FY", "val": 37895000000},
+                        {"form": "10-K", "start": "2025-02-01", "end": "2026-01-31", "filed": "2026-03-02", "fy": 2025, "fp": "FY", "val": 41500000000},
+                        {"form": "10-Q", "start": "2026-02-01", "end": "2026-04-30", "filed": "2026-05-28", "fy": 2027, "fp": "Q1", "val": 10500000000},
+                    ]
+                }
+            }
+        }
+        off_crm = _detect_issuer_fy_offset(crm_facts, "USD", "0131")
+        self.assertEqual(off_crm, 0)
+        self.assertEqual(_infer_canonical_fy(_date(2026, 1, 31), {"filed": "2026-03-02", "fy": 2025}, "0131", issuer_fy_offset=off_crm), 2026)
+
+        # HD-like: unanimous offset=-1 preserved
+        hd_facts = {
+            "Revenues": {
+                "units": {
+                    "USD": [
+                        {"form": "10-K", "start": "2023-01-30", "end": "2024-01-28", "filed": "2024-03-13", "fy": 2023, "fp": "FY", "val": 152669000000},
+                        {"form": "10-K", "start": "2024-01-29", "end": "2025-02-02", "filed": "2025-03-21", "fy": 2024, "fp": "FY", "val": 159514000000},
+                        {"form": "10-K", "start": "2025-02-03", "end": "2026-02-01", "filed": "2026-03-18", "fy": 2025, "fp": "FY", "val": 164683000000},
+                    ]
+                }
+            }
+        }
+        self.assertEqual(_detect_issuer_fy_offset(hd_facts, "USD", "0131"), -1)
+
 
 if __name__ == "__main__":
     unittest.main()

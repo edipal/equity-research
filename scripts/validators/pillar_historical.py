@@ -284,15 +284,24 @@ def _detect_issuer_fy_offset(
     currency: str,
     fye_mmdd: str | None,
 ) -> int:
-    """Compute the issuer's canonical (fy - end_date.year) offset from original 10-K/20-F filings.
+    """Compute the issuer's canonical (fy - end_date.year) offset from SEC XBRL filings.
 
-    Only Jan/Feb fiscal year ends (e.g., ROST/TJX vs NVDA/WMT) can have a non-zero offset (-1 vs 0).
-    All March–December fiscal year ends always map end_date.year directly to FY (offset = 0).
+    Only Jan/Feb fiscal year ends (e.g., ROST/TJX/HD vs NVDA/OKTA/CRWD/CRM) can have a non-zero
+    offset (-1 vs 0). All March–December fiscal year ends always map end_date.year directly to FY
+    (offset = 0).
+
+    When an issuer's historical 10-K `DocumentFiscalYearFocus` (`fy`) metadata is inconsistent
+    across years (e.g., CRWD tagging FY23–FY25 with offset -1 then FY26 with offset 0, or CRM
+    tagging FY26 with offset -1 after five years at offset 0), recent original 10-Q filings
+    (Q1–Q3 ending in calendar months Mar–Dec) disambiguate the convention unambiguously because
+    a Mar–Dec quarter in calendar year Y always belongs to the fiscal year ending in Jan/Feb of
+    calendar year Y + 1 (implied offset = raw_fy - (end_dt.year + 1)).
     """
     if fye_mmdd and len(fye_mmdd) == 4 and fye_mmdd.isdigit():
         if int(fye_mmdd[:2]) not in (1, 2):
             return 0
-    offsets: list[int] = []
+    annual_obs: list[tuple[date, int]] = []
+    quarterly_obs: list[tuple[date, int]] = []
     probe_tags = (
         "RevenueFromContractWithCustomerExcludingAssessedTax",
         "Revenues",
@@ -305,24 +314,52 @@ def _detect_issuer_fy_offset(
         tag_obj = taxonomy_facts.get(tag)
         if not isinstance(tag_obj, dict):
             continue
+        seen_annual: set[tuple[str, str]] = set()
+        seen_quarterly: set[tuple[str, str]] = set()
         for e in _select_units_entries(tag_obj, currency, False):
             form = str(e.get("form", "")).upper()
-            if form not in ANNUAL_FORMS:
-                continue
             end_dt = _parse_iso(e.get("end"))
             filed_dt = _parse_iso(e.get("filed"))
             raw_fy = e.get("fy")
             if end_dt is None or filed_dt is None or not isinstance(raw_fy, int):
                 continue
-            if end_dt.month not in (1, 2):
-                continue
             delta = (filed_dt - end_dt).days
-            if 0 <= delta <= 135 and abs(raw_fy - end_dt.year) <= 1:
-                offsets.append(raw_fy - end_dt.year)
-        if len(offsets) >= 3:
+            if form in ANNUAL_FORMS and end_dt.month in (1, 2):
+                off = raw_fy - end_dt.year
+                if 0 <= delta <= 135 and off in (-1, 0):
+                    key = (end_dt.isoformat(), filed_dt.isoformat())
+                    if key not in seen_annual:
+                        seen_annual.add(key)
+                        annual_obs.append((filed_dt, off))
+            elif form in ("10-Q", "10-Q/A") and end_dt.month >= 3:
+                fp = str(e.get("fp", "")).upper()
+                off = raw_fy - (end_dt.year + 1)
+                if fp in ("Q1", "Q2", "Q3") and 0 <= delta <= 90 and off in (-1, 0):
+                    key = (end_dt.isoformat(), filed_dt.isoformat())
+                    if key not in seen_quarterly:
+                        seen_quarterly.add(key)
+                        quarterly_obs.append((filed_dt, off))
+        if len(annual_obs) >= 3:
             break
-    if offsets:
-        return max(set(offsets), key=offsets.count)
+
+    annual_offsets = [off for _, off in annual_obs]
+    if annual_offsets and len(set(annual_offsets)) == 1:
+        return annual_offsets[0]
+
+    # Disambiguate mixed or missing annual 10-K offsets using the most recent original 10-Q filings.
+    if quarterly_obs:
+        quarterly_obs.sort(key=lambda item: item[0], reverse=True)
+        recent_q = [off for _, off in quarterly_obs[:6]]
+        return max(set(recent_q), key=lambda x: (recent_q.count(x), recent_q[0] == x))
+
+    if fye_mmdd and len(fye_mmdd) == 4 and fye_mmdd.isdigit():
+        if int(fye_mmdd[:2]) == 1 and int(fye_mmdd[2:]) <= 7:
+            return -1
+
+    if annual_obs:
+        annual_obs.sort(key=lambda item: item[0], reverse=True)
+        latest_off = annual_obs[0][1]
+        return max(set(annual_offsets), key=lambda x: (annual_offsets.count(x), x == latest_off))
     return 0
 
 
@@ -338,17 +375,14 @@ def _infer_canonical_fy(
     if end_dt.month >= 3:
         return end_dt.year
 
-    filed_dt = _parse_iso(fact.get("filed"))
-    raw_fy = fact.get("fy")
-    if filed_dt is not None and isinstance(raw_fy, int):
-        delta = (filed_dt - end_dt).days
-        if 0 <= delta <= 135 and abs(raw_fy - end_dt.year) <= 1:
-            return raw_fy
-
+    # 52/53-week December fiscal year-ends occasionally close Jan 1–7 of the following calendar year.
     if fye_mmdd and len(fye_mmdd) == 4 and fye_mmdd.isdigit():
         fye_month = int(fye_mmdd[:2])
         if fye_month == 12 and end_dt.month == 1 and end_dt.day <= 7:
             return end_dt.year - 1
+
+    # Apply the issuer's resolved Jan/Feb offset monotonically so a single-year XBRL `fy` typo
+    # can never collide two distinct fiscal periods into the same canonical FY bucket.
     return end_dt.year + issuer_fy_offset
 
 
